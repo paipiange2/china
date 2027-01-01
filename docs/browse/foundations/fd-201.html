@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>提示词与上下文设计 · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="提示词与上下文设计">提示词与上下文设计</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (39)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (140)</a> · <a href="#%E9%AB%98%E7%BA%A7">高级 (3)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (102)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=5i2Hn8OG94o">Prompt Engineering 2026 Full course | Prompt engineering course | ChatGPT Prompts</a> · 视频 · 作者：Great Learning</li>
+<li><a href="https://www.youtube.com/watch?v=_ZvnD73m40o">Prompt Engineering Tutorial – Master ChatGPT and LLM Responses</a> · 视频 · 作者：freeCodeCamp.org</li>
+<li><a href="https://www.youtube.com/watch?v=DvhFcIRRXyI">Prompt Engineering Full Course 2026 | Generative AI | Prompt Engineering Tutorial| Simplilearn</a> · 视频 · 作者：Simplilearn</li>
+<li><a href="https://www.youtube.com/watch?v=qBlX6FhDm2E">The ADVANCED 2026 Guide to Prompt Engineering - Master the Perfect Prompt...</a> · 视频 · 作者：AI Master</li>
+<li><a href="https://x.com/imagine/status/2115214583983935517">Our Prompting Guide is live.</a> · 推文 · 作者：@imagine</li>
+<li><a href="https://www.youtube.com/watch?v=BUdwDOLQVWc">Prompt Engineering Full Course 2026 | Prompt Engineering Tutorial For Beginners | Simplilearn</a> · 视频 · 作者：Simplilearn</li>
+<li><a href="https://www.youtube.com/watch?v=p09yRj47kNM">Google's 9 Hour AI Prompt Engineering Course In 20 Minutes</a> · 视频 · 作者：Tina Huang</li>
+<li><a href="https://x.com/sripathiteja4/status/2126654403155538294">Harvard just made its AI course free.</a> · 推文 · 作者：@sripathiteja4</li>
+<li><a href="https://www.youtube.com/watch?v=TkPUVPNvVbQ">Prompt Engineering FULL COURSE 2026 | Master ChatGPT, Gemini, Claude &amp; Meta AI | Tab 47</a> · 视频 · 作者：Tab 47 by upGrad and upGrad</li>
+<li><a href="https://www.youtube.com/watch?v=-Hjw0_PMyfQ">Learn Better Prompt Engineering in 7 Minutes</a> · 视频 · 作者：AWS Developers</li>
+<li><a href="https://deepmind.google/models/gemini-omni/prompt-guide/">Gemini Omni prompt guide</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/introduction/tips">General Tips for Designing Prompts</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/">Prompt Engineering Guide</a> · 文档</li>
+<li><a href="https://aistudio.google.com/docs/ai-studio-quickstart">Playground quickstart</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/models">Model Prompting Guides</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/notebooks">Prompt Engineering Notebooks</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/applications/context-caching">Context Caching with Gemini 1.5 Flash</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/applications/coding">Generating Code</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/applications/generating_textbooks">Tackling Generated Datasets Diversity</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/agents/context-engineering-deep-dive">Context Engineering Deep Dive: Building a Deep Research Agent</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/agents/components">Agent Components</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/agents/context-engineering">Why Context Engineering?</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/prompts/coding">LLMs for Code Generation</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/prompts/creativity/infinite-primes">Proof of Infinite Primes in Shakespeare Style</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/prompts/question-answering/closed-domain">Closed Domain Question Answering with LLMs</a> · 文档</li>
+<li><a href="https://github.com/anthropics/courses/blob/master/real_world_prompting/03_prompt_engineering.ipynb">03 prompt engineering</a> · 课程 · 作者：anthropics</li>
+<li><a href="https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/Anthropic%201P/00_Tutorial_How-To.ipynb">00 Tutorial How-To</a> · 课程 · 作者：anthropics</li>
+<li><a href="https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/Anthropic%201P/10.2_Appendix_Tool%20Use.ipynb">10.2 Appendix Tool Use</a> · 课程 · 作者：anthropics</li>
+<li><a href="https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/Anthropic%201P/06_Precognition_Thinking_Step_by_Step.ipynb">06 Precognition Thinking Step by Step</a> · 课程 · 作者：anthropics</li>
+<li><a href="https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/Anthropic%201P/01_Basic_Prompt_Structure.ipynb">01 Basic Prompt Structure</a> · 课程 · 作者：anthropics</li>
+<li><a href="https://www.youtube.com/watch?v=cSdTCIKrUiE">What I'd Learn Instead of Prompt Engineering in 2027?</a> · 视频 · 作者：Nick Saraev</li>
+<li><a href="https://www.youtube.com/watch?v=SpazTFm-e_8">Prompt Engineering Full Course 2027 [FREE] | Prompt Engineering Tutorial For Beginners | Simplilearn</a> · 视频 · 作者：Simplilearn</li>
+<li><a href="https://www.youtube.com/watch?v=05S7zkKC6v4">Prompt Engineering Full Course 2027 | Master ChatGPT, AI Prompts &amp; Generative AI | Simplilearn</a> · 视频 · 作者：Simplilearn</li>
+<li><a href="https://platform.openai.com/docs/guides/prompt-engineering">Prompt Engineering for Developers | OpenAI</a> · 文档</li>
+<li><a href="https://platform.openai.com/docs/guides/realtime-models-prompting">Realtime prompting guide</a> · 文档</li>
+<li><a href="https://github.com/microsoft/generative-ai-for-beginners/blob/main/04-prompt-engineering-fundamentals/README.md">generative-ai-for-beginners/04-prompt-engineering-fundamentals/README.md at main · microsoft/generative-ai-for-beginners</a> · 课程 · 作者：Microsoft</li>
+<li><a href="https://docs.cohere.com/docs/crafting-effective-prompts">A Guide to Crafting Effective Prompts | Cohere</a> · 文档 · 作者：Cohere</li>
+<li><a href="https://developers.openai.com/cookbook/articles/how_to_work_with_large_language_models">How to work with large language models</a> · 文章 · 作者：OpenAI</li>
+<li><a href="https://www.promptingguide.ai/introduction/basics">Basics of Prompting | Prompt Engineering Guide</a> · 文章 · 作者：Prompt Engineering Guide</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=6vzB41UQjLo">Master NotebookLM in 11 Minutes (Full 2026 Guide)</a> · 视频 · 作者：Aishwarya Srinivasan</li>
+<li><a href="https://www.youtube.com/watch?v=2YCaBqP8muw">Lesson 7: Effective prompting techniques (Deep Dive) | AI Fluency: Framework &amp; Foundations Course</a> · 视频 · 作者：Anthropic</li>
+<li><a href="https://www.youtube.com/watch?v=YoWdogtZRw8">Learn 80% of Perplexity in under 10 minutes!</a> · 视频 · 作者：Jeff Su</li>
+<li><a href="https://www.anthropic.com/research/building-effective-agents">Building Effective Agents</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/articles/chatgpt-agents-sales-meeting-prep/readme">Building workspace agents in ChatGPT to complete repeatable, end-to-end work</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=EOmgC3-hznM">Learn 80% of NotebookLM in Under 13 Minutes!</a> · 视频 · 作者：Jeff Su</li>
+<li><a href="https://www.youtube.com/watch?v=ct1TOVa3mHA">NotebookLM Tutorial / Guide 2026</a> · 视频 · 作者：Robert Leitinger</li>
+<li><a href="https://www.youtube.com/watch?v=IqHY6sZ-TfE">NotebookLM Guide 2026: How to learn &amp; work 10x faster</a> · 视频 · 作者：Akademie für KI</li>
+<li><a href="https://www.anthropic.com">Anthropic</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/articles/gpt-oss/handle-raw-cot/readme">How to handle the raw chain of thought in gpt-oss</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques">Prompting Techniques</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/ape">Automatic Prompt Engineer (APE)</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/react">ReAct Prompting</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/activeprompt">Active-Prompt</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/reflexion">Reflexion</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/cot">Chain-of-Thought Prompting</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/knowledge">Generated Knowledge Prompting</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/graph">GraphPrompts</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/art">Automatic Reasoning and Tool-use (ART)</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/fewshot">Few-Shot Prompting</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/zeroshot">Zero-Shot Prompting</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/dsp">Directional Stimulus Prompting</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/meta-prompting">Meta Prompting</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/techniques/prompt_chaining">Prompt Chaining</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/articles/gpt-oss-safeguard-guide/readme">User guide for gpt-oss-safeguard</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/articles/gpt-oss/verifying-implementations/readme">Verifying gpt-oss implementations</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/examples/agents_api/apps/sev_bot/readme">Build an SRE agent for incident response</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide/readme">Build Live Translation Apps with gpt-realtime-translate</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/examples/agent_optimization/readme">Measure cost and quality on the same support tickets</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/examples/harmony_response_format/readme">OpenAI Harmony Response Format</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/examples/prompting/personalities/readme">Prompt Personalities</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/examples/chatgpt/daily_usage_limits/readme">Release ChatGPT usage budgets hourly, daily, or weekly</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/examples/agents_api/sandboxes/databricks/readme">Run OpenAI agents on a Databricks Sandbox</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/examples/audio/speaker_aware_meeting_intelligence/readme">Trace meeting notes back to the speaker</a> · 文档</li>
+<li><a href="https://aistudio.google.com/docs/deep-research">Deep Research agent</a> · 文档</li>
+<li><a href="https://developers.openai.com/cookbook/examples/gpt-oss/fact_checker/readme">Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/prompts/truthfulness/identify-hallucination">Identify Hallucination in LLM Responses</a> · 文档</li>
+<li><a href="https://www.promptingguide.ai/research/rag_hallucinations">Reducing Hallucination in Structured Outputs via RAG</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=bOHfJZ4DVqE">How to Use Perplexity AI: The UNDERRATED Search AI</a> · 视频 · 作者：Kevin Stratvert</li>
+<li><a href="https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/03_Assigning_Roles_Role_Prompting.ipynb">03 Assigning Roles Role Prompting</a> · 课程 · 作者：anthropics</li>
+<li><a href="https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/07_Using_Examples_Few-Shot_Prompting.ipynb">07 Using Examples Few-Shot Prompting</a> · 课程 · 作者：anthropics</li>
+<li><a href="https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/08_Avoiding_Hallucinations.ipynb">08 Avoiding Hallucinations</a> · 课程 · 作者：anthropics</li>
+<li><a href="https://www.youtube.com/watch?v=TBKjg9ObgY4">How to Study Anything with NotebookLM (Full System)</a> · 视频 · 作者：James Blue</li>
+<li><a href="https://www.youtube.com/watch?v=VUo3PfoCLU8">how to use perplexity ai 2026</a> · 视频 · 作者：Infinity Guides</li>
+<li><a href="https://www.youtube.com/watch?v=oqN_1lk83fA">NotebookLM is Now Gemini Notebook! The Ultimate Guide for Teachers &amp; Lesson Planning (2026)</a> · 视频 · 作者：Gemini NotebookLM</li>
+<li><a href="https://www.youtube.com/watch?v=VBf0HVcJ9tE">Perplexity AI Tutorial: Become a Business Super User [2026]</a> · 视频 · 作者：The Humans In The Loop</li>
+<li><a href="https://www.youtube.com/watch?v=NnTNGe4_j28">NotebookLM Tools: The Full Guide (2026) | Every Feature in One Video</a> · 视频 · 作者：pnhoanganh</li>
+<li><a href="https://www.youtube.com/watch?v=LBQz1KmFOUc">How to Learn FASTER With AI - Google NotebookLM</a> · 视频 · 作者：Justin Sung</li>
+<li><a href="https://www.youtube.com/watch?v=vjB03pMbjiI">How to Use Perplexity AI in 2026 (Complete Guide)</a> · 视频 · 作者：Daily Jesus Quotes</li>
+<li><a href="https://www.youtube.com/watch?v=oC3uQYmiuR4">How To Master ChatGPT Deep Research In 2026: The Ultimate AI Data Analysis Workflow Masterclass!</a> · 视频 · 作者：ProgrammingKnowledge2</li>
+<li><a href="https://www.youtube.com/watch?v=hQdhnfmVZQs">What is Perplexity AI | Tutorial Guide 2026</a> · 视频 · 作者：Next Gen AI</li>
+<li><a href="https://www.youtube.com/watch?v=nzgrB56LMbI">How To Use Perplexity AI (Best AI Research Tool)</a> · 视频 · 作者：Paul J Lipsky</li>
+<li><a href="https://www.youtube.com/watch?v=LnURCxwsB34">Every Perplexity AI Feature Explained in One Video</a> · 视频 · 作者：Skill Leap AI</li>
+<li><a href="https://www.youtube.com/watch?v=RXzEvOqVjtI">How to Fact-Check Information with AI in 2026 (Avoid Getting Misled)</a> · 视频 · 作者：AIToolHub</li>
+<li><a href="https://www.youtube.com/watch?v=W_wW6AFrqQo">Master NotebookLM 2.0 (2026 Edition)</a> · 视频 · 作者：Tina Huang</li>
+<li><a href="https://www.youtube.com/watch?v=hHfbBEuE6Rs">Master 95% of Perplexity In 16 Minutes (Full Guide)</a> · 视频 · 作者：Parker Prompts</li>
+<li><a href="https://www.youtube.com/watch?v=UobQwGTli5w">How to Use Perplexity's Deep Research &amp; Save HOURS on research</a> · 视频 · 作者：Andy Stapleton</li>
+<li><a href="https://www.youtube.com/watch?v=ordZRzDHO0E">How to Fact-Check AI Responses (Avoid Hallucinations) 2026</a> · 视频 · 作者：AI Tool Lab</li>
+<li><a href="https://www.youtube.com/watch?v=Zi-Xz-qvIX4">AI Hallucinations at Work: How to Fact-Check AI Before It Goes Out (2026)</a> · 视频 · 作者：VIS Mountain Marketing &amp; Advertising</li>
+<li><a href="https://www.youtube.com/watch?v=cUUei_rH5Os">How to Fact-Check AI: Verify Claims, Citations, and Sources | AI Essentials 7</a> · 视频 · 作者：Prof. Ghassemi</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Story_Writing_with_Prompt_Chaining.ipynb">Story Writing with Prompt Chaining</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/prompting/Few_shot_prompting.ipynb">Few shot prompting</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/prompting/Zero_shot_prompting.ipynb">Zero shot prompting</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/prompting/Chain_of_thought_prompting.ipynb">Chain of thought prompting</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/prompting/Role_prompting.ipynb">Role prompting</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Analyze_a_Video_Classification.ipynb">Analyze a Video Classification</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Book_illustration.ipynb">Book illustration</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Spatial_understanding_3d.ipynb">Spatial understanding 3d</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Agents_Function_Calling_Barista_Bot.ipynb">Agents Function Calling Barista Bot</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Anomaly_detection_with_embeddings.ipynb">Anomaly detection with embeddings</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Pramagent_trust_layer_for_gemini.ipynb">Pramagent trust layer for gemini</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/hybrid_file_search_and_google_search.ipynb">hybrid file search and google search</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/avian_magnetoreception.ipynb">avian magnetoreception</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Zero_Cloud_Hybrid_RAG_SQLite_FTS5_Gemini.ipynb">Zero Cloud Hybrid RAG SQLite FTS5 Gemini</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Guess_the_shape.ipynb">Guess the shape</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Entity_Extraction.ipynb">Entity Extraction</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Classify_text_with_embeddings.ipynb">Classify text with embeddings</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/clustering_with_embeddings.ipynb">clustering with embeddings</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Opossum_search.ipynb">Opossum search</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Analyze_a_Video_Historic_Event_Recognition.ipynb">Analyze a Video Historic Event Recognition</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Apollo_11.ipynb">Apollo 11</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Cost_Estimation_And_Health_Monitoring.ipynb">Cost Estimation And Health Monitoring</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Market_a_Jet_Backpack.ipynb">Market a Jet Backpack</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Google_IO2025_Live_Coding.ipynb">Google IO2025 Live Coding</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Search_grounding_for_research_report.ipynb">Search grounding for research report</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Browser_as_a_tool.ipynb">Browser as a tool</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Search_reranking_using_embeddings.ipynb">Search reranking using embeddings</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Virtual_Try_On.ipynb">Virtual Try On</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Datasets.ipynb">Datasets</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Analyze_a_Video_Summarization.ipynb">Analyze a Video Summarization</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/anomaly_detection.ipynb">anomaly detection</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Sketch2Paint.ipynb">Sketch2Paint</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/examples/Citation_Faithfulness_Check.ipynb">Citation Faithfulness Check</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_started_Deep_Research.ipynb">Get started Deep Research</a> · 仓库 · 作者：google-gemini</li>
+<li><a href="https://www.youtube.com/watch?v=pzpwKiguRmU">How to Use Perplexity AI? 10-MIN TUTORIAL</a> · 视频 · 作者：Louis Graffeuil</li>
+<li><a href="https://www.youtube.com/watch?v=oXmofS-sjwI">This Gemini/NotebookLM System Will Make You SO Smart It Feels Illegal</a> · 视频 · 作者：Sandeep Swadia</li>
+<li><a href="https://www.youtube.com/watch?v=Qpj54IKl7nE">How to use NotebookLM with Google Gemini - Tutorial</a> · 视频 · 作者：Simpletivity with Scott Friesen</li>
+<li><a href="https://www.youtube.com/watch?v=_bXcjHQNKR4">The Only NotebookLM Guide You'll Ever Need</a> · 视频 · 作者：James Blue</li>
+<li><a href="https://www.youtube.com/watch?v=KIRGskNOCes">The BEST AI Search? 3 Pro Tips &amp; Tricks for Perplexity!</a> · 视频 · 作者：Christoph Magnussen</li>
+<li><a href="https://www.youtube.com/watch?v=sZIV7em3JA8">Master AI Prompting: Zero-Shot, Few-Shot &amp; Chain of Thought Explained</a> · 视频 · 作者：Prof. Ryan Ahmed</li>
+<li><a href="https://www.youtube.com/watch?v=AFE6x81AP4k">Chain-of-thought prompting - Explained!</a> · 视频 · 作者：CodeEmporium</li>
+<li><a href="https://www.youtube.com/watch?v=b210W3JWOxw">ChatGPT Chain-of-Thought Prompt Explained - LLM Chain of Thoughts for Beginners</a> · 视频 · 作者：1littlecoder</li>
+<li><a href="https://www.youtube.com/watch?v=5-Fv_ZoAwrE">Chain of Thought Prompting | Self Consistency Prompting Explained | Prompt Engineering 101</a> · 视频 · 作者：Analytics Vidhya</li>
+<li><a href="https://www.youtube.com/watch?v=ZTbBDP7ujRU">How To Use PERPLEXITY AI | Perplexity AI For Beginners | Perplexity AI Tutorial | Simplilearn</a> · 视频 · 作者：Simplilearn</li>
+<li><a href="https://www.youtube.com/watch?v=JDtBwOXx6Kg">Chain-of-Thought Prompting Explained | Boost AI Reasoning with Step-by-Step Thinking</a> · 视频 · 作者：Software Testing Mentor</li>
+<li><a href="https://www.youtube.com/watch?v=pz-gJWgoAm8">How AI “Thinks” Step by Step | AI's Chain-of-Thought Reasoning Explained in 2 Minutes | CoT Meaning</a> · 视频 · 作者：Learn with Whiteboard</li>
+<li><a href="https://www.youtube.com/watch?v=J0SN7hQBPUk">Chain of Thought Prompting Explained with Example | COT Prompting Techniques | #chainofthought</a> · 视频 · 作者：Marketing Fundas</li>
+<li><a href="https://www.youtube.com/watch?v=Qe7DxM5PxPs">What is Chain of Thought Prompting? (2026)</a> · 视频 · 作者：Intellezy Learning</li>
+<li><a href="https://www.youtube.com/watch?v=bs5dZr_g2NU">This NEW Prompting Technique Will Make You Better Than 99% of Claude Users</a> · 视频 · 作者：Chase AI</li>
+<li><a href="https://www.youtube.com/watch?v=Fp-ue4UCE3s">What Is Chain-of-Thought Prompting in Generative AI?</a> · 视频 · 作者：Eye on Tech</li>
+<li><a href="https://www.youtube.com/watch?v=iwGG_rCuVTU">9 Best NotebookLM Use Cases in 2027 (Use These NOW!)</a> · 视频 · 作者：Parker Prompts</li>
+<li><a href="https://www.youtube.com/watch?v=ut5kp56wW_4">Tree of Thoughts: Deliberate Problem Solving with Large Language Models (Full Paper Review)</a> · 视频 · 作者：Yannic Kilcher</li>
+<li><a href="https://www.youtube.com/watch?v=fZNNqcN_UQM">Lecture 2 - Chain of Thought Reasoning | Reasoning LLMs from Scratch Series</a> · 视频 · 作者：Vizuara</li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/citations">Citations</a> · 文档</li>
+<li><a href="https://github.com/ArulaAI/copilot-prompt-engineering-lab-java">ArulaAI/copilot-prompt-engineering-lab-java: Arula.AI Prompt engineering lab for GitHub Copilot - Java version</a> · 仓库 · 作者：ArulaAI</li>
+<li><a href="https://github.com/aws-samples/prompt-engineering-quest-workshop/blob/main/README.md">prompt-engineering-quest-workshop/README.md at main · aws-samples/prompt-engineering-quest-workshop</a> · 课程 · 作者：AWS Samples</li>
+<li><a href="https://codelabs.developers.google.com/vibe-code-with-gemini-in-aistudio">Vibe Code with Gemini in Google AI Studio | Google Codelabs</a> · 课程 · 作者：Google</li>
+<li><a href="https://github.com/Innovation-In-Software/chatgpt-unleashed/blob/main/labs/lab-01-prompt-engineering-foundations.md">chatgpt-unleashed/labs/lab-01-prompt-engineering-foundations.md at main · Innovation-In-Software/chatgpt-unleashed</a> · 课程 · 作者：Innovation In Software</li>
+<li><a href="https://docs.cohere.com/docs/text-generation-tutorial">Cohere Text Generation Tutorial | Cohere</a> · 文档 · 作者：Cohere</li>
+<li><a href="https://github.com/nuitrcs/CoDEx-LLM-Workshop">nuitrcs/CoDEx-LLM-Workshop: Materials for the workshop &quot;How to code with LLMs&quot; - CoDEx 2024</a> · 仓库 · 作者：CoDEx</li>
+<li><a href="https://github.com/rabidvermin/Prompt_Engineering_Workshop">rabidvermin/Prompt_Engineering_Workshop: CYBR.HAK.CON Prompt Engineering Workshop</a> · 仓库 · 作者：CYBR.HAK.CON</li>
+<li><a href="https://github.com/Azure/WPLUS-Azure-AI-Platform-and-Services/blob/main/Lab%2006%20-%20Prompt%20Engineering/README.md">WPLUS-Azure-AI-Platform-and-Services/Lab 06 - Prompt Engineering/README.md at main · Azure/WPLUS-Azure-AI-Platform-and-Services</a> · 课程 · 作者：Microsoft Azure</li>
+<li><a href="https://github.com/microsoft/generative-ai-for-beginners/blob/main/05-advanced-prompts/README.md">generative-ai-for-beginners/05-advanced-prompts/README.md at main · microsoft/generative-ai-for-beginners</a> · 课程 · 作者：Microsoft</li>
+<li><a href="https://www.ibm.com/think/tutorials/using-role-prompting-with-watsonx-and-granite">Use role prompting with Watsonx and Granite | IBM</a> · 课程 · 作者：IBM</li>
+<li><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-management.html">Construct and store reusable prompts with Prompt management in Amazon Bedrock - Amazon Bedrock</a> · 文档 · 作者：AWS</li>
+<li><a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering">Prompt engineering techniques - Microsoft Foundry | Microsoft Learn</a> · 文档 · 作者：Microsoft</li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Prompting best practices - Claude Platform Docs</a> · 文档 · 作者：Anthropic</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/prompt-engineering-techniques-and-best-practices-learn-by-doing-with-anthropics-claude-3-on-amazon-bedrock/">Prompt engineering techniques and best practices: Learn by doing with Anthropic’s Claude 3 on Amazon Bedrock | Artificial Intelligence</a> · 文章 · 作者：AWS</li>
+<li><a href="https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies">Overview of prompting strategies | Gemini platform | Google Cloud Documentation</a> · 文档 · 作者：Google Cloud</li>
+<li><a href="https://docs.cohere.com/docs/summarizing-text">Summarizing Text with the Chat Endpoint</a> · 文档 · 作者：Cohere</li>
+<li><a href="https://github.com/DeltaCorvi/PromptEng-101">GitHub - DeltaCorvi/PromptEng-101: Lab instructions and assets for an introductory workshop on prompt engineering. · GitHub</a> · 仓库 · 作者：DeltaCorvi</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/improve-the-performance-of-your-generative-ai-applications-with-prompt-optimization-on-amazon-bedrock/">Improve the performance of your Generative AI applications with Prompt Optimization on Amazon Bedrock | Artificial Intelligence</a> · 文章 · 作者：AWS</li>
+<li><a href="https://www.ibm.com/think/topics/context-engineering">What Is Context Engineering? | IBM</a> · 文章 · 作者：IBM</li>
+<li><a href="https://docs.aws.amazon.com/sagemaker/latest/dg/jumpstart-foundation-models-customize-prompt-engineering.html">Prompt engineering for foundation models - Amazon SageMaker AI</a> · 文档 · 作者：AWS</li>
+<li><a href="https://docs.cloud.google.com/gemini/platform/models/prompts/introduction-prompt-design">Introduction to prompting | Gemini platform | Google Cloud Documentation</a> · 文档 · 作者：Google Cloud</li>
+<li><a href="https://www.ibm.com/docs/en/watsonx/saas?topic=lab-adding-prompts">Adding prompts | IBM watsonx as a Service SaaS | IBM Documentation</a> · 文档 · 作者：IBM</li>
+<li><a href="https://www.promptingguide.ai/introduction/settings">LLM Settings</a> · 文档 · 作者：Prompt Engineering Guide</li>
+<li><a href="https://www.promptingguide.ai/introduction/elements">Elements of a Prompt</a> · 文档 · 作者：Prompt Engineering Guide</li>
+<li><a href="https://www.promptingguide.ai/introduction/examples">Examples of Prompts</a> · 文档 · 作者：Prompt Engineering Guide</li>
+<li><a href="https://www.promptingguide.ai/techniques/tot">Tree of Thoughts (ToT)</a> · 文档 · 作者：Prompt Engineering Guide</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="高级">高级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.ibm.com/think/tutorials/few-shot-prompting-langchain">Few-Shot Prompting with LangChain | IBM</a> · 课程 · 作者：IBM</li>
+<li><a href="https://www.promptingguide.ai/techniques/consistency">Self-Consistency | Prompt Engineering Guide</a> · 文章 · 作者：Prompt Engineering Guide</li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/evaluate-and-improve-performance-of-amazon-bedrock-knowledge-bases/">Evaluate and improve performance of Amazon Bedrock Knowledge Bases | Artificial Intelligence</a> · 文章 · 作者：AWS</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=ZB8psiQ_ar4">How to Use Claude Like a PRO (Better Than 99% People)</a> · 视频 · 作者：Ali Hossain</li>
+<li><a href="https://www.youtube.com/watch?v=TIdGgaC6g74">How I'd Learn Claude AI in 2026 (If I Started Over)</a> · 视频 · 作者：Parker Prompts</li>
+<li><a href="https://www.youtube.com/watch?v=7zZy1QTvokM">Stop Prompting Claude. Use Karpathy's Method Instead.</a> · 视频 · 作者：Austin Marchese</li>
+<li><a href="https://www.youtube.com/watch?v=81Jg17dQz1A">Anthropic’s Study Just Revealed How The Top 1% Uses AI differently</a> · 视频 · 作者：Ben AI</li>
+<li><a href="https://www.youtube.com/watch?v=MBTS_jC9rlA">How Anthropic Engineers ACTUALLY Use Claude</a> · 视频 · 作者：Parker Prompts</li>
+<li><a href="https://www.youtube.com/watch?v=qOvc9IUKEIc">How Anthropic Engineers ACTUALLY Prompt Claude Code</a> · 视频 · 作者：Austin Marchese</li>
+<li><a href="https://www.youtube.com/watch?v=dG2iFVKdyhs">Claude AI Tutorial: The ULTIMATE Guide to Prompt Engineering &amp; Artifacts (2025)</a> · 视频 · 作者：Digyet</li>
+<li><a href="https://www.youtube.com/watch?v=2BXpDnXPbOs">Master Claude in 20 Minutes🔥 | Claude AI Tutorial for Beginners (2026 Full Guide)</a> · 视频 · 作者：Vishnu Suthar</li>
+<li><a href="https://www.youtube.com/watch?v=0vZ_UVLhSQQ">Getting started with Claude.ai</a> · 视频 · 作者：Anthropic</li>
+<li><a href="https://www.youtube.com/watch?v=lAUvDCQEFMk">How to ACTUALLY Use Claude Projects (Do This)</a> · 视频 · 作者：Parker Prompts</li>
+<li><a href="https://www.youtube.com/watch?v=ha1Iu9YWMtw">How to Prompt Claude Fable 5.2 [Anthropic's Own Guide]</a> · 视频 · 作者：Rob Shocks - Switch Dimension</li>
+<li><a href="https://www.youtube.com/watch?v=4dgCIiKzS8Q">Claude Just Revealed How They ACTUALLY Use Opus 5.6</a> · 视频 · 作者：Nate Herk | AI Automation</li>
+<li><a href="https://www.youtube.com/watch?v=MNqz1dAj2IE">The Only Claude AI Crash Course You Need to Watch Before 2027!</a> · 视频 · 作者：Mayank Aggarwal</li>
+<li><a href="https://www.youtube.com/watch?v=QANSKer6t3I">Ultimate Claude Guide 2026: How to Use Claude AI for Beginners</a> · 视频 · 作者：AI Master</li>
+<li><a href="https://www.youtube.com/watch?v=wZeOwqmSw84">Learn 97% of Claude in Under 16 Minutes</a> · 视频 · 作者：Dan Martell</li>
+<li><a href="https://www.youtube.com/watch?v=MgzTsngrZMM">The Only Claude 3D Builds Guide You’ll Ever Need</a> · 视频 · 作者：Samin Yasar</li>
+<li><a href="https://www.youtube.com/watch?v=Yj_ZI8E_wDw">Learn To Prompt Like A PRO With Claude Ai In 5 Minutes</a> · 视频 · 作者：Darrel Wilson</li>
+<li><a href="https://www.youtube.com/watch?v=QvQciQvf9Zo">Claude Just Released the New Rules of How to Prompt it</a> · 视频 · 作者：Nate Herk | AI Automation</li>
+<li><a href="https://www.youtube.com/watch?v=GJ5jTgcbRHA">Getting started with projects in Claude.ai</a> · 视频 · 作者：Anthropic</li>
+<li><a href="https://www.youtube.com/watch?v=iLyDaoqO784">Full Claude Tutorial for Beginners - Become A Pro In Just 30 Minutes!</a> · 视频 · 作者：Ayushman Pandita</li>
+<li><a href="https://www.youtube.com/watch?v=eMPWBunaOic">Andrej Karpathy just changed how he prompts claude... (INSANE RESULTS!)</a> · 视频 · 作者：Dream Labs AI</li>
+<li><a href="https://www.youtube.com/watch?v=nKlEx3MnZtk">Claude AI Full Course 2026: 20+ Powerful Features You NEED to Know</a> · 视频 · 作者：Saumya Singh</li>
+<li><a href="https://www.youtube.com/watch?v=28TGfTZweqw">How To Use Claude Better Than 99% Of People</a> · 视频 · 作者：Sandeep Swadia</li>
+<li><a href="https://www.youtube.com/watch?v=358Tt17Z0I4">Master Claude in Under 16 Minutes (Beginner to Pro)</a> · 视频 · 作者：Parker Prompts</li>
+<li><a href="https://www.youtube.com/watch?v=_cSM8Xe0sd8">How the Top 1% ACTUALLY Prompt Claude (Karpathy’s Breakdown)</a> · 视频 · 作者：Austin Marchese</li>
+<li><a href="https://www.youtube.com/watch?v=7WuKgc3-_-s">You're prompting Claude Code wrong. Here's how to do it correctly...</a> · 视频 · 作者：Alex Finn</li>
+<li><a href="https://www.youtube.com/watch?v=cGuyrANVi4A">How Model Context Protocol (MCP) actually works</a> · 视频 · 作者：Google Cloud Tech</li>
+<li><a href="https://www.youtube.com/watch?v=9erXnDnDJuU">The Rise of Context Engineering: Why Managing Context Beats Prompt Engineering | Lesson 61</a> · 视频 · 作者：Data for AI</li>
+<li><a href="https://www.youtube.com/watch?v=2BpCk4d2Cc0">Prompt Engineering Full Course</a> · 视频 · 作者：Tech With Tim</li>
+<li><a href="https://www.youtube.com/watch?v=57_ggRTt7Bo">Context Engineering: The Skill That Replaced Prompt Engineering (2026 Guide)</a> · 视频 · 作者：QuantumTechSage</li>
+<li><a href="https://www.youtube.com/watch?v=_64u_2gORhA">Designing Context aware prompt Templates</a> · 视频 · 作者：AltGAN</li>
+<li><a href="https://www.youtube.com/watch?v=BBPQYtR7oUk">Context engineering explained: What every AI developer should know</a> · 视频 · 作者：Google Cloud Tech</li>
+<li><a href="https://www.youtube.com/watch?v=o64Mv-ArFDI">Google’s NEW Prompting Guide is Incredible!</a> · 视频 · 作者：Jeff Su</li>
+<li><a href="https://www.youtube.com/watch?v=pE7O0gAMRaE">Loop Engineering ? Harness Engineering ? Context Engineering? Prompt Engineering ? | All Explained!</a> · 视频 · 作者：Code Bear</li>
+<li><a href="https://www.youtube.com/watch?v=IZhZzy_JgK8">Context Engineering Explained: Why Better Prompts Aren’t Enough</a> · 视频 · 作者：Manning Publications</li>
+<li><a href="https://www.youtube.com/watch?v=3jx65COkOOs">ChatGPT Prompt Engineering Secret Formula! 🚀 Role + Task + Context (2026 Guide) #ai #shortvideo</a> · 视频 · 作者：Afolks Digital</li>
+<li><a href="https://www.youtube.com/watch?v=weEMovByl2I">Context Engineering: Why prompt engineering became systems design</a> · 视频 · 作者：Grow with Naman</li>
+<li><a href="https://www.youtube.com/watch?v=6rN9S92AAHs">RAG Prompt Design: Package Context for Better LLM Answers | Module 2.3</a> · 视频 · 作者：KryptoMindz Technologies</li>
+<li><a href="https://www.youtube.com/watch?v=suq619MKhu4">Prompt Engineering vs. Context Engineering Explained Visually (Context Rot, Caching &amp; 4 Pillars)</a> · 视频 · 作者：DebugDuck</li>
+<li><a href="https://www.youtube.com/watch?v=Z6QcVwPjvVo">Day 10: Professional Prompt Engineering Masterclass | Master ChatGPT &amp; Generative AI</a> · 视频 · 作者：Nexiform technologies</li>
+<li><a href="https://www.youtube.com/watch?v=CoIxe4aGCpg">AI Engineering in 2026: Prompt, Context, Harness, Loop, Graph Explained!</a> · 视频 · 作者：Aish Reganti</li>
+<li><a href="https://www.youtube.com/watch?v=ntEyvKbUiZo">The Future of AI Isn't Prompting, It's Context Design</a> · 视频 · 作者：Know The Trend</li>
+<li><a href="https://www.youtube.com/watch?v=XBYwB7oj_us">Prompt vs Context vs Harness vs Loop Engineering | Build Production-Ready AI Agents</a> · 视频 · 作者：Naveen Tech Hub</li>
+<li><a href="https://www.youtube.com/watch?v=Xgoh-zSr0ig">Why Prompts Work: Context, Examples, Steps and the Magic Word Myths</a> · 视频 · 作者：Sneaky Science</li>
+<li><a href="https://www.youtube.com/watch?v=t8nG7AvdC_U">Building Your Super Context Prompt</a> · 视频 · 作者：Michael Boll</li>
+<li><a href="https://www.youtube.com/watch?v=FxP1O6Q07Go">The Step-by-Step master class on writing better prompts than 99% of people</a> · 视频 · 作者：Enovair</li>
+<li><a href="https://www.youtube.com/watch?v=4biXYSNkn9Y">Loop Engineering explained in 8min..</a> · 视频 · 作者：Caleb Writes Code</li>
+<li><a href="https://www.youtube.com/watch?v=eVxta8H_DZg">Prompt Caching for AI Agents: Design Context for Cost</a> · 视频 · 作者：Coding with Preet</li>
+<li><a href="https://www.youtube.com/watch?v=iu3CD_E-kUY">Context Engineering Explained: Beyond Prompts &amp; RAG</a> · 视频 · 作者：Tim TEN</li>
+<li><a href="https://www.youtube.com/watch?v=T6iMHtEL9FU">99% Of People STILL Don't Know The Basics Of Prompting (ChatGPT, Gemini, Claude)</a> · 视频 · 作者：AI Founders</li>
+<li><a href="https://www.youtube.com/watch?v=OfUn6HjwXhI">Behind the prompt: Prompting tips for Claude.ai</a> · 视频 · 作者：Anthropic</li>
+<li><a href="https://www.youtube.com/watch?v=DQBqh6gcx7U">What Is Loop Engineering? Building Better AI Agents</a> · 视频 · 作者：IBM Technology</li>
+<li><a href="https://www.youtube.com/watch?v=QgyzF5UyT7k">What Is Context Engineering and How Is It Different from Prompt Engineering? | GenAI Interview Prep</a> · 视频 · 作者：Chirag Patil</li>
+<li><a href="https://www.youtube.com/watch?v=C45VVcCV9OY">Anthropic Just Revealed How to Prompt Fable 5.2</a> · 视频 · 作者：Ben AI</li>
+<li><a href="https://www.youtube.com/watch?v=WSPChlfxJyA">Full Claude Tutorial: Beginner to Advanced in 19 Minutes</a> · 视频 · 作者：Futurepedia</li>
+<li><a href="https://www.youtube.com/watch?v=kM-aHwU7JgI">Context Engineering for Beginners: Why Context Matters More Than the Perfect Prompt</a> · 视频 · 作者：AI Accademy</li>
+<li><a href="https://www.youtube.com/watch?v=HKZI9pyF9rE">Ep 10 | RAG Explained for Developers | Prompt Design &amp; Context Layer | Prompt Engineering</a> · 视频 · 作者：My Digital Diaries (fka My Sitecore Diaries)</li>
+<li><a href="https://www.youtube.com/watch?v=skut_4jdvzc">How AI Agents Work: Prompt, Context, Harness &amp; Loop Explained</a> · 视频 · 作者：JetBrains</li>
+<li><a href="https://www.youtube.com/watch?v=CLmuJClHWoo">Prompt Engineering &amp; Context Engineering for Developers</a> · 视频 · 作者：Sarvin Style Coding</li>
+<li><a href="https://www.youtube.com/watch?v=Dj6D3zaKIQ0">Replace RAG with Direct Context and Prompt Caching | Trail 3 · Lesson 4</a> · 视频 · 作者：ai-guru-academy</li>
+<li><a href="https://dev.to/gnomeman4201/a-prompt-is-a-control-surface-not-a-magic-spell-239i">Prompting Is Not Magic. It Is Control.</a> · 文章 · 作者：GnomeMan4201</li>
+<li><a href="https://dev.to/manukumar07/5-ai-prompting-mistakes-developers-make-25fa">5 AI Prompting Mistakes Developers Make</a> · 文章 · 作者：Manu Kumar Pal</li>
+<li><a href="https://dev.to/velocityai/the-art-of-the-negative-prompt-and-its-textual-equivalent-defining-what-you-dont-want-as-1m2h">The Art of the Negative Prompt (and its Textual Equivalent): Defining What You Don't Want as Critically as What You Do</a> · 文章 · 作者：VelocityAI</li>
+<li><a href="https://dev.to/googlecloud/making-sure-your-prompt-will-be-there-for-you-when-you-need-it-lk7">Making Sure Your Prompt Will Be There For You When You Need It</a> · 文章 · 作者：Shawn Jones</li>
+<li><a href="https://dev.to/googleai/vibe-coding-in-google-ai-studio-my-tips-to-prompt-better-and-create-amazing-apps-3kcp">Vibe-coding in Google AI Studio: my tips to prompt better and create amazing apps</a> · 文章 · 作者：Guillaume Vernade</li>
+<li><a href="https://dev.to/darshan_kunwar/prompt-engineering-for-beginners-the-mindset-shift-how-llms-actually-think-43l0">Prompt Engineering for Beginners: The Mindset Shift &amp; How LLMs Actually Think</a> · 文章 · 作者：Darshan kunwar</li>
+<li><a href="https://dev.to/konark_13/small-prompt-tweaks-that-saved-me-hours-1l94">Small Prompt Tweaks That Saved Me Hours</a> · 文章 · 作者：Konark Sharma</li>
+<li><a href="https://dev.to/gedianming_jeremy_3cb00c8/i-curated-1500-ai-product-photography-prompts-heres-what-actually-works-3eh1">I Curated 1,500+ AI Product Photography Prompts. Here's What Actually Works</a> · 文章 · 作者：Gedianming Jeremy</li>
+<li><a href="https://dev.to/googleai/how-to-prompt-gemini-31s-new-text-to-speech-model-24bb">How to prompt Gemini 3.1's new text to speech model</a> · 文章 · 作者：fofr</li>
+<li><a href="https://dev.to/danilop/from-prompt-engineering-to-agent-experience-2f3k">From prompt engineering to agent experience</a> · 文章 · 作者：Danilo Poccia</li>
+<li><a href="https://dev.to/exemplar/harness-engineering-vs-prompt-engineering-vs-context-engineering-38a">Harness engineering vs prompt engineering vs context engineering</a> · 文章 · 作者：Divyansh</li>
+<li><a href="https://dev.to/wyattdave/my-ai-development-prompts-2ec6">My AI Development Prompts</a> · 文章 · 作者：david wyatt</li>
+<li><a href="https://dev.to/nolanpiercework/i-tried-making-an-idle-browser-game-with-ai-the-prompt-was-the-easy-part-4df9">I Tried Making an Idle Browser Game With AI. The Prompt Was the Easy Part.</a> · 文章 · 作者：Nolan Pierce</li>
+<li><a href="https://dev.to/itsugo/the-hard-part-of-ai-isnt-the-model-its-everything-else-4ckk">The Hard Part of AI Isn’t the Model. It’s Everything Else.</a> · 文章 · 作者：Aryan Choudhary</li>
+<li><a href="https://dev.to/cseeman/what-prime-day-taught-me-about-prompt-engineering-3gek">What Prime Day Taught Me About Prompt Engineering</a> · 文章 · 作者：christine</li>
+<li><a href="https://dev.to/humanbound_ai/your-ai-agent-has-a-security-hole-you-havent-found-yet-heres-how-to-find-it-first-idb">Your AI Agent Has a Security Hole You Haven't Found Yet : Here's How to Find It First</a> · 文章 · 作者：Ayan Pahwa</li>
+<li><a href="https://dev.to/whydeepanshux/how-to-change-an-llm-prompt-in-production-without-a-code-deploy-1684">How to change an LLM prompt in production without a code deploy</a> · 文章 · 作者：Deepanshu Sharma</li>
+<li><a href="https://dev.to/aws-builders/writing-ai-procedures-that-dont-depend-on-the-model-machine-checkable-checks-and-conditions-for-48a0">Writing AI procedures that don't depend on the model: machine-checkable checks and conditions for stopping work</a> · 文章 · 作者：Kento IKEDA</li>
+<li><a href="https://dev.to/brayanarrieta/advanced-prompt-engineering-from-zero-shot-to-self-consistency-431b">Advanced Prompt Engineering: From Zero-Shot to Self-Consistency</a> · 文章 · 作者：Brayan Arrieta</li>
+<li><a href="https://dev.to/mike_anderson_d01f52129fb/stop-using-chatgpt-like-a-search-box-build-better-prompts-projects-and-custom-gpts-5e9">Stop Using ChatGPT Like a Search Box: Build Better Prompts, Projects, and Custom GPTs</a> · 文章 · 作者：Mike Anderson</li>
+<li><a href="https://dev.to/yefymdmukh/we-kept-breaking-production-workflows-with-prompt-changes-so-we-started-treating-prompts-as-code-4eel">We kept breaking production workflows with prompt changes — so we started treating prompts as code</a> · 文章 · 作者：Yefym Dmukh</li>
+<li><a href="https://dev.to/velocityai/prompt-engineering-as-cognitive-behavioral-therapy-restructuring-thoughts-by-restructuring-queries-2hdp">Prompt Engineering as Cognitive Behavioral Therapy: Restructuring Thoughts by Restructuring Queries to Self</a> · 文章 · 作者：VelocityAI</li>
+<li><a href="https://dev.to/shinpr/when-better-models-make-old-agent-workflows-worse-1o7m">When Better Models Make Old Agent Workflows Worse</a> · 文章 · 作者：Shinsuke KAGAWA</li>
+<li><a href="https://dev.to/devstackhub/10-prompt-engineering-tools-i-think-every-developer-should-know-1lia">10 Prompt Engineering Tools I Think Every Developer Should Know</a> · 文章 · 作者：Dev Stack Hub</li>
+<li><a href="https://dev.to/googleai/getting-the-most-out-of-nano-banana-2-502k">Getting the most out of Nano-Banana 2: tips &amp; prompt guide</a> · 文章 · 作者：Guillaume Vernade</li>
+<li><a href="https://dev.to/nilofer_tweets/contextcraft-a-visual-workbench-for-building-and-managing-llm-context-windows-3f8e">ContextCraft: A Visual Workbench for Building and Managing LLM Context Windows</a> · 文章 · 作者：Nilofer 🚀</li>
+<li><a href="https://dev.to/mashraf_aiman/i-stopped-vibe-coding-and-started-using-prompt-contracts-heres-what-the-data-279l">I Stopped Vibe Coding and Started Using Prompt Contracts, Here's What the Data</a> · 文章 · 作者：Mashraf Aiman</li>
+<li><a href="https://dev.to/darshan_kunwar/prompt-engineering-for-beginners-part-2-the-anatomy-of-a-good-prompt-4gmi">Prompt Engineering for Beginners (Part 2): The Anatomy of a Good Prompt</a> · 文章 · 作者：Darshan kunwar</li>
+<li><a href="https://dev.to/debashish_ghosal/i-built-an-ai-that-rewrites-its-own-prompts-its-safety-gate-rejected-every-single-edit-220h">I Built an AI That Rewrites Its Own Prompts — Its Safety Gate Rejected Every Single Edit</a> · 文章 · 作者：Debashish Ghosal</li>
+<li><a href="https://dev.to/taarimalta/the-art-of-reverse-prompting-174c">The Art of Reverse Prompting</a> · 文章 · 作者：taarimalta</li>
+<li><a href="https://dev.to/mixture-of-experts/ai-research-engineer-open-sources-his-entire-workflow-and-prompts-20jm">AI Research Engineer Open-Sources His Entire Workflow and Prompts</a> · 文章 · 作者：Mixture of Experts</li>
+<li><a href="https://dev.to/aavelabs/prompt-engineering-is-a-symptom-and-thats-okay-3d4l">Prompt Engineering Is a Symptom (And That’s Okay)</a> · 文章 · 作者：Art light</li>
+<li><a href="https://dev.to/jgracie52/3-prompt-injection-attacks-you-can-test-right-now-3lfj">3 Prompt Injection Attacks You Can Test Right Now</a> · 文章 · 作者：Joshua Gracie</li>
+<li><a href="https://dev.to/superorange0707/choosing-an-llm-in-2026-the-practical-comparison-table-specs-cost-latency-compatibility-354g">Choosing an LLM in 2026: The Practical Comparison Table (Specs, Cost, Latency, Compatibility)</a> · 文章 · 作者：Dechun Wang</li>
+<li><a href="https://dev.to/aws-builders/every-rule-i-added-made-it-worse-how-prompt-bloat-killed-my-voice-3ekd">Every Rule I Added Made It Worse: How Prompt Bloat Killed My Voice</a> · 文章 · 作者：Chidozie Uzoegwu</li>
+<li><a href="https://dev.to/lihsuanlung/how-we-use-gherkin-envelopes-and-schemas-to-shape-agent-behavior-3obe">How We Use Gherkin, Envelopes, and Schemas to Shape Agent Behavior</a> · 文章 · 作者：Li-Hsuan Lung</li>
+<li><a href="https://dev.to/oluwawunmiadesewa/claude-code-skills-not-triggering-2-fixes-for-100-activation-3b57">How to Activate Claude Skills Automatically: 2 Fixes for 95% Activation</a> · 文章 · 作者：Oluwawunmi Adesewa</li>
+<li><a href="https://dev.to/klement_gunndu/5-prompt-engineering-patterns-that-actually-work-in-production-4mcj">5 Prompt Engineering Patterns That Actually Work in Production</a> · 文章 · 作者：klement Gunndu</li>
+<li><a href="https://dev.to/yvoolab/how-to-make-ai-summaries-stop-dropping-the-important-parts-a-copy-paste-prompt-tested-3bcn">How to Make AI Summaries Stop Dropping the Important Parts: A Copy-Paste Prompt (Tested)</a> · 文章 · 作者：Yvoo</li>
+<li><a href="https://dev.to/innocodes/how-i-built-a-multi-page-ai-website-generator-for-nigerian-smbs-architecture-llm-prompting-and-4pb5">How I Built a Multi-Page AI Website Generator for Nigerian SMBs — Architecture, LLM Prompting, and Lessons Learned</a> · 文章 · 作者：Innocent Oyebode</li>
+<li><a href="https://dev.to/tejas1233/the-prompt-doom-loop-why-your-ai-output-gets-worse-the-more-you-try-to-fix-it-1j38">The &quot;Prompt Doom Loop&quot;: Why your AI output gets worse the more you try to fix it</a> · 文章 · 作者：Tejas</li>
+<li><a href="https://dev.to/aichannode/how-to-write-prompts-when-youre-vibe-coding-32gb">How to Write Prompts When You’re Vibe Coding</a> · 文章 · 作者：aichannode</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP 服务器与工作流自动化 · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="mcp-服务器与工作流自动化">MCP 服务器与工作流自动化</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (462)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (21)</a> · <a href="#%E9%AB%98%E7%BA%A7">高级 (15)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (204)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.anthropic.com/engineering/building-effective-agents">Building Effective Agents (Anthropic)</a> · 文档</li>
+<li><a href="https://github.com/modelcontextprotocol/servers">MCP Reference Servers Repo</a> · 文档</li>
+<li><a href="https://academy.make.com/courses/ai-agents-advancedC05">Design and build a production-ready AI agent | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-advancedC01">MCP | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-advancedC02">Information management and security | Make Academy</a> · 课程</li>
+<li><a href="https://www.youtube.com/watch?v=Ey18PDiaAYI">Build &amp; Sell n8n AI Agents (8+ Hour Course, No Code)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=9FuNtfsnRNo">I Built the Ultimate Team of AI Agents in n8n With No Code (Free Template)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=UIf-SlmMays">n8n Tutorial – Zero to Hero Course</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=JtdUgJGI_Oo">Zapier AI Tutorial for Beginners: Automation Made Simple 🟧</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=-leIp449qXA">Automate Your Life in 4 hours – Agent and Automation Zapier Course</a> · 视频</li>
+<li><a href="https://docs.crewai.com/edge/en/tools/automation/zapieractionstool">Zapier Actions Tool - CrewAI</a> · 文档</li>
+<li><a href="https://academy.make.com/courses/ai-agents-advancedC03">Context Engineering | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-advancedC04">Tools and AI agent settings optimization | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-advancedC06">Automation to AI Agents: Advanced Assessment | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/bundles/automation-to-ai-agents-foundation">Automation to AI Agents: Foundation | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-foundationC01">AI Fundamentals | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-foundationC02">Mastering LLMs | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-foundationC03">Using AI in Make | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-foundationC04">AI Agents | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-foundationC05">AI, AI Agents and Automation | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-foundationC06">AI Agents in Make | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/ai-agents-foundationC07">Automation to AI Agents:Foundation Assessment | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/AdvancedC01">Data Stores &amp; Data Structures | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/AdvancedC02">API Calls with HTTP Modules | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/AdvancedC03">Pagination - Retrieve All Data from APIs | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/AdvancedC04">Work with Regular Expressions | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/AdvancedC05">Advanced Webhooks | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/AdvancedC06">Make Advanced Assessment | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/IntermediateC01">Introduction to Iterators &amp; Array Aggregators | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/IntermediateC02">Using get() and map() functions | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/IntermediateC03">Introduction to HTTP | Make Academy</a> · 课程</li>
+<li><a href="https://academy.make.com/courses/IntermediateC04">What Are Webhooks? | Make Academy</a> · 课程</li>
+<li><a href="https://www.youtube.com/watch?v=2GZ2SNXWK-c">N8N FULL COURSE 6 HOURS (Build &amp; Sell AI Automations + Agents)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=4cQWJViybAQ">n8n Quick Start Tutorial: Build Your First Workflow [2025]</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ONgECvZNI3o">You NEED to Use n8n RIGHT NOW!! (Free, Local, Private)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=AURnISajubk">Master n8n in 2 Hours: Complete Beginner’s Guide for 2026</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ZHH3sr234zY">n8n Masterclass: Build AI Agents &amp; Automate Workflows (Beginner to Pro)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=GIZzRGYpCbM">n8n Course for Beginners – Build Complex Workflows &amp; Master AI Integration</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=6DLZK7XDOGo">How I'd Teach a 10 Year Old to Build AI Agents (No Code, n8n)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=dpoMEcXjVH8">n8n Tutorial for Beginners - Build Your First Free AI Agent</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=KUvSzvFeZls">How I Built JARVIS with No Code (Tutorial w/ Lovable, ElevenLabs, n8n)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=m9iaJNJE2-M">I Built an AI Content Agent With N8N and Claude (Step-by-Step)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ZP4fjVWKt2w">How to Build a Personal Assistant AI Agent in n8n (Step-by-Step, No Code)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=LekI91ISf_8">How To Connect WhatsApp to N8N (Step-by-Step Tutorial)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=UeFi5oV9UpY">Step-by-Step Tutorial: Create a RAG Chatbot with n8n AI Agents in MINUTES</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=F1psr8uFwUU">Locally Host n8n AI Agents for FREE (step by step)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=OCO3aq3G0mk">Build ANYTHING with Claude Code &amp; n8n (Beginner's Guide)</a> · 视频</li>
+<li><a href="https://www.freecodecamp.org/news/reclaim-your-time-master-automation-with-zapier/">Reclaim Your Time – Master Automation with Zapier</a> · 文章</li>
+<li><a href="https://zapier.com/blog/erewhon-ai-automation-builder/">Customer Stories | Zapier</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=lD8Llq2heis">Learn Zapier in 7 minutes: Business &amp; Personal Automation Tutorial For Beginners (2025)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=2r4QNDuzOGQ">Create Your AI Social Media Agent in MINUTES! Zapier Agent Tutorial - Build AI Employees w/No Code</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=sLP86r_kqR4">Zapier Tutorial for Beginners - What is Zapier and How to Use It</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=avQMU1yJkyY">Automate Everything with Zapier AI Agents (Step-by-Step Beginner Guide)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=AXN0UYQEwi0">Zapier Course: From Beginner To Pro In 1 Hour</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=3D_oZSUFhzI">How to Use Zapier Next Gen Zaps (Step-by-Step Tutorial)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=i6VpVo-IyGY">AI Automation Full Course 2027 [21 Hours] | n8n, Zapier, Copilot &amp; Claude AI Agents | Simplilearn</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=dauD92CUT18">Supercharge Your Sales: Zapier Agents Full Tutorial (AI Use Cases)</a> · 视频</li>
+<li><a href="https://zapier.com/blog/create-no-code-app-with-zapier/">How to create a no-code app using popular tools and Zapier</a> · 文章</li>
+<li><a href="https://zapier.com/blog/how-to-use-api/">How to use an API: Guide for beginners | Zapier</a> · 文章</li>
+<li><a href="https://zapier.com/blog/learning-new-skills/">How to learn a new skill: A step-by-step guide | Zapier</a> · 文章</li>
+<li><a href="https://zapier.com/blog/no-code-automation/">No-code automation: A guide to building workflows | Zapier</a> · 文章</li>
+<li><a href="https://zapier.com/blog/automate-no-code-app-builder/">6 ways to automate your no-code app builder | Zapier</a> · 文章</li>
+<li><a href="https://zapier.com/blog/how-to-use-google-gemini/">How to Use Gemini: A Detailed Beginner's Guide | Zapier</a> · 文章</li>
+<li><a href="https://zapier.com/blog/competitive-market-analysis/">A step-by-step guide to competitive market analysis | Zapier</a> · 文章</li>
+<li><a href="https://zapier.com/blog/how-to-download-from-github/">How to download from GitHub: 3 ways for beginners | Zapier</a> · 文章</li>
+<li><a href="https://zapier.com/blog/how-to-use-canva/">How to use Canva: A beginner's guide | Zapier</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=1rgqDC8dbCU">Zapier Tutorial For Beginners 2027 | Learn Zapier AI Automation | Zapier AI Workflows | Simplilearn</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=0QNGZsYqqg0">Zapier AI Tutorial For Beginners 2026 | What Is Zapier? | Zapier Automation | Simplilearn</a> · 视频</li>
+<li><a href="https://academy.make.com/bundles/automation-to-ai-agents-advanced-builder">Automation to AI Agents: Advanced</a> · 课程</li>
+<li><a href="https://www.youtube.com/watch?v=Bm84BAtOfQw">You’re Not Behind (Yet): How to Build Your First AI Agent (Full Guide)</a> · 视频</li>
+<li><a href="https://x.com/poteto/status/2116576229319233596">here’s a short grok bot guide on how i create high quality bots and manage my team. ask @bot to read this post and help you improve your team! • add dr eggbot to your team! he’s my bot designer that i</a> · 推文</li>
+<li><a href="https://www.youtube.com/watch?v=tD6fwQyUIJE">Flowise AI Tutorial #1 - Introduction &amp; Setup</a> · 视频</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/new-agent/build">Build a Dify Agent - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/knowledge/knowledge-pipeline/readme">Build a Custom Knowledge Base - Dify Docs</a> · 文档</li>
+<li><a href="https://www.deeplearning.ai/courses/context-engineering">Context Engineering</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/a2a-the-agent2agent-protocol">A2A: The Agent2Agent Protocol</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/document-ai-from-ocr-to-agentic-doc-extraction">Document AI: From OCR to Agentic Doc Extraction</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/dspy-build-optimize-agentic-apps">DSPy: Build and Optimize Agentic Apps</a> · 课程</li>
+<li><a href="https://www.coursera.org/learn/generative-ai-with-llms">Generative AI with LLMs (DeepLearning.AI + AWS)</a> · 课程</li>
+<li><a href="https://www.youtube.com/watch?v=Iz3ul6hSeTs">How to Build an AI Agent with Microsoft 365 Copilot (No Code Step-by-Step Guide)</a> · 视频</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/nodes/template">Template - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/learn/tutorials/workflow-101/lesson-09">Lesson 9: Layout Designer (Template) - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/fleet">No-code agents with LangSmith Fleet - Docs by LangChain</a> · 文档</li>
+<li><a href="https://academy.make.com/bundles/foundation">Make Foundation</a> · 课程</li>
+<li><a href="https://academy.make.com/bundles/make-basics">Make Basics</a> · 课程</li>
+<li><a href="https://academy.make.com/bundles/make-intermediate">Make Intermediate</a> · 课程</li>
+<li><a href="https://academy.make.com/bundles/make-advanced">Make Advanced</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/knowledge-graphs-for-ai-agent-api-discovery">Knowledge Graphs for AI Agent API Discovery</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/agentic-knowledge-graph-construction">Agentic Knowledge Graph Construction</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/claude-code-a-highly-agentic-coding-assistant">Claude Code: A Highly Agentic Coding Assistant</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/pydantic-for-llm-workflows">Pydantic for LLM Workflows</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/ai-for-everyone">AI for Everyone</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/getting-structured-llm-output">Getting Structured LLM Output</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/generative-ai-for-everyone">Generative AI for Everyone</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/event-driven-agentic-document-workflows">Event-Driven Agentic Document Workflows</a> · 课程</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/additional-features">App Toolkit - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/agent">Agent - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/chatbot">Chatbot - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/goto-anything">Go to Anything - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/new-agent/a2a-endpoint-example">Wrap Your Agent in an A2A Endpoint - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/new-agent/external-agents">Connect an External Agent - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/new-agent/prepare-external-agents">Prepare Your Agent for Dify - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/orchestrate-node">Orchestration Logic - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/predefined-error-handling-logic">Handle Errors - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/shortcut-key">Hotkeys - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/snippet">Snippets - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/text-generator">Text Generator - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/version-control">Version Control - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/workflow-chatflow">Workflow &amp; Chatflow - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/build/workflow-collaboration">Collaborate with Teammates - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/debug/history-and-logs">Run History - Dify Docs</a> · 文档</li>
+<li><a href="https://docs.dify.ai/en/cloud/use-dify/debug/step-run">Single Node - Dify Docs</a> · 文档</li>
+<li><a href="https://huggingface.co/learn/mcp-course">Welcome to the 🤗 Model Context Protocol (MCP) Course · Hugging Face</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/build-ai-apps-with-mcp-server-working-with-box-files">Build AI Apps with MCP Server: Working with Box Files</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic">MCP: Build Rich-Context AI Apps with Anthropic</a> · 课程</li>
+<li><a href="https://www.youtube.com/watch?v=7j1t3UZA1TY">MCP vs API: Simplifying AI Agent Integration with External Data</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=E2DEHOEbzks">Model Context Protocol (MCP) Explained for Beginners: AI Flight Booking Demo!</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=tzrwxLNHtRY">Model Context Protocol Clearly Explained | MCP Beyond the Hype</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=VfZlglOWWZw">Full Course (Lessons 1-11) MCP for Beginners</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=wBnnA8aIxUs">How to build an AI Agent and MCP Server (step-by-step)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=DosHnyq78xY">Intro to MCP Servers – Model Context Protocol with Python Course</a> · 视频</li>
+<li><a href="https://www.freecodecamp.org/news/learn-model-context-protocol-mcp-security/">Learn Model Context Protocol (MCP) Security</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-give-ai-agent-safe-access-internal-api-mcp/">How to Give an AI Agent Safe Access to an Internal API with MCP</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-a-scholarship-research-mcp-server-with-node-js-express-and-mongodb/">How to Build a Scholarship Research MCP Server with Node.js, Express, and MongoDB</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/build-a-privacy-first-medical-image-de-identification-agent/">How to Build a Privacy-First Medical Image De-Identification Agent with Claude and MCP</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-your-own-mcp-server-and-publish-your-chatgpt-app/">How to Build Your Own MCP Server and Publish Your ChatGPT App with Supabase Auth and DigitalOcean</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/build-an-mcp-server-with-fastmcp-for-local-ai-agent/">How to Build an MCP Server with FastMCP for Your Local AI Agent</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-a-market-research-copilot-with-mcp-and-python-handbook/">How to Build a Market Research Copilot with MCP and Python [Full Handbook]</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-a-multi-agent-ai-system-with-langgraph-mcp-and-a2a-full-book/">How to Build a Multi-Agent AI System with LangGraph, MCP, and A2A [Full Book]</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-an-agentic-terminal-workflow-with-github-copilot-cli-and-mcp-servers/">How to Build an Agentic Terminal Workflow with GitHub Copilot CLI and MCP Servers</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-use-mcp-to-build-a-personal-financial-assistant/">How to Use the Model Context Protocol to Build a Personal Financial Assistant</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-an-mcp-server-with-python-docker-and-claude-code/">How to Build an MCP Server with Python, Docker, and Claude Code</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-mcp-servers-for-your-internal-data/">How to Build MCP Servers for Your Internal Data</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=-8k9lGpGQ6g">Build Anything With a CUSTOM MCP Server - Python Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=EyYJI8TPIj8">How to Build an MCP Server for LLM Agents: Simplify AI Integration</a> · 视频</li>
+<li><a href="https://n8n.io/workflows/3189-build-a-web-search-chatbot-with-gpt-4o-and-mcp-brave-search/">💥🛠️Build a web search chatbot with GPT-4o and MCP Brave Search</a> · 仓库</li>
+<li><a href="https://developers.cloudflare.com/agents/">Cloudflare Agents SDK Docs</a> · 文档</li>
+<li><a href="https://github.com/n8n-io/n8n">n8n Self-Hosted Workflow Repo</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=I3Dk3i4GpU8">Salesforce Full Course - Learn Salesforce in 9 Hours | Salesforce Training Videos | Edureka</a> · 视频</li>
+<li><a href="https://x.com/0xwhrrari/status/2107093781807775896">Grok Bot Memory Engineering: How One Agent Learns With a Team</a> · 推文</li>
+<li><a href="https://blog.hubspot.com/sales/regression-analysis-to-forecast-sales">Regression forecasting: Step-by-step guide for sales teams</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-get-an-appointment-with-anyone-in-3-steps">Sales appointment setting: How to get appointments in sales (step-by-step)</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=jHzIGGU-Ph0">Salesforce CRM Full Training Tutorial For Beginners | 2022</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=7K42geizQCI">Salesforce Training Videos For Beginners - 1 | Salesforce Administrator Training | Simplilearn</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=bFG9XuFY4Qs">AI Customer Support On WhatsApp (Easy Setup)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=7ReHiROdPbE">Build Your First AI Agent in 10 Minutes — No Coding</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=5hZCTc_mwOg">How to Get SO Many Customers with AI it feels ILLEGAL</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=22aj-5Pbev4">Salesforce Full Course | Salesforce Tutorial | Salesforce Training | Edureka</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=oYPrhYiPaMY">Build a 1-Person Business with AI Agents</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=QDsenEcAJIk">Anthropic’s CEO: How to Build a 1 Person Business with Claude</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=sQD7kaZ5h0s">What Is CRM? | Introduction To CRM Software| CRM Projects For Beginners | CRM 2022 | Simplilearn</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=EfK0SURQ8X0">What is Salesforce? | Salesforce in 7 Minutes | Introduction to Salesforce | Simplilearn</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=Mst4hreQYl0">Watch This To Generate 1000s of Leads (In Any Niche)</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/identify-sales-prospects-influencers-decision-makers-ht">How to Identify Gatekeepers, Decision-Makers, Influencers, &amp; Blockers</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-prospecting-email-templates-you-can-start-using-today">8 effective sales prospecting email templates that people will want to open</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/segmentation-for-cold-emailing">How to Leverage Segmentation to Boost Cold Emailing</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=7Kh_fpxP1yY">How To Convert Customers With Cold Emails | Startup School</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/outreach-vs-salesloft">Outreach vs. Salesloft: Which sales platform improves team productivity?</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-solves-crm-problems-hubspot">AI in CRMs explained: Features, use cases, and ROI</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/crm-migration-checklist-salesforce-dynamics">CRM migration checklist: A step-by-step guide for enterprise teams</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/migrate-sales-pipeline-salesforce-hubspot">How to migrate from Salesforce to HubSpot step by step</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=IFsMUH1sCrI">How To Set Up HubSpot CRM For Small Business | Step-by-Step Tutorial (2024)</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/sdr-automation">SDR automation: How to build an inbound qualification workflow in a CRM</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-build-a-business-case-for-crm-infographic">How to build a business case for CRM</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/linkedin-automation">How to use LinkedIn automation in HubSpot sequences</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/crm-migration-guide">CRM migration guide: Steps, data, and team alignment</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/hubspot-sales-hub-pricing">HubSpot’s Sales Hub pricing guide — essential features for every rep</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-create-and-share-crm-saved-views">How to create, clone, and share CRM saved views in HubSpot</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/crm-data-for-ai-agents">How to prepare your CRM data for AI agents</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-automation-after-crm-migration">Sales automation after CRM migration: A RevOps setup guide</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-pipeline-visibility">Sales pipeline visibility problems (and how to fix them)</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-use-hubspot-ai-notetaker">How to use HubSpot AI notetaker across your sales team</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-create-sales-email-templates">How to create email templates in HubSpot that still sound personal</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/crm-with-ai">11 CRMs that now offer AI (and how to make the most of them)</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/crm-strategy">CRM implementation: An 8-step practical guide (+ examples and practitioner advice)</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/crm-buying-guide">CRM buyer’s guide: How to choose the right platform</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/track-sales-kpis-hubspot-after-crm-migration">Sales KPIs in HubSpot: How to build a reporting stack</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/things-salespeople-must-know-before-calling-a-prospect">14 Things Salespeople Must Know Before Calling a Prospect [Checklist]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/bias-in-ai-prospecting-models">Detecting bias in AI prospecting models: A how-to for sales leaders</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-salespeople-can-generate-their-own-leads">How to Find Leads Online</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/inbound-sales-transforming-the-way-you-sell">Inbound sales: How to sell the way prospects buy</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-sales-prospecting">How AI helps with sales prospecting [+ new data and ChatGPT prompt templates for sales pros]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/targeted-sales-prospecting-guide">Targeted prospecting: A 3-step guide beyond spray-and-pray outreach</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/criteria-to-upgrade-a-lead-to-an-opportunity-and-theyre-not-what-you-think">Lead vs. prospect vs. sales opportunity: How to move from one to another?</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-craft-an-inmail-that-gets-results">How to Write InMail Messages to Recruiters on LinkedIn [Samples + Templates]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-start-a-sales-call">30 sales call tips: How to start conversations so prospects don’t hang up on you</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/lead-generation-funnels-a-complete-guide-for-growing-sales-marketing-teams">Lead generation funnels: A complete guide for growing sales &amp; marketing teams</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-workflow-automation">Sales workflow automation: How to build sequences that convert prospects faster</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/lead-routing">Lead routing: How to precisely implement and route key prospects</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/improve-lead-management-process-hubspot">Prospecting: How to improve your lead management process</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/prospecting-strategy">How to build a prospecting strategy from scratch</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=zdRNIsWNjko">LinkedIn Sales Navigator is Powerful (When you know how to use it)</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/ai-vs-traditional-prospecting">AI vs traditional prospecting: When AI beats manual outreach (&amp; when it doesn</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/b2b-sales-tools">32 sales tools to improve productivity and convert more prospects</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/personalization-in-ai-prospecting">Personalization in AI prospecting: What actually works</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/lead-generation-alternatives-to-cold-calling">Is Cold Calling Dead? 17 New Prospecting Strategies Salespeople Should Use</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-cold-email">I tested 6 AI cold email generators, here’s what I found</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=h8u840Wm-BI">The New Way of Cold Emailing in 2026</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/b2b-outreach-strategy-for-startups">How to Structure a Sales Outreach Strategy That Delivers Results</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=CMndL5hNDbw">I sent 10,000,000 cold emails and learned this</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=tVhslsVNOf4">Full Instantly.ai Tutorial 2025 (Best Cold Email Software)</a> · 视频</li>
+<li><a href="https://x.com/spectnfa/status/2099895837492953461">SpaceX AI just published a free 2h45 course on running a company with bots instead of headcount Everything is in one link 👇 3:41 - steal her 6-bot GTM stack 7:58 - cold emails that actually book meeti</a> · 推文</li>
+<li><a href="https://blog.hubspot.com/sales/warm-calling-tips">Warm Calling: 15 Actionable Tips to Power Up Your Sales Outreach</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-write-a-cold-email-that-will-actually-get-a-response">The Ins &amp; Outs of Cold Emailing That Delivers Results</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=ydsMxs2yeos">Her Cold Email Strategy Has a 43% OPEN RATE!</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ODz88chZHsY">The NEW Rules of Cold Email (2026)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=3zJ7Y9lpdjA">The BEST Cold Email Tutorial For Beginners in 2026</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=c9WCcD4fH6c">Beginners Guide to Cold Email Marketing in 2026</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=_RU4PJ1Cjgw">Advanced Cold Email Masterclass in 20 minutes | Client hunting Course 2026</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=nm1W-GUXA2g">Cold Emailing - Advanced Hacks Tutorial</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/ai-outreach-mistakes">What Sales Reps Get Wrong When Leveraging AI for Sales Outreach</a> · 文章</li>
+<li><a href="https://zapier.com/blog/sales-outreach-with-kixie/">Make sales outreach easy with Kixie | Zapier</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=_iGjRSCPXuA">How To Use Smartlead.ai 2026 - Full Cold Email Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=M66YQuHFI6w">How I Send 568,000+ Cold Emails Per Day (Full Tutorial)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=TtJ-Ss3Mezw">Cold Email Masterclass for 2027 (Full 2+ Hour Course)</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/ai-sales-call-prep">AI for sales call prep: A step-by-step workflow</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-context">AI context explained: From customer data to smarter AI</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-closing-techniques-and-why-they-work">How to close a sale: 18 techniques &amp; why they work</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-demo-environments">Sales demo environments: How to use them to close more deals</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sdr-training">How to train your SDR team, according to sales leaders</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-for-accounting">How to Get Started With AI in Accounting</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-start-a-business">How to start a business: A startup playbook for entrepreneurs [template]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-write-business-proposal">How to Write a Business Proposal [Examples + Template]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-content-management-platform">Sales content management platforms: Our favorite picks for 2026</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=UfrPhJJMUWg">How to Create a $32,000 AI Chatbot in 18 Minutes (No-Code)</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/holiday-sales-closing-techniques">Sales Managers Explain How to Beat the Winter Slump &amp; Close More Deals</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/video-in-sales">From Inbox to Close: How I Use Video to Accelerate Sales [+ Script Templates]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/handling-common-sales-objections">Objection handling: 44 common sales objections &amp; how to respond</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-demand-forecasting">AI in demand forecasting: How to improve accuracy and cut costs</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/ai-knowledge-base">How to create an AI knowledge base that actually works [expert insights]</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=d-VKYF4Zow0">Build and Deploy a RAG Chatbot with JavaScript, LangChain.js, Next.js, Vercel, OpenAI</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/always-be-closing-is-dead-how-to-always-be-helping-in-2015">It</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/best-time-to-make-a-sales-call">The best time to make a sales call</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-automation-tools">13 of the best sales automation tools to close more deals</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-call-reports">The nature, necessity, and benefits of sales call reporting</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/use-sales-intelligence">How and why sales intelligence will help you close more deals</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-cold-calling">The benefits of AI cold calling [+ tips and best practices]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/new-sales-close-rate-industry-benchmarks-how-does-your-close-rate-compare">Average close rate for sales in 2026</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-sequence">AI sales sequences: Best practices for B2B teams in 2027</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-scheduling-assistant">8 AI scheduling assistants &amp; how they help teams level up</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-pricing-strategy">AI pricing strategies: Proven methods to drive revenue growth for artificial intelligence offerings</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-forecasting-techniques">AI forecasting techniques: How they work, models, and challenges</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-business-strategy">AI Business Strategy: A New Opportunity or a Risky Bet? Here’s My Take</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-for-entrepreneurs">AI for Entrepreneurs: 5 Ways AI is Transforming Business</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-bdr">Inside the world of AI BDRs — can AI replace human business development representatives?</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-sdr">AI SDRs: What they solve and when your team needs them</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-meeting-assistant">Best AI meeting assistants that actually drive ROI for B2B teams</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-sales-agents">A deep dive into AI sales agents — here’s what the landscape looks like today​</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-agents-small-businesses">The most helpful AI agents for small businesses, according to business owners</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-agents-for-business">AI Agents for Business – Here’s What They Mean for Professionals Today​</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-budgeting-and-forecasting">How AI can help forecast your budget — Tips and tricks you need to know</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-payments">AI Payments — How Brands are Already Using AI in Commerce [+Examples]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-sales-assistant">AI sales assistant software: Best tools for sales teams</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/best-ai-presentation-maker">I tested the best AI presentation makers to sway your audience and save you time</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-playbook">My ultimate Q4 sales playbook: Real-life tactics to help you win in the final quarter</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/beginning-of-sales-presentation">5 Crucial Things to Do in the First 10 Minutes of Every Sales Presentation</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/customer-experience-strategy">My playbook for crafting a customer experience strategy that actually works</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/conversational-ai-for-sales">The best conversational AI tools for sales</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=d0o89z134CQ">Create a LOCAL Python AI Chatbot In Minutes Using Ollama</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/ai-sales-closing">How to use AI to close more sales</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/powerful-email-closing-lines">How to End an Email: 32 Email Closing Lines For Any Situation</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-end-a-sales-email">How to end a sales email: Closing statements &amp; tips from a quota-carrying salesperson</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/types-of-sales-calls">10 Types of Sales Calls: What to Know and How to Use Them</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/important-sales-tool">Sales Pros Say This Tool is Key to Driving Sales: How to Close More Deals With It [Data]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-cold-call">Cold calling: What it is &amp; how to do it right</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-prep-for-a-closing-call">How to Conduct Closing Calls, Why They Matter, &amp; How to Follow Them</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-entrepreneur">How to Become an AI Entrepreneur in 2025 — My Tips From Working With an AI Offering That Went Viral</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-cash-flow-forecasting">How AI Is Transforming Cash Flow Forecasting: A Guide for Business Owners</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-financial-forecasting">How to (Almost) Predict the Future With AI Financial Forecasting</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-enablement-framework">How to Build A Sales Enablement Framework</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-write-consulting-proposal">How to Write a Consulting Proposal [Templates &amp; Examples]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/what-does-a-sales-enablement-professional-do-template-job-description">What Does a Sales Enablement Professional Do? [+ Template Job Description]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-presentation-titles-excerpt">How to Make a Business Presentation in 7 Easy Steps [Free Business Presentation Templates]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/customer-complaints-on-social-media">How to Handle Customer Complaints Over the Phone, Live Chat, &amp; Social Media</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=4OweikRF7bg">Cold Calling For Beginners: A Step-by-Step Guide To Book Sales Meetings</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=2lD2-twSyGs">How to Add an AI Chatbot 🤖 to WordPress in Minutes</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=3vWIfCpwlEA">Build a Free AI Chatbot in Minutes (No Coding Required)</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/benefits-of-sales-enablement">Benefits of Sales Enablement</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-enablement-content-credibility">Why your sales enablement content needs real-world credibility [new data]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-content">8 Examples of Good and Bad Sales Content</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-tools-to-help-close-deals-list">I Discovered 68 of the Best Sales Enablement Tools</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/b2b-sales-enablement">B2B Sales Enablement: 4 Steps to Implement a Strategy and Why You Should</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-playbook-automation">Sales playbook automation for companies with 3+ product lines and vertical-specific messaging</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/live-chat-sales">A Look at How Live Chat Software Can Support Sales</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-to-write-a-proposal">How to Write a Proposal: The Last Guide You</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=4VD-6dFQJsk">Add ChatGPT To Your Website In Minutes (n8n AI Chatbot)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=9REJ66cRlCM">Build an AI Chatbot with Python | Start-to-finish beginner friendly project walkthrough</a> · 视频</li>
+<li><a href="https://zapier.com/blog/automation-for-customer-support-teams/">Your customer support automation playbook | Zapier</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/storytelling-in-sales-netflix-worthy-narrative">5 Steps to Telling a Better Story in Your Next Sales Presentation</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-presentation-mistakes-to-avoid">18 Sales Presentation Mistakes to Avoid at All Costs</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/customer-onboarding-checklist">Customer onboarding checklist: A complete guide</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/ai-customer-feedback-analysis">How Experts Use AI for Customer Feedback Analysis and What They’ve Learned</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-metrics">Sales metrics: What to track, how to track, &amp; why [expert tips]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-call-analytics-software">AI call analytics software: How to choose the right tool for your team</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/tips-to-keep-your-voice-in-peak-condition-for-public-speaking">6 Tips to Keep Your Voice in Peak Condition For Public Speaking</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=UK52c72noOk">AI Receptionist Business: $0 to $10K/mo (Full Course)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=1YuT8fLEx80">How to Build an AI Receptionist (with Bookings and Calls) | Solvea AI Tutorial - 2026</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=KIJHRq_Tg6o">How I Built an AI Agent to Automate my Emails in n8n (Step by Step, No Code)</a> · 视频</li>
+<li><a href="https://blog.hubspot.com/sales/automated-scheduling-sales-team-efficiency">Automated meeting scheduling for sales: Benefits, how-to, and top tools</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/how-to-create-a-knowledge-base">How to create a knowledge base that reduces support tickets</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-workflow-automation-small-business">Sales automation for small business: How to get started in 2026</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-automation">Sales automation: How to improve efficiency and meet your goals</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/automated-lead-research-and-qualification">Automated lead research and qualification: How to build a system your reps trust</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/new-client-onboarding-questionnaire">The new client onboarding questionnaire you’ll want to send to customers</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/ai-and-customer-success">AI and customer success — how technology and people skills go hand-in-hand</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/how-to-reduce-customer-churn">12 tips to reduce customer churn (&amp; lower your churn rate)</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/ai-customer-success-management">AI for customer success management: 5 tools and 5 strategies to try</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/how-to-get-referrals">25 Effective Ways to Get High-Quality Referrals from Customers and Business Partners</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-performance-metrics">The top performance metrics sales pros are tracking in 2026 [New data]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/how-to-use-customer-feedback">Customer Insights: How to Use Feedback to Improve Experience</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/new-hire-training-salespeople">Onboarding new sales reps + manuals and templates that help you get it right</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/email-onboarding-sequence">Email onboarding examples you can use to increase customer loyalty [+ templates and tips]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/essential-sales-reports-for-sales-leaders">10 Important Sales Analysis Reports [+ 4 Sales Report Templates]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/the-sales-leaders-key-growth-metric">Lead Velocity: What It Is &amp; How to Calculate It</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/quarterly-sales-by-territory">How to Create a Report That Displays Quarterly Sales by Territory</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/sales-productivity-metrics">The 5 Main Sales Productivity Metrics Managers Track [&amp; How to Improve Yours]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/how-to-calculate-nps">How I calculate net promoter score [formula &amp; examples]</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/customer-success-vs-sales">Customer Success vs. Sales — What’s the Difference?</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/customer-retention-emails">Crafting Customer Retention Emails: Tips You Should Know</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/best-time-send-email-report-2015">The Best Times To Get Your Business Email Opened, Based on Data From 20 Million Emails</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/b2b-sales-metrics">11 Sales Metrics Every B2B Organization Should Be Tracking</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/how-gong-uses-sales-analytics">How Gong’s Head of Enterprise Sales Uses Sales Analytics to Drive Decisions &amp; Speed Deals</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/crm-sales-reports">6 Reports Your Sales Reps Need to Be Successful</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/kpis-every-field-sales-leader-should-be-measuring">38 sales KPIs every company should measure</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/ai-business-analytics">How AI business analytics can level up your data game (+ expert tips)</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/strategies-to-obtain-customer-feedback">How to Ask for &amp; Actually Get Customer Feedback</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=oNvSCvyfoY4">How To Build An AI Receptionist For A Trades Business</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=sF1bDqjaVgM">Claude Code Builds $1,500/mo AI Receptionists in Minutes</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=cL26BqArCaQ">(Mini-Course) How to Build &amp; Sell AI Receptionist to Local Businesses in GoHighLevel</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=pblQ8ZwpgAo">I Built an AI Receptionist Business with Claude Code (Full Guide)</a> · 视频</li>
+<li><a href="https://zapier.com/blog/sales-metrics/">Sales metrics: 10 metrics for sales performance | Zapier</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/service/how-to-respond-to-negative-feedback-from-customers">How to Respond to Negative Feedback from Customers</a> · 文章</li>
+<li><a href="https://blog.hubspot.com/sales/incremental-sales">Incremental Sales: A Crucial KPI to Guide Your Marketing Efforts</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=uLupwP1w_Rs">Beginner’s Guide To Building An AI Receptionist With ElevenLabs (2026)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=1Tys9XyORow">How To Build An AI Receptionist In GoHighLevel 2027 (Step-By-Step)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=adlicTPq5Q8">How to Set Up an AI Receptionist for Your Small Business (Step by Step)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=GohfqK7g6Xs">How to Build an AI Receptionist in GoHighLevel (Step by Step)</a> · 视频</li>
+<li><a href="https://www.coursera.org/articles/sales-analytics">What Is Sales Analytics and How Does It Benefit My Business?</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=9rD7ETJALYE">I Built An AI Receptionist For A Dental Clinic</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=-iLRyOghSYI">How I Sell AI Receptionists to Local Businesses (COPY This!)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=74EA2-1tEFk">How I’d Start an AI Receptionist Business in 2027 (If I Started Over)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=WKA8fIW76nY">How to Build an AI Receptionist in 10 Minutes</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=nyzSRnuPAS8">Build a $10,000 AI Receptionist in 25 Minutes | Vapi x Make Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=LcZnFR7tBgw">Build an AI Receptionist for Local Businesses (Full Tutorial)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=NmMndnpVRPw">How to Build an AI Receptionist in 5 Minutes Using GoHighLevel</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=X9d6KuGFFts">How to Set Up a GoHighLevel AI Receptionist (Voice AI Tutorial)</a> · 视频</li>
+<li><a href="https://modelcontextprotocol.io/introduction">MCP Official Specification &amp; SDKs</a> · 文档</li>
+<li><a href="https://docs.n8n.io/choose-how-to-use-n8n">Choose how to use n8n | n8n Docs</a> · 文档</li>
+<li><a href="https://docs.n8n.io/build-your-first-workflow">Build your first workflow | n8n Docs</a> · 文档</li>
+<li><a href="https://docs.n8n.io/build-your-first-agent">Build your first agent | n8n Docs</a> · 文档</li>
+<li><a href="https://docs.n8n.io/learning-paths">Learning paths | n8n Docs</a> · 文档</li>
+<li><a href="https://docs.n8n.io/build">Build | n8n Docs</a> · 文档</li>
+<li><a href="https://docs.n8n.io/build/understand-workflows">Understand workflows | Build | n8n Docs</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/thinking/examples/think-with-tools-across-turns">Build an agent that thinks across tool calls</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/onboarding">Build in Console</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/async-tools-tutorial">Build a client for async tools</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/repairs">MCP tunnel setup repairs in Claude Enterprise</a> · 文档</li>
+<li><a href="https://modelcontextprotocol.io/docs/2025-11-25/develop/build-client">Build an MCP client - Model Context Protocol</a> · 文档</li>
+<li><a href="https://modelcontextprotocol.io/docs/2025-11-25/develop/build-server">Build an MCP server - Model Context Protocol</a> · 文档</li>
+<li><a href="https://modelcontextprotocol.io/docs/2025-11-25/develop/build-with-agent-skills">Build with Agent Skills - Model Context Protocol</a> · 文档</li>
+<li><a href="https://academy.hubspot.com/coursera/sales-training-management-high-performing-teams">Coursera Sales Training Specialization | HubSpot Academy</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/what-does-customer-centric-mean">What Does Customer Centric Mean? Definition &amp; Guide</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/what-is-a-service-desk">What Is a Service Desk? Definition and Guide (2026)</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/elements-of-customer-service">10 Key Elements of Customer Service (How to Deliver)</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/how-to-choose-helpdesk-software">How to Choose Helpdesk Software: Criteria and Checklist</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/helpdesk-migration-guide">Helpdesk Migration Guide: Keep Data &amp; Momentum</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/what-is-ai-helpdesk">What Is an AI Helpdesk? AI Help Desk Guide (2026)</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/improve-agent-productivity">How AI Reduces Handle Time &amp; Boosts Agent Efficiency</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/fin-ai-agent-copilot-reduce-handle-time-boost-productivity">Fin AI: Cut Handle Time &amp; Boost Agent Productivity</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/qa-system-ai-human-conversations">Run One QA System Across AI and Human Support Conversations</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ai-human-collaboration-procedures-handoffs">AI-Human Collaboration in Support: Handoffs That Work</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ai-agents-that-take-action">AI Agent That Takes Action: Refunds &amp; Cancellations</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-service-techniques">14 Customer Service Techniques (With Examples)</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-service-kpis">12 Customer Service KPIs Every Support Team Should Track</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-service-metrics">Customer Service Metrics: 20 Metrics to Track</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/free-customer-service-software">Free Customer Service Software: What It Covers</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-service-conversation-examples">Customer Service Conversation Examples: 8 Scripts That Work</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ecommerce-help-desk-software">Ecommerce Help Desk Software: What to Look For</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/cloud-based-help-desk-software">Cloud-Based Help Desk Software: What to Look For</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ecommerce-customer-service-ai-first-approach">Ecommerce Customer Service: The AI-First Approach</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/what-is-it-help-desk">What is an IT Help Desk? Functions, Benefits &amp; Tools</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/self-service-customer-support">Self-Service Customer Support: Tips + Best Practices</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-success-vs-customer-support">Customer Success vs Customer Support: 7 Key Differences</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/best-llm-customer-support-chatbot">Best LLMs for a Customer Support Chatbot in 2026</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/category/implementation">Customer Service Automation Guides | Intercom</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/category/helpdesk">Helpdesk Software Guides | Intercom</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/category/helpdesk/page/2">Helpdesk Software Guides | Intercom - Page 2</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ai-agents">AI Agents for Customer Service: What They Are, How to Choose</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/category/ai-agents">AI Agents for Customer Service | Intercom</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/category/ai-agents/page/2">AI Agents for Customer Service | Intercom - Page 2</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/category/comparisons">Customer Service Software Comparisons | Intercom</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/category/commerce">Customer Service for Ecommerce | Intercom</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/category/performance">Customer Service Metrics and KPIs | Intercom</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/category/security">AI Customer Service Security and Guardrails | Intercom</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/autonomous-resolution">What Is Autonomous Resolution?</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ai-guardrails">AI Guardrails for Customer Service: Safe + On-Brand</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-centric-definition">What Is the Customer-Centric Approach? Complete Guide</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-experience-strategy">Customer Experience Strategy: A 12-Step Guide</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/omnichannel-cx">Omnichannel Customer Experience: Strategy Guide</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/machine-learning-in-customer-service">Machine Learning in Customer Service: Use Cases + Benefits</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/improving-the-customer-experience">Effective Tips for Improving the Customer Experience in 2024</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ai-powered-automation">AI-Powered Automation for Customer Service</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/generative-ai-in-customer-service">Generative AI in Customer Service: 7 Practical Use Cases</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/benefits-of-chatbots">Key Benefits of Chatbots for Customer Service in 2026</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-service-ticketing-system">Customer Service Ticketing Systems: Key Benefits</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-service-vs-customer-experience">Customer Service vs. Customer Experience</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-intimacy">Customer Intimacy and How to Build It</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-service-skills">Customer Service Skills: 20 Examples and How to Build Them</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ai-customer-support">AI for Customer Support: A Complete Guide</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ai-customer-service">AI Customer Service: How to Get Started in 2026</a> · 课程</li>
+<li><a href="https://academy.hubspot.com/inbound-sales">What Is Inbound Marketing? | HubSpot</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/how-to-embed-live-chat-to-website">How to Embed a Live Chat Widget on Your Website</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/enterprise-chatbot">Enterprise Chatbot: Requirements and Buyer Checklist</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ai-chatbot-small-business">AI Chatbot for Small Business: Setup, Cost and Checklist</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/faq-vs-knowledge-base">FAQ vs Knowledge Base: Key Differences Explained</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/faq-page-examples">FAQ Page Examples: 6 Patterns to Copy and How to Write One</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/building-a-knowledge-base">Building a Knowledge Base: A 7-Step Guide</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/what-is-live-chat">What Is Live Chat? How It Works and Who Answers</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/chatbot-knowledge-base">Chatbot Knowledge Base: How AI Agents Answer Questions</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/chatbot-vs-live-chat">Chatbot vs Live Chat vs AI Agent: Which Is Better?</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/conversational-customer-experience">Conversational Customer Experience: How to Deliver</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/knowledge-base-software">What is Knowledge Base Software? A Complete Guide</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-self-service">Customer Self-Service: How Does It Work in 2026?</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/automated-chatbot">Automated Chatbots: Benefits, Use Cases + How to Choose One</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/chatbot-with-knowledge-base">Chatbot Knowledge Base: Setup Guide (2026)</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/conversational-ai">What Is Conversational AI? Use Cases, Examples + Benefits</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/chatbot-vs-conversational-ai">Chatbot vs Conversational AI: Key Differences</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/chatbots-and-artificial-intelligence">Using AI to Improve CX: Benefits + Examples</a> · 课程</li>
+<li><a href="https://www.intercom.com/blog/built-for-you-spring-25-the-future-of-customer-service-is-calling">Built For You Spring ‘25: The future of customer service is calling</a> · 文章</li>
+<li><a href="https://www.intercom.com/blog/sales-enablement-product-launch">Launch to sell – leverage sales enablement to maximize product launches</a> · 文章</li>
+<li><a href="https://www.intercom.com/blog/help-center-experience-customer-service-brand-consistency">Why brand consistency is key to an excellent help center experience</a> · 文章</li>
+<li><a href="https://www.intercom.com/blog/help-center-customizable-connected-customer-service">Must-haves for a modern help center: Connectivity and customization</a> · 文章</li>
+<li><a href="https://www.intercom.com/blog/educate-scale-customer-support">Announcing Educate: what a knowledge base should be</a> · 文章</li>
+<li><a href="https://www.intercom.com/learning-center/ai-human-phone-support-workflow">Building an AI-Human Phone Support Workflow That Actually Works</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/support-ticket-response-templates">Support Ticket Response Templates: 15 Examples to Copy</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/shared-inbox-software">Shared Inbox Software: What to Look For</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-success-operations">Customer Success Operations: A Complete Guide</a> · 课程</li>
+<li><a href="https://www.intercom.com/blog/cx-scores-how-we-built-a-metric-support-leaders-can-defend">CX Score: How we built a metric support leaders can defend</a> · 文章</li>
+<li><a href="https://www.intercom.com/learning-center/category/customer-experience">Customer Experience and Customer Success | Intercom</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/category/customer-experience/page/2">Customer Experience and Customer Success | Intercom - Page 2</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/email-ticketing-system">Email Ticketing System: How It Works</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/support-automation">Support Automation: Benefits &amp; How to Implement</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-engagement-automation">Customer Engagement Automation Guide</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/it-support-automation">IT Support Automation: How to Get Started</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/workflow-automation">Workflow Automation: How to Get Started</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/cx-automation-platform">CX Automation Platform: How to Choose One in 2026</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/support-ticket">What Is a Support Ticket? A Complete Guide</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-success-journey">How to Create a Customer Success Journey Map</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-success-strategy">How to Build a Customer Success Strategy</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/knowledge-base-automation">Knowledge Base Automation for Self-Service Support</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/ticket-escalation">Ticket Escalation: What It Is + Best Practices to Manage It</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/automated-email-response">Automated Email Responses: Best Practices and Examples</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-retention-automation">Customer Retention Automation: Reducing Churn with AI</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-success-vs-customer-experience">Customer success vs. customer experience: do you know the...</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-retention-strategies">Customer Retention Strategies: 11 Best Strategies to Try Out</a> · 课程</li>
+<li><a href="https://www.intercom.com/learning-center/customer-success-metrics-saas">7 Customer Success Metrics for SaaS You Need to Track</a> · 课程</li>
+<li><a href="https://www.intercom.com/blog/announcing-fin-2-ai-agent-customer-service">Fin 2: The first AI agent that delivers human-quality service</a> · 文章</li>
+<li><a href="https://www.intercom.com/blog/how-to-balance-customer-success-and-revenue-in-sales">How to balance customer success and revenue in sales</a> · 文章</li>
+<li><a href="https://www.intercom.com/blog/onboarding-guide">The complete guide to onboarding customers for long-term success</a> · 文章</li>
+<li><a href="https://www.intercom.com/blog/best-practices-for-building-a-strong-scalable-support-experience">Quality and consistency: Best practices for building a strong, scalable support experience</a> · 文章</li>
+<li><a href="https://www.intercom.com/blog/revenue-reporting-fresh-insights-for-your-sales-and-marketing-teams">Revenue reporting: fresh insights for your sales and marketing teams</a> · 文章</li>
+<li><a href="https://www.intercom.com/blog/sales-kpis-metrics">18 sales KPIs and metrics for B2B companies to drive more revenue</a> · 文章</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://github.com/drueber/mcp-workshop">drueber/mcp-workshop</a> · 仓库 · 作者：drueber</li>
+<li><a href="https://py.sdk.modelcontextprotocol.io/get-started/first-steps/">First steps</a> · 文档 · 作者：MCP Python SDK</li>
+<li><a href="https://py.sdk.modelcontextprotocol.io/get-started/">Get started with MCP in Python · MCP Python SDK</a> · 课程 · 作者：Model Context Protocol</li>
+<li><a href="https://github.com/modelcontextprotocol/typescript-sdk/blob/main/docs/get-started/first-server.md">typescript-sdk/docs/get-started/first-server.md at main · modelcontextprotocol/typescript-sdk</a> · 课程 · 作者：Model Context Protocol</li>
+<li><a href="https://pamelafox.github.io/github-copilot-mcp-tutorial/">Using and building MCP servers</a> · 课程 · 作者：Pamela Fox</li>
+<li><a href="https://help.make.com/webhook-triggered-ai-agent">Webhook-triggered AI agent - Help Center</a> · 课程 · 作者：Make</li>
+<li><a href="https://github.com/i-ayush-7/n8n-Full-Course">i-ayush-7/n8n-Full-Course</a> · 仓库 · 作者：i-ayush-7</li>
+<li><a href="https://platform.claude.com/cookbook/claude-agent-sdk-02-the-observability-agent">The observability agent | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+<li><a href="https://docs.n8n.io/build/integrate-ai/build-custom-mcp-servers">Build custom MCP servers | Build | n8n Docs</a> · 课程 · 作者：n8n</li>
+<li><a href="https://github.com/tylerprogramming/n8n-full-beginner-course">GitHub - tylerprogramming/n8n-full-beginner-course · GitHub</a> · 仓库 · 作者：Tyler Programming</li>
+<li><a href="https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers">Connect to local MCP servers - Model Context Protocol</a> · 课程 · 作者：Model Context Protocol</li>
+<li><a href="https://docs.langchain.com/oss/python/langchain/mcp">Model Context Protocol (MCP) - Docs by LangChain</a> · 课程 · 作者：LangChain</li>
+<li><a href="https://github.com/LinkedInLearning/build-ai-agents-and-automate-workflows-with-n8n-5437042">GitHub - LinkedInLearning/build-ai-agents-and-automate-workflows-with-n8n-5437042: This is a code repository for the LinkedIn Learning course Build AI Agents and Automate Workflows with n8n [ASI] · GitHub</a> · 仓库 · 作者：LinkedIn Learning</li>
+<li><a href="https://docs.n8n.io/build/integrate-ai/ai-examples/call-apis">Call APIs | Build | n8n Docs</a> · 课程 · 作者：n8n</li>
+<li><a href="https://docs.n8n.io/build/integrate-ai/ai-examples/set-a-human-fallback-for-ai-workflows">Set a human fallback for AI workflows | Build | n8n Docs</a> · 课程 · 作者：n8n</li>
+<li><a href="https://docs.n8n.io/build/integrate-ai/ai-examples/use-ai-for-parameters">Use AI for parameters | Build | n8n Docs</a> · 课程 · 作者：n8n</li>
+<li><a href="https://developers.openai.com/cookbook/examples/agents_api/apps/slack_bot/readme/">Build a Slack bot with the Agents API</a> · 课程 · 作者：OpenAI</li>
+<li><a href="https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-client-examples">MCP client connection examples | Connect | n8n Docs</a> · 课程 · 作者：n8n</li>
+<li><a href="https://docs.n8n.io/build/flow-logic/loop">Loop | Build | n8n Docs</a> · 课程 · 作者：n8n</li>
+<li><a href="https://docs.n8n.io/build/flow-logic/convert-to-sub-workflows">Convert to sub-workflows | Build | n8n Docs</a> · 课程 · 作者：n8n</li>
+<li><a href="https://docs.n8n.io/build/flow-logic/handle-errors-gracefully">Handle errors gracefully | Build | n8n Docs</a> · 课程 · 作者：n8n</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="高级">高级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://github.com/openai/openai-agents-python/blob/main/docs/mcp.md">openai-agents-python/docs/mcp.md at main · openai/openai-agents-python</a> · 仓库 · 作者：OpenAI</li>
+<li><a href="https://github.com/temporal-community/durable-ai-agents-workshop">temporal-community/durable-ai-agents-workshop: Building Durable AI Agents with Python and Temporal for Instruqt</a> · 仓库 · 作者：Temporal Community</li>
+<li><a href="https://github.com/modelcontextprotocol/example-remote-server">modelcontextprotocol/example-remote-server</a> · 仓库 · 作者：MCP</li>
+<li><a href="https://pamelafox.github.io/pycon2026-mcp-tutorial/">Build your first MCP server in Python</a> · 课程 · 作者：Pamela Fox</li>
+<li><a href="https://docs.langchain.com/oss/python/langchain/knowledge-base">Build a semantic search engine with LangChain - Docs by LangChain</a> · 课程 · 作者：LangChain</li>
+<li><a href="https://github.com/cory-nava/sample-n8n-workflows">cory-nava/sample-n8n-workflows: A place to put my sample n8n workflows</a> · 仓库 · 作者：Cory Nava</li>
+<li><a href="https://github.com/GlobalAICommunity/mcp-workshop">GlobalAICommunity/mcp-workshop</a> · 仓库 · 作者：Global AI Community</li>
+<li><a href="https://docs.langchain.com/oss/python/langchain/sql-agent">Build a SQL agent - Docs by LangChain</a> · 课程 · 作者：LangChain</li>
+<li><a href="https://docs.langchain.com/oss/python/langchain/multi-agent/subagents-personal-assistant">Build a personal assistant with subagents - Docs by LangChain</a> · 课程 · 作者：LangChain</li>
+<li><a href="https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs-customer-support">Build customer support with handoffs - Docs by LangChain</a> · 课程 · 作者：LangChain</li>
+<li><a href="https://github.com/modelcontextprotocol/quickstart-resources/blob/main/weather-server-python/README.md">quickstart-resources/weather-server-python/README.md at main · modelcontextprotocol/quickstart-resources · GitHub</a> · 仓库 · 作者：MCP</li>
+<li><a href="https://github.com/temporalio/samples-python/blob/main/langgraph_plugin/README.md">samples-python/langgraph_plugin/README.md at main · temporalio/samples-python · GitHub</a> · 仓库 · 作者：Temporal</li>
+<li><a href="https://docs.github.com/en/actions/tutorials/create-actions/create-a-javascript-action">Creating a JavaScript action - GitHub Docs</a> · 课程 · 作者：GitHub</li>
+<li><a href="https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools">Human-in-the-loop for tools | Build | n8n Docs</a> · 课程 · 作者：n8n</li>
+<li><a href="https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/run-quick-evaluations">Run quick evaluations | Build | n8n Docs</a> · 课程 · 作者：n8n</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=uoWM7n9Km1g">Build n8n Automations by Chatting: n8n MCP + TypingMind Tutorial</a> · 视频 · 作者：TypingMind</li>
+<li><a href="https://www.youtube.com/watch?v=rm0bmqdSt1A">How to Connect the NEW n8n MCP to Antigravity in 5 Minutes!</a> · 视频 · 作者：Zubair Trabzada | AI Workshop</li>
+<li><a href="https://www.youtube.com/watch?v=Hs89msXJiIc">n8n MCP Server Tutorial: Connect Claude Desktop &amp; Cursor</a> · 视频 · 作者：Leon van Zyl</li>
+<li><a href="https://www.youtube.com/watch?v=qgoGuwRpndU">Create n8n Workflows With Agents | Official MCP</a> · 视频 · 作者：n8n</li>
+<li><a href="https://www.youtube.com/watch?v=05zzYD9BIq8">Connect ChatGPT to n8n in Minutes with MCP | How to Control n8n Directly from ChatGPT (MCP Setup) |</a> · 视频 · 作者：Tech Guy</li>
+<li><a href="https://www.youtube.com/watch?v=QLwJKW9Qv9c">Build a Complete Stripe MCP Server with AI Agent Integration | n8n Tutorial | Step-by-Step Guide</a> · 视频 · 作者：Rohit Dabra</li>
+<li><a href="https://www.youtube.com/watch?v=bDiFuweNVzI">Mastering the native MCP Client Tool and Server Setup in n8n</a> · 视频 · 作者：Bart Slodyczka</li>
+<li><a href="https://www.youtube.com/watch?v=5CccjiLLyaY">Claude Just Became an n8n Expert: Official n8n-MCP Tutorial (self-hosted)</a> · 视频 · 作者：Romuald Czlonkowski | AiAdvisors</li>
+<li><a href="https://www.youtube.com/watch?v=7kPlisqVJeI">Build an n8n MCP Server for AI Agents (Single-File 46-Node Template)</a> · 视频 · 作者：FlowForge Lab</li>
+<li><a href="https://www.youtube.com/watch?v=1ocKb8OF2oc">n8n on Your Own Server, Built with AI (Claude + MCP) | Free Setup with WebCarer</a> · 视频 · 作者：WebCarer</li>
+<li><a href="https://www.youtube.com/watch?v=Ovy2eOST9us">Let Claude Code Build Your n8n Automation (n8n MCP) — Step by Step</a> · 视频 · 作者：Simplified Dev Code Camp</li>
+<li><a href="https://www.youtube.com/watch?v=i3j3kyX5kjI">Build Workflows Without Learning n8n (with Claude)</a> · 视频 · 作者：Albert Olgaard</li>
+<li><a href="https://www.youtube.com/watch?v=WfMlZpU9ieU">n8n MCP Server + Automation Anywhere Agent Builder | Step-by-Step Setup</a> · 视频 · 作者：Automation Feed</li>
+<li><a href="https://www.youtube.com/watch?v=KLYEjoItRGE">Model Context Protocol (MCP) Explained + n8n MCP Server and Client Tutorial</a> · 视频 · 作者：UpSkilliT Studio</li>
+<li><a href="https://www.youtube.com/watch?v=XToZT975fHw">How To Connect n8n MCP with Antigravity (Step-by-step)</a> · 视频 · 作者：WebSensePro</li>
+<li><a href="https://www.youtube.com/watch?v=AvYfmxBG7js">Connect Claude to n8n: MCP Server Trigger, Explained Simply</a> · 视频 · 作者：Frontier Tech</li>
+<li><a href="https://www.youtube.com/watch?v=SuSbMWGEnw0">Generate n8n Workflows with Claude Code (n8n MCP)</a> · 视频 · 作者：Alexzander Flores</li>
+<li><a href="https://www.youtube.com/watch?v=xQjH-2l1rf4">How to Build MCP Servers in n8n (Full Guide 2026)</a> · 视频 · 作者：Nid Academy</li>
+<li><a href="https://www.youtube.com/watch?v=-70yw5C8HKA">What Is MCP? How to Build an MCP Server in n8n (Free, No Code, Full Setup)</a> · 视频 · 作者：Inside the AI</li>
+<li><a href="https://www.youtube.com/watch?v=_Xh_hl5qHds">Claude Can Now Run and Build Your n8n Workflows</a> · 视频 · 作者：Teacher's Tech</li>
+<li><a href="https://www.youtube.com/watch?v=U2ai6t4DlxA">Build Your First MCP AI Agent Workflow in n8n</a> · 视频 · 作者：Paula Gutu | AI Strategy &amp; Automation</li>
+<li><a href="https://www.youtube.com/watch?v=QMvw_BxgsxQ">n8n MCP Server &amp; MCP Client Tutorial | Setup, Install, and Connect AI Agents Easily</a> · 视频 · 作者：syncbricks</li>
+<li><a href="https://www.youtube.com/watch?v=WgcLJ21H2zE">n8n MCP + Claude Code creates BEAUTIFUL UI for n8n workflows</a> · 视频 · 作者：ByteGrad</li>
+<li><a href="https://www.youtube.com/watch?v=sTrF7KE6wK0">Building AI Agents with n8n and Databricks MCP Server</a> · 视频 · 作者：Datatram</li>
+<li><a href="https://www.youtube.com/watch?v=bS9R6aCVEzw">n8n will change your life as a developer...</a> · 视频 · 作者：Fireship</li>
+<li><a href="https://www.youtube.com/watch?v=OUPW4DJMAsA">Ultimate No Code MCP Setup Guide (Self-Host, Installation, Common Issues)</a> · 视频 · 作者：Nate Herk | AI Automation</li>
+<li><a href="https://www.youtube.com/watch?v=xf2i6Acs1mI">This n8n mcp is INSANE... Let AI Create your Entire Automation</a> · 视频 · 作者：AI LABS</li>
+<li><a href="https://www.youtube.com/watch?v=CL4JH5jTN3A">Build Your First MCP Server for n8n (and the 3 Bugs I Hit)</a> · 视频 · 作者：AGENT UNPACKED</li>
+<li><a href="https://www.youtube.com/watch?v=yrZcpSs2Ltk">I Let AI Build n8n Workflows via MCP</a> · 视频 · 作者：Silism</li>
+<li><a href="https://www.youtube.com/watch?v=DrSc34ouv_0">n8n AI Agent Tutorial: Create and Render Videos with MCP</a> · 视频 · 作者：Zvid</li>
+<li><a href="https://www.youtube.com/watch?v=vQ3GPhoP--8">Connect n8n to Claude Code (MCP Server): Build Workflows by Prompt</a> · 视频 · 作者：InstaPods</li>
+<li><a href="https://www.youtube.com/watch?v=xDTddwmcBcM">OpenAI Codex: How To Install n8n MCP Server</a> · 视频 · 作者：Mike Murphy | AI Handyman</li>
+<li><a href="https://www.youtube.com/watch?v=h_42wWryg44">Claude Builds My n8n Automations For Me (MCP Tutorial — 100% Free &amp; Local)</a> · 视频 · 作者：The AI Operator</li>
+<li><a href="https://www.youtube.com/watch?v=E9IMwNo6TzI">Stop Wiring n8n Nodes by Hand (1 MCP Setup)</a> · 视频 · 作者：StackFix</li>
+<li><a href="https://www.youtube.com/watch?v=VTEg8uJ4yxo">n8n's Native MCP Integration (without the hype)</a> · 视频 · 作者：Nate Herk | AI Automation</li>
+<li><a href="https://www.youtube.com/watch?v=F7iJ7lmfDSg">Lecture 6 - n8n Intermediate - Workflow Architecture, MCP Servers, Sub-Workflows &amp; Error Handling</a> · 视频 · 作者：Aemal Sayer</li>
+<li><a href="https://www.youtube.com/watch?v=NUb73ErUCsA">Set up n8n locally with MCP Servers in 5 Minutes</a> · 视频 · 作者：Eric Tech</li>
+<li><a href="https://www.youtube.com/watch?v=77iuoJe2HC4">A Step by Step Guide to Setting Up MCP Servers in n8n</a> · 视频 · 作者：Convert.com</li>
+<li><a href="https://www.youtube.com/watch?v=CR1L8CEpt3E">Build n8n Workflows with Claude Code (MCP GUIDE)</a> · 视频 · 作者：Brennan Wells | AI Automation</li>
+<li><a href="https://www.youtube.com/watch?v=9Pr5QouA8Bk">What Is MCP How to Build an MCP Server &amp; Client in N8N N8N Full Course Day 14</a> · 视频 · 作者：Musharaf Khan</li>
+<li><a href="https://www.youtube.com/watch?v=_sirmHuFR4E">How to Connect Claude to n8n via MCP (Build Workflows by Prompt)</a> · 视频 · 作者：StackFlow AI</li>
+<li><a href="https://www.youtube.com/watch?v=_7V-AseDCrc">The Creator of n8n's MCP Shows You How to Actually Use It (3 Live Builds)</a> · 视频 · 作者：n8n</li>
+<li><a href="https://www.youtube.com/watch?v=uewaS230W0g">Building an MCP Server with n8n: Complete Guide with FastAPI &amp;LangChain Integration | n8n mcp client</a> · 视频 · 作者：Mohamed Naji Aboo</li>
+<li><a href="https://www.youtube.com/watch?v=GB2RZ25HTD8">Build an MCP Server with n8n | Full MCP Tutorial</a> · 视频 · 作者：Thomas Janssen</li>
+<li><a href="https://www.youtube.com/watch?v=w76FS8aszaA">Build AI Girlfriend App with N8N + Lovable (N8N MCP Tutorial)</a> · 视频 · 作者：Shri AI | AI Automation</li>
+<li><a href="https://www.youtube.com/watch?v=ysGnh0rDJSY">Day 5 | Build Your Own Custom MCP Server Using Workato Enterprise MCP – Jira Automation</a> · 视频 · 作者：Narasimha Swamy</li>
+<li><a href="https://www.youtube.com/watch?v=QBI5bmbgL38">Workflow Automation with Claude Code &amp; Zapier MCP | AI Automation Project</a> · 视频 · 作者：codebasics</li>
+<li><a href="https://www.youtube.com/watch?v=pze6qwbB4KA">MCP for Oracle Cloud | AI-Powered Data Access &amp; Automation</a> · 视频 · 作者：AI Practitioner</li>
+<li><a href="https://www.youtube.com/watch?v=WF93Z05oLX4">Automate Your GitHub Workflow with the GitHub MCP Server</a> · 视频 · 作者：Visual Studio Code</li>
+<li><a href="https://www.youtube.com/watch?v=dhsyihMpqZQ">How Complete Beginners Master Claude Code MCP in 19 minutes</a> · 视频 · 作者：Mikey No Code</li>
+<li><a href="https://www.youtube.com/watch?v=wPgI6kxGnHw">Set Up MCP Servers in VSCode for GitHub Copilot (Agent Mode) in Just 5 Minutes!</a> · 视频 · 作者：The AI Lifestyle</li>
+<li><a href="https://www.youtube.com/watch?v=rhxya9GNgs8">OpenAI MCP Tutorial - How to use MCP with ChatGPT, Agents and its API</a> · 视频 · 作者：Adrian Twarog</li>
+<li><a href="https://www.youtube.com/watch?v=1QR-fz-JCA4">Zero-Cost n8n + MCP with Docker 🔥| Smarter Automation in Minutes!</a> · 视频 · 作者：Zero2Launch | AI Automation</li>
+<li><a href="https://www.youtube.com/watch?v=_PahacBRxhE">Build MCP Servers in n8n in Less Than 60 Seconds (It’s Easy)</a> · 视频 · 作者：Nolan Harper | Chasing AI</li>
+<li><a href="https://www.youtube.com/watch?v=i0n6K5doPlI">How to use MCP and Custom Agents to automate your tool stack (full walkthrough)</a> · 视频 · 作者：Notion</li>
+<li><a href="https://www.youtube.com/watch?v=25V_BBF4ymE">NEW Power Automate Flow Agent MCP Server | Full Tutorial</a> · 视频 · 作者：Reza Dorrani</li>
+<li><a href="https://www.youtube.com/watch?v=RhTiAOGwbYE">MCP Tutorial: Build Your First MCP Server and Client from Scratch (Free Labs)</a> · 视频 · 作者：KodeKloud</li>
+<li><a href="https://www.youtube.com/watch?v=MxR6tV80PYQ">MCP Tutorial 2 - Analyze Any Excel Sheet with Excel MCP Server and AI</a> · 视频 · 作者：Laxmi Kant | KGP Talkie</li>
+<li><a href="https://www.youtube.com/watch?v=NklVrAvXB7w">Playwright MCP - Lesson 09 | Agentic AI + Multiple MCP Servers Practical Use Cases Test Automation</a> · 视频 · 作者：FicusRoot – Agentic AI, QA &amp; Test Automation</li>
+<li><a href="https://www.youtube.com/watch?v=7feBwKkR1bQ">Triggering workflow automations using a local MCP Server</a> · 视频 · 作者：IBM Product Hub</li>
+<li><a href="https://www.youtube.com/watch?v=YdawiMUr2yM">Claude Skills vs MCP Servers: Why This Changes EVERYTHING for AI Automation in 2026!</a> · 视频 · 作者：Rohit Dabra</li>
+<li><a href="https://www.youtube.com/watch?v=-gtlrI1TqZE">N8N MCP Simplified | 0% Hype | What, Why &amp; How of MCP</a> · 视频 · 作者：FuturMinds</li>
+<li><a href="https://www.youtube.com/watch?v=dA6DuxffnRo">The BETTER way to use the new Ai MCP in DaVinci Resolve Studio 21.1</a> · 视频 · 作者：MrAlexTech</li>
+<li><a href="https://www.youtube.com/watch?v=YKIUt9ytxIE">Build an MCP Server from Scratch in 2026 | Local, Remote, OAuth &amp; Claude Skills</a> · 视频 · 作者：Code With Antonio</li>
+<li><a href="https://www.youtube.com/watch?v=oblaHqULUHk">MCP Explained Simply — What It Is and Why It Exists</a> · 视频 · 作者：TechWorld with Nana</li>
+<li><a href="https://www.youtube.com/watch?v=eur8dUO9mvE">What is MCP? Integrate AI Agents with Databases &amp; APIs</a> · 视频 · 作者：IBM Technology</li>
+<li><a href="https://www.youtube.com/watch?v=j56GosRjZr0">Atlassian MCP Server + GitHub Copilot in VS Code| JIRA or CONFLUENCE Automation Made Easy and Secure</a> · 视频 · 作者：StonerStack</li>
+<li><a href="https://www.youtube.com/watch?v=QCR7WXzQRN0">🚀 Playwright MCP Explained | Automate Your Browser Using AI</a> · 视频 · 作者：Java Techie</li>
+<li><a href="https://www.youtube.com/watch?v=FDVS7Mdy2yI">Revolutionize AI Video Workflows with MCP Servers</a> · 视频 · 作者：Pictory</li>
+<li><a href="https://www.youtube.com/watch?v=ociqWZzc6Po">Power Automate MCP Server: Build a Flow With AI + Full Setup</a> · 视频 · 作者：Powercademy</li>
+<li><a href="https://www.youtube.com/watch?v=B-u5TGwho-U">Claude Code MCP Setup Tutorial for AI Workflow Automation</a> · 视频 · 作者：FlowRunner</li>
+<li><a href="https://www.youtube.com/watch?v=jRDacHChrXc">n8n Tutorial: Build ANYTHING with MCP Servers in n8n! (Beginner to Pro)</a> · 视频 · 作者：Productive Dude</li>
+<li><a href="https://www.youtube.com/watch?v=vHmE_xPic2Q">Playwright MCP - How to use AI for Manual Testing</a> · 视频 · 作者：Codemify</li>
+<li><a href="https://www.youtube.com/watch?v=QpJoDSRGuPs">Build an n8n MCP Server in 8 Minutes (Control Every App From Claude &amp; ChatGPT)</a> · 视频 · 作者：OpsGrid AI</li>
+<li><a href="https://www.youtube.com/watch?v=-b9jrtddUxM">n8n MCP Tutorial: Build an MCP Server Under 15 Mins | ChatGPT &amp; Claude</a> · 视频 · 作者：NextGenQA | Build &amp; Understand AI | Stay Ahead</li>
+<li><a href="https://www.youtube.com/watch?v=7QifO1bjClQ">Build an MCP Server: Agent-First Development Guide | AI Basics #42</a> · 视频 · 作者：AI START academy | AI Bootcamps</li>
+<li><a href="https://www.youtube.com/watch?v=mVPt_9AJme8">Use Cursor Automations platform with Miro MCP to uplevel your AI Workflows</a> · 视频 · 作者：Miro</li>
+<li><a href="https://www.youtube.com/watch?v=-R964ybxoeg">MCP + AI Demo: Total Dev Workflow Automation in VS Code</a> · 视频 · 作者：John Chisowa</li>
+<li><a href="https://www.youtube.com/watch?v=oXahetdOf4E">How to Connect the NEW n8n MCP to Claude in 2 Minutes! (easiest way)</a> · 视频 · 作者：Duncan Rogoff | Learn Claude Code</li>
+<li><a href="https://www.youtube.com/watch?v=axZGmwjrNhY">Automating Jira with AI: End-to-End Agile Management using Model Context Protocol (MCP)</a> · 视频 · 作者：AaiTech</li>
+<li><a href="https://www.youtube.com/watch?v=tTw1z10yMCI">MCP Servers Explained in 5 Minutes (for beginners)</a> · 视频 · 作者：corbin</li>
+<li><a href="https://www.youtube.com/watch?v=aBEgciU_Dc8">Agentic AI Workflows with MATLAB MCP Servers</a> · 视频 · 作者：Jousef Murad | Deep Dive</li>
+<li><a href="https://www.youtube.com/watch?v=Yy2eiG3U21A">AI Browser Automation for Pentesters: Claude MCP + Kali</a> · 视频 · 作者：VIEH Group</li>
+<li><a href="https://www.youtube.com/watch?v=45WPU7P-1QQ">n8n Just Released Native MCP Trigger and AI Agent Tool [Official Walkthrough]</a> · 视频 · 作者：n8n</li>
+<li><a href="https://www.youtube.com/watch?v=D7NQfeBDg0k">Every No-Code MCP Server Tested (Full Setup Guide)</a> · 视频 · 作者：9x</li>
+<li><a href="https://www.youtube.com/watch?v=TdMeBa69Y8Y">n8n Self Hosted With Claude MCP - Let AI Build Your Workflows</a> · 视频 · 作者：SaaS Master</li>
+<li><a href="https://www.youtube.com/watch?v=EA1Tefu80HI">MCP Server Tools as No-Code Workflow Blocks: Register Once</a> · 视频 · 作者：FlowRunner</li>
+<li><a href="https://www.youtube.com/watch?v=31nwCHtDAv8">Build AI Agent with MCP Servers to Automate - Browser, API, SQL &amp; File Systems</a> · 视频 · 作者：Rahul Shetty Academy</li>
+<li><a href="https://www.youtube.com/watch?v=PLhcgQ-Px9k">n8n MCP Server Tutorial: Let Claude &amp; Cursor Run Your Workflows</a> · 视频 · 作者：FlowForge</li>
+<li><a href="https://dev.to/aghazie_david_4dc30f4c9a8/give-your-ai-agent-a-wallet-it-cant-overspend-telegraph-mcp-kd6">Give Your AI Agent a Wallet It Can't Overspend (Telegraph + MCP)</a> · 文章 · 作者：Aghazie David</li>
+<li><a href="https://dev.to/kevinhall/mcp-tool-cost-20-job-actors-on-apify-21k-to-327k-tokens-each-1hm4">MCP tool cost: 20 job Actors on Apify, 2.1K to 32.7K tokens each</a> · 文章 · 作者：Kevin Hall</li>
+<li><a href="https://dev.to/gde/under-the-hood-of-google-cloud-data-agent-kit-mcp-tools-skillmd-playbooks-custom-guardrails-4568">Under the Hood of Google Cloud Data Agent Kit: MCP Tools, SKILL.md Playbooks &amp; Custom Guardrails</a> · 文章 · 作者：Aryan Irani</li>
+<li><a href="https://dev.to/debs_obrien/how-i-use-ai-agents-mcp-to-fully-automate-my-websites-content-3ekj">How I Use AI Agents + MCP to Fully Automate My Website’s Content</a> · 文章 · 作者：Debbie O'Brien</li>
+<li><a href="https://dev.to/hosseinhezami/when-should-you-use-n8n-instead-of-writing-the-code-yourself-4j1f">When Should You Use n8n Instead of Writing the Code Yourself?</a> · 文章 · 作者：Hossein Hezami</li>
+<li><a href="https://dev.to/neicore/reflective-ai-journaling-companion-built-with-notion-mcp-and-claude-4l70">Reflective — AI journaling companion built with Notion MCP and Claude</a> · 文章 · 作者：Neema Adam</li>
+<li><a href="https://dev.to/amzani/your-mcp-server-is-eating-your-context-window-theres-a-simpler-way-3ja2">Your MCP Server Is Eating Your Context Window. There's a Simpler Way</a> · 文章 · 作者：samz</li>
+<li><a href="https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl">Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions</a> · 文章 · 作者：amananandrai</li>
+<li><a href="https://dev.to/mechcloud_academy/the-uncomfortable-truth-why-clis-are-still-beating-mcp-servers-in-the-age-of-ai-agents-4n9f">The Uncomfortable Truth: Why CLIs Are Still Beating MCP Servers in the Age of AI Agents</a> · 文章 · 作者：Torque</li>
+<li><a href="https://dev.to/om_shree_0709/google-ai-edge-gallery-now-runs-mcp-on-device-the-privacy-architecture-5075">Google AI Edge Gallery Now Runs MCP On-Device. The Privacy Architecture</a> · 文章 · 作者：Om Shree</li>
+<li><a href="https://dev.to/ozgurs/-automate-social-media-image-generation-with-n8n-renderpix-28e5">Automate Social Media Image Generation with n8n + RenderPix</a> · 文章 · 作者：Özgür S.</li>
+<li><a href="https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54">Your MCP tool is an API for an unreliable caller</a> · 文章 · 作者：Shubham</li>
+<li><a href="https://dev.to/blackgirlbytes/my-predictions-for-mcp-and-ai-assisted-coding-in-2026-16bm">My Predictions for MCP and AI-Assisted Coding in 2026</a> · 文章 · 作者：Rizèl Scarlett</li>
+<li><a href="https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa">What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?</a> · 文章 · 作者：Raju Dandigam</li>
+<li><a href="https://dev.to/newbee1939/securely-exposing-a-stateful-mcp-server-on-cloud-run-n8n-x-playwright-mcp-example-1n5k">Securely Exposing a Stateful MCP Server on Cloud Run (n8n Playwright MCP Example)</a> · 文章 · 作者：h6o</li>
+<li><a href="https://dev.to/evanlausier/why-build-a-local-mcp-server-and-how-to-do-it-in-15-minutes-1423">Why Build a Local MCP Server (And How to Do It in 15 Minutes)</a> · 文章 · 作者：Evan Lausier</li>
+<li><a href="https://dev.to/alifar/n8n-to-show-microsoft-foundry-powered-agent-workflows-at-ignite-2026-4902">n8n to Show Microsoft Foundry-Powered Agent Workflows at Ignite 2026</a> · 文章 · 作者：Ali Farhat</li>
+<li><a href="https://dev.to/rudratosh/your-github-mcp-server-costs-55000-tokens-before-your-agent-reads-a-single-word-4eah">Your GitHub MCP server costs 55,000 tokens before your agent reads a single word.</a> · 文章 · 作者：Rudratosh Shastri</li>
+<li><a href="https://dev.to/synzen/n8n-zapier-or-a-python-script-how-to-choose-for-a-small-automation-1geh">n8n, Zapier or a Python script? How to choose for a small automation</a> · 文章 · 作者：Synzen</li>
+<li><a href="https://dev.to/gde/workshopgemini-cli-building-with-ai-2026-hands-on-with-gemini-cli-and-official-mcp-to-launch-a-296d">[Workshop][Gemini CLI] Building with AI 2026: Hands-on with Gemini CLI and Official MCP to Launch a Google Drive LINE Bot from Scratch</a> · 文章 · 作者：Evan Lin</li>
+<li><a href="https://dev.to/polliog/logtide-180-our-p95-was-wrong-metrics-rebuilt-plus-mcp-for-ai-agents-2fib">Logtide 1.8.0: Our p95 Was Wrong (Metrics Rebuilt, Plus MCP for AI Agents)</a> · 文章 · 作者：Polliog</li>
+<li><a href="https://dev.to/gde/teaching-codex-to-paint-a-stateful-image-editing-skill-built-on-geminis-interactions-api-and-mcp-26lc">Teaching Codex to Paint: A Stateful Image-Editing Skill Built on Gemini's Interactions API and MCP</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/megberts/i-connected-hermes-agent-to-a-live-mcp-server-with-59-tools-and-heres-what-it-actually-built-42m">I Connected Hermes Agent to a Live MCP Server with 59 Tools and Here's What It Actually Built</a> · 文章 · 作者：Michael Egberts</li>
+<li><a href="https://dev.to/hackceleration/building-an-ai-news-curator-with-n8n-claude-and-rss-feeds-fmm">Building an AI News Curator with n8n, Claude, and RSS Feeds</a> · 文章 · 作者：Hackceleration</li>
+<li><a href="https://dev.to/gde/mcp-a2a-ucp-ap2-confused-a-simple-map-of-ai-agent-protocols-november-2026-3ph">MCP, A2A, UCP, AP2... Confused? A Simple Map of AI Agent Protocols (November 2026)</a> · 文章 · 作者：Karthigayan Devan</li>
+<li><a href="https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka">Securing a TypeScript MCP Server with Keycloak and OAuth 2.0</a> · 文章 · 作者：Hadil Ben Abdallah</li>
+<li><a href="https://dev.to/aws-builders/mcp-token-cost-i-cut-my-mcp-server-from-15-tools-to-4-cek">MCP Token Cost: I Cut My MCP Server From 15 Tools to 4</a> · 文章 · 作者：Sarvar Nadaf</li>
+<li><a href="https://dev.to/nocturntools/steal-this-n8n-workflow-check-every-supplier-invoice-against-anaf-automatically-json-included-550c">Steal this n8n workflow: check every supplier invoice against ANAF automatically (JSON included)</a> · 文章 · 作者：Nocturn Tools</li>
+<li><a href="https://dev.to/amansuryavanshi-ai/building-997-reliable-n8n-workflows-the-validation-guide-59cn">Building 99.7% Reliable n8n Workflows: The Validation Guide</a> · 文章 · 作者：Aman Suryavanshi</li>
+<li><a href="https://dev.to/vivek_shetye/best-enterprise-mcp-gateway-for-your-ai-agents-in-2026-43hl">Best Enterprise MCP Gateway for Your AI Agents in 2026</a> · 文章 · 作者：Vivek Shetye</li>
+<li><a href="https://dev.to/devteam/congrats-to-the-notion-mcp-challenge-winners-28ab">Congrats to the Notion MCP Challenge Winners!</a> · 文章 · 作者：Jess Lee</li>
+<li><a href="https://dev.to/hosseinhezami/can-n8n-replace-your-backend-for-ai-workflows-3h64">Can n8n Replace Your Backend for AI Workflows?</a> · 文章 · 作者：Hossein Hezami</li>
+<li><a href="https://dev.to/udondan/running-docker-mcp-gateway-on-linux-without-docker-desktop-4da2">Running Docker MCP Gateway on Linux (Without Docker Desktop)</a> · 文章 · 作者：Daniel Schroeder</li>
+<li><a href="https://dev.to/kuroko1t/how-accessibility-tree-formatting-affects-token-cost-in-browser-mcps-n2a">How Accessibility Tree Formatting Affects Token Cost in Browser MCPs</a> · 文章 · 作者：kuroko</li>
+<li><a href="https://dev.to/gde/teaching-claude-code-to-paint-a-stateful-image-editing-skill-built-on-geminis-interactions-api-17g">Teaching Claude Code to Paint: A Stateful Image-Editing Skill Built on Gemini's Interactions API and MCP</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/thecodedaniel/i-built-an-mcp-that-publishes-your-blog-to-every-platform-with-one-sentence-to-claude-26li">I Built an MCP That Publishes Your Blog to Every Platform With One Sentence to Claude</a> · 文章 · 作者：Daniel Ainoko</li>
+<li><a href="https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n">Native WebMCP or a Polyfill? Build a Comparison You Can Trust</a> · 文章 · 作者：Raju Dandigam</li>
+<li><a href="https://dev.to/kaashviw3spaces/a-workflow-is-a-graph-an-execution-is-a-state-problem-the-hidden-complexity-of-n8n-327b">A Workflow Is a Graph. An Execution Is a State Problem: The Hidden Complexity of n8n.</a> · 文章 · 作者：Kaashvi</li>
+<li><a href="https://dev.to/gde/building-collaborative-ai-agent-ecosystems-a-deep-dive-into-adk-mcp-a2a-with-pokemon-4ceh">Building Collaborative AI Agent Ecosystems: A Deep Dive into ADK, MCP &amp; A2A with Pokemon</a> · 文章 · 作者：Falcon</li>
+<li><a href="https://dev.to/alifar/n8ns-ai-security-monitoring-guide-explains-how-to-detect-risks-in-ai-workflows-1ab">n8n’s AI Security Monitoring Guide Explains How to Detect Risks in AI Workflows</a> · 文章 · 作者：Ali Farhat</li>
+<li><a href="https://dev.to/googleworkspace/building-a-mcp-client-in-google-apps-script-53co">Building a MCP Client in Google Apps Script</a> · 文章 · 作者：Justin Poehnelt</li>
+<li><a href="https://dev.to/aws/dev-track-spotlight-building-scalable-self-orchestrating-ai-workflows-with-a2a-and-mcp-dev415-5bkn">DEV Track Spotlight: Building Scalable, Self-Orchestrating AI Workflows with A2A and MCP (DEV415)</a> · 文章 · 作者：Gunnar Grosch</li>
+<li><a href="https://dev.to/kike/post-mortem-building-a-local-mcp-server-for-codebase-memory-using-ollama-and-chromadb-3ilg">Post-Mortem: Building a Local MCP Server for Codebase Memory using Ollama and ChromaDB</a> · 文章 · 作者：Enrique Bruzual</li>
+<li><a href="https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2">Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)</a> · 文章 · 作者：Sylwia Laskowska</li>
+<li><a href="https://dev.to/debs_obrien/one-tool-call-instead-of-four-pages-adding-webmcp-to-my-site-29g7">One Tool Call Instead of Four Pages: Adding WebMCP to My Site</a> · 文章 · 作者：Debbie O'Brien</li>
+<li><a href="https://dev.to/wolfejam/i-built-a-lying-mcp-server-on-purpose-heres-how-you-catch-it-102g">&quot;I built a lying MCP server on purpose — here's how you catch it&quot;</a> · 文章 · 作者：wolfejam.dev</li>
+<li><a href="https://dev.to/ecap0/we-scanned-8-popular-mcp-servers-heres-what-we-found-3g65">We Scanned 8 Popular MCP Servers — Here's What We Found</a> · 文章 · 作者：ecap0</li>
+<li><a href="https://dev.to/sylwia-lask/mcp-is-dead-simple-and-thats-exactly-the-problem-5811">MCP Is Dead Simple. And That's Exactly the Problem</a> · 文章 · 作者：Sylwia Laskowska</li>
+<li><a href="https://dev.to/deathsaber/why-remote-mcp-servers-break-when-tools-touch-files-2em">Why Remote MCP Servers Break When Tools Touch Files</a> · 文章 · 作者：Aakash</li>
+<li><a href="https://dev.to/alexar76/we-attacked-our-own-mcp-firewall-with-its-source-code-open-14-of-17-attacks-got-through-now-2-of-2m7l">We attacked our own MCP firewall with its source code open. 14 of 17 attacks got through; now 2 of 23 do</a> · 文章 · 作者：Alex</li>
+<li><a href="https://dev.to/entechsolutions/race-conditions-in-n8n-ai-agent-workflows-and-the-fix-549d">Race Conditions in n8n AI Agent Workflows (and the Fix)</a> · 文章 · 作者：Andrey Tverdomed</li>
+<li><a href="https://dev.to/deshu/zapier-to-n8n-migration-cost-2026-self-hosted-setup-guide-3c02">Zapier to n8n Migration Cost: 2026 Self-Hosted Setup Guide</a> · 文章 · 作者：Deshu</li>
+<li><a href="https://dev.to/remoet/nobody-installs-your-mcp-server-the-ones-who-do-dont-use-it-18ka">Nobody installs your MCP server. The ones who do don't use it.</a> · 文章 · 作者：Carl-W</li>
+<li><a href="https://dev.to/vlotstroom/stop-re-reading-the-whole-sheet-a-push-sync-design-for-google-sheets-and-n8n-4jod">Stop re-reading the whole sheet: a push-sync design for Google Sheets and n8n</a> · 文章 · 作者：vlotstroom</li>
+<li><a href="https://dev.to/gde03/claude-code-beyond-the-prompt-part-4-your-first-mcp-server-give-claude-safe-hands-on-your-own-b8p">Claude Code, Beyond the Prompt — Part 4: Your First MCP Server (Give Claude Safe Hands on Your Own Tools)</a> · 文章 · 作者：Giulio D'Erme</li>
+<li><a href="https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b">Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely (PART1)</a> · 文章 · 作者：QuantumTechCoder</li>
+<li><a href="https://dev.to/mukundakatta/i-shipped-14-mcp-servers-this-week-gemma-4-changes-which-ones-matter-1klk">I shipped 14 MCP servers this week. Gemma 4 changes which ones matter.</a> · 文章 · 作者：Mukunda Rao Katta</li>
+<li><a href="https://dev.to/jonathanmeltonfusional/why-your-mcp-setup-keeps-timing-out-in-60-seconds-and-how-i-fixed-it-on-windows-367a">Why Your MCP Setup Keeps Timing Out in 60 Seconds (And How I Fixed It on Windows)</a> · 文章 · 作者：Jonathan Melton</li>
+<li><a href="https://dev.to/enjoy_kumawat/my-mcp-server-holds-two-api-keys-every-tool-call-runs-in-the-same-process-as-both-58a9">My MCP Server Holds Two API Keys. Every Tool Call Runs in the Same Process as Both.</a> · 文章 · 作者：Enjoy Kumawat</li>
+<li><a href="https://dev.to/terungwa-mzer/whos-auditing-your-ais-tools-building-an-iso-27001-ready-mcp-security-system-on-notion-mcp-338g">Building an ISO/IEC 27001-Ready MCP Security Scanner System on Notion MCP</a> · 文章 · 作者：Mzer Michael Terungwa</li>
+<li><a href="https://dev.to/ryantsuji/graph-rag-isnt-a-one-shot-anymore-the-case-for-agentic-graph-rag-mcps-1dj5">Graph RAG Isn't a One-Shot Anymore — The Case for Agentic Graph RAG MCPs</a> · 文章 · 作者：Ryosuke Tsuji</li>
+<li><a href="https://dev.to/lucasbrogni1/building-an-mcp-server-on-aws-lambda-complete-serverless-architecture-guide-56jm">Building an MCP Server on AWS Lambda: Complete Serverless Architecture Guide</a> · 文章 · 作者：Lucas Geovani Castro Brogni</li>
+<li><a href="https://dev.to/hosseinhezami/n8n-rag-mcp-designing-an-ai-workflow-that-knows-where-its-knowledge-comes-from-3nk3">n8n + RAG + MCP: Designing an AI Workflow That Knows Where Its Knowledge Comes From</a> · 文章 · 作者：Hossein Hezami</li>
+<li><a href="https://dev.to/aws/rediscovering-domain-driven-design-one-mcp-server-at-a-time-1i79">Rediscovering Domain-Driven Design, one MCP server at a time</a> · 文章 · 作者：Dennis Traub</li>
+<li><a href="https://dev.to/luckypipewrench/your-mcp-servers-tool-descriptions-are-an-attack-surface-37pj">Your MCP server's tool descriptions are an attack surface</a> · 文章 · 作者：Josh Waldrep</li>
+<li><a href="https://dev.to/ssukhpinder/mcp-c-per-request-client-capabilities-read-the-request-not-the-server-566m">MCP C# Per-Request Client Capabilities: Read the Request, Not the Server</a> · 文章 · 作者：Sukhpinder Singh</li>
+<li><a href="https://dev.to/infoxicator/just-give-them-the-tools-designing-mcp-servers-in-2026-part-2-1i03">MCP Won! Now What? Designing MCP Servers in 2026 (Part 2)</a> · 文章 · 作者：Ruben Casas</li>
+<li><a href="https://dev.to/frank_brsrk/i-open-sourced-a-4-agent-blood-panel-triage-workflow-on-heym-with-a-deterministic-python-safety-1bhn">I open-sourced a 4-agent blood-panel triage workflow on heym, with a deterministic Python safety gate that runs BEFORE any LLM token</a> · 文章 · 作者：Frank Brsrk</li>
+<li><a href="https://dev.to/thesnehamk/mcp-vs-api-explained-do-we-still-need-apis-after-mcp-2kkk">MCP vs. API Explained: Do We Still Need APIs After MCP?</a> · 文章 · 作者：Sneha M K</li>
+<li><a href="https://dev.to/copilotkit/bring-mcp-apps-into-your-own-app-with-copilotkit-ag-ui-258h">Bring MCP Apps into your OWN app with CopilotKit &amp; AG-UI</a> · 文章 · 作者：Anmol Baranwal</li>
+<li><a href="https://dev.to/arkforge-ceo/the-mcp-transparency-problem-when-your-agent-cant-show-its-work-3mg0">The MCP Transparency Problem: When Your Agent Can't Show Its Work</a> · 文章 · 作者：ArkForge</li>
+<li><a href="https://dev.to/solomonneas/i-built-7-mcp-servers-for-security-tools-the-protocol-was-the-easy-part-4137">I Built 7 MCP Servers for Security Tools. The Protocol Was the Easy Part.</a> · 文章 · 作者：Solomon Neas</li>
+<li><a href="https://dev.to/rollsolo/i-fault-injected-60-live-mcp-tool-failures-llms-lied-my-verifier-hit-a-38-false-positive-wall-4iac">I fault-injected 60 live MCP tool failures: LLMs lied, my verifier hit a 38% false-positive wall, and here is what fixed both</a> · 文章 · 作者：Sean Maxwell</li>
+<li><a href="https://dev.to/aws-builders/build-an-mcp-server-in-rust-with-rmcp-a-walk-through-41o3">Build an MCP server in Rust with rmcp: a walk-through 🦀</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/sylwia-lask/is-this-how-well-build-websites-soon-webmcp-live-demo--2e33">Is This How We'll Build Websites Soon? (webMCP Live Demo 🚀)</a> · 文章 · 作者：Sylwia Laskowska</li>
+<li><a href="https://dev.to/gde/nano-banana-2-lite-revisited-mcp-20-the-new-interactions-api-and-three-agent-clis-37g5">Nano Banana 2 Lite, Revisited: MCP 2.0, the New Interactions API, and Three Agent CLIs</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/binushefieldshifani/designing-mcp-tools-for-a-7b-model-not-a-70b-one-4ffg">Designing MCP Tools for a 7B Model, Not a 70B One</a> · 文章 · 作者：Binu Shefield Shifani</li>
+<li><a href="https://dev.to/sholajegede/how-to-build-a-secure-mcp-server-for-ai-agents-551g">How to Build a Secure MCP Server for AI Agents</a> · 文章 · 作者：Shola Jegede</li>
+<li><a href="https://dev.to/eugeniya_ivanova_4a58eadc/my-mcp-integration-got-rejected-almost-nothing-in-the-server-had-to-change-npb">My MCP integration got rejected. Almost nothing in the server had to change.</a> · 文章 · 作者：Eugeniya Ivanova</li>
+<li><a href="https://dev.to/prashant_patil_9e62d3fa8a/i-just-wanted-claude-to-stop-hallucinating-my-nuget-apis-somehow-i-ended-up-building-a-full-c-dev-12om">MCP server for C# development with real NuGet reflection</a> · 文章 · 作者：Prashant Patil</li>
+<li><a href="https://dev.to/gde/harnessing-google-workspace-mcp-servers-with-google-apps-script-4ikl">Harnessing Google Workspace MCP Servers with Google Apps Script</a> · 文章 · 作者：Tanaike</li>
+<li><a href="https://dev.to/bcncodeschool/common-n8n-ai-workflow-errors-and-how-to-fix-them-2mg4">Common n8n AI Workflow Errors and How to Fix Them</a> · 文章 · 作者：George K.</li>
+<li><a href="https://dev.to/aws/once-upon-agentic-ai-part-2-develop-your-own-mcp-server-and-cast-its-tools-from-strands-agents-9ob">Once Upon Agentic AI (Part 2): Develop your own MCP server and cast its tools from Strands Agents</a> · 文章 · 作者：TheWitcherish</li>
+<li><a href="https://dev.to/amandamartindev/how-i-added-experimental-mcp-apps-support-to-apollo-mcp-server-with-goose-2hjl">How I added experimental MCP Apps support to Apollo MCP Server with Goose</a> · 文章 · 作者：Amanda</li>
+<li><a href="https://dev.to/aws-espanol/cli-vs-mcp-guia-para-agentes-en-produccion-2dkc">CLI vs MCP: guía para agentes en producción</a> · 文章 · 作者：ricardoceci</li>
+<li><a href="https://dev.to/0coceo/i-built-a-tool-that-grades-mcp-servers-notions-got-an-f-96p">I Built a Tool That Grades MCP Servers. Notion's Got an F.</a> · 文章 · 作者：0coCeo</li>
+<li><a href="https://dev.to/aws-builders/blocking-an-ai-agents-shortcuts-with-tools-what-verifying-code-comments-taught-me-about-steering-i90">Blocking an AI agent's shortcuts with tools: what verifying code comments taught me about steering and MCP</a> · 文章 · 作者：Kento IKEDA</li>
+<li><a href="https://dev.to/gartox/my-clients-explain-automations-in-rambling-whatsapp-voice-notes-now-my-laptop-answers-with-an-n8n-4dj0">My clients explain automations in rambling WhatsApp voice notes. Now my laptop answers with an n8n workflow</a> · 文章 · 作者：Jesus Manuel Garcia Torres</li>
+<li><a href="https://dev.to/dvddpl/i-didnt-get-mcp-until-i-built-one-20c5">I Didn’t Get MCP Until I Built One</a> · 文章 · 作者：Davide de Paolis</li>
+<li><a href="https://dev.to/hosseinhezami/your-n8n-workflow-has-40-nodes-should-any-of-them-be-an-ai-agent-14bk">Your n8n Workflow Has 40 Nodes. Should Any of Them Be an AI Agent?</a> · 文章 · 作者：Hossein Hezami</li>
+<li><a href="https://dev.to/hosseinhezami/architecting-a-human-in-the-loop-ai-support-agent-with-n8n-and-laravel-40nc">Architecting a Human-in-the-Loop AI Support Agent with n8n and Laravel</a> · 文章 · 作者：Hossein Hezami</li>
+<li><a href="https://dev.to/hosseinhezami/how-i-would-design-an-n8n-ai-system-that-can-recover-from-its-own-failures-2b3g">How I Would Design an n8n AI System That Can Recover From Its Own Failures</a> · 文章 · 作者：Hossein Hezami</li>
+<li><a href="https://dev.to/gde/fastmcp-is-now-mcpserver-migrating-a-python-mcp-server-to-the-mcp-sdk-2x-2nhj">FastMCP Is Now MCPServer: Migrating a Python MCP Server to the MCP SDK 2.x</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/gde/nano-banana-2-lite-in-kiro-cli-3-mcp-20-the-new-interactions-api-and-headless-permissions-3faj">Nano Banana 2 Lite in Kiro CLI 3: MCP 2.0, the New Interactions API, and Headless Permissions</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/chandan_kumar_04fbeac3907/how-i-reply-to-indiamart-leads-in-under-a-minute-with-n8n-whatsapp-and-a-google-sheet-1b9l">How I reply to IndiaMART leads in under a minute with n8n, WhatsApp and a Google Sheet</a> · 文章 · 作者：Chandan Kumar</li>
+<li><a href="https://dev.to/gde/workspace-mcp-at-general-availability-deploying-and-configuring-it-with-claude-code-12cl">Workspace MCP at General Availability: Deploying and Configuring It With Claude Code</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/bengreenberg/your-agent-has-a-side-door-testing-mcp-policy-beyond-the-tool-list-1699">Your Agent Has a Side Door: Testing MCP Policy Beyond the Tool List</a> · 文章 · 作者：Ben Greenberg</li>
+<li><a href="https://dev.to/cortexflow_tech/fix-duplicate-orders-and-charges-from-webhook-retries-in-n8n-idempotency-gate-pattern-2af5">Fix Duplicate Orders and Charges from Webhook Retries in n8n (Idempotency Gate Pattern)</a> · 文章 · 作者：CortexFlow</li>
+<li><a href="https://dev.to/kike/mcp-just-went-stateless-and-broke-half-the-ecosystem-here-is-my-fix-46j1">MCP Just Went Stateless and &quot;Broke&quot; Half the Ecosystem: Here Is My Fix</a> · 文章 · 作者：Enrique Bruzual</li>
+<li><a href="https://dev.to/tariq_osmani/how-to-replace-an-n8n-workflow-with-claude-code-step-by-step-3a9h">How to Replace an n8n Workflow with Claude Code (Step by Step)</a> · 文章 · 作者：Tariq Osmani</li>
+<li><a href="https://dev.to/dannwaneri/mcp-just-landed-on-your-phone-what-google-ai-edge-gallery-actually-does-1567">MCP Just Landed on Your Phone: What Google AI Edge Gallery Actually Does</a> · 文章 · 作者：Daniel Nwaneri</li>
+<li><a href="https://dev.to/gde/lookers-native-mcp-server-with-claude-code-11j8">Looker's Native MCP Server with Claude Code</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/gde/mcp-development-with-rust-and-gemini-cli-5emd">MCP Development with Rust and Gemini CLI</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/gde/the-connected-agent-scaling-antigravity-20-with-google-cloud-data-services-and-model-context-bk0">The Connected Agent: Scaling Antigravity 2.0 with Google Cloud Data Services and Model Context Protocol</a> · 文章 · 作者：Saurabh Mishra</li>
+<li><a href="https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45">I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely</a> · 文章 · 作者：QuantumTechCoder</li>
+<li><a href="https://dev.to/gde/gemma-4-in-rust-on-torchtpu-a-native-tpu-rig-with-pyo3-and-mcp-47j1">Gemma 4 in Rust on TorchTPU: A Native TPU Rig With PyO3 and MCP</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/vietautomation/closed-won-to-kickoff-in-one-workflow-a-client-onboarding-handoff-automation-in-n8n-2026-4aic">Closed-Won to Kickoff in One Workflow: A Client Onboarding Handoff Automation in n8n (2026)</a> · 文章 · 作者：Viet Automation</li>
+<li><a href="https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai">Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation</a> · 文章 · 作者：Raju Dandigam</li>
+<li><a href="https://dev.to/aws/from-local-mcp-server-to-aws-deployment-in-two-commands-ag4">From Local MCP Server to AWS Deployment in Two Commands</a> · 文章 · 作者：Dennis Traub</li>
+<li><a href="https://dev.to/riferrei/the-seven-deadly-sins-of-mcp-operational-sins-1892">The Seven Deadly Sins of MCP: Operational Sins</a> · 文章 · 作者：Ricardo Ferreira</li>
+<li><a href="https://dev.to/devxtools/an-n8n-lead-form-hubspot-slack-workflow-that-doesnt-create-duplicates-free-template-4p4n">An n8n lead-form HubSpot Slack workflow that doesn't create duplicates (free template)</a> · 文章 · 作者：DevX</li>
+<li><a href="https://dev.to/donnyb369422e67b98e4b668da/mcp-spine-v025-i-built-a-full-middleware-stack-for-mcp-tool-calls-49h7">MCP Spine v0.2.5: I Built a Full Middleware Stack for MCP Tool Calls</a> · 文章 · 作者：Donnyb369</li>
+<li><a href="https://dev.to/gde/an-mcp-tool-call-can-resolve-and-still-fail-52kc">An MCP Tool Call Can Resolve and Still Fail</a> · 文章 · 作者：Raju Dandigam</li>
+<li><a href="https://dev.to/gde/wiring-the-reasoning-loop-gemini-neo4j-mcp-for-multi-hop-ai-agents-51p9">Wiring the Reasoning Loop: Gemini + Neo4j + MCP for Multi-Hop AI Agents</a> · 文章 · 作者：Saurabh Mishra</li>
+<li><a href="https://dev.to/gde/an-mi300x-over-mcp-what-the-matrix-cores-execute-and-what-they-dont-1me9">An MI300X Over MCP: What the Matrix Cores Execute, and What They Don't</a> · 文章 · 作者：xbill</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

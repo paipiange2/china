@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>机器人导航与操作 · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="机器人导航与操作">机器人导航与操作</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E8%BF%9B%E9%98%B6">进阶 (5)</a> · <a href="#%E9%AB%98%E7%BA%A7">高级 (56)</a> · <a href="#%E4%B8%93%E5%AE%B6">专家 (728)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (134)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://github.com/DanielChappuis/reactphysics3d">reactphysics3d</a> · 仓库 · 作者：DanielChappuis</li>
+<li><a href="https://github.com/ahundt/grl">grl</a> · 仓库 · 作者：ahundt</li>
+<li><a href="https://github.com/autorally/autorally">autorally</a> · 仓库 · 作者：autorally</li>
+<li><a href="https://moveit.picknik.ai/main/doc/tutorials/quickstart_in_rviz/quickstart_in_rviz_tutorial.html">MoveIt Quickstart in RViz - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://docs.nav2.org/lyrical/getting_started/quickstart/quickstart/">Nav2 Quickstart</a> · 文档 · 作者：Nav2 Project</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="高级">高级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://manipulation.csail.mit.edu/pose.html">Ch. 4 - Geometric Pose Estimation</a> · 文档 · 作者：Russ Tedrake</li>
+<li><a href="https://manipulation.csail.mit.edu/clutter.html">Ch. 5 - Bin Picking</a> · 文档 · 作者：Russ Tedrake</li>
+<li><a href="https://manipulation.csail.mit.edu/trajectories.html">Ch. 6 - Motion Planning</a> · 文档 · 作者：Russ Tedrake</li>
+<li><a href="https://manipulation.csail.mit.edu/force.html">Ch. 8 - Manipulator Control</a> · 文档 · 作者：Russ Tedrake</li>
+<li><a href="https://manipulation.csail.mit.edu/Fall2020/pset3/pset3_pick_and_place.html">pset3_pick_and_place</a> · 课程 · 作者：MIT CSAIL</li>
+<li><a href="https://manipulation.csail.mit.edu/pick.html">Ch. 3 - Basic Pick and Place</a> · 文档 · 作者：Russ Tedrake</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/motion_planning_pipeline/motion_planning_pipeline_tutorial.html">Motion Planning Pipeline</a> · 文档 · 作者：MoveIt Project</li>
+<li><a href="https://moveit.picknik.ai/main/doc/tutorials/planning_around_objects/planning_around_objects.html">Planning Around Objects - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://docs.nav2.org/jazzy/tutorials/plugin_tutorials/writing_new_bt_plugin/">Writing a New Behavior Tree Plugin</a> · 文档 · 作者：Nav2 Project</li>
+<li><a href="https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_gps/navigation2_with_gps/">Navigating using GPS Localization - Nav2 Docs</a> · 课程 · 作者：Nav2</li>
+<li><a href="https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_keepout_filter/navigation2_with_keepout_filter/">Navigating with Keepout Zones - Nav2 Docs</a> · 课程 · 作者：Nav2</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/move_group_interface/move_group_interface_tutorial.html">Move Group C++ Interface - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/motion_planning_api/motion_planning_api_tutorial.html">Motion Planning API - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/ompl_interface/ompl_interface_tutorial.html">OMPL Planner - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/realtime_servo/realtime_servo_tutorial.html">Realtime Servo - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/planning_scene_ros_api/planning_scene_ros_api_tutorial.html">Planning Scene ROS API - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/hybrid_planning/hybrid_planning_tutorial.html">Hybrid Planning - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/robot_model_and_robot_state/robot_model_and_robot_state_tutorial.html">Robot Model and Robot State - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/moveit_grasps/moveit_grasps_tutorial.html">MoveIt Grasps - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/subframes/subframes_tutorial.html">Subframes - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_slam/navigation2_with_slam/">Navigating while Mapping (SLAM) - Nav2 Docs</a> · 课程 · 作者：Nav2</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/time_parameterization/time_parameterization_tutorial.html">Time Parameterization - MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/setup_assistant/setup_assistant_tutorial.html">MoveIt Setup Assistant — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_sam3_semantic_segmentation/navigation2_with_sam3_semantic_segmentation/">Navigating with Semantic Segmentation (SAM3, AMD Strix Halo) - Nav2 Docs</a> · 文档 · 作者：Nav2</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/motion_planning_python_api/motion_planning_python_api_tutorial.html">Motion Planning Python API — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_vector_objects/navigation2_with_vector_objects/">Navigating with Vector Objects - Nav2 Docs</a> · 文档 · 作者：Nav2</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/moveit_cpp/moveitcpp_tutorial.html">MoveItCpp Tutorial — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://docs.nav2.org/rolling/tutorials/general_tutorials/route_server_tools/navigation2_route_tool/navigation2_route_tool/">Using the Nav2 Route Tool - Nav2 Docs</a> · 文档 · 作者：Nav2</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/controller_configuration/controller_configuration_tutorial.html">Low Level Controllers — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/visualizing_collisions/visualizing_collisions_tutorial.html">Visualizing Collisions — MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/mobile_base_arm/mobile_base_arm_tutorial.html">Planning For Differential-Drive Mobile Base and an Arm — MoveIt Documentation: Rolling documentation</a> · 课程 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/planning_scene/planning_scene_tutorial.html">Planning Scene — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/planning_scene_monitor/planning_scene_monitor_tutorial.html">Planning Scene Monitor — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/creating_moveit_plugins/plugin_tutorial.html">Creating MoveIt Plugins — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/planning_with_approximated_constraint_manifolds/planning_with_approximated_constraint_manifolds_tutorial.html">Planning with Approximated Constraint Manifolds — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/moveit_deep_grasps/moveit_deep_grasps_tutorial.html">MoveIt Deep Grasps — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/bullet_collision_checker/bullet_collision_checker.html">Using Bullet for Collision Checking — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/jupyter_notebook_prototyping/jupyter_notebook_prototyping_tutorial.html">Jupyter Notebook Prototyping — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/urdf_srdf/urdf_srdf_tutorial.html">URDF and SRDF — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/ikfast/ikfast_tutorial.html">IKFast Kinematics Solver — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/kinematics_configuration/kinematics_configuration_tutorial.html">Kinematics Configuration — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/trajopt_planner/trajopt_planner_tutorial.html">TrajOpt Planner — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/planning_adapters/planning_adapters_tutorial.html">Planning Adapter Tutorials — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/examples/dual_arms/dual_arms_tutorial.html">Dual Arms with MoveIt — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/how_to_guides/kinematics_cost_function/kinematics_cost_function_tutorial.html">Kinematics Cost Functions — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/how_to_guides/moveit_configuration/moveit_configuration_tutorial.html">MoveIt Configuration — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/how_to_guides/moveit_launch_files/moveit_launch_files_tutorial.html">Launch Files in MoveIt — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/how_to_guides/chomp_planner/chomp_planner_tutorial.html">Using CHOMP Planner — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/how_to_guides/parallel_planning/parallel_planning_tutorial.html">Running Multiple Planning Pipelines in Parallel with MoveItCpp — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/how_to_guides/isaac_panda/isaac_panda_tutorial.html">How To Command Simulated Isaac Robot — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/how_to_guides/pick_ik/pick_ik_tutorial.html">pick_ik Kinematics Solver — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/how_to_guides/trac_ik/trac_ik_tutorial.html">TRAC-IK Kinematics Solver — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/how_to_guides/benchmarking/benchmarking_tutorial.html">How to benchmark your planning pipeline — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://moveit.picknik.ai/main/doc/how_to_guides/trajectory_cache/trajectory_cache_tutorial.html">Fuzzy-Matching Trajectory Cache - Quickstart Guide — MoveIt Documentation: Rolling documentation</a> · 文档 · 作者：MoveIt</li>
+<li><a href="https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_stvl/">Using an External Costmap Plugin (STVL) - Nav2 Docs</a> · 文档 · 作者：Nav2</li>
+<li><a href="https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_zone_parameter_filter/">Navigating with Zone Parameter Overrides - Nav2 Docs</a> · 文档 · 作者：Nav2</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="专家">专家</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/training/modules/image-classification-azure-sphere/">Image classification using Azure Sphere - Training | Microsoft Learn</a> · 课程</li>
+<li><a href="https://github.com/PX4/PX4-user_guide/blob/HEAD/en/advanced/computer_vision.md">Computer Vision (Optical Flow, MoCap, VIO, Avoidance)</a> · 文档 · 作者：PX4</li>
+<li><a href="https://github.com/PX4/PX4-user_guide/blob/HEAD/en/advanced/realsense_intel_driver.md">Installing driver on Ubuntu for Intel RealSense R200</a> · 文档 · 作者：PX4</li>
+<li><a href="https://github.com/PX4/PX4-user_guide/blob/HEAD/en/camera/camera_intel_realsense_t265_vio.md">Intel® RealSense™ Tracking Camera T265 (VIO)</a> · 文档 · 作者：PX4</li>
+<li><a href="https://github.com/PX4/PX4-user_guide/blob/HEAD/en/computer_vision/motion_capture.md">Motion Capture (MoCap)</a> · 文档 · 作者：PX4</li>
+<li><a href="https://github.com/ArduPilot/ardupilot_wiki/blob/HEAD/common/source/docs/common-3DR_Control_Zero_OEM_G.rst">Analog Inputs</a> · 文档 · 作者：ArduPilot</li>
+<li><a href="https://github.com/orocos/orocos_kinematics_dynamics">orocos_kinematics_dynamics</a> · 仓库 · 作者：orocos</li>
+<li><a href="https://github.com/RobotControlStack/robot-control-stack">robot-control-stack</a> · 仓库 · 作者：RobotControlStack</li>
+<li><a href="https://github.com/neka-nat/kinpy">kinpy</a> · 仓库 · 作者：neka-nat</li>
+<li><a href="https://github.com/TriPed-Robot/trip_kinematics">trip_kinematics</a> · 仓库 · 作者：TriPed-Robot</li>
+<li><a href="https://github.com/MurpheyLab/trep">trep</a> · 仓库 · 作者：MurpheyLab</li>
+<li><a href="https://github.com/RobotLocomotion/drake">drake</a> · 仓库 · 作者：RobotLocomotion</li>
+<li><a href="https://github.com/CX-ArtLab/BoopFace">BoopFace</a> · 仓库 · 作者：CX-ArtLab</li>
+<li><a href="https://github.com/FlashCat-Jordan/Flashduck">Flashduck</a> · 仓库 · 作者：FlashCat-Jordan</li>
+<li><a href="https://github.com/UIseries/ai-robot">ai-robot</a> · 仓库 · 作者：UIseries</li>
+<li><a href="https://github.com/littleblack650/black_first">black_first</a> · 仓库 · 作者：littleblack650</li>
+<li><a href="https://arxiv.org/abs/2606.06627">What Matters When Cotraining Robot Manipulation Policies on Everyday Human Videos?</a> · 论文 · 作者：Richard Li</li>
+<li><a href="https://arxiv.org/abs/2602.01067">A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation</a> · 论文 · 作者：Fanqi Lin</li>
+<li><a href="https://arxiv.org/abs/2603.28545">ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation</a> · 论文 · 作者：Yu Sun</li>
+<li><a href="https://arxiv.org/abs/2606.22756">HERCULES: An Open-Source Simulation Framework for Heterogeneous Multi-Robot SLAM, Collaborative Perception, and Exploration</a> · 论文 · 作者：Sandilya Sai Garimella</li>
+<li><a href="https://arxiv.org/abs/2612.40204">NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements</a> · 论文 · 作者：Aniket Gupta</li>
+<li><a href="https://arxiv.org/abs/2510.23057">Seq-DeepIPC: Sequential Sensing for End-to-End Control in Legged Robot Navigation</a> · 论文 · 作者：Oskar Natan</li>
+<li><a href="https://github.com/personalrobotics/aikido">aikido</a> · 仓库</li>
+<li><a href="https://github.com/PX4/PX4-user_guide/blob/HEAD/en/computer_vision/collision_prevention.md">Collision Prevention</a> · 文档 · 作者：PX4</li>
+<li><a href="https://github.com/PX4/PX4-user_guide/blob/HEAD/en/complete_vehicles_mc/px4_vision_kit.md">PX4 Vision Autonomy Development Kit</a> · 文档 · 作者：PX4</li>
+<li><a href="https://github.com/PX4/PX4-user_guide/blob/HEAD/en/computer_vision/path_planning_interface.md">Path Planning Interface</a> · 文档 · 作者：PX4</li>
+<li><a href="https://github.com/PX4/PX4-user_guide/blob/HEAD/en/msg_docs/NeuralControl.md">NeuralControl (UORB message)</a> · 文档 · 作者：PX4</li>
+<li><a href="https://github.com/PX4/PX4-user_guide/blob/HEAD/en/ros2/px4_ros2_navigation_interface.md">PX4 ROS 2 Navigation Interface</a> · 文档 · 作者：PX4</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/GUI_tutorial.md">Understanding the GUI</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/Manipulating_models.md">Manipulating Models</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/Model_insertion_fuel.md">Model Insertion from Fuel</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/migration_from_ignition.md">Migration Guide</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/building_robot.md">Building your own robot</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/hotkeys.md">Gazebo Keyboard Shortcuts</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/install.md">Gazebo Garden</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/install_osx.md">Binary Installation on MacOS</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/install_osx_src.md">Source Installation on macOS</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/install_ubuntu.md">Binary Installation on Ubuntu</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/install_ubuntu_src.md">Source Installation on Ubuntu</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/install_windows_src.md">Source Installation on Windows 10</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/install_windows.md">Binary Installation on Windows 10</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/moving_robot.md">Moving the robot</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/comparison.md">Feature comparison</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/sdf_worlds.md">SDF worlds</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/spawn_urdf.md">Spawn URDF</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/web_visualization.md">Overview</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/harmonic/install_windows.md">Binary Installation on Windows 10/11</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/harmonic/install_windows_src.md">Source Installation on Windows 10 or 11</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/harmonic/install.md">Gazebo Harmonic</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/gazebosim/docs/blob/HEAD/garden/troubleshooting.md">Troubleshooting</a> · 文档 · 作者：gazebosim</li>
+<li><a href="https://github.com/moveit/moveit2_tutorials/blob/HEAD/doc/examples/jupyter_notebook_prototyping/src/moveit_notebook_tutorial.ipynb">Introduction</a> · 文档 · 作者：moveit</li>
+<li><a href="https://github.com/moveit/moveit2/blob/HEAD/doc/DISTRO_COMPAT_POLICY.md">Distro Compatibility Policy</a> · 文档 · 作者：moveit</li>
+<li><a href="https://github.com/moveit/moveit2/blob/HEAD/doc/MIGRATION_GUIDE.md">MoveIt 2 Migration Guide</a> · 文档 · 作者：moveit</li>
+<li><a href="https://github.com/huggingface/lerobot/blob/HEAD/docs/source/integrate_mobile_robot.mdx">Adding a Mobile Robot</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/lerobot/blob/HEAD/docs/source/il_robots.mdx">Imitation Learning on Real-World Robots</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/lerobot/blob/HEAD/docs/source/processors_robots_teleop.mdx">Processors for Robots and Teleoperators</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/lerobot/blob/HEAD/docs/source/lerobot-dataset-v3.mdx">LeRobotDataset v3.0</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/lerobot/blob/HEAD/docs/source/robotwin.mdx">RoboTwin 2.0</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/lerobot/blob/HEAD/docs/source/third_party_robots.mdx">Third-Party Robots &amp; Teleoperators</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/lerobot/blob/HEAD/src/lerobot/policies/fastwam/wan/README.md">FastWAM `wan` package</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/lerobot/blob/HEAD/src/lerobot/templates/lerobot_rewardmodel_modelcard_template.md">Reward Model Card for {{ model_name | default(&quot;Reward Model ID&quot;, true) }}</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/lerobot/blob/HEAD/src/lerobot/templates/lerobot_modelcard_template.md">Model Card for {{ model_name | default(&quot;Model ID&quot;, true) }}</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/jrl-umi3218/Tasks">jrl-umi3218/Tasks</a> · 仓库 · 作者：jrl-umi3218</li>
+<li><a href="https://github.com/jrl-umi3218/RBDyn">jrl-umi3218/RBDyn</a> · 仓库 · 作者：jrl-umi3218</li>
+<li><a href="https://github.com/ceres-solver/ceres-solver">ceres-solver</a> · 仓库 · 作者：ceres-solver</li>
+<li><a href="https://github.com/flexible-collision-library/fcl">flexible-collsion-library</a> · 仓库 · 作者：flexible-collision-library</li>
+<li><a href="https://github.com/pantor/ruckig">ruckig</a> · 仓库 · 作者：pantor</li>
+<li><a href="https://github.com/roboticslibrary/rl">rl</a> · 仓库 · 作者：roboticslibrary</li>
+<li><a href="https://github.com/uw-biorobotics/IKBT">IKBT</a> · 仓库 · 作者：uw-biorobotics</li>
+<li><a href="https://github.com/personalrobotics/ssik">ssik</a> · 仓库 · 作者：personalrobotics</li>
+<li><a href="https://github.com/mithi/hexapod">hexapod</a> · 仓库 · 作者：mithi</li>
+<li><a href="https://github.com/ai-winter/ros_motion_planning">ROS Motion Planning</a> · 仓库 · 作者：ai-winter</li>
+<li><a href="https://github.com/autonomous-ai/physical-ai">physical-ai</a> · 仓库 · 作者：autonomous-ai</li>
+<li><a href="https://github.com/dyno-lang/dyno">dyno</a> · 仓库 · 作者：dyno-lang</li>
+<li><a href="https://github.com/justxor/robotics-roadmap-2026">robotics-roadmap-2026</a> · 仓库 · 作者：justxor</li>
+<li><a href="https://github.com/buke18/robomaster-soldier-robot">robomaster-soldier-robot</a> · 仓库 · 作者：buke18</li>
+<li><a href="https://github.com/fraisasghar/Self-Balancing-Autonomous-Robot-with-Line-Following-and-Obstacle-Avoidance">Self-Balancing-Autonomous-Robot-with-Line-Following-and-Obstacle-Avoidance</a> · 仓库 · 作者：fraisasghar</li>
+<li><a href="https://github.com/indunet/robot-bus">robot-bus</a> · 仓库 · 作者：indunet</li>
+<li><a href="https://github.com/lora-db/lora">lora</a> · 仓库 · 作者：lora-db</li>
+<li><a href="https://github.com/ioai-tech/lerobot-studio">lerobot-studio</a> · 仓库 · 作者：ioai-tech</li>
+<li><a href="https://arxiv.org/abs/2611.39508">Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies</a> · 论文 · 作者：Anupam Pani</li>
+<li><a href="https://arxiv.org/abs/2609.24411">Zeva-Ego: Egocentric Mid-Training with In-Context Causal Learning for Robot Manipulation</a> · 论文 · 作者：Bingjia Huang</li>
+<li><a href="https://arxiv.org/abs/2608.13049">H2R-Bench: Benchmarking Human-to-Robot Manipulation Video Generation in World Models</a> · 论文 · 作者：Dingyi Rong</li>
+<li><a href="https://arxiv.org/abs/2611.29338">A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation</a> · 论文 · 作者：Meng-Hao Guo</li>
+<li><a href="https://arxiv.org/abs/2612.35137">SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation</a> · 论文 · 作者：Pengteng Li</li>
+<li><a href="https://arxiv.org/abs/2607.15641">IMBench: A Benchmark for Intuitive Robotic Manipulation</a> · 论文 · 作者：Anurag Maurya</li>
+<li><a href="https://arxiv.org/abs/2607.08639">Native Video-Action Pretraining for Generalizable Robot Control</a> · 论文 · 作者：Qihang Zhang</li>
+<li><a href="https://arxiv.org/abs/2610.30051">From Reasoning to Action: Benchmarking Frontier AI Models on LIBERO-10 Robot Manipulation Tasks</a> · 论文 · 作者：May Espinola</li>
+<li><a href="https://arxiv.org/abs/2612.25287">RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents</a> · 论文 · 作者：RUABench Team</li>
+<li><a href="https://huggingface.co/datasets/hcltech-robotics/iwibench">hcltech-robotics/iwibench</a> · 论文 · 作者：hcltech-robotics</li>
+<li><a href="https://huggingface.co/datasets/apairo-robotics/tartandrive_offroad">apairo-robotics/tartandrive_offroad</a> · 论文 · 作者：apairo-robotics</li>
+<li><a href="https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-Teleop-GR1">nvidia/PhysicalAI-Robotics-GR00T-Teleop-GR1</a> · 论文 · 作者：nvidia</li>
+<li><a href="https://huggingface.co/datasets/LingYu-Robotics/lingyu-realworld-robotics-dataset">LingYu-Robotics/lingyu-realworld-robotics-dataset</a> · 论文 · 作者：LingYu-Robotics</li>
+<li><a href="https://huggingface.co/datasets/introvoyz041/PhysicalAI-Robotics-Open-H-Embodiment">introvoyz041/PhysicalAI-Robotics-Open-H-Embodiment</a> · 论文 · 作者：introvoyz041</li>
+<li><a href="https://huggingface.co/datasets/sini-21/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim">sini-21/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim</a> · 论文 · 作者：sini-21</li>
+<li><a href="https://huggingface.co/datasets/reactive-labs/dexterous-robot-manipulation">reactive-labs/dexterous-robot-manipulation</a> · 论文 · 作者：reactive-labs</li>
+<li><a href="https://huggingface.co/datasets/Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim">Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim</a> · 论文 · 作者：Rooftech650</li>
+<li><a href="https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-PhysicalAssets-VoMP">nvidia/PhysicalAI-Robotics-PhysicalAssets-VoMP</a> · 论文 · 作者：nvidia</li>
+<li><a href="https://huggingface.co/datasets/tars-robotics/WIYH">tars-robotics/WIYH</a> · 论文 · 作者：tars-robotics</li>
+<li><a href="https://huggingface.co/datasets/open-agentic-robotics/OpenAgenticRobotics">open-agentic-robotics/OpenAgenticRobotics</a> · 论文 · 作者：open-agentic-robotics</li>
+<li><a href="https://huggingface.co/datasets/unileon-robotics/community-suspicious-samples">unileon-robotics/community-suspicious-samples</a> · 论文 · 作者：unileon-robotics</li>
+<li><a href="https://huggingface.co/blog/adding-mcp-tools-to-reachy-mini">Adding MCP Tools to Reachy Mini</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/async-robot-inference">Asynchronous Robot Inference: Decoupling Action Prediction and Execution</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://arxiv.org/abs/2606.26047">Learning Robot Visual Navigation in Crowds via Intention-Aware Scene Representations</a> · 论文 · 作者：Han Bao</li>
+<li><a href="https://arxiv.org/abs/2606.18112">Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System</a> · 论文 · 作者：Jiazhao Zhang</li>
+<li><a href="https://arxiv.org/abs/2605.27582">Uni-LaViRA: Language-Vision-Robot Actions Translation for Unified Embodied Navigation</a> · 论文 · 作者：Hongyu Ding</li>
+<li><a href="https://arxiv.org/abs/2611.31098">Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation</a> · 论文 · 作者：Jinzhong Gu</li>
+<li><a href="https://arxiv.org/abs/2608.05674">JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment</a> · 论文 · 作者：RA Team</li>
+<li><a href="https://arxiv.org/abs/2606.03134">How Visible Are Silent Manipulation Failures? An Observability Study of False-Success Detection in Simulated Robot Episodes</a> · 论文 · 作者：Aarav Bedi</li>
+<li><a href="https://arxiv.org/abs/2611.07272">VREgo: Consumer VR Headsets for Learning Robot Manipulation from Egocentric Demonstrations</a> · 论文 · 作者：Liuchuan Yu</li>
+<li><a href="https://arxiv.org/abs/2606.16690">PATCH: Action-Chunk-Conditioned Latent Patch Innovation Monitoring for Robot Manipulation</a> · 论文 · 作者：Yanan Zhou</li>
+<li><a href="https://arxiv.org/abs/2604.20348">Bimanual Robot Manipulation via Multi-Agent In-Context Learning</a> · 论文 · 作者：Alessio Palma</li>
+<li><a href="https://arxiv.org/abs/2510.15189">RM-RL: Role-Model Reinforcement Learning for Precise Robot Manipulation</a> · 论文 · 作者：Xiangyu Chen</li>
+<li><a href="https://arxiv.org/abs/2608.26821">TemporalFlow-VLA: Learning Physically Grounded Execution History for Long-Horizon Robot Manipulation</a> · 论文 · 作者：Jiarui Yang</li>
+<li><a href="https://arxiv.org/abs/2611.12885">World In-Context Learning for Agentic Robot Manipulation</a> · 论文 · 作者：Heng Fang</li>
+<li><a href="https://arxiv.org/abs/2612.45387">Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation</a> · 论文 · 作者：Yu-Yang Sheng</li>
+<li><a href="https://arxiv.org/abs/2611.32238">Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation</a> · 论文 · 作者：Kaipeng Fang</li>
+<li><a href="https://arxiv.org/abs/2610.09309">Predicted Futures Are Not Enough: Learning Executable Goals for Robot Manipulation</a> · 论文 · 作者：Tzu-Yu Chuang</li>
+<li><a href="https://arxiv.org/abs/2610.02788">Skill2Real: Agentic Skill Learning for Zero-Shot Sim-to-Real Robot Manipulation</a> · 论文 · 作者：Xincheng He</li>
+<li><a href="https://arxiv.org/abs/2606.00054">From Human Videos to Robot Manipulation: A Survey on Scalable Vision-Language-Action Learning with Human-Centric Data</a> · 论文 · 作者：Zhiyuan Feng</li>
+<li><a href="https://arxiv.org/abs/2610.07961">IronMan: Information-Constrained Video-Action Learning for Robot Manipulation</a> · 论文 · 作者：Yuanshuo Zhang</li>
+<li><a href="https://arxiv.org/abs/2607.01051">AutoSpeed: Annotation-Free Stage-Adaptive Motion Speed Learning for Robot Manipulation</a> · 论文 · 作者：Qingda Hu</li>
+<li><a href="https://arxiv.org/abs/2611.32016">RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation</a> · 论文 · 作者：Liyang Li</li>
+<li><a href="https://arxiv.org/abs/2504.06961">Two by Two: Learning Multi-Task Pairwise Objects Assembly for Generalizable Robot Manipulation</a> · 论文 · 作者：Yu Qi</li>
+<li><a href="https://arxiv.org/abs/2603.07691">RoboPCA: Pose-centered Affordance Learning from Human Demonstrations for Robot Manipulation</a> · 论文 · 作者：Zhanqi Xiao</li>
+<li><a href="https://arxiv.org/abs/2602.10717">Say, Dream, and Act: Learning Video World Models for Instruction-Driven Robot Manipulation</a> · 论文 · 作者：Songen Gu</li>
+<li><a href="https://arxiv.org/abs/2609.03199">RoboTok: An Internet-Scale Data Engine for Human Demonstration Retrieval and Dexterous Manipulation Learning</a> · 论文 · 作者：Howard Qian</li>
+<li><a href="https://arxiv.org/abs/2607.21588">AXIS: A Growable Community-Driven Data Engine for Scalable Robot Manipulation</a> · 论文 · 作者：Mengfei Zhao</li>
+<li><a href="https://arxiv.org/abs/2603.05117">SeedPolicy: Horizon Scaling via Self-Evolving Diffusion Policy for Robot Manipulation</a> · 论文 · 作者：Youqiang Gui</li>
+<li><a href="https://arxiv.org/abs/2605.15536">SkiP: When to Skip and When to Refine for Efficient Robot Manipulation</a> · 论文 · 作者：Mingtong Dai</li>
+<li><a href="https://arxiv.org/abs/2606.18960">Mem-World: Memory-Augmented Action-Conditioned World Models for Persistent Robot Manipulation</a> · 论文 · 作者：Zirui Zheng</li>
+<li><a href="https://arxiv.org/abs/2610.12440">Generative Neural Retargeting for Human-to-Robot Dexterous Manipulation</a> · 论文 · 作者：Dechen Gao</li>
+<li><a href="https://arxiv.org/abs/2605.14712">IntentVLA: Short-Horizon Intent Modeling for Aliased Robot Manipulation</a> · 论文 · 作者：Shijie Lian</li>
+<li><a href="https://arxiv.org/abs/2611.34257">CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion</a> · 论文 · 作者：Haoming Gu</li>
+<li><a href="https://arxiv.org/abs/2612.43639">PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps</a> · 论文 · 作者：Dongyoon Hwang</li>
+<li><a href="https://arxiv.org/abs/2612.23828">Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation</a> · 论文 · 作者：Yajie Li</li>
+<li><a href="https://arxiv.org/abs/2605.30282">Gaze2Act: Gaze-Conditioned Vision-Language-Action Policies for Interactive Robot Manipulation</a> · 论文 · 作者：Kuangji Zuo</li>
+<li><a href="https://arxiv.org/abs/2611.30813">HIVE-Bench: Evaluating Patch-Level Visual Representations for Egocentric Robot Manipulation</a> · 论文 · 作者：Qiwei Liang</li>
+<li><a href="https://arxiv.org/abs/2606.17598">MuseVLA: An Adaptive Multimodal Sensing Vision-Language-Action Model for Robotic Manipulation</a> · 论文 · 作者：Xingyuming Liu</li>
+<li><a href="https://arxiv.org/abs/2601.21998">Causal World Modeling for Robot Control</a> · 论文 · 作者：Lin Li</li>
+<li><a href="https://arxiv.org/abs/2609.16074">World-Action Models for Robot Learning and Control: A Survey</a> · 论文 · 作者：Zuxing Lu</li>
+<li><a href="https://arxiv.org/abs/2612.41448">Motion World Models for Robot Control</a> · 论文 · 作者：Xiang Li</li>
+<li><a href="https://arxiv.org/abs/2610.24981">Dream What I Can: Sparse Visual Planning for Long-Horizon Robot Manipulation</a> · 论文 · 作者：Chongkai Gao</li>
+<li><a href="https://arxiv.org/abs/2603.11071">TinyNav: End-to-End TinyML for Real-Time Autonomous Navigation on Microcontrollers</a> · 论文 · 作者：Pooria Roy</li>
+<li><a href="https://arxiv.org/abs/2610.13447">Oído: Open-Vocabulary Speech Recognition on a $5 Microcontroller without a Neural Accelerator</a> · 论文 · 作者：Daniel Varela Sánchez</li>
+<li><a href="https://arxiv.org/abs/2610.34356">RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions</a> · 论文 · 作者：Haoyu Zhao</li>
+<li><a href="https://arxiv.org/abs/2606.17846">Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models</a> · 论文 · 作者：Haoqi Yuan</li>
+<li><a href="https://arxiv.org/abs/2611.33915">SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation</a> · 论文 · 作者：Zeyang Guan</li>
+<li><a href="https://arxiv.org/abs/2610.26854">Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation</a> · 论文 · 作者：Jiaming Liu</li>
+<li><a href="https://arxiv.org/abs/2610.25600">Vector-Quantized World Model: Latent Feedback Motion Planning for Robot Manipulation</a> · 论文 · 作者：Xuezhou Xu</li>
+<li><a href="https://arxiv.org/abs/2604.22615">GazeVLA: Learning Human Intention for Robotic Manipulation</a> · 论文 · 作者：Chengyang Li</li>
+<li><a href="https://arxiv.org/abs/2612.22658">ScaleMore: Scaling Object Motion Representations for Robotic Manipulation</a> · 论文 · 作者：Shouwang Huang</li>
+<li><a href="https://arxiv.org/abs/2611.29240">Tacinf: A Unified Tactile Infrastructure for Robot Manipulation</a> · 论文 · 作者：Qiwei Wu</li>
+<li><a href="https://arxiv.org/abs/2610.21389">Fast-VLA: You Only Think Once for Robot Manipulation</a> · 论文 · 作者：Kehong Gong</li>
+<li><a href="https://arxiv.org/abs/2609.02653">HINT: Human-Intent Inception for Long-Horizon Robot Manipulation</a> · 论文 · 作者：Mingyu Mei</li>
+<li><a href="https://arxiv.org/abs/2611.22713">Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation</a> · 论文 · 作者：Lechen Zhang</li>
+<li><a href="https://arxiv.org/abs/2603.23376">ABot-PhysWorld: Interactive World Foundation Model for Robotic Manipulation with Physics Alignment</a> · 论文 · 作者：Yuzhi Chen</li>
+<li><a href="https://arxiv.org/abs/2609.01596">Facet-0: A Robotic Foundation Model for Contact-Rich Precise Manipulation</a> · 论文 · 作者：Haoyuan Deng</li>
+<li><a href="https://arxiv.org/abs/2611.08577">Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation</a> · 论文 · 作者：Meituan Robotics Team</li>
+<li><a href="https://arxiv.org/abs/2605.22882">GEM-4D: Geometry-Enhanced Video World Models for Robot Manipulation</a> · 论文 · 作者：Kaichen Zhou</li>
+<li><a href="https://arxiv.org/abs/2606.13672">WEAVER, Better, Faster, Longer: An Effective World Model for Robotic Manipulation</a> · 论文 · 作者：Arnav Kumar Jain</li>
+<li><a href="https://arxiv.org/abs/2603.10448">DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control</a> · 论文 · 作者：Teli Ma</li>
+<li><a href="https://arxiv.org/abs/2607.06706">Vision Language Action (VLA) Models for Unmanned Aerial Robotics and Bimanual Manipulation: A Review</a> · 论文 · 作者：Inkyu Sa</li>
+<li><a href="https://arxiv.org/abs/2607.23901">SHARE: Towards Head-Mounted AR with User-Centric SLAM in Shared Human-Robot Workspaces</a> · 论文 · 作者：Tianyuan Du</li>
+<li><a href="https://arxiv.org/abs/2608.22896">SuperMap: A Spatio-Temporal SLAM System for Visual-Language Navigation</a> · 论文 · 作者：Shibo Zhao</li>
+<li><a href="https://arxiv.org/abs/2607.17699">SLAM in Low-Light Environments: Project Report</a> · 论文 · 作者：Oleh Basystyi</li>
+<li><a href="https://arxiv.org/abs/2610.09857">Towards Accurate End-Effector Localization for UMI-Style Robotic Manipulation Teaching</a> · 论文 · 作者：Junjie Zhang</li>
+<li><a href="https://arxiv.org/abs/2606.26046">RoboAtlas: Contextual Active SLAM</a> · 论文 · 作者：Alexander Schperberg</li>
+<li><a href="https://arxiv.org/abs/2609.23491">Elevator-VIGS: Separating Elevator Motion from Robot Motion in Visual-Inertial Gaussian Splatting SLAM</a> · 论文 · 作者：Rui Zhou</li>
+<li><a href="https://arxiv.org/abs/2606.12956">SERF: Spatiotemporal Environment and Robot Feature Map for Long-Horizon Mobile Manipulation</a> · 论文 · 作者：Sunghwan Kim</li>
+<li><a href="https://arxiv.org/abs/2601.00705">Rethinking Densification in Gaussian SLAM: A Stationary Sampling Perspective</a> · 论文 · 作者：Wei-Tse Cheng</li>
+<li><a href="https://arxiv.org/abs/2602.06991">LangGS-SLAM: Real-Time Language-Feature Gaussian Splatting SLAM</a> · 论文 · 作者：Seongbo Ha</li>
+<li><a href="https://arxiv.org/abs/2612.05911">SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos</a> · 论文 · 作者：Yuzheng Liu</li>
+<li><a href="https://arxiv.org/abs/2605.25239">FusionCore: A 23-State Unscented Kalman Filter for IMU, Wheel Encoder, GPS, and Visual SLAM Fusion in ROS 2</a> · 论文 · 作者：Manan Kharwar</li>
+<li><a href="https://arxiv.org/abs/2609.38173">In-context Robot Learning Made Simple: A Democratized Recipe for Manipulation Tasks</a> · 论文 · 作者：Minxing Li</li>
+<li><a href="https://arxiv.org/abs/2611.03648">Pixel: A Co-Designed Full-Stack Robot System for Learning General-Purpose Mobile Manipulation</a> · 论文 · 作者：Tony Tao</li>
+<li><a href="https://arxiv.org/abs/2603.07442">LITHE: Bridging Best-Effort Python and Real-Time C++ for Hot-Swapping Robotic Control Laws on Commodity Linux</a> · 论文 · 作者：He Kai Lim</li>
+<li><a href="https://arxiv.org/abs/2610.08653">Magnet-Aware Control of Legged Robots</a> · 论文 · 作者：J. Playan Garai</li>
+<li><a href="https://arxiv.org/abs/2609.18193">WAVE-Go: World-Model Navigation with Adaptive Execution for Wheel-Legged Robots</a> · 论文 · 作者：Mingyi Li</li>
+<li><a href="https://arxiv.org/abs/2608.19375">Learning the Right Abstraction: Neural Reduced Dynamics for Complex Robot Control</a> · 论文 · 作者：Harry Zhang</li>
+<li><a href="https://huggingface.co/papers/2609.22966">Transferring the Intelligence of VLMs to Robotic Control</a> · 论文 · 作者：Meng-Hao Guo</li>
+<li><a href="https://arxiv.org/abs/2611.01937">Spade-SLAM: Sparse Correspondence Anchors for Dense Self-Supervised Visual SLAM</a> · 论文 · 作者：Julian Philipp Schmitt</li>
+<li><a href="https://github.com/zserge/grayskull">grayskull</a> · 仓库 · 作者：zserge</li>
+<li><a href="https://github.com/TNY-Robotics/TNY-360">TNY-360</a> · 仓库 · 作者：TNY-Robotics</li>
+<li><a href="https://github.com/orji123/Irisoled">Irisoled</a> · 仓库 · 作者：orji123</li>
+<li><a href="https://github.com/zapplyjobs/New-Grad-Hardware-Engineering-Jobs-2027">New-Grad-Hardware-Engineering-Jobs-2027</a> · 仓库 · 作者：zapplyjobs</li>
+<li><a href="https://github.com/facebookresearch/sparsh-multisensory-touch">sparsh-multisensory-touch</a> · 仓库 · 作者：facebookresearch</li>
+<li><a href="https://github.com/motedb/motedb">motedb</a> · 仓库 · 作者：motedb</li>
+<li><a href="https://github.com/mpieniak01/Rider-Pi">Rider-Pi</a> · 仓库 · 作者：mpieniak01</li>
+<li><a href="https://github.com/Degas01/bio-inspired_ornithopter">bio-inspired_ornithopter</a> · 仓库 · 作者：Degas01</li>
+<li><a href="https://github.com/avocado-linux/avocado-cli">avocado-cli</a> · 仓库 · 作者：avocado-linux</li>
+<li><a href="https://github.com/lucianovk/jetson-gs_usb-kernel-builder">jetson-gs_usb-kernel-builder</a> · 仓库 · 作者：lucianovk</li>
+<li><a href="https://arxiv.org/abs/2509.08757">SocialNav-SUB: Benchmarking VLMs for Scene Understanding in Social Robot Navigation</a> · 论文 · 作者：Michael J. Munje</li>
+<li><a href="https://arxiv.org/abs/2509.01819">ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training</a> · 论文 · 作者：Ge Yan</li>
+<li><a href="https://arxiv.org/abs/2503.24278">AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World</a> · 论文 · 作者：Zhiyuan Zhou</li>
+<li><a href="https://arxiv.org/abs/2502.02853">Rethinking Latent Redundancy in Behavior Cloning: An Information Bottleneck Approach for Robot Manipulation</a> · 论文 · 作者：Shuanghao Bai</li>
+<li><a href="https://arxiv.org/abs/2506.06677">RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation</a> · 论文 · 作者：Songhao Han</li>
+<li><a href="https://arxiv.org/abs/2505.10696">TartanGround: A Large-Scale Dataset for Ground Robot Perception and Navigation</a> · 论文 · 作者：Manthan Patel</li>
+<li><a href="https://arxiv.org/abs/2503.05231">Kaiwu: A Multimodal Manipulation Dataset and Framework for Robot Learning and Human-Robot Interaction</a> · 论文 · 作者：Shuo Jiang</li>
+<li><a href="https://arxiv.org/abs/2510.21571">Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos</a> · 论文 · 作者：Qixiu Li</li>
+<li><a href="https://arxiv.org/abs/2408.04200">Koopman Operators in Robot Learning</a> · 论文 · 作者：Lu Huan Shi</li>
+<li><a href="https://arxiv.org/abs/2605.00080">World model for robot learning: A comprehensive survey</a> · 论文 · 作者：Bohan Hou</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s11097-026-10147-1.pdf">The eyes of the machine: a phenomenological approach to social robotics</a> · 论文 · 作者：Floriana Ferro</li>
+<li><a href="https://www.nature.com/articles/s41586-026-10461-3">Efficient robot navigation inspired by honeybee learning flights</a> · 论文 · 作者：Dequan Ou</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/6287639/11323511/11559623.pdf?arnumber=11559623">Smart Robotics: Machine Learning-Based Load Estimation for 3-Axis Manipulators</a> · 论文 · 作者：Alfons Vaclavik</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/100/11685867/11655426.pdf?arnumber=11655426">Wearable Machines, Collective Bodies: Cocreative Symbiosis in Robotic Performance [Arts and Robotics]</a> · 论文 · 作者：Louis-Philippe Demers</li>
+<li><a href="https://www.nature.com/articles/s41467-026-68484-3">Predictive design of stretchable electrodes with strain-insensitive performance via robotics- and machine learning-integrated workflow</a> · 论文 · 作者：Haochen Yang</li>
+<li><a href="https://arxiv.org/abs/2602.07341">Scalable Dexterous Robot Learning With AR-Based Remote Human–Robot Interactions</a> · 论文 · 作者：Yicheng Yang</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s11423-026-10744-6.pdf">Developing computational thinking in teacher education: a brief experience with coding, robotics, and machine learning</a> · 论文 · 作者：Susana Sánchez Castro</li>
+<li><a href="https://link.springer.com/10.1007/s44163-025-00789-6">Hybrid machine learning models for automated classification of weld defects in gas metal arc robotic welding</a> · 论文 · 作者：C. Senthamilarasi</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s44430-026-00018-4.pdf">Surface EMG driven gesture recognition using machine learning for robotic applications</a> · 论文 · 作者：Iva Valentinova Valcheva</li>
+<li><a href="https://arxiv.org/abs/2601.18923">DeFM: Learning Foundation Representations From Depth for Robotics</a> · 论文 · 作者：Manthan Patel</li>
+<li><a href="https://arxiv.org/abs/2606.08104">Reinforcement learning in linear embedding space unlocks generalizable control across soft robot configurations</a> · 论文 · 作者：Xinglong Zhang</li>
+<li><a href="https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-GR1">nvidia/PhysicalAI-Robotics-GR00T-GR1</a> · 论文 · 作者：nvidia</li>
+<li><a href="https://arxiv.org/abs/2508.20085">HERMES: Human-to-Robot Embodied Learning from Multi-Source Motion Data for Mobile Dexterous Manipulation</a> · 论文 · 作者：Zhecheng Yuan</li>
+<li><a href="https://arxiv.org/abs/2506.01418">SEMNAV: Enhancing Visual Semantic Navigation in Robotics through Semantic Segmentation</a> · 论文 · 作者：Rafael Flor-Rodríguez</li>
+<li><a href="https://arxiv.org/abs/2512.08405">Learning Robot Manipulation from Audio World Models</a> · 论文 · 作者：Fan Zhang</li>
+<li><a href="https://arxiv.org/abs/2512.09851">Simultaneous Tactile-Visual Perception for Learning Multimodal Robot Manipulation</a> · 论文 · 作者：Yuyang Li</li>
+<li><a href="https://arxiv.org/abs/2509.09769">MimicDroid: In-Context Learning for Humanoid Robot Manipulation from Human Play Videos</a> · 论文 · 作者：Rutav Shah</li>
+<li><a href="https://arxiv.org/abs/2502.15442">Learning Long-Horizon Robot Manipulation Skills via Privileged Action</a> · 论文 · 作者：Xiaofeng Mao</li>
+<li><a href="https://arxiv.org/abs/2502.04531">AnyPlace: Learning Generalized Object Placement for Robot Manipulation</a> · 论文 · 作者：Yuchi Zhao</li>
+<li><a href="https://arxiv.org/abs/2508.01600">CLASS: Contrastive Learning via Action Sequence Supervision for Robot Manipulation</a> · 论文 · 作者：Sung-Wook Lee</li>
+<li><a href="https://arxiv.org/abs/2510.15786">DexCanvas: Bridging Human Demonstrations and Robot Learning for Dexterous Manipulation</a> · 论文 · 作者：Xinyue Xu</li>
+<li><a href="https://arxiv.org/abs/2512.20166">LoLA: Long Horizon Latent Action Learning for General Robot Manipulation</a> · 论文 · 作者：Xiaofan Wang</li>
+<li><a href="https://arxiv.org/abs/2507.10543">MP1: MeanFlow Tames Policy Learning in 1-step for Robotic Manipulation</a> · 论文 · 作者：Juyi Sheng</li>
+<li><a href="https://arxiv.org/abs/2505.02152">Interleave-VLA: Enhancing Robot Manipulation with Interleaved Image-Text Instructions</a> · 论文 · 作者：Cunxin Fan</li>
+<li><a href="https://arxiv.org/abs/2509.25358">SARM: Stage-Aware Reward Modeling for Long Horizon Robot Manipulation</a> · 论文 · 作者：Qianzhong Chen</li>
+<li><a href="https://arxiv.org/abs/2505.11563">Object-Centric Representations Improve Policy Generalization in Robot Manipulation</a> · 论文 · 作者：Alexandre Chapin</li>
+<li><a href="https://arxiv.org/abs/2508.03218">ActionSink: Toward Precise Robot Manipulation with Dynamic Integration of Action Flow</a> · 论文 · 作者：Shanshan Guo</li>
+<li><a href="https://arxiv.org/abs/2506.22756">RoboPearls: Editable Video Simulation for Robot Manipulation</a> · 论文 · 作者：Tao Tang</li>
+<li><a href="https://arxiv.org/abs/2505.10105">EmbodiedMAE: A Unified 3D Multi-Modal Representation for Robot Manipulation</a> · 论文 · 作者：Zibin Dong</li>
+<li><a href="https://arxiv.org/abs/2508.13073">Large VLM-based Vision-Language-Action Models for Robotic Manipulation: A Survey</a> · 论文 · 作者：Rui Shao</li>
+<li><a href="https://arxiv.org/abs/2505.15685">From Grounding to Manipulation: Case Studies of Foundation Model Integration in Embodied Robotic Systems</a> · 论文 · 作者：Xiuchao Sui</li>
+<li><a href="https://arxiv.org/abs/2509.14932">Robot Control Stack: A Lean Ecosystem for Robot Learning at Scale</a> · 论文 · 作者：Tobias Jülg</li>
+<li><a href="https://arxiv.org/abs/2510.27558">Toward Accurate Long-Horizon Robotic Manipulation: Language-to-Action with Foundation Models via Scene Graphs</a> · 论文 · 作者：Sushil Samuel Dinesh</li>
+<li><a href="https://arxiv.org/abs/2502.05485">HAMSTER: Hierarchical Action Models For Open-World Robot Manipulation</a> · 论文 · 作者：Yi Li</li>
+<li><a href="https://arxiv.org/abs/2509.18778">VGGT-DP: Generalizable Robot Control via Vision Foundation Models</a> · 论文 · 作者：Shijia Ge</li>
+<li><a href="https://arxiv.org/abs/2507.23523">H-RDT: Human Manipulation Enhanced Bimanual Robotic Manipulation</a> · 论文 · 作者：Hongzhe Bi</li>
+<li><a href="https://arxiv.org/abs/2510.06199">DYMO-Hair: Generalizable Volumetric Dynamics Modeling for Robot Hair Manipulation</a> · 论文 · 作者：Chengyang Zhao</li>
+<li><a href="https://arxiv.org/abs/2507.01424">TriVLA: A Triple-System-Based Unified Vision-Language-Action Model for General Robot Control</a> · 论文 · 作者：Zhenyang Liu</li>
+<li><a href="https://arxiv.org/abs/2512.01801">GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation</a> · 论文 · 作者：Yunfei Li</li>
+<li><a href="https://arxiv.org/abs/2501.09783">GeoManip: Geometric Constraints as General Interfaces for Robot Manipulation</a> · 论文 · 作者：Weiliang Tang</li>
+<li><a href="https://arxiv.org/abs/2509.14949">Human Interaction for Collaborative Semantic SLAM using Extended Reality</a> · 论文 · 作者：Laura Ribeiro</li>
+<li><a href="https://arxiv.org/abs/2512.08625">OpenMonoGS-SLAM: Monocular Gaussian Splatting SLAM with Open-set Semantics</a> · 论文 · 作者：Jisang Yoo</li>
+<li><a href="https://arxiv.org/abs/2405.07392">NGD-SLAM: Towards Real-Time Dynamic SLAM without GPU</a> · 论文 · 作者：Yuhao Zhang</li>
+<li><a href="https://arxiv.org/abs/2503.11145">Leveraging Semantic Graphs for Efficient and Robust LiDAR SLAM</a> · 论文 · 作者：Neng Wang</li>
+<li><a href="https://arxiv.org/abs/2502.14931">Hier-SLAM++: Neuro-Symbolic Semantic SLAM with a Hierarchically Categorical Gaussian Splatting</a> · 论文 · 作者：Boying Li</li>
+<li><a href="https://arxiv.org/abs/2510.06216">Dropping the D: RGB-D SLAM Without the Depth Sensor</a> · 论文 · 作者：Mert Kiray</li>
+<li><a href="https://arxiv.org/abs/2511.05199">Let Me Show You: Learning by Retrieving from Egocentric Video for Robotic Manipulation</a> · 论文 · 作者：Yichen Zhu</li>
+<li><a href="https://arxiv.org/abs/2512.19402">Real2Edit2Real: Generating Robotic Demonstrations via a 3D Control Interface</a> · 论文 · 作者：Yujie Zhao</li>
+<li><a href="https://arxiv.org/abs/2510.10903">Towards a Unified Understanding of Robot Manipulation: A Comprehensive Survey</a> · 论文 · 作者：Shuanghao Bai</li>
+<li><a href="https://github.com/kmolan/multicalc-rust">multicalc-rust</a> · 仓库 · 作者：kmolan</li>
+<li><a href="https://github.com/vexide/vexide">vexide</a> · 仓库 · 作者：vexide</li>
+<li><a href="https://github.com/ttwards/mambo">mambo</a> · 仓库 · 作者：ttwards</li>
+<li><a href="https://arxiv.org/abs/2402.07127">Learning by Watching: A Review of Video-based Learning Approaches for Robot Manipulation</a> · 论文 · 作者：Chrisantus Eze</li>
+<li><a href="https://arxiv.org/abs/2412.13877">RoboMIND: Benchmark on Multi-embodiment Intelligence Normative Data for Robot Manipulation</a> · 论文 · 作者：Kun Wu</li>
+<li><a href="https://arxiv.org/abs/2412.02506">ROVER: A Multi-Season Dataset for Visual SLAM</a> · 论文 · 作者：Fabian Schmidt</li>
+<li><a href="https://arxiv.org/abs/2301.06230">Swarm-SLAM : Sparse Decentralized Collaborative Simultaneous Localization and Mapping Framework for Multi-Robot Systems</a> · 论文 · 作者：Pierre-Yves Lajoie</li>
+<li><a href="https://arxiv.org/abs/2408.15503">RoboSense: Large-scale Dataset and Benchmark for Egocentric Robot Perception and Navigation in Crowded and Unstructured Environments</a> · 论文 · 作者：Haisheng Su</li>
+<li><a href="https://arxiv.org/abs/2410.04242">A Framework for Reproducible Benchmarking and Performance Diagnosis of SLAM Systems</a> · 论文 · 作者：Nikola Radulov</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s40964-025-01017-4.pdf">Machine learning approach to predict the early-age flexural strength of sensor-embedded 3D-printed structures</a> · 论文 · 作者：Kasra Banijamali</li>
+<li><a href="https://arxiv.org/abs/2509.07542">Improving Machine Learning-Based Robot Self-Collision Checking with Input Positional Encoding</a> · 论文 · 作者：Bartłomiej Kulecki</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s42452-025-06980-9.pdf">A robot process automation based mobile application for early prediction of chronic kidney disease using machine learning</a> · 论文 · 作者：Md. Hasan Imam Bijoy</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/3516/11317908/10934975.pdf?arnumber=10934975">Long-Horizon Language-Conditioned Imitation Learning for Robotic Manipulation</a> · 论文 · 作者：Xiangtong Yao</li>
+<li><a href="https://arxiv.org/abs/2410.21845">Precise and dexterous robotic manipulation via human-in-the-loop reinforcement learning</a> · 论文 · 作者：Jianlan Luo</li>
+<li><a href="https://arxiv.org/abs/2612.11012">Electroencephalogram Signal Acquisition System with Machine Learning for Robotic Prosthesis Control: In Vivo Dataset</a> · 论文 · 作者：Bruno Santos</li>
+<li><a href="https://arxiv.org/abs/2503.09829">SE(3)-equivariant Robot Learning and Control: A Tutorial Survey</a> · 论文 · 作者：Joohwan Seo</li>
+<li><a href="https://arxiv.org/abs/2412.04453">NaVILA: Legged Robot Vision-Language-Action Model for Navigation</a> · 论文 · 作者：An-Chieh Cheng</li>
+<li><a href="https://arxiv.org/abs/2406.19464">ManiWAV: Learning Robot Manipulation from In-the-Wild Audio-Visual Data</a> · 论文 · 作者：Zeyi Liu</li>
+<li><a href="https://arxiv.org/abs/2403.19460">RiEMann: Near Real-Time SE(3)-Equivariant Robot Manipulation without Point Cloud Segmentation</a> · 论文 · 作者：Chongkai Gao</li>
+<li><a href="https://arxiv.org/abs/2409.01083">Affordance-based Robot Manipulation with Flow Matching</a> · 论文 · 作者：Fan Zhang</li>
+<li><a href="https://arxiv.org/abs/2406.01968">Cross-Embodiment Robot Manipulation Skill Transfer using Latent Space Alignment</a> · 论文 · 作者：Tianyu Wang</li>
+<li><a href="https://arxiv.org/abs/2409.00951">Semantically Controllable Augmentations for Generalizable Robot Learning</a> · 论文 · 作者：Zoey Chen</li>
+<li><a href="https://arxiv.org/abs/2410.06158">GR-2: A Generative Video-Language-Action Model with Web-Scale Knowledge for Robot Manipulation</a> · 论文 · 作者：Chi-Lam Cheang</li>
+<li><a href="https://arxiv.org/abs/2409.12514">TinyVLA: Towards Fast, Data-Efficient Vision-Language-Action Models for Robotic Manipulation</a> · 论文 · 作者：Junjie Wen</li>
+<li><a href="https://arxiv.org/abs/2411.18623">Lift3D Foundation Policy: Lifting 2D Large-Scale Pretrained Models for Robust 3D Robotic Manipulation</a> · 论文 · 作者：Yueru Jia</li>
+<li><a href="https://arxiv.org/abs/2409.19494">OptiGrasp: Optimized Grasp Pose Detection Using RGB Images for Warehouse Picking Robots</a> · 论文 · 作者：Soofiyan Atar</li>
+<li><a href="https://arxiv.org/abs/2402.13255">How NeRFs and 3D Gaussian Splatting are Reshaping SLAM: a Survey</a> · 论文 · 作者：Fabio Tosi</li>
+<li><a href="https://arxiv.org/abs/2407.15305">Online Global Loop Closure Detection for Large-Scale Multi-Session Graph-Based SLAM</a> · 论文 · 作者：Mathieu Labbe</li>
+<li><a href="https://arxiv.org/abs/2409.20445">Robot Navigation Using Physically Grounded Vision-Language Models in Outdoor Environments</a> · 论文 · 作者：Mohamed Elnoor</li>
+<li><a href="https://arxiv.org/abs/2408.03520">AirSLAM: An Efficient and Illumination-Robust Point-Line Visual SLAM System</a> · 论文 · 作者：Kuan Xu</li>
+<li><a href="https://arxiv.org/abs/2403.06341">RTAB-Map as an Open-Source Lidar and Visual SLAM Library for Large-Scale and Long-Term Online Operation</a> · 论文 · 作者：Mathieu Labbé</li>
+<li><a href="https://arxiv.org/abs/2411.15043">OVO-SLAM: Open-Vocabulary Online Simultaneous Localization and Mapping</a> · 论文 · 作者：Tomas Berriel Martins</li>
+<li><a href="https://arxiv.org/abs/2408.01654">Deep Patch Visual SLAM</a> · 论文 · 作者：Lahav Lipson</li>
+<li><a href="https://arxiv.org/abs/2412.12392">MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors</a> · 论文 · 作者：Riku Murai</li>
+<li><a href="https://arxiv.org/abs/2410.00486">CaRtGS: Computational Alignment for Real-Time Gaussian Splatting SLAM</a> · 论文 · 作者：Dapeng Feng</li>
+<li><a href="https://arxiv.org/abs/2402.14308">Ground-Fusion: A Low-cost Ground SLAM System Robust to Corner Cases</a> · 论文 · 作者：Jie Yin</li>
+<li><a href="https://arxiv.org/abs/2412.04445">Moto: Latent Motion Token as the Bridging Language for Robot Manipulation</a> · 论文 · 作者：Yi Chen</li>
+<li><a href="https://arxiv.org/abs/2405.17846">Safety Control of Service Robots with LLMs and Embodied Knowledge Graphs</a> · 论文 · 作者：Yong Qi</li>
+<li><a href="https://arxiv.org/abs/2403.16535">Arm-Constrained Curriculum Learning for Loco-Manipulation of the Wheel-Legged Robot</a> · 论文 · 作者：Zifan Wang</li>
+<li><a href="https://arxiv.org/abs/2410.07169">VIRT: Vision Instructed Transformer for Robotic Manipulation</a> · 论文 · 作者：Zhuoling Li</li>
+<li><a href="https://github.com/stack-chan/stack-chan">stack-chan</a> · 仓库 · 作者：stack-chan</li>
+<li><a href="https://github.com/metartc/metaRTC">metaRTC</a> · 仓库 · 作者：metartc</li>
+<li><a href="https://github.com/introlab/odas">odas</a> · 仓库 · 作者：introlab</li>
+<li><a href="https://github.com/Firmament-Autopilot/FMT-Firmware">FMT-Firmware</a> · 仓库 · 作者：Firmament-Autopilot</li>
+<li><a href="https://github.com/cajt/list_of_robot_electronics">list_of_robot_electronics</a> · 仓库 · 作者：cajt</li>
+<li><a href="https://github.com/OpenCyphal/libcanard">libcanard</a> · 仓库 · 作者：OpenCyphal</li>
+<li><a href="https://github.com/FidoProject/Fido">Fido</a> · 仓库 · 作者：FidoProject</li>
+<li><a href="https://github.com/OpenCyphal-Garage/libcyphal">libcyphal</a> · 仓库 · 作者：OpenCyphal-Garage</li>
+<li><a href="https://github.com/mech-lang/mech">mech</a> · 仓库 · 作者：mech-lang</li>
+<li><a href="https://github.com/xrobot-org/XRobot">XRobot</a> · 仓库 · 作者：xrobot-org</li>
+<li><a href="https://github.com/beagleboard/librobotcontrol">librobotcontrol</a> · 仓库 · 作者：beagleboard</li>
+<li><a href="https://github.com/automaticdai/realtime-embedded-conferences">realtime-embedded-conferences</a> · 仓库 · 作者：automaticdai</li>
+<li><a href="https://github.com/muratdemirtas/MT7601u">MT7601u</a> · 仓库 · 作者：muratdemirtas</li>
+<li><a href="https://github.com/Lenna-Robotics-Research-Lab/Lenna-Mobile-Robot-ONE">Lenna-Mobile-Robot-ONE</a> · 仓库 · 作者：Lenna-Robotics-Research-Lab</li>
+<li><a href="https://github.com/SRA-VJTI/sra-board-hardware-design">sra-board-hardware-design</a> · 仓库 · 作者：SRA-VJTI</li>
+<li><a href="https://github.com/uynitsuj/LEGS">LEGS</a> · 仓库 · 作者：uynitsuj</li>
+<li><a href="https://github.com/xxxtai/smartcar-vision">smartcar-vision</a> · 仓库 · 作者：xxxtai</li>
+<li><a href="https://github.com/robot-soccer-kit/robot-soccer-kit">robot-soccer-kit</a> · 仓库 · 作者：robot-soccer-kit</li>
+<li><a href="https://github.com/cvra/robot-software">robot-software</a> · 仓库 · 作者：cvra</li>
+<li><a href="https://github.com/xxxtai/express">express</a> · 仓库 · 作者：xxxtai</li>
+<li><a href="https://github.com/Rokasbarasa1/ESP32-self-balancing-robot">ESP32-self-balancing-robot</a> · 仓库 · 作者：Rokasbarasa1</li>
+<li><a href="https://github.com/kmarkus/microblx">microblx</a> · 仓库 · 作者：kmarkus</li>
+<li><a href="https://github.com/illini-robomaster/iRM_Embedded_2018">iRM_Embedded_2018</a> · 仓库 · 作者：illini-robomaster</li>
+<li><a href="https://github.com/andumorie/uipath-face-recognition-framework">uipath-face-recognition-framework</a> · 仓库 · 作者：andumorie</li>
+<li><a href="https://github.com/mindThomas/Kugle-Embedded">Kugle-Embedded</a> · 仓库 · 作者：mindThomas</li>
+<li><a href="https://github.com/kaidokert/embedded-cpp-code">embedded-cpp-code</a> · 仓库 · 作者：kaidokert</li>
+<li><a href="https://github.com/SigmaEmbeddedEngineering-eg/Sigmapilot">Sigmapilot</a> · 仓库 · 作者：SigmaEmbeddedEngineering-eg</li>
+<li><a href="https://github.com/XUNIK8/Undergraduate-Assignments-Projects">Undergraduate-Assignments-Projects</a> · 仓库 · 作者：XUNIK8</li>
+<li><a href="https://github.com/AmmarkoV/RoboVision">RoboVision</a> · 仓库 · 作者：AmmarkoV</li>
+<li><a href="https://github.com/myyerrol/hexapod-bionic-robot">hexapod-bionic-robot</a> · 仓库 · 作者：myyerrol</li>
+<li><a href="https://github.com/uw-advanced-robotics/taproot">taproot</a> · 仓库 · 作者：uw-advanced-robotics</li>
+<li><a href="https://github.com/Lenna-Robotics-Research-Lab/LMR-MCU-Board">LMR-MCU-Board</a> · 仓库 · 作者：Lenna-Robotics-Research-Lab</li>
+<li><a href="https://github.com/isaac-sim/IsaacLab">IsaacLab</a> · 仓库</li>
+<li><a href="https://github.com/BasisResearch/predicators">predicators</a> · 仓库</li>
+<li><a href="https://github.com/adityadua24/robopy">robopy</a> · 仓库</li>
+<li><a href="https://github.com/roboterax/humanoid-gym">humanoid-gym</a> · 仓库</li>
+<li><a href="https://github.com/loco-3d/crocoddyl">crocoddyl</a> · 仓库</li>
+<li><a href="https://github.com/roboticsleeds/ur5controller">ur5controller</a> · 仓库</li>
+<li><a href="https://github.com/stephane-caron/pymanoid">pymanoid</a> · 仓库</li>
+<li><a href="https://github.com/joschu/trajopt">trajopt</a> · 仓库</li>
+<li><a href="https://github.com/CoppeliaRobotics/CoppeliaSimLib">CoppeliaSimLib</a> · 仓库</li>
+<li><a href="https://github.com/TUM-CPS-HN/SafeLLMRA">SafeLLMRA</a> · 仓库</li>
+<li><a href="https://github.com/robosimstudio/robosimstudio">robosimstudio</a> · 仓库</li>
+<li><a href="https://github.com/MichalZawalski/embodied-CoT/">embodied-CoT</a> · 仓库</li>
+<li><a href="https://github.com/robot-learning-freiburg/MoMa-LLM">MoMa-LLM</a> · 仓库</li>
+<li><a href="https://github.com/erlerobot/gym-gazebo">gym-gazebo</a> · 仓库</li>
+<li><a href="https://github.com/Unity-Technologies/Unity-Robotics-Hub">Unity-Robotics-Hub</a> · 仓库</li>
+<li><a href="https://github.com/microsoft/ChatGPT-Robot-Manipulation-Prompts">ChatGPT-Robot-Manipulation-Prompts</a> · 仓库</li>
+<li><a href="https://github.com/notmahi/clip-fields">clip-fields</a> · 仓库</li>
+<li><a href="https://github.com/wonderful-team-robotics/wonderful_team_robotics">wonderful_team_robotics</a> · 仓库</li>
+<li><a href="https://github.com/cliport/cliport">cliport</a> · 仓库</li>
+<li><a href="https://github.com/nvlabs/curobo">curobo</a> · 仓库</li>
+<li><a href="https://github.com/Rhoban/onshape-to-robot">onshape-to-robot</a> · 仓库</li>
+<li><a href="https://github.com/robotology/yarp">yarp</a> · 仓库</li>
+<li><a href="https://github.com/leggedrobotics/legged_gym">legged_gym</a> · 仓库</li>
+<li><a href="https://github.com/Zhoues/RoboRefer">RoboRefer</a> · 仓库</li>
+<li><a href="https://github.com/yding25/GPT-Planner">GPT-Planner</a> · 仓库</li>
+<li><a href="https://github.com/AtsushiSakai/PythonRobotics">PythonRobotics</a> · 仓库</li>
+<li><a href="https://github.com/robotology/icub-main">icub-main</a> · 仓库</li>
+<li><a href="https://github.com/X-Square-Robot/wall-x">wall-x</a> · 仓库</li>
+<li><a href="https://github.com/gdg94/codellmpersonalize">codellmpersonalize</a> · 仓库</li>
+<li><a href="https://github.com/Kchu/LABOR-Agent">LABOR-Agent</a> · 仓库</li>
+<li><a href="https://github.com/babycommando/machinascript-for-robots">machinascript-for-robots</a> · 仓库</li>
+<li><a href="https://github.com/LVultimatefun/DDBR">DDBR</a> · 仓库</li>
+<li><a href="https://github.com/wenbowen123/iros20-6d-pose-tracking">iros20-6d-pose-tracking</a> · 仓库</li>
+<li><a href="https://github.com/gbionics/idyntree">idyntree</a> · 仓库</li>
+<li><a href="https://github.com/mithi/robotics-coursework">robotics-coursework</a> · 仓库</li>
+<li><a href="https://github.com/reductstore/reductstore">reductstore</a> · 仓库</li>
+<li><a href="https://github.com/Agentics-robotics/Agent-Priors-guided-Policy-Learning">Agent-Priors-guided-Policy-Learning</a> · 仓库</li>
+<li><a href="https://github.com/amap-cvlab/ABot-Manipulation">ABot-Manipulation</a> · 仓库</li>
+<li><a href="https://github.com/cyberbotics/webots">webots</a> · 仓库</li>
+<li><a href="https://github.com/JuliaRobotics/RigidBodyDynamics.jl">RigidBodyDynamics.jl</a> · 仓库</li>
+<li><a href="https://github.com/real-stanford/scalingup">scalingup</a> · 仓库</li>
+<li><a href="https://github.com/ipab-slmc/exotica">exotica</a> · 仓库</li>
+<li><a href="https://github.com/William-wAng618/roboticAttack">roboticAttack</a> · 仓库</li>
+<li><a href="https://github.com/Zhoues/RoboTracer">RoboTracer</a> · 仓库</li>
+<li><a href="https://github.com/glumb/robot-gui">robot-gui</a> · 仓库</li>
+<li><a href="https://github.com/vimalabs/VimaBench">VimaBench</a> · 仓库</li>
+<li><a href="https://github.com/robotuse-team/RobotUse">RobotUse</a> · 仓库</li>
+<li><a href="https://github.com/gazebosim/gz-sim">gz-sim</a> · 仓库</li>
+<li><a href="https://github.com/gazebosim/gazebo-classic">gazebo-classic</a> · 仓库</li>
+<li><a href="https://github.com/ros2/ros2">ros2</a> · 仓库</li>
+<li><a href="https://github.com/StanfordVL/BEHAVIOR-1K">BEHAVIOR-1K</a> · 仓库</li>
+<li><a href="https://github.com/mihdalal/planseqlearn">planseqlearn</a> · 仓库</li>
+<li><a href="https://github.com/blazejosinski/lm_nav">lm_nav</a> · 仓库</li>
+<li><a href="https://github.com/vimalabs/VIMA">VIMA</a> · 仓库</li>
+<li><a href="https://github.com/WBK-Robotics/pybullet_industrial">pybullet_industrial</a> · 仓库</li>
+<li><a href="https://github.com/pradippramanick/coexp-iros24">coexp-iros24</a> · 仓库</li>
+<li><a href="https://github.com/peract/peract">peract</a> · 仓库</li>
+<li><a href="https://github.com/ethz-adrl/control-toolbox">control-toolbox</a> · 仓库</li>
+<li><a href="https://github.com/ForzaETH/LLMxRobot">LLMxRobot</a> · 仓库</li>
+<li><a href="https://github.com/worv-ai/canvas">canvas</a> · 仓库</li>
+<li><a href="https://github.com/tannl/FLTRNN">FLTRNN</a> · 仓库</li>
+<li><a href="https://github.com/graspit-simulator/graspit">graspit</a> · 仓库</li>
+<li><a href="https://github.com/dfki-ric/phobos">phobos</a> · 仓库</li>
+<li><a href="https://github.com/selfpatch/ros2_medkit_mcp">ros2_medkit_mcp</a> · 仓库</li>
+<li><a href="https://github.com/Stanford-ILIAD/lilac">lilac</a> · 仓库</li>
+<li><a href="https://github.com/SiyuanHuang95/ManipVQA">ManipVQA</a> · 仓库</li>
+<li><a href="https://github.com/ruili3/auro-rua">auro-rua</a> · 仓库</li>
+<li><a href="https://github.com/NVlabs/RoboSpatial">RoboSpatial</a> · 仓库</li>
+<li><a href="https://github.com/grassjelly/onine">onine</a> · 仓库</li>
+<li><a href="https://github.com/zhuqinfeng1999/LEASH">LEASH</a> · 仓库</li>
+<li><a href="https://github.com/vlmaps/vlmaps">vlmaps</a> · 仓库</li>
+<li><a href="https://github.com/4rtur1t0/ARTE">ARTE</a> · 仓库</li>
+<li><a href="https://github.com/laas/metapod">metapod</a> · 仓库</li>
+<li><a href="https://github.com/AIRLab-POLIMI/BTGenBot">BTGenBot</a> · 仓库</li>
+<li><a href="https://github.com/RoboticsData/score_lerobot_episodes">score_lerobot_episodes</a> · 仓库</li>
+<li><a href="https://github.com/clear-nus/octopi">octopi</a> · 仓库</li>
+<li><a href="https://github.com/uwgraphics/relaxed_ik">relaxed_ik</a> · 仓库</li>
+<li><a href="https://github.com/Kchu/LLM-MAP">LLM-MAP</a> · 仓库</li>
+<li><a href="https://github.com/hungpham2511/toppra">toppra</a> · 仓库</li>
+<li><a href="https://github.com/gen-robot/RL4VLA">RL4VLA</a> · 仓库</li>
+<li><a href="https://github.com/Tavish9/any4lerobot">any4lerobot</a> · 仓库</li>
+<li><a href="https://github.com/huggingface/lerobot">lerobot</a> · 仓库</li>
+<li><a href="https://github.com/cxcscmu/AgentRoboCritic">AgentRoboCritic</a> · 仓库</li>
+<li><a href="https://github.com/HRI-EU/AttentiveSupport">AttentiveSupport</a> · 仓库</li>
+<li><a href="https://github.com/huangwl18/ReKep">ReKep</a> · 仓库</li>
+<li><a href="https://github.com/Genesis-Embodied-AI/RoboGen">RoboGen</a> · 仓库</li>
+<li><a href="https://github.com/JeffreyYH/Awesome-Generalist-Robots-via-Foundation-Models">Awesome-Generalist-Robots-via-Foundation-Models</a> · 仓库</li>
+<li><a href="https://github.com/leggedrobotics/ocs2">ocs2</a> · 仓库</li>
+<li><a href="https://github.com/google-research/robotics_transformer">robotics_transformer</a> · 仓库</li>
+<li><a href="https://github.com/ros/urdfdom">urdfdom</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2112.03227">CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks</a> · 论文 · 作者：Oier Mees</li>
+<li><a href="https://arxiv.org/abs/2310.09676">Mastering Robot Manipulation with Multimodal Prompts through Pretraining and Multi-task Fine-tuning</a> · 论文 · 作者：Jiachen Li</li>
+<li><a href="https://arxiv.org/abs/2003.14338">TartanAir: A Dataset to Push the Limits of Visual SLAM</a> · 论文 · 作者：Wenshan Wang</li>
+<li><a href="https://arxiv.org/abs/2210.13723">S3E: A Large-scale Multimodal Dataset for Collaborative SLAM</a> · 论文 · 作者：Dapeng Feng</li>
+<li><a href="https://arxiv.org/abs/1911.05603">Are We Ready for Service Robots? The OpenLORIS-Scene Datasets for Lifelong SLAM</a> · 论文 · 作者：Xuesong Shi</li>
+<li><a href="https://arxiv.org/abs/2203.10910">Quad2Plane: An Intermediate Training Procedure for Online Exploration in Aerial Robotics via Receding Horizon Control</a> · 论文 · 作者：Alexander Quessy</li>
+<li><a href="https://arxiv.org/abs/2202.12180">Quantum Deep Reinforcement Learning for Robot Navigation Tasks</a> · 论文 · 作者：Hans Hohenfeld</li>
+<li><a href="https://arxiv.org/abs/2308.10008">What Is the Impact of Releasing Code With Publications?: Statistics from the Machine Learning, Robotics, and Control Communities</a> · 论文 · 作者：Siqi Zhou</li>
+<li><a href="https://arxiv.org/abs/2401.09520">Port-Hamiltonian Neural ODE Networks on Lie Groups for Robot Dynamics Learning and Control</a> · 论文 · 作者：Thai Duong</li>
+<li><a href="https://arxiv.org/abs/2207.03444">Fairness and Bias in Robot Learning</a> · 论文 · 作者：Laura Londoño</li>
+<li><a href="https://arxiv.org/abs/2312.07843">Foundation models in robotics: Applications, challenges, and the future</a> · 论文 · 作者：Roya Firoozi</li>
+<li><a href="https://arxiv.org/abs/2304.13653">Learning agile soccer skills for a bipedal robot with deep reinforcement learning</a> · 论文 · 作者：Tuomas Haarnoja</li>
+<li><a href="https://arxiv.org/abs/2405.01792">Learning robust autonomous navigation and locomotion for wheeled-legged robots</a> · 论文 · 作者：Joonho Lee</li>
+<li><a href="https://arxiv.org/abs/2306.14874">ANYmal parkour: Learning agile navigation for quadrupedal robots</a> · 论文 · 作者：David Hoeller</li>
+<li><a href="https://arxiv.org/abs/2305.01135">A New Wave in Robotics: Survey on Recent MmWave Radar Applications in Robotics</a> · 论文 · 作者：Kyle Harlow</li>
+<li><a href="https://arxiv.org/abs/2311.18044">Transfer learning in robotics: An upcoming breakthrough? A review of promises and challenges</a> · 论文 · 作者：Noémie Jaquier</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10845-024-02410-6.pdf">Use of machine learning models in condition monitoring of abrasive belt in robotic arm grinding process</a> · 论文 · 作者：Mochamad Denny Surindra</li>
+<li><a href="https://arxiv.org/abs/2312.00948">A survey of communicating robot learning during human-robot interaction</a> · 论文 · 作者：Soheil Habibian</li>
+<li><a href="https://arxiv.org/abs/2401.08553">FMB: A functional manipulation benchmark for generalizable robotic learning</a> · 论文 · 作者：Jianlan Luo</li>
+<li><a href="https://www.youtube.com/watch?v=nNbj2G3GmAo">NAO Next Gen : the new robot of Aldebaran Robotics</a> · 视频 · 作者：NAO by Maxtronics</li>
+<li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8860">IEEE Transactions on Robotics | IEEE Xplore</a> · 文章</li>
+<li><a href="https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/">RT-2: New model translates vision and language into action â Google DeepMind</a> · 文章</li>
+<li><a href="https://deepmind.google/blog/robocat-a-self-improving-robotic-agent/">RoboCat: A self-improving robotic agent â Google DeepMind</a> · 文章</li>
+<li><a href="https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/">Introduction to Robotics | Mechanical Engineering | MIT OpenCourseWare</a> · 文章</li>
+<li><a href="https://www.coursera.org/specializations/modernrobotics">Modern Robotics: Mechanics, Planning, and Control | Coursera</a> · 文章</li>
+<li><a href="https://www.nature.com/articles/s42256-025-01005-x">Embodied large language models enable robots to complete complex tasks in unpredictable environments | Nature Machine Intelligence</a> · 文章</li>
+<li><a href="https://www.coursera.org/browse/computer-science/mobile-and-web-development">Mobile and Web Development Online Courses | Coursera</a> · 文章</li>
+<li><a href="https://arxiv.org/abs/2407.19094">[2407.19094] Wonderful Team: Zero-Shot Physical Task Planning with Visual LLMs</a> · 文章</li>
+<li><a href="https://arxiv.org/abs/2309.14236">MoDem-V2: Visuo-Motor World Models for Real-World Robot Manipulation</a> · 论文 · 作者：Patrick Lancaster</li>
+<li><a href="https://arxiv.org/abs/2104.10674">Hierarchical Cross-Modal Agent for Robotics Vision-and-Language Navigation</a> · 论文 · 作者：Muhammad Zubair Irshad</li>
+<li><a href="https://arxiv.org/abs/2308.07997">A^2Nav: Action-Aware Zero-Shot Robot Navigation by Exploiting Vision-and-Language Ability of Foundation Models</a> · 论文 · 作者：Peihao Chen</li>
+<li><a href="https://arxiv.org/abs/1706.09520">Neural SLAM: Learning to Explore with External Memory</a> · 论文 · 作者：Jingwei Zhang</li>
+<li><a href="https://arxiv.org/abs/2210.03370">GNM: A General Navigation Model to Drive Any Robot</a> · 论文 · 作者：Dhruv Shah</li>
+<li><a href="https://arxiv.org/abs/2109.07245">Navigation-Oriented Scene Understanding for Robotic Autonomy: Learning to Segment Driveability in Egocentric Images</a> · 论文 · 作者：Galadrielle Humblot-Renaux</li>
+<li><a href="https://arxiv.org/abs/2304.03833">Learning Robot Manipulation from Cross-Morphology Demonstration</a> · 论文 · 作者：Gautam Salhotra</li>
+<li><a href="https://arxiv.org/abs/2111.06383">Distilling Motion Planner Augmented Policies into Visual Control Policies for Robot Manipulation</a> · 论文 · 作者：I-Chun Arthur Liu</li>
+<li><a href="https://arxiv.org/abs/2010.12083">Language-Conditioned Imitation Learning for Robot Manipulation Tasks</a> · 论文 · 作者：Simon Stepputtis</li>
+<li><a href="https://arxiv.org/abs/2108.03298">What Matters in Learning from Offline Human Demonstrations for Robot Manipulation</a> · 论文 · 作者：Ajay Mandlekar</li>
+<li><a href="https://arxiv.org/abs/2311.10678">Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections</a> · 论文 · 作者：Lihan Zha</li>
+<li><a href="https://arxiv.org/abs/2109.13841">Bottom-Up Skill Discovery from Unsegmented Demonstrations for Long-Horizon Robot Manipulation</a> · 论文 · 作者：Yifeng Zhu</li>
+<li><a href="https://arxiv.org/abs/2306.00001">TinyissimoYOLO: A Quantized, Low-Memory Footprint, TinyML Object Detection Network for Low Power Microcontrollers</a> · 论文 · 作者：Julian Moosmann</li>
+<li><a href="https://arxiv.org/abs/2305.19167">Reduced Precision Floating-Point Optimization for Deep Neural Network On-Device Learning on MicroControllers</a> · 论文 · 作者：Davide Nadalini</li>
+<li><a href="https://arxiv.org/abs/2311.01344">Like an Open Book? Read Neural Network Architecture with Simple Power Analysis on 32-bit Microcontrollers</a> · 论文 · 作者：Raphael Joud</li>
+<li><a href="https://arxiv.org/abs/2310.16985">TinyMPC: Model-Predictive Control on Resource-Constrained Microcontrollers</a> · 论文 · 作者：Anoushka Alavilli</li>
+<li><a href="https://arxiv.org/abs/2310.16898">MCUFormer: Deploying Vision Transformers on Microcontrollers with Limited Memory</a> · 论文 · 作者：Yinan Liang</li>
+<li><a href="https://arxiv.org/abs/2205.13135">LAMP 2.0: A Robust Multi-Robot SLAM System for Operation in Challenging Large-Scale Underground Environments</a> · 论文 · 作者：Yun Chang</li>
+<li><a href="https://arxiv.org/abs/1502.00956">ORB-SLAM: a Versatile and Accurate Monocular SLAM System</a> · 论文 · 作者：Raul Mur-Artal</li>
+<li><a href="https://arxiv.org/abs/2303.07522">Audio Visual Language Maps for Robot Navigation</a> · 论文 · 作者：Chenguang Huang</li>
+<li><a href="https://arxiv.org/abs/1610.06475">ORB-SLAM2: an Open-Source SLAM System for Monocular, Stereo and RGB-D Cameras</a> · 论文 · 作者：Raul Mur-Artal</li>
+<li><a href="https://arxiv.org/abs/2202.09199">OKVIS2: Realtime Scalable Visual-Inertial SLAM with Loop Closure</a> · 论文 · 作者：Stefan Leutenegger</li>
+<li><a href="https://arxiv.org/abs/2312.02126">SplaTAM: Splat, Track &amp; Map 3D Gaussians for Dense RGB-D SLAM</a> · 论文 · 作者：Nikhil Keetha</li>
+<li><a href="https://arxiv.org/abs/2309.08180">AVM-SLAM: Semantic Visual SLAM with Multi-Sensor Fusion in a Bird's Eye View for Automated Valet Parking</a> · 论文 · 作者：Ye Li</li>
+<li><a href="https://arxiv.org/abs/2004.05155">Learning to Explore using Active Neural SLAM</a> · 论文 · 作者：Devendra Singh Chaplot</li>
+<li><a href="https://arxiv.org/abs/2205.01823">Symmetry and Uncertainty-Aware Object SLAM for 6DoF Object Pose Estimation</a> · 论文 · 作者：Nathaniel Merrill</li>
+<li><a href="https://arxiv.org/abs/1912.05002">TextSLAM: Visual SLAM with Planar Text Features</a> · 论文 · 作者：Boying Li</li>
+<li><a href="https://arxiv.org/abs/1806.05620">DynaSLAM: Tracking, Mapping and Inpainting in Dynamic Scenes</a> · 论文 · 作者：Berta Bescos</li>
+<li><a href="https://arxiv.org/abs/2302.01838">vMAP: Vectorised Object Mapping for Neural Field SLAM</a> · 论文 · 作者：Xin Kong</li>
+<li><a href="https://arxiv.org/abs/2302.07456">Continuous-Time Fixed-Lag Smoothing for LiDAR-Inertial-Camera SLAM</a> · 论文 · 作者：Jiajun Lv</li>
+<li><a href="https://arxiv.org/abs/2110.00168">Vision-Only Robot Navigation in a Neural Radiance World</a> · 论文 · 作者：Michal Adamkiewicz</li>
+<li><a href="https://arxiv.org/abs/1908.11585">ORBSLAM-Atlas: a robust and accurate multi-map system</a> · 论文 · 作者：Richard Elvira</li>
+<li><a href="https://arxiv.org/abs/2212.04745">SLAM for Visually Impaired Navigation: A Systematic Literature Review of the Current State of Research</a> · 论文 · 作者：Marziyeh Bamdad</li>
+<li><a href="https://arxiv.org/abs/2211.06407">Control Transformer: Robot Navigation in Unknown Environments through PRM-Guided Return-Conditioned Sequence Modeling</a> · 论文 · 作者：Daniel Lawson</li>
+<li><a href="https://arxiv.org/abs/2210.04562">Using Detection, Tracking and Prediction in Visual SLAM to Achieve Real-time Semantic Mapping of Dynamic Scenarios</a> · 论文 · 作者：Xingyu Chen</li>
+<li><a href="https://arxiv.org/abs/2311.11700">GS-SLAM: Dense Visual SLAM with 3D Gaussian Splatting</a> · 论文 · 作者：Chi Yan</li>
+<li><a href="https://arxiv.org/abs/2005.13857">Deep Reinforcement learning for real autonomous mobile robot navigation in indoor environments</a> · 论文 · 作者：Hartmut Surmann</li>
+<li><a href="https://arxiv.org/abs/1509.06825">Supersizing Self-supervision: Learning to Grasp from 50K Tries and 700 Robot Hours</a> · 论文 · 作者：Lerrel Pinto</li>
+<li><a href="https://arxiv.org/abs/1812.03201">Residual Reinforcement Learning for Robot Control</a> · 论文 · 作者：Tobias Johannink</li>
+<li><a href="https://arxiv.org/abs/2212.00478">Safe Learning-Based Control of Elastic Joint Robots via Control Barrier Functions</a> · 论文 · 作者：Armin Lederer</li>
+<li><a href="https://arxiv.org/abs/2312.07778">Safety-critical Control of Quadrupedal Robots with Rolling Arms for Autonomous Inspection of Complex Environments</a> · 论文 · 作者：Jaemin Lee</li>
+<li><a href="https://arxiv.org/abs/2204.07319">A review of path following control strategies for autonomous robotic vehicles: theory, simulations, and experiments</a> · 论文 · 作者：Nguyen Hung</li>
+<li><a href="https://arxiv.org/abs/2103.04301">DMotion: Robotic Visuomotor Control with Unsupervised Forward Model Learned from Videos</a> · 论文 · 作者：Haoqi Yuan</li>
+<li><a href="https://arxiv.org/abs/2007.11898">ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM</a> · 论文 · 作者：Carlos Campos</li>
+<li><a href="https://arxiv.org/abs/2404.14285">[Paper</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2410.24164">**π0: A Vision-Language-Action Flow Model for General Robot Control**</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2208.04211">Behavior Trees and State Machines in Robotics Applications</a> · 论文 · 作者：Razan Ghzouli</li>
+<li><a href="https://arxiv.org/abs/2010.07221">Affect-Driven Learning of Robot Behaviour for Collaborative Human-Robot Interactions</a> · 论文 · 作者：Nikhil Churamani</li>
+<li><a href="https://arxiv.org/abs/2310.04294">Graph Learning in Robotics: A Survey</a> · 论文 · 作者：Francesca Pistilli</li>
+<li><a href="https://arxiv.org/abs/2011.13112">Motion planning and control for mobile robot navigation using machine learning: a survey</a> · 论文 · 作者：Xuesu Xiao</li>
+<li><a href="https://arxiv.org/abs/2304.10990">Minsight: A Fingertip‐Sized Vision‐Based Tactile Sensor for Robotic Manipulation</a> · 论文 · 作者：Iris Andrussow</li>
+<li><a href="https://arxiv.org/abs/2503.03911">[arXiv</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2203.15069">Leveraging Tactile Sensors for Low Latency Embedded Smart Hands for Prosthetic and Robotic Applications</a> · 论文 · 作者：Xiaying Wang</li>
+<li><a href="https://arxiv.org/abs/2602.11236">**ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning**</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2607.24079">**Effective Parameters, Real Behavior: Renormalization for Robotics -- From Infinite Electron Mass to Sim-to-Real Gap**</a> · 论文</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/6514899/10225523.pdf">A Smart Leaf Blow Robot Based on Deep Learning Model</a> · 论文 · 作者：Shih‐Chang Hsia</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s00146-021-01209-w.pdf">Robots beyond Science Fiction: mutual learning in human–robot interaction on the way to participatory approaches</a> · 论文 · 作者：Astrid Weiss</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/9312710/09475965.pdf">Cooperative Robotics and Machine Learning for Smart Manufacturing: Platform Design and Trends Within the Context of Industrial Internet of Things</a> · 论文 · 作者：Rômulo Gonçalves Lins</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/10/4359967/10207734.pdf">A Framework for the Evaluation of Human Machine Interfaces of Robot-Assisted Colonoscopy</a> · 论文 · 作者：Martina Finocchiaro</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/7083369/9285111/09345345.pdf">Co-Learning of Task and Sensor Placement for Soft Robotics</a> · 论文 · 作者：Andrew Everett Spielberg</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/5/9383786/09383829.pdf">Learning-Based Automation of Robotic Assembly for Smart Manufacturing</a> · 论文 · 作者：Sang-Hoon Ji</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10506-021-09289-1.pdf">Symbiosis with artificial intelligence via the prism of law, robots, and society</a> · 论文 · 作者：Stamatis Karnouskos</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/9668973/09656763.pdf">Robotic Technologies in ADHD Care: Literature Review</a> · 论文 · 作者：Jonnathan Berrezueta-Guzmán</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/8860/10040949/09911994.pdf">Learning Ergonomic Control in Human–Robot Symbiotic Walking</a> · 论文 · 作者：Geoffrey Clark</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s00146-021-01213-0.pdf">Socially robotic: making useless machines</a> · 论文 · 作者：Ceyda Yolgörmez</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/6514899/10238717.pdf">Mobile Service Robot Path Planning Using Deep Reinforcement Learning</a> · 论文 · 作者：A. A. Nippun Kumaar</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10514-021-10030-9.pdf">User intent estimation during robot learning using physical human robot interaction primitives</a> · 论文 · 作者：Yujun Lai</li>
+<li><a href="https://arxiv.org/abs/2301.13284">Passively addressed robotic morphing surface (PARMS) based on machine learning</a> · 论文 · 作者：Jue Wang</li>
+<li><a href="https://arxiv.org/abs/2612.31345">**AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**</a> · 论文</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/100/4600619/10268286.pdf">SofToss: Learning to Throw Objects With a Soft Robot</a> · 论文 · 作者：Diego Bianchi</li>
+<li><a href="https://arxiv.org/abs/2208.04146">Linking properties to microstructure in liquid metal embedded elastomers via machine learning</a> · 论文 · 作者：Abhijith Thoopul Anantharanga</li>
+<li><a href="https://arxiv.org/abs/2308.16820">Learning Whole-Body Manipulation for Quadrupedal Robot</a> · 论文 · 作者：Seung-Hun Jeon</li>
+<li><a href="https://arxiv.org/abs/2211.00600">Interactive Imitation Learning in Robotics: A Survey</a> · 论文 · 作者：Carlos E. Celemin</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10514-022-10034-z.pdf">Continuous control actions learning and adaptation for robotic manipulation through reinforcement learning</a> · 论文 · 作者：Asad Ali Shahid</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10551-022-05050-z.pdf">The Dawn of the AI Robots: Towards a New Framework of AI Robot Accountability</a> · 论文 · 作者：Zsófia Tóth</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/9312710/09391671.pdf">Technology Forecasting Using Deep Learning Neural Network: Taking the Case of Robotics</a> · 论文 · 作者：Meizeng Gui</li>
+<li><a href="https://docs.edgeimpulse.com/datasets">Datasets - Edge Impulse Documentation</a> · 文档 · 作者：Edge Impulse</li>
+<li><a href="https://docs.edgeimpulse.com/hardware">Hardware - Edge Impulse Documentation</a> · 文档 · 作者：Edge Impulse</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-16-07666/article_deploy/applsci-16-07666.pdf?version=1785657482">A Machine Learning-Powered Solution for Safe Autonomous Robotic Ground Navigation in Cyber-Contested Environments</a> · 论文 · 作者：Tianjian Wan</li>
+<li><a href="https://hal.sorbonne-universite.fr/hal-05417083v1/file/3779297.pdf">Human-Interactive Robot Learning: Definition, Challenges, and Recommendations</a> · 论文 · 作者：Kim Baraka</li>
+<li><a href="https://mdpi-res.com/d_attachment/technologies/technologies-14-00308/article_deploy/technologies-14-00308-v2.pdf?version=1779445649">Portable Holonomic Educational Robot Platform for Home Laboratory—Study Case: AI-Based Electromyography Control</a> · 论文 · 作者：Erick Alexander Noboa</li>
+<li><a href="https://ace.ewapub.com/article/view/33390.pdf">Robust Face Recognition Technology in Complex Environments for Robotic Applications</a> · 论文 · 作者：Xi Cheng</li>
+<li><a href="https://ijdim.com/journal/index.php/ijdim/article/download/1185/1123">IMPLEMENTING MACHINE LEARNING FOR AI-POWERED SOLUTIONS IN ROBOTICS, COMPUTER VISION, AND NATURAL LANGUAGE PROCESSING IN AI</a> · 论文 · 作者：2VARUGU. RAMESH BABU 1KOTA SUSHMA</li>
+<li><a href="https://rspsciencehub.com/index.php/journal/article/download/1064/904">Predicting Faults in Robotic Arms Using Machine Learning: A Study On Passive Detection Methods</a> · 论文 · 作者：Balaji Periasamy</li>
+<li><a href="https://renpress.it/index.php/gsdj/en/article/download/1814/pdf">Social robotics for inclusive socio-emotional learning</a> · 论文 · 作者：Simona Iannaccone</li>
+<li><a href="https://mdpi-res.com/d_attachment/processes/processes-14-04114/article_deploy/processes-14-04114.pdf?version=1797519404">Integrating Machine Learning and Knowledge Graphs for Fault Diagnosis and Root Cause Analysis of Drilling Robotic Manipulators</a> · 论文 · 作者：Changchang Chen</li>
+<li><a href="https://journals.flvc.org/aimlrb/article/download/142539/147753">Racing Toward Intelligence: How Artificial Intelligence, Machine Learning, and Robotics Enhance Performance Prediction, Strategic Decision-Making, and Return on Investment in Formula One and NASCAR</a> · 论文 · 作者：Rachel J.C. Fu</li>
+<li><a href="https://www.iosrjournals.org/iosr-jece/papers/Vol.%2021%20Issue%206/Ser-1/E2106013540.pdf">Smart Vision-Based Robotic System for Automated Weed Management</a> · 论文 · 作者：A. Vaishnavi A. Vaishnavi</li>
+<li><a href="https://www.jamris.org/index.php/JAMRIS/article/download/2008/896">An Efficient Machine Learning Based Fault Detection Model in Collaborative Robots</a> · 论文 · 作者：Vivek Kumar Jaiswal</li>
+<li><a href="https://ijra.iaescore.com/index.php/IJRA/article/download/21159/13337">Design of a portable IoT robot with azure machine learning for monitoring mine workers’ health</a> · 论文 · 作者：N. Shanti</li>
+<li><a href="https://biomedres.us/pdfs/BJSTR.MS.ID.010442.pdf">“Integration of Embedded AI and Medical Heat Pipes in Robotic Neurosurgery: A Novel Framework Based on Elmas’s Thermodynamic Theory”</a> · 论文 · 作者：Emin Taner ELMAS</li>
+<li><a href="https://www.irejournals.com/formatedpaper/1722585.pdf">Robotic Journalism: When Machines Write the News</a> · 论文 · 作者：Ekwe Okwudiri</li>
+<li><a href="https://www.mdpi.com/1424-8220/26/5/1649">Statistical Feature Engineering for Robot Failure Detection: A Comparative Study of Machine Learning and Deep Learning Classifiers</a> · 论文 · 作者：Sertaç Savaş</li>
+<li><a href="https://www.allmultidisciplinaryjournal.com/uploads/archives/20260829124602_MGE-2026-4-119.1.pdf">Robotics, Artificial Intelligence, and Human Intelligence: Competition, Complementarity, and the Future of Human–Machine Collaboration</a> · 论文 · 作者：Ozoya Amos Ohilebo</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S0736584526000682">A machine learning–based tool for enhancing position accuracy in industrial robots with a reduced dataset</a> · 论文 · 作者：Giuseppe Romano</li>
+<li><a href="https://cspub-ijcisim.org/index.php/ijcisim/article/download/2868/2899">AI-Enabled Chemosignal Analysis: Machine Learning and Robotic Technologies for Understanding, Monitoring, and Responding to Chemical Communication in Living and Natural Systems</a> · 论文 · 作者：Shrawan Kumar Sharma</li>
+<li><a href="https://ace.ewapub.com/article/view/33082.pdf">Embedded Control Algorithms and Implementation under Hardware Constraints</a> · 论文 · 作者：Z Wang</li>
+<li><a href="https://assets-eu.researchsquare.com/files/rs-2873540/v1/edad8a96-bfea-4b72-9f27-563945cf1c21.pdf?c=1683833508">Machine learning based intelligent model for obstacle avoidance in dense environments for autonomous mobile robot</a> · 论文 · 作者：Abhishek Thakur</li>
+<li><a href="https://media.sciltp.com/articles/2609005226/2609005226.pdf">Robotic Machining: A Comprehensive Critical Review</a> · 论文 · 作者：André F. V. Pedroso</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-16-02466/article_deploy/applsci-16-02466-v2.pdf?version=1773306429">When Robots Learn: A Bibliometric Review of Artificial Intelligence in Engineering Applications of Robotics</a> · 论文 · 作者：Eduardo García-Sardón</li>
+<li><a href="https://aber.apacsci.com//attachments/journals/met/article/pdf/%EF%BC%88260049%EF%BC%89Metaverse-Vol%207%20Issue%203%202026-final.pdf">A Unity-Based Multi-Asset Industrial Digital Shadow Environment with Embedded Machine Learning for Interactive Fault Diagnosis</a> · 论文 · 作者：José E. Naranjo</li>
+<li><a href="https://www.ijisrt.com/assets/upload/files/IJISRT26SEP225.pdf">AI-Based Obstacle Avoidance, Line Following and Traffic Light Detection Robot Car Using Arduino Nano 33 BLE Sense with TinyML</a> · 论文 · 作者：Mantu Bera</li>
+<li><a href="https://journal.fi/gjal/article/download/179634/134168">AI and Robotics for Animal Welfare</a> · 论文 · 作者：Oliver Bendell</li>
+<li><a href="https://content.jdmagicbox.com/quickquotes/images_main/-5es6drftugihgg-atth-jy3w4159.pdf">Hybrid Quantum-AI Scheduling and Adaptive Robotic Skill Transfer for Photonic-Neuromorphic Industrial Autonomous Systems</a> · 论文 · 作者：Murali Krishna Pasupuleti</li>
+<li><a href="https://soapubs.com/index.php/GBPPS/article/download/3080/2793">Advances in Robot Visual Gesture Interaction Technology from a Bio-Inspired and Machine Learning Perspective</a> · 论文 · 作者：Mingming He</li>
+<li><a href="https://www.jaair.org/index.php/home/article/download/320/323">Machine Learning-Based Prediction of Fabrication Constraints in Large-Scale Robotic 3D Printing</a> · 论文 · 作者：Przemyslaw Roj</li>
+<li><a href="https://journals.ektu.kz/jics/article/download/1924/203">APPLICATION OF MACHINE LEARNING METHODS TO A WHEELEDMOBILE ROBOT TRAJECTORY TRACKING CONTROL</a> · 论文 · 作者：Alexander L. Krasavin</li>
+<li><a href="https://mdpi-res.com/d_attachment/machines/machines-13-00701/article_deploy/machines-13-00701.pdf?version=1754658843">Thermal Imaging-Based Lightweight Gesture Recognition System for Mobile Robots</a> · 论文 · 作者：Xinxin Wang</li>
+<li><a href="https://bluemarkpublishers.com/index.php/GJME/article/download/308/275">A Performance Comparison of Machine Learning Models for Robotic Navigation Using Imbalanced and SMOTE-Enhanced Data</a> · 论文 · 作者：Samiul Islam</li>
+<li><a href="https://mmm-journal.com.ua/journals/14/4.pdf">Differentially driven wheeled robot constructed using lego mindstorms components</a> · 论文 · 作者：M. Farhan</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-15-12630/article_deploy/applsci-15-12630-v2.pdf?version=1764582382">Multi-Criteria Framework for Evaluating Robotic Arm Power Prediction Models</a> · 论文 · 作者：Ga Hyun Lee</li>
+<li><a href="https://ecejournals.in/index.php/jeeat/article/download/287/425">Robotics-Based Automated Quality Inspection System Using Computer Vision and Machine Learning</a> · 论文 · 作者：Kagaba J. Bosco</li>
+<li><a href="https://ijece.iaescore.com/index.php/IJECE/article/download/39901/18506">Smart wearable glove for enhanced human-robot interaction using multi-sensor fusion and machine learning</a> · 论文 · 作者：Nourdine Herbaz</li>
+<li><a href="https://gjeac.com/index.php/GJEAIC/article/download/11/11">Integrating AI, Deep Learning, and Robotics: Transforming Healthcare, Cyber security, and Food Systems for a Sustainable Future</a> · 论文 · 作者：Alexandra Harry</li>
+<li><a href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1615427/full">Project-based learning with arduino robots: impact on undergraduate students’ achievement and task persistence in robotics programming</a> · 论文 · 作者：Fadip Audu Nannim</li>
+<li><a href="https://dialnet.unirioja.es/descarga/articulo/10426178.pdf">Reinforcement learning in educational robotics: a framework for Human-Robot interaction in 21st Century classrooms</a> · 论文 · 作者：Giriraj Mannayee</li>
+<li><a href="https://mdpi-res.com/d_attachment/technologies/technologies-13-00130/article_deploy/technologies-13-00130.pdf?version=1743403720">Development of a Baby Cry Identification System Using a Raspberry Pi-Based Embedded System and Machine Learning</a> · 论文 · 作者：Mohcin Mekhfioui</li>
+<li><a href="https://pesjournal.net/journal/v7-n2/37.pdf">CLASSIFICATION OF MICROCONTROLLER INTEGRATED CIRCUIT ON THE POCKET OF JEDEC TRAY USING CONVOLUTIONAL NEURAL NETWORK IN EMBEDDED MACHINE LEARNING SYSTEM</a> · 论文 · 作者：Mark M. Pallones</li>
+<li><a href="https://ijarcce.com/wp-content/uploads/2025/06/IJARCCE.2025.14680.pdf">SMART VOICE CONTROL ROBOTIC AUTOMATION SYSTEM</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/cancers/cancers-17-03347/article_deploy/cancers-17-03347.pdf?version=1760685359">Reducing Bias in the Evaluation of Robotic Surgery for Lung Cancer Through Machine Learning</a> · 论文 · 作者：Alain Bernard</li>
+<li><a href="https://ssaapublications.com/index.php/sjasor/article/download/585/586">WEIGHT CONTROL IN CHILDREN USING MACHINE LEARNING ALGORITHM EMBEDDED IN INTERNET OF THINGS</a> · 论文 · 作者：Nelson Osezele Asemewalen</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-15-00854/article_deploy/applsci-15-00854-v2.pdf?version=1737093448">Proposal for a Sustainable Model for Integrating Robotic Process Automation and Machine Learning in Failure Prediction and Operational Efficiency in Predictive Maintenance</a> · 论文 · 作者：Leonel Filipe Santos Patrício</li>
+<li><a href="https://ecejournals.in/index.php/JIVCT/article/download/467/857">Embedded Machine Learning Framework for Real-Time Prediction of User Information Needs in Intelligent Systems</a> · 论文 · 作者：Rajan.C</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-15-00895/article_deploy/applsci-15-00895.pdf?version=1737115051">Hybrid-Driven Dynamic Position Prediction of Robot End-Effector Integrating Parametric Dynamic Model and Machine Learning</a> · 论文 · 作者：Hepeng Ni</li>
+<li><a href="https://ijsrem.com/download/autonomous-fire-fighting-robot?wpdmdl=51480&amp;refresh=681dabf8d69a61746775032">Autonomous Fire Fighting Robot</a> · 论文 · 作者：Laly James</li>
+<li><a href="https://restpublisher.com/wp-content/uploads/2025/07/Machine-Learning-for-Robot-Precision-Predicting-End-of-Operation-Errors-Using-Regression-Techniques.pdf">Machine Learning for Robot Precision: Predicting End-of-Operation Errors Using Regression Techniques</a> · 论文</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S2405896325016192">Adaptive Tuning of Event-Triggered Control based on Machine Learning: Application to Mobile Robotics</a> · 论文 · 作者：Maya Pivert</li>
+<li><a href="https://ecejournals.in/index.php/rcc/article/download/149/186">Autonomous Systems and Robotics Using Reconfigurable Computing</a> · 论文 · 作者：Johann Schmidt</li>
+<li><a href="https://ecejournals.in/index.php/INES/article/download/112/157">Robotics and Mechatronics in Advanced Manufacturing</a> · 论文 · 作者：Andris Ilze Mārtiņš Jānis Anna</li>
+<li><a href="https://ijsrem.com/download/design-and-development-of-an-embedded-fire-detection-and-suppression-robot?wpdmdl=61517&amp;refresh=69271a6970e611764170345">Design and Development of an Embedded Fire Detection and Suppression Robot</a> · 论文 · 作者：Uma Patel</li>
+<li><a href="https://assets-eu.researchsquare.com/files/rs-3843032/v1_covered_08700fda-c0a2-4845-adf7-5a388abd17db.pdf?c=1750089964">Parasitic RC estimation and defect prediction for embedded memory using machine learning</a> · 论文 · 作者：Venkatesham Maddela</li>
+<li><a href="https://mdpi-res.com/d_attachment/actuators/actuators-14-00110/article_deploy/actuators-14-00110.pdf?version=1740291293">Soft Robot Workspace Estimation via Finite Element Analysis and Machine Learning</a> · 论文 · 作者：Getachew Admassie Ambaye</li>
+<li><a href="https://www.jite.org/documents/Vol24/JITE-IIPv24Art028Gouraguine12869.pdf">Toward an Autonomous Robot for Real-Time Dysgraphia Diagnosis via Deep Learning</a> · 论文 · 作者：Soukaina Gouraguine</li>
+<li><a href="https://wjftcse.org/index.php/wjftcse/article/download/46/47">Reinforcement Learning in Swarm Robotic Decision Systems</a> · 论文 · 作者：Kiran Das</li>
+<li><a href="https://mdpi-res.com/d_attachment/ai/ai-06-00115/article_deploy/ai-06-00115.pdf?version=1749020621">Evaluating a Hybrid LLM Q-Learning/DQN Framework for Adaptive Obstacle Avoidance in Embedded Robotics</a> · 论文 · 作者：Rihem Farkh</li>
+<li><a href="https://mdpi-res.com/d_attachment/processes/processes-13-01712/article_deploy/processes-13-01712.pdf?version=1748597407">Development of Real-Time Fire Detection Robotic System with Hybrid-Cascade Machine Learning Detection Structure</a> · 论文 · 作者：Hilmi Saygın Sucuoğlu</li>
+<li><a href="https://mdpi-res.com/d_attachment/machines/machines-13-00638/article_deploy/machines-13-00638.pdf?version=1753200705">Development of Topologically Optimized Mobile Robotic System with Machine Learning-Based Energy-Efficient Path Planning Structure</a> · 论文 · 作者：Hilmi Saygın Sucuoğlu</li>
+<li><a href="https://www.mdpi.com/2306-5354/12/7/752">Lokomat-Assisted Robotic Rehabilitation in Spinal Cord Injury: A Biomechanical and Machine Learning Evaluation of Functional Symmetry and Predictive Factors</a> · 论文 · 作者：Alexandru Bogdan Ilieș</li>
+<li><a href="https://mdpi-res.com/d_attachment/eng/eng-06-00356/article_deploy/eng-06-00356.pdf?version=1765107790">A Machine Learning-Optimized Robot-Assisted Driving System for Efficient Flexible Forming of Composite Curved Components</a> · 论文 · 作者：Wenliang Wang</li>
+<li><a href="https://pesjournal.net/journal/v7-n2/68.pdf">ROBOT NAVIGATION IN INDOOR ENVIRONMENT THROUGH SELF LEARNING</a> · 论文 · 作者：Chandan Kalita</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-25-06588/article_deploy/sensors-25-06588-v3.pdf?version=1761631528">Machine Learning-Driven Muscle Fatigue Estimation in Resistance Training with Assistive Robotics</a> · 论文 · 作者：Jun-Young Baek</li>
+<li><a href="https://jmms.sciforce.org/article/view/241/232.pdf">Machine Learning-Based Robotic Control: A Dual Approach Using Linear and Support Vector Regression</a> · 论文 · 作者：Rajender Radharam</li>
+<li><a href="https://assets-eu.researchsquare.com/files/rs-4184698/v1_covered_246549d9-7af2-4302-892e-237628ca25dd.pdf?c=1721227148">Learning from Demonstration in Embedded Hardware for the Composition of Micro-Skills in Mobile Robots</a> · 论文 · 作者：Mario Andrés Pastrana Triana</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-15-01621/article_deploy/applsci-15-01621-v2.pdf?version=1738898358">Research on Welfare Robots: A Multifunctional Assistive Robot and Human–Machine System</a> · 论文 · 作者：Shuoyu Wang</li>
+<li><a href="https://www.oaepublish.com/articles/ss.2024.65">Self-powered sensing for health monitoring and robotics</a> · 论文 · 作者：Shuzheng Liu</li>
+<li><a href="https://ijsrem.com/download/ai-based-robotic-arm-for-color-sorting-object?wpdmdl=50459&amp;refresh=6811d1e206b3b1745998306">AI Based Robotic Arm for Color Sorting Object</a> · 论文 · 作者：N. S Ambatkar</li>
+<li><a href="https://ijsrset.com/home/article/view/IJSRSET2512150">Smart Agriculture Robot for Plant Disease Detection and Spraying</a> · 论文 · 作者：Vaibhav Pansare</li>
+<li><a href="https://api-journal.accscience.com/journal/IJB/10/6/ijb_3590/ijb_3590.pdf">Bioprinting of wearable sensors, brain-machine interfaces, and exoskeleton robots</a> · 论文 · 作者：Xinrui Wang</li>
+<li><a href="https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-56980-accepted.pdf">Classifying Residual Stroke Severity Using Robotics-Assisted Stroke Rehabilitation: Machine Learning Approach</a> · 论文 · 作者：Russell Jeter</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-14-00839/article_deploy/applsci-14-00839.pdf?version=1705594969">Integration of Deep Learning and Collaborative Robot for Assembly Tasks</a> · 论文 · 作者：Enrico Méndez</li>
+<li><a href="https://sabapub.com/index.php/sebr/article/download/1050/607">Artificial Intelligence-driven corporate finance: enhancing efficiency and decision-making through machine learning, natural language processing, and robotic process automation in corporate governance and sustainability</a> · 论文 · 作者：Nitin Liladhar Rane</li>
+<li><a href="https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2024.1388452/pdf">Autonomous diode laser weeding mobile robot in cotton field using deep learning, visual servoing and finite state machine</a> · 论文 · 作者：Canicius J. Mwitta</li>
+<li><a href="https://ojs.boulibrary.com/index.php/JAIGS/article/download/31/16">Exploring the Synergy of Artificial Intelligence and Robotics in Industry 4.0 Applications</a> · 论文 · 作者：Md. Rasel Mia</li>
+<li><a href="https://twistjournal.net/twist/article/download/454/249">Utilizing Embedded and Machine Learning Techniques to Classify EEG Eye States</a> · 论文 · 作者：Razieh Asgarnezhad</li>
+<li><a href="https://www.mdpi.com/1424-8220/24/11/3264">Embedded Machine Learning System for Muscle Patterns Detection in a Patient with Shoulder Disarticulation</a> · 论文 · 作者：Erick Guzmán-Quezada</li>
+<li><a href="https://chandigarhphilosophers.com/index.php/ijmrp/article/download/135/118">Advances in Autonomous Robotics: Integrating AI and Machine Learning for Enhanced Automation and Control in Industrial Applications.</a> · 论文 · 作者：Mandeep Singh</li>
+<li><a href="https://mdpi-res.com/d_attachment/mathematics/mathematics-12-01787/article_deploy/mathematics-12-01787-v2.pdf?version=1719381602">Enhancing Mobile Robot Navigation: Optimization of Trajectories through Machine Learning Techniques for Improved Path Planning Efficiency</a> · 论文 · 作者：Safa Jameel Al-Kamil</li>
+<li><a href="https://ijarsct.co.in/Paper17863.pdf">Embedded System – Based Pesticides Spraying Robot</a> · 论文 · 作者：P. Thirupathi</li>
+<li><a href="https://mdpi-res.com/d_attachment/robotics/robotics-13-00108/article_deploy/robotics-13-00108-v4.pdf?version=1721900417">Continuous Online Semantic Implicit Representation for Autonomous Ground Robot Navigation in Unstructured Environments</a> · 论文 · 作者：Quentin Serdel</li>
+<li><a href="https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2024.1391531/full">Biomimetic learning of hand gestures in a humanoid robot</a> · 论文 · 作者：Parthan Olikkal</li>
+<li><a href="https://www.syncsci.com/journal/RIMA/article/download/RIMA.2024.01.002/959">Unleashing the potential of AI in modern healthcare: Machine learning algorithms and intelligent medical robots</a> · 论文 · 作者：Rizwan Ali</li>
+<li><a href="https://hal.science/hal-04720760v1/file/Robotic%20Elephant%20Theory%20Dr.%20NicholasJ.Pirro%201.7.2024%20-%20PDF%20%281%29.pdf">Robotic Elephant Theory</a> · 论文 · 作者：Nicholas Joseph Pirro</li>
+<li><a href="https://www.extrica.com/article/23349/pdf">Integration of robotics and automation in supply chain: a comprehensive review</a> · 论文 · 作者：Om Mohan Banur</li>
+<li><a href="https://journal.esrgroups.org/jes/article/download/8374/5639">Reinforcement Learning-Based Embedded Control System for An Autonomous Material Handling Robot</a> · 论文 · 作者：Sabarirajan Paramasivam</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-14-05644/article_deploy/applsci-14-05644.pdf?version=1719565244">Open-Source Robotic Study Companion with Multimodal Human–Robot Interaction to Improve the Learning Experience of University Students</a> · 论文 · 作者：Farnaz Baksh</li>
+<li><a href="https://mdpi-res.com/d_attachment/IoT/IoT-05-00043/article_deploy/IoT-05-00043-v3.pdf?version=1734604387">A Machine-Learning-Based and IoT-Enabled Robot Swarm System for Pipeline Crack Detection</a> · 论文 · 作者：Ayman Kandil</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-24-00569/article_deploy/sensors-24-00569.pdf?version=1705412718">A Generative Model to Embed Human Expressivity into Robot Motions</a> · 论文 · 作者：Pablo Osorio</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-14-07195/article_deploy/applsci-14-07195.pdf?version=1723732822">Embedding a Real-Time Strawberry Detection Model into a Pesticide-Spraying Mobile Robot for Greenhouse Operation</a> · 论文 · 作者：Khalid El Amraoui</li>
+<li><a href="https://www.journals-researchers.com/ojs/index.php/jcer/article/download/145/156">The Use Of Machine Learning, Computational Methods, And Robotics In Bridge Engineering: A Review</a> · 论文 · 作者：Parankush Koul</li>
+<li><a href="https://journal.astanait.edu.kz/index.php/ojs/article/download/634/206">CONTROL SYSTEMS SYNTHESIS FOR ROBOTS ON THE BASE OF MACHINE LEARNING BY SYMBOLIC REGRESSION</a> · 论文 · 作者：Askhat Diveev</li>
+<li><a href="https://www.udacity.com/school/artificial-intelligence">Artificial Intelligence Courses – Become an AI Expert Online | Udacity</a> · 文章</li>
+<li><a href="https://adu2021.github.io/blog/AgentRoboCritic/">AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control</a> · 文章</li>
+<li><a href="https://tannl.github.io/FLTRNN.github.io/">Faithful LLMs for Long-Horizon Task Planning | ICRA 2024Jiatao Zhang, Lanling Tang, Yufan Song, Qiwei Meng, Haofu Qian, Jun Shao, Wei Song, Shiqiang Zhu, Jason Gu</a> · 文章</li>
+<li><a href="https://www.wired.com/story/how-to-stop-robots-becoming-racist/">How to Stop Robots From Becoming Racist | WIRED</a> · 文章</li>
+<li><a href="https://adityadua24.github.io/robopy/">Welcome to Robopy’s homepage | Robopy is a python port for Robotics Toolbox in Matlab created by Peter Corke</a> · 文章</li>
+<li><a href="https://zhuqinfeng1999.github.io/LEASH/">LEASH: Stay Safe in Agentic Robotics</a> · 文章</li>
+<li><a href="https://www.edx.org/learn/robotics/columbia-university-robotics">ColumbiaX: Robotics | edX</a> · 文章</li>
+<li><a href="https://www.edx.org/learn/robotics/university-of-pennsylvania-robotics-vision-intelligence-and-machine-learning">PennX: Robotics: Vision Intelligence and Machine Learning | edX</a> · 文章</li>
+<li><a href="https://showlab.github.io/Awesome-Multimodal-Embodied-Agent/">Survey on Multimodal Embodied Agents: A Unified Capability-centric Perspective from Computer-Use to Robot-Use</a> · 文章</li>
+<li><a href="https://people.eecs.berkeley.edu/~pabbeel/cs287-fa19/">CS287 Fall 2019</a> · 文章</li>
+<li><a href="https://nvlabs.github.io/curobo/latest/">cuRobo</a> · 文章</li>
+<li><a href="https://www.manning.com/books/robotics-for-programmers">Robotics for Programmers - Andreas Bihlmaier | Manning</a> · 文章</li>
+<li><a href="https://lab-of-ai-and-robotics.github.io/LAMP/">LAMP: Implicit Language Map for Robot Navigation - Sibaek Lee, Hyeonwoo Yu, Giseop Kim, Sunwook Choi | IEEE RA-L 2025</a> · 文章</li>
+<li><a href="https://en.wikipedia.org/wiki/Roomba">Roomba - Wikipedia</a> · 文章</li>
+<li><a href="https://pradippramanick.github.io/coherent-explain/">Multimodal Coherent Explanation Generation of Robot Failures</a> · 文章</li>
+<li><a href="https://maxtronics.com/en/">Maxtronics</a> · 文章</li>
+<li><a href="https://www.pi.website/blog/pi0">Our First Generalist Policy</a> · 文章</li>
+<li><a href="https://trip-kinematics.readthedocs.io/en/main/index.html">Welcome to TriPâs documentation! — TriP 0.9 documentation</a> · 文章</li>
+<li><a href="https://worv-ai.github.io/canvas/">CANVAS: Commonsense-Aware Navigation System for Intuitive Human-Robot Interaction</a> · 文章</li>
+<li><a href="https://hri-eu.github.io/Loom/">CoPAL: Corrective Planning of Robot Actions with Large Language Models</a> · 文章</li>
+<li><a href="https://www.firstinspires.org/programs/frc/">FIRST Robotics Competition | STEM Program for Grades 9-12</a> · 文章</li>
+<li><a href="https://www.microsoft.com/en-us/research/articles/robot-language/">Just say the magic word: using language to program robots - Microsoft Research %</a> · 文章</li>
+<li><a href="https://zacravichandran.github.io/SPINE/">SPINE</a> · 文章</li>
+<li><a href="https://courses.edx.org/courses/course-v1:ETHx+AMRx+2T2019/5b151c51e8bf47c29d97f8a12369df17/">Course Overview | AMRx | edX</a> · 文章</li>
+<li><a href="https://www.microsoft.com/en-us/research/articles/chatgpt-for-robotics/">ChatGPT for Robotics</a> · 文章</li>
+<li><a href="https://pybullet-industrial.readthedocs.io/en/latest/">Welcome to pybullet industrial’s documentation! — pybullet industrial 1.0.0 documentation</a> · 文章</li>
+<li><a href="https://www.frontiersin.org/journals/robotics-and-ai">Frontiers in Robotics and AI</a> · 文章</li>
+<li><a href="https://mahis.life/clip-fields/">CLIP-Fields: Weakly Supervised Semantic Fields for Robotic Memory</a> · 文章</li>
+<li><a href="https://www.cmu.edu/roboticsacademy/">Carnegie Mellon Robotics Academy - Carnegie Mellon Robotics Academy - Carnegie Mellon University</a> · 文章</li>
+<li><a href="https://zjuscl.github.io/Awesome-Robot-Verifier/">No Free Checker: A Survey of Verifiers for Robot Policies</a> · 文章</li>
+<li><a href="https://chanh.ee/RoboSpatial/">RoboSpatial: Teaching Spatial Understanding to 2D and 3D Vision-Language Models for Robotics</a> · 文章</li>
+<li><a href="https://www.cs.columbia.edu/~huy/scalingup/">Scaling Up and Distilling Down: Language-Guided Robot Skill Acquisition</a> · 文章</li>
+<li><a href="https://underactuated.csail.mit.edu/underactuated.html">Underactuated Robotics</a> · 文章</li>
+<li><a href="https://hungpham2511.github.io/toppra/">toppra documentation</a> · 文章</li>
+<li><a href="https://hades.mech.northwestern.edu/index.php/LynchAndPark">Modern Robotics - Northwestern Mechatronics Wiki</a> · 文章</li>
+<li><a href="https://www.basis.ai/blog/exopredicator/">Basis | ExoPredicator: abstracting time and state for robot planning</a> · 文章</li>
+<li><a href="https://www.edx.org/learn/robotics/delft-university-of-technology-hello-real-world-with-ros-robot-operating-system">DelftX: Hello (Real) World with ROS – Robot Operating System | edX</a> · 文章</li>
+<li><a href="https://engrxiv.org/preprint/view/8364">Survey on Multimodal Embodied Agents: A Unified Capability-centric Perspective from Computer-Use to Robot-Use | Engineering Archive</a> · 文章</li>
+<li><a href="https://zhoues.github.io/RoboTracer/">RoboTracer | Mastering Spatial Trace with Reasoning in Vision-Language Models for Robotics</a> · 文章</li>
+<li><a href="https://basisresearch.github.io/empiric/">EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning</a> · 文章</li>
+<li><a href="https://see.stanford.edu/Course/CS223A">Stanford Engineering Everywhere | CS223A - Introduction to Robotics</a> · 文章</li>
+<li><a href="https://spectrum.ieee.org/topic/robotics/">Robotics News &amp; Articles - IEEE Spectrum</a> · 文章</li>
+<li><a href="https://bitbucket.org/osrf/sdformat">Bitbucket</a> · 文章</li>
+<li><a href="https://zhoues.github.io/RoboRefer/">RoboRefer | Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics</a> · 文章</li>
+<li><a href="https://amap-cvlab.github.io/ABot-Manipulation/">ABot-M0.5: Unified Mobility-and-Manipulation World Action Model</a> · 文章</li>
+<li><a href="https://www.edx.org/learn/robotics/technische-universitat-munchen-autonomous-navigation-for-flying-robots">TUMx: Autonomous Navigation for Flying Robots | edX</a> · 文章</li>
+<li><a href="https://www.edx.org/learn/computer-programming/seoul-national-university-robot-mechanics-and-control-part-ii">SNUx: Robot Mechanics and Control, Part II | edX</a> · 文章</li>
+<li><a href="https://www.pi.website/research/hirobot">Teaching Robots to Listen and Think Harder</a> · 文章</li>
+<li><a href="https://sites.google.com/view/lmnav">LM-Nav</a> · 文章</li>
+<li><a href="https://rll.berkeley.edu/trajopt/doc/sphinx_build/html/">trajopt: Trajectory Optimization for Motion Planning — trajopt 0.1 documentation</a> · 文章</li>
+<li><a href="https://seungyeon.me/RHD/">Recursive Harness Distillation</a> · 文章</li>
+<li><a href="https://yichao-liang.github.io/empiric/">EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning</a> · 文章</li>
+<li><a href="https://hri-eu.github.io/AttentiveSupport/">To Help or Not to Help</a> · 文章</li>
+<li><a href="https://mihdalal.github.io/planseqlearn/">Plan-Seq-Learn</a> · 文章</li>
+<li><a href="https://scindeks-clanci.ceon.rs/data/pdf/1451-4117/2023/1451-41172301036O.pdf">Modular climbing robot design with automated vision-based defect classification</a> · 论文 · 作者：Peter Oluwatosin Oyekola</li>
+<li><a href="https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2021.627157/pdf">Adaptive Locomotion Control of a Hexapod Robot via Bio-Inspired Learning</a> · 论文 · 作者：Wenjuan Ouyang</li>
+<li><a href="https://ijsrem.com/download/a-survey-on-intelligent-systems-robotics?wpdmdl=12956&amp;refresh=63f0c04015be71676722240">A SURVEY ON INTELLIGENT SYSTEMS – ROBOTICS</a> · 论文 · 作者：M. Jayalakshmi</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-12-00272/article_deploy/applsci-12-00272.pdf?version=1640688226">Cooperative Multi-Robot Task Allocation with Reinforcement Learning</a> · 论文 · 作者：Bumjin Park</li>
+<li><a href="https://lirias.kuleuven.be/retrieve/a78418cb-3413-48fb-8683-7d7e93cb4c36">Shape Sensing of Flexible Robots Based on Deep Learning</a> · 论文 · 作者：Xuan Thao Ha</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-22-04205/article_deploy/sensors-22-04205-v2.pdf?version=1654073460">Benchmarking Object Detection Deep Learning Models in Embedded Devices</a> · 论文 · 作者：David Cantero</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-11-01621/article_deploy/applsci-11-01621-v3.pdf?version=1765784422">Proposal of a Monitoring System for Collaborative Robots to Predict Outages and to Assess Reliability Factors Exploiting Machine Learning</a> · 论文 · 作者：Khurshid Aliev</li>
+<li><a href="https://www.ewadirect.com/proceedings/ace/article/view/4346/pdf">PID control based on machine learning algorithm in robot path optimization</a> · 论文 · 作者：Shijie Guo</li>
+<li><a href="https://mdpi-res.com/d_attachment/robotics/robotics-11-00126/article_deploy/robotics-11-00126.pdf?version=1668504467">Learning from Demonstrations in Human–Robot Collaborative Scenarios: A Survey</a> · 论文 · 作者：Arturo Daniel Sosa-Ceron</li>
+<li><a href="https://scindeks-clanci.ceon.rs/data/pdf/1451-2092/2022/1451-20922201181C.pdf">Design and development of robot arm system for classification and sorting using machine vision</a> · 论文 · 作者：Vo Duy Cong</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-22-02074/article_deploy/sensors-22-02074-v2.pdf?version=1646711857">Sensing Control Parameters of Flute from Microphone Sound Based on Machine Learning from Robotic Performer</a> · 论文 · 作者：Jin Kuroda</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S0167404822004503">Towards secure private and trustworthy human-centric embedded machine learning: An emotion-aware facial recognition case study</a> · 论文 · 作者：Muhammad Atif Butt</li>
+<li><a href="https://dergipark.org.tr/en/download/article-file/3050175">Comparative analysis of mature tomato detection by feature extraction and machine learning for autonomous greenhouse robots</a> · 论文 · 作者：Hakkı Alparslan Ilgın</li>
+<li><a href="https://hal.science/hal-03668072v1/file/2021J-TCASI_A_Shallow_Neural_Network_for_Real-Time_Embedded_Machine_Learning_for_Tensorial_Tactile_Data_Processing.pdf">A Shallow Neural Network for Real-Time Embedded Machine Learning for Tensorial Tactile Data Processing</a> · 论文 · 作者：Hamoud Younes</li>
+<li><a href="https://zenodo.org/records/7979865">CHALLENGES AND FUTURE DIRECTIONS FOR EXTENDED REALITY-ENABLED ROBOTICS LABORATORIES DURING COVID-19</a> · 论文 · 作者：Sara Masoud</li>
+<li><a href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.654398/pdf">Using First Principles for Deep Learning and Model-Based Control of Soft Robots</a> · 论文 · 作者：Curtis C. Johnson</li>
+<li><a href="https://mdpi-res.com/d_attachment/machines/machines-09-00056/article_deploy/machines-09-00056.pdf?version=1614930295">Minimum Mapping from EMG Signals at Human Elbow and Shoulder Movements into Two DoF Upper-Limb Robot with Machine Learning</a> · 论文 · 作者：Pringgo Widyo Laksono</li>
+<li><a href="https://www.ijecer.org/ijecer/article/download/319/29">Implementing Deep Learning Models in Embedded Systems for Diagnosis Induction Machine</a> · 论文 · 作者：Kevin Barrera</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-13-02329/article_deploy/applsci-13-02329-v2.pdf?version=1676969983">Embedded Federated Learning for VANET Environments</a> · 论文 · 作者：Renato Valente</li>
+<li><a href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2022.770165/pdf">Toward an Attentive Robotic Architecture: Learning-Based Mutual Gaze Estimation in Human–Robot Interaction</a> · 论文 · 作者：Maria Lombardi</li>
+<li><a href="https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.829437/pdf">Reinforcement Learning With Vision-Proprioception Model for Robot Planar Pushing</a> · 论文 · 作者：Cong Lin</li>
+<li><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/488DC4BF167D98C5A3F92F4ABC69D68C/S0047279422000174a.pdf/div-class-title-can-robots-understand-welfare-exploring-machine-bureaucracies-in-welfare-to-work-div.pdf">Can Robots Understand Welfare? Exploring Machine Bureaucracies in Welfare-to-Work</a> · 论文 · 作者：Mark Considine</li>
+<li><a href="https://mdpi-res.com/d_attachment/processes/processes-10-02748/article_deploy/processes-10-02748-v2.pdf?version=1671611069">Mobile Robot Navigation Using Deep Reinforcement Learning</a> · 论文 · 作者：Min‐Fan Ricky Lee</li>
+<li><a href="https://mdpi-res.com/d_attachment/futureinternet/futureinternet-13-00032/article_deploy/futureinternet-13-00032-v2.pdf?version=1612785758">Technology Enhanced Learning Using Humanoid Robots</a> · 论文 · 作者：Diego Reforgiato Recupero</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-11-08394/article_deploy/applsci-11-08394-v2.pdf?version=1631872740">MosAIc: A Classical Machine Learning Multi-Classifier Based Approach against Deep Learning Classifiers for Embedded Sound Classification</a> · 论文 · 作者：Lancelot Lhoest</li>
+<li><a href="https://www.techscience.com/ueditor/files/iasc/TSP_IASC-29-2/TSP_IASC_16219/TSP_IASC_16219.pdf">A Deep Learning Approach for the Mobile-Robot Motion Control System</a> · 论文 · 作者：Rihem Farkh</li>
+<li><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0F7B7B8155187863776936E24B73E615/S2732527X21000171a.pdf/div-class-title-a-multi-agent-reinforcement-learning-framework-for-intelligent-manufacturing-with-autonomous-mobile-robots-div.pdf">A MULTI-AGENT REINFORCEMENT LEARNING FRAMEWORK FOR INTELLIGENT MANUFACTURING WITH AUTONOMOUS MOBILE ROBOTS</a> · 论文 · 作者：Akash Deepak Agrawal</li>
+<li><a href="https://inass.org/publications/contents/?ijies_article=ijies2023.1031.23">Real-Time Indoor Air Quality Index Prediction Using a Vacuum Cleaner Robot's AIoT Electronic Nose</a> · 论文 · 作者：Jutarut Chaoraingern</li>
+<li><a href="https://mdpi-res.com/d_attachment/mathematics/mathematics-11-02561/article_deploy/mathematics-11-02561-v2.pdf?version=1685937625">Mobile Robot Navigation Based on Embedded Computer Vision</a> · 论文 · 作者：Alberto Marroquín</li>
+<li><a href="https://www.in-academy.uz/index.php/EJAR/article/download/3352/27112">Robotics and artificial intelligence: the role of AI in robots</a> · 论文 · 作者：Sharobidinov Nurmukhamad Nasirullo o'g'li</li>
+<li><a href="https://www.australiansciencejournals.com/ajesvd/article/download/1261/1361">The Future of VLSI and Embedded Systems in Autonomous Robots</a> · 论文 · 作者：Elena Kovacs</li>
+<li><a href="https://www.jiecr.org/index.php/jiecr/article/download/1016/180">Multisensor Fire Detection System Mobile Robot as a Learning Media in Firefighting Robotic Course</a> · 论文 · 作者：Direstu Amalia</li>
+<li><a href="https://www.mdpi.com/2313-7673/8/2/168">A Survey on Reinforcement Learning Methods in Bionic Underwater Robots</a> · 论文 · 作者：Ru Tong</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-12-01243/article_deploy/electronics-12-01243.pdf?version=1677930289">High-Performance Embedded System for Offline Signature Verification Problem Using Machine Learning</a> · 论文 · 作者：Umair Tariq</li>
+<li><a href="https://ijcopi.org/ojs/article/download/244/158">Vision assisted pick and place robotic machine</a> · 论文 · 作者：José Luis Arévalo-Hernández</li>
+<li><a href="https://researcher.itu.dk/ws/files/86395455/2020_IEEE_Transactions_Naya_et_al_postprint.pdf">Morphological Development in Robotic Learning: A Survey</a> · 论文 · 作者：Martín Naya-Varela</li>
+<li><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7D314D1EF525D33E83E62D9F3341900C/S2631717623000099a.pdf/div-class-title-evaluation-of-a-machine-learning-driven-active-passive-upper-limb-exoskeleton-robot-experimental-human-in-the-loop-study-div.pdf">Evaluation of a machine-learning-driven active–passive upper-limb exoskeleton robot: Experimental human-in-the-loop study</a> · 论文 · 作者：Ali Nasr</li>
+<li><a href="https://hal.science/hal-03840764v1/document">Morphological computation and decentralized learning in a swarm of sterically interacting robots</a> · 论文 · 作者：Matan Yah Ben Zion</li>
+<li><a href="https://mdpi-res.com/d_attachment/polymers/polymers-14-03302/article_deploy/polymers-14-03302.pdf?version=1660385988">AI-Based Soft Module for Safe Human–Robot Interaction towards 4D Printing</a> · 论文 · 作者：Ali Zolfagharian</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-21-04291/article_deploy/sensors-21-04291-v2.pdf?version=1624601056">Machine Learning Based Object Classification and Identification Scheme Using an Embedded Millimeter-Wave Radar Sensor</a> · 论文 · 作者：Homa Arab</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-12-04744/article_deploy/electronics-12-04744.pdf?version=1700669465">Risk-Aware Deep Reinforcement Learning for Robot Crowd Navigation</a> · 论文 · 作者：Xueying Sun</li>
+<li><a href="https://www.ewadirect.com/proceedings/ace/article/view/2143/pdf">Research on inspection of machine room by mobile robot</a> · 论文 · 作者：Shuhao Yang</li>
+<li><a href="https://drops.dagstuhl.de/storage/01oasics/oasics-vol098-ng-res2022/OASIcs.NG-RES.2022.1/OASIcs.NG-RES.2022.1.pdf">Can We Trust AI-Powered Real-Time Embedded Systems? (Invited Paper)</a> · 论文 · 作者：Giorgio Carlo Buttazzo</li>
+<li><a href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.627730/pdf">Improving Autonomous Robotic Navigation Using Imitation Learning</a> · 论文 · 作者：Brian César-Tondreau</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-21-02595/article_deploy/sensors-21-02595-v2.pdf?version=1617941244">Deep Learning Based Pavement Inspection Using Self-Reconfigurable Robot</a> · 论文 · 作者：Balakrishnan Ramalingam</li>
+<li><a href="https://ijai.iaescore.com/index.php/IJAI/article/download/21832/13616">Deep learning speech recognition for residential assistant robot</a> · 论文 · 作者：Róbinson Jiménez Moreno</li>
+<li><a href="https://www.fujipress.jp/jrm/rb/robot003400020339/">Local Discrimination Based on Piezoelectric Sensing in Robots Composed of Soft Matter with Different Physical Properties</a> · 论文 · 作者：Ikuma Sudo</li>
+<li><a href="https://publications.eai.eu/index.php/IoT/article/download/4658/2786">Merging Minds and Machines: The Role of Advancing AI in Robotics</a> · 论文 · 作者：Nishtha Prakash</li>
+<li><a href="https://ijisae.org/index.php/IJISAE/article/download/3854/2491">Image Processing based Robotic Car for Agricultural Ploughing using Machine Learning Approach</a> · 论文 · 作者：A. Deepak</li>
+<li><a href="https://mdpi-res.com/d_attachment/micromachines/micromachines-14-00113/article_deploy/micromachines-14-00113-v2.pdf?version=1673445569">Implementation of an Embedded System into the Internet of Robotic Things</a> · 论文 · 作者：Jakub Krejčí</li>
+<li><a href="https://mdpi-res.com/d_attachment/mathematics/mathematics-09-00606/article_deploy/mathematics-09-00606.pdf?version=1615522344">Motor Imagery Classification Based on a Recurrent-Convolutional Architecture to Control a Hexapod Robot</a> · 论文 · 作者：Tat’y Mwata-Velu</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-23-03128/article_deploy/sensors-23-03128.pdf?version=1678859261">A Machine Learning Approach to Robot Localization Using Fiducial Markers in RobotAtFactory 4.0 Competition</a> · 论文 · 作者：Luan C. Klein</li>
+<li><a href="https://mdpi-res.com/d_attachment/machines/machines-10-00218/article_deploy/machines-10-00218.pdf?version=1647834695">Improved Extreme Learning Machine Based UWB Positioning for Mobile Robots with Signal Interference</a> · 论文 · 作者：Jun Ma</li>
+<li><a href="https://ijisae.org/index.php/IJISAE/article/download/4115/2752">Machine-to-Machine Communication in Telerobotic Systems for Robotics Science</a> · 论文 · 作者：G. Nanda Kishor Kumar</li>
+<li><a href="https://inria.hal.science/hal-03778189v1/file/SofaGym.pdf">SofaGym: An Open Platform for Reinforcement Learning Based on Soft Robot Simulations</a> · 论文 · 作者：Pierre Schegg</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-12-07186/article_deploy/applsci-12-07186-v2.pdf?version=1658140601">A Motion Capture and Imitation Learning Based Approach to Robot Control</a> · 论文 · 作者：Peteris Racinskis</li>
+<li><a href="https://ijra.iaescore.com/index.php/IJRA/article/download/20711/13053">An overview of emerging trends in robotics and automation</a> · 论文 · 作者：Tole Sutikno</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-13-08836/article_deploy/applsci-13-08836.pdf?version=1690799449">Design of a Four-Axis Robot Arm System Based on Machine Vision</a> · 论文 · 作者：Yijie Wang</li>
+<li><a href="https://joster.org/index.php/joster/article/download/17/14">Adaptive Robotics: Machine Learning Algorithms for Autonomous Behavior and Environmental Interaction</a> · 论文 · 作者：Temitope Oluwatosin Fatunmbi</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-21-02240/article_deploy/sensors-21-02240-v2.pdf?version=1616572069">Autonomous Learning of New Environments with a Robotic Team Employing Hyper-Spectral Remote Sensing, Comprehensive In-Situ Sensing and Machine Learning</a> · 论文 · 作者：David John Lary</li>
+<li><a href="https://www.ijcaonline.org/archives/volume183/number13/shoewu-2021-ijca-921421.pdf">Application of Deep Learning to Autonomous Robotic Car</a> · 论文 · 作者：O. Shoewu</li>
+<li><a href="https://docs.nav2.org/rolling/tutorials/plugin_tutorials/writing_new_controller_plugin/writing_new_controller_plugin/">Writing a New Controller Plugin - Nav2 Docs</a> · 课程 · 作者：Nav2</li>
+<li><a href="https://docs.nav2.org/rolling/tutorials/plugin_tutorials/writing_new_planner_plugin/writing_new_planner_plugin/">Writing a New Planner Plugin - Nav2 Docs</a> · 课程 · 作者：Nav2</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=9F-d9ZJ9UCU">Using Nav2 to Find a Shelf and Carry it Away - ROS2| Steven Murray | ROS Developers Day 2022</a> · 视频 · 作者：The Construct Robotics Institute</li>
+<li><a href="https://www.youtube.com/watch?v=_EFItwO2_Ek">Building a Skid-Steer AMR Without Wheel Odometry (ROS 2 + Nav2)</a> · 视频 · 作者：NSTB</li>
+<li><a href="https://www.youtube.com/watch?v=jkoGkAd0GYk">Making robot navigation easy with Nav2 and ROS!</a> · 视频 · 作者：Articulated Robotics</li>
+<li><a href="https://www.youtube.com/watch?v=8aoFndU7jos">Getting Started with ROS 2</a> · 视频 · 作者：Mike Likes Robots</li>
+<li><a href="https://www.youtube.com/watch?v=QP-cxh8qUJQ">ROS 2 Navigation - Part 3 (creating Nav2 Simple demo with TurtleBot3)</a> · 视频 · 作者：Hummingbird</li>
+<li><a href="https://www.youtube.com/watch?v=y2eq_yfpAQM">ROS2 Nav2 Integration : Understanding YAML Parameters for Planners, Costmaps, and Velocities</a> · 视频 · 作者：Muhammad Luqman</li>
+<li><a href="https://www.youtube.com/watch?v=Jg0g4bwBl7s">ROS 2 Tutorial for Beginners 🚀 | Complete Introduction | Episode 01 | Yantraix</a> · 视频 · 作者：Yantraix</li>
+<li><a href="https://www.youtube.com/watch?v=jx-2HbzD_0Q">Occupancy Grid, Global Costmap &amp; Local Costmap Explained | ROS 2 SLAM &amp; Nav2 Tutorial</a> · 视频 · 作者：Robotics Decoded</li>
+<li><a href="https://www.youtube.com/watch?v=36Z35tvinPE">How to build an Autonomous Robot (ROS2 Jazzy, NAV2, SLAM, Gazebo Harmonic)</a> · 视频 · 作者：Apostolos Apostolou</li>
+<li><a href="https://www.youtube.com/watch?v=QOH7fhIY2VY">Visualize Unitree G1 Robot State in Real Time with ROS 2 + Rviz | Full Tutorial</a> · 视频 · 作者：The Construct Robotics Institute</li>
+<li><a href="https://www.youtube.com/watch?v=xmR9_JrH2SY">Demonstration of ROS2 Nav2 on a real robot</a> · 视频 · 作者：Julian Francis</li>
+<li><a href="https://www.youtube.com/watch?v=OEJJnXLDpHs">UNDERSTANDING ROS2 PARAMETERS | Complete Beginner's Guide to ROS2 Parameters | ROS2 Tutorial</a> · 视频 · 作者：Borx Robotics</li>
+<li><a href="https://www.youtube.com/watch?v=-xDyxxRiW7M">ROS 2 MoveIt 2 [1H Crash Course]</a> · 视频 · 作者：Robotics Back-End</li>
+<li><a href="https://www.youtube.com/watch?v=20ixO3rp3DQ">Nav2 Using a Custom Controller Plugin Tutorial</a> · 视频 · 作者：HORC UD</li>
+<li><a href="https://www.youtube.com/watch?v=Iyx646JGJJs">Learn ROS2 Practically with a Real Robot | Robotisim</a> · 视频 · 作者：Muhammad Luqman</li>
+<li><a href="https://www.youtube.com/watch?v=ZaiA3hWaRzE">Easy SLAM with ROS using slam_toolbox</a> · 视频 · 作者：Articulated Robotics</li>
+<li><a href="https://www.youtube.com/watch?v=X128gB2lVF0">Create Custom Plugins for ROS2 Navigation | ROS2 Developers Open Class #165</a> · 视频 · 作者：The Construct Robotics Institute</li>
+<li><a href="https://www.youtube.com/watch?v=HJAE5Pk8Nyw">Learn ROS 2: Beginner to Advanced Course (Concepts and Code)</a> · 视频 · 作者：Kevin Wood | Robotics &amp; AI</li>
+<li><a href="https://www.youtube.com/watch?v=U0kUN4YxJNo">ROS 2 SLAM: Build and Save a Map with Gazebo Harmonic + SLAM Toolbox | 13</a> · 视频 · 作者：Adaptive AgroTech</li>
+<li><a href="https://www.youtube.com/watch?v=3cWQsvpwvQU">Isaac Sim TurtleBot Crash Course: Complete ROS2 Navigation Guide for Beginners</a> · 视频 · 作者：Nex-dynamics robot</li>
+<li><a href="https://www.youtube.com/watch?v=t4GTblKWTNo">Nav2 Tutorial: Costmaps &amp; Behavior Trees | AMR Mastery 30</a> · 视频 · 作者：MechaMind Labs</li>
+<li><a href="https://www.youtube.com/watch?v=LC90JRSog6k">ROS 2 Jazzy - Lesson 2.13: Drive my_bot: DiffDrive, the bridge and teleop | ROS2Lab</a> · 视频 · 作者：Robotics &amp; ROS 2 Lab</li>
+<li><a href="https://www.youtube.com/watch?v=CraslJJkrcU">ROS2 tf2 Tutorial - Coordinate Frame Transform</a> · 视频 · 作者：Kevin Wood | Robotics &amp; AI</li>
+<li><a href="https://www.youtube.com/watch?v=sHt86XPfBm4">ROS 2 Camera with NVIDIA Isaac Sim | Action Graph Tutorial</a> · 视频 · 作者：Sanjuna Mathews - RoboTechieTips</li>
+<li><a href="https://www.youtube.com/watch?v=51HihNRsBGA">Automated Nav2 Tests — Controlling Isaac Sim over ROS 2 | PinkLAB Isaac Sim Course #36</a> · 视频 · 作者：PinkLAB</li>
+<li><a href="https://www.youtube.com/watch?v=gyskLlvX3oI">How to Install ROS 2 Navigation (Nav2) – ROS 2 Jazzy</a> · 视频 · 作者：Automatic Addison</li>
+<li><a href="https://www.youtube.com/watch?v=V0kmKkO7tVo">ROS 2 Navigation - Part 4.2 ( Nav2 Project - build a Patrolling Robot)</a> · 视频 · 作者：Hummingbird</li>
+<li><a href="https://www.youtube.com/watch?v=5WbHezSdpNY">Understanding Autonomous Navigation in ROS2: Mapping, Planning, and Execution</a> · 视频 · 作者：Muhammad Luqman</li>
+<li><a href="https://www.youtube.com/watch?v=GSuqO0p2mIk">Nav 2 in ROS 2 for autonomous Navigation using SLAM for Indoor Mobile Robots</a> · 视频 · 作者：Muhammad Luqman</li>
+<li><a href="https://www.youtube.com/watch?v=lCLFcWPRxfc">Nav2 tutorial: autonomous navigation with your own robot in Gazebo (Jazzy) | ROS 2 + Gazebo #7</a> · 视频 · 作者：Julio Rodriguez</li>
+<li><a href="https://www.youtube.com/watch?v=-mt1L2kPrIQ">EE 414 Week 10B: Path Planning and the Nav2 Stack | Introduction to Robotics</a> · 视频 · 作者：Anis Koubaa</li>
+<li><a href="https://www.youtube.com/watch?v=tyVVKZHeaas">ROS 2 Jazzy - Lesson 2.6: Build my_bot: wheels, caster, base_footprint | ROS2Lab</a> · 视频 · 作者：Robotics &amp; ROS 2 Lab</li>
+<li><a href="https://www.youtube.com/watch?v=xqjVTE7QvOg">How to Make an Autonomous Mapping Robot Using SLAM</a> · 视频 · 作者：Kai Nakamura</li>
+<li><a href="https://www.youtube.com/watch?v=GVBq2Q1_FO4">[ROS2 Q&amp;A] 237 - How to spawn robot from sam_bot nav2 tutorial</a> · 视频 · 作者：The Construct Robotics Institute</li>
+<li><a href="https://www.youtube.com/watch?v=-MOcL9jxW4s">How to Teach ROS 2 Multi-Waypoint Navigation</a> · 视频 · 作者：The Construct Robotics Institute</li>
+<li><a href="https://www.youtube.com/watch?v=CIv17WKMT8w">Don't Hardcode Your Robot! A Beginner’s Guide to ROS 2 Plugins</a> · 视频 · 作者：Happy DIY Tech</li>
+<li><a href="https://www.youtube.com/watch?v=lnvBie4ku3E">Ros 2 Installation Guide</a> · 视频 · 作者：The Robotics Freak</li>
+<li><a href="https://www.youtube.com/watch?v=idQb2pB-h2Q">ROS2 Nav2 - Navigation Stack in 1 Hour [Crash Course]</a> · 视频 · 作者：Robotics Back-End</li>
+<li><a href="https://www.youtube.com/watch?v=FI9F5xDi0dQ">What is Nav2? ROS 2 Autonomous Navigation Explained</a> · 视频 · 作者：Robotics Decoded</li>
+<li><a href="https://www.youtube.com/watch?v=rZOxPGCn4QM">Nav2 Mapping with SLAM Toolbox | ROS2 Developers Open Class #137</a> · 视频 · 作者：The Construct Robotics Institute</li>
+<li><a href="https://www.youtube.com/watch?v=6CO58W3i1h8">ROS2 Navigation Tutorial: Bringing Up Humble Navigation with Nav2 for turtlebot3</a> · 视频 · 作者：Nex-dynamics robot</li>
+<li><a href="https://www.youtube.com/watch?v=xX25qvZIKyU">ROS2 Nav2 tutorial | Create a map with slam_toolbox, Nav2 and Ignition Gazebo</a> · 视频 · 作者：Felipe Tambasco</li>
+<li><a href="https://www.youtube.com/watch?v=jK1QAlURlB0">🚀🤖 Inside the Robot’s Brain: How NAV2 Maps, Plans &amp; Navigates🛠️#Robotics #AI #ROS2 #NAV2 #Automation</a> · 视频 · 作者：DeepLearning &amp; Research . AI</li>
+<li><a href="https://www.youtube.com/watch?v=Xbij9Tst-WA">ROS2 Nav2 Robot Navigation Tutorial for Mobile Robot Simulation</a> · 视频 · 作者：Kevin Wood | Robotics &amp; AI</li>
+<li><a href="https://www.youtube.com/watch?v=BGCaK1XuHQc">The Robot Misses by 25 cm... So How Does It Still Grab the Box? 🦾 | Lesson 7</a> · 视频 · 作者：Mansoor Alam</li>
+<li><a href="https://www.youtube.com/watch?v=ABQc7JbeJPM">Manipulation Planning Among Movable Obstacles Using Physics-Based Adaptive Motion Primitives</a> · 视频 · 作者：Dhruv Mauria Saxena</li>
+<li><a href="https://www.youtube.com/watch?v=JWJWfLcqvHk">Robot Perception and Learning for Navigation, Manipulation, and Locomotion</a> · 视频 · 作者：UCL Centre for Artificial Intelligence</li>
+<li><a href="https://www.youtube.com/watch?v=oh0JMeyoswg">Seeing All the Angles: Learning Multiview Manipulation Policies from Demonstrations (IROS'21)</a> · 视频 · 作者：UTIAS STARS Laboratory</li>
+<li><a href="https://www.youtube.com/watch?v=h5vFqUhCZ-0">Introduction To RobotStudio: Navigation &amp; Robot Manipulation</a> · 视频 · 作者：RobotStudio Tutorials</li>
+<li><a href="https://www.youtube.com/watch?v=9l5HxFF4PZc">[ROS Tutorials] ROS Manipulation Unit 1: Basic Concepts</a> · 视频 · 作者：The Construct Robotics Institute</li>
+<li><a href="https://www.youtube.com/watch?v=t4ACWEenDx8">Robot Skills: Robots learn to pick and spin</a> · 视频 · 作者：Robot Skills</li>
+<li><a href="https://www.youtube.com/watch?v=uM2CH85yXUw">Lecture 11: MIT 6.800/6.843 Robotics Manipulation (Fall 2021) | &quot;Deep Perception (for manipulation)&quot;</a> · 视频 · 作者：underactuated</li>
+<li><a href="https://www.youtube.com/watch?v=WwxzAwZbOJU">Learning Dynamic Object-centric Representations for Robotic Manipulation</a> · 视频 · 作者：Zippingsugar</li>
+<li><a href="https://www.youtube.com/watch?v=3Hog96Tk2fo">Confidence-Based Robot Navigation Under Sensor Occlusion with Deep Reinforcement Learning (ICRA2022)</a> · 视频 · 作者：Min-Sung Yoon</li>
+<li><a href="https://www.youtube.com/watch?v=tQziqSx-F80">Isaac Sim &amp; Isaac Lab: Full Guide to Building &amp; Training Robots</a> · 视频 · 作者：Nikodem Bartnik</li>
+<li><a href="https://www.youtube.com/watch?v=fO_PVr27QxU">Learning Whole-body Manipulation for Quadrupedal Robot</a> · 视频 · 作者：RaiLab Kaist</li>
+<li><a href="https://www.youtube.com/watch?v=v6kWCuilpNM">MuJoCo + ROS 2 Tutorial: Real Grasping With a UR5e and MoveIt</a> · 视频 · 作者：Neurobo Lab</li>
+<li><a href="https://www.youtube.com/watch?v=j0lJcVkoyMw">[ROS Tutorials] ROS Manipulation #Unit 3: Doing Motion Planning programmatically</a> · 视频 · 作者：The Construct Robotics Institute</li>
+<li><a href="https://www.youtube.com/watch?v=gDPE6x4Zjjs">Combining learning and geometry for robot perception and navigation</a> · 视频 · 作者：UMich-CURLY</li>
+<li><a href="https://www.youtube.com/watch?v=DC1aoVXFGF8">Multi-Camera Robot Navigation and Manipulation + LLM + Workflow</a> · 视频 · 作者：Alvin Su</li>
+<li><a href="https://www.youtube.com/watch?v=uUYjCGYnwPc">Robotic Manipulation: Deep Reinforcement Learning</a> · 视频 · 作者：XYZ MADE</li>
+<li><a href="https://www.youtube.com/watch?v=2XZbOIxPUgs">Learning Kinematic Feasibility for Mobile Manipulation through Deep Reinforcement Learning</a> · 视频 · 作者：Robot Learning Freiburg</li>
+<li><a href="https://www.youtube.com/watch?v=1AGtBWfMwZk">01 Manipulation Workshop</a> · 视频 · 作者：ROS-I Consortium</li>
+<li><a href="https://www.youtube.com/watch?v=kQfagO8mBiU">Lecture 17 | MIT 6.881 (Robotic Manipulation), Fall 2020 | Reinforcement Learning (Part 1)</a> · 视频 · 作者：underactuated</li>
+<li><a href="https://www.youtube.com/watch?v=1n0Gq5SnXgw">Working with an ARI robot from PAL Robotics | ROS Developers Live Class #128</a> · 视频 · 作者：The Construct Robotics Institute</li>
+<li><a href="https://www.youtube.com/watch?v=S4tvirlG8sQ">How Robots Learn to Be Robots: Training, Simulation, and Real World Deployment</a> · 视频 · 作者：NVIDIA</li>
+<li><a href="https://www.youtube.com/watch?v=ta2Wo3Ihymc">Learning Visual Robotic Manipulation</a> · 视频 · 作者：EkapolC</li>
+<li><a href="https://www.youtube.com/watch?v=7VFbPTMJkcg">Learning Navigation for Arbitrary Mobile Manipulation Motions in Unseen and Dynamic Environments</a> · 视频 · 作者：Robot Learning Freiburg</li>
+<li><a href="https://www.youtube.com/watch?v=UtoZEwrDHj4">BADGR: An Autonomous Self-Supervised Learning-Based Navigation System</a> · 视频 · 作者：Greg Kahn</li>
+<li><a href="https://github.com/yxKryptonite/RAM_code">RAM_code · RAM: Retrieval-Based Affordance Transfer for Generalizable Zero-Shot Robotic Manipulation</a> · 仓库 · 作者：yxKryptonite</li>
+<li><a href="https://github.com/sNiper-Qian/pianomime">pianomime · PianoMime: Learning a Generalist, Dexterous Piano Player from Internet Demonstrations</a> · 仓库 · 作者：sNiper-Qian</li>
+<li><a href="https://github.com/simpler-env/SimplerEnv">SimplerEnv · Evaluating Real-World Robot Manipulation Policies in Simulation</a> · 仓库 · 作者：simpler-env</li>
+<li><a href="https://github.com/real-stanford/maniwav">maniwav · ManiWAV: Learning Robot Manipulation from In-the-Wild Audio-Visual Data</a> · 仓库 · 作者：real-stanford</li>
+<li><a href="https://github.com/HeegerGao/RiEMann">RiEMann · RiEMann: Near Real-Time SE(3)-Equivariant Robot Manipulation without Point Cloud Segmentation</a> · 仓库 · 作者：HeegerGao</li>
+<li><a href="https://github.com/caijunhao/vcpd">vcpd · Volumetric-based Contact Point Detection for 7-DoF Grasping</a> · 仓库 · 作者：caijunhao</li>
+<li><a href="https://github.com/sam2act/sam2act">sam2act · SAM2Act: Integrating Visual Foundation Model with A Memory Architecture for Robotic Manipulation</a> · 仓库 · 作者：sam2act</li>
+<li><a href="https://github.com/H-Freax/ThinkGrasp">ThinkGrasp · ThinkGrasp: A Vision-Language System for Strategic Part Grasping in Clutter</a> · 仓库 · 作者：H-Freax</li>
+<li><a href="https://github.com/srl-ethz/osprey">osprey · An Open-Source Soft Robotic Platform for Autonomous Aerial Manipulation in the Wild</a> · 仓库 · 作者：srl-ethz</li>
+<li><a href="https://github.com/GeWu-Lab/MS-Bot">MS-Bot · Play to the Score: Stage-Guided Dynamic Multi-Sensory Fusion for Robotic Manipulation</a> · 仓库 · 作者：GeWu-Lab</li>
+<li><a href="https://github.com/Lizhuoling/VIRT">VIRT · VIP: Vision Instructed Pre-training for Robotic Manipulation</a> · 仓库 · 作者：Lizhuoling</li>
+<li><a href="https://github.com/ACETeleop/ACETeleop">ACETeleop · ACE: A Cross-platform and visual-Exoskeletons System for Low-Cost Dexterous Teleoperation</a> · 仓库 · 作者：ACETeleop</li>
+<li><a href="https://github.com/kerrj/rsrd">rsrd · Robot See Robot Do: Imitating Articulated Object Manipulation with Monocular 4D Reconstruction</a> · 仓库 · 作者：kerrj</li>
+<li><a href="https://github.com/gtziafas/OWG">OWG · Towards Open-World Grasping with Large Vision-Language Models</a> · 仓库 · 作者：gtziafas</li>
+<li><a href="https://proceedings.mlr.press/v270/qian25c.html">ThinkGrasp: A Vision-Language System for Strategic Part Grasping in Clutter</a> · 论文 · 作者：Yaoyao Qian</li>
+<li><a href="https://proceedings.mlr.press/v270/gao25a.html">RiEMann: Near Real-Time SE(3)-Equivariant Robot Manipulation without Point Cloud Segmentation</a> · 论文 · 作者：Chongkai Gao</li>
+<li><a href="https://proceedings.mlr.press/v270/zhang25h.html">Leveraging Locality to Boost Sample Efficiency in Robotic Manipulation</a> · 论文 · 作者：Tong Zhang</li>
+<li><a href="https://proceedings.mlr.press/v267/li25by.html">VIP: Vision Instructed Pre-training for Robotic Manipulation</a> · 论文 · 作者：Zhuoling Li</li>
+<li><a href="https://proceedings.mlr.press/v270/he25b.html">OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning</a> · 论文 · 作者：Tairan He</li>
+<li><a href="https://proceedings.mlr.press/v270/li25a.html">OKAMI: Teaching Humanoid Robots Manipulation Skills through Single Video Imitation</a> · 论文 · 作者：Jinhan Li</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/e4ef7454447baa15a424314e6284441b-Abstract-Conference.html">HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/066c5542795287822f4f076cf330e5a2-Abstract-Conference.html">DexFlyWheel: A Scalable and Self-improving Data Generation Framework for Dexterous Manipulation</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/18b1a1ea7278c9429e96a11f960e30f2-Abstract-Conference.html">Grasp2Grasp: Vision-Based Dexterous Grasp Translation via Schrödinger Bridges</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v270/wang25l.html">Neural Attention Field: Emerging Point Relevance in 3D Scenes for One-Shot Dexterous Grasping</a> · 论文 · 作者：Qianxu Wang</li>
+<li><a href="https://proceedings.mlr.press/v270/qian25a.html">PianoMime: Learning a Generalist, Dexterous Piano Player from Internet Demonstrations</a> · 论文 · 作者：Cheng Qian</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/728a3f18902026dc60b7f7a84c7d2ce4-Abstract-Conference.html">Contact Map Transfer with Conditional Diffusion Model for Generalizable Dexterous Grasp Generation</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v270/chisari25a.html">Learning Robotic Manipulation Policies from Point Clouds with Conditional Flow Matching</a> · 论文 · 作者：Eugenio Chisari</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/6f86111e54988eaf91e7bb7e88dd7f7b-Abstract-Conference.html">DynaRend: Learning 3D Dynamics via Masked Future Rendering for Robotic Manipulation</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v270/zhao25d.html">RP1M: A Large-Scale Motion Dataset for Piano Playing with Bi-Manual Dexterous Robot Hands</a> · 论文 · 作者：Yi Zhao</li>
+<li><a href="https://proceedings.mlr.press/v267/zhou25q.html">Learning Efficient Robotic Garment Manipulation with Standardization</a> · 论文 · 作者：Changshi Zhou</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/aed3899aa23ae06868aeb2e2a856485d-Abstract-Datasets_and_Benchmarks_Track.html">RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/c20ac0df6c213db6d3a930fe9c7296c8-Abstract-Conference.html">DexGarmentLab: Dexterous Garment Manipulation Environment with Generalizable Policy</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v270/iyer25a.html">OPEN TEACH: A Versatile Teleoperation System for Robotic Manipulation</a> · 论文 · 作者：Aadhithya Iyer</li>
+<li><a href="https://proceedings.mlr.press/v270/xu25d.html">Dynamics-Guided Diffusion Model for Sensor-less Robot Manipulator Design</a> · 论文 · 作者：Xiaomeng Xu</li>
+<li><a href="https://proceedings.mlr.press/v270/kuang25a.html">RAM: Retrieval-Based Affordance Transfer for Generalizable Zero-Shot Robotic Manipulation</a> · 论文 · 作者：Yuxuan Kuang</li>
+<li><a href="https://proceedings.mlr.press/v270/zhang25j.html">DexGraspNet 2.0: Learning Generative Dexterous Grasping in Large-scale Synthetic Cluttered Scenes</a> · 论文 · 作者：Jialiang Zhang</li>
+<li><a href="https://proceedings.mlr.press/v270/chen25c.html">Region-aware Grasp Framework with Normalized Grasp Space for Efficient 6-DoF Grasping</a> · 论文 · 作者：Siang Chen</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/360052c2c6d0c8ec24c476d43236ab25-Abstract-Conference.html">EnerVerse: Envisioning Embodied Future Space for Robotics Manipulation</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v229/thankaraj23a.html">That Sounds Right: Auditory Self-Supervision for Dynamic Robot Manipulation</a> · 论文 · 作者：Abitha Thankaraj</li>
+<li><a href="https://proceedings.mlr.press/v164/bloesch22a.html">Towards Real Robot Learning in the Wild: A Case Study in Bipedal Locomotion</a> · 论文 · 作者：Michael Bloesch</li>
+<li><a href="https://proceedings.mlr.press/v205/li23c.html">See, Hear, and Feel: Smart Sensory Fusion for Robotic Manipulation</a> · 论文 · 作者：Hao Li</li>
+<li><a href="https://proceedings.mlr.press/v164/mandikal22a.html">DexVIP: Learning Dexterous Grasping with Human Hand Pose Priors from Video</a> · 论文 · 作者：Priyanka Mandikal</li>
+<li><a href="https://proceedings.mlr.press/v100/lin20a.html">Connectivity Guaranteed Multi-robot Navigation via Deep Reinforcement Learning</a> · 论文 · 作者：Juntong Lin</li>
+<li><a href="https://proceedings.mlr.press/v229/gervet23a.html">Act3D: 3D Feature Field Transformers for Multi-Task Robotic Manipulation</a> · 论文 · 作者：Theophile Gervet</li>
+<li><a href="https://proceedings.mlr.press/v229/biggie23a.html">Tell Me Where to Go: A Composable Framework for Context-Aware Embodied Robot Navigation</a> · 论文 · 作者：Harel Biggie</li>
+<li><a href="https://proceedings.mlr.press/v164/lee22a.html">Adversarial Skill Chaining for Long-Horizon Robot Manipulation via Terminal State Regularization</a> · 论文 · 作者：Youngwoon Lee</li>
+<li><a href="https://proceedings.mlr.press/v229/liang23a.html">Context-Aware Deep Reinforcement Learning for Autonomous Robotic Navigation in Unknown Area</a> · 论文 · 作者：Jingsong Liang</li>
+<li><a href="https://proceedings.mlr.press/v205/nair23a.html">R3M: A Universal Visual Representation for Robot Manipulation</a> · 论文 · 作者：Suraj Nair</li>
+<li><a href="https://proceedings.mlr.press/v229/agarwal23a.html">Dexterous Functional Grasping</a> · 论文 · 作者：Ananye Agarwal</li>
+<li><a href="https://proceedings.mlr.press/v235/bharadhwaj24a.html">Position: Scaling Simulation is Neither Necessary Nor Sufficient for In-the-Wild Robot Manipulation</a> · 论文 · 作者：Homanga Bharadhwaj</li>
+<li><a href="https://proceedings.mlr.press/v229/han23a.html">On the Utility of Koopman Operator Theory in Learning Dexterous Manipulation Skills</a> · 论文 · 作者：Yunhai Han</li>
+<li><a href="https://proceedings.mlr.press/v229/zhang23j.html">A Universal Semantic-Geometric Representation for Robotic Manipulation</a> · 论文 · 作者：Tong Zhang</li>
+<li><a href="https://proceedings.mlr.press/v205/qin23a.html">DexPoint: Generalizable Point Cloud Reinforcement Learning for Sim-to-Real Dexterous Manipulation</a> · 论文 · 作者：Yuzhe Qin</li>
+<li><a href="https://proceedings.mlr.press/v205/shah23b.html">LM-Nav: Robotic Navigation with Large Pre-Trained Models of Language, Vision, and Action</a> · 论文 · 作者：Dhruv Shah</li>
+<li><a href="https://proceedings.mlr.press/v202/caggiano23a.html">MyoDex: A Generalizable Prior for Dexterous Manipulation</a> · 论文 · 作者：Vittorio Caggiano</li>
+<li><a href="https://proceedings.mlr.press/v229/goyal23a.html">RVT: Robotic View Transformer for 3D Object Manipulation</a> · 论文 · 作者：Ankit Goyal</li>
+<li><a href="https://proceedings.mlr.press/v164/wang22a.html">Goal-Auxiliary Actor-Critic for 6D Robotic Grasping with Point Clouds</a> · 论文 · 作者：Lirui Wang</li>
+<li><a href="https://proceedings.mlr.press/v229/zakka23a.html">RoboPianist: Dexterous Piano Playing with Deep Reinforcement Learning</a> · 论文 · 作者：Kevin Zakka</li>
+<li><a href="https://proceedings.mlr.press/v205/xu23b.html">Efficient Tactile Simulation with Differentiability for Robotic Manipulation</a> · 论文 · 作者：Jie Xu</li>
+<li><a href="https://proceedings.mlr.press/v229/kannan23a.html">DEFT: Dexterous Fine-Tuning for Hand Policies</a> · 论文 · 作者：Aditya Kannan</li>
+<li><a href="https://proceedings.mlr.press/v235/li24x.html">Mastering Robot Manipulation with Multimodal Prompts through Pretraining and Multi-task Fine-tuning</a> · 论文 · 作者：Jiachen Li</li>
+<li><a href="https://proceedings.mlr.press/v202/seo23a.html">Multi-View Masked World Models for Visual Robotic Manipulation</a> · 论文 · 作者：Younggyo Seo</li>
+<li><a href="https://proceedings.mlr.press/v205/cai23a.html">Volumetric-based Contact Point Detection for 7-DoF Grasping</a> · 论文 · 作者：Junhao Cai</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/fad8962279154544ed69bb63eb14d677-Abstract-Conference.html">Closed-Loop Visuomotor Control with Generative Expectation for Robotic Manipulation</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://proceedings.mlr.press/v205/graf23a.html">Learning Dense Visual Descriptors using Image Augmentations for Robot Manipulation Tasks</a> · 论文 · 作者：Christian Graf</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

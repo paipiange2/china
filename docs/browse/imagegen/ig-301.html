@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ComfyUI 工作流与自定义节点 · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="comfyui-工作流与自定义节点">ComfyUI 工作流与自定义节点</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (842)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (39)</a> · <a href="#%E9%AB%98%E7%BA%A7">高级 (106)</a> · <a href="#%E4%B8%93%E5%AE%B6">专家 (180)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (77)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://docs.comfy.org/interface/canvas-controls">Canvas Controls: Minimap, Zoom, Focus Mode, and Snapping</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/comfy-menu">ComfyUI Menu: File, Edit, View, and Help Entries</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/appearance">ComfyUI Appearance: Themes and Custom CSS</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/bottom-panel">Bottom Panel - Shortcuts, Logs, and Terminal</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/assets">Assets</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/features/node-docs">ComfyUI Node Docs: In-App Help for Any Node</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/right-side-panel">Right Side Panel: Node Properties and Issues</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/nodes-2">ComfyUI Nodes 2.0</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/features/partial-execution">Partial Execution - Run Only Part of Your Workflow in ComfyUI</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/overview">ComfyUI Interface Overview: Sidebar, Canvas, and Panels</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/start-screen">ComfyUI Start Screen: Search, Templates, and Ask Agent on a New Tab</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/shortcuts">Keyboard and Mouse Shortcuts</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/settings/overview">ComfyUI Settings Overview</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/settings/comfy">Comfy Settings</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/help-center">ComfyUI Help Center: Release Notes, Support, and Feedback</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/workflows">Workflows Sidebar - Saved and Open Graphs</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/job-history">Job History - Queue and Past Runs</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/features/template">Templates</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/model-library">Model Library - Browse Local Models</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/node-library">Node Library - Browse and Add Nodes</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/basic/text-to-image">Text to Image in ComfyUI: Build the Default Workflow</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/basic/batch-generation">Batch Generation in ComfyUI</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/creatify/creatify-video.mdx">Boreal-H3: Text to Video</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/wan2-2-animate.mdx">Model Highlights</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/wan-ati.mdx">Key Features</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/comfyui-server/comms_messages.mdx">Messages</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/comfyui-server/execution_model_inversion_guide.mdx">Breaking Changes</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/comfyui-server/api-key-integration.mdx">Prerequisites</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/comfyui-server/api-proxy.mdx">Install and run</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/3d/idol.mdx">Idol: Image to Gaussian Splat {#3d_idol_image_to_gaussian_splat}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/deploy/overview.mdx">Deploy from the ComfyUI app</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/audio/yue2/yue2.mdx">Text to Music {#audio_yue2_text2music}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/3d/hunyuan3D-2.mdx">Hunyuan3D 2.0 Introduction</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/comfyui-server/comms_overview.mdx">Starting the Server</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/3d/pixal3d.mdx">How it works</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/controlnet/controlnet.mdx">ControlNet Image Preprocessing Information</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/audio/ace-music/ace-music-v1-flash.mdx">ACE Music V1 Flash workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/audio/ace-step/ace-step-v1-5.mdx">Option 1: All-in-One Checkpoint (Recommended)</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/controlnet/mixing-controlnets.mdx">ComfyUI ControlNet Regional Division Mixing Example</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/flux/flux-1-fill-dev.mdx">Introduction to Flux.1 fill dev Model</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/flux/flux-1-kontext-dev.mdx">About FLUX.1 Kontext Dev</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/flux/flux-1-uso.mdx">ByteDance USO ComfyUI Native Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/flux/flux-2-dev.mdx">About FLUX.2</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/flux/flux-1-text-to-image.mdx">Flux.1 Full Version Text-to-Image Example</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/flux/flux-3-klein.mdx">About FLUX.3 [klein]</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/flux/flux1-krea-dev.mdx">FLUX.1 Krea Dev ComfyUI Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/basic/text-to-image.mdx">What is text-to-image in ComfyUI? {#about-text-to-image}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/basic/upscale.mdx">What is Image Upscaling?</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/3d/ultratex.mdx">Texture a 3D model {#ultratex}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/audio/ace-step/ace-step-v1.mdx">ACE-Step ComfyUI Text-to-Audio Generation Workflow Example</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/hidream/hidream-i1.mdx">Model Features</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/comfyui-server/api-examples.mdx">Method 1: Submit and Forget (HTTP only)</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/basic/batch-generation.mdx">Batch Seeds</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/krea/krea-2.mdx">Watch the Launch Event</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/flux/flux-2-klein.mdx">About FLUX.2 [klein]</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/basic/inpaint.mdx">About Inpainting</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/ming-image/ming-image-0-1-design.mdx">What Ming Image 0.2 Design is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/basic/outpaint.mdx">About Outpainting</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/anima/anima.mdx">Available workflows</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/boogu/boogu-image-0.1.mdx">Boogu-Image-0.1-Turbo text-to-image workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/bria/fibo-2-0.mdx">Fibo 2.0 Turbo: Image Edit {#image_fibo2_edit_turbo_pe}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/cosmos/cosmos-predict2-t2i.mdx">Cosmos Predict2 Video2World Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/chroma/chroma1.mdx">Chroma1-HD text to image {#image_chroma_text_to_image}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/ernie-image/ernie-image.mdx">ERNIE-Image text-to-image workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/hidream/hidream-e1.mdx">HiDream E1 and E1.1 Workflow Related Models</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/audio/stable-audio/stable-audio-1.mdx">Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/hidream/hidream-o1.mdx">HiDream-O1-Image Full Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/ideogram/ideogram-v4.mdx">Ideogram 4.0 Text-to-Image Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/lens/lens.mdx">Lens text-to-image workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/qwen/qwen-image-edit-2511.mdx">Qwen-Image-Edit-2511 ComfyUI Native Workflow Example</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/mage-flow/mage-flow.mdx">Mage-Flow text-to-image workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/basic/multiple-loras.mdx">Model Installation</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/moss-image/moss-image.mdx">About MOSS-Image</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/netayume/netayume-lumina.mdx">NetaYume Lumina text-to-image workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/llm/qwen/qwen3_5.mdx">Use Cases</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/newbie-image/newbie-image-exp-0-1.mdx">NewBie-image text-to-image workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/omnigen/omnigen2.mdx">OmniGen2 Model Download</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/ovis/ovis-image.mdx">Ovis-Image text-to-image workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/pixeldit/pixeldit.mdx">PixelDiT text-to-image workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/pruna/p-h3-image.mdx">Requirements</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/qwen/qwen-image-2-1.mdx">Qwen-Image-2.1 workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/basic/image-to-image.mdx">What is image-to-image in ComfyUI? {#what-is-image-to-image}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/qwen/qwen-image-edit.mdx">ComfyOrg Qwen-Image-Edit Live Stream</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/qwen/qwen-image-layered.mdx">Qwen-Image-Layered workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/qwen/qwen-image.mdx">ComfyOrg Qwen-Image live stream</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/sensenova/sensenova-u1-6.mdx">Showcase</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/z-image/z-image-turbo.mdx">Z-Image-Turbo text-to-image workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/z-image/z-image.mdx">Z-Image text-to-image workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/llm/gemma4/gemma4.mdx">Available workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/nvidia/pid-latent-upscale.mdx">How PiD works</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/black-forest-labs/flux-1-1-pro-ultra-image.mdx">What FLUX 1.1 Pro Ultra Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/image/qwen/qwen-image-2512.mdx">Supported Aspect Ratios</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/black-forest-labs/flux-3-1-image.mdx">What FLUX 3.1 Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/black-forest-labs/flux-3-image.mdx">What FLUX 3 Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/breeze/breeze-tts-2.mdx">Text to speech</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seed-tts-3.mdx">Text to speech {#api_bytedance_seed_tts3}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/elevenlabs/text-to-dialogue.mdx">Key capabilities</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/fishaudio/drama-3.mdx">Use Drama 3 in ComfyUI</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/fishaudio/fish-audio.mdx">Use Fish Audio in ComfyUI</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/grok/grok-image-2-0.mdx">What Grok Imagine Image 2.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/grok/grok-image.mdx">What Grok Imagine Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/grok/grok-image-quality.mdx">What Grok Imagine Image Quality is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/grok/grok-overview.mdx">Grok Imagine Image</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/hy3d/hy3d-3-6.mdx">Hy3D 3.6: Text to Model {#api_hunyuan3d_3_6_text_to_model}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/ideogram/ideogram-4-5.mdx">Text to Image</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/ideogram/ideogram-p-image.mdx">What Ideogram P-Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/ideogram/ideogram-v3.mdx">Ideogram 3.0 Partner Nodes Text-to-Image Mode</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/image/overview.mdx">Browse image models</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/hi3d/hi3d-3-0.mdx">Hi3D 3.0: Image to Model {#api_hi3d_image_to_model}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/meshy/meshy-image-to-relief.mdx">Image to relief workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/meta/muse-image-2.mdx">What Muse Image 2.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/luma/luma-image-to-image.mdx">What Luma Image to Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/minimax/minimax-h3-image.mdx">What MiniMax H3 Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/lightricks/ltx-shot-edit.mdx">Shot Edit workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/openai/gpt-image-1.mdx">What GPT-Image-1 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/luma/luma-image-to-video.mdx">What Luma Image to Video is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/luma/luma-text-to-image.mdx">What Luma Text to Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/luma/luma-text-to-video.mdx">What Luma Text to Video is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/kling/kling-4-0.mdx">Kling 4.0: Text to Video {#api_kling4_t2v}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/kling/kling-image-4-0.mdx">Kling 4.0: Text to Image {#api_kling4_image_t2i}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/krea/krea-2-t2i.mdx">What Krea 2 Text to Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/meta/muse-image.mdx">What Meta Muse Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/openai/gpt-image-2-5.mdx">Getting started</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/openai/gpt-image-2.mdx">What GPT-Image-2 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/reve/reve-image.mdx">What Reve Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/qwen/qwen-image-3-0-pro.mdx">What Qwen Image 3.0 Pro is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/topaz/image-enhance-wonder-3-5.mdx">What Topaz Image Enhance Wonder 3.5 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/runway/image-generation.mdx">What Runway Image Generation is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/tripo/tripo-3-5.mdx">Tripo H3.5: Text to Model {#api_tripo3_5_text_to_model}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/pruna/p-video-upscale.mdx">Add it to a workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/tencent/hy-image-3-5.mdx">What HY Image 3.5 Preview is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/topaz/image-enhance-bloom-2.mdx">What Topaz Image Enhance Bloom 2 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/recraft/recraft-text-to-image.mdx">What Recraft Text to Image is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/topaz/image-enhance-wonder-4.mdx">What Topaz Image Enhance Wonder 4 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/veo/veo-2-0.mdx">Archived workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/depth-anything-3.mdx">ComfyUI Depth Anything 3 Introduction</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/face-detection/mediapipe.mdx">MediaPipe Face Detection Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/frame-interpolation.mdx">What is frame interpolation?</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/image-upscale.mdx">Why upscaling matters</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/moge.mdx">ComfyUI MoGe Introduction</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/relayvsr.mdx">Video Upscale: RelayVSR 2x {#utility_relayvsr_video_x2_upscale}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/remove-background-birefnet.mdx">BiRefNet Background Removal Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/rmbg-3-0.mdx">Remove Background: RMBG 3.0 {#utility_rmbg3_remove_background}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/seedvr2.mdx">ComfyUI SeedVR2 Introduction</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/void-video-inpainting.mdx">VOID Video Inpainting Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/wevisone-vl.mdx">Image Segmentation: WeVisOne-VL {#utility_image_segment_wevisone_vl}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/bytedance/bernini-r.mdx">ComfyUI Bernini-R Introduction</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/preprocessors.mdx">What are preprocessors?</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/kandinsky/kandinsky-5.mdx">Overview</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/ltx/ltx-2-5-dfr.mdx">The three stages</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/ltxv.mdx">Multi Frame Control</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/wan-move.mdx">Wan-Move image-to-video workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/minimax/minimax-h3-multiframe.mdx">Model downloads</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/minimax/minimax-h3-prompt-guide.mdx">Official guides</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/fun-camera.mdx">About Wan2.1 Fun Camera</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/fun-control.mdx">About Wan2.1-Fun-Control</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/fun-inp.mdx">About Wan2.1-Fun-InP</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/vace.mdx">About VACE</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/wan-alpha.mdx">Video tutorial</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/wan-video.mdx">Wan2.1 ComfyUI Native Workflow Examples</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/wan-infinitetalk.mdx">InfiniteTalk image-to-video workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/wan2-2-fun-camera.mdx">Wan2.2 Fun Camera Control: Video Generation Workflow Example</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/minimax/minimax-h3-native.mdx">MiniMax H3 Text to Video (T2V)</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/wan2-2-fun-control.mdx">ComfyOrg Wan2.2 Fun InP &amp; Control Youtube Live Stream Replay</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/wan2-2-s2v.mdx">Wan2.2 S2V ComfyUI Native Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/zai/scail2.mdx">SCAIL-2 Character Replacement Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/wan/wan-flf.mdx">Wan2.1 FLF2V 720P ComfyUI Native Workflow Example</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/comfyanonymous/ComfyUI_examples/blob/HEAD/sd3/README_old.md">Old SD3 Medium Examples</a> · 文档 · 作者：comfyanonymous</li>
+<li><a href="https://github.com/comfyanonymous/ComfyUI_examples/blob/HEAD/ltxv/README_old.md">Lightricks LTX-Video Model</a> · 文档 · 作者：comfyanonymous</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/fishaudio/s3-pro/code">Use S3 Pro with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/luma/luma-image-to-video">Luma Image to Video in ComfyUI: Retired Legacy Node - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/fal/recast-pro/code">Use Recast Pro with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/wan/wan2-7-r2v/code">Use Wan 2.7 R2V with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/meshy/meshy-6-multi-image-to-3d/code">Use Meshy 6 Multi Image To 3D with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/kling/kling-4-0/code">Use Kling 4.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/byteplus/seed3d-3-0/code">Use Seed 3D 3.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/bria/image-edit-product-holding/code">Use Image Edit Product Holding with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/google/gemini-4-argon/code">Use Gemini 4 Argon with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/anthropic/claude-opus-5-6/code">Use Claude Opus 5.6 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/anthropic/claude-opus-4-7/code">Use Claude Opus 4.7 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/video/minimax/minimax-h3">MiniMax H3 in ComfyUI: Open-Weights Video Generation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/black-forest-labs/flux-3-video">FLUX 3 Video - AI video generation with native audio - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/quiver/arrow-2-5-icon-edit/code">Use Arrow 2.5 Icon Edit with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/pixverse/pixverse-v7">PixVerse V7 in ComfyUI: Text, Image, and Reference to Video - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/stability-migration">Migrate from the Stability API to Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/openrouter/chat-completions/code">Use Chat Completions with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/minimax/minimax-01">MiniMax-01 - Text and image to video - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/meshy/meshy-latest-multi-image-to-3d/code">Use Meshy Latest Multi Image To 3D with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/black-forest-labs/video-upscale-v2/code">Use Video Upscale V2 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/bria/upscale-exact">Bria Upscale Exact in ComfyUI: 4x Image Upscale - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/wan/wan2-6-r2v/code">Use Wan 2.6 R2V with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/llm/qwen/qwen3">Qwen 3.0 in ComfyUI: LLM Text Generation With TextGenerate - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/topaz/video-enhance-starlight-fast-3">Topaz Starlight Fast 3: fast AI video upscaling to 4K - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/google/gemini-decision">Gemini Decision: Gate, Score, Classify and Pick in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/bria/fibo/code">Use Fibo with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/3d/seed3d-3-0">Seed3D 3.0: AI image to 3D meshes and 8K PBR textures in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/krea/krea-2/code">Use Krea 2 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/wevisone-vl">WeVisOne-VL in ComfyUI: Text-Prompted Segmentation and Detection - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/3d/triposplat">TripoSplat in ComfyUI: Image to 3D Gaussian Splat - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tencent/hunyuan-3d-texture-edit/code">Use Hunyuan 3D Texture Edit with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/recraft/recraftv4-styles/code">Use Recraft V4 Styles with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/bria/fibo-2-0">Bria FIBO 2.0 Open Weights in ComfyUI: Image Edit - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/magnific/magnific-creative-tools">Magnific Creative Tools in ComfyUI: Style Transfer and Relighting - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/wavespeed/wavespeed-upscale">WaveSpeed Upscale - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/runway/image-generation">Runway Image Generation in ComfyUI: Text and Reference Images - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/kling/kling-v2-6/code">Use Kling V2.6 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/minimax/minimax-h3-image/code">Use MiniMax H3 Image with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/google/gemini-omni-flash">Gemini Omni Flash: Conversational Video Generation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/quiver/arrow-2-5-icon-set/code">Use Arrow 2.5 Icon Set with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/api">How Comfy Router works - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/anthropic/claude-sonnet-5-5/code">Use Claude Sonnet 5.5 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/veed/video-background-removal-fast/code">Use Video Background Removal Fast with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/byteplus/seed-audio-1-5-261128/code">Use Seed Audio 1.5 261128 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/higgsfield/genjutsu-motion-transfer">Higgsfield Genjutsu in ComfyUI: Video Motion Transfer - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/audio/ace-step/ace-step-v1">ACE-Step 1.0 in ComfyUI: Text-to-Music and Audio Editing - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/z-image/z-image">Z-Image in ComfyUI: 6B Text-to-Image Foundation Model - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/pruna/p-video-2">Pruna P-Video-2 in ComfyUI: text, image, reference, and avatar video - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/video/wan/wan2-2-fun-camera">Wan2.2 Fun Camera Control in ComfyUI: Camera Motion Video - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/ernie-image/ernie-image">ERNIE-Image in ComfyUI: Text-to-Image With a Prompt Enhancer - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/p1-20260311-text-to-model/code">Use P1 20260311 Text To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/seedvr2">SeedVR2: Image and video upscaling in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/lens/lens">Lens in ComfyUI: 3.8B Open Text-to-Image Model - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/bria/image-edit-product-virtual-tryon/code">Use Image Edit Product Virtual Tryon with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/luma_2/uni-1-max/code">Use Uni 1 Max with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/bytedance/seedance-2-0-real-human">Seedance 2.0 Real Human - Verified real person video generation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/pika/pika-soundtrack">Pika Soundtrack in ComfyUI: AI soundtracks for a 10-minute video - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/moss/moss-image">MOSS Image API in ComfyUI: text to image and layout to image up to 2K - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/xai/grok-imagine-video/code">Use Grok Imagine Video with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/fal/recast-pro">Recast Pro in ComfyUI: Replace People in a Video with Photos - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/upscale-creative/code">Use Upscale Creative with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/viggle/jst-2-scene/code">Use Jst 2 Scene with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/openai/gpt-image-2-6-sunburst/code">Use GPT Image 2.6 Sunburst with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/meshy/meshy-edit-model">Meshy Edit Model: reshape a 3D mesh from one sentence and 5 reference views in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/bria/video-edit-green-screen/code">Use Video Edit Green Screen with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/veo/veo-3-1-fast-generate-001/code">Use Veo 3.1 Fast Generate 001 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/meshy/meshy-7-1-image-to-3d/code">Use Meshy 7.1 Image To 3D with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/wan/happyhorse-1-1-i2v/code">Use HappyHorse 1.1 I2V with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/kling/kling-3-0">Kling 3.0 in ComfyUI: Video and Image Generation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/wavespeed/flashvsr/code">Use Flashvsr with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/openrouter/images/code">Use Images with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/wan/wan2-5-t2i-preview/code">Use Wan 2.5 T2I Preview with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/quiver/overview">Quiver AI in ComfyUI: Text and Image to SVG Vectors - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/xai/grok-imagine-video-1-5-lite/code">Use Grok Imagine Video 1.5 Lite with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/vidu/vidu-q1">Vidu Q1 - Foundation video generation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pixverse/v6-max/code">Use V6 Max with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/wan/wan2-5-i2v-preview/code">Use Wan 2.5 I2V Preview with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/sandbase/magi-2-image-to-video/code">Use Magi 2 Image To Video with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/install#install-comfy-desktop-for-your-os">Install Comfy Desktop - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/agent-tools">ComfyUI Agent Tools: MCP, CLI, and In-App Agent - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/migrate">Migrate from Legacy Desktop - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/agent-tools/cli">Comfy CLI: Run ComfyUI from the Terminal - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/bria/image-edit-add-object-by-text/code">Use Image Edit Add Object By Text with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/api-development/projects">Comfy Cloud Projects: Choose Where Jobs and Assets Live - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/quiver/quiver-arrow-2-5">Quiver Arrow 2.5: editable SVG from text or image, plus 9-icon sets, in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/rodin/model-generation">Hyper3D Rodin in ComfyUI: Single and Multi-View 3D Generation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/pika/pika-audio">Pika Music and Pika SFX in ComfyUI: AI songs and sound effects - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/byteplusomnihuman/omnihuman-2-0/code">Use Omnihuman 2.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/krea/krea-3/code">Use Krea 3 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/deploy/cloud-usage">Usage and Limits - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pika/pika-2-5-image-to-video/code">Use Pika 2.5 Image To Video with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/moss/moss-image-base-1-0/code">Use Moss Image Base 1.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/google/nano-banana-2/code">Use Nano Banana 2 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/gemini-decisions/gemini-decision-2/code">Use Gemini Decision 2 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/openai/gpt-6-3-astra/code">Use GPT 6.3 Astra with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/quiver/arrow-2-5-image-to-svg/code">Use Arrow 2.5 Image To SVG with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/ltx/ltx-video-alpha-gen/code">Use LTX Video Alpha Gen with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/black-forest-labs/flux-3-1-image">FLUX 3.1 Image in ComfyUI: 4K Text to Image and Bounding-Box Edits - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/z-image/z-image-turbo">Z-Image-Turbo in ComfyUI: 8-Step Text-to-Image - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/google/gemini-3-8-flash-tts/code">Use Gemini 3.8 Flash TTS with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/agent-tools/skills">Comfy Skills for Coding Agents - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/stable-fast-3d/code">Use Stable Fast 3D with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/meshy/meshy-n1/code">Use Meshy N1 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/cloud/publish-workflow">Publish workflows to Comfy Workflows - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/comfy-cli/reference">Comfy CLI Command Reference - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/rankings">Generative Model Rankings - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/limitations">Comfy Router capabilities and limits - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/byteplus/waffle-cone-3d/code">Use Waffle Cone 3D with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/control-structure/code">Use Control Structure with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/comfyui_portable_windows">ComfyUI Portable for Windows - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/p2-20260801-multiview-to-model/code">Use P2 20260801 Multiview To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/providers">Comfy Router serving providers - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/manager/troubleshooting">ComfyUI Manager Troubleshooting - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/v3-0-20250812-text-to-model/code">Use V3.0 20250812 Text To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/lightricks/ltx-shot-edit">LTX Video Shot Edit in ComfyUI: Edit a Shot From Painted Frames - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/bria/image-upscale-exact/code">Use Image Upscale Exact with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/faq">Comfy Desktop FAQ - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/topaz/image-enhance-wonder-4">Topaz Image Enhance Wonder 4 in ComfyUI: Image Upscaling - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/kling/kling-4-5-preview/code">Use Kling 4.5 Preview with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/byteplus/dreamina-seedance-2-6-261215/code">Use Dreamina Seedance 2.6 261215 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/overview">ComfyUI for Developers: SDKs, Server API, and Cloud - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/interface/credits">Plan &amp; Credits - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/recraft/recraftv4-1-flash-v2/code">Use Recraft V4.1 Flash V2 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/get_started/first_generation">Your First Image in ComfyUI: Build a Text-to-Image Workflow - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/kling/kling-image-4-0/code">Use Kling Image 4.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/control-sketch/code">Use Control Sketch with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/kling/kling-image-4-0">Kling Image 4.0 in ComfyUI: 8K Stills, Edits, and Long Pages - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/build-snapshots">Snapshots in Comfy Desktop: create, restore, export, and import - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/black-forest-labs/flux-3-1-image/code">Use FLUX 3.1 Image with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/elevenlabs/eleven-multilingual-v2">ElevenLabs TTS in ComfyUI: Eleven v4, v3 and Multilingual v2 - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/whats-new">What's New in Comfy - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/cloud/workspace">Comfy Cloud workspaces: teams and members - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/quiver/arrow-2-telos/code">Use Arrow 2 Telos with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/recraft/images-vectorize/code">Use Images Vectorize with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/ltx/ltx-video-to-video-reframe/code">Use LTX Video To Video Reframe with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/manager/install">ComfyUI-Manager Installation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/cloud/import-models">Import models into Comfy Cloud - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/cloud/api-keys-and-secrets">Comfy Cloud API Keys &amp; Secrets: BYOK provider keys - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/ideogram/ideogram-4-6/code">Use Ideogram 4.6 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/meshy/meshy-image-to-relief">Meshy Image to Relief in ComfyUI: Photo to Carved 3D Model - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/cartwheel/swing-sketch/code">Use Swing Sketch with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/qwen/qwen-image-2512">Qwen-Image-2512 in ComfyUI: Photorealistic Text to Image - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/v3-0-20250812-multiview-to-model/code">Use V3.0 20250812 Multiview To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pika/pika-soundtrack/code">Use Pika Soundtrack with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/ideogram/ideogram-v4">Ideogram 4.0 in ComfyUI: Open-Source Text-to-Image Model - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/patina/material-generation">Patina Texture Nodes in ComfyUI: Tiling PBR Materials and Maps - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/gemini-interactions/lyria-3-5/code">Use Lyria 3.5 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/google/gemini-omni-flash-1-2">Gemini Omni Flash 1.2: Conversational Video Generation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/fishaudio/fish-audio">Fish Audio: Text to Speech, Voice Cloning, and Speech to Text in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/changelog">ComfyUI Changelog - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/manager/overview">ComfyUI-Manager Overview - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/anima/anima">Anima Base v1 in ComfyUI: Anime Image Generation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/rodin/polygen">Rodin 3D Smart Low-Poly: 2,000-triangle low-poly meshes from 5 photos in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/byteplus/dreamina-seedance-2-6-flash-261215/code">Use Dreamina Seedance 2.6 Flash 261215 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/interface/user">ComfyUI Account Login: Email, Google, GitHub, and API Key - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/ideogram/ideogram-4-6">Ideogram 4.6 in ComfyUI: Native 4K Text to Image and Edit - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/build-management">Manage a build in Comfy Desktop: the build page, updates, and PyTorch - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/elevenlabs/eleven-sfx-v3/code">Use Eleven Sfx V3 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/overview">Get around Comfy Desktop: Home, sidebar, and title bar - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/stable-point-aware-3d/code">Use Stable Point Aware 3D with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/cartwheel/swing-choreo/code">Use Swing Choreo with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tencent/hy-3d-polygen-mesh-3-0/code">Use Hy 3D Polygen Mesh 3.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pruna/p-video-upscale/code">Use P Video Upscale with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/upscale-fast/code">Use Upscale Fast with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tencent/hunyuan-image-3-5/code">Use Hunyuan Image 3.5 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/kling/kling-4-0">Kling 4.0 in ComfyUI: Text, Image, Reference, and Edit Workflows - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pruna/p-video-2-pro-avatar/code">Use P Video 2 Pro Avatar with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/3d/comfy-tatami">Comfy Tatami: image and text to 5 PBR material maps in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/overview">Comfy Desktop - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/comfy-cloud/comfy-tatami-image-to-material/code">Use Comfy Tatami Image To Material with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/ideogram/ideogram-4-6-layerize/code">Use Ideogram 4.6 Layerize with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/cloud/enterprise/overview">Comfy Teams: Workspaces, Credits, and Roles - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/moss/moss-image-sft-1-0/code">Use Moss Image Sft 1.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/openai/gpt-6-2-astra/code">Use GPT 6.2 Astra with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/elevenlabs/text-to-dialogue">ElevenLabs Text to Dialogue - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/qwen/qwen-image">Qwen-Image in ComfyUI: Text-to-Image and ControlNet - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/heygen/heygen-video-1">HeyGen Video 1.0 in ComfyUI: Text, Image, and Reference to Video - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/hi3d/multicolor/code">Use Multicolor with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/heygen/heygen-voice-1">HeyGen Voice 1.0 in ComfyUI: Voice Cloning and Text to Speech - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/pruna/p-video-upscale">Pruna P-Video Upscale: Upscale Video to 720p, 1080p, 2K or 4K - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/model-providers">Model provider verification, licensing, and data residency - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/ltx/ltx-video-upscale/code">Use LTX Video Upscale with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/sdxl-1-0-image-to-image/code">Use Sdxl 1.0 Image To Image with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/ltx/ltx-video-compositing/code">Use LTX Video Compositing with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/openai/gpt-6-1-terra/code">Use GPT 6.1 Terra with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/build-terminal">Terminal in Comfy Desktop: run commands in a build's environment - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/edit-search-and-recolor/code">Use Edit Search And Recolor with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/typesafe/jev-1-13-0/code">Use Jev 1.13.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/discover-models">Discover Comfy Router models - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/sdxl-1-0-text-to-image/code">Use Sdxl 1.0 Text To Image with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/settings">Comfy Desktop settings - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/overview">Partner Nodes - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/generate-core/code">Use Generate Core with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/relayvsr">RelayVSR: 2x and 4x video upscaling in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/agent-tools/in-app-agent-skills">Comfy Agent Skills - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/control-style/code">Use Control Style with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/meshy/meshy-t3-preview-image-to-3d/code">Use Meshy T3 Preview Image To 3D with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/manual_install">Install ComfyUI Manually (Windows, macOS, Linux) - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/basic-concepts/properties">ComfyUI Properties: Widgets, Inputs, and Data Types - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/google/nano-banana-pro">Nano Banana Pro: Studio-Quality AI Image Generation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pruna/p-video-2-pro-replace/code">Use P Video 2 Pro Replace with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/deploy/cloud">Deploy on Comfy Cloud - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/edit-replace-background-and-relight/code">Use Edit Replace Background And Relight with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pruna/p-video-2-pro-lipsync/code">Use P Video 2 Pro Lipsync with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/creatify/boreal-h3">Creatify Boreal-H3 in ComfyUI: 15-second video ads with sound, up to 2K - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/p1-20260311-image-to-model/code">Use P1 20260311 Image To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/data-retention">Partner Node Data Retention - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/google/gemini-helium/code">Use Gemini Helium with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/fal/flux-3-max-keyframes/code">Use FLUX 3 Max Keyframes with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/v3-1-20260211-multiview-to-model/code">Use V3.1 20260211 Multiview To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/rmbg-3-0">RMBG 3.0: soft alpha mattes for background removal in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/basic-concepts/dependencies">Dependencies - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/ming-image/ming-image-0-1-design">Ming Image 0.2 Design: RGBA Text to Image in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/video/minimax/minimax-h3-prompt-guide">MiniMax H3 Prompt Guide in ComfyUI: Shots, Dialogue, Styles - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/kling-4-0-elements-voices">Kling 4.0 elements and voices in Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/flux/flux-3-klein">FLUX 3 Image Klein in ComfyUI: Text-to-Image and Edit - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/3d/ultratex">UltraTex in ComfyUI: Texture a 3D Model From One Image - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/sdxl-1-0-masking/code">Use Sdxl 1.0 Masking with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/cloud/overview">v1 Cloud API Overview - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/heygen/heygen-decision-1">HeyGen Decision 1: Yes/No Gate and Scoring in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/agent-tools/mcp">Comfy MCP: Connect AI Agents to ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/audio/ace-music/ace-music-v1-flash">ACE Music V1 Flash in ComfyUI: Text to Music and Music Cover - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/v3-5-20261108-text-to-model/code">Use V3.5 20261108 Text To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/workspaces-and-builds">Team builds in Comfy Desktop: install, update, and deploy - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/openai/gpt-image-2-6">OpenAI GPT Image 2.6: Flare and Sunburst Workflows - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/anthropic/claude-sonnet-5-6/code">Use Claude Sonnet 5.6 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/p2-20260801-text-to-model/code">Use P2 20260801 Text To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/queue">Queue Comfy Router requests - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/quiver/arrow-2-5-telos-image-to-svg/code">Use Arrow 2.5 Telos Image To SVG with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/cloud/share-workflow">Share Comfy Cloud Workflows With a Link - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/reference">Comfy Router API reference - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/v3-5-20261108-image-to-model/code">Use V3.5 20261108 Image To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/hi3d/embroidery/code">Use Embroidery with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/netayume/netayume-lumina">NetaYume Lumina: Anime Text-to-Image in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/anthropic/claude">Anthropic Claude in ComfyUI: Chat and Image Analysis Workflows - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/veed/veed-fabric-2">VEED Fabric 2.0 in ComfyUI: Long-Take Talking Photo - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/minimax/minimax-h3-max-editing">MiniMax H3 Max Editing in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/typesafe/typesafe-jev">TypeSafe Jev: Gate, Score, Classify and Pick in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/performance-tests">Performance tests and Benchmarks in Comfy Desktop - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/bytedance/seed-audio-1-5">ByteDance Seed Audio 1.5 in ComfyUI: Speech, Dubbing, and Stems - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/generate-ultra/code">Use Generate Ultra with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/comfy-cloud/comfy-tatami-text-to-material/code">Use Comfy Tatami Text To Material with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/minimax/minimax-h3-image">MiniMax H3 Image API: Text to Image and Image Edit in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/build-troubleshooting">Fix a build that fails in Comfy Desktop - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/v3-1-20260211-image-to-model/code">Use V3.1 20260211 Image To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/sd3-5-large-turbo/code">Use Sd3.5 Large Turbo with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/sandbase/magi-2-text-to-video/code">Use Magi 2 Text To Video with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/comfy-cli/getting-started">Get Started with Comfy CLI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/fal/flux-3-max-i2v/code">Use FLUX 3 Max I2V with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/bytedance/seedance-2-5">Seedance 2.5 - AI video generation with audio - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/video/minimax/minimax-h3-fastvideo">FastVideo FastH3 in ComfyUI: 8-Step MiniMax H3 Video - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/ideogram/ideogram-4-5">Ideogram 4.5 in ComfyUI: Text to Image and Edit - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/meshy/meshy-7-5/code">Use Meshy 7.5 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/kandinsky-imagesr-2-0">Kandinsky ImageSR 2.0: 4x AI image upscaling in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/native-passthrough">Native pass-through (Kling) - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/sd3-5-large/code">Use Sd3.5 Large with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/mage-flow/mage-flow">Mage-Flow in ComfyUI: Text to Image and Instruction Editing - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/edit-remove-background/code">Use Edit Remove Background with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/sd3-5-medium/code">Use Sd3.5 Medium with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/agent-tools/in-app-agent-data-privacy">Comfy Agent Data and Privacy - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/topaz/hyperion-3">Topaz Hyperion 3: SDR to HDR and 8-bit to 10-bit video conversion - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/errors">Comfy Router errors and retries - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/openrouter/llm">OpenRouter LLM in ComfyUI: Many Models in One Node - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/edit-erase/code">Use Edit Erase with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tencent/hy-3d-3-6/code">Use Hy 3D 3.6 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/google/gemini-4-hydrogen">Gemini 4 Hydrogen: Image to Prompt in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/video/minimax/minimax-h3-native">MiniMax H3 in ComfyUI: Native T2V, I2V and R2V Workflows - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/ltx/ltx-video-to-video-hdr/code">Use LTX Video To Video Hdr with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/apps">Comfy Desktop Apps: Run Ready-Made Tools - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/quiver/arrow-2-5-telos/code">Use Arrow 2.5 Telos with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/freepik/ai-image-relight/code">Use AI Image Relight with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/wan/happywan">HappyWan: 45-Second Video Generation With Native Audio - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/creatify/creatify-video">Creatify in ComfyUI: Boreal-H3 video ads and Aurora 2.0 avatars - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/get_started/cloud">Comfy Cloud: run ComfyUI in your browser - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/meta/muse-video-2">Muse Video 2.0: 30-second AI video generation with audio in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/cloud/projects">Comfy Cloud Projects: Switch and Manage Projects in the Editor - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/kling/kling-4-0-flash/code">Use Kling 4.0 Flash with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/system_requirements">ComfyUI System Requirements: OS, Python, and GPU - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/bria/background-removal">Bria Background Removal in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/downloads">Downloads in Comfy Desktop - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/quiver/arrow-2-5-telos-icon-edit/code">Use Arrow 2.5 Telos Icon Edit with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/openai/gpt-image-2-6-flare/code">Use GPT Image 2.6 Flare with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/ltx/ltx-video-shot-edit/code">Use LTX Video Shot Edit with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/viggle/text-to-motion/code">Use Text To Motion with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/freepik/ai-image-style-transfer/code">Use AI Image Style Transfer with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/kling/kling-long-image-4-0/code">Use Kling Long Image 4.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/videorebirth/bach-1-0-pro-film/code">Use Bach 1.0 Pro Film with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/moss-image/moss-image">MOSS-Image in ComfyUI: Text-to-Image, Edit, and Layout Workflows - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pruna/p-video-2-pro-reference/code">Use P Video 2 Pro Reference with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/openai/gpt-6-2-sol/code">Use GPT 6.2 Sol with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/v3-1-20260211-text-to-model/code">Use V3.1 20260211 Text To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/byteplus/seedream-5-5-261028/code">Use Seedream 5.5 261028 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/3d/direct3d-v3">Direct3D-V3: AI 3D mesh refinement up to 1536 resolution in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/openai/gpt-image-1">OpenAI GPT-Image-1 in ComfyUI: Text-to-Image and Inpainting - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/gemini-interactions/gemini-omni-1-2-flash/code">Use Gemini Omni 1.2 Flash with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/typesafe/jev-1-14-0/code">Use Jev 1.14.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/google/gemini-nano-banana-pro-3/code">Use Gemini Nano Banana Pro 3 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/google/gemini-3-8-flash-lite-tts/code">Use Gemini 3.8 Flash Lite TTS with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/sensenova/sensenova-u1-6">SenseNova U1.6 in ComfyUI: Text to Image and Image Edit - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/">ComfyUI Official Documentation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/ltx/ltx-video-layout-to-render/code">Use LTX Video Layout To Render with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/serverless/overview">Manage Comfy Cloud Deployments and Build Versions - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/lightricks/ltx-video-vfx">LTX Video VFX in ComfyUI: Reframe, Upscale, Compositing and HDR - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/deploy/overview">Deploying ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/schemas">Comfy Router model schemas and results - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/bytedance/seedance-2-6">Seedance 2.6 - AI video generation with native 4K - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models">Comfy Router models - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/deprecations">Partner model deprecations: retirement dates, replacements - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/edit-search-and-replace/code">Use Edit Search And Replace with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/openai/chat">OpenAI Chat in ComfyUI: Conversations and Image Understanding - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/meshy/meshy-t3-preview/code">Use Meshy T3 Preview with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/sd3-5-flash/code">Use Sd3.5 Flash with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/google/gemini-4-carbon/code">Use Gemini 4 Carbon with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/google/gemini-3-8-flash-tts">Gemini 3.8 Flash TTS in ComfyUI: Text to Speech and Two-Speaker Dialog - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/viggle/motion-capture/code">Use Motion Capture with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/tripo/tripo-3-5">Tripo H3.5 in ComfyUI: 3D from Text, Image and Views - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/breeze/breeze-tts-2">Breeze TTS 2 in ComfyUI: Text to Speech and Voice Tools - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/overview">ComfyUI Built-in Nodes - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/seedance-video-inputs">Seedance video inputs in Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/comfy-cli/troubleshooting">Comfy CLI Troubleshooting: Setup and Install Fixes - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/p2-20260801-image-to-model/code">Use P2 20260801 Image To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/topaz/overview">Topaz Labs in ComfyUI: Image and Video Enhancement - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/google/gemini-4-hydrogen/code">Use Gemini 4 Hydrogen with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/minimax/minimax-h3-image-highspeed/code">Use MiniMax H3 Image Highspeed with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pika/pika-h3-flex-image-to-video/code">Use Pika H3 Flex Image To Video with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/realtime">Comfy Router realtime models - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/meshy/meshy-7-5">Meshy 7.5 in ComfyUI: Text, Image, and Multi-Image to 3D - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/build-startup-arguments">Startup arguments in Comfy Desktop: flags, Manager, and ports - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/sonilo/music-1-5">Sonilo Music 1.5 in ComfyUI: Lyrics to Song - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/quiver/arrow-2-5-telos-icon-set/code">Use Arrow 2.5 Telos Icon Set with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/rodin/rigging">Rodin 3D Rigging: auto-rig a 3D character and play 220 stock animations in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/upscale-conservative/code">Use Upscale Conservative with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/edit-inpaint/code">Use Edit Inpaint with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/heygen/heygen-avatar-6">HeyGen Avatar 6 in ComfyUI: Photo and Identity to Video - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/anthropic/claude-fable-5-2/code">Use Claude Fable 5.2 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/meta/muse-image-2-0/code">Use Muse Image 2.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/hy3d/hy3d-3-6">Hy3D 3.6 in ComfyUI: Text, Image, and Multiview to 3D - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pika/pika-h3-flex-text-to-video/code">Use Pika H3 Flex Text To Video with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/veed/fabric-h3/code">Use Fabric H3 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/concurrency-limits">Partner Node Concurrency Limits: Tiers, 429 Errors, and Headers - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/videorebirth/bach-1-0-pro-ads/code">Use Bach 1.0 Pro Ads with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/build-folders">Build folders in Comfy Desktop: models, input, and output - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/api-development/sdks">Comfy SDKs: Python and TypeScript Clients for ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/update_comfyui">ComfyUI Updates: Portable Scripts, Desktop, and Git Pull - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/meshy/meshy-video-to-motion">Meshy Video to Motion: a 2 to 60 second video into a reusable 3D animation in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/hunyuan3d/hunyuan3d-3-0">Hy3D 3.0 in ComfyUI: Text, Image, and Multi-View to 3D - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/viggle/jst-2-scene-view/code">Use Jst 2 Scene View with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pika/pika-music/code">Use Pika Music with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/pika/pika-h3-flex-reference-to-video/code">Use Pika H3 Flex Reference To Video with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/wan/happywan-prime/code">Use Happywan Prime with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/topaz/video-enhance-starlight-2-7">Topaz Starlight 2.7: AI video upscaling to 4K with adjustable sharpness - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/DecimateMesh">Decimate Mesh - ComfyUI Built-in Node Documentation - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/topaz/video-enhance-starlight-precise-2-5">Topaz Starlight Precise 2.5 - AI video upscaling - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/v3-0-20250812-image-to-model/code">Use V3.0 20250812 Image To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/agent-tools/in-app-agent">Comfy Agent: Build and Run ComfyUI Workflows in Chat - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/interface/settings/lite-graph">ComfyUI LiteGraph (Canvas) Settings - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/grok/grok-image-quality">Grok Imagine Image Quality in ComfyUI: Retired Image Model - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/quiver/arrow-2-5/code">Use Arrow 2.5 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/desktop/usage/build-duplicate-and-remove">Duplicate or remove a build in Comfy Desktop - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/control-style-transfer/code">Use Control Style Transfer with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/openai/gpt-6-1-sol/code">Use GPT 6.1 Sol with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/bytedance/seedream-5-5">Seedream 5.5 in ComfyUI: Text to Image and Image Edit - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/tencent/hy-4">Tencent HY4 in ComfyUI: Image to Prompt and Image Analysis - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/sandbase/magi-2-reference-to-video/code">Use Magi 2 Reference To Video with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/viggle/video-remix/code">Use Video Remix with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/kling/kling-4-5-preview">Kling 4.5 Preview in ComfyUI: Text and Image to Video - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/tripo/p1-20260311-multiview-to-model/code">Use P1 20260311 Multiview To Model with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/api-development/getting-an-api-key">Getting an API Key - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/videorebirth/bach-1-0-pro/code">Use Bach 1.0 Pro with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/viggle/viggle-remix">Viggle Video Remix in ComfyUI: swap the lead of a clip for a character, up to 90 seconds - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/minimax/minimax-h3-image">MiniMax-H3-Image: 16 MP text to image and image editing in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/wan/happywan/code">Use Happywan with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/byteplus/dreamina-seedance-2-5-flash-261115/code">Use Dreamina Seedance 2.5 Flash 261115 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/examples">Comfy API Examples: Router Calls, Deployments, and Apps - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/hi3d/hi3dv3-0/code">Use Hi3dv3.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/meta/muse-video-2-0/code">Use Muse Video 2.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/black-forest-labs/flux-video-upscale">FLUX Video Upscale: AI video upscaling to 4K in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/quiver/arrow-2-5-telos-edit-svg/code">Use Arrow 2.5 Telos Edit SVG with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/quickstart">Comfy Router quickstart - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/veed/fabric-2-0/code">Use Fabric 2.0 with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/comfy-router/models/stability/edit-outpaint/code">Use Edit Outpaint with Comfy Router - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/support/payment/unsuccessful-payments">Fix a failed Comfy Cloud payment - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/bytedance/omnihuman-2-0">ByteDance OmniHuman 2.0: Talking Avatar in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://github.com/yolain/ComfyUI-Yolain-Workflows">ComfyUI-Yolain-Workflows</a> · 仓库 · 作者：yolain</li>
+<li><a href="https://github.com/yuyou-dev/workflow">workflow</a> · 仓库 · 作者：yuyou-dev</li>
+<li><a href="https://github.com/Tenney95/ComfyUI-NodeAligner">ComfyUI-NodeAligner</a> · 仓库 · 作者：Tenney95</li>
+<li><a href="https://github.com/ianlebot/comfyui-view-projection">comfyui-view-projection</a> · 仓库</li>
+<li><a href="https://github.com/ZHO-ZHO-ZHO/ComfyUI-PhotoMaker-ZHO">ComfyUI-PhotoMaker-ZHO</a> · 仓库</li>
+<li><a href="https://github.com/chaojie/ComfyUI-EasyAnimate">ComfyUI-EasyAnimate</a> · 仓库</li>
+<li><a href="https://github.com/C0untFloyd/comfyui-musicflamingo">comfyui-musicflamingo</a> · 仓库</li>
+<li><a href="https://github.com/Lysthan/ComfyUI-LYSTHAN-PPS">ComfyUI-LYSTHAN-PPS</a> · 仓库</li>
+<li><a href="https://github.com/somerlttle/comfyui-image_psss">comfyui-image_psss</a> · 仓库</li>
+<li><a href="https://github.com/Shiba-2-shiba/Comfyui-anima-slider-node">Comfyui-anima-slider-node</a> · 仓库</li>
+<li><a href="https://github.com/opengraphica/ComfyUI-OpenGraphica">ComfyUI-OpenGraphica</a> · 仓库</li>
+<li><a href="https://github.com/TuZZiL/ComfyUI-FLUX-Klein-Identity-Edit-Loader">ComfyUI-FLUX-Klein-Identity-Edit-Loader</a> · 仓库</li>
+<li><a href="https://github.com/Pun0110/ComfyUI-CSV-Styler">ComfyUI-CSV-Styler</a> · 仓库</li>
+<li><a href="https://github.com/NHLStenden/ComfyUI-ImageBag">ComfyUI-ImageBag</a> · 仓库</li>
+<li><a href="https://github.com/TinyTerra/ComfyUI_tinyterraNodes">ComfyUI_tinyterraNodes</a> · 仓库</li>
+<li><a href="https://github.com/JetterTW/ComfyUI-ImagePrompt">ComfyUI-ImagePrompt</a> · 仓库</li>
+<li><a href="https://github.com/morgan55555/comfyui-lock-mode">comfyui-lock-mode</a> · 仓库</li>
+<li><a href="https://github.com/tritant/ComfyUI_NVIDIA_RTX_VSR_Long_Video">ComfyUI_NVIDIA_RTX_VSR_Long_Video</a> · 仓库</li>
+<li><a href="https://github.com/PozzettiAndrea/ComfyUI-SAM3DBody">ComfyUI-SAM3DBody</a> · 仓库</li>
+<li><a href="https://github.com/pandaer119/ComfyUI_pandai">ComfyUI_pandai</a> · 仓库</li>
+<li><a href="https://github.com/Well-Made/ComfyUI-Wan-SVI2Pro-FLF">ComfyUI-Wan-SVI2Pro-FLF</a> · 仓库</li>
+<li><a href="https://github.com/anstashhh/ComfyUI-Smart-Face-Crop">ComfyUI-Smart-Face-Crop</a> · 仓库</li>
+<li><a href="https://github.com/mikolls/ComfyUI-Fast-RH">ComfyUI-Fast-RH</a> · 仓库</li>
+<li><a href="https://github.com/KLL535/ComfyUI_SimpleButcher">ComfyUI_SimpleButcher</a> · 仓库</li>
+<li><a href="https://github.com/Endericedragon/comfyui-mdnotes">comfyui-mdnotes</a> · 仓库</li>
+<li><a href="https://github.com/COkedat/comfyui-prompt-append">comfyui-prompt-append</a> · 仓库</li>
+<li><a href="https://github.com/Aero-Ex/ComfyUI-Qwen3ASR">ComfyUI-Qwen3ASR</a> · 仓库</li>
+<li><a href="https://github.com/leafiy/comfyui_psd_smart_object">comfyui_psd_smart_object</a> · 仓库</li>
+<li><a href="https://github.com/tikiapi/comfyui-tikiapi">comfyui-tikiapi</a> · 仓库</li>
+<li><a href="https://github.com/ohmygoobness/ComfyUI-ImageResolutionFixer">ComfyUI-ImageResolutionFixer</a> · 仓库</li>
+<li><a href="https://github.com/DrJKL/ComfyUI-Anchors">ComfyUI-Anchors</a> · 仓库</li>
+<li><a href="https://github.com/rakkarage/ComfyRage">ComfyRage</a> · 仓库</li>
+<li><a href="https://github.com/dawncreatescode/comfyui-ResolutionAndAspectRatio">comfyui-ResolutionAndAspectRatio</a> · 仓库</li>
+<li><a href="https://github.com/imgslider/ComfyUI-ImgSlider">ComfyUI-ImgSlider</a> · 仓库</li>
+<li><a href="https://github.com/lllyasviel/Fooocus">Fooocus</a> · 仓库</li>
+<li><a href="https://github.com/smthemex/ComfyUI_ObjectClear">ComfyUI_ObjectClear</a> · 仓库</li>
+<li><a href="https://github.com/Yuan-ManX/ComfyUI-SkyworkUniPic">ComfyUI-SkyworkUniPic</a> · 仓库</li>
+<li><a href="https://github.com/StartHua/Comfyui_CXH_DeepLX">Comfyui_CXH_DeepLX</a> · 仓库</li>
+<li><a href="https://github.com/Iemand005/ComfyUI-Touch-Gestures">ComfyUI-Touch-Gestures</a> · 仓库</li>
+<li><a href="https://github.com/game4d/ComfyUI-BDsInfiniteYou">ComfyUI-BDsInfiniteYou</a> · 仓库</li>
+<li><a href="https://github.com/fulletLab/anima-loras-explorer">anima-loras-explorer</a> · 仓库</li>
+<li><a href="https://github.com/fmartinellidev/ComfyUI-WaveSpeed">ComfyUI-WaveSpeed</a> · 仓库</li>
+<li><a href="https://github.com/pathway8-sudo/ComfyUI-Pathway-CutPNG-Node">ComfyUI-Pathway-CutPNG-Node</a> · 仓库</li>
+<li><a href="https://github.com/xhh522/ComfyUI-preview-monitor">ComfyUI-preview-monitor</a> · 仓库</li>
+<li><a href="https://github.com/Anze-/ComfyUI_deepDeband">ComfyUI_deepDeband</a> · 仓库</li>
+<li><a href="https://github.com/DEMOUSL/comfyui_uvr_mdx">comfyui_uvr_mdx</a> · 仓库</li>
+<li><a href="https://github.com/cozy-comfyui/cozy_comm">cozy_comm</a> · 仓库</li>
+<li><a href="https://github.com/Braeden90000/comfyui-save-image-metadata">comfyui-save-image-metadata</a> · 仓库</li>
+<li><a href="https://github.com/allegiancerecords0-afk/Comfyui-InputSwapper">Comfyui-InputSwapper</a> · 仓库</li>
+<li><a href="https://github.com/comcon-app/comcon-node">comcon-node</a> · 仓库</li>
+<li><a href="https://github.com/ru4ls/ComfyUI_Imagen">ComfyUI_Imagen</a> · 仓库</li>
+<li><a href="https://github.com/cicalooo/ComfyUI-ShiftClockSampler">ComfyUI-ShiftClockSampler</a> · 仓库</li>
+<li><a href="https://github.com/Kyreo/ComfyUI-CharacterPromptBuffer">ComfyUI-CharacterPromptBuffer</a> · 仓库</li>
+<li><a href="https://github.com/wangjue520/ComfyUI-Neo-Sampler">ComfyUI-Neo-Sampler</a> · 仓库</li>
+<li><a href="https://github.com/fixed-42/comfyui-sameface">comfyui-sameface</a> · 仓库</li>
+<li><a href="https://github.com/RodrigoSKohl/InteriorDesign-for-ComfyUI">InteriorDesign-for-ComfyUI</a> · 仓库</li>
+<li><a href="https://github.com/demon820308/ComfyUI-VRAM-Monitor">ComfyUI-VRAM-Monitor</a> · 仓库</li>
+<li><a href="https://github.com/augment-lib/augment-ComfyUI">augment-ComfyUI</a> · 仓库</li>
+<li><a href="https://github.com/Z-yaofang/ZF-ComfyUI-Helper">ZF-ComfyUI-Helper</a> · 仓库</li>
+<li><a href="https://github.com/woct0rdho/ComfyUI-RadialAttn">ComfyUI-RadialAttn</a> · 仓库</li>
+<li><a href="https://github.com/Mattabyte/ComfyUI-GIMM-VFI">ComfyUI-GIMM-VFI</a> · 仓库</li>
+<li><a href="https://github.com/moki-flank/Hrio-Commerce">Hrio-Commerce</a> · 仓库</li>
+<li><a href="https://github.com/cOkieeman/ComfyUI-Soda-Prompt-Workflow">ComfyUI-Soda-Prompt-Workflow</a> · 仓库</li>
+<li><a href="https://github.com/alexjx/ComfyUI-Sa2VA-XJ">ComfyUI-Sa2VA-XJ</a> · 仓库</li>
+<li><a href="https://github.com/the-hexer/ComfyUI_Auto_Caption">ComfyUI_Auto_Caption</a> · 仓库</li>
+<li><a href="https://github.com/alchemine/comfyui-danbooru-pack">comfyui-danbooru-pack</a> · 仓库</li>
+<li><a href="https://github.com/Auryg/Krea-2-Two-Stage-Sampler">Krea-2-Two-Stage-Sampler</a> · 仓库</li>
+<li><a href="https://github.com/Jokimbe/ComfyUI-DrawThings-gRPC">ComfyUI-DrawThings-gRPC</a> · 仓库</li>
+<li><a href="https://github.com/bronkula/comfyui-fitsize">comfyui-fitsize</a> · 仓库</li>
+<li><a href="https://github.com/laubsauger/comfyui-storyboard">comfyui-storyboard</a> · 仓库</li>
+<li><a href="https://github.com/Arctenox/Arctenoxs-Essentials_ComfyUI_Deprecated">Arctenoxs-Essentials_ComfyUI_Deprecated</a> · 仓库</li>
+<li><a href="https://github.com/christian-byrne/claude-code-comfyui-nodes">claude-code-comfyui-nodes</a> · 仓库</li>
+<li><a href="https://github.com/nat-chan/comfyui-transceiver">comfyui-transceiver</a> · 仓库</li>
+<li><a href="https://github.com/NeonLightning/neonllama">neonllama</a> · 仓库</li>
+<li><a href="https://github.com/forcepusher/comfyui-sloppyaudio">comfyui-sloppyaudio</a> · 仓库</li>
+<li><a href="https://github.com/Bigornh2o/ComfyUI-KleinCarousel">ComfyUI-KleinCarousel</a> · 仓库</li>
+<li><a href="https://github.com/Aero-Ex/ComfyUI-SkinTokens">ComfyUI-SkinTokens</a> · 仓库</li>
+<li><a href="https://github.com/envy-ai/ComfyUI-Envy-Anti-Drift">ComfyUI-Envy-Anti-Drift</a> · 仓库</li>
+<li><a href="https://github.com/trashkollector/TKMemeCreator">TKMemeCreator</a> · 仓库</li>
+<li><a href="https://github.com/nomadoor/ComfyUI-Panorama-Stickers">ComfyUI-Panorama-Stickers</a> · 仓库</li>
+<li><a href="https://github.com/MichinariNukazawa/comfyui-workflow-name">comfyui-workflow-name</a> · 仓库</li>
+<li><a href="https://github.com/ServiceStack/comfy-asset-downloader">comfy-asset-downloader</a> · 仓库</li>
+<li><a href="https://github.com/hadesybil-hub/ComfyUI_EasySize">ComfyUI_EasySize</a> · 仓库</li>
+<li><a href="https://github.com/starsFriday/ComfyUI-MultiPoseToolkit">ComfyUI-MultiPoseToolkit</a> · 仓库</li>
+<li><a href="https://github.com/TemryL/ComfyS3">ComfyS3</a> · 仓库</li>
+<li><a href="https://github.com/boobkake22/ComfyUI-SimpleSwitch">ComfyUI-SimpleSwitch</a> · 仓库</li>
+<li><a href="https://github.com/nyueki/ComfyUI-RemoteCLIPLoader">ComfyUI-RemoteCLIPLoader</a> · 仓库</li>
+<li><a href="https://github.com/GeekyGhost/ComfyUI-Geeky-LatentSyncWrapper">ComfyUI-Geeky-LatentSyncWrapper</a> · 仓库</li>
+<li><a href="https://github.com/noesclavo/ComfyUI-NodeColorizer">ComfyUI-NodeColorizer</a> · 仓库</li>
+<li><a href="https://github.com/naver-ai/DenseDiffusion">DenseDiffusion</a> · 仓库</li>
+<li><a href="https://github.com/yichengup/ComfyUI-YCNodes">ComfyUI-YCNodes</a> · 仓库</li>
+<li><a href="https://github.com/love530love/ComfyUI-FixFlashAttnSchema">ComfyUI-FixFlashAttnSchema</a> · 仓库</li>
+<li><a href="https://github.com/cyberterm/ComfyUI-AdvancedLivePortrait-Universal">ComfyUI-AdvancedLivePortrait-Universal</a> · 仓库</li>
+<li><a href="https://github.com/adnovea/comfyui-ADN-WebPreview">comfyui-ADN-WebPreview</a> · 仓库</li>
+<li><a href="https://github.com/maxious/comfyui-dap">comfyui-dap</a> · 仓库</li>
+<li><a href="https://github.com/badayvedat/ComfyUI-fal-Connector">ComfyUI-fal-Connector</a> · 仓库</li>
+<li><a href="https://github.com/MariusKM/ComfyUI-BadmanNodes">ComfyUI-BadmanNodes</a> · 仓库</li>
+<li><a href="https://github.com/orion4d/Comfyui_EncryptMaster">Comfyui_EncryptMaster</a> · 仓库</li>
+<li><a href="https://github.com/damidero/ComfyUI-LD-PromptWriter-LMStudio">ComfyUI-LD-PromptWriter-LMStudio</a> · 仓库</li>
+<li><a href="https://github.com/AIFSH/ComfyUI-Hallo">ComfyUI-Hallo</a> · 仓库</li>
+<li><a href="https://github.com/guansss/ComfyUI-teleport">ComfyUI-teleport</a> · 仓库</li>
+<li><a href="https://github.com/Extraltodeus/Vector_Sculptor_ComfyUI">Vector_Sculptor_ComfyUI</a> · 仓库</li>
+<li><a href="https://github.com/DraconicDragon/ComfyUI_e621_booru_toolkit">ComfyUI_e621_booru_toolkit</a> · 仓库</li>
+<li><a href="https://github.com/hong87LH/Hongs-node">Hongs-node</a> · 仓库</li>
+<li><a href="https://github.com/odinGitGmail/ComfyUI-OdinSam-Text2Image">ComfyUI-OdinSam-Text2Image</a> · 仓库</li>
+<li><a href="https://github.com/Camb-ai/MARS5-TTS">MARS5-TTS</a> · 仓库</li>
+<li><a href="https://github.com/Gary-yeh/comfyui-super-captioner">comfyui-super-captioner</a> · 仓库</li>
+<li><a href="https://github.com/city96/ComfyUI_ExtraModels">ComfyUI_ExtraModels</a> · 仓库</li>
+<li><a href="https://github.com/tggo/ComfyUI-StableLayers">ComfyUI-StableLayers</a> · 仓库</li>
+<li><a href="https://github.com/zakantonio/AvatarGen-experience">AvatarGen-experience</a> · 仓库</li>
+<li><a href="https://github.com/comrender/ComfyUI-Gpt-Image-Size-Calculator">ComfyUI-Gpt-Image-Size-Calculator</a> · 仓库</li>
+<li><a href="https://github.com/FrTime/ComfyUI-AutoResolution">ComfyUI-AutoResolution</a> · 仓库</li>
+<li><a href="https://github.com/NexusFred/ComfyUI-NexusTools">ComfyUI-NexusTools</a> · 仓库</li>
+<li><a href="https://github.com/a63976659/ComfyUI-Global-Translation">ComfyUI-Global-Translation</a> · 仓库</li>
+<li><a href="https://github.com/MomentFactory/ComfyUI-MF-PipoNodes">ComfyUI-MF-PipoNodes</a> · 仓库</li>
+<li><a href="https://github.com/flowtyone/ComfyUI-Flowty-LDSR">ComfyUI-Flowty-LDSR</a> · 仓库</li>
+<li><a href="https://github.com/Gavr728/ComfyUI-Spectrum-LTX">ComfyUI-Spectrum-LTX</a> · 仓库</li>
+<li><a href="https://github.com/AzelusLightvale/ComfyUI-ARG-Toolkit">ComfyUI-ARG-Toolkit</a> · 仓库</li>
+<li><a href="https://github.com/Kidev/ComfyUI-Fisheye-effects">ComfyUI-Fisheye-effects</a> · 仓库</li>
+<li><a href="https://github.com/scofano/comfy-tag-limiter">comfy-tag-limiter</a> · 仓库</li>
+<li><a href="https://github.com/fluffydiveX/ComfyUI-hvBlockswap">ComfyUI-hvBlockswap</a> · 仓库</li>
+<li><a href="https://github.com/bytedance/InfiniteYou">InfiniteYou</a> · 仓库</li>
+<li><a href="https://github.com/kadirnar/ComfyUI-YOLO">ComfyUI-YOLO</a> · 仓库</li>
+<li><a href="https://github.com/1lch2/ComfyUI-AnimaPromptFormatter">ComfyUI-AnimaPromptFormatter</a> · 仓库</li>
+<li><a href="https://github.com/jetthuangai/ComfyUI-JH-PixelPro">ComfyUI-JH-PixelPro</a> · 仓库</li>
+<li><a href="https://github.com/robomello/comfyui-prompt-saver">comfyui-prompt-saver</a> · 仓库</li>
+<li><a href="https://github.com/rubi-du/ComfyUI-ICC-nodes">ComfyUI-ICC-nodes</a> · 仓库</li>
+<li><a href="https://github.com/SusungHong/SEG-SDXL">SEG-SDXL</a> · 仓库</li>
+<li><a href="https://github.com/Alexankharin/camera-comfyUI">camera-comfyUI</a> · 仓库</li>
+<li><a href="https://github.com/hiroki-abe-58/ComfyUI-VoxLock">ComfyUI-VoxLock</a> · 仓库</li>
+<li><a href="https://github.com/MasterDenis/VAE-Decode-Switch">VAE-Decode-Switch</a> · 仓库</li>
+<li><a href="https://github.com/gabe-init/ComfyUI-Openrouter_node">ComfyUI-Openrouter_node</a> · 仓库</li>
+<li><a href="https://github.com/jaisurya-dev-art/ComfyUI-SVG-Rasterizer">ComfyUI-SVG-Rasterizer</a> · 仓库</li>
+<li><a href="https://github.com/hermankwan/ComfyUI-Universal-Timer">ComfyUI-Universal-Timer</a> · 仓库</li>
+<li><a href="https://github.com/blepping/comfyui_jankhidiffusion">comfyui_jankhidiffusion</a> · 仓库</li>
+<li><a href="https://github.com/nregret/Comfyui-Anima-Tools">Comfyui-Anima-Tools</a> · 仓库</li>
+<li><a href="https://github.com/ProGamerGov/ComfyUI_preview360panorama">ComfyUI_preview360panorama</a> · 仓库</li>
+<li><a href="https://github.com/smthemex/ComfyUI_RefineAnything">ComfyUI_RefineAnything</a> · 仓库</li>
+<li><a href="https://github.com/leeguandong/ComfyUI_ChatGen">ComfyUI_ChatGen</a> · 仓库</li>
+<li><a href="https://github.com/CyWP/comfy-tensors">comfy-tensors</a> · 仓库</li>
+<li><a href="https://github.com/ShmuelRonen/ComfyUI-Veo2-Experimental">ComfyUI-Veo2-Experimental</a> · 仓库</li>
+<li><a href="https://github.com/zjkhurry/comfyui-docres">comfyui-docres</a> · 仓库</li>
+<li><a href="https://github.com/98624017/comfyui-banana-li-mac">comfyui-banana-li-mac</a> · 仓库</li>
+<li><a href="https://github.com/LAOGOU-666/Comfyui-LG_Relight">Comfyui-LG_Relight</a> · 仓库</li>
+<li><a href="https://github.com/aisabervisionlab/ComfyUI_merge_ASVL">ComfyUI_merge_ASVL</a> · 仓库</li>
+<li><a href="https://github.com/g0kuvonlange/ComfyUI-Load-From-URL">ComfyUI-Load-From-URL</a> · 仓库</li>
+<li><a href="https://github.com/guomenghao/ComfyUI-CineStack-H3">ComfyUI-CineStack-H3</a> · 仓库</li>
+<li><a href="https://github.com/apeirography/DaimalyadNodes">DaimalyadNodes</a> · 仓库</li>
+<li><a href="https://github.com/fkxianzhou/ComfyUI-Jimeng-API">ComfyUI-Jimeng-API</a> · 仓库</li>
+<li><a href="https://github.com/marcsole96/ComfyUI-CMYK-Magic">ComfyUI-CMYK-Magic</a> · 仓库</li>
+<li><a href="https://github.com/JiSenHua/ComfyUI-TD">ComfyUI-TD</a> · 仓库</li>
+<li><a href="https://github.com/jeremieLouvaert/ComfyUI-Prompt-Vault">ComfyUI-Prompt-Vault</a> · 仓库</li>
+<li><a href="https://github.com/Elaine-chennn/comfyui-overlay-media">comfyui-overlay-media</a> · 仓库</li>
+<li><a href="https://github.com/xinsulab/ComfyUI-MediaBrowser">ComfyUI-MediaBrowser</a> · 仓库</li>
+<li><a href="https://github.com/Isulion/ComfyUI_Isulion">ComfyUI_Isulion</a> · 仓库</li>
+<li><a href="https://github.com/JustinMatters/comfyUI-JMNodes">comfyUI-JMNodes</a> · 仓库</li>
+<li><a href="https://github.com/longgui0318/comfyui-llm-assistant">comfyui-llm-assistant</a> · 仓库</li>
+<li><a href="https://github.com/kijai/ComfyUI-SCAIL-Pose">ComfyUI-SCAIL-Pose</a> · 仓库</li>
+<li><a href="https://github.com/akashzeno/ComfyUI-ColoredNoiseDiffusionSampling">ComfyUI-ColoredNoiseDiffusionSampling</a> · 仓库</li>
+<li><a href="https://github.com/Slartibart23/ComfyUI-Slarti-LLM-Nodes">ComfyUI-Slarti-LLM-Nodes</a> · 仓库</li>
+<li><a href="https://github.com/0nikod/ComfyUI-Simple-Prompt">ComfyUI-Simple-Prompt</a> · 仓库</li>
+<li><a href="https://github.com/zetaneko/vintageanime-comfyui">vintageanime-comfyui</a> · 仓库</li>
+<li><a href="https://github.com/laurigates/comfyui-gallery-loader">comfyui-gallery-loader</a> · 仓库</li>
+<li><a href="https://github.com/starsFriday/ComfyUI-VoxCPM">ComfyUI-VoxCPM</a> · 仓库</li>
+<li><a href="https://github.com/yichengup/ComfyUI-VideoTransition">ComfyUI-VideoTransition</a> · 仓库</li>
+<li><a href="https://github.com/tatookan/comfyui_ssl_gemini_EXP">comfyui_ssl_gemini_EXP</a> · 仓库</li>
+<li><a href="https://github.com/hypnichorse/ComfyUI-Hypnodes">ComfyUI-Hypnodes</a> · 仓库</li>
+<li><a href="https://github.com/hanL34/ComfyUI-Power-Artist-Loader">ComfyUI-Power-Artist-Loader</a> · 仓库</li>
+<li><a href="https://github.com/PedroMarinhoDev/ComfyUI-Drama3">ComfyUI-Drama3</a> · 仓库</li>
+<li><a href="https://github.com/licanhua/ComfyUI-StrokeReveal">ComfyUI-StrokeReveal</a> · 仓库</li>
+<li><a href="https://github.com/Yuan-ManX/ComfyUI-Vui">ComfyUI-Vui</a> · 仓库</li>
+<li><a href="https://github.com/xiaowuapple-pixel/ComfyUI-Prompt-Enhancer">ComfyUI-Prompt-Enhancer</a> · 仓库</li>
+<li><a href="https://github.com/bananasss00/ComfyUI-flux_fill_patcher">ComfyUI-flux_fill_patcher</a> · 仓库</li>
+<li><a href="https://github.com/ckinpdx/ComfyUI-SCAIL-AudioReactive">ComfyUI-SCAIL-AudioReactive</a> · 仓库</li>
+<li><a href="https://github.com/CraftopiaStudio/ComfyUI-WorkflowOrganizer">ComfyUI-WorkflowOrganizer</a> · 仓库</li>
+<li><a href="https://github.com/billwuhao/ComfyUI_parakeet-tdt">ComfyUI_parakeet-tdt</a> · 仓库</li>
+<li><a href="https://github.com/holo-q/comfy-api-liberation">comfy-api-liberation</a> · 仓库</li>
+<li><a href="https://github.com/aiark032025/comfyui_smart_load_image">comfyui_smart_load_image</a> · 仓库</li>
+<li><a href="https://github.com/SamTyurenkov/comfyui-vace-preprocessors">comfyui-vace-preprocessors</a> · 仓库</li>
+<li><a href="https://github.com/boobkake22/ComfyUI-SamplingPlanner">ComfyUI-SamplingPlanner</a> · 仓库</li>
+<li><a href="https://github.com/smthemex/ComfyUI_MS_Diffusion">ComfyUI_MS_Diffusion</a> · 仓库</li>
+<li><a href="https://github.com/synchronicity-labs/sync-comfyui-pvm">sync-comfyui-pvm</a> · 仓库</li>
+<li><a href="https://github.com/leeguandong/ComfyUI_CrossImageAttention">ComfyUI_CrossImageAttention</a> · 仓库</li>
+<li><a href="https://github.com/lrzjason/Comfyui-LoraUtils">Comfyui-LoraUtils</a> · 仓库</li>
+<li><a href="https://github.com/weekii/comfyui-save-image-pro">comfyui-save-image-pro</a> · 仓库</li>
+<li><a href="https://github.com/lldacing/ComfyUI_BEN_ll">ComfyUI_BEN_ll</a> · 仓库</li>
+<li><a href="https://github.com/dcyd-lun/ComfyUI_text_diff">ComfyUI_text_diff</a> · 仓库</li>
+<li><a href="https://github.com/jambread-git/ComfyUI-BBox-AutoRescale">ComfyUI-BBox-AutoRescale</a> · 仓库</li>
+<li><a href="https://github.com/niknah/debugger-comfyui">debugger-comfyui</a> · 仓库</li>
+<li><a href="https://github.com/n1ckfg/ComfyUI-VQGAN">ComfyUI-VQGAN</a> · 仓库</li>
+<li><a href="https://github.com/playboy-dongan/ComfyUI-Smart-Shot-Loop">ComfyUI-Smart-Shot-Loop</a> · 仓库</li>
+<li><a href="https://github.com/chrishill197724-gif/ComfyUI-Wan22-GGUF-Storyboard">ComfyUI-Wan22-GGUF-Storyboard</a> · 仓库</li>
+<li><a href="https://github.com/flywhale-666/ComfyUI_QWEN3VL_API">ComfyUI_QWEN3VL_API</a> · 仓库</li>
+<li><a href="https://github.com/Slartibart23/ComfyUI-LoadResizeImageWithFilenameV02">ComfyUI-LoadResizeImageWithFilenameV02</a> · 仓库</li>
+<li><a href="https://github.com/Njbx/ComfyUI-HidreamBlockswap">ComfyUI-HidreamBlockswap</a> · 仓库</li>
+<li><a href="https://github.com/fssorc/ComfyUI_FaceShaper">ComfyUI_FaceShaper</a> · 仓库</li>
+<li><a href="https://github.com/DemonAlone/DemonAlone-JS_Addon-ComfyUI">DemonAlone-JS_Addon-ComfyUI</a> · 仓库</li>
+<li><a href="https://github.com/NyaFuP/ComfyUI-NF_Suite">ComfyUI-NF_Suite</a> · 仓库</li>
+<li><a href="https://github.com/RealRebelAI/ComfyUI-Rebels-Krea2-Outpaint">ComfyUI-Rebels-Krea2-Outpaint</a> · 仓库</li>
+<li><a href="https://github.com/chriscollins500/ccollins-civiscribe">ccollins-civiscribe</a> · 仓库</li>
+<li><a href="https://github.com/wasilone11/comfyui-sync-lipsync-node">comfyui-sync-lipsync-node</a> · 仓库</li>
+<li><a href="https://github.com/bgreene2/ComfyUI-OpenAI-API">ComfyUI-OpenAI-API</a> · 仓库</li>
+<li><a href="https://github.com/brick-momen-sirri/comfyui_brick_tools">comfyui_brick_tools</a> · 仓库</li>
+<li><a href="https://github.com/aicoser-sister/ComfyUI-AICoser-Tools">ComfyUI-AICoser-Tools</a> · 仓库</li>
+<li><a href="https://github.com/akatz-ai/ComfyUI-Depthflow-Nodes">ComfyUI-Depthflow-Nodes</a> · 仓库</li>
+<li><a href="https://github.com/logtd/ComfyUI-InversedNoise">ComfyUI-InversedNoise</a> · 仓库</li>
+<li><a href="https://github.com/bluevisor/ComfyUI_PS_Blend_Node">ComfyUI_PS_Blend_Node</a> · 仓库</li>
+<li><a href="https://github.com/Art-xmaster/comfyui-AGSoft">comfyui-AGSoft</a> · 仓库</li>
+<li><a href="https://github.com/xm6018924/BSAI-LLM-Strata">BSAI-LLM-Strata</a> · 仓库</li>
+<li><a href="https://github.com/jtrue/ComfyUI-WordEmbeddings">ComfyUI-WordEmbeddings</a> · 仓库</li>
+<li><a href="https://github.com/tocubed/ComfyUI-EvTexture">ComfyUI-EvTexture</a> · 仓库</li>
+<li><a href="https://github.com/a63976659/ComfyUI-Model-Visual-Loader">ComfyUI-Model-Visual-Loader</a> · 仓库</li>
+<li><a href="https://github.com/INuBq8/ComfyUI-Anima-LoRA-ControlNet-Patch">ComfyUI-Anima-LoRA-ControlNet-Patch</a> · 仓库</li>
+<li><a href="https://github.com/Kentskooking/ComfyUI-BridgeLab">ComfyUI-BridgeLab</a> · 仓库</li>
+<li><a href="https://github.com/mayunejie/ComfyUI-Allen-Yinpin">ComfyUI-Allen-Yinpin</a> · 仓库</li>
+<li><a href="https://github.com/shootthesound/comfyui-lighthouse">comfyui-lighthouse</a> · 仓库</li>
+<li><a href="https://github.com/allegiancerecords0-afk/Comfyui-LatentOR">Comfyui-LatentOR</a> · 仓库</li>
+<li><a href="https://github.com/Hezldeen/ComfyUI_Hezl-KSamplerPreset">ComfyUI_Hezl-KSamplerPreset</a> · 仓库</li>
+<li><a href="https://github.com/ai-liam/comfyui_liam_util">comfyui_liam_util</a> · 仓库</li>
+<li><a href="https://github.com/RodrigoSKohl/comfyui-tryoff-anyone">comfyui-tryoff-anyone</a> · 仓库</li>
+<li><a href="https://github.com/mikecaronna/comfyui_c2pa_signer">comfyui_c2pa_signer</a> · 仓库</li>
+<li><a href="https://github.com/JPrevots/ComfyUI-PhyCV">ComfyUI-PhyCV</a> · 仓库</li>
+<li><a href="https://github.com/sorryhyun/ComfyUI-Anima-PixelDecoder">ComfyUI-Anima-PixelDecoder</a> · 仓库</li>
+<li><a href="https://github.com/a-und-b/ComfyUI_EU_AI_Label">ComfyUI_EU_AI_Label</a> · 仓库</li>
+<li><a href="https://github.com/strand1/ComfyUI-Autogen">ComfyUI-Autogen</a> · 仓库</li>
+<li><a href="https://github.com/GentlemanHu/ComfyUI-SunoAI">ComfyUI-SunoAI</a> · 仓库</li>
+<li><a href="https://github.com/ShariqT/Cloudflare-R2-ComfyUI-node">Cloudflare-R2-ComfyUI-node</a> · 仓库</li>
+<li><a href="https://github.com/dzqdzq/ComfyUI-crop-alpha">ComfyUI-crop-alpha</a> · 仓库</li>
+<li><a href="https://github.com/Creeper-MZ/comfyui_nai_api">comfyui_nai_api</a> · 仓库</li>
+<li><a href="https://github.com/chflame163/ComfyUI_Janus_Wrapper">ComfyUI_Janus_Wrapper</a> · 仓库</li>
+<li><a href="https://github.com/T8mars/Comfyui-Auk-T8">Comfyui-Auk-T8</a> · 仓库</li>
+<li><a href="https://github.com/dimtoneff/ComfyUI-PixelArt-Detector">ComfyUI-PixelArt-Detector</a> · 仓库</li>
+<li><a href="https://github.com/Smuzzies/comfyui_meme_maker">comfyui_meme_maker</a> · 仓库</li>
+<li><a href="https://github.com/nkchocoai/ComfyUI-PromptUtilities">ComfyUI-PromptUtilities</a> · 仓库</li>
+<li><a href="https://github.com/quasiblob/ComfyUI-EsesImageCompare">ComfyUI-EsesImageCompare</a> · 仓库</li>
+<li><a href="https://github.com/zaum/comfyui-workflow-background">comfyui-workflow-background</a> · 仓库</li>
+<li><a href="https://github.com/swqa7697/ComfyUI-Arisu-Nodes">ComfyUI-Arisu-Nodes</a> · 仓库</li>
+<li><a href="https://huggingface.co/spaces/skytnt/anime-remove-background">Anime Remove Background - a Hugging Face Space by skytnt</a> · 文章</li>
+<li><a href="https://huggingface.co/spaces/fffiloni/diffusers-image-outpaint/tree/main">fffiloni/diffusers-image-outpaint at main</a> · 文章</li>
+<li><a href="https://huggingface.co/Fantasy-Studio/Paint-by-Example">Fantasy-Studio/Paint-by-Example · Hugging Face</a> · 文章</li>
+<li><a href="https://huggingface.co/InstantX/SD3.5-Large-IP-Adapter">InstantX/SD3.5-Large-IP-Adapter · Hugging Face</a> · 文章</li>
+<li><a href="https://huggingface.co/p1atdev/dart-v1-sft">p1atdev/dart-v1-sft · Hugging Face</a> · 文章</li>
+<li><a href="https://huggingface.co/google/gemma-3-27b-it">google/gemma-3-27b-it · Hugging Face</a> · 文章</li>
+<li><a href="https://huggingface.co/Qwen/QwQ-32B">Qwen/QwQ-32B · Hugging Face</a> · 文章</li>
+<li><a href="https://arxiv.org/abs/2404.05384">a/paper</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2312.00858">a/DeepCache: Accelerating Diffusion Models for Free</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2303.06373">a/paper link</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2310.17347">a/CADS</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.18886">a/https://arxiv.org/abs/2503.18886</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2307.10159">a/FABRIC: Personalizing Diffusion Models with Iterative Feedback</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.02030">a/NitroFusion: High-Fidelity Single-Step Diffusion through Dynamic Adversarial Training.</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2312.17090">a/Q-Align</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2405.19572">a/article</a> · 论文</li>
+<li><a href="https://civitai.com/models/138074/convert-to-sticker-or-comfyui-workflow">Convert to sticker | ComfyUI workflow - v1.0 | Stable Diffusion 1.x Workflows | Civitai</a> · 文章</li>
+<li><a href="https://ruoyidu.github.io/demofusion/demofusion.html">DemoFusion</a> · 文章</li>
+<li><a href="https://colab.research.google.com/github/comfyanonymous/ComfyUI/blob/master/notebooks/comfyui_colab.ipynb">Google Colab</a> · 文章</li>
+<li><a href="https://roboflow.com/workflows">Roboflow Workflows: The open source tool to build vision applications</a> · 文章</li>
+<li><a href="https://toolknit.com/tools/ai-image-metadata-viewer.html">AI Image Metadata Viewer – Prompts &amp; Workflows | ToolKnit</a> · 文章</li>
+<li><a href="https://cloudgpu.app/rent-gpu-for-comfyui">Rent a GPU for ComfyUI: Cards, Cost and Setup | CloudGPU</a> · 文章</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/img2img/">Img2Img Examples | ComfyUI_examples</a> · 文章</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/video/">Video Examples | ComfyUI_examples</a> · 文章</li>
+<li><a href="https://aws.amazon.com/s3/">Cloud Object Storage – Amazon S3 – Amazon Web Services</a> · 文章</li>
+<li><a href="https://wavespeed.ai/docs/">WaveSpeedAI Documentation - WaveSpeedAI</a> · 文章</li>
+<li><a href="https://haoailab.com/blogs/fastvideo/">FastVideo V1: A Unified Framework for Accelerated Video Generation | Hao AI Lab @ UCSD</a> · 文章</li>
+<li><a href="https://civitai.com/models/981615/fluxfill-inpaint-lora">Flux.Fill - Inpaint LoRA - v1.0 | Flux.1 LoRA | Civitai</a> · 文章</li>
+<li><a href="https://registry.comfy.org/nodes/civitai-gallery-explorer">ComfyUI Registry</a> · 文章</li>
+<li><a href="https://replicate.com/explore">Explore – Replicate</a> · 文章</li>
+<li><a href="https://www.runcomfy.com/comfyui-workflows">ComfyUI Workflows: 513 to Run Online or Download Free</a> · 文章</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/2_pass_txt2img/">2 Pass Txt2Img (Hires fix) Examples | ComfyUI_examples</a> · 文章</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/area_composition/">Area Composition Examples | ComfyUI_examples</a> · 文章</li>
+<li><a href="https://civitai.com/models/879997/color-wildcards-for-flux-and-sdxl">Color Wildcards for FLUX and SDXL - v1.0 | Flux.1 Wildcards | Civitai</a> · 文章</li>
+<li><a href="https://popspaper.github.io/pOps/">pOps</a> · 文章</li>
+<li><a href="https://apidly.com/docs/tutorial-generate-images">Generate images with ComfyUI | Apidly Docs</a> · 文章</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_tutorial_vn/">ComfyUI Tutorial</a> · 文章</li>
+<li><a href="https://pypi.org/project/av/">av · PyPI</a> · 文章</li>
+<li><a href="https://adel93.itch.io/wan22-comfyui-workflow-pack">Wan 2.2 Cinematic I2V + InfiniteTalk - 24GB-Tuned ComfyUI Workflow Pack (720p) by Adel93</a> · 文章</li>
+<li><a href="https://www.chigozie.co.uk/keyframe-string-generator/">Keyframe string generator</a> · 文章</li>
+<li><a href="https://civitai.com/models/1233692?modelVersionId=1390253">Style IPAdapter for NoobAI-XL - v1.0 | NoobAI Controlnet | Civitai</a> · 文章</li>
+<li><a href="https://kling.ai/document-api/quickStart/productIntroduction/overview">KlingAI Open Platform</a> · 文章</li>
+<li><a href="https://ttchengab.github.io/zest/">Zero-Shot Material Transfer</a> · 文章</li>
+<li><a href="https://civitai.com/models/987843">Snake Oil Negative LoRAs - sdxl_snakeoil_v1 | Stable Diffusion XL LoRA | Civitai</a> · 文章</li>
+<li><a href="https://mossimage.dev/blog/moss-image-comfyui-guide">MOSS-Image ComfyUI: 4 workflows and the safetensors files | MOSS Image Studio</a> · 文章</li>
+<li><a href="https://augmentstudio.app/pricing">augment â ComfyUI Nodes</a> · 文章</li>
+<li><a href="https://civitai.com/models/186617/doctor-diffusions-pnte-negative-stable-diffusion-sdxl-lora">Doctor Diffusion's &quot;pnte&quot; Negative Stable Diffusion SDXL LoRA - SDXL_pnte_1.0 | Stable Diffusion XL LoRA | Civitai</a> · 文章</li>
+<li><a href="https://civitai.com/models/146480/prompt-expansion-custom-node-for-comfyui">Prompt Expansion - Custom Node for ComfyUI - v0.1 | Stable Diffusion XL Other | Civitai</a> · 文章</li>
+<li><a href="https://openart.ai/home">AI Creator Studio for Video &amp; Images | OpenArt</a> · 文章</li>
+<li><a href="https://hearmemanai.com/comfyui-workflows/">54 Free ComfyUI Workflows: Wan, Qwen, Krea 2 | HearmemanAI</a> · 文章</li>
+<li><a href="https://gist.github.com/neggles/ecb6327251a9e274428d07636c727eb9">wdv_nodes.py · GitHub</a> · 文章</li>
+<li><a href="https://narphaaa.com/willitrun/">Can My GPU Run It? VRAM Calculator for FLUX, Wan &amp; LLMs</a> · 文章</li>
+<li><a href="https://civitai.com/models/117996/sdxl-config-comfyui-fast-generation-4gb-vram-refiner">SDXL config ComfyUI Fast generation 4GB vRAM (refiner) - v4 Best quality | Stable Diffusion XL Other | Civitai</a> · 文章</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://docs.comfy.org/tutorials/basic/lora">LoRA Models in ComfyUI: Install, Load, and Apply Styles</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/maskeditor">ComfyUI Mask Editor: Draw, Layer, and Refine Masks</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/layer-editor">Layer Editor (Compositor): Combine Images as Layers in ComfyUI</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/settings/mask-editor">ComfyUI Mask Editor Settings</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/basic/multiple-loras">ComfyUI Multiple LoRAs: Chain Loaders for Blended Styles</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/CreateHookLora">Create Hook LoRA</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/javascript_overview">JavaScript extensions for the ComfyUI web client</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/javascript_hooks">ComfyUI JavaScript Hooks</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/javascript_examples">Custom Node JavaScript Examples: Menus, Events, and Hooks</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/basic/image-to-image">ComfyUI Image to Image Workflow</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/basic/inpaint">ComfyUI Inpainting Workflow</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/basic/outpaint">Outpainting in ComfyUI: Extend an Image Beyond Its Borders</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/LoraLoader">Load LoRA (Model and CLIP)</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/LoraLoaderModelOnly">Load LoRA</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/LoadLoraModel">Load LoRA (Model)</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/LoadLoraTextEncoder">Load LoRA (Text Encoder)</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/interface/features/subgraph">Subgraph - Simplify your workflow</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/subgraph_blueprints">Subgraph blueprints</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/workflow_templates">Workflow templates</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/subgraphs">ComfyUI Subgraphs</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/v3_migration">ComfyUI Custom Node V3 Migration: V1 to V3 Schema</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/run-workflows/overview.mdx">Start here: the Comfy SDKs</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/basic/lora.mdx">Required Model Installation</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bria/image-editing.mdx">What Bria Image Editing is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/minimax/minimax-h3-max-editing.mdx">MiniMax H3 Max: Cast Swap</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/pose-detection-sdpose.mdx">SDPose Workflows</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/utility/video-segment-sam3.mdx">SAM 3.1 Segment Workflows</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/video/hunyuan/hunyuan-video.mdx">Common Models for All Workflows</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/google/nano-banana-3">Nano Banana 3: AI Image Generation, Editing and Layers in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/boogu/boogu-image-0.1">Boogu-Image-0.1 in ComfyUI: 10B Image Generation and Editing - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/partner-nodes/meta/muse-image-2">Muse Image 2.0: 2.5MP AI image generation and editing in ComfyUI - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/tutorials/image/qwen/qwen-image-edit-2511">Qwen-Image-Edit-2511 in ComfyUI: Consistent Image Editing - ComfyUI</a> · 文档</li>
+<li><a href="https://github.com/axiomgraph/ComfyUIWorkflow">ComfyUIWorkflow</a> · 仓库 · 作者：axiomgraph</li>
+<li><a href="https://github.com/Rinne414/ComfyUI-MiniMaxH3-Tools">ComfyUI-MiniMaxH3-Tools</a> · 仓库</li>
+<li><a href="https://github.com/LargeModGames/comfyui-smart-lora-downloader">comfyui-smart-lora-downloader</a> · 仓库</li>
+<li><a href="https://github.com/aarnoatchi/ComfyUI_Gemini">ComfyUI_Gemini</a> · 仓库</li>
+<li><a href="https://github.com/RH-RunningHub/ComfyUI_RH_SmartPhotoCrafter">ComfyUI_RH_SmartPhotoCrafter</a> · 仓库</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/lora/">Lora Examples | ComfyUI_examples</a> · 文章</li>
+<li><a href="https://github.com/kijai/ComfyUI-KJNodes">kijai/ComfyUI-KJNodes: Various custom nodes for ComfyUI</a> · 仓库 · 作者：kijai</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="高级">高级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=HkoRkNLWQzY">ComfyUI Course - Learn ComfyUI From Scratch | Full 5 Hour Course (Ep01)</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=TQhIYT1ZYGQ">ComfyUI Tutorial for Beginners: Full Node Graph Basics (2026)</a> · 视频 · 作者：ComfyUI</li>
+<li><a href="https://www.youtube.com/watch?v=YEC1ZuaVCn0">ComfyUI in 30 Minutes: Complete Beginner Guide (2026)</a> · 视频 · 作者：Model Chief</li>
+<li><a href="https://docs.comfy.org/tutorials/controlnet/depth-controlnet">Depth ControlNet in ComfyUI: Control Scene Structure</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/controlnet/mixing-controlnets">Mixing ControlNets in ComfyUI: Region-Based Image Control</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/controlnet/controlnet">ControlNet in ComfyUI: Preprocessors, Models, and Workflows</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/basic/upscale">ComfyUI Image Upscale Workflow</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/ImageUpscaleWithModel">Upscale Image (using Model)</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/LatentUpscale">Upscale Latent</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://www.youtube.com/watch?v=l4CiwGS2ewY">Ultimate Beginner Guide to Learning ComfyUI (2026)</a> · 视频 · 作者：Max Novak</li>
+<li><a href="https://www.youtube.com/watch?v=hl7kwMwkLJU">How to Use ComfyUI (Step-by-Step Tutorial)</a> · 视频 · 作者：Kevin Stratvert</li>
+<li><a href="https://www.youtube.com/watch?v=0z8Pp4TaAl8">How to Generate AI Videos for FREE with ComfyUI (Step-by-Step Tutorial)</a> · 视频 · 作者：Kevin Stratvert</li>
+<li><a href="https://docs.comfy.org/basic-concepts/workflow">ComfyUI Workflows: Nodes, Links, and Visual Programming</a> · 文档 · 作者：ComfyUI</li>
+<li><a href="https://docs.comfy.org/tutorials/image/qwen/qwen-image-2-1">ComfyUI native workflow example</a> · 文档</li>
+<li><a href="https://docs.comfy.org/_llms/en/tutorials/partner-nodes.txt">English / Tutorials / Partner Nodes (201 pages)</a> · 文档 · 作者：ComfyUI</li>
+<li><a href="https://docs.comfy.org/tutorials/flux/flux-1-controlnet">FLUX.1 ControlNet in ComfyUI: Canny and Depth Image Guidance</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/image-upscale">Image Upscaling in ComfyUI: Local Models and Partner Nodes</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/LatentUpscaleBy">Upscale Latent By</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/UpscaleModelLoader">Load Upscale Model</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/built-in-nodes/SD_4XUpscale_Conditioning">SD_4XUpscale_Conditioning</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://www.youtube.com/watch?v=23VkGD-4uwk">How to use ComfyUI for beginners.</a> · 视频 · 作者：Sebastian Kamph</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/controlnet/pose-controlnet-2-pass.mdx">Introduction to OpenPose</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/flux/flux-1-controlnet.mdx">FLUX.1 ControlNet Model Introduction</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/controlnet/depth-controlnet.mdx">Introduction to Depth Maps and Depth ControlNet</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/controlnet/depth-t2i-adapter.mdx">Introduction to T2I Adapter</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://www.youtube.com/watch?v=pUb58eAZ3pc">AI is finally controllable! …with a stick [FREE ComfyUI Workflow + Tutorial]</a> · 视频 · 作者：Mickmumpitz</li>
+<li><a href="https://www.youtube.com/watch?v=6dXpgL1-YdM">ComfyUI in 20 Minutes: Absolute Beginner Guide to Getting Started</a> · 视频 · 作者：WINBUSH</li>
+<li><a href="https://www.youtube.com/watch?v=RKXLfjemyvo">ComfyUI Video Generation: Complete Beginner Guide</a> · 视频 · 作者：Model Chief</li>
+<li><a href="https://www.youtube.com/watch?v=UyQHzWewAcA">ComfyUI in 10 Minutes: The Easiest Way to Build a Workflow for Beginners</a> · 视频 · 作者：WINBUSH</li>
+<li><a href="https://www.youtube.com/watch?v=elm00WQ03vw">3D to Final Image 2026 AI Workflow</a> · 视频 · 作者：Arch Viz Artist</li>
+<li><a href="https://www.youtube.com/watch?v=6rQBjvtcB00">Simple ComfyUI Z Image Turbo Workflow: Generate, Control &amp; Upscale AI Images FAST</a> · 视频 · 作者：AI Artistry Atelier</li>
+<li><a href="https://www.youtube.com/watch?v=946yTMjz-go">AI x Archviz Free ComfyUI FLUX2 x LTX 2.5 Workflow</a> · 视频 · 作者：Paul Hansen</li>
+<li><a href="https://www.youtube.com/watch?v=KBAoxzFqoaA">ComfyUI Templates Tutorial: Build Anything Without Making a Workflow</a> · 视频 · 作者：ComfyUI</li>
+<li><a href="https://www.youtube.com/watch?v=tqLY-vjY-3I">ComfyUI Tutorial: Convert a Workflow into App Mode</a> · 视频 · 作者：ComfyUI</li>
+<li><a href="https://www.youtube.com/watch?v=8iCnuQHKBp8">Blender to Comfyui | LTX Workflow</a> · 视频 · 作者：Pranjal Choudhary</li>
+<li><a href="https://www.youtube.com/watch?v=vFz0HF6DBsU">4GB VRAM Is Enough for MiniMax H3 - AI Video With Sound (Free ComfyUI Workflow)</a> · 视频 · 作者：The Local Lab</li>
+<li><a href="https://www.youtube.com/watch?v=WlIo71qpFAU">New to ComfyUI? ComfyUI Beginner Tutorial in 6 Mins! | EP1</a> · 视频 · 作者：TGH Learnings</li>
+<li><a href="https://www.youtube.com/watch?v=FZJ11qdB0Lg">ComfyUI Tutorial for Beginners: AI Agents, API Nodes &amp; App Mode (2027)</a> · 视频 · 作者：ComfyUI</li>
+<li><a href="https://www.youtube.com/watch?v=xedwjtaPVzw">ComfyUI Tutorial Series: Ep04 - IMG2IMG and LoRA Basics</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=dSJQA1DwO2k">I Built the Ultimate OmniVoice Workflow for ComfyUI</a> · 视频 · 作者：Fran Solo</li>
+<li><a href="https://www.youtube.com/watch?v=8Xz35bJ5_I4">Claude + ComfyUI: The Full Guide for 3D Artists (Free Local AI Models)</a> · 视频 · 作者：ozangonen</li>
+<li><a href="https://www.youtube.com/watch?v=keGto6SoNeU">How to Use Ace-Step 1.5 in ComfyUI | Update Guide</a> · 视频 · 作者：TheAIHobbyGuy | Get Going Fast</li>
+<li><a href="https://www.youtube.com/watch?v=g74Cq9Ip2ik">Master AI image generation - ComfyUI FULL TUTORIAL</a> · 视频 · 作者：AI Search</li>
+<li><a href="https://www.youtube.com/watch?v=w0Adtid0cmY">How to use controlnet in comfyui (A Beginner's Guide ComfyUI Stable Diffusion)</a> · 视频 · 作者：CaoCao2025</li>
+<li><a href="https://www.youtube.com/watch?v=q596qg5UKrk">ComfyUI Course, chapter 1 - What is ComfyUI?</a> · 视频 · 作者：Sebastian Kamph</li>
+<li><a href="https://www.youtube.com/watch?v=Frn1Lpd6TMU">ComfyUI Tutorial Series Ep 65: VibeVoice Free Text to Speech Workflow</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=-wjK1UnIYzg">Basic ComfyUI Workflow</a> · 视频 · 作者：SBCODE</li>
+<li><a href="https://www.youtube.com/playlist?list=PLQeGICOxlVdeoe-HqquUEWLtGHWCI0ZA7">ComfyUI for Beginners Course</a> · 视频 · 作者：Floyo AI</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/controlnet">ControlNet and T2I-Adapter Examples | ComfyUI_examples</a> · 课程 · 作者：ComfyUI</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/inpaint">Inpaint Examples | ComfyUI_examples</a> · 课程 · 作者：ComfyUI</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/noisy_latent_composition">Noisy Latent Composition Examples | ComfyUI_examples</a> · 课程 · 作者：ComfyUI</li>
+<li><a href="https://github.com/Acly/comfyui-inpaint-nodes">Acly/comfyui-inpaint-nodes</a> · 仓库 · 作者：Acly</li>
+<li><a href="https://github.com/cubiq/ComfyUI_IPAdapter_plus">cubiq/ComfyUI_IPAdapter_plus</a> · 仓库 · 作者：Matteo Cubi</li>
+<li><a href="https://github.com/Fannovel16/comfyui_controlnet_aux">Fannovel16/comfyui_controlnet_aux: ComfyUI's ControlNet Auxiliary Preprocessors</a> · 仓库 · 作者：Fannovel16</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/gligen">GLIGEN Examples | ComfyUI_examples</a> · 课程 · 作者：ComfyUI</li>
+<li><a href="https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved">Kosinkadink/ComfyUI-AnimateDiff-Evolved: Improved AnimateDiff for ComfyUI and Advanced Sampling Support</a> · 仓库 · 作者：Kosinkadink</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/lcm">LCM Examples | ComfyUI_examples</a> · 课程 · 作者：ComfyUI</li>
+<li><a href="https://github.com/ltdrdata/ComfyUI-Impact-Pack">ltdrdata/ComfyUI-Impact-Pack</a> · 仓库 · 作者：Dr.Lt.Data</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/model_merging">Model Merging Examples | ComfyUI_examples</a> · 课程 · 作者：ComfyUI</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/sd3">SD3 Examples | ComfyUI_examples</a> · 课程 · 作者：ComfyUI</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/sdxl">SDXL Examples | ComfyUI_examples</a> · 课程 · 作者：ComfyUI</li>
+<li><a href="https://github.com/ssitu/ComfyUI_UltimateSDUpscale">ssitu/ComfyUI_UltimateSDUpscale: ComfyUI nodes for the Ultimate Stable Diffusion Upscale script by Coyote-A.</a> · 仓库 · 作者：ssitu</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/textual_inversion_embeddings">Textual Inversion Embeddings Examples | ComfyUI_examples</a> · 课程 · 作者：ComfyUI</li>
+<li><a href="https://comfyanonymous.github.io/ComfyUI_examples/unclip">unCLIP Model Examples | ComfyUI_examples</a> · 课程 · 作者：ComfyUI</li>
+<li><a href="https://github.com/Kosinkadink/ComfyUI-Advanced-ControlNet">Kosinkadink/ComfyUI-Advanced-ControlNet: ControlNet scheduling and masking nodes with sliding context support</a> · 仓库 · 作者：GitHub authors</li>
+<li><a href="https://www.youtube.com/watch?v=Yuw8F4E4-7Y">ComfyUI Tutorial for Beginners: Image-to-Video, Motion Control &amp; Upscaling (2026)</a> · 视频 · 作者：ComfyUI</li>
+<li><a href="https://github.com/Acly/comfyui-tooling-nodes">Acly/comfyui-tooling-nodes</a> · 仓库 · 作者：Acly</li>
+<li><a href="https://www.youtube.com/watch?v=noyrZnIPhe8">Best ComfyUI Upscaler Workflow | SDXL vs FLUX for Sharp AI Images</a> · 视频 · 作者：Vladimir Chopine [GeekatPlay]</li>
+<li><a href="https://www.youtube.com/watch?v=O2s6NseXlMc">Create AUDIO REACTIVE VIDEO from Images | ComfyUI Tutorial</a> · 视频 · 作者：Yvann Barbot</li>
+<li><a href="https://www.youtube.com/watch?v=_uaO7VOv3FA">ComfyUI: Face Detailer (Workflow Tutorial)</a> · 视频 · 作者：ControlAltAI</li>
+<li><a href="https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite">Kosinkadink/ComfyUI-VideoHelperSuite: Nodes related to video workflows</a> · 仓库 · 作者：GitHub authors</li>
+<li><a href="https://www.youtube.com/watch?v=hFCuhcm37uY">ComfyUI Tutorial for Beginners: Inpainting, Outpainting &amp; Upscaling (2026)</a> · 视频 · 作者：ComfyUI</li>
+<li><a href="https://github.com/Fannovel16/ComfyUI-Frame-Interpolation">Fannovel16/ComfyUI-Frame-Interpolation: A custom node set for Video Frame Interpolation in ComfyUI.</a> · 仓库 · 作者：GitHub authors</li>
+<li><a href="https://github.com/nullquant/ComfyUI-BrushNet">nullquant/ComfyUI-BrushNet: ComfyUI BrushNet nodes</a> · 仓库 · 作者：GitHub authors</li>
+<li><a href="https://www.youtube.com/watch?v=ol7Kkn3cbvU">Flux Regional Prompting in ComfyUI with Conditioning Masks</a> · 视频 · 作者：Creative Exploration /w Purz</li>
+<li><a href="https://github.com/kijai/ComfyUI-WanVideoWrapper">kijai/ComfyUI-WanVideoWrapper</a> · 仓库 · 作者：GitHub authors</li>
+<li><a href="https://github.com/cubiq/ComfyUI_InstantID">cubiq/ComfyUI_InstantID</a> · 仓库 · 作者：GitHub authors</li>
+<li><a href="https://github.com/storyicon/comfyui_segment_anything">storyicon/comfyui_segment_anything</a> · 仓库 · 作者：GitHub authors</li>
+<li><a href="https://github.com/kijai/ComfyUI-Florence2">kijai/ComfyUI-Florence2: Inference Microsoft Florence2 VLM</a> · 仓库 · 作者：GitHub authors</li>
+<li><a href="https://docs.comfy.org/tutorials/3d/hunyuan3D-2">Hunyuan3D 2.0 and 2.1 in ComfyUI: Image to 3D Mesh Workflows - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/video/wan/fun-control">Wan2.1 Fun Control in ComfyUI: Video From Canny, Depth and Pose - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/image/hidream/hidream-i1">HiDream-I1 in ComfyUI: Text-to-Image Workflows - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/image/ideogram/ideogram-4-6">Ideogram 4.6 open weights in ComfyUI: text to image and edit - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/video/hunyuan/hunyuan-video">Hunyuan Video in ComfyUI: Text-to-Video and Image-to-Video - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/3d/trellis2">TRELLIS.2 in ComfyUI: Image to 3D Models With PBR Textures - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/image/hidream/hidream-e1">HiDream-E1 and E1.1 in ComfyUI: Instruct Image Editing - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/video/wan/wan-animate-2">Wan Animate 2: Motion Transfer - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/video/wan/wan-dancer">Wan Dancer: Music to Dance Video Generation - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/controlnet/depth-t2i-adapter">Depth T2I Adapter in ComfyUI: Depth-Map Image Control - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/image/qwen/qwen-image-edit">Qwen-Image-Edit in ComfyUI: Text and Semantic Image Editing - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/frame-interpolation">Frame Interpolation in ComfyUI: FILM and RIFE Workflows - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/remove-background-birefnet-v2">BiRefNet v2 in ComfyUI: background removal for hair and wires - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/video-segment-sam3">SAM 3.1 in ComfyUI: Segment Anything in Images and Videos - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/video-upscale">Video Upscaling in ComfyUI: Models and Use Cases - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/void-video-inpainting">VOID: Video Inpainting in ComfyUI - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/video/wan/fun-camera">Wan2.1 Fun Camera in ComfyUI: Camera-Motion Video Generation - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/video/wan/wan-flf">Wan2.1 FLF2V in ComfyUI: First and Last Frame Video Generation - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/video/wan/wan-infinitetalk">Wan2.1 InfiniteTalk in ComfyUI: Audio-Driven Lip Sync - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/video/wan/wan-move">Wan-Move in ComfyUI: Motion Control From Point Trajectories - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/3d/pixal3d">Pixal3D in ComfyUI: Single-Image to PBR 3D Models - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/flux/flux1-krea-dev">FLUX.1 Krea Dev in ComfyUI: Text-to-Image Generation - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/image/nvidia/pid-latent-upscale">PiD in ComfyUI: 4x Latent Upscale Without VAE Decode - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/image/omnigen/omnigen2">OmniGen2 in ComfyUI: Text-to-Image and Instruction Editing - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/image/qwen/qwen-image-layered">Qwen-Image-Layered in ComfyUI: Image Layer Decomposition - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/utility/depth-anything-3">Depth Anything 3 in ComfyUI: Depth, Pose, and 3D Reconstruction - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/tutorials/video/wan/wan2-2-s2v">Wan2.2-S2V in ComfyUI: Audio-Driven Video Generation - ComfyUI</a> · 课程 · 作者：Comfy Org</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="专家">专家</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://docs.comfy.org/custom-nodes/backend/datatypes">ComfyUI Custom Node Datatypes</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/backend/images_and_masks">Images, Latents, and Masks</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/backend/expansion">ComfyUI Node Expansion: Return Subgraphs From a Node</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/development/comfyui-server/api-examples">ComfyUI Server API Examples: HTTP, WebSocket, History</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/development/comfyui-server/comms_messages">ComfyUI Server Messages (WebSocket API)</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/development/api-development/workflow-api-format">ComfyUI Workflow API Format: Export JSON for API Submission</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/intro">ComfyUI Custom Node Development: Build, Extend, and Publish</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/walkthrough">Creating Custom Nodes in ComfyUI</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/overview">ComfyUI Custom Node Types and Architecture</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/backend/more_on_inputs">Hidden and Flexible inputs</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/backend/lists">ComfyUI Data Lists and List Processing</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/backend/tensors">torch.Tensor in ComfyUI: Shapes and Operations</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/backend/lazy_evaluation">ComfyUI Lazy Evaluation for Custom Nodes</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/backend/lifecycle">ComfyUI Custom Node Lifecycle</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/development/comfyui-server/comms_overview">ComfyUI Server Overview: REST and WebSocket APIs</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/development/comfyui-server/comms_routes">ComfyUI Server Routes (HTTP and WebSocket API)</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/development/comfyui-server/startup-flags">ComfyUI Startup Flags: Command-Line Reference</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/specs/workflow_json">Workflow JSON</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://docs.comfy.org/specs/nodedef_json">Node Definition JSON</a> · 文档 · 作者：Comfy Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/gemini-omni-flash-1-2.mdx">What Gemini Omni Flash 1.2 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seedance-2-6.mdx">What Seedance 2.6 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/gemini.mdx">What Google Gemini is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/cloud/openapi.mdx">Comfy Cloud API Specification</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/cloud/overview.mdx">Base URL</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/deploy/cloud-custom-builds.mdx">Create a Build from your Workflow</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/serverless/overview.mdx">Before you begin</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/deploy/cloud-usage.mdx">Credits and usage</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/deploy/self-hosting.mdx">Your own hardware</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/development/examples.mdx">Comfy Router</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/black-forest-labs/flux-1-kontext.mdx">What FLUX.1 Kontext is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/3d/overview.mdx">Browse 3D models</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bria/upscale-exact.mdx">Bria Upscale Exact {#utility_bria_upscale_exact}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/omnihuman-2-0.mdx">OmniHuman 2.0: Talking Avatar {#api_bytedance_omnihuman_2_0}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/black-forest-labs/flux-3-1-video.mdx">What FLUX 3.1 Video is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seedance-2-5-draft.mdx">How the two stages work</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/black-forest-labs/flux-3-max.mdx">What FLUX 3 Max is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/black-forest-labs/flux-video-edit.mdx">What FLUX Video Edit is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/black-forest-labs/flux-video-upscale.mdx">What FLUX Video Upscale is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bria/background-removal.mdx">What Bria Background Removal is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bria/fibo.mdx">What Bria FIBO 2.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/clarityai/crystal-video-upscale.mdx">What Crystal Video Upscaler is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/audio/overview.mdx">Browse audio models</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seed-audio-1-0.mdx">What Seed Audio 1.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seed-audio-1-5.mdx">Prompt format</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seedance-2-0-real-human.mdx">What Seedance 2.0 Real Human is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seedance-2-0.mdx">What Seedance 2.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/black-forest-labs/flux-3-video.mdx">What FLUX 3 Video is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seedance-2-5.mdx">What Seedance 2.5 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seedream-5-lite.mdx">What Seedream 5.0 Lite is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seedream-5-pro.mdx">What Seedream 5.0 Pro is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/vcube.mdx">What vCube Video Enhance is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seedream-5-flash.mdx">What Seedream 5.0 Flash is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/beeble/beeble-switchx.mdx">What Beeble SwitchX is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/fishaudio/prompt-guide.mdx">How tags work</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/data-retention.mdx">What gets stored</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/deprecations.mdx">Retiring soon</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/bytedance/seedream-5-5.mdx">What it does</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/fal/recast-pro.mdx">Recast Pro: Character Replacement {#api_fal_recast_pro}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/anthropic/claude.mdx">What Anthropic Claude is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/gemini-3-8-flash-tts.mdx">What Gemini 3.8 Flash TTS is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/gemini-4-hydrogen.mdx">What Gemini 4 Hydrogen is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/gemini-decision.mdx">What Gemini Decision is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/gemini-helium.mdx">What Gemini Helium is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/gemini-omni-flash.mdx">What Gemini Omni Flash 1.1 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/nano-banana-2-1.mdx">What Nano Banana 2.1 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/nano-banana-2-lite.mdx">What Nano Banana 2 Lite is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/nano-banana-2.mdx">What Nano Banana 2 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/nano-banana-3.mdx">What Nano Banana 3 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/grok/grok-imagine-video-1-5.mdx">What Grok Imagine Video 1.5 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/grok/grok-video.mdx">What Grok Imagine Video is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/happyhorse/happyhorse1-0.mdx">What HappyHorse 1.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/ideogram/ideogram-v4.mdx">What Ideogram 4.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/heygen/heygen-decision-1.mdx">What HeyGen Decision 1 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/kling/kling-4-5-preview.mdx">What Kling 4.5 Preview is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/heygen/heygen-voice-1.mdx">What HeyGen Voice 1.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/google/nano-banana-pro.mdx">What Nano Banana Pro is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/hunyuan3d/hunyuan3d-3-0.mdx">What Hy3D 3.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/happyhorse/happyhorse1-1.mdx">What HappyHorse 1.1 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/kling/kling-3-0.mdx">What Kling 3.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/kling/kling-motion-control.mdx">What Kling 2.6 Motion Control is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/meshy/meshy-7.mdx">What Meshy 7 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/meshy/meshy-edit-model.mdx">What Meshy Edit Model is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/meshy/meshy-video-to-motion.mdx">What Meshy Video to Motion is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/meta/muse-video-2.mdx">What Muse Video 2.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/minimax/minimax-h3.mdx">What MiniMax H3 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/meshy/meshy-7-5.mdx">What Meshy 7.5 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/moonvalley/moonvalley-video-generation.mdx">What Moonvalley is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/openai/chat.mdx">What OpenAI Chat is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/openai/dall-e-2.mdx">What DALL·E 2 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/luma/luma-uni-1.mdx">What makes Uni-1 different</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/model-providers.mdx">What each column means</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/krea/krea-3.mdx">What Krea 3 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/meshy/meshy-6.mdx">About Meshy 6</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/language/overview.mdx">Browse LLM partners</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/lightricks/ltx-2-5.mdx">What LTX-2.5 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/openai/dall-e-3.mdx">What DALL·E 3 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/openai/gpt-6-astra.mdx">When to pick GPT-6 Astra</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/openrouter/llm.mdx">What OpenRouter LLM is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/overview.mdx">What are Partner Nodes?</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/recraft/recraft-v4.mdx">What Recraft V4 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/rodin/model-generation.mdx">What Rodin Model Generation is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/rodin/polygen.mdx">What Rodin 3D Smart Low-Poly is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/pixverse/pixverse-v7.mdx">What PixVerse V7 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/sandbase/magi-2.mdx">What MAGI-2 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/sonilo/video-to-music.mdx">What Sonilo Video to Music is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/tencent/hy-4.mdx">What the Tencent HY node is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/pricing.mdx">Anthropic</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/topaz/hyperion-3.mdx">What Topaz Hyperion 3 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/topaz/astra-2.mdx">What is Astra 2?</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/topaz/video-enhance-astra.mdx">What Topaz Astra Video Creative Upscale is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/topaz/video-enhance-starlight-fast-3.mdx">What Topaz Starlight Fast 3 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/runway/video-generation.mdx">What Runway Video Generation is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/pruna/p-video-2.mdx">What P-Video-2 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/pika/pika-audio.mdx">Get started</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/topaz/video-enhance-starlight-2-7.mdx">What Topaz Starlight 2.7 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/rodin/rigging.mdx">What Rodin 3D Rigging is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/topaz/video-enhance-starlight-precise-2-5.mdx">What Topaz Starlight Precise 2.5 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/tripo/model-generation.mdx">What Tripo Model Generation is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/tripo/tripo-3-1.mdx">What Tripo 3.1 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/tripo/tripo-p1.mdx">What Tripo P1 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/tripo/tripo-p2.mdx">What Tripo P2 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/typesafe/typesafe-jev.mdx">What TypeSafe Jev is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/quiver/quiver-arrow-2-5.mdx">What Arrow 2.5 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/veed/veed-fabric-2.mdx">Fabric 2.0: Talking Photo {#api_veed_fabric_2_0}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/veed/veed-fabric-h3.mdx">Fabric H3: Talking Photo</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/video/overview.mdx">Browse video models</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/viggle/viggle-remake.mdx">Video Remake: Viggle {#api_viggle_video_remake}</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/wan/happywan.mdx">What HappyWan is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/wan/wan2-7.mdx">What Wan2.7 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://github.com/Comfy-Org/docs/blob/HEAD/tutorials/partner-nodes/wan/wan3-0.mdx">What Wan 3.0 is good at</a> · 文档 · 作者：Comfy-Org</li>
+<li><a href="https://docs.comfy.org/custom-nodes/help_page">ComfyUI Custom Node Docs: Markdown Help Pages - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/serialization-callbacks-migration">Serialization Callback Migration for Frontend Extensions - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/javascript_about_panel_badges">ComfyUI About Panel Badges API - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/basic-concepts/custom-nodes">Custom Nodes - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/api-development/workflow-metadata">ComfyUI Workflow Metadata in Output Files - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/connection-callbacks-migration">Connection Callback Migration for Frontend Extensions - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/i18n">ComfyUI Custom Node i18n: Localize Node Definitions - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/primevue-removal-migration">PrimeVue Removal Migration for Frontend Extensions - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/javascript_settings">ComfyUI Extension Settings API - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/widgets-migration">Widget System Migration for Frontend Extensions - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/node-id-migration">Node ID Migration for Frontend Extensions - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/node-geometry-migration">Node Geometry Migration for Frontend Extensions - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/registry/overview">Comfy Registry: publish and version custom nodes - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/canvas-pointer-api">Canvas Pointer API for Widgets and Cursors - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/development/deploy/cloud-custom-builds">Adding Custom Builds to Comfy Cloud - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/custom-nodes/js/link-registration-migration">Link Registration Migration for Frontend Extensions - ComfyUI</a> · 文档</li>
+<li><a href="https://docs.comfy.org/installation/install_custom_node">ComfyUI Custom Nodes: Install With Manager, Git, or ZIP - ComfyUI</a> · 文档</li>
+<li><a href="https://github.com/yolain/ComfyUI-Easy-Media">ComfyUI-Easy-Media</a> · 仓库 · 作者：yolain</li>
+<li><a href="https://github.com/SeargeDP/SeargeSDXL">SeargeSDXL</a> · 仓库 · 作者：SeargeDP</li>
+<li><a href="https://github.com/kama0630-cmyk/ComfyUI-Z-Image-Pro-Studio">ComfyUI-Z-Image-Pro-Studio</a> · 仓库</li>
+<li><a href="https://github.com/Mistress-Lukutar/ComfyUI-LukutarNodes">ComfyUI-LukutarNodes</a> · 仓库</li>
+<li><a href="https://github.com/filliptm/ComfyUI_Fill-Nodes">ComfyUI_Fill-Nodes</a> · 仓库</li>
+<li><a href="https://github.com/lajjadred/comfyui-lrw-nodes">comfyui-lrw-nodes</a> · 仓库</li>
+<li><a href="https://github.com/numonic-labs/comfyui-workflow-recovery">comfyui-workflow-recovery</a> · 仓库</li>
+<li><a href="https://github.com/adbrasi/comfyui-ksampler-batch">comfyui-ksampler-batch</a> · 仓库</li>
+<li><a href="https://github.com/Bogyie/ComfyUI-Pixel-Locker">ComfyUI-Pixel-Locker</a> · 仓库</li>
+<li><a href="https://github.com/leafmoone/ComfyUI-RUM-Anima-XPred">ComfyUI-RUM-Anima-XPred</a> · 仓库</li>
+<li><a href="https://github.com/eric183/ComfyUI-Only">ComfyUI-Only</a> · 仓库</li>
+<li><a href="https://github.com/kama0630-cmyk/ComfyUI-FLUX-Pro-Studio">ComfyUI-FLUX-Pro-Studio</a> · 仓库</li>
+<li><a href="https://github.com/Saganaki22/WavTTS-ComfyUI">WavTTS-ComfyUI</a> · 仓库</li>
+<li><a href="https://github.com/teward/Comfy-Sentry">Comfy-Sentry</a> · 仓库</li>
+<li><a href="https://github.com/digitaljohn/comfyui-propost">comfyui-propost</a> · 仓库</li>
+<li><a href="https://github.com/renest-ai/comfyui-renest">comfyui-renest</a> · 仓库</li>
+<li><a href="https://github.com/stavsap/comfyui-ollama">comfyui-ollama</a> · 仓库</li>
+<li><a href="https://github.com/tuyenhm68/ComfyUI-HMT-Ultimate">ComfyUI-HMT-Ultimate</a> · 仓库</li>
+<li><a href="https://github.com/LucipherDev/ComfyUI-AniDoc">ComfyUI-AniDoc</a> · 仓库</li>
+<li><a href="https://github.com/advancedtech-sk/ComfyUI-GROUT">ComfyUI-GROUT</a> · 仓库</li>
+<li><a href="https://github.com/kama0630-cmyk/ComfyUI-Krea2-Studio-Pack">ComfyUI-Krea2-Studio-Pack</a> · 仓库</li>
+<li><a href="https://github.com/Mistress-Lukutar/ComfyUI-LukutarPOS">ComfyUI-LukutarPOS</a> · 仓库</li>
+<li><a href="https://github.com/yogurt7771/ComfyUI-YogurtNodes-LingBotVideo">ComfyUI-YogurtNodes-LingBotVideo</a> · 仓库</li>
+<li><a href="https://github.com/mircudx/Auto-Card-Generator">Auto-Card-Generator</a> · 仓库</li>
+<li><a href="https://github.com/davidgressett/comfyui-systemlevel">comfyui-systemlevel</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2403.06976">a/BrushNet</a> · 论文</li>
+<li><a href="https://isgenai.com/tools/comfyui-workflow-viewer">ComfyUI Workflow Viewer — Extract Workflow JSON from PNG | isGenAI</a> · 文章</li>
+<li><a href="https://perilli.com/ai/comfyui/">Open Creative Studio for ComfyUI | Alessandro Perilli</a> · 文章</li>
+<li><a href="https://piapi.ai/faceswap-api">Faceswap API | AI Face Swapping for Developers | PiAPI</a> · 文章</li>
+<li><a href="https://civitai.com/models/19625/comfyui-custom-nodes">ComfyUI Custom Nodes - Pseudo-HDR | Other Other | Civitai</a> · 文章</li>
+<li><a href="https://mhh0318.github.io/tcd/">Trajectory Consistency Distillation</a> · 文章</li>
+<li><a href="https://www.promptus.ai/comfyui">Promptus with ComfyUI - Create Advanced AI Workflows</a> · 文章</li>
+<li><a href="https://civitai.com/models/24690/comfyui-facerestore-node">ComfyUI - FaceRestore Node - v1.0 | Other Other | Civitai</a> · 文章</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=RWG5u-2NVlU">ComfyUI Tutorial: Stop Using ControlNet for Line Art: Use Flux.2 Instead!</a> · 视频 · 作者：Code Crafters Corner</li>
+<li><a href="https://www.youtube.com/watch?v=V9WvD8gC67Y">ComfyUI Consistent Characters — 7 Methods to Lock Your Character (Complete Tutorial)</a> · 视频 · 作者：ErrorFixer</li>
+<li><a href="https://www.youtube.com/watch?v=WHuhxKk40k4">ComfyUI Tutorial Series: Ep14 - How to Use Flux ControlNet Union Pro</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=_n0ir5V5tX4">I Built a FREE VFX Pipeline with Local AI [2026 Masterclass]</a> · 视频 · 作者：Mickmumpitz</li>
+<li><a href="https://www.youtube.com/watch?v=BkbtGdCxg2E">🟩 9 - ComfyUI: ControlNet - Procesamiento de imágenes -TUTORIAL</a> · 视频 · 作者：Tecnolitas</li>
+<li><a href="https://www.youtube.com/watch?v=8d3JDyfhHuY">ComfyUI Tutorial Series Ep 45: Unlocking Flux Dev ControlNet Union Pro 2.0 Features</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=zE-Wxi0ylMY">Pose, Depth &amp; Style Control with ControlNet and Redux | ComfyUI Tutorial S03 P02</a> · 视频 · 作者：Olares</li>
+<li><a href="https://www.youtube.com/watch?v=HofrQLBs2JM">LTX 2 Vid2Vid Control Net GGUF ComfyUI Workflow (Pose + Canny + Depth)</a> · 视频 · 作者：Bored Coder</li>
+<li><a href="https://www.youtube.com/watch?v=pL-DI4ZyJU0">AI Image Editing That Actually Works - Qwen ControlNet in ComfyUI</a> · 视频 · 作者：Prompting Pixels</li>
+<li><a href="https://www.youtube.com/watch?v=ttIJClSc8Vk">Z Image Turbo ComfyUI: Fun ControlNet Union Workflow with Auto Prompt</a> · 视频 · 作者：ComfyUI Workflow Blog</li>
+<li><a href="https://www.youtube.com/watch?v=Xx-lr-mZfFY">Inpainting with ComfyUI: All Workflows Explained</a> · 视频 · 作者：AI Madame</li>
+<li><a href="https://www.youtube.com/watch?v=-ZyGkd0uRk8">Flux 2 Klein Control Net ComfyUI Workflow (Pose + Depth + Line Art)</a> · 视频 · 作者：Bored Coder</li>
+<li><a href="https://www.youtube.com/watch?v=IWKDz32h-_U">ComfyUI Tutorial: Depth Anything V2 &amp; Controlnet #comfyui #comfyuitutorial #controlnet</a> · 视频 · 作者：CG Pixel</li>
+<li><a href="https://www.youtube.com/watch?v=Fx41mfbsqzI">Z-Image Turbo ControlNet: ComfyUI Workflow &amp; Speed Test</a> · 视频 · 作者：Code Crafters Corner</li>
+<li><a href="https://www.youtube.com/watch?v=DMbXB6g17IU">ComfyUI Tutorial Series Ep 73: Final Episode &amp; Z-Image ControlNet 2.0</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=-YztmpHp8UA">ComfyUI Architectural design plan workflow #comfyui #controlnet #ipadapter</a> · 视频 · 作者：PixelEasel</li>
+<li><a href="https://www.youtube.com/watch?v=icAh98ff7Dw">Z-image Advanced Tutorial: Controlnet, inpainting, 4K+ upscaling &amp; more</a> · 视频 · 作者：AI Search</li>
+<li><a href="https://www.youtube.com/watch?v=ytfFbHc4C2w">ComfyUI - Understanding ControlNet, part II: Video Generation, Made Simple</a> · 视频 · 作者：Arcane Alchemy</li>
+<li><a href="https://www.youtube.com/watch?v=XCaH9hNNmlA">Controlnet easy setup in Comfyui</a> · 视频 · 作者：WantedSD</li>
+<li><a href="https://www.youtube.com/watch?v=8Kdd3ln0gmo">ComfyUI ControlNet OpenPose Composite workflow #comfyui #stablediffusion #controlnet</a> · 视频 · 作者：PixelEasel</li>
+<li><a href="https://www.youtube.com/watch?v=ZYKC6UjoZLY">Using Controlnets in ComfyUI for Pose Control</a> · 视频 · 作者：VictoryCat</li>
+<li><a href="https://www.youtube.com/watch?v=U8vxkALOqS8">ComfyUI Segment Controlnet Tutorial using union model</a> · 视频 · 作者：ArdenMix</li>
+<li><a href="https://www.youtube.com/watch?v=NPkSa1y0GLM">ComfyUI: Area Composition, Multi Prompt Workflow Tutorial</a> · 视频 · 作者：ControlAltAI</li>
+<li><a href="https://www.youtube.com/watch?v=w9fc3pIkl0w">Mastering ComfyUI: Creating Stunning Human Poses with ControlNet! - TUTORIAL</a> · 视频 · 作者：DreamingAI</li>
+<li><a href="https://www.youtube.com/watch?v=r1D_6pcDbV8">ComfyUI Krea 2 Workflows for Better Text to Image Results (Ep24)</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=pk8i0EO8AeY">FLUX for Beginners: Easy ControlNet Guide in ComfyUI</a> · 视频 · 作者：CaoCao2025</li>
+<li><a href="https://www.youtube.com/watch?v=OBZDYDFay9o">ComfyUI Qwen Image 2.1 Tutorial | Generate, Edit, Inpaint &amp; More (Ep36)</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=mI0UWm7BNtQ">ComfyUI Tutorial+Workflow: Inpainting only on masked area, fast outpainting, and seamless blending</a> · 视频 · 作者：Elezeta</li>
+<li><a href="https://www.youtube.com/watch?v=oK8XC4tXRsE">Krea 2 Control LoRA in Comfy UI | Depth Control Tutorial &amp; Workflow Explained</a> · 视频 · 作者：AI Ninja</li>
+<li><a href="https://www.youtube.com/watch?v=Ff9zv1zCfv8">Using ControlNet with Canny Edge in ComfyUI: Step-by-Step Guide!</a> · 视频 · 作者：Stun Muffin</li>
+<li><a href="https://www.youtube.com/watch?v=5ZO02NgdL3A">How To Do img2img Within ComfyUI - Beginner's Guide</a> · 视频 · 作者：Prompting Pixels</li>
+<li><a href="https://www.youtube.com/watch?v=i0oW7fWU6e0">Understanding ControlNet in ComfyUI: A Complete Guide to Pose, Depth, Edge Maps &amp; More (Simple Demo)</a> · 视频 · 作者：Stun Muffin</li>
+<li><a href="https://www.youtube.com/watch?v=optZMTXhoZc">Guide Complet ComfyUI. Ep-06 - Utiliser ControlNet pour gérer les positions</a> · 视频 · 作者：Ailex - ComfyUI</li>
+<li><a href="https://www.youtube.com/watch?v=0XJrjDnGp8w">Alimama Flux ControlNet In-Painting with ComfyUI: Step-by-Step Guide</a> · 视频 · 作者：Code Crafters Corner</li>
+<li><a href="https://www.youtube.com/watch?v=xfxFEBVIF8k">ComfyUI Tutorial Series Ep 41: How to Generate Photorealistic Images - Fluxmania</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=yKRWu_MybU4">Consistent Characters in ComfyUI — IP-Adapter &amp; ControlNet Guide (2026)</a> · 视频 · 作者：ErrorFixer</li>
+<li><a href="https://www.youtube.com/watch?v=DYzHAX15QL4">ComfyUI Tutorial Series Ep 72: Z-Image Turbo Workflows, ControlNet Essentials &amp; LoRA Training</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=JE5eykLuTXI">ComfyUI Tutorial Series: Ep02 - Nodes and Workflow Basics</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=i8v9RbNy4Zw">ComfyUI Tutorial Series: Ep12 - How to Upscale Your AI Images</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=av-xDOxS1rs">50 Free ComfyUI Automation Workflows (Ep38)</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=267y00jaOUc">ComfyUI MiniMax H3: Best Video Generation Workflows (Ep29)</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=HUbI1wwLTZI">Use ANY Custom ComfyUI Workflow in SillyTavern!!!</a> · 视频 · 作者：VictoryCat</li>
+<li><a href="https://www.youtube.com/watch?v=4MDFL5CmF24">Supercharge FLUX 3 Video in ComfyUI!!! Direct Black Forest Labs API Node Demo</a> · 视频 · 作者：Puppet Vision AI</li>
+<li><a href="https://www.youtube.com/watch?v=8l8nYfU81nA">ComfyUI Nodes Explained: The Basics for Beginners</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=v9Zv56euxB8">ComfyUI Mattes &amp; Utility Nodes Tutorial for VFX</a> · 视频 · 作者：ComfyUI</li>
+<li><a href="https://www.youtube.com/watch?v=Bvpn3miGpw0">Build a ComfyUI Workflow and Actually Understand It | Build With Me [EP. 1]</a> · 视频 · 作者：LoRAtech - ComfyUI Hub</li>
+<li><a href="https://www.youtube.com/watch?v=aUz5kbJDs0I">Stop Squinting at Nodes! The Best Way to Inspect ComfyUI Workflows (ComfyUI-MagnifyGlass Update)</a> · 视频 · 作者：Æmotion Studio</li>
+<li><a href="https://www.youtube.com/watch?v=yfN-DMCoue0">Advanced ComfyUI Nodes That Instantly Upgrade Your Workflow</a> · 视频 · 作者：LoRAtech - ComfyUI Hub</li>
+<li><a href="https://www.youtube.com/watch?v=PBOMfxjAkGw">How to use MiniMax H3 All-In-One Workflow in ComfyUI</a> · 视频 · 作者：FutuTek</li>
+<li><a href="https://www.youtube.com/watch?v=Ym0oJpRbj4U">ComfyUI Tutorial Series: Ep10 - Flux GGUF and Custom Nodes</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=5FsA6-OET5c">Installing ComfyUI Manager for Custom Nodes [Easy]</a> · 视频 · 作者：VictoryCat</li>
+<li><a href="https://www.youtube.com/watch?v=oP0VYEpkMHA">08 Learn ComfyUI Nodes Step-by-Step: Connect Nodes, Use Parameters, Crop &amp; Upscale Images</a> · 视频 · 作者：Sudheendra S G</li>
+<li><a href="https://www.youtube.com/watch?v=v1zOJa95Bo4">How to Use the LTX 2.5 All-In-One Workflow in ComfyUI</a> · 视频 · 作者：FutuTek</li>
+<li><a href="https://www.youtube.com/watch?v=ZOzIy-iW7hI">How to Build a Text-to-Image Workflow in ComfyUI from Scratch (2026 Tutorial)</a> · 视频 · 作者：Floyo AI</li>
+<li><a href="https://www.youtube.com/watch?v=1wvCOgiv-d8">How to Build ComfyUI Custom Nodes With Claude (w/ Ingi Erlingsson)</a> · 视频 · 作者：Fast Hours</li>
+<li><a href="https://www.youtube.com/watch?v=VM9snsuoqBc">ComfyUI Workflow Creation Essentials For Beginners</a> · 视频 · 作者：Nerdy Rodent</li>
+<li><a href="https://www.youtube.com/watch?v=67h87oHQPn8">Installing Custom Nodes In Comfy UI Is Easy!</a> · 视频 · 作者：AI Made Easier</li>
+<li><a href="https://www.youtube.com/watch?v=uafAN8zLKD8">ComfyUI Tutorial for Beginners: Text-to-Image &amp; Image-to-Image Workflows (2026)</a> · 视频 · 作者：ComfyUI</li>
+<li><a href="https://www.youtube.com/watch?v=RVdBgDu26ks">How I Make an AI Series With MiniMax H3 on 16GB VRAM (Free ComfyUI Workflow)</a> · 视频 · 作者：Ok Todd AI</li>
+<li><a href="https://www.youtube.com/watch?v=Q39L_gki2M0">Gemma 4 + New ComfyUI Nodes That Make Prompting Easy! (Ep18)</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=KkugNjrpXAc">(V1) I Built Custom Nodes for LONG Seamless MiniMax-H3 Videos! [FREE Nodes + workflow]</a> · 视频 · 作者：SatoDive</li>
+<li><a href="https://www.youtube.com/watch?v=LDqD9Fp8J6g">ComfyUI Nunchaku Tutorial: Install, Models, and Workflows Explained (Ep02)</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=YOGDSdLW0rg">ComfyUI Tutorial Series: Ep20 - Sketch to Image Workflow with SDXL or Flux!</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=1LKHsLAkdnw">ComfyUI Image Generation: Complete Guide (2026)</a> · 视频 · 作者：Model Chief</li>
+<li><a href="https://www.youtube.com/watch?v=V4Z0GTbtSWg">ComfyUI Subgraphs Explained: Turn 20 Messy Nodes Into 1 Clean Node (2026)</a> · 视频 · 作者：Floyo AI</li>
+<li><a href="https://www.youtube.com/watch?v=OCILqPRxVOo">Seedance 2 in ComfyUI, make our own nodes!</a> · 视频 · 作者：Vladimir Chopine [GeekatPlay]</li>
+<li><a href="https://www.youtube.com/watch?v=R6Gywm72GqY">Installing the OBVPM Custom node in comfyui</a> · 视频 · 作者：Beyond Frame AI</li>
+<li><a href="https://www.youtube.com/watch?v=nplW9vBCUxg">Understanding ComfyUI Nodes: A Comprehensive Guide</a> · 视频 · 作者：Code Crafters Corner</li>
+<li><a href="https://www.youtube.com/watch?v=RTVazGmuLJs">Generative AI Full Course - Lecture 8: Automate ComfyUI: Python and the API Run Your Prompt List</a> · 视频 · 作者：SECourses</li>
+<li><a href="https://www.youtube.com/watch?v=oiiCkrX8hq4">Vibe Code Your First ComfyUI Custom Node Step by Step (Ep12)</a> · 视频 · 作者：pixaroma</li>
+<li><a href="https://www.youtube.com/watch?v=0i8pqsGJtiY">Why ComfyUI Re-Runs Your Whole Workflow — Cache Fix Tested on RTX 5090 | WK08</a> · 视频 · 作者：Matt AI Studio | ComfyUI Engineering &amp; Development</li>
+<li><a href="https://www.youtube.com/watch?v=GhWFCbbDhEI">ComfyUI Tutorial: Organize Messy Workflows with Subgraphs &amp; Group Nodes</a> · 视频 · 作者：Software Help Network</li>
+<li><a href="https://www.youtube.com/watch?v=119Ui0pUFXQ">Every ComfyUI Node &amp; Wire Color Explained (Complete Beginner's Guide 2026)</a> · 视频 · 作者：Floyo AI</li>
+<li><a href="https://www.youtube.com/watch?v=yeIVmY22nEI">Why Your ComfyUI Workflow Is Broken (And How to Fix It)</a> · 视频 · 作者：Ok Todd AI</li>
+<li><a href="https://www.youtube.com/watch?v=i9ZnGtfjBC0">I Put 10 Minutes of Sunset in a Can Using AI | ComfyUI &amp; SenseNova U1.6</a> · 视频 · 作者：Smart AI Tools</li>
+<li><a href="https://www.youtube.com/watch?v=333UXQD9X34">How to Install Custom Nodes in ComfyUI | Portable &amp; Desktop Guide</a> · 视频 · 作者：AxiomGraph</li>
+<li><a href="https://www.youtube.com/watch?v=uQDGzsVdA0s">ComfyUI for Beginners EP02: Read the Screen, Install Nodes, Edit Your First Image in One Sentence</a> · 视频 · 作者：YJ Lab</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

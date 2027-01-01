@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>参考基准（上游来源） · AI Skill Tree 中文版</title>
+<meta name="description" content="本仓库是 AI Skill Tree 的中文汉化版，内容与结构均基于以下上游快照。汉化过程中不改动上游的资源链接、资源数量与目录编排。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="index.html">首页</a><a href="index.html#从这里开始">从这里开始</a><a href="index.html#浏览主题">全部主题</a><a href="translations/index.html">中英对照表</a><a href="CONTRIBUTING.html">参与贡献</a><a href="README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<article class="md">
+<h1 id="参考基准上游来源">参考基准（上游来源）</h1>
+<p>本仓库是 <strong>AI Skill Tree</strong> 的中文汉化版，内容与结构均基于以下上游快照。汉化过程中不改动上游的资源链接、资源数量与目录编排。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>项目</th>
+  <th>记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>上游仓库</td>
+  <td><a href="https://github.com/unicodef1wn/aiskilltree">https://github.com/unicodef1wn/aiskilltree</a></td>
+</tr>
+<tr>
+  <td>上游网站</td>
+  <td><a href="https://aiskilltree.xyz">https://aiskilltree.xyz</a></td>
+</tr>
+<tr>
+  <td>初始化快照对应的提交</td>
+  <td><code>0ae23be4a43645cd20505007085f070a108fb78f</code></td>
+</tr>
+<tr>
+  <td>提交说明</td>
+  <td>Add 3,616 resources across 76 skills and refresh catalog counts</td>
+</tr>
+<tr>
+  <td>上游提交时间</td>
+  <td>2027-01-01 02:43:52 +0300</td>
+</tr>
+<tr>
+  <td>上游作者</td>
+  <td>unicodef1wn</td>
+</tr>
+<tr>
+  <td>快照导入日期</td>
+  <td>2027-01-01（GMT+8）</td>
+</tr>
+<tr>
+  <td>规模</td>
+  <td>17 个主题 · 76 个技能 · 53,584 个资源</td>
+</tr>
+<tr>
+  <td>上游许可证</td>
+  <td>MIT + NO CLAUDE（MITNC-1.0），见 <a href="https://github.com/paipiange2/china/blob/main/LICENSE">LICENSE</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="汉化说明">汉化说明</h2>
+<ul>
+<li>默认文档为简体中文（<code>README.md</code>、<code>CONTRIBUTING.md</code> 等）；英文原版文档保留为 <code>README.en.md</code>、<code>CONTRIBUTING.en.md</code>，并在其中标注来源与许可证。</li>
+<li>站点生成脚本 <code>scripts/catalog.py</code> 已改为输出中文导航、难度等级与资源类型标签，资源数据中的 <code>type</code>、<code>level</code> 枚举值保持上游格式，便于与上游合并。</li>
+<li>技能名称（76 个）与主题说明已译为中文；资源标题属于第三方作品的原始名称，资源页面保留原文以便检索与溯源，另在 <a href="https://github.com/paipiange2/china/blob/main/translations/titles-zh-en.csv">translations/titles-zh-en.csv</a> 提供全部 53,584 条标题的中英对照表（AI 辅助参考译文，由 <code>scripts/export_bilingual_titles.py</code> 生成），详见 <a href="translations/index.html">translations/README.md</a>。</li>
+<li>第三方资源（教程、视频、论文、项目等）的版权归原作者所有，本仓库仅保留其标题与原始链接。</li>
+<li>本仓库的汉化修改同样遵循上游的 <a href="https://github.com/paipiange2/china/blob/main/LICENSE">MIT + NO CLAUDE（MITNC-1.0）</a> 许可证，原版权声明与许可证全文保持不变。</li>
+</ul>
+<h2 id="与上游同步">与上游同步</h2>
+<pre><code class="language-sh">git remote add upstream https://github.com/unicodef1wn/aiskilltree.git
+git fetch upstream
+git log upstream/main --oneline -5
+</code></pre>
+<p>同步新快照时，请更新上表中的提交哈希与日期，并重新运行 <code>python3 scripts/catalog.py</code> 生成中文页面。</p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="assets/site.js"></script>
+</body>
+</html>

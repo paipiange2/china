@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DaVinci Resolve 与成片输出 · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="davinci-resolve-与成片输出">DaVinci Resolve 与成片输出</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (389)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (7)</a> · <a href="#%E9%AB%98%E7%BA%A7">高级 (31)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (94)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/cogvideox.md">Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/moonshine.md">Moonshine</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/parakeet.md">Parakeet</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/speech_to_text.md">Speech2Text</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/whisper.md">Whisper</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wav2vec2.md">Wav2Vec2</a> · 文档</li>
+<li><a href="https://github.com/nihui/h3-ncnn-vulkan">h3-ncnn-vulkan</a> · 仓库</li>
+<li><a href="https://github.com/Rimagination/h3lite">h3lite</a> · 仓库</li>
+<li><a href="https://github.com/dgrauet/ltx-2-mlx">ltx-2-mlx</a> · 仓库</li>
+<li><a href="https://github.com/Adudeguyman/ComfyUI-H3-AudioRefine">ComfyUI-H3-AudioRefine</a> · 仓库</li>
+<li><a href="https://github.com/microsoft/AVGen-Bench">AVGen-Bench</a> · 仓库</li>
+<li><a href="https://github.com/yanokusnir-ai/one-node-gemma-4">one-node-gemma-4</a> · 仓库</li>
+<li><a href="https://github.com/huggingface/diffusers">diffusers</a> · 仓库</li>
+<li><a href="https://github.com/QwenLM/Qwen2.5-Omni">Qwen2.5-Omni</a> · 仓库</li>
+<li><a href="https://github.com/ammaarreshi/openjourney">openjourney</a> · 仓库</li>
+<li><a href="https://github.com/lum3on/ComfyUI-StableAudioX">ComfyUI-StableAudioX</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2509.06027">DreamAudio: Customized Text-to-Audio Generation With Diffusion Models</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2605.08723">EAR: Enhancing Uni-Modal Representations for Weakly Supervised Audio-Visual Video Parsing</a> · 论文</li>
+<li><a href="https://www.nature.com/articles/s41598-026-45313-7">Text-to-video generation with multi-loss sequential generative adversarial network</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2607.21027">GroupVideo: Multi-Identity Customized Text-to-Video Generation</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s44163-026-02744-5.pdf">Intelligent editing and text-driven video generation for film production</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2508.06964">Adversarial Video Promotion Against Text-to-Video Retrieval</a> · 论文</li>
+<li><a href="https://github.com/CharlesCreativeContent/BentoText2Video">BentoText2Video</a> · 仓库</li>
+<li><a href="https://github.com/DragonLiu1995/video-to-audio-through-text">video-to-audio-through-text</a> · 仓库</li>
+<li><a href="https://link.springer.com/content/pdf/10.1186/s40537-025-01314-3.pdf">Text-to-video generators: a comprehensive survey</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2404.03179">UniAV: Unified Audio-Visual Perception for Multi-Task Video Event Localization</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2404.16581">Audio-Guided Video Scene Editing</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2506.12481">Exploring Audio Cues for Enhanced Test-Time Video Model Adaptation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2505.21025">Text-Queried Audio Source Separation via Hierarchical Modeling</a> · 论文</li>
+<li><a href="https://github.com/wladradchenko/wunjo.wladradchenko.ru">wunjo.wladradchenko.ru</a> · 仓库</li>
+<li><a href="https://github.com/guyyariv/TempoTokens">TempoTokens</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2406.00919">Advancing Weakly-Supervised Audio-Visual Video Parsing via Segment-Wise Pseudo Labeling</a> · 论文</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/6287639/10380310/10720758.pdf?arnumber=10720758">Enhancing Automatic Speech Recognition: Effects of Semantic Audio Filtering on Models Performance</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2502.08639">CineMaster: A 3D-Aware and Controllable Framework for Cinematic Text-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.07730">STIV: Scalable Text and Image Conditioned Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2406.04277">VideoTetris: Towards Compositional Text-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2309.15818">Show-1: Marrying Pixel and Latent Diffusion Models for Text-to-Video</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2303.16541">Sounding Video Generator: A Unified Framework for Text-Guided Sounding Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2309.00398">VideoGen: A Reference-Guided Latent Diffusion Approach for High Definition Text-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2205.15868">CogVideo: Large-scale Pretraining for Text-to-Video Generation via Transformers</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2408.06072">Cogvideox:Text-to-video diffusion models with an expert transformer</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2305.13840">Control-A-Video: Controllable Text-to-Video Diffusion Models with Motion Prior and Reward Feedback Learning</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2312.04483">Hierarchical Spatio-temporal Decoupling for Text-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.19325">Long-Context Autoregressive Video Modeling with Next-Frame Prediction</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2209.14792">Make-A-Video: Text-to-Video Generation without Text-Video Data</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2408.02629">VidGen-1M: A Large-Scale Dataset for Text-to-video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2206.13390">A Comprehensive Survey on Video Saliency Detection With Auditory Information: The Audio-Visual Consistency Perceptual is the Key!</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.02617">Improving Dynamic Object Interactions in Text-to-Video Generation with AI Feedback</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2308.13812">Dysen-VDM: Empowering Dynamics-aware Text-to-Video Diffusion with LLMs</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2601.16163">Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10071-021-01547-8.pdf">Adding colour-realistic video images to audio playbacks increases stimulus engagement but does not enhance vocal learning in zebra finches</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2308.06571">ModelScope Text-to-Video Technical Report</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2310.07697">ConditionVideo: Training-Free Condition-Guided Text-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2405.04233">Vidu: a Highly Consistent, Dynamic and Skilled Text-to-Video Generator with Diffusion Models</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2402.14797">Snap Video: Scaled Spatiotemporal Transformers for Text-to-Video Synthesis</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.00596">PhyT2V: LLM-Guided Iterative Self-Refinement for Physics-Grounded Text-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2307.16184">UnIVAL: Unified Model for Image, Video, Audio and Language Tasks</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2601.05848">Goal Force: Teaching Video Models To Accomplish Physics-Conditioned Goals</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2403.05131">Sora as an AGI World Model? A Complete Survey on Text-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2502.02088">IPO: Iterative Preference Optimization for Text-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2506.09985">V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2305.18264">Gen-L-Video: Multi-Text to Long Video Generation via Temporal Co-Denoising</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2311.10709">Emu Video: Factorizing Text-to-Video Generation by Explicit Image Conditioning</a> · 论文</li>
+<li><a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/kandinsky5_video.md">Kandinsky 5.0 Video</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/seamless_m4t.md">SeamlessM4T</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/seamless_m4t_v2.md">SeamlessM4T-v2</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/mms.md">MMS</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/bark.md">Bark</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/fastspeech2_conformer.md">FastSpeech2Conformer</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/higgs_audio_v2.md">Higgs Audio V2</a> · 文档</li>
+<li><a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/motif_video.md">Motif-Video</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wav2vec2-bert.md">Wav2Vec2-BERT</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/xlsr_wav2vec2.md">XLSR-Wav2Vec2</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/speecht5.md">SpeechT5</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/qwen2_audio.md">Qwen2Audio</a> · 文档</li>
+<li><a href="https://github.com/Tencent-Hunyuan/Prism">Prism</a> · 仓库</li>
+<li><a href="https://github.com/Pika-Labs/Pika-H3-Flex">Pika-H3-Flex</a> · 仓库</li>
+<li><a href="https://github.com/SandAI-org/MAGI-2">MAGI-2</a> · 仓库</li>
+<li><a href="https://github.com/OpenSenseNova/SenseNova-Realita">SenseNova-Realita</a> · 仓库</li>
+<li><a href="https://github.com/AlibabaResearch/SparkDiffusion">SparkDiffusion</a> · 仓库</li>
+<li><a href="https://github.com/TaoLiveAIGC/TaoMate">TaoMate</a> · 仓库</li>
+<li><a href="https://github.com/FoundationVision/Alive">Alive</a> · 仓库</li>
+<li><a href="https://github.com/OmniCustom-project/OmniCustom">OmniCustom</a> · 仓库</li>
+<li><a href="https://github.com/kandinskylab/kandinsky-6">kandinsky-6</a> · 仓库</li>
+<li><a href="https://github.com/fudan-generative-vision/Hallo-Live">Hallo-Live</a> · 仓库</li>
+<li><a href="https://github.com/vizart-vj/ComfyUI-MiniMax-H3-LongMedia">ComfyUI-MiniMax-H3-LongMedia</a> · 仓库</li>
+<li><a href="https://github.com/Guoxu1233/DreamID-Omni">DreamID-Omni</a> · 仓库</li>
+<li><a href="https://github.com/Video-Rebirth/hyperflow-h3-flash">hyperflow-h3-flash</a> · 仓库</li>
+<li><a href="https://github.com/AMAP-ML/DreamX-Creator">DreamX-Creator</a> · 仓库</li>
+<li><a href="https://github.com/TaoLiveAIGC/AptAvatar">AptAvatar</a> · 仓库</li>
+<li><a href="https://github.com/fuyi25/MiniMax-H3-Tiny">MiniMax-H3-Tiny</a> · 仓库</li>
+<li><a href="https://github.com/OmniForcing/OmniForcing">OmniForcing</a> · 仓库</li>
+<li><a href="https://github.com/zghhui/OmniNFT">OmniNFT</a> · 仓库</li>
+<li><a href="https://github.com/phucnguyentvp1/frameweaver">frameweaver</a> · 仓库</li>
+<li><a href="https://github.com/ananta-sj/ReFlow-Studio">ReFlow-Studio</a> · 仓库</li>
+<li><a href="https://github.com/OpenMOSS/OmniVAE">OmniVAE</a> · 仓库</li>
+<li><a href="https://github.com/zhenye234/Talker-T2AV">Talker-T2AV</a> · 仓库</li>
+<li><a href="https://github.com/JIA-Lab-research/UnityShots">UnityShots</a> · 仓库</li>
+<li><a href="https://github.com/SamurAIGPT/Generative-Media-Skills">Generative-Media-Skills</a> · 仓库</li>
+<li><a href="https://github.com/starai-platform/starai">starai</a> · 仓库</li>
+<li><a href="https://github.com/ShareLab-SII/VA-Judger">VA-Judger</a> · 仓库</li>
+<li><a href="https://github.com/NoizAI/WorldSonus">WorldSonus</a> · 仓库</li>
+<li><a href="https://github.com/RowanUnderwood/Synesthesia-AI-Video-Director">Synesthesia-AI-Video-Director</a> · 仓库</li>
+<li><a href="https://github.com/smthemex/ComfyUI_JoyAI_Echo">ComfyUI_JoyAI_Echo</a> · 仓库</li>
+<li><a href="https://github.com/rookiestar28/ComfyUI-LongCat-Avatar">ComfyUI-LongCat-Avatar</a> · 仓库</li>
+<li><a href="https://github.com/CloudAI-X/z-ai-playground-v2">z-ai-playground-v2</a> · 仓库</li>
+<li><a href="https://github.com/AlibabaResearch/cut-craft-bench">cut-craft-bench</a> · 仓库</li>
+<li><a href="https://github.com/holy-templar/drama-song-ad">drama-song-ad</a> · 仓库</li>
+<li><a href="https://github.com/umairalipathan1980/Claude-Skill-for-Multimodal-Report-Generation">Claude-Skill-for-Multimodal-Report-Generation</a> · 仓库</li>
+<li><a href="https://github.com/buqi-code/buqi-minimax-h3-multigpu">buqi-minimax-h3-multigpu</a> · 仓库</li>
+<li><a href="https://github.com/shuaixn/ComfyUI-MiniMaxH3DualClockSampler">ComfyUI-MiniMaxH3DualClockSampler</a> · 仓库</li>
+<li><a href="https://github.com/everworld-games/EverWorld-Omni">EverWorld-Omni</a> · 仓库</li>
+<li><a href="https://github.com/TaoLiveAIGC/TaoMate-HD">TaoMate-HD</a> · 仓库</li>
+<li><a href="https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame">ComfyUI-DWD-UltraFrame</a> · 仓库</li>
+<li><a href="https://github.com/dalision/livefoley">livefoley</a> · 仓库</li>
+<li><a href="https://github.com/MeiGen-AI/MultiTalk">MultiTalk</a> · 仓库</li>
+<li><a href="https://github.com/Aseiel/VideoHighlighter">VideoHighlighter</a> · 仓库</li>
+<li><a href="https://github.com/DataTalksClub/production-ai-agents-for-media-generation">production-ai-agents-for-media-generation</a> · 仓库</li>
+<li><a href="https://github.com/Blaizzy/mlx-video">mlx-video</a> · 仓库</li>
+<li><a href="https://github.com/MeiGen-AI/llia">llia</a> · 仓库</li>
+<li><a href="https://github.com/kszpxxzmc/ViSAudio">ViSAudio</a> · 仓库</li>
+<li><a href="https://github.com/ebowwa/HeyCyanSmartGlassesSDK">HeyCyanSmartGlassesSDK</a> · 仓库</li>
+<li><a href="https://github.com/baaivision/MTVCraft">MTVCraft</a> · 仓库</li>
+<li><a href="https://github.com/SamurAIGPT/muapi-comfyui">muapi-comfyui</a> · 仓库</li>
+<li><a href="https://github.com/klingfoley/Kling-Foley">Kling-Foley</a> · 仓库</li>
+<li><a href="https://github.com/MCG-NJU/Sora2-mini">Sora2-mini</a> · 仓库</li>
+<li><a href="https://github.com/sjtuplayer/Harmony">Harmony</a> · 仓库</li>
+<li><a href="https://github.com/qishisuren123/AnyCap">AnyCap</a> · 仓库</li>
+<li><a href="https://github.com/jaeyeonkim99/visage">visage</a> · 仓库</li>
+<li><a href="https://github.com/HM-RunningHub/ComfyUI_RH_Ovi">ComfyUI_RH_Ovi</a> · 仓库</li>
+<li><a href="https://github.com/smthemex/ComfyUI_StableAvatar">ComfyUI_StableAvatar</a> · 仓库</li>
+<li><a href="https://github.com/Visual-AI/jova">jova</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2509.04957">Efficient Video-to-Audio Generation via Multiple Foundation Models Mapper</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2606.03183">Inference-Time Scaling for Joint Audio-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2508.13786">DegDiT: Controllable Audio Generation With Dynamic Event Graph Guided Diffusion Transformer</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.09942">Cosh-DiT: Co-Speech Gesture Video Synthesis via Hybrid Audio-Visual Diffusion Transformers</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2610.00812">Video Generation Models: A Survey of Post-Training and Alignment</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2406.19388">Taming Data and Transformers for Audio Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2509.26604">Video Object Segmentation-Aware Audio Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2506.08457">Audio generation through score-based generative modeling: design principles and implementation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2508.12918">FoleySpace: Vision-Aligned Binaural Spatial Audio Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.24379">Any2Caption: Interpreting Any Condition to Dense Caption for Enhancing Controllable Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.16454">An audio-visual fusion emotion generation model based on neuroanatomical alignment</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2512.20211">Aliasing-Free Neural Audio Synthesis</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s13218-026-00916-0.pdf">From Image Processing to Knowledge-based Video Generation at the University of Bremen 1993–2013</a> · 论文</li>
+<li><a href="https://github.com/smthemex/ComfyUI_FoleyCrafter">ComfyUI_FoleyCrafter</a> · 仓库</li>
+<li><a href="https://github.com/cyanbx/Frieren-V2A">Frieren-V2A</a> · 仓库</li>
+<li><a href="https://github.com/zxxwxyyy/sonique">sonique</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2504.17267">MV-Crafter: An Intelligent System for Music-Guided Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.18688">Video is Worth a Thousand Images: Exploring the Latest Trends in Long Video Generation</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10791-025-09628-9.pdf">Bibliometric analysis and review of AI-based video generation: research dynamics and application trends (2020–2025)</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2411.18953">AudioSetCaps: An Enriched Audio-Caption Dataset Using Automated Generation Pipeline With Large Audio and Language Models</a> · 论文</li>
+<li><a href="https://github.com/yiranran/Audio-driven-TalkingFace-HeadPose">Audio-driven-TalkingFace-HeadPose</a> · 仓库</li>
+<li><a href="https://github.com/researchmm/MM-Diffusion">MM-Diffusion</a> · 仓库</li>
+<li><a href="https://github.com/alvinliu0/SSP-NeRF">SSP-NeRF</a> · 仓库</li>
+<li><a href="https://github.com/XYPB/CondFoleyGen">CondFoleyGen</a> · 仓库</li>
+<li><a href="https://github.com/lucidrains/NWT-pytorch">NWT-pytorch</a> · 仓库</li>
+<li><a href="https://github.com/alvinliu0/ANGIE">ANGIE</a> · 仓库</li>
+<li><a href="https://github.com/Fatfish588/Dataset_Generator_For_VITS">Dataset_Generator_For_VITS</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2203.07931">DialogueNeRF: towards realistic avatar face-to-face conversation video generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2306.15464">Large-Scale Unsupervised Audio Pre-Training for Video-to-Speech Synthesis</a> · 论文</li>
+<li><a href="https://openai.com/index/video-generation-models-as-world-simulators/">Video generation models as world simulators | OpenAI</a> · 文章</li>
+<li><a href="https://arxiv.org/abs/2312.07509">PEEKABOO: Interactive Video Generation via Masked-Diffusion</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2603.04379">Helios: Real Real-Time Long Video Generation Model</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.22231">CoGen: 3D Consistent Video Generation via Adaptive Conditioning for Autonomous Driving</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2101.12195">Playable Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2312.06662">Photorealistic Video Generation with Diffusion Models</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2409.05463">DriveScape: Towards High-Resolution Controllable Multi-View Driving Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/1907.06571">Adversarial Video Generation on Complex Datasets</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2506.09113">Seedance 1.0: Exploring the Boundaries of Video Generation Models</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.06800">VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2506.03141">Context as Memory: Scene-Consistent Interactive Long Video Generation with Memory Retrieval</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2406.02509">CamCo: Camera-Controllable 3D-Consistent Image-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2602.03793">BridgeV2W: Bridging Video Generation Models to Embodied World Models via Embodiment Masks</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2211.11018">MagicVideo: Efficient Video Generation With Latent Diffusion Models</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.21765">Exploring the Evolution of Physics Cognition in Video Generation: A Survey</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2401.01827">Moonshot: Towards Controllable Video Generation and Editing with Multimodal Conditions</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2409.06189">MyGo: Consistent and Controllable Multi-View Driving Video Generation with Camera Control</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.00131">Open-Sora Plan: Open-Source Large Video Generation Model</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2406.10126">Training-free Camera Control for Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2409.01595">DiVE: DiT-based Video Generation with Enhanced Control</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2310.07771">DrivingDiffusion: Layout-Guided multi-view driving scene video generation with latent diffusion model</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2310.11440">EvalCrafter: Benchmarking and Evaluating Large Video Generation Models</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2304.02777">MoStGAN-V: Video Generation with Temporal Motion Styles</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.09600">Owl-1: Omni World Model for Consistent Long Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2502.20694">WorldModelBench: Judging Video Generation Models As World Models</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2411.00769">GameGen-X: Interactive Open-world Game Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2406.03520">VideoPhy: Evaluating Physical Commonsense for Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2601.18323">TC-IDM: Grounding Video Generation for Executable Zero-shot Robot Motion</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2402.03040">InteractiveVideo: User-Centric Controllable Video Generation with Synergistic Multimodal Instructions</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.23284">SketchVideo: Sketch-based Video Generation and Editing</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2201.05986">Audio-Driven Talking Face Video Generation With Dynamic Convolution Kernels</a> · 论文</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/79/10188464/10188482.pdf">Audio Signal Processing in the 21st Century: The important outcomes of the past 25 years</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2512.03041">MultiShotMaster: A Controllable Multi-Shot Video Generation Framework</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2502.02492">VideoJAM: Joint Appearance-Motion Representations for Enhanced Motion Generation in Video Models</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2402.03162">Direct-a-Video: Customized Video Generation with User-Directed Camera Movement and Object Motion</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2506.01943">Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2406.01349">Unleashing Generalization of End-to-End Autonomous Driving with Controllable Long Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2401.03048">Latte: Latent Diffusion Transformer for Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2401.12945">Lumiere: A Space-Time Diffusion Model for Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2410.23277">SlowFast-VGen: Slow-Fast Learning for Action-driven Long Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2409.18964">PhysGen: Rigid-Body Physics-Grounded Image-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2311.10982">Make Pixels Dance: High-Dynamic Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2504.08181">TokenMotion: Decoupled Motion Control via Token Disentanglement for Human-centric Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2411.02385">How Far is Video Generation from World Model: A Physical Law Perspective</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2601.17067">A Mechanistic View on Video Generation as World Models: State and Dynamics</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2410.05677">T2V-Turbo-v2: Enhancing Video Generation Model Post-Training through Data, Reward, and Conditional Guidance Design</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2401.04468">MagicVideo-V2: Multi-Stage High-Aesthetic Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/1707.04993">MoCoGAN: Decomposing Motion and Content for Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2501.02690">GS-DiT: Advancing Video Generation with Pseudo 4D Gaussian Fields through Efficient Dense 3D Point Tracking</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2405.18991">Easyanimate: A high-performance long video generation method based on transformer architecture</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2501.08994">RepVideo: Rethinking Cross-Layer Representation for Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.09642">Open-Sora 2.0: Training a Commercial-Level Video Generation Model in $200k</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2410.15458">Allegro: Open the black box of commercial-level video generation model</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2401.09985">WorldDreamer: Towards General World Models for Video Generation via Predicting Masked Tokens</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2312.14125">VideoPoet: A Large Language Model for Zero-Shot Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2312.02919">Fine-grained Controllable Video Generation via Object Appearance and Context</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2602.02214">Causal Forcing: Autoregressive Diffusion Distillation Done Right for High-Quality Real-Time Interactive Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2602.03242">InstaDrive: Instance-Aware Driving World Models for Realistic and Consistent Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2004.01823">Temporal Shift GAN for Large Scale Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2506.17201">Hunyuan-GameCraft: High-dynamic Interactive Game Video Generation with Hybrid History Condition</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2310.19512">Videocrafter1: Open diffusion models for high-quality video generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.07759">3DTrajMaster: Mastering 3D Trajectory for Multi-Entity Motion in Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2602.03213">ConsisDrive: Identity-Preserving Driving World Models for Video Generation by Instance Mask</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2410.10076">VideoAgent: Self-Improving Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2401.00896">TrailBlazer: Trajectory Control for Diffusion-Based Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2508.14033">InfiniteTalk: Audio-driven Video Generation for Sparse-Frame Video Dubbing</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2210.02303">Imagen Video: High Definition Video Generation with Diffusion Models</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.07760">SynCamMaster: Synchronizing Multi-Camera Video Generation from Diverse Viewpoints</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2506.03140">CamCloneMaster: Enabling Reference-based Camera Control for Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2409.04003">DreamForge: Motion-Aware Autoregressive Video Generation for Multi-View Driving Scenes</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2601.07823">Video Generation Models in Robotics - Applications, Research Challenges, Future Directions</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2503.03751">GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.03520">Seeing Beyond Views: Multi-View Driving Scene Video Generation with Holistic Attention</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2411.04989">SG-I2V: Self-Guided Trajectory Control in Image-to-Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.14158">AKiRa: Augmentation Kit on Rays for optical video generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.02700">Motion Prompting: Controlling Video Generation with Motion Trajectories</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.16677">VAST 1.0: A Unified Framework for Controllable and Consistent Video Generation</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2411.13807v1">MagicDrive-V2: High-Resolution Long Video Generation for Autonomous Driving with Adaptive Control</a> · 论文</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/clap.md">CLAP</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/encodec.md">EnCodec</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/dac.md">DAC</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/musicflamingo.md">Music Flamingo</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/audioflamingo3.md">Audio Flamingo 3</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/audio-spectrogram-transformer.md">Audio Spectrogram Transformer</a> · 文档</li>
+<li><a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/audioldm2.md">AudioLDM 2</a> · 文档</li>
+<li><a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/longcat_audio_dit.md">LongCat-AudioDiT</a> · 文档</li>
+<li><a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_music3.md">MiniMax Music 3</a> · 文档</li>
+<li><a href="https://github.com/Lightricks/LTX-Video/blob/main/README.md">LTX-Video</a> · 仓库</li>
+<li><a href="https://github.com/THUDM/CogVideo/blob/main/README.md">CogVideo</a> · 仓库</li>
+<li><a href="https://github.com/Tencent-Hunyuan/HunyuanVideo/blob/main/README.md">HunyuanVideo</a> · 仓库</li>
+<li><a href="https://github.com/SWivid/F5-TTS/blob/main/README.md">F5-TTS</a> · 仓库</li>
+<li><a href="https://github.com/coqui-ai/TTS/blob/main/README.md">TTS</a> · 仓库</li>
+<li><a href="https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/main/README.md">Retrieval-based-Voice-Conversion-WebUI</a> · 仓库</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/hubert.md">HuBERT</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wavlm.md">WavLM</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wavtokenizer.md">WavTokenizer</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/musicgen.md">MusicGen</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/musicgen_melody.md">MusicGen Melody</a> · 文档</li>
+<li><a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/stable_audio.md">Stable Audio</a> · 文档</li>
+<li><a href="https://github.com/Wan-Video/Wan2.1/blob/main/README.md">Wan2.1</a> · 仓库</li>
+<li><a href="https://github.com/facebookresearch/audiocraft/blob/main/README.md">audiocraft</a> · 仓库</li>
+<li><a href="https://github.com/myshell-ai/OpenVoice/blob/main/README.md">OpenVoice</a> · 仓库</li>
+<li><a href="https://github.com/Vchitect/VBench/blob/master/README.md">VBench</a> · 仓库</li>
+<li><a href="https://github.com/sirioberati/Genjustsu-Open-Source-Workflow">Genjustsu-Open-Source-Workflow</a> · 仓库</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/6287639/6514899/11793097.pdf?arnumber=11793097">VividGAC: Visually Informed and Grounded Audio Captioning for Audio–Visual Question Answering</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2608.02918">Efficient Audio Enhancement With a Differentiable Psychoacoustic Loss</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2508.06902">eMotions: A large-scale dataset and audio–visual network for emotion analysis in short-form videos</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2501.15177">Audio-Language Models for Audio-Centric Tasks: A Systematic Survey</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2412.00571">From Audio Deepfake Detection to AI-Generated Music Detection–A Pathway and Overview</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2601.09385">SLAM-LLM: A Modular, Open-Source Multimodal Large Language Model Framework and Best Practice for Speech, Language, Audio and Music Processing</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s44163-026-02280-2.pdf">Design and implementation of an end to end music audio generation system based on diffusion probabilistic model</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2608.16285">Audio-Visual Segmentation via Depth-Guided Collaborative Modeling</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2506.10274">Discrete Audio Tokens: More Than a Survey!</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s12115-025-01130-8.pdf">“Shockjockery”: How Transgression Builds Virtual Partisan Audio Communities</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2405.04880">The Codecfake Dataset and Countermeasures for the Universally Detection of Deepfake Audio</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s00138-025-01700-0.pdf">Audio-visual localization based on spatial relative sound order</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2408.05411">How Does Audio Influence Visual Attention in Omnidirectional Videos? Database and Model</a> · 论文</li>
+<li><a href="https://github.com/mrbizarro/Phosphene">Phosphene</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2311.00968">Video2Music: Suitable music generation from videos using an Affective Multimodal Transformer model</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10462-024-10863-7.pdf">Adaptive unified defense framework for tackling adversarial audio attacks</a> · 论文</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/6514899/10506933.pdf">Enhancing Gun Detection With Transfer Learning and YAMNet Audio Classification</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s43926-023-00049-y.pdf">Comparative analysis of audio classification with MFCC and STFT features using machine learning techniques</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2207.12308">CFAD: A Chinese dataset for fake audio detection</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s11548-024-03211-1.pdf">Audio-based event detection in the operating room</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2202.12883">Human detection of political speech deepfakes across transcripts, audio, and video</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2304.08345">VALOR: Vision-Audio-Language Omni-Perception Pretraining Model and Dataset</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.3758/s13428-023-02270-7.pdf">A Cantonese Audio-Visual Emotional Speech (CAVES) dataset</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s00530-022-00902-0.pdf">Image and audio caps: automated captioning of background sounds and images using deep learning</a> · 论文</li>
+<li><a href="https://link.springer.com/content/pdf/10.1186/s13636-023-00278-7.pdf">AAM: a dataset of Artificial Audio Multitracks for diverse music information retrieval tasks</a> · 论文</li>
+<li><a href="https://arxiv.org/abs/2204.07402">BYOL for Audio: Exploring Pre-Trained General-Purpose Audio Representations</a> · 论文</li>
+<li><a href="https://www.nature.com/npjheritagesci/">A comparative study on the audio-visual evaluation of the grand Song of the Dong soundscape</a> · 论文</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/unispeech.md">UniSpeech</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/unispeech-sat.md">UniSpeech-SAT</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/speech-encoder-decoder.md">Speech Encoder Decoder Models</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/moonshine_streaming.md">Moonshine Streaming</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/kyutai_speech_to_text.md">Kyutai Speech-To-Text</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/granite_speech.md">Granite Speech</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wav2vec2-conformer.md">Wav2Vec2-Conformer</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wav2vec2_phoneme.md">Wav2Vec2Phoneme</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/qwen3_asr.md">Qwen3 ASR</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/qwen2_5_omni.md">Qwen2.5-Omni</a> · 文档</li>
+<li><a href="https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/qwen3_omni_moe.md">Qwen3-Omni-MOE</a> · 文档</li>
+<li><a href="https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley">HunyuanVideo-Foley</a> · 仓库</li>
+<li><a href="https://github.com/BeRo1985/pasllm">pasllm</a> · 仓库</li>
+<li><a href="https://github.com/aws-solutions-library-samples/guidance-for-multimodal-data-processing-using-amazon-bedrock-data-automation">guidance-for-multimodal-data-processing-using-amazon-bedrock-data-automation</a> · 仓库</li>
+<li><a href="https://github.com/mugen-org/MUGEN_baseline">MUGEN_baseline</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2303.17395">WavCaps: A ChatGPT-Assisted Weakly-Labelled Audio Captioning Dataset for Audio-Language Multimodal Research</a> · 论文</li>
+<li><a href="https://ingegneriasismica.com/articles/2026/IS-E009.pdf">Music Visualization Design Method Based on Multi Audio Features of Video Image Processing Technology</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-26-08074/article_deploy/sensors-26-08074.pdf?version=1797844016">Delivered Audio-Visual Synchronisation of AI-Generated Talking-Head Video: A Photodiode and Line-Output Measurement Compared with SyncNet Lip-Sync Metrics</a> · 论文</li>
+<li><a href="https://journal.diginus.id/DECODING/article/download/1540/655">Automatic Detection of Toxic Content in Short Videos Using Deep Learning-Based Text and Audio Feature Integration</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-15-03509/article_deploy/electronics-15-03509.pdf?version=1786107312">Automated Acoustic Side-Channel Attack on Keyboard Inputs via Combined Video–Audio Analysis</a> · 论文</li>
+<li><a href="https://jisem-journal.com/index.php/journal/article/download/5668/2643">Enhanced CNN and SVM with Adaptive Modality Switching and Audio-Based Video Summarization for Real-Time Agricultural Intrusion Detection</a> · 论文</li>
+<li><a href="https://dergipark.org.tr/en/download/article-file/4741667">Applying Video Game Satisfaction Elements to Cinematic Audio-Visuals: A Cross-Disciplinary Analysis through Ludomusicology, Diegesis and Flow Theory</a> · 论文</li>
+<li><a href="https://jisem-journal.com/index.php/journal/article/download/3073/1331">Multidimensional Text-to-Video Generation: Integrating Sentiment, Pragmatics, and Semantics</a> · 论文</li>
+<li><a href="https://thesai.org/Downloads/Volume16No6/Paper_23-A_Novel_Multi_Modal_Deep_Learning_Approach.pdf">A Novel Multi-Modal Deep Learning Approach for Real-Time Live Event Detection Using Video and Audio Signals</a> · 论文</li>
+<li><a href="https://www.ijsreat.com/archiver/archives/song_recognition_based_on_audio_finger_printing.pdf">Song Recognition Based on Audio Finger printing</a> · 论文</li>
+<li><a href="https://journal.ia-education.com/index.php/ijorer/article/download/953/794">Development of SOLO-Based HOTS Assessment in Audio-Video Learning for 3T Vocational Schools: Integrating Religious Moderation in Mentawai</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-14-01190/article_deploy/applsci-14-01190-v2.pdf?version=1706769848">Audio-Visual Action Recognition Using Transformer Fusion Network</a> · 论文</li>
+<li><a href="https://www.ijcesen.com/index.php/ijcesen/article/download/5153/1983">Context-Aware Video Recommendation via Transcript Embeddings and LLM-Based Hashtag Generation</a> · 论文</li>
+<li><a href="https://hume.iscas-test.com/index.php/zk/article/download/176/114">MSadTalker: Modified Stylized Audio-Driven Single Image Talking Face Animation Based on Head Motion Generation and Visual Silence Detection</a> · 论文</li>
+<li><a href="https://datahset.net/index.php/ojs/article/download/24/17">Listening to Your Heart: An AI-Empowered and Bioadaptive ASMR Audio Generation Device</a> · 论文</li>
+<li><a href="https://itce.vn.ua/web/uploads/pdf/Information%20Technologies%20and%20Computer%20Engineering_23_1_2026_110-124.pdf">Improving the efficiency of Whisper-based audio stream processing with CTranslate2 and FFMpeg tools</a> · 论文</li>
+<li><a href="https://www.informatica.si/index.php/informatica/article/download/11435/6544">NBO-SAGAN: Namib Beetle Optimized Self-Attention GAN for Cross-Modal Short Video Generation with Semantic Decoupling</a> · 论文</li>
+<li><a href="https://www.ijraset.com/best-journal/gennarrate-ai-powered-story-synthesis-with-visual-and-audio-outputs">GenNarrate: AI-Powered Story Synthesis with Visual and Audio Outputs</a> · 论文</li>
+<li><a href="https://www.ijsr.net/archive/v14i7/SR25709023231.pdf">A Review of Deepfake Video Generation Techniques: Architectures, Applications, and Limitations</a> · 论文</li>
+<li><a href="https://ijarcce.com/wp-content/uploads/2025/04/IJARCCE.2025.14388.pdf">Intelligent Sign Language Video Generation Using Seq2Seq and NLP Techniques</a> · 论文</li>
+<li><a href="https://chr.ewapub.com/article/view/18507.pdf">Design of AIGC Commercial Digital Human Video Generation Link</a> · 论文</li>
+<li><a href="https://ph01.tci-thaijo.org/index.php/ecticit/article/download/246995/168544">Persons facial image synthesis from audio with Generative Adversarial Networks</a> · 论文</li>
+<li><a href="https://lbsherald.org/index.php/journal/article/download/70/63">Innovative Technologies for Creating Multilingual Audio content in the Publishing Industry</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-15-05714/article_deploy/electronics-15-05714-v2.pdf?version=1796798381">CAG-LDM: Coherence-Aware Gated Multi-Source Latent Diffusion Model for Music Generation and Source Extraction</a> · 论文</li>
+<li><a href="https://institucional.us.es/revistas/Ambitos/70/Art_09.pdf">Introducing Audio-Elicitation: Audio-Based Methodological Approach to Podcasting Research.</a> · 论文</li>
+<li><a href="https://doi.fil.bg.ac.rs/pdf/journals/fdu_zr/2026-50/fdu_zr-2026-50-5.pdf">Turkish Audio-Visual Archives: Heritage and Memory of the Nation</a> · 论文</li>
+<li><a href="https://textualvisualmedia.com/index.php/txtvmedia/article/download/403/378">Monetization of Podcasts and Students’ Media Behavior in the Digital Audio Environment</a> · 论文</li>
+<li><a href="https://jidmis.org/index.php/jidmis/article/download/1221/408">Technology Acceptance towards the Integration of Audio-Visual Conversational Videos in Teaching Filipino Drama and Language</a> · 论文</li>
+<li><a href="https://www.irjmets.com/upload_newfiles/irjmets80400317761/paper_file/irjmets80400317761.pdf">Wireless Audio Transfer Using Laser</a> · 论文</li>
+<li><a href="https://rsisinternational.org/journals/ijriss/uploads/vol10-iss4-pg576-612-202604_pdf.pdf">Audio-Based Approach for Enhancing Reading Comprehension</a> · 论文</li>
+<li><a href="https://www.ijsat.org/papers/2026/4/11682.pdf">MOMent: Intelligent Audio Summarization &amp; Audio Tracking System</a> · 论文</li>
+<li><a href="https://www.nepjol.info/index.php/mjirs/article/download/101306/76655">From Anti-Spoofing to Trustworthy Audio Forensics: A Bibliometric and Science-Mapping Review of Audio Deepfake Detection</a> · 论文</li>
+<li><a href="https://cyberleninka.ru/article/n/forensic-linguistic-research-of-actor-based-ai-generated-speech-in-audio-video-games-post-release/pdf">Forensic Linguistic Research of Actor-Based AI-Generated Speech in Audio-Video Games Post-Release</a> · 论文</li>
+<li><a href="https://www.oajaiml.com/uploads/archivepdf/376864321.pdf">IDAD: Iraqi Dialect Audio Dataset</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/algorithms/algorithms-18-00716/article_deploy/algorithms-18-00716.pdf?version=1763030023">AudioFakeNet: A Model for Reliable Speaker Verification in Deepfake Audio</a> · 论文</li>
+<li><a href="https://ur.umbc.edu/wp-content/uploads/sites/354/2025/04/umbcREVIEW_2025_Sm.pdf#page=212">Toward Linguistic Inclusivity in Audio Deepfake Research</a> · 论文</li>
+<li><a href="https://hal.science/hal-05317880v1/document">LowDDAWP-Net: Low-Resolution Double Deep Audio Waveform Prior Network for Audio Systems Reliability Defence</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-14-00761/article_deploy/electronics-14-00761-v2.pdf?version=1739859590">SATRN: Spiking Audio Tagging Robust Network</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/virtualworlds/virtualworlds-04-00009/article_deploy/virtualworlds-04-00009.pdf?version=1741931993">Empowering Musicians: Innovating Virtual Ensemble Concert Music with Networked Audio Technology</a> · 论文</li>
+<li><a href="https://rjpn.org/ijcspub/papers/IJCSP25B1205.pdf">Audio deep fake detection using LSTM-RNN</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/technologies/technologies-13-00597/article_deploy/technologies-13-00597-v2.pdf?version=1766406652">Integration of Road Data Collected Using LSB Audio Steganography</a> · 论文</li>
+<li><a href="https://www.mdpi.com/2624-800X/5/1/6">Partial Fake Speech Attacks in the Real World Using Deepfake Audio</a> · 论文</li>
+<li><a href="https://etasr.com/index.php/ETASR/article/download/13400/5932">Deepfake Audio Detection in Voice Authentication: A Spectral and CNN-Based Comprehensive Review</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-25-03697/article_deploy/sensors-25-03697.pdf?version=1749795796">Detection of Electric Network Frequency in Audio Using Multi-HCNet</a> · 论文</li>
+<li><a href="https://ora.ox.ac.uk/objects/uuid:67d0a928-3683-43ac-bcb1-3d59d7c0ed80/files/ss7526f71r">CAT+: Investigating and Enhancing Audio-Visual Understanding in Large Language Models</a> · 论文</li>
+<li><a href="https://ijetms.in/Vol-9-issue-4/Vol-9-Issue-4-4.pdf">Critical Assessment of the Disparity Between Quantitative and Qualitative Performance of U-Net Based Audio Source Separation</a> · 论文</li>
+<li><a href="https://pesjournal.net/journal/v7-n3/50.pdf">EGENEFACE: HIGH QUALITY GENERALIZED TALKING FACE SYNTHESIZING ENABLED BY AUDIO</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-14-03193/article_deploy/applsci-14-03193.pdf?version=1712758266">EmoStyle: Emotion-Aware Semantic Image Manipulation with Audio Guidance</a> · 论文</li>
+<li><a href="https://czasopisma.uwm.edu.pl/index.php/cel/article/download/9684/7395">Audio Stream Analysis for Deep Fake Threat Identification</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/jtaer/jtaer-19-00154/article_deploy/jtaer-19-00154.pdf?version=1731926132">Audio Features and Crowdfunding Success: An Empirical Study Using Audio Mining</a> · 论文</li>
+<li><a href="https://jurnal.umsu.ac.id/index.php/IJEMS/article/download/21314/pdf">The Use of Audio Visual Media on Learning Outcomes in the Merdeka Curriculum</a> · 论文</li>
+<li><a href="https://journal.ldubgd.edu.ua/index.php/Visnuk/article/download/2773/2659">MODERN METHODS AND PROBLEMS OF DIGITAL WATERMARKING OF AUDIO CONTENT</a> · 论文</li>
+<li><a href="https://iaspmjournal.net/index.php/IASPM_Journal/article/download/1465/2007">Acquisition of Digital Audio Knowledge in the Studios of Senegalese Beatmakers.</a> · 论文</li>
+<li><a href="https://revistas.ucp.pt/index.php/jsta/article/download/9448/9836">Akson, an Audio-Visual Environment for Networked Interaction and Performance</a> · 论文</li>
+<li><a href="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0250173&amp;type=printable">SUST Bangla Emotional Speech Corpus (SUBESCO): An audio-only emotional speech corpus for Bangla</a> · 论文</li>
+<li><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A39094D58238A0F66750D48362D5FF17/S2048770321000123a.pdf/div-class-title-immersive-audio-capture-transport-and-rendering-a-review-div.pdf">Immersive audio, capture, transport, and rendering: a review</a> · 论文</li>
+<li><a href="https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2020.610320/pdf">Interactive Audio Augmented Reality in Participatory Performance</a> · 论文</li>
+<li><a href="https://set.org.br/ijbe/ed9/artigo2.pdf">An Overview of Audio Technologies, Immersion and Personalization Features envisaged for the TV3.0</a> · 论文</li>
+<li><a href="https://hal.science/hal-03885296v1/file/GMC_FINAL%20BOUQUILLION%20ITHURBIDE%20%28Version%20auteur%29.pdf">Audio-visual industry and digital platforms in India: A contribution from political economy of communication</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-12-07306/article_deploy/applsci-12-07306-v3.pdf?version=1658888881">Creating Audio Object-Focused Acoustic Environments for Room-Scale Virtual Reality</a> · 论文</li>
+<li><a href="https://jurnal.uns.ac.id/Teknodika/article/download/70688/pdf">The Use of the Hypercontent Module in Audio Media Development Courses</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-12-05050/article_deploy/applsci-12-05050.pdf?version=1652786352">Double Linear Transformer for Background Music Generation from Videos</a> · 论文</li>
+<li><a href="https://ojs.tnkul.pl/index.php/rkult/search">Mechanisms of Generating Emotions in Audio-Based Media</a> · 论文</li>
+<li><a href="https://thesociologicalreview.org/documents/55/Ep07_Spatial_Delight.pdf">Geographical Imaginations [Audio podcast episode]</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-11-10190/article_deploy/applsci-11-10190-v2.pdf?version=1635825000">Novel Implementation of Audio Encryption Using Pseudorandom Byte Generator</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-23-04540/article_deploy/sensors-23-04540-v2.pdf?version=1683529443">Off-Screen Sound Separation Based on Audio-visual Pre-training Using Binaural Audio</a> · 论文</li>
+<li><a href="https://journals.pan.pl/Content/126548/PDF-MASTER/17.pdf">Steganography in Audio Files – COTS Software Analysis</a> · 论文</li>
+<li><a href="https://summit.sfu.ca/_flysystem/fedora/2025-07/etd21500.pdf">Audio beacon technologies, surveillance and social order</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/jsan/jsan-10-00072/article_deploy/jsan-10-00072-v2.pdf?version=1639476303">Comparison of Pre-Trained CNNs for Audio Classification Using Transfer Learning</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/entropy/entropy-25-00626/article_deploy/entropy-25-00626.pdf?version=1680775826">Source Acquisition Device Identification from Recorded Audio Based on Spatiotemporal Representation Learning with Multi-Attention Mechanisms</a> · 论文</li>
+<li><a href="https://zenodo.org/records/21687821">Audio Assistance for Visually Impaired Using Image Captioning</a> · 论文</li>
+<li><a href="https://misinforeview.hks.harvard.edu/wp-content/uploads/2022/07/el-masri_audio_misinformation_whatsapp_20220728.pdf">Audio misinformation on WhatsApp: A case study from Lebanon</a> · 论文</li>
+<li><a href="https://ojs.amhinternational.com/index.php/imbr/article/download/3580/2308">Digital Consumer Engagement: Examining the Impact of Audio and Visual Stimuli Exposure in Social Media</a> · 论文</li>
+<li><a href="https://thesai.org/Downloads/Volume14No2/Paper_69-A_Study_of_Encryption_for_Multimedia_Digital_Audio_Security.pdf">A Study of Encryption for Multimedia Digital Audio Security</a> · 论文</li>
+<li><a href="https://dergipark.org.tr/en/download/article-file/2835257">Classification of Emotion with Audio Analysis</a> · 论文</li>
+<li><a href="https://www.ijraset.com/best-journal/unified-multimodal-architecture-for-accessible-video-understanding-integrating-vision-captions-sign-language-and-audio-descriptions-with-robustness-to-modality-degradation">Unified Multimodal Architecture for Accessible Video Understanding: Integrating Vision, Captions, Sign Language, and Audio Descriptions with Robustness to Modality Degradation</a> · 论文</li>
+<li><a href="https://www.ijsr.net/archive/v14i9/SR25919135656.pdf">Multimodal Immediate Feedback (Audio/Video + LLM-based Code Reviewers) in Practice-Oriented Disciplines: Causal Analysis of Effects on the Pace of Skill Formation, Metacognitive Monitoring, and Sustained Engagement</a> · 论文</li>
+<li><a href="https://galaxiauniverse.com/index.php/JGI/article/download/288/244">Multimodal Generative Models for Text-Image-Audio Integration</a> · 论文</li>
+<li><a href="https://mdpi-res.com/d_attachment/data/data-09-00021/article_deploy/data-09-00021.pdf?version=1706178039">MHAiR: A Dataset of Audio-Image Representations for Multimodal Human Actions</a> · 论文</li>
+<li><a href="https://www.youtube.com/watch?v=_hmywcneSK4">Lesson 01: Exploring the Interface</a> · 视频 · 作者：Ripple Training</li>
+<li><a href="https://www.youtube.com/watch?v=Zfbtdy6Rh5U">Lesson 02: Organizing Your Media</a> · 视频 · 作者：Ripple Training</li>
+<li><a href="https://www.youtube.com/watch?v=_QD0Qg-4B9Y">Lesson 03: Assembling a Movie in Resolve</a> · 视频 · 作者：Ripple Training</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=dV7Wo0tVJzs">How to Make Your First AI Movie (Full Guide)</a> · 视频 · 作者：Roboverse</li>
+<li><a href="https://www.youtube.com/watch?v=OrEcXbET1Y4">DaVinci Resolve 17 Color Training - Introduction to Color</a> · 视频 · 作者：Blackmagic Design</li>
+<li><a href="https://www.youtube.com/watch?v=Bzw9AQSMnH8">Lesson 04: Primary Color Correction</a> · 视频 · 作者：Ripple Training</li>
+<li><a href="https://www.youtube.com/watch?v=YHuoRohnFWg">DaVinci Resolve 17 | A-Z Cinematic Color Grading Tutorial</a> · 视频 · 作者：Sidney Baker-Green</li>
+<li><a href="https://www.youtube.com/watch?v=t2t0I2FoJAA">How to Create a Cinematic Film Look in Davinci Resolve | Color Grading #tutorial</a> · 视频 · 作者：Mediabee Color Lab</li>
+<li><a href="https://www.youtube.com/watch?v=fYlwId_z_yU">DaVinci Resolve 17 Edit Training - Introduction to Editing Part 1</a> · 视频 · 作者：Blackmagic Design</li>
+<li><a href="https://www.youtube.com/watch?v=LUqZQAUDtVY">DaVinci Resolve 17 Edit Training - Multicam Editing</a> · 视频 · 作者：Blackmagic Design</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="高级">高级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=jvQhY8F30uw">DaVinci Resolve Color Grading for Beginners | FREE COURSE</a> · 视频 · 作者：Envato</li>
+<li><a href="https://www.youtube.com/watch?v=zvwmgOeXd28">DaVinci Resolve 17 Color Training - Advanced Color</a> · 视频 · 作者：Blackmagic Design</li>
+<li><a href="https://www.youtube.com/watch?v=CTAzjAReZvs">DaVinci Resolve 17 Color Training - Color Management</a> · 视频 · 作者：Blackmagic Design</li>
+<li><a href="https://www.youtube.com/watch?v=hoAIWys0mCI">DaVinci Resolve 17 Color Training - Delivering Content</a> · 视频 · 作者：Blackmagic Design</li>
+<li><a href="https://www.youtube.com/watch?v=joJ5_o278PU">From Start to Finish: Mastering Color Grading in DaVinci Resolve for a Full Scene</a> · 视频 · 作者：Dunna Did It</li>
+<li><a href="https://www.youtube.com/watch?v=WWPzENHUGXk">Cinematic Color Grading Tutorial for Beginners in Davinci Resolve</a> · 视频 · 作者：Peter Sarellas</li>
+<li><a href="https://www.youtube.com/watch?v=6cP_d3vsz1U">Master Color Toning in DaVinci Resolve - No LUTs, No Plugins (Color Grading Tutorial)</a> · 视频 · 作者：KC ian</li>
+<li><a href="https://www.youtube.com/watch?v=rPE1AXKGjgM">Beginner's Guide to Colour Grading (DaVinci Resolve Tutorial)</a> · 视频 · 作者：Bill Blakely</li>
+<li><a href="https://blog.frame.io/2024/01/08/color-management-nodes-davinci-resolve/">How to Color Manage using Nodes in DaVinci Resolve</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://www.youtube.com/watch?v=2aEmzuJB-JY">How to Color Grade a Documentary in DaVinci Resolve (Step by Step)</a> · 视频 · 作者：Dunna Did It</li>
+<li><a href="https://www.youtube.com/watch?v=jkr-CquFbb8">Color Grading in DaVinci Resolve: A Workflow Walkthrough</a> · 视频 · 作者：B&amp;H Photo Video Pro Audio</li>
+<li><a href="https://www.youtube.com/watch?v=MJ6-CHHFIwg">Colour Grading Basics in Davinci Resolve - The one tool you need to master in 2023</a> · 视频 · 作者：Joshua Kirk</li>
+<li><a href="https://blog.frame.io/2024/04/01/new-resolve-template-node-graphs-color-grading/">A New Approach to Grading Color in DaVinci Resolve</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2024/10/07/should-you-use-resolve-color-management-or-color-space-transforms-csts/">Should You Use Resolve Color Management or CSTs?</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2024/08/05/when-should-you-color-grade-in-log-linear/">When Should You Color Grade in Log vs. Linear?</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2023/09/04/how-to-color-grade-red-camera-footage/">How a Professional Colorist Grades RED Camera Footage in Resolve</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2023/05/01/remove-video-look-using-davinci-resolve/">How to Fix the Dreaded “Video Look” Using DaVinci Resolve</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2024/06/03/how-to-manage-raw-footage-using-nodes-in-davinci-resolve/">How to Manage RAW Footage Using Nodes in DaVinci Resolve</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2024/02/12/davinci-resolve-color-management-vs-aces-which-should-you-choose/">Resolve Color Management vs ACES—Which Should You Choose?</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2023/09/18/when-to-use-color-scopes-and-when-not-to/">Grading by Numbers. When to Use Color Scopes (and When Not To)</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2023/06/26/aces-1-3-color-gamut-compression/">ACES 1.3—Fixing Those Color Management Issues</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2019/10/31/mixed-rates-resolve-part-5/">Mixing Frame Rates in DaVinci Resolve – Part 5: Rendering</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2019/03/29/conforming-with-resolve/">The Beginner’s Guide to Conforming with DaVinci Resolve</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2017/05/15/sync-clips-in-davinci-resolve/">Why DaVinci Resolve is the Ultimate (Free) Tool to Sync Clips</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2023/04/03/cinematic-color-saturation-resolve-hsv/">The Simple Technique for “Cinematic” Color Saturation in DaVinci Resolve</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2021/09/27/davinci-resolve-ai-tools/">The 5 Most Powerful AI Tools in DaVinci Resolve (and When to Use Them)</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2020/10/05/skin-tones-in-davinci-resolve/">5 Tips for Getting Perfect Skin Tones in DaVinci Resolve</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2019/12/02/5-most-underrated-resolve-tools/">The 5 Most Underrated DaVinci Resolve Tools</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2024/05/15/davinci-resolve-qualifier-color-spaces/">Insider Tips: Getting Better Results with Resolve’s Qualifier</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2024/09/25/insider-tips-export-with-alpha-davinci-resolve/">Insider Tips: Export with Alpha Transparency from Resolve</a> · 文章 · 作者：Frame.io</li>
+<li><a href="https://blog.frame.io/2024/08/28/insider-tips-resolve-object-removal-tool/">Insider Tips: How to Use Resolve’s Object Removal Tool</a> · 文章 · 作者：Frame.io</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=7gywbE0u5vk">The First 10 Nodes YOU Need To Know | DaVinci Resolve Fusion Basics</a> · 视频 · 作者：Resolve Tutorials</li>
+<li><a href="https://www.youtube.com/watch?v=hwtk-TnoLj4">Fusion Expressions Explained Animations You Can't Keyframe | DaVinci Resolve</a> · 视频 · 作者：Resolve Cut</li>
+<li><a href="https://www.youtube.com/watch?v=NJ4jZM9ieIk">How to use Fusion in DaVinci Resolve 21 (2026)</a> · 视频 · 作者：Kevin Vandermarliere</li>
+<li><a href="https://www.youtube.com/watch?v=ewV3sQE78-4">Frustrated With Fusion? 50+ Tips That Actually Fix It (Resolve 21)</a> · 视频 · 作者：Resolve Cut</li>
+<li><a href="https://www.youtube.com/watch?v=CEvYIsTyrqI">How to Edit HIGH Quality Short Form Animations | DaVinci Resolve</a> · 视频 · 作者：Zane Hoyer</li>
+<li><a href="https://www.youtube.com/watch?v=1M3WxnHJq5c">Stunning 3D Camera Effect (No Plugins, Free Version!) / DaVinci Resolve Tutorial</a> · 视频 · 作者：Aless Mignone</li>
+<li><a href="https://www.youtube.com/watch?v=uhPnAdZNkIA">DaVinci Resolve 17 Fusion Training - Basic Compositing</a> · 视频 · 作者：Blackmagic Design</li>
+<li><a href="https://www.youtube.com/watch?v=hUM88jlUTgo">Motion Tracking in DaVinci Resolve | Beginner Fusion Tutorial</a> · 视频 · 作者：Envato</li>
+<li><a href="https://www.youtube.com/watch?v=mmxPiKJtsjw">Texturing of Complex Surfaces (Track Anything) - Davinci Resolve Tutorial</a> · 视频 · 作者：Jamie Fenn</li>
+<li><a href="https://www.youtube.com/watch?v=JZbR-UGi-Yw">Animate Maps in DaVinci Resolve Fusion | Tutorial</a> · 视频 · 作者：Kai Engels</li>
+<li><a href="https://www.youtube.com/watch?v=_Mm-ND2KGGE">100 Tips for Fusion | DaVinci Resolve</a> · 视频 · 作者：PeeJ ENT</li>
+<li><a href="https://www.youtube.com/watch?v=Z975u6DSzRA">DaVinci Resolve Fusion Interface Explained : Beginner Guide | EP02</a> · 视频 · 作者：Fusion By Deepti</li>
+<li><a href="https://www.youtube.com/watch?v=DYU3YvK56mo">7 BEST FUNCTIONS in Davinci Resolve Studio | Tutorial</a> · 视频 · 作者：Sergio Mota | Academy</li>
+<li><a href="https://www.youtube.com/watch?v=DPxuJsolmbU">10 MORE Nodes You Need To Know | DaVinci Resolve Fusion Basics</a> · 视频 · 作者：Resolve Tutorials</li>
+<li><a href="https://www.youtube.com/watch?v=nWv9Wn9KAvY">Fusion Explained in PLAIN LANGUAGE - DaVinci Resolve Tutorial for Beginners</a> · 视频 · 作者：Casey Faris</li>
+<li><a href="https://www.youtube.com/watch?v=fd8M7wo8Dnc">Learn Fusion from SCRATCH in DaVinci Resolve (Complete Beginners)</a> · 视频 · 作者：It's Just Davinci</li>
+<li><a href="https://www.youtube.com/watch?v=1c_oEGLT-m0">Create a Cinematic 3D Documentary Style Animation in DaVinci Resolve Fusion</a> · 视频 · 作者：Visual Nova</li>
+<li><a href="https://www.youtube.com/watch?v=qFEKkJPMi64">How to Edit Premium Documentaries | DaVinci Resolve</a> · 视频 · 作者：Zane Hoyer</li>
+<li><a href="https://www.youtube.com/watch?v=DF9nuAZ629g">The Ultimate Beginner's Guide to Understanding Nodes in DaVinci Resolve</a> · 视频 · 作者：Isaiah Grade</li>
+<li><a href="https://www.youtube.com/watch?v=DXeuH3UsFnk">Better than After Effects? Incredible FUSION VFX Compositing Masterclass - DaVinci Resolve</a> · 视频 · 作者：Team 2 Films</li>
+<li><a href="https://www.youtube.com/watch?v=RAVugUlpeu4">LOGO Animation - Turn your Logo into Particles - Davinci Resolve Fusion Tutorial</a> · 视频 · 作者：Salman Nafees</li>
+<li><a href="https://www.youtube.com/watch?v=60CkvVopyW4">How I Animate Math with DaVinci Resolve.</a> · 视频 · 作者：PólyaMath</li>
+<li><a href="https://www.youtube.com/watch?v=bVqsss4U0ic">Fusion für Anfänger | Davinci Resolve (Tutorial Deutsch)</a> · 视频 · 作者：Andreas Abb</li>
+<li><a href="https://www.youtube.com/watch?v=mJf1-Ilgis8">DaVinci Resolve 17 Fusion Training - Introduction to Fusion</a> · 视频 · 作者：Blackmagic Design</li>
+<li><a href="https://www.youtube.com/watch?v=V_hm-kCWWwY">Beginners, MASTER the FUSION Page! - DaVinci Resolve</a> · 视频 · 作者：Daniel Batal</li>
+<li><a href="https://www.youtube.com/watch?v=mK1xRwKxvzI">DaVinci Resolve 17 Fusion Training - 3D Compositing in Fusion</a> · 视频 · 作者：Blackmagic Design</li>
+<li><a href="https://www.youtube.com/watch?v=-AsomIhccRM">Fusion Is MUCH Easier Than You Think... Let Me Show You</a> · 视频 · 作者：Daniel Batal</li>
+<li><a href="https://www.youtube.com/watch?v=DAEqeA8n0zE">fusion isn't hard, you were just taught wrong. (beginner tutorial)</a> · 视频 · 作者：rystal</li>
+<li><a href="https://www.youtube.com/watch?v=IxPaoQsjO50">DaVinci Resolve - The Fusion Crash Course [Perfect for Beginners!]</a> · 视频 · 作者：Casey Faris</li>
+<li><a href="https://www.youtube.com/watch?v=7o5O-GqY3EE">Full FUSION Page Interface Tour for DaVinci Resolve Beginners</a> · 视频 · 作者：Casey Faris</li>
+<li><a href="https://www.youtube.com/watch?v=bZhRu7zWJEM">I Wish I Learned Fusion Expressions Like This</a> · 视频 · 作者：Clipizo</li>
+<li><a href="https://www.youtube.com/watch?v=DQBq6JUC0tE">Fusion Title Templates Masterclass - Create Your Own Reusable BRANDED Assets in DaVinci Resolve</a> · 视频 · 作者：Team 2 Films</li>
+<li><a href="https://www.youtube.com/watch?v=by1qj0Bwavk">The 5 Levels of Animation That Every Editor Must Master (DaVinci Resolve)</a> · 视频 · 作者：Wampus</li>
+<li><a href="https://www.youtube.com/watch?v=jRmeMgea1g0">Turn a boring png into moving motion || Davinci Resolve fusion Tutorial</a> · 视频 · 作者：Reveace</li>
+<li><a href="https://www.youtube.com/watch?v=TM3P0bpAGLc">Fusion in DaVinci Resolve 20 Made Easy Part 1 (Beginner Guide) New for 2026</a> · 视频 · 作者：Byte Size Guide</li>
+<li><a href="https://www.youtube.com/watch?v=Gv3mWZoAOD0">How to Animate Like a PRO in Davinci Resolve 21 😎</a> · 视频 · 作者：DanVinci</li>
+<li><a href="https://www.youtube.com/watch?v=M35p_7OCOSI">Fusion Nodes Explained – DaVinci Resolve Beginner Tutorial</a> · 视频 · 作者：Joel Van Beek</li>
+<li><a href="https://www.youtube.com/watch?v=pXU8iIQ3ahs">MOTION GRAPHICS FOR BEGINNERS IN FUSION - DaVinci Resolve 18.6 Fusion Basics Tutorial</a> · 视频 · 作者：Casey Faris</li>
+<li><a href="https://www.youtube.com/watch?v=h2YJKxM59Eo">10 Simple Things I Wish I Knew Earlier as a Beginner... | DaVinci Resolve 21 Fusion</a> · 视频 · 作者：Joris Hermans</li>
+<li><a href="https://www.youtube.com/watch?v=q9RKopEH07w">This Is How You Animate Like a VIRAL Creator (Fusion Tutorial)</a> · 视频 · 作者：The Resolve Effect</li>
+<li><a href="https://www.youtube.com/watch?v=VSUC2zOFPh0">Make 3D Layers in Fusion! - DaVinci Resolve Motion Graphics Tutorial</a> · 视频 · 作者：Casey Faris</li>
+<li><a href="https://www.youtube.com/watch?v=rXA7JBzmlWI">7 BEST Text EFFECTS in Davinci Resolve Free | Tutorial</a> · 视频 · 作者：Sergio Mota | Academy</li>
+<li><a href="https://www.youtube.com/watch?v=a6MT0TzybRQ">Fusion For Absolute Beginners 👶 | Davinci Resolve Tutorial</a> · 视频 · 作者：DanVinci</li>
+<li><a href="https://www.youtube.com/watch?v=M3vEVp8pZjg">Davinci Resolve Fusion Tutorial | Crashkurs für Anfänger</a> · 视频 · 作者：Schulung Für Dich</li>
+<li><a href="https://www.youtube.com/watch?v=zqq97wWc89w">Make Your Own Motion Graphics in Resolve! - HUGE FREE Workshop for Beginners</a> · 视频 · 作者：Casey Faris</li>
+<li><a href="https://www.youtube.com/watch?v=1o3eAxZLN30">5 CREATIVE Editing Tricks Using MASKS in DaVinci Resolve</a> · 视频 · 作者：Deny King</li>
+<li><a href="https://www.youtube.com/watch?v=fOKKZKSISQk">Everything You Need to Start Using Fusion [in 56 Mins] - DaVinci Resolve 19 Beginner Fusion Tutorial</a> · 视频 · 作者：Casey Faris</li>
+<li><a href="https://www.youtube.com/watch?v=w6GT14QGXvo">Fusion Motion Graphics Masterclass - DaVinci Resolve 19 (Intellitrack Tracker Tutorial)</a> · 视频 · 作者：Team 2 Films</li>
+<li><a href="https://www.youtube.com/watch?v=HrJjO48E_Kg">How to Edit High-End Motion Graphics | DaVinci Resolve</a> · 视频 · 作者：Zane Hoyer</li>
+<li><a href="https://www.youtube.com/watch?v=KmK4TwwdhcY">DaVinci Resolve 17 Fusion Training - Motion Graphics in Fusion</a> · 视频 · 作者：Blackmagic Design</li>
+<li><a href="https://www.youtube.com/watch?v=HhjK2q1jHwA">The Basics of 3D in Fusion | DaVinci Resolve</a> · 视频 · 作者：Resolve Tutorials</li>
+<li><a href="https://www.youtube.com/watch?v=DucJrL-G5aE">2.5D Graphics in Davinci Resolve Fusion - Introduction to 3D Masterclass</a> · 视频 · 作者：Team 2 Films</li>
+<li><a href="https://www.youtube.com/watch?v=E1AIqtL6n5k">Finish &amp; Deliver Your Fairlight Mix | DaVinci Resolve 21 (Lesson 10)</a> · 视频 · 作者：Jason Yadlovski</li>
+<li><a href="https://www.youtube.com/watch?v=MNv4VtspAO0">DaVinci Resolve 19 Starter Guide for Beginner Colorists in 2025</a> · 视频 · 作者：Waqas Qazi</li>
+<li><a href="https://www.youtube.com/watch?v=LDqeMrZHOWA">Editing In DaVinci Resolve For iPad Start To Finish</a> · 视频 · 作者：The Edit Place</li>
+<li><a href="https://www.youtube.com/watch?v=1-5mXPEsm3k">Create Your Film Grade in DaVinci Resolve – The Ultimate Cinematic Color Grading Tutorial</a> · 视频 · 作者：KC ian</li>
+<li><a href="https://www.youtube.com/watch?v=62CmsM-ClAw">Contrast &amp; Balance: The Core of Cinematic Color Grading | Davinci Resolve Tutorial</a> · 视频 · 作者：Mediabee Color Lab</li>
+<li><a href="https://www.youtube.com/watch?v=SzttF-qnqsM">DaVinci Resolve 20 - Tutorial for Beginners in 13 MINS ! [ FULL GUIDE ]</a> · 视频 · 作者：Skills Factory</li>
+<li><a href="https://www.youtube.com/watch?v=O8sQ3xx9G3c">End Your Song The Right Way // DaVinci Resolve 17 Tutorial</a> · 视频 · 作者：Sebastian Friedrich</li>
+<li><a href="https://www.youtube.com/watch?v=fDe7G8Tz6cA">DaVinci Resolve 20 for Beginners: CRASH COURSE – Edit Your First Video Step-by-Step</a> · 视频 · 作者：Jason Yadlovski</li>
+<li><a href="https://www.youtube.com/watch?v=Xbhu8l_tH6U">3D Cinematic Animation Breakdown from Start to Finish | DaVinci Resolve</a> · 视频 · 作者：Zane Hoyer</li>
+<li><a href="https://www.youtube.com/watch?v=B3ya3MNMgLs">6 FREE Davinci Resolve Effects I Use On EVERY PROJECT!</a> · 视频 · 作者：Dunna Did It</li>
+<li><a href="https://www.youtube.com/watch?v=OsKRyMGaY28">Commercial vs. Film Color Grading | Davinci Resolve Tutorial</a> · 视频 · 作者：Artlist</li>
+<li><a href="https://www.youtube.com/watch?v=YbDRl_xugJo">NEW to DaVinci Resolve? Color Grading - Tutorial</a> · 视频 · 作者：Darren Mostyn</li>
+<li><a href="https://www.youtube.com/watch?v=XeMbZxgTVps">How to edit in Davinci Resolve Start to Finish Tutorial</a> · 视频 · 作者：That Modern Dude</li>
+<li><a href="https://www.youtube.com/watch?v=dxL7tclBlnY">How I Grade this Ad - MASTERCLASS (UK Broadcast PRO Colorist)</a> · 视频 · 作者：Darren Mostyn</li>
+<li><a href="https://www.youtube.com/watch?v=zA1qaQib4G0">Editing A Documentary - Workflow Organisation &amp; Project Setup in Davinci Resolve</a> · 视频 · 作者：Joshua Kirk</li>
+<li><a href="https://www.youtube.com/watch?v=yNUnh80TTe8">From Raw Footage to Finished Promo: Full DaVinci Resolve Tutorial</a> · 视频 · 作者：Suchin Karanth</li>
+<li><a href="https://www.youtube.com/watch?v=8uViY4Aplio">How to EDIT GOPRO FOOTAGE in DaVinci Resolve | A START to FINISH GUIDE</a> · 视频 · 作者：Great Day For A Hike</li>
+<li><a href="https://www.youtube.com/watch?v=r08M_j39klg">How I Edit a Podcast in Davinci Resolve (Start to Finish)</a> · 视频 · 作者：Joshua McCarty</li>
+<li><a href="https://www.youtube.com/watch?v=RNwucCAbc-Q">How to Color Grade like a Pro but I don’t waste your time</a> · 视频 · 作者：Andrew</li>
+<li><a href="https://www.youtube.com/watch?v=ROhAr8y1p9Y">How to Color Grade in DaVinci Resolve for BEGINNERS! (FREE Practice Footage + My Personal Tips!)</a> · 视频 · 作者：Tushar Chauhan</li>
+<li><a href="https://www.youtube.com/watch?v=NPHetyaaM5I">How To Color Grade Any Videos in DaVinci Resolve ( Start To Finish )</a> · 视频 · 作者：Luca Epifani</li>
+<li><a href="https://www.youtube.com/watch?v=UguJiz9AYM8">DaVinci Resolve 17 Tutorial for Beginners</a> · 视频 · 作者：Kevin Stratvert</li>
+<li><a href="https://www.youtube.com/watch?v=3mo_vgKfYCU">Learn DaVinci Resolve in JUST 10 MINUTES!</a> · 视频 · 作者：Casey Faris</li>
+<li><a href="https://www.youtube.com/watch?v=5y-1u7bd6Rs">Color Grading Made EASY | Davinci Resolve 20 Tutorial</a> · 视频 · 作者：Marc Taraz Steiner</li>
+<li><a href="https://www.youtube.com/watch?v=-pc1K3PAoIY">Editing a Gaming Montage From Start to Finish | DaVinci Resolve</a> · 视频 · 作者：Fuzzy Tutorials</li>
+<li><a href="https://www.youtube.com/watch?v=45z60vnPOBw">Emulating 16mm or 35mm Film // Color Grading Tutorial</a> · 视频 · 作者：serr</li>
+<li><a href="https://www.youtube.com/watch?v=jK_nYq4ZpgY">How to Color Grade in DaVinci Resolve for Beginners!</a> · 视频 · 作者：Think Media</li>
+<li><a href="https://www.youtube.com/watch?v=-k87m157X4I">5 Color Grading Secrets That Make Pro Filmmakers Stand Out</a> · 视频 · 作者：Dante Pascarella</li>
+<li><a href="https://www.youtube.com/watch?v=uWIwXH8DfdU">DaVinci Resolve 17 New Features Overview - Tutorial | Start to Finish</a> · 视频 · 作者：Waqas Qazi</li>
+<li><a href="https://www.youtube.com/watch?v=udVtG5jD2H0">How to Grade S-Log3 in DaVinci Resolve | Sony FX3 Tutorial for CINEMATIC Color! (DOWNLOAD Footage)</a> · 视频 · 作者：Kyle White</li>
+<li><a href="https://www.youtube.com/watch?v=sh5MEb5cX1M">FAST, EASY &amp; FREE! How to Edit a CINEMATIC Video in DaVinci Resolve 19 [Beginners Tutorial]</a> · 视频 · 作者：Joris Hermans</li>
+<li><a href="https://www.youtube.com/watch?v=dZPeB0ztjn4">DaVinci Resolve for iPad Editing Tutorial (Beginners Guide)</a> · 视频 · 作者：Collin Michael</li>
+<li><a href="https://www.youtube.com/watch?v=QK6pAiaiXO4">The Only Color Grading Guide You Need | DaVinci Resolve for Beginners</a> · 视频 · 作者：Graham Hunt</li>
+<li><a href="https://www.youtube.com/watch?v=wVU73cdK4yM">DaVinci Resolve Music Video Editing | Full Masterclass START TO FINISH</a> · 视频 · 作者：God_Send MixedMedia</li>
+<li><a href="https://www.youtube.com/watch?v=MTEKhLBxBtY">Davinci Resolve 12 Basics Part 5 of 6 Finishing, Aspect Ratios, Sharpening, &amp; Vignettes</a> · 视频 · 作者：chinfat</li>
+<li><a href="https://www.youtube.com/watch?v=eSoNI8bTpFA">Save Hard Drive Space! - DaVinci Resolve 17 Media Management Tutorial</a> · 视频 · 作者：Creative Video Tips</li>
+<li><a href="https://www.youtube.com/watch?v=QB_GKc6LqIM">DaVinci Resolve Colour Grading Tutorial (Start to Finish for Beginners)</a> · 视频 · 作者：Ben Claremont</li>
+<li><a href="https://www.youtube.com/watch?v=cpN9HFk3ps4">DaVinci Resolve: Beginner's Guide to Video Editing (Start to Finish)</a> · 视频 · 作者：Jared Mallon</li>
+<li><a href="https://www.youtube.com/watch?v=HbdESEtlKfI">Color Correction in DaVinci Resolve: A Walkthrough</a> · 视频 · 作者：B&amp;H Photo Video Pro Audio</li>
+<li><a href="https://www.youtube.com/watch?v=ReYsGTwHHcw">How to Edit Shorts &amp; Reels in DaVinci Resolve (Start to Finish)</a> · 视频 · 作者：Think Media</li>
+<li><a href="https://www.youtube.com/watch?v=pzIhX5AoVgU">How to edit in Davinci Resolve 16 - Start to Finish Tutorial</a> · 视频 · 作者：That Modern Dude</li>
+<li><a href="https://www.youtube.com/watch?v=s5P8gKCXRFo">My Start-to-Finish DaVinci Resolve Quick-Start Tutorial for Beginners</a> · 视频 · 作者：Joris Hermans</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

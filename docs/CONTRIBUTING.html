@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CONTRIBUTING.md · AI Skill Tree 中文版</title>
+<meta name="description" content="&gt; 本文是英文原版贡献指南的中文版，英文原版见 CONTRIBUTING.en.md。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="index.html">首页</a><a href="index.html#从这里开始">从这里开始</a><a href="index.html#浏览主题">全部主题</a><a href="translations/index.html">中英对照表</a><a href="CONTRIBUTING.html">参与贡献</a><a href="README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<article class="md">
+<p><a name="top"></a><img src="assets/contributing-2.png" alt="为 AI Skill Tree 做贡献" /></p>
+<p><a href="index.html">首页</a> · <a href="index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="#%E6%88%91%E4%BB%AC%E7%9C%8B%E9%87%8D%E4%BB%80%E4%B9%88">质量清单</a> · <a href="#%E5%AE%A1%E6%A0%B8%E4%B8%8E%E5%90%88%E5%B9%B6">审核流程</a></p>
+<blockquote>
+<p>本文是英文原版贡献指南的中文版，英文原版见 <a href="CONTRIBUTING.en.html">CONTRIBUTING.en.md</a>。</p>
+</blockquote>
+<p><strong>刚接触 GitHub？</strong> 登录后点击仓库顶部的 <strong>Issues</strong> 标签页即可。Issue 是发给维护者的公开消息，你不需要编辑任何文件就能推荐资源。</p>
+<p>最简单的帮忙方式，是分享一个你实际用过的资源，并告诉我们你用它做了什么、学到了什么。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>你的情况</th>
+  <th>从这里开始</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>有一个有用的链接，两分钟空闲</td>
+  <td><a href="#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐一个链接</a></td>
+</tr>
+<tr>
+  <td>发现失效链接、重复条目或错误难度</td>
+  <td><a href="#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">修正条目</a></td>
+</tr>
+<tr>
+  <td>已经准备好链接，想自己添加</td>
+  <td><a href="#%E7%BC%96%E8%BE%91%E7%9B%AE%E5%BD%95">编辑目录</a></td>
+</tr>
+<tr>
+  <td>写了一份实操教程</td>
+  <td><a href="#%E6%92%B0%E5%86%99%E6%8C%87%E5%8D%97">撰写指南</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="推荐一个链接">推荐一个链接</h2>
+<ol>
+<li>打开相关<a href="index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">主题</a>，选择最贴近的技能。先在页面里搜索标题或 URL，确认没有重复。</li>
+<li>选择 <strong>Issues → New issue → Suggest a resource</strong>（推荐资源）。粘贴原始 URL 和技能页面；如果拿不准放在哪个技能下，说明读者能学到什么。</li>
+<li>标题可以写成“为运行 Ollama 添加一篇入门教程”这样的句子。说明你尝试了什么、是否收费、是否需要登录。如果你与发布者没有关系，填写“None”。点击 <strong>Create</strong> 提交。</li>
+</ol>
+<p>例如：“我用这篇教程把本地模型接入了 Python 脚本。第一个示例无需云端 API Key 就能打印回复，但需要先启动 Ollama。”</p>
+<p>如果已经提交了 issue，就不必再提 pull request。</p>
+<h2 id="修正条目">修正条目</h2>
+<p>选择 <strong>Issues → New issue → Report a catalog problem</strong>（报告目录问题）。请写明技能页面、当前标题以及发生了什么：页面迁移请附上新 URL（如果找到了），重复条目请同时给出两条记录。仅有登录提示或地区限制并不能证明页面已失效。</p>
+<p>更习惯提 pull request？可以直接原位修正现有记录；如果要把条目移到其他技能下，请在同一次修改中删除旧条目。</p>
+<h2 id="我们看重什么">我们看重什么</h2>
+<ul>
+<li>直接链接到原始文档、论文、代码仓库、视频或教程。保留必要的标识符（例如 YouTube 视频 ID），去掉推荐码和跟踪参数。</li>
+<li>在未登录的浏览器中检查链接，并在 issue 或 pull request 中说明访问限制。切勿分享临时下载链接、凭据或私人文件。</li>
+<li>按主要学习目标归入一个技能。例如，用编程助手搭建 MCP 服务器的教程应归入 AG-201。</li>
+<li>使用发布者原标题和公开作者署名。避免营销式夸大、复制付费墙内容或批量堆砌链接；也欢迎分享自己的作品，但请说明利益关系。</li>
+<li>新增主题或大批量导入时，请先在 issue 里发起讨论，给出几个示例以及它们填补的空白。</li>
+</ul>
+<h2 id="编辑目录">编辑目录</h2>
+<p>这条路径是可选的。<strong>Fork</strong> 是仓库的副本，<strong>branch</strong>（分支）用来收拢你的修改，<strong>pull request</strong> 则请维护者审核并合并。如果你不想走这些流程，直接<a href="#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐一个链接</a>即可。</p>
+<p>Fork 仓库并创建一个分支。在 <a href="https://github.com/paipiange2/china/tree/main/browse/">browse</a> 下找到对应技能，并在 <a href="https://github.com/paipiange2/china/tree/main/resources/">resources</a> 下找到同路径的 JSON 文件。例如 <a href="browse/agents/ag-101.html">AG-101</a> 来自 <a href="https://github.com/paipiange2/china/blob/main/resources/agents/ag-101.json">ag-101.json</a>。</p>
+<p>在 <code>resources</code> 数组末尾追加一个对象，并在前一个对象后补上逗号。下面的示例已存在于 AG-101，请换成你自己的 URL。</p>
+<pre><code class="language-json">{
+  &quot;title&quot;: &quot;Welcome to the Training Agents course · Hugging Face&quot;,
+  &quot;type&quot;: &quot;Course&quot;,
+  &quot;url&quot;: &quot;https://huggingface.co/learn/training-agents-course&quot;,
+  &quot;level&quot;: 1
+}
+</code></pre>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>字段</th>
+  <th>规则</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>title</code></td>
+  <td>必填。使用原始标题。</td>
+</tr>
+<tr>
+  <td><code>url</code></td>
+  <td>必填。唯一的公开 HTTPS 地址。</td>
+</tr>
+<tr>
+  <td><code>type</code></td>
+  <td>必填。取值为 <code>Article</code>、<code>Course</code>、<code>Docs</code>、<code>Paper</code>、<code>Repo</code>、<code>Tool</code>、<code>Video</code>、<code>X</code> 之一。</td>
+</tr>
+<tr>
+  <td><code>level</code></td>
+  <td>1 到 4 的整数。不确定可省略，条目会出现在“未分级”下。</td>
+</tr>
+<tr>
+  <td><code>author</code></td>
+  <td>可选。创作者或机构的公开名称。</td>
+</tr>
+</tbody>
+</table></div>
+<p>难度等级按读者<strong>开始之前</strong>需要具备的能力来选。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>等级</th>
+  <th>前置要求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1 · 入门</td>
+  <td>零基础也能跟着做下来。</td>
+</tr>
+<tr>
+  <td>2 · 进阶</td>
+  <td>了解基本工作流程，能修改示例。</td>
+</tr>
+<tr>
+  <td>3 · 高级</td>
+  <td>能独立调试系统或评估方案取舍。</td>
+</tr>
+<tr>
+  <td>4 · 专家</td>
+  <td>需要专业知识才能复现研究或实现复杂方法。</td>
+</tr>
+</tbody>
+</table></div>
+<p>在仓库根目录用 Python 3.10 或更高版本运行以下命令，无需安装任何软件包。</p>
+<pre><code class="language-sh">python3 scripts/catalog.py
+python3 scripts/catalog.py --check
+git diff --stat
+</code></pre>
+<p>提交 JSON、重新生成的 <code>browse/</code> 页面，以及更新后的 README 统计数。生成脚本会覆盖对技能页面的手工修改。校验会拦截格式错误的记录、重复的 URL 字符串和过期页面，但不会访问外部网站，也无法识别所有等价 URL。</p>
+<h2 id="撰写指南">撰写指南</h2>
+<ol>
+<li>把<a href="articles/TEMPLATE.html">文章模板</a>复制到 <code>articles/&lt;主题&gt;/&lt;短标题&gt;.md</code>，例如 <code>articles/agents/test-a-tool-call.md</code>；文件名使用小写单词并以连字符分隔。</li>
+<li>用中文撰写（英文投稿也欢迎）。写明技能、目标读者和最终成果，包含环境准备、费用、测试过的版本、可复现的示例以及判断是否成功的方法。</li>
+<li>注明素材来源，只使用有权分享的内容。从示例和截图中移除个人信息与密钥；如需署名，请提供公开署名。</li>
+<li>在<a href="articles/index.html">文章索引</a>中加上相对链接，并在 GitHub 上预览 Markdown，再按步骤在干净环境中重跑一遍。</li>
+</ol>
+<p>如果文章发布在其他站点，请把它作为 <code>Article</code> 类型的资源链接提交。</p>
+<h2 id="审核与合并">审核与合并</h2>
+<p>向 <code>main</code> 分支提交 pull request，标题要聚焦，例如 <code>为 AG-201 添加 MCP 调试教程</code>。说明你测试了什么、关联相关 issue，并披露利益关系。</p>
+<p>维护者会检查相关性、原创性、访问条件与归类是否合适，可能会要求缩小修改范围、建议已有的技能或拒绝重复内容。请在同一分支继续更新。合并后贡献即进入本仓库；发布到网站是单独的步骤。</p>
+<h2 id="贡献条款">贡献条款</h2>
+<p>提交原创作品即表示你同意以 <a href="https://github.com/paipiange2/china/blob/main/LICENSE">MIT + NO CLAUDE (MITNC-1.0)</a> 许可证共享该作品。只提交你有权授权的作品；对于他人的文章或视频，请分享原始链接并注明创作者。</p>
+<p><a href="#top">返回顶部</a> · <a href="index.html">回到 AI Skill Tree</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="assets/site.js"></script>
+</body>
+</html>

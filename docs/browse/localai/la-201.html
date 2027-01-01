@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>笔记本上的微调与 LoRA · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="笔记本上的微调与-lora">笔记本上的微调与 LoRA</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (59)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (111)</a> · <a href="#%E9%AB%98%E7%BA%A7">高级 (248)</a> · <a href="#%E4%B8%93%E5%AE%B6">专家 (394)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (162)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/package_reference/auto_class.md">AutoPeftModels</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/guides/peft_model_config.md">PEFT configurations and models</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/install.md">Installation</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/datasets/blob/main/README.md">datasets</a> · 仓库 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/dataset-viewer/blob/main/README.md">dataset-viewer</a> · 仓库 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/datatrove/blob/main/README.md">datatrove</a> · 仓库 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/package_reference/lora.md">LoRA</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/package_reference/config.md">Configuration</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/clis.md">Command Line Interfaces (CLIs)</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/community_tutorials.md">Community Tutorials</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/deepspeed_integration.md">DeepSpeed Integration</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/rapidfire_integration.md">RapidFire AI Integration</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/example_overview.md">Examples</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/experimental_overview.md">Experimental</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/kernels_hub.md">Kernels Hub Integration and Usage</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/lora_without_regret.md">LoRA Without Regret</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/trackio_integration.md">Trackio Integration</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/unsloth_integration.md">Unsloth Integration</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/usage_stats.md">Usage Stats Collection</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/vllm_integration.md">vLLM Integration</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/HEAD/docs/source/guides/peft_integrations.md">PEFT integrations</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/quickstart.md">Quickstart</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/grpo_trainer.md">GRPO Trainer</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/HEAD/docs/source/developer_guides/contributing.md">Contribute to PEFT</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/HEAD/docs/source/quicktour.md">Quicktour</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/auto_round.md">AutoRound</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/llm_tutorial.md">Text generation</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/compile.md">Compile a model</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/compressed_tensors.md">compressed-tensors</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/concept_guide.md">Quantization concepts</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/contribute.md">Contribute</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/dequantize.md">Dequantize a model</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/fouroversix.md">Four Over Six</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/fp_quant.md">FP-Quant</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/selecting.md">Choose a method</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/skip_modules.md">Keep modules in full precision</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/overview.md">Overview</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/optimum/blob/HEAD/docs/source/quicktour.mdx">Quick tour</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/how_to/batch_sizes.mdx">Batch sizes for Inference</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/how_to/classification_heads.mdx">Classification heads</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/how_to/knowledge_distillation.mdx">Knowledge Distillation</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/how_to/model_cards.mdx">Model Cards</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/how_to/multilabel.mdx">Multilabel Text Classification</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/how_to/zero_shot.mdx">Zero-shot Text Classification</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/how_to/v1.0.0_migration_guide.mdx">SetFit v1.0.0 Migration Guide</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/conceptual_guides/setfit.mdx">Sentence Transformers Finetuning (SetFit)</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/how_to/absa.mdx">SetFit for Aspect Based Sentiment Analysis</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/conceptual_guides/sampling_strategies.mdx">SetFit Sampling Strategies</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/how_to/callbacks.mdx">Callbacks</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/tutorials/onnx.mdx">Efficiently run SetFit Models with Optimum</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/TYH-labs/unsloth-buddy">unsloth-buddy</a> · 仓库 · 作者：TYH-labs</li>
+<li><a href="https://huggingface.co/blog/4bit-transformers-bitsandbytes">Making LLMs even more accessible with bitsandbytes, 4-bit quantization and QLoRA</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/accelerated-inference">How we sped up transformer inference 100x for 🤗 API customers</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/diffusers-quantization">Exploring Quantization Backends in Diffusers</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/embedding-quantization">Binary and Scalar Embedding Quantization for Significantly Faster &amp; Cheaper Retrieval</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://github.com/wpydcr/LLM-Kit">LLM-Kit</a> · 仓库</li>
+<li><a href="https://github.com/Lightning-AI/litgpt">litgpt</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2205.15437">AMED: Automatic Mixed-Precision Quantization for Edge Devices</a> · 论文 · 作者：Moshe Kimhi</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-25-05404/article_deploy/sensors-25-05404-v2.pdf?version=1756780499">LoRA-INT8 Whisper: A Low-Cost Cantonese Speech Recognition Framework for Edge Devices</a> · 论文 · 作者：Lusheng Zhang</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/developer_guides/memory_efficient_training.md">Memory Efficient Training</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/developer_guides/quantization.md">Quantization</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/package_reference/adalora.md">AdaLoRA</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/main/docs/source/chat_templates.md">Chat Templates</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/main/docs/source/data_utils.md">Data Utilities</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/main/docs/source/chat_template_utils.md">Chat template utilities</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/ml-explore/mlx-lm/blob/main/README.md">mlx-lm</a> · 仓库 · 作者：ml-explore</li>
+<li><a href="https://github.com/ml-explore/mlx-examples/blob/main/README.md">mlx-examples</a> · 仓库 · 作者：ml-explore</li>
+<li><a href="https://github.com/Blaizzy/mlx-vlm/blob/main/README.md">mlx-vlm</a> · 仓库 · 作者：Blaizzy</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/package_reference/ia3.md">IA3</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/package_reference/vera.md">VeRA: Vector-based Random Matrix Adaptation</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/main/docs/source/dataset_formats.md">Dataset formats and types</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/main/docs/source/sft_trainer.md">SFT Trainer</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/ml-explore/mlx/blob/main/README.md">mlx</a> · 仓库 · 作者：ml-explore</li>
+<li><a href="https://github.com/ml-explore/mlx-swift/blob/main/README.md">mlx-swift</a> · 仓库 · 作者：ml-explore</li>
+<li><a href="https://learn.microsoft.com/en-us/training/modules/intro-to-copilots-for-startups/">Introduction to building copilots for startups - Training | Microsoft Learn</a> · 课程</li>
+<li><a href="https://learn.microsoft.com/en-us/training/modules/navigation-canvas-app/">Navigation in a canvas app in Power Apps - Training | Microsoft Learn</a> · 课程</li>
+<li><a href="https://learn.microsoft.com/en-us/training/modules/explore-analyze-data-with-python/">Explore and analyze data with Python - Training | Microsoft Learn</a> · 课程</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/customization.md">Training customization</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/amd_gpus.md">Training on AMD GPUs</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/aws_trainium.md">Training on AWS Trainium</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/jobs_training.md">Training with Jobs</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/long_context_training.md">Training Beyond 1M Tokens</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/openenv.md">OpenEnv Integration for Training LLMs with Environments</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/distributing_training.md">Distributing Training</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/reducing_memory_usage.md">Reducing Memory Usage</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/speeding_up_training.md">Speeding Up Training</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/HEAD/docs/source/use_model.md">Use model after training</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/basic_tutorials/tpu.md">TPU training</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/big_model_inference.md">Loading big models into memory</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/training_tpu.md">Training on TPUs</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/low_precision_training.md">Low precision training methods</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/model_size_estimator.md">Model memory estimator</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/intel_cpu.md">Training on Intel CPU</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/mps.md">Accelerated PyTorch Training on Mac</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/llm_tutorial_optimization.md">Optimizing LLMs for Speed and Memory</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://huggingface.co/blog/async-rl-training-landscape">Keep the Tokens Flowing: Lessons from 16 Open-Source RL Libraries</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/accelerate-nd-parallel">Accelerate ND-Parallel: A guide to Efficient Multi-GPU Training</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/accelerate-deepspeed">Accelerate Large Model Training using DeepSpeed</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/collaborative-training">Deep Learning over the Internet: Training Language Models Collaboratively</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://github.com/severian42/Vodalus-Expert-LLM-Forge">Vodalus-Expert-LLM-Forge</a> · 仓库 · 作者：severian42</li>
+<li><a href="https://github.com/AGI-Edgerunners/LLM-Adapters">LLM-Adapters</a> · 仓库 · 作者：AGI-Edgerunners</li>
+<li><a href="https://articlegateway.com/journals/index.php/AJM/article/download/7891/7443/13124">Optimizing Large Language Models for Resource-Constrained Environments: A Parameter-Efficient Approach Using QLoRA and Prompt Tuning</a> · 论文 · 作者：Shivay Shakti</li>
+<li><a href="https://www.youtube.com/watch?v=yOcUCnLgvt8">Apple MLX Fine Tuning Guide</a> · 视频 · 作者：Chris Hay</li>
+<li><a href="https://www.youtube.com/watch?v=DuCGcvkTtfw">Apple MLX Tutorial: Fine-Tune an LLM on Your Mac (QLoRA)</a> · 视频 · 作者：RainyTech</li>
+<li><a href="https://docs.pytorch.org/torchtune/stable/tutorials/lora_finetune.html">Fine-Tuning Llama2 with LoRA - torchtune 0.6 documentation</a> · 课程 · 作者：PyTorch</li>
+<li><a href="https://docs.pytorch.org/torchtune/stable/tutorials/qlora_finetune.html">Fine-Tuning Llama2 with QLoRA - torchtune 0.6 documentation</a> · 课程 · 作者：PyTorch</li>
+<li><a href="https://github.com/havietisov/lit-gpt/blob/main/tutorials/finetune_lora.md">lit-gpt/tutorials/finetune_lora.md at main · havietisov/lit-gpt</a> · 文档 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://huggingface.co/docs/peft/main/en/task_guides/token-classification-lora">LoRA for token classification · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+<li><a href="https://github.com/Md-Emon-Hasan/All-LLM-Fine-Funing-Methods">Md-Emon-Hasan/All-LLM-Fine-Funing-Methods</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://github.com/ml-explore/mlx-examples/tree/main/lora">mlx-examples/lora at main · ml-explore/mlx-examples</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://huggingface.co/docs/peft/main/en/task_guides/ptuning-seq-classification">P-tuning for sequence classification · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+<li><a href="https://keras.io/examples/keras_recipes/parameter_efficient_finetuning_of_gemma_with_lora_and_qlora/">Parameter-efficient fine-tuning of Gemma with LoRA and QLoRA</a> · 课程 · 作者：Keras</li>
+<li><a href="https://keras.io/examples/nlp/parameter_efficient_finetuning_of_gpt2_with_lora/">Parameter-efficient fine-tuning of GPT-2 with LoRA</a> · 课程 · 作者：Keras</li>
+<li><a href="https://www.youtube.com/watch?v=XpoKB3usmKc">QLoRA-How to Fine-tune an LLM on a Single GPU (w/ Python Code)</a> · 视频 · 作者：Shaw Talebi</li>
+<li><a href="https://github.com/sattarrasouli/finetune-mlx">sattarrasouli/finetune-mlx: QLoRA fine-tuning on Apple Silicon with MLX-LM</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://github.com/sdburde/llm-finetune-lab">sdburde/llm-finetune-lab</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://www.youtube.com/watch?v=KAEs-wjsU8Q">Fine-Tune Qwen 2.5 on Your Mac with MLX-The Complete Workflow</a> · 视频 · 作者：Aditya Bharti</li>
+<li><a href="https://www.youtube.com/watch?v=YxiEzU7nyiA">Fine-Tune Your Own LLM Locally | Llama 3.2 3B + LoRA + QLoRA</a> · 视频 · 作者：Vivek Pol</li>
+<li><a href="https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LORA.md">Fine-Tuning with LoRA or QLoRA</a> · 文档 · 作者：MLX team</li>
+<li><a href="https://www.youtube.com/watch?v=3PIqhdRzhxE">Local LLM Fine-tuning on Mac (M1 16GB)</a> · 视频 · 作者：Shaw Talebi</li>
+<li><a href="https://docs.pytorch.org/torchtune/stable/tutorials/llama3.html">Meta Llama3 in torchtune - torchtune 0.6 documentation</a> · 课程 · 作者：PyTorch</li>
+<li><a href="https://bsc-iitm.github.io/data-science-lab/week-5/W5_L2_FineTuningGPT2.html">w5_l2_finetuninggpt2 - Data Science Lab</a> · 课程 · 作者：IIT Madras</li>
+<li><a href="https://github.com/Dolmaa24/mlxtuner">Dolmaa24/mlxtuner</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://zhubert.com/intro-to-transformers/fine-tuning-a-transformer/try-it/">Try It Yourself - An Introduction to Transformers</a> · 课程 · 作者：Zach Hubert</li>
+<li><a href="https://huggingface.co/docs/trl/main/en/sft_trainer">SFT Trainer · Hugging Face</a> · 文档 · 作者：Авторы руководства</li>
+<li><a href="https://docs.pytorch.org/torchtune/stable/tutorials/qat_finetune.html">Fine-Tuning Llama3 with QAT - torchtune 0.6 documentation</a> · 课程 · 作者：PyTorch</li>
+<li><a href="https://huggingface.co/docs/trl/main/en/dpo_trainer">DPO Trainer · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+<li><a href="https://docs.pytorch.org/torchtune/stable/tutorials/e2e_flow.html">End-to-End Workflow with torchtune - torchtune 0.6 documentation</a> · 课程 · 作者：PyTorch</li>
+<li><a href="https://huggingface.co/docs/trl/main/en/grpo_trainer">GRPO Trainer · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+<li><a href="https://docs.pytorch.org/ao/stable/eager_tutorials/finetuning.html">(Part 2) Fine-tuning with QAT, QLoRA, and float8 - torchao 0.17 documentation</a> · 课程 · 作者：Авторы руководства</li>
+<li><a href="https://huggingface.co/docs/trl/main/en/kto_trainer">KTO Trainer · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/learn/cookbook/function_calling_fine_tuning_llms_on_xlam">Fine-tuning LLMs for Function Calling with xLAM Dataset · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+<li><a href="https://blog.jetbrains.com/pycharm/2025/08/fine-tuning-and-deploying-gpt-models-using-hugging-face-transformers/">A Practical Guide to Fine-Tuning and Deploying GPT Models Using Hugging Face Transformers - The JetBrains Blog</a> · 课程 · 作者：JetBrains</li>
+<li><a href="https://github.com/NVIDIA/RTX-AI-Toolkit/blob/main/tutorial-llama3-finetune.md">RTX-AI-Toolkit/tutorial-llama3-finetune.md at main · NVIDIA/RTX-AI-Toolkit</a> · 课程 · 作者：Авторы руководства</li>
+<li><a href="https://github.com/ArkaSanka/lora-finetune-mlx">ArkaSanka/lora-finetune-mlx</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://github.com/Cyr-Ch/lora-qlora-101">Cyr-Ch/lora-qlora-101</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://github.com/basantapokharel/tinyllama-alpaca-instruction-finetuning">basantapokharel/tinyllama-alpaca-instruction-finetuning</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://docs.pytorch.org/torchtune/stable/tutorials/chat.html">Fine-Tuning Llama3 with Chat Data - torchtune 0.6 documentation</a> · 课程 · 作者：PyTorch</li>
+<li><a href="https://huggingface.co/learn/cookbook/rapidfire_sft_multiconfig_training">20x Faster TRL Fine-tuning with RapidFire AI · Hugging Face</a> · 课程 · 作者：Авторы руководства</li>
+<li><a href="https://blog.lewagon.com/skills/how-to-finetune-your-own-llm/">How to finetune your own LLM | Blog Le Wagon</a> · 课程 · 作者：Le Wagon</li>
+<li><a href="https://docs.axolotl.ai/docs/mixed_precision.html">Mixed Precision Training - Axolotl</a> · 文档 · 作者：Авторы руководства</li>
+<li><a href="https://github.com/agentdynarq/llm-finetune-lab">agentdynarq/llm-finetune-lab</a> · 仓库 · 作者：Авторы руководства</li>
+<li><a href="https://github.com/Ademo93/qlora-finetuning-lab">Ademo93/qlora-finetuning-lab</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://github.com/once27/fine-tuining">once27/fine-tuining</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://github.com/smile-rr/fine-tuning">smile-rr/fine-tuning: LoRA &amp; QLoRA fine-tuning guide with LLaMA Factory Web UI and interactive Jupyter notebook</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://github.com/toluwee/gpt2-fine-tuning-guide">toluwee/gpt2-fine-tuning-guide</a> · 仓库 · 作者：Toluwee</li>
+<li><a href="https://learn.microsoft.com/en-us/azure/databricks/machine-learning/ai-runtime/examples/tutorials/sgc-finetune-llama-unsloth">Finetune Llama-3.2-3B with Unsloth - Azure Databricks | Microsoft Learn</a> · 课程 · 作者：Авторы руководства</li>
+<li><a href="https://unsloth.ai/docs/blog/fine-tuning-llms-with-blackwell-rtx-50-series-and-unsloth">Fine-tuning LLMs with Blackwell, RTX 50 series &amp; Unsloth | Unsloth Documentation</a> · 文章 · 作者：Авторы руководства</li>
+<li><a href="https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/lora-hyperparameters-guide">LoRA fine-tuning Hyperparameters Guide | Unsloth Documentation</a> · 文档 · 作者：Unsloth</li>
+<li><a href="https://www.youtube.com/watch?v=OOj94MtVhVM">How to Fine-Tune AI Models on MacBook — MLX Tutorial. | Trained Gemma 4 on My MacBook in 5 Minutes</a> · 视频 · 作者：Aman Raj</li>
+<li><a href="https://www.learnhuggingface.com/notebooks/hugging_face_llm_full_fine_tune_tutorial">Fully Fine-tune a Small Language Model with Hugging Face Tutorial – Learn Hugging Face 🤗</a> · 课程 · 作者：Daniel Bourke</li>
+<li><a href="https://github.com/huggingface/peft/tree/main/examples/KappaTune">Kappatune</a> · 仓库 · 作者：Hugging Face</li>
+<li><a href="https://github.com/AnshChoudhary/finetuning-Llama2-7b">GitHub - AnshChoudhary/finetuning-Llama2-7b: Fine-tuning the LLaMA 2-7B model (7 billion parameters) using QLoRA technique on a T4 GPU with 16 GB of VRAM. · GitHub</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://unsloth.ai/docs/get-started/fine-tuning-llms-guide">Fine-tuning LLMs Guide | Unsloth Documentation</a> · 课程 · 作者：Unsloth</li>
+<li><a href="https://huggingface.co/learn/llm-course/chapter7/2">Token classification · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+<li><a href="https://docs.axolotl.ai/docs/lora.html">LoRA – Axolotl</a> · 文档 · 作者：Axolotl</li>
+<li><a href="https://github.com/tsmatz/finetune_llm_with_lora">GitHub - tsmatz/finetune_llm_with_lora: Fine-tuning LLM with LoRA (Low-Rank Adaptation) from scratch (Oct 2023) · GitHub</a> · 仓库 · 作者：Авторы проекта GitHub</li>
+<li><a href="https://docs.axolotl.ai/docs/fsdp_qlora.html">FSDP + QLoRA – Axolotl</a> · 文档 · 作者：Axolotl</li>
+<li><a href="https://docs.axolotl.ai/docs/dataset-formats/inst_tune.html">Instruction Tuning – Axolotl</a> · 文档 · 作者：Axolotl</li>
+<li><a href="https://huggingface.co/learn/llm-course/en/chapter11/4">LoRA (Low-Rank Adaptation) · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+<li><a href="https://unsloth.ai/docs/blog/quantization-aware-training-qat">Quantization-Aware Training (QAT) | Unsloth Documentation</a> · 文章 · 作者：Авторы руководства</li>
+<li><a href="https://unsloth.ai/docs/blog/3x-faster-training-packing">3x Faster LLM Training with Unsloth Kernels + Packing | Unsloth Documentation</a> · 文章 · 作者：Авторы руководства</li>
+<li><a href="https://docs.axolotl.ai/docs/lora_optims.html">LoRA Optimizations – Axolotl</a> · 文档 · 作者：Авторы руководства</li>
+<li><a href="https://docs.axolotl.ai/docs/training_stability.html">Training Stability &amp; Debugging – Axolotl</a> · 文档 · 作者：Авторы руководства</li>
+<li><a href="https://docs.axolotl.ai/docs/choosing_method.html">Which Fine-Tuning Method Should I Use? – Axolotl</a> · 文档 · 作者：Авторы руководства</li>
+<li><a href="https://modal.com/blog/lora-qlora">LoRA vs. QLoRA: Efficient fine-tuning techniques for LLMs</a> · 文章 · 作者：Авторы руководства</li>
+<li><a href="https://huggingface.co/docs/peft/main/en/developer_guides/low_level_api">Adapter injection · Hugging Face</a> · 文档 · 作者：Авторы руководства</li>
+<li><a href="https://huggingface.co/docs/peft/main/en/developer_guides/troubleshooting">Troubleshooting · Hugging Face</a> · 文档 · 作者：Авторы руководства</li>
+<li><a href="https://huggingface.co/docs/peft/main/en/developer_guides/checkpoint">PEFT checkpoint format · Hugging Face</a> · 文档 · 作者：Авторы руководства</li>
+<li><a href="https://huggingface.co/docs/trl/main/en/lora_without_regret">LoRA Without Regret · Hugging Face</a> · 文档 · 作者：Авторы руководства</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="高级">高级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://github.com/huggingface/trl/blob/main/docs/source/dpo_trainer.md">DPO Trainer</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/main/docs/source/cpo_trainer.md">CPO Trainer</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/main/docs/source/kto_trainer.md">KTO Trainer</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/main/docs/source/basic_tutorials/launch.md">Launching Accelerate scripts</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/main/docs/source/basic_tutorials/execution.md">Execution process</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/developer_guides/checkpoint.md">PEFT checkpoint format</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/developer_guides/mixed_models.md">Mixed adapter types</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/developer_guides/low_level_api.md">Adapter injection</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/hiyouga/LLaMA-Factory/blob/main/README.md">LLaMA-Factory</a> · 仓库 · 作者：hiyouga</li>
+<li><a href="https://github.com/axolotl-ai-cloud/axolotl/blob/main/README.md">axolotl</a> · 仓库 · 作者：axolotl-ai-cloud</li>
+<li><a href="https://github.com/huggingface/trl/blob/main/docs/source/orpo_trainer.md">ORPO Trainer</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/main/docs/source/basic_tutorials/notebook.md">Launching distributed training from Jupyter Notebooks</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/main/docs/source/basic_tutorials/troubleshooting.md">Troubleshoot</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/developer_guides/model_merging.md">Model merging</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/developer_guides/troubleshooting.md">Troubleshooting</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/tloen/alpaca-lora/blob/main/README.md">alpaca-lora</a> · 仓库 · 作者：tloen</li>
+<li><a href="https://github.com/karpathy/nanoGPT/blob/master/README.md">nanoGPT</a> · 仓库 · 作者：karpathy</li>
+<li><a href="https://learn.microsoft.com/en-us/training/modules/aaai-design-advanced-prompt-production-agents/">Design Advanced Prompting Strategies for Production AI Agents - Training | Microsoft Learn</a> · 课程</li>
+<li><a href="https://github.com/huggingface/peft/blob/HEAD/docs/source/accelerate/deepspeed.md">DeepSpeed</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/HEAD/docs/source/accelerate/fsdp.md">Fully Sharded Data Parallel</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/HEAD/docs/source/methods/overview.md">Parameter efficient fine-tuning methods</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/fsdp1_vs_fsdp2.md">FSDP1 vs FSDP2</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/gradient_synchronization.md">Gradient synchronization</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/fsdp_and_deepspeed.md">FSDP vs DeepSpeed</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/deferring_execution.md">Executing and deferring jobs</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/context_parallelism.md">Context Parallel in 🤗`accelerate`</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/internal_mechanism.md">Accelerate's internal mechanisms</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/performance.md">Comparing performance across distributed setups</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/basic_tutorials/migration.md">Add Accelerate to your code</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/compilation.md">Compilation</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/package_reference/cli.md">The Command Line</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/explore.md">Start Here!</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/distributed_inference.md">Distributed inference</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/gaudi.md">Intel Gaudi</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/gradient_accumulation.md">Performing gradient accumulation with Accelerate</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/local_sgd.md">Using Local SGD with Accelerate</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/megatron_lm.md">Megatron-LM</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/profiler.md">Profiler</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/sagemaker.md">Amazon SageMaker</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/quantization.md">Model quantization</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/tracking.md">Experiment trackers</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/deepspeed_multiple_model.md">Using multiple models with DeepSpeed</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/big_modeling.md">Big Model Inference</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/ddp_comm_hook.md">DDP Communication Hooks</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/package_reference/utilities.md">Utility functions and classes</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/usage_guides/checkpoint.md">Checkpointing</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/HEAD/docs/source/concept_guides/sequence_parallelism.md">Sequence parallel in 🤗`accelerate`</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/openai/openai-cookbook/blob/HEAD/examples/gpt-oss/fine_tuning/README.md">Fine-tuning a Multilingual Reasoner with Hugging Face</a> · 文档 · 作者：openai</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/save.md">Save and share a model</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/setfit/blob/HEAD/docs/source/en/how_to/hyperparameter_optimization.mdx">Hyperparameter Optimization</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/hiyouga/LlamaFactory">LlamaFactory</a> · 仓库 · 作者：hiyouga</li>
+<li><a href="https://github.com/ConardLi/easy-dataset">easy-dataset</a> · 仓库 · 作者：ConardLi</li>
+<li><a href="https://github.com/amitshekhariitbhu/ai-engineering-course">ai-engineering-course</a> · 仓库 · 作者：amitshekhariitbhu</li>
+<li><a href="https://github.com/DaoyuanLi2816/can-i-finetune-this">can-i-finetune-this</a> · 仓库 · 作者：DaoyuanLi2816</li>
+<li><a href="https://github.com/am0reno/lepton-ai">lepton-ai</a> · 仓库 · 作者：am0reno</li>
+<li><a href="https://github.com/Epistates/pmetal">pmetal</a> · 仓库 · 作者：Epistates</li>
+<li><a href="https://github.com/Fazmin/AILearningGuide">AILearningGuide</a> · 仓库 · 作者：Fazmin</li>
+<li><a href="https://github.com/Goekdeniz-Guelmez/MLX-LoRA-Studio">MLX-LoRA-Studio</a> · 仓库 · 作者：Goekdeniz-Guelmez</li>
+<li><a href="https://github.com/zorost/AI-Engineering-Lab">AI-Engineering-Lab</a> · 仓库 · 作者：zorost</li>
+<li><a href="https://github.com/justxor/deepseek-local-guide-ru">deepseek-local-guide-ru</a> · 仓库 · 作者：justxor</li>
+<li><a href="https://github.com/Francis206/wazuh-ai-soc-azure">wazuh-ai-soc-azure</a> · 仓库 · 作者：Francis206</li>
+<li><a href="https://github.com/Mcourtyard/m-courtyard">m-courtyard</a> · 仓库 · 作者：Mcourtyard</li>
+<li><a href="https://github.com/Tzohar/PassLLM">PassLLM</a> · 仓库 · 作者：Tzohar</li>
+<li><a href="https://github.com/huggingface/peft">peft</a> · 仓库 · 作者：huggingface</li>
+<li><a href="https://huggingface.co/blog/accelerate-library">Introducing 🤗 Accelerate</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/accelerate-v1">Accelerate 1.0.0</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/accelerate-transformers-with-inferentia2">Accelerating Hugging Face Transformers with AWS Inferentia2</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/accelerate-large-models">How 🤗 Accelerate runs very large models thanks to PyTorch</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/1_58_llm_extreme_quantization">Fine-tuning LLMs to 1.58bit: extreme quantization made easy</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://github.com/SylphAI-Inc/LLM-engineer-handbook">LLM-engineer-handbook</a> · 仓库 · 作者：SylphAI-Inc</li>
+<li><a href="https://github.com/Memento-Teams/Memento">Memento</a> · 仓库 · 作者：Memento-Teams</li>
+<li><a href="https://github.com/InternScience/GraphGen">GraphGen</a> · 仓库 · 作者：InternScience</li>
+<li><a href="https://github.com/ScienceOne-AI/DeepSeek-671B-SFT-Guide">DeepSeek-671B-SFT-Guide</a> · 仓库 · 作者：ScienceOne-AI</li>
+<li><a href="https://github.com/agentscope-ai/Trinity-RFT">Trinity-RFT</a> · 仓库 · 作者：agentscope-ai</li>
+<li><a href="https://github.com/VsonicV/es-at-scale">es-at-scale</a> · 仓库 · 作者：VsonicV</li>
+<li><a href="https://github.com/opendilab/LightRFT">LightRFT</a> · 仓库 · 作者：opendilab</li>
+<li><a href="https://github.com/Doriandarko/MLX-GRPO">MLX-GRPO</a> · 仓库 · 作者：Doriandarko</li>
+<li><a href="https://github.com/razerofficial/aikit">aikit</a> · 仓库 · 作者：razerofficial</li>
+<li><a href="https://github.com/RapidFireAI/rapidfireai">rapidfireai</a> · 仓库 · 作者：RapidFireAI</li>
+<li><a href="https://github.com/PavanMudigonda/zero-to-ai">zero-to-ai</a> · 仓库 · 作者：PavanMudigonda</li>
+<li><a href="https://arxiv.org/abs/2505.02795">HSplitLoRA: A Heterogeneous Split Parameter-Efficient Fine-Tuning Framework for Large Language Models</a> · 论文 · 作者：Zheng Lin</li>
+<li><a href="https://arxiv.org/abs/2612.17394">Optimal Energy Management for EV-Edge Collaborative LLM Fine-Tuning</a> · 论文 · 作者：Jiazhen Cheng</li>
+<li><a href="https://arxiv.org/abs/2501.14406">Adaptive Rank Allocation for Federated Parameter-Efficient Fine-Tuning of Language Models</a> · 论文 · 作者：Fei Wu</li>
+<li><a href="https://arxiv.org/abs/2510.12078">FedLoDrop: Federated LoRA With Dropout for Generalized LLM Fine-Tuning</a> · 论文 · 作者：Sijing Xie</li>
+<li><a href="https://arxiv.org/abs/2409.09549">COMFORT: A Continual Fine-Tuning Framework for Foundation Models Targeted at Consumer Healthcare</a> · 论文 · 作者：Chia‐Hao Li</li>
+<li><a href="https://arxiv.org/abs/2506.06505">InstantFT: A Field-Programmable Gate Array-Based Runtime Subsecond Fine-Tuning of Convolutional Neural Network Models</a> · 论文 · 作者：Keisuke Sugiura</li>
+<li><a href="https://arxiv.org/abs/2607.17371">ADEPT: Architecture-Driven Energy-Efficient CNN Fine-Tuning on PIM Accelerators</a> · 论文 · 作者：Pratyush Dhingra</li>
+<li><a href="https://arxiv.org/abs/2601.15094">Parameter-Efficient Multi-Task Fine-Tuning in Code-Related Tasks</a> · 论文 · 作者：Md. Zahidul Haque</li>
+<li><a href="https://arxiv.org/abs/2408.10746">Resource-Efficient Personal Large Language Models Fine-Tuning With Collaborative Edge Computing</a> · 论文 · 作者：Shengyuan Ye</li>
+<li><a href="https://arxiv.org/abs/2605.24052">Truthful Online Preference Aggregation for LLM Fine-Tuning in Mobile Crowdsourcing</a> · 论文 · 作者：Shugang Hao</li>
+<li><a href="https://arxiv.org/abs/2604.01017">Targeted fine-tuning of machine-learning interatomic potentials for phonons and phase transitions</a> · 论文 · 作者：Jonas Grandel</li>
+<li><a href="https://arxiv.org/abs/2606.21632">Fine-tuning a universal machine-learned interatomic potential for oxygen plasma interactions with WS2</a> · 论文 · 作者：Jaehong Kwon</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/7361/4427201/11551820.pdf?arnumber=11551820">Clinically Meaningful Phonocardiogram Denoising with Feature Aware Fine-Tuning for CHD Detection</a> · 论文 · 作者：Joaquim Bauxell</li>
+<li><a href="https://arxiv.org/abs/2509.21976">Geo-R1: Improving few-shot geospatial referring expression understanding with reinforcement fine-tuning</a> · 论文 · 作者：Zilun Zhang</li>
+<li><a href="https://arxiv.org/abs/2607.12112">Continual Learning with Elastic Regularization and Synthetic Replay for Federated MLLM Fine-Tuning</a> · 论文 · 作者：Jing Liu</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/8924785/11271568/11506237.pdf?arnumber=11506237">QCHFT: Quantum Cross-Hybrid Fine-Tuning for LLMs</a> · 论文 · 作者：Joshua Lee</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/7873788/11739734/11739741.pdf?arnumber=11739741">Large Language Models in Power Systems: A Survey on Applications and Fine-Tuning</a> · 论文 · 作者：Bing Sun</li>
+<li><a href="https://arxiv.org/abs/2501.18250">Neural CSI Compression Fine-Tuning: Taming the Communication Cost of Model Updates</a> · 论文 · 作者：Mehdi Sattari</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/6287639/11323511/11685970.pdf?arnumber=11685970">Small Language Models Fine-Tuning to Enable Intent-Driven Management of Kubernetes Resources</a> · 论文 · 作者：Dimitrios Brodimas</li>
+<li><a href="https://arxiv.org/abs/2507.03305">Analysis and Optimized CXL-Attached Memory Allocation for Long-Context LLM Fine-Tuning</a> · 论文 · 作者：Yong-Cheng Liaw</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10994-026-07016-y.pdf">PrunePrivyTune: Accelerating Language Models with Pruning and Differentially Private Fine-Tuning</a> · 论文 · 作者：Sonakshi Garg</li>
+<li><a href="https://arxiv.org/abs/2610.01537">FedFit: Federated Fine-Tuning of LLMs via Vector-Bank Parameterization and Quantization</a> · 论文 · 作者：Hang Zou</li>
+<li><a href="https://github.com/bigscience-workshop/petals">petals</a> · 仓库 · 作者：bigscience-workshop</li>
+<li><a href="https://github.com/h2oai/h2o-llmstudio">h2o-llmstudio</a> · 仓库 · 作者：h2oai</li>
+<li><a href="https://github.com/itsdecodingai/second-brain-ai-assistant-course">second-brain-ai-assistant-course</a> · 仓库 · 作者：itsdecodingai</li>
+<li><a href="https://github.com/Bolin97/GongBU">GongBU</a> · 仓库 · 作者：Bolin97</li>
+<li><a href="https://github.com/NovaSearch-Team/RAG-Retrieval">RAG-Retrieval</a> · 仓库 · 作者：NovaSearch-Team</li>
+<li><a href="https://github.com/curiousily/AI-Bootcamp">AI-Bootcamp</a> · 仓库 · 作者：curiousily</li>
+<li><a href="https://github.com/dvgodoy/FineTuningLLMs">FineTuningLLMs</a> · 仓库 · 作者：dvgodoy</li>
+<li><a href="https://github.com/lukaszliniewicz/Pandrator">Pandrator</a> · 仓库 · 作者：lukaszliniewicz</li>
+<li><a href="https://github.com/viveknaskar/everything-ai-ml">everything-ai-ml</a> · 仓库 · 作者：viveknaskar</li>
+<li><a href="https://github.com/AI4Bharat/IndicLLMSuite">IndicLLMSuite</a> · 仓库 · 作者：AI4Bharat</li>
+<li><a href="https://github.com/youssefHosni/Hands-On-LLM-Fine-Tuning">Hands-On-LLM-Fine-Tuning</a> · 仓库 · 作者：youssefHosni</li>
+<li><a href="https://github.com/arcee-ai/EvolKit">EvolKit</a> · 仓库 · 作者：arcee-ai</li>
+<li><a href="https://github.com/raghavc/LLM-RLHF-Tuning-with-PPO-and-DPO">LLM-RLHF-Tuning-with-PPO-and-DPO</a> · 仓库 · 作者：raghavc</li>
+<li><a href="https://github.com/GreenBitAI/green-bit-llm">green-bit-llm</a> · 仓库 · 作者：GreenBitAI</li>
+<li><a href="https://github.com/Hank0626/CALF">CALF</a> · 仓库 · 作者：Hank0626</li>
+<li><a href="https://arxiv.org/abs/2407.09873">Resource Management for Low-Latency Cooperative Fine-Tuning of Foundation Models at the Network Edge</a> · 论文 · 作者：Wu Hai</li>
+<li><a href="https://arxiv.org/abs/2311.02003">Efficient Model-Based Deep Learning via Network Pruning and Fine-Tuning</a> · 论文 · 作者：Chicago Y. Park</li>
+<li><a href="https://arxiv.org/abs/2407.02924">Federated Fine-Tuning for Pre-Trained Foundation Models Over Wireless Networks</a> · 论文 · 作者：Zixin Wang</li>
+<li><a href="https://arxiv.org/abs/2503.18986">SplitFrozen: Split Learning with Device-Side Model Frozen for Fine-Tuning LLM on Heterogeneous Resource-Constrained Devices</a> · 论文 · 作者：Jian Ma</li>
+<li><a href="https://arxiv.org/abs/2410.00433">PrivTuner With Homomorphic Encryption and LoRA: A P3EFT Scheme for Privacy-Preserving Parameter-Efficient Fine-Tuning of AI Foundation Models</a> · 论文 · 作者：Yang Li</li>
+<li><a href="https://arxiv.org/abs/2412.00090">Energy-Efficient Split Learning for Fine-Tuning Large Language Models in Edge Networks</a> · 论文 · 作者：Zuguang Li</li>
+<li><a href="https://arxiv.org/abs/2408.14470">Step-by-Step Unmasking for Parameter-Efficient Fine-Tuning of Large Language Models</a> · 论文 · 作者：Aradhye Agarwal</li>
+<li><a href="https://arxiv.org/abs/2503.21412">Federated Intelligence: When Large AI Models Meet Federated Fine-Tuning and Collaborative Reasoning at the Network Edge</a> · 论文 · 作者：Wanli Ni</li>
+<li><a href="https://arxiv.org/abs/2506.12213">Fed-HeLLo: Efficient Federated Foundation Model Fine-Tuning With Heterogeneous LoRA Allocation</a> · 论文 · 作者：Zikai Zhang</li>
+<li><a href="https://arxiv.org/abs/2305.06212">Privacy-Preserving Parameter-Efficient Fine-Tuning for Large Language Model Services</a> · 论文 · 作者：Yansong Li</li>
+<li><a href="https://arxiv.org/abs/2412.20004">Adaptive Parameter-Efficient Federated Fine-Tuning on Heterogeneous Devices</a> · 论文 · 作者：Jun Liu</li>
+<li><a href="https://arxiv.org/abs/2501.09237">Split Fine-Tuning for Large Language Models in Wireless Networks</a> · 论文 · 作者：Songge Zhang</li>
+<li><a href="https://arxiv.org/abs/2407.17029">Accurate and Efficient Fine-Tuning of Quantized Large Language Models Through Optimal Balance in Adaptation</a> · 论文 · 作者：Ao Shen</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/6287639/10820123/11208575.pdf?arnumber=11208575">Adapting Large Language Models for Arabic: Comparative Evaluation, Fine-Tuning, and Ethical Deployment</a> · 论文 · 作者：Khalid A. Khader</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s44443-025-00379-7.pdf">LLM-as-a-judge for sarcasm detection using supervised fine-tuning of transformers</a> · 论文 · 作者：Simona‐Vasilica Oprea</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s12525-025-00806-7.pdf">Fine-tuning image-to-text models on Liechtenstein tourist attractions</a> · 论文 · 作者：Pejman Ebrahimi</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/6287639/10820123/11222634.pdf?arnumber=11222634">A 1DCNN-Based Fine-Tuning of the Weighing System With GA for the Construction Equipment</a> · 论文 · 作者：Hwang Hun Jeong</li>
+<li><a href="https://link.springer.com/10.1007/s10489-025-06391-8">Predicting hemodynamic parameters based on arterial blood pressure waveform using self-supervised learning and fine-tuning</a> · 论文 · 作者：Ke Liao</li>
+<li><a href="https://github.com/stochasticai/xTuring">xTuring</a> · 仓库 · 作者：stochasticai</li>
+<li><a href="https://github.com/kubeflow/trainer">trainer</a> · 仓库 · 作者：kubeflow</li>
+<li><a href="https://github.com/eosphoros-ai/DB-GPT-Hub">DB-GPT-Hub</a> · 仓库 · 作者：eosphoros-ai</li>
+<li><a href="https://github.com/DjangoPeng/LLM-quickstart">LLM-quickstart</a> · 仓库 · 作者：DjangoPeng</li>
+<li><a href="https://github.com/codefuse-ai/MFTCoder">MFTCoder</a> · 仓库 · 作者：codefuse-ai</li>
+<li><a href="https://github.com/arielnlee/Platypus">Platypus</a> · 仓库 · 作者：arielnlee</li>
+<li><a href="https://github.com/mallorbc/Finetune_LLMs">Finetune_LLMs</a> · 仓库 · 作者：mallorbc</li>
+<li><a href="https://github.com/david-xinyuwei/david-share">david-share</a> · 仓库 · 作者：david-xinyuwei</li>
+<li><a href="https://github.com/tigerlab-ai/tiger">tiger</a> · 仓库 · 作者：tigerlab-ai</li>
+<li><a href="https://github.com/LLM-Tuning-Safety/LLMs-Finetuning-Safety">LLMs-Finetuning-Safety</a> · 仓库 · 作者：LLM-Tuning-Safety</li>
+<li><a href="https://github.com/midrender/haven">haven</a> · 仓库 · 作者：midrender</li>
+<li><a href="https://github.com/anchen1011/FireAct">FireAct</a> · 仓库 · 作者：anchen1011</li>
+<li><a href="https://github.com/OFA-Sys/InsTag">InsTag</a> · 仓库 · 作者：OFA-Sys</li>
+<li><a href="https://github.com/georgesung/llm_qlora">llm_qlora</a> · 仓库 · 作者：georgesung</li>
+<li><a href="https://github.com/smalltong02/keras-llm-robot">keras-llm-robot</a> · 仓库 · 作者：smalltong02</li>
+<li><a href="https://github.com/furiousteabag/doppelganger">doppelganger</a> · 仓库 · 作者：furiousteabag</li>
+<li><a href="https://github.com/hscspring/hcgf">hcgf</a> · 仓库 · 作者：hscspring</li>
+<li><a href="https://github.com/lumpenspace/raft">raft</a> · 仓库 · 作者：lumpenspace</li>
+<li><a href="https://github.com/georgian-io/LLM-Finetuning-Toolkit">LLM-Finetuning-Toolkit</a> · 仓库</li>
+<li><a href="https://github.com/h2oai/h2o-wizardlm">h2o-wizardlm</a> · 仓库</li>
+<li><a href="https://github.com/taprosoft/llm_finetuning">llm_finetuning</a> · 仓库</li>
+<li><a href="https://github.com/InternLM/xtuner">xtuner</a> · 仓库</li>
+<li><a href="https://arxiv.org/abs/2401.10478">Budgeted Online Model Selection and Fine-Tuning via Federated Learning</a> · 论文 · 作者：Pouya M. Ghari</li>
+<li><a href="https://arxiv.org/abs/2403.14608">Parameter-Efficient Fine-Tuning for Large Models: A Comprehensive Survey</a> · 论文 · 作者：Zeyu Han</li>
+<li><a href="https://arxiv.org/abs/2310.18602">Device-Edge Cooperative Fine-Tuning of Foundation Models as a 6G Service</a> · 论文 · 作者：Wu Hai</li>
+<li><a href="https://arxiv.org/abs/2404.00836">Rethinking Resource Management in Edge Learning: A Joint Pre-Training and Fine-Tuning Design Paradigm</a> · 论文 · 作者：Zhonghao Lyu</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/6514899/10537160.pdf">Enhancement of Video Anomaly Detection Performance Using Transfer Learning and Fine-Tuning</a> · 论文 · 作者：Esma Dilek</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/6287639/10380310/10601693.pdf?arnumber=10601693">EEG Motor Imagery Classification by Feature Extracted Deep 1D-CNN and Semi-Deep Fine-Tuning</a> · 论文 · 作者：Mohamad Taghizadeh</li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/6287639/10380310/10600470.pdf?arnumber=10600470">Location-Specific Optimization of Photovoltaic Forecasting Models Using Fine-Tuning Techniques</a> · 论文 · 作者：Alen Jakoplić</li>
+<li><a href="https://arxiv.org/abs/2205.01223">FINETUNA: fine-tuning accelerated molecular simulations</a> · 论文 · 作者：Joseph Musielewicz</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s00138-022-01314-w.pdf">Depth estimation from a single SEM image using pixel-wise fine-tuning with multimodal data</a> · 论文 · 作者：Tim Houben</li>
+<li><a href="https://assets-eu.researchsquare.com/files/rs-6259023/v1_covered_0aaec00a-7656-4bb3-9865-c5b218e76490.pdf?c=1774282399">Dstadapter: divided spatial-temporal adapter fine-tuning method for sign language recognition</a> · 论文 · 作者：Qiuhong Tian</li>
+<li><a href="https://cdn.techscience.press/files/cmc/2026/TSP_CMC-87-3/TSP_CMC_77579/TSP_CMC_77579.pdf">Effective Data Balancing and Fine-Tuning Techniques for Medical sLLMs in Resource-Constrained Domains</a> · 论文 · 作者：Seohyun Yoo</li>
+<li><a href="https://ijeces.ferit.hr/index.php/ijeces/article/download/4738/578">An approach based on fine-tuning small language models for fake news detection</a> · 论文 · 作者：Khac-Lap Phan</li>
+<li><a href="https://mdpi-res.com/d_attachment/information/information-17-00284/article_deploy/information-17-00284.pdf?version=1773311180">Deploying Efficient LLM Agents on Maritime Autonomous Surface Ships: Fine-Tuning, RAG, and Function Calling in a Mid-Size Model</a> · 论文 · 作者：Yiling Ren</li>
+<li><a href="https://www.journalijar.com/uploads/2026/07/6a61bd616ce9b_IJAR-58423.pdf">QUESTION-ANSWER SYSTEM ON MEDICAL DOMAIN WITH LLMS USING VARIOUS FINE-TUNING AND RAG WITH MCP METHODS</a> · 论文 · 作者：Misha Patel</li>
+<li><a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1807960/pdf">U-SplitDoRA: an improved privacy-preserved U-shaped split parameter-efficient fine-tuning framework through weight decomposition for large language models</a> · 论文 · 作者：Samar Singh</li>
+<li><a href="https://ais.khpi.edu.ua/article/download/366176/351764">METHODS FOR COUNTERING DATA POISONING DURING THE FINE-TUNING PHASE OF NEURAL NETWORKS</a> · 论文 · 作者：Олександр Сергійович Кушнерьов</li>
+<li><a href="https://www.ijsreat.com/archiver/archives/a_comprehensive_survey_of_llm_fine_tuning_from_foundations_to_frontier_techniques.pdf">A Comprehensive Survey of LLM Fine-Tuning: From Foundations to Frontier Techniques</a> · 论文 · 作者：Patil Milind k</li>
+<li><a href="https://www.itu.int/dms_pub/itu-s/opb/jnl/S-JNL-VOL7.ISSUE3-2026-A30-PDF-E.pdf">Noise-aware fine-tuning as a hardware noise margin: Cross-layer co-design for robust low bit RRAM in-memory computing toward space-borne edge inference</a> · 论文 · 作者：Yang Tian</li>
+<li><a href="https://journals.uran.ua/eejet/article/download/380658/365100">Improving the accuracy of compact language models in Ukrainian through auxiliary multi-task fine-tuning</a> · 论文 · 作者：Іван Ігорович Булка</li>
+<li><a href="https://e-jurnal.pnl.ac.id/TRIK/article/download/10549/6558">Street Food Image Classification on Android Using Partial Fine-Tuning Scenarios of MobileNetV3-Large</a> · 论文 · 作者：Muhammad Fadhilla</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-15-00972/article_deploy/electronics-15-00972.pdf?version=1772182659">A Federated CLIP Fine-Tuning Method Based on Optimal Transport and Dual Prompt Personalization</a> · 论文 · 作者：Lei Shi</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-16-10895/article_deploy/applsci-16-10895-v2.pdf?version=1793946794">QLoRA Fine-Tuning for Theory-of-Mind Reasoning in a 3B-Parameter Small Language Model: A ToMBench-Based Cross-Benchmark Generalization Study</a> · 论文 · 作者：Ji-Hyeong Hong</li>
+<li><a href="https://journalstem.net/ojs/index.php/pkb/article/download/135/137">Systematic Hyperparameter Optimization of LoRA-Based Fine-Tuning in a Large Language Model Competition</a> · 论文 · 作者：Aishah Saim</li>
+<li><a href="https://www.mdpi.com/2306-5354/13/10/1207">Time Reversal Fusion for ECG Reconstruction Before and After Adversarial Fine-Tuning</a> · 论文 · 作者：Jiaqi Liu</li>
+<li><a href="https://inass.org/publications/contents/?ijies_article=ijies2026.0630.48">Scalable Classifying on Counseling Chats with Fine-tuning in Teacher-student Model for Knowledge Distillation</a> · 论文 · 作者：Agus Budi Raharjo</li>
+<li><a href="https://kosmospublishers.org/wp-content/uploads/2026/03/Benchmarking-and-Fine-Tuning-Monocular-Depth-Models-for-Fish-Biomass-Estimation-in-Aquacultur.pdf">Benchmarking and Fine-Tuning Monocular Depth Models for Fish Biomass Estimation in Aquaculture</a> · 论文 · 作者：Alexandrou A</li>
+<li><a href="https://journals.pens.ac.id/jeis/article/download/35/52">Driver Fatigue Detection Using YOLOv5 with Genetic- Algorithm-Based Hyperparameter Optimization and Fine-Tuning Strategies</a> · 论文 · 作者：Hendri Darmawan</li>
+<li><a href="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0358742&amp;type=printable">Flora-YOLO: A lightweight framework for real-time rose grading on edge devices via structural optimization and feature refinement</a> · 论文 · 作者：Wenwei Liu</li>
+<li><a href="https://opinvisindi.is/server/api/core/bitstreams/2074dc55-4145-472c-b3e9-b6d6a9e314e0/content">Broad-Range Inverse Design of Antennas Using Deep Neural Networks With Material Parameter Embedding and Rapid Fine-Tuning</a> · 论文 · 作者：Slawomir Marcin Koziel</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-15-00586/article_deploy/electronics-15-00586.pdf?version=1769679824">Enhancing Whisper Fine-Tuning with Discrete Wavelet Transform-Based LoRA Initialization</a> · 论文 · 作者：Liang Lan</li>
+<li><a href="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0328408&amp;type=printable">Research on the application of LLaVA model based on QLoRA fine-tuning in medical teaching</a> · 论文 · 作者：Shiling Zhou</li>
+<li><a href="https://www.algointel.org/index.php/algointel/article/download/65/93">Efficient Zeroth-Order Language Model Fine-Tuning through Reward-Guided Adaptive Decoding</a> · 论文 · 作者：Karen Lo</li>
+<li><a href="https://ace.ewaoa.com/article/view/39783.pdf">Safety Alignment Degradation Before, During, and after Fine-Tuning Large Language Models</a> · 论文 · 作者：Yanzheng Shen</li>
+<li><a href="https://impactfactor.org/PDF/IJDDT/16/IJDDT,Vol16,Issue67s,Article66.pdf">Accurate and Efficient Indian Medicinal Leaf Classification Using Lightweight Deep Learning Architectures: A Comparative Study of the Impact of Fine-Tuning</a> · 论文 · 作者：K. A. Ashika</li>
+<li><a href="https://www.ovid.com/jnls/jcde/fulltext/10.4103/jcde.jcde_362_25~artificial-intelligence-for-dental-caries-detection-a-mixup">Artificial intelligence for dental caries detection: A mixup, fine-tuning, and quantization approach on the MobileNetV2 model</a> · 论文 · 作者：Ahmad Fitri Boy</li>
+<li><a href="https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1567347/pdf">Three-stage hybrid spiking neural networks fine-tuning for speech enhancement</a> · 论文 · 作者：Nidal Abuhajar</li>
+<li><a href="https://www.mdpi.com/1424-8220/25/13/4000">FedeAMR-CFF: A Federated Automatic Modulation Recognition Method Based on Characteristic Feature Fine-Tuning</a> · 论文 · 作者：Meng Zhang</li>
+<li><a href="https://learning-gate.com/index.php/2576-8484/article/download/5668/2024">Efficient and accurate cell image segmentation through optimizer and loss function fine-tuning with quantization and pruning</a> · 论文 · 作者：Xhoena Polisi</li>
+<li><a href="https://iteecs.com/index.php/iteecs/article/download/126/131">Optimizing Pre-Trained Models for Medical Dataset Classification with a Fine-Tuning Approach</a> · 论文 · 作者：N. Kumar</li>
+<li><a href="https://publications.eai.eu/index.php/ew/article/download/10401/3709">Fine-Tuning the Qwen2.5-VL Model for Intelligent Applications in the Electrical Domain</a> · 论文 · 作者：Song Yao</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-14-01662/article_deploy/electronics-14-01662-v3.pdf?version=1745568864">Length Instruction Fine-Tuning with Chain-of-Thought (LIFT-COT): Enhancing Length Control and Reasoning in Edge-Deployed Large Language Models</a> · 论文 · 作者：Pinzhe Chen</li>
+<li><a href="https://ijsrem.com/download/fine-tuning-small-llms-for-high-quality-semantic-search-a-cost-efficient-alternative-to-foundation-models?wpdmdl=55237&amp;refresh=68492dcc8c2f11749626316">Fine-Tuning Small LLMs for High-Quality Semantic Search: A Cost-Efficient Alternative to Foundation Models</a> · 论文 · 作者：PURIPANDA SHARAT CHANDRA</li>
+<li><a href="https://mdpi-res.com/d_attachment/remotesensing/remotesensing-17-03367/article_deploy/remotesensing-17-03367.pdf?version=1759660738">LMVMamba: A Hybrid U-Shape Mamba for Remote Sensing Segmentation with Adaptation Fine-Tuning</a> · 论文 · 作者：Fan Li</li>
+<li><a href="https://mdpi-res.com/d_attachment/biomedinformatics/biomedinformatics-05-00030/article_deploy/biomedinformatics-05-00030.pdf?version=1749119046">Enhanced Brain Tumor Classification Using MobileNetV2: A Comprehensive Preprocessing and Fine-Tuning Approach</a> · 论文 · 作者：Md Atiqur Rahman</li>
+<li><a href="https://www.irjcs.com/volumes/Vol12/iss-09/09.NVCS10088.pdf">Optimized Haar Cascade Algorithm through Parameter Fine-Tuning for Accurate Face Detection</a> · 论文 · 作者：N.Shunmuga Karpagam</li>
+<li><a href="https://solav.me/p/s2025781112.pdf">Mitigating Hallucination in Small Language Models via Contrastive Chain-of-Thought Fine-Tuning</a> · 论文 · 作者：Maher Asaad Baker</li>
+<li><a href="https://ijisae.org/index.php/IJISAE/article/download/7834/6852">Fine-Tuning InceptionV3 for Thai Cuisine Image Classification: A Mobile Deployment Perspective</a> · 论文 · 作者：Somsak Saksat</li>
+<li><a href="https://mdpi-res.com/d_attachment/remotesensing/remotesensing-17-01622/article_deploy/remotesensing-17-01622.pdf?version=1746200253">SFRADNet: Object Detection Network with Angle Fine-Tuning Under Feature Matching</a> · 论文 · 作者：Keliang Liu</li>
+<li><a href="https://mdpi-res.com/d_attachment/information/information-16-00928/article_deploy/information-16-00928-v2.pdf?version=1761211979">Optimizer-Aware Fine-Tuning of Whisper Small with Low-Rank Adaption: An Empirical Study of Adam and AdamW</a> · 论文 · 作者：Hadia Arshad</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S2212473X25001063">The regulation of fine-tuning: Federated compliance for modified general-purpose AI models</a> · 论文 · 作者：Philipp Hacker</li>
+<li><a href="https://www.ijettjournal.org/Volume-73/Issue-8/IJETT-V73I8P110.pdf">A Comparative Analysis of Deep Belief Networks: Baseline and Optimized Architectures for Fine-Tuning</a> · 论文 · 作者：Raji. N</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-14-03140/article_deploy/electronics-14-03140.pdf?version=1754485011">Analogical Reasoning with Multimodal Knowledge Graphs: Fine-Tuning Model Performance Based on LoRA</a> · 论文 · 作者：Zhenglong Zhang</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-15-02146/article_deploy/applsci-15-02146.pdf?version=1739869133">Fine-Tuning Large Language Models for Ontology Engineering: A Comparative Analysis of GPT-4 and Mistral</a> · 论文 · 作者：Dimitrios Doumanas</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-15-10434/article_deploy/applsci-15-10434.pdf?version=1758867800">Exploring Selective Layer Freezing Strategies in Transformer Fine-Tuning: NLI Classifiers with Sub-3B Parameter Models</a> · 论文 · 作者：Taewook Hwang</li>
+<li><a href="https://iaeme.com/MasterAdmin/Journal_uploads/IJITMIS/VOLUME_16_ISSUE_2/IJITMIS_16_02_037.pdf">TRANSFER LEARNING: LEVERAGING PRE-TRAINED MODELS FOR LIMITED DATASETS THROUGH FINE-TUNING</a> · 论文 · 作者：Siddhant Sonkar</li>
+<li><a href="https://www.ewadirect.com/proceedings/ace/article/view/29860/pdf">Fine-Tuning VisionLanguage Models for Science-Oriented Visual Question Answering</a> · 论文 · 作者：Yanlin Zhang</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S0092867424014223">Fine-tuning of gene expression through the Mettl3-Mettl14-Dnmt1 axis controls ESC differentiation</a> · 论文 · 作者：Giuseppe Quarto</li>
+<li><a href="https://jurnal.polibatam.ac.id/index.php/JAIC/article/download/8730/2525">Comparative Study: Flower Classification using Deep Learning, SMOTE and Fine-Tuning</a> · 论文 · 作者：Vincentius Praskatama</li>
+<li><a href="https://api.mdsoar.org/server/api/core/bitstreams/c8b9bee9-c057-410a-b66a-49c22b75ca62/content">ViT-Reg: Regression-Focused Hardware-Aware Fine-Tuning for ViT on TinyML Platforms</a> · 论文 · 作者：Md. Ragib Shaharear</li>
+<li><a href="https://hal.science/hal-04670914v1/file/MMT2024_Duan_Liu_Shao_Yao_Zhang_Caro_Anti-disturbance%20performance%20analysis%20and%20the%20innovative%20design%20of%20the%20FAST%20fine-tuning%20platform_SV.pdf">Anti-disturbance performance analysis and the innovative design of the FAST fine-tuning platform</a> · 论文 · 作者：Jinhao Duan</li>
+<li><a href="https://mdpi-res.com/d_attachment/remotesensing/remotesensing-16-02054/article_deploy/remotesensing-16-02054.pdf?version=1717760957">Fisheye Object Detection with Visual Prompting-Aided Fine-Tuning</a> · 论文 · 作者：Minwoo Jeon</li>
+<li><a href="https://ijai.iaescore.com/index.php/IJAI/article/download/22623/13842">Partial half fine-tuning for object detection with unmanned aerial vehicles</a> · 论文 · 作者：Wahyu Pebrianto</li>
+<li><a href="https://www.frontiersin.org/journals/communications-and-networks/articles/10.3389/frcmn.2024.1376191/pdf">Health of Things Melanoma Detection System—detection and segmentation of melanoma in dermoscopic images applied to edge computing using deep learning and fine-tuning models</a> · 论文 · 作者：José Jerovane da Costa Nascimento</li>
+<li><a href="https://www.computersciencejournals.com/ijecs/archives/2024/vol6issue2/PartC/6-2-23-628.pdf">Enhancing llama large language model (llm) for retail analytics through fine-tuning</a> · 论文 · 作者：Ryan Daniel Daneshyari</li>
+<li><a href="https://inass.org/publications/contents/?ijies_article=ijies2024.1231.48">Wildlife Species Classification from Camera Trap Images Using Fine-tuning EfficientNetV2</a> · 论文 · 作者：Thanh-Nghi Doan</li>
+<li><a href="https://mdpi-res.com/d_attachment/entropy/entropy-26-01114/article_deploy/entropy-26-01114.pdf?version=1734692560">Contextual Fine-Tuning of Language Models with Classifier-Driven Content Moderation for Text Generation</a> · 论文 · 作者：P Matan</li>
+<li><a href="https://hightechjournal.org/index.php/HIJ/article/download/420/pdf">Fast and Accurate Pupil Estimation Through Semantic Segmentation Fine-Tuning on a Shallow Convolutional Backbone</a> · 论文 · 作者：Wattanapong Kurdthongmee</li>
+<li><a href="https://www.growingscience.com/ijds/Vol8/ijdns_2024_5.pdf">A fine-tuning of decision tree classifier for ransomware detection based on memory data</a> · 论文 · 作者：Mosleh M. Abualhaj</li>
+<li><a href="https://sourceforge.net/projects/h2o-llm-studio.mirror/">H2O LLM Studio download | SourceForge.net</a> · 文章</li>
+<li><a href="https://sourceforge.net/projects/petals.mirror/">Petals download | SourceForge.net</a> · 文章</li>
+<li><a href="https://sourceforge.net/directory/large-language-models-llm/windows/">Best Open Source Windows Large Language Models (LLM) 2026</a> · 文章</li>
+<li><a href="https://sourceforge.net/projects/alpaca-cpp.mirror/">Alpaca.cpp download | SourceForge.net</a> · 文章</li>
+<li><a href="https://sourceforge.net/directory/large-language-models-llm/">Best Open Source Large Language Models (LLM) 2026</a> · 文章</li>
+<li><a href="https://h2oai.github.io/h2o-llmstudio/">H2O LLM Studio | Docs | H2O LLM Studio | Docs</a> · 文章</li>
+<li><a href="https://sourceforge.net/projects/llama-efficient-tuning.mirror/">LLaMA Efficient Tuning download | SourceForge.net</a> · 文章</li>
+<li><a href="https://sourceforge.net/projects/peft.mirror/">PEFT download | SourceForge.net</a> · 文章</li>
+<li><a href="https://www.lmsys.org/blog/2023-03-30-vicuna/">Vicuna: An Open-Source Chatbot Impressing GPT-4 with 90%* ChatGPT Quality - LMSYS Org</a> · 文章</li>
+<li><a href="https://mdpi-res.com/d_attachment/catalysts/catalysts-13-00275/article_deploy/catalysts-13-00275-v2.pdf?version=1676457368">Recent Advances on Fine-Tuning Engineering Strategies of CeO2-Based Nanostructured Catalysts Exemplified by CO2 Hydrogenation Processes</a> · 论文 · 作者：Georgios Varvoutis</li>
+<li><a href="https://mdpi-res.com/d_attachment/diagnostics/diagnostics-13-00699/article_deploy/diagnostics-13-00699-v3.pdf?version=1677125452">Robustness Fine-Tuning Deep Learning Model for Cancers Diagnosis Based on Histopathology Image Analysis</a> · 论文 · 作者：Sameh Abd El-Ghany</li>
+<li><a href="https://mdpi-res.com/d_attachment/aerospace/aerospace-10-01023/article_deploy/aerospace-10-01023-v2.pdf?version=1702203354">Bayesian Optimization for Fine-Tuning EKF Parameters in UAV Attitude and Heading Reference System Estimation</a> · 论文 · 作者：Assefinew Wondosen</li>
+<li><a href="https://isprs-annals.copernicus.org/articles/V-3-2022/85/2022/isprs-annals-V-3-2022-85-2022.pdf">FINE-TUNING CNNS FOR DECREASED SENSITIVITY TO NON-VOLCANIC DEFORMATION VELOCITY SIGNALS</a> · 论文 · 作者：Teo Beker</li>
+<li><a href="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289195&amp;type=printable">Enhancing breast ultrasound segmentation through fine-tuning and optimization techniques: Sharp attention UNet</a> · 论文 · 作者：Donya Khaledyan</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-23-04319/article_deploy/sensors-23-04319.pdf?version=1682581576">Deep SE-BiLSTM with IFPOA Fine-Tuning for Human Activity Recognition Using Mobile and Wearable Sensors</a> · 论文 · 作者：Shaik Jameer</li>
+<li><a href="https://mdpi-res.com/d_attachment/ijms/ijms-24-16126/article_deploy/ijms-24-16126.pdf?version=1699520729">Nanoparticles Based on Silver Chloride and Bambusuril[6] for the Fine-Tuning of Biological Activity</a> · 论文 · 作者：Pana Turebayeva</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-22-04302/article_deploy/sensors-22-04302.pdf?version=1654516626">A Novel Detection and Multi-Classification Approach for IoT-Malware Using Random Forest Voting of Fine-Tuning Convolutional Neural Networks</a> · 论文 · 作者：Safa Ben Atitallah</li>
+<li><a href="https://www.mlflow.org/docs/latest/ml/deep-learning/transformers/tutorials/fine-tuning/transformers-peft/">Fine-Tuning Open-Source LLM using QLoRA with MLflow and PEFT | MLflow AI Platform</a> · 课程 · 作者：MLflow</li>
+<li><a href="https://github.com/rasbt/LLMs-from-scratch/blob/main/ch07/01_main-chapter-code/README.md">LLMs-from-scratch/ch07/01_main-chapter-code/README.md at main · rasbt/LLMs-from-scratch</a> · 仓库 · 作者：Sebastian Raschka</li>
+<li><a href="https://unsloth.ai/docs/models/gpt-oss-how-to-run-and-fine-tune/tutorial-how-to-fine-tune-gpt-oss">Tutorial: How to Fine-tune gpt-oss | Unsloth Documentation</a> · 课程 · 作者：Unsloth</li>
+<li><a href="https://huggingface.co/docs/peft/main/task_guides/clm-prompt-tuning">Prompt tuning for causal language modeling</a> · 文档 · 作者：Hugging Face</li>
+<li><a href="https://github.com/shifanthottoli/LLM-Model-From-Scratch">shifanthottoli/LLM-Model-From-Scratch</a> · 仓库 · 作者：Shifan Thottoli</li>
+<li><a href="https://huggingface.co/learn/llm-course/chapter7/7">Question answering · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="专家">专家</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/controlnet.md">ControlNet</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/trl/blob/main/docs/source/peft_integration.md">PEFT Integration</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/developer_guides/custom_models.md">Custom models</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/peft/blob/main/docs/source/developer_guides/torch_compile.md">torch.compile</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/diffusers/blob/main/README.md">diffusers</a> · 仓库 · 作者：huggingface</li>
+<li><a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/main/README.md">lm-evaluation-harness</a> · 仓库 · 作者：EleutherAI</li>
+<li><a href="https://github.com/huggingface/evaluate/blob/main/README.md">evaluate</a> · 仓库 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/accelerate/blob/main/README.md">accelerate</a> · 仓库 · 作者：huggingface</li>
+<li><a href="https://github.com/bmaltais/kohya_ss/blob/master/README.md">kohya_ss</a> · 仓库 · 作者：bmaltais</li>
+<li><a href="https://arxiv.org/abs/2601.02609">Chronicals: A High-Performance Framework for LLM Fine-Tuning with 3.51x Speedup over Unsloth</a> · 论文 · 作者：Arjun S. Nair</li>
+<li><a href="https://arxiv.org/abs/2602.01003">ESSAM: A Novel Competitive Evolution Strategies Approach to Reinforcement Learning for Memory Efficient LLMs Fine-Tuning</a> · 论文 · 作者：Zhishen Sun</li>
+<li><a href="https://arxiv.org/abs/2603.08256">NCL-UoR at SemEval-2026 Task 5: Embedding-Based Methods, Fine-Tuning, and LLMs for Word Sense Plausibility Rating</a> · 论文 · 作者：Tong Wu</li>
+<li><a href="https://arxiv.org/abs/2603.13931">True 4-Bit Quantized Convolutional Neural Network Training on CPU: Achieving Full-Precision Parity</a> · 论文 · 作者：Shivnath Tathe</li>
+<li><a href="https://arxiv.org/abs/2601.14888">What Makes Low-Bit Quantization-Aware Training Work for Reasoning LLMs? A Systematic Study</a> · 论文 · 作者：Keyu Lv</li>
+<li><a href="https://arxiv.org/abs/2604.13368">TLoRA+: A Low-Rank Parameter-Efficient Fine-Tuning Method for Large Language Models</a> · 论文 · 作者：Yarui Cao</li>
+<li><a href="https://github.com/bitsandbytes-foundation/bitsandbytes/blob/main/README.md">bitsandbytes</a> · 仓库 · 作者：bitsandbytes-foundation</li>
+<li><a href="https://github.com/unslothai/unsloth/blob/main/README.md">unsloth</a> · 仓库 · 作者：unslothai</li>
+<li><a href="https://github.com/huggingface/trl/blob/main/README.md">trl</a> · 仓库 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/optimum/blob/main/README.md">optimum</a> · 仓库 · 作者：huggingface</li>
+<li><a href="https://github.com/kohya-ss/sd-scripts/blob/main/README.md">sd-scripts</a> · 仓库 · 作者：kohya-ss</li>
+<li><a href="https://learn.microsoft.com/en-us/training/modules/optimize-generative-ai-model-performance/">Optimize generative AI model performance with Microsoft Foundry - Training | Microsoft Learn</a> · 课程</li>
+<li><a href="https://learn.microsoft.com/en-us/training/modules/defender-iot-fine-tune-deployment/">Fine-tune your Microsoft Defender for IoT OT sensor - Training | Microsoft Learn</a> · 课程</li>
+<li><a href="https://learn.microsoft.com/en-us/training/modules/optimize-finetune-agents/">Fine-tune models for AI agents with managed training in Microsoft Foundry - Training | Microsoft Learn</a> · 课程</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/finegrained_fp8.md">Fine-grained FP8</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/quantization/finetune.md">Fine-tune a model</a> · 文档 · 作者：huggingface</li>
+<li><a href="https://github.com/ARahim3/mlx-tune">mlx-tune</a> · 仓库 · 作者：ARahim3</li>
+<li><a href="https://arxiv.org/abs/2604.06202">Cross-Lingual Transfer and Parameter-Efficient Adaptation in the Turkic Language Family: A Theoretical Framework for Low-Resource Language Models</a> · 论文 · 作者：O. Ibrahimzade</li>
+<li><a href="https://arxiv.org/abs/2611.00935">Labadain-MedQA: A Tetun Medical QA Dataset for Fine-Tuning and Evaluating Large Language Models</a> · 论文 · 作者：Gabriel de Jesus</li>
+<li><a href="https://arxiv.org/abs/2606.11854">Fine-tuning Multi-modal LLMs with ART: Art-based Reinforcement Training</a> · 论文 · 作者：Michal Chudoba</li>
+<li><a href="https://arxiv.org/abs/2605.03742">Benchmarking Parameter-Efficient Fine-Tuning of Large Language Models for Low-Resource Tajik Text Generation with the Tajik Web Corpus</a> · 论文 · 作者：Mullosharaf K. Arabov</li>
+<li><a href="https://arxiv.org/abs/2610.24816">First-Order LoRA Training with Phone NPUs</a> · 论文 · 作者：Xu Zheng</li>
+<li><a href="https://arxiv.org/abs/2610.09183">Q-PACE: Dynamic Precision Allocation for Quantization-Aware Training</a> · 论文 · 作者：Alexandra Volkova</li>
+<li><a href="https://arxiv.org/abs/2612.15016">Multi-LoRA Training: Synchronization Is All Devices Don't Need</a> · 论文 · 作者：Nemo Lv</li>
+<li><a href="https://arxiv.org/abs/2605.04062">EdgeRazor: A Lightweight Framework for Large Language Models via Mixed-Precision Quantization-Aware Distillation</a> · 论文 · 作者：Shu-Hao Zhang</li>
+<li><a href="https://arxiv.org/abs/2608.13966">QUASAR: Lowering the Loss Floor of Quantization-Aware Training with Loss-Aware Reconstruction</a> · 论文 · 作者：Vincent Counathe</li>
+<li><a href="https://arxiv.org/abs/2610.31412">SQuAT: Spherical Lattice Vector Quantization-Aware Training</a> · 论文 · 作者：Sebastian Loeschcke</li>
+<li><a href="https://huggingface.co/blog/fine-tune-clip-rsicd">Fine tuning CLIP with Remote Sensing (Satellite) images and captions</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/fine-tune-vit">Fine-Tune ViT for Image Classification with 🤗 Transformers</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/fine-tune-segformer">Fine-Tune a Semantic Segmentation Model with a Custom Dataset</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/fine-tune-wav2vec2-english">Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/fine-tune-whisper">Fine-Tune Whisper For Multilingual ASR with 🤗 Transformers</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/finetune-florence2">Fine-tuning Florence-2 - Microsoft's Cutting-edge Vision Language Models</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://huggingface.co/blog/fine-tune-w2v2-bert">Fine-Tune W2V2-Bert for low-resource ASR with 🤗 Transformers</a> · 文章 · 作者：Hugging Face</li>
+<li><a href="https://arxiv.org/abs/2603.19278">HypeLoRA: Hyper-Network-Generated LoRA Adapters for Calibrated Language Model Fine-Tuning</a> · 论文 · 作者：Bartosz Trojan</li>
+<li><a href="https://arxiv.org/abs/2602.04998">Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning</a> · 论文 · 作者：Yu-Ang Lee</li>
+<li><a href="https://arxiv.org/abs/2612.16644">Implicit Orthogonal Routing in LoRA Merging</a> · 论文 · 作者：Gal Aharoni</li>
+<li><a href="https://arxiv.org/abs/2606.19549">Predicting Mergeability of Parameter-Efficient Fine-Tuning Updates</a> · 论文 · 作者：Lin Tang</li>
+<li><a href="https://arxiv.org/abs/2603.02885">MuxTune: Efficient Multi-Task LLM Fine-Tuning in Multi-Tenant Datacenters via Spatial-Temporal Backbone Multiplexing</a> · 论文 · 作者：Chunyu Xue</li>
+<li><a href="https://arxiv.org/abs/2607.11528">HermesHFL: Incentive-Compatible Hierarchical Federated Unlearning for Dynamic LLM Fine-Tuning</a> · 论文 · 作者：Chenxi Sun</li>
+<li><a href="https://arxiv.org/abs/2604.22783">Parameter Efficiency Is Not Memory Efficiency: Rethinking Fine-Tuning for On-Device LLM Adaptation</a> · 论文 · 作者：Irene Tenison</li>
+<li><a href="https://arxiv.org/abs/2603.12577">Expert Pyramid Tuning: Efficient Parameter Fine-Tuning for Expertise-Driven Task Allocation</a> · 论文 · 作者：Jia-Chen Zhang</li>
+<li><a href="https://arxiv.org/abs/2604.19254">ShadowPEFT: Shadow Network for Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Xianming Li</li>
+<li><a href="https://arxiv.org/abs/2509.17428">QWHA: Quantization-Aware Walsh-Hadamard Adaptation for Parameter-Efficient Fine-Tuning on Large Language Models</a> · 论文 · 作者：Hyesung Jeon</li>
+<li><a href="https://arxiv.org/abs/2608.15360">SAPE: Sandwich Adapters for Parameter Efficiency in Large Language Model Fine-Tuning</a> · 论文 · 作者：Mohammad Aref Jafari-Raddani</li>
+<li><a href="https://arxiv.org/abs/2605.14841">GPart: End-to-End Isometric Fine-Tuning via Global Parameter Partitioning</a> · 论文 · 作者：Paolo Mandica</li>
+<li><a href="https://arxiv.org/abs/2601.04823">DR-LoRA: Dynamic Rank LoRA for Fine-Tuning Mixture-of-Experts Models</a> · 论文 · 作者：Guanzhi Deng</li>
+<li><a href="https://arxiv.org/abs/2601.06788">Artificial Entanglement in the Fine-Tuning of Large Language Models</a> · 论文 · 作者：Min Chen</li>
+<li><a href="https://arxiv.org/abs/2603.17558">Zipper-LoRA: Dynamic Parameter Decoupling for Speech-LLM based Multilingual Speech Recognition</a> · 论文 · 作者：Yuxiang Mei</li>
+<li><a href="https://arxiv.org/abs/2607.15105">Long-Context Fine-Tuning with Limited VRAM</a> · 论文 · 作者：Vladimir Fedosov</li>
+<li><a href="https://arxiv.org/abs/2602.11000">Fine-Tuning GPT-5 for GPU Kernel Generation</a> · 论文 · 作者：Ali Tehrani</li>
+<li><a href="https://arxiv.org/abs/2611.29793">When Does Fine-Tuning Beat Prompting for Qiskit-to-CUDA-Q Translation? An Execution-Verified Study</a> · 论文 · 作者：Ana Paula Appel</li>
+<li><a href="https://arxiv.org/abs/2611.01256">LoRAForge: Co-Designing Post-Hoc Compression and Execution for Efficient Multi-LoRA Serving</a> · 论文 · 作者：Shenghui Li</li>
+<li><a href="https://arxiv.org/abs/2601.17261">AGZO: Activation-Guided Zeroth-Order Optimization for LLM Fine-Tuning</a> · 论文 · 作者：Wei Lin</li>
+<li><a href="https://arxiv.org/abs/2609.34077">MaskCoFT: Masked Co-Adaptive Fine-Tuning for Memory-Efficient MoE Inference</a> · 论文 · 作者：Junfeng Wu</li>
+<li><a href="https://arxiv.org/abs/2607.01125">ZO-Act: Efficient Zeroth-Order Fine-Tuning via One-Shot Activation-Informed Low-Rank Subspaces</a> · 论文 · 作者：Xun Dong</li>
+<li><a href="https://arxiv.org/abs/2601.19739">TokenSeek: Memory Efficient Fine Tuning via Instance-Aware Token Ditching</a> · 论文 · 作者：Runjia Zeng</li>
+<li><a href="https://arxiv.org/abs/2610.06993">DART-ES: Difficulty-Aware Reweighting and Targeted Replay for Fine-Tuning LLMs with Evolution Strategies</a> · 论文 · 作者：Zhishen Sun</li>
+<li><a href="https://arxiv.org/abs/2603.16428">An Efficient Heterogeneous Co-Design for Fine-Tuning on a Single GPU</a> · 论文 · 作者：Ruijia Yang</li>
+<li><a href="https://arxiv.org/abs/2603.17782">Exploring parameter-efficient fine-tuning (PEFT) of billion-parameter vision models with QLoRA and DoRA: insights into generalization for limited-data image classification under a 98:1 test-to-train regime</a> · 论文 · 作者：Haiyu Yang</li>
+<li><a href="https://arxiv.org/abs/2609.32382">PlurVA-LLM-2026 Shared Task Track-1: Pluralistic Value Alignment in LLMs via Multilingual Fine-Tuning and Threshold Calibration</a> · 论文 · 作者：Vihindi Kotalawala</li>
+<li><a href="https://arxiv.org/abs/2610.24107">Cache2LoRA: Understanding and Improving Context Internalization</a> · 论文 · 作者：Yi Fang</li>
+<li><a href="https://arxiv.org/abs/2605.04948">Adapting Large Language Models to a Low-Resource Agglutinative Language: A Comparative Study of LoRA and QLoRA for Bashkir</a> · 论文 · 作者：Mullosharaf K. Arabov</li>
+<li><a href="https://arxiv.org/abs/2611.30825">Doc-to-LoRA Analysis: Query Conditioning, Wrong Facts, and Distractor Interference</a> · 论文 · 作者：Jesper Derehag</li>
+<li><a href="https://arxiv.org/abs/2601.19659">KeepLoRA: Continual Learning with Residual Gradient Adaptation</a> · 论文 · 作者：Mao-Lin Luo</li>
+<li><a href="https://arxiv.org/abs/2604.01167">AdaLoRA-QAT: Adaptive Low-Rank and Quantization-Aware Segmentation</a> · 论文 · 作者：Prantik Deb</li>
+<li><a href="https://arxiv.org/abs/2605.26574">GradSentry: Gradient Spectral Entropy for Backdoor Sample Filtering in Large Language Model Fine-Tuning</a> · 论文 · 作者：Haodong Zhao</li>
+<li><a href="https://arxiv.org/abs/2603.26008">FairLLaVA: Fairness-Aware Parameter-Efficient Fine-Tuning for Large Vision-Language Assistants</a> · 论文 · 作者：Mahesh Bhosale</li>
+<li><a href="https://arxiv.org/abs/2601.07507">High-Rank Structured Modulation for Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Yongkang Liu</li>
+<li><a href="https://arxiv.org/abs/2510.01137">Re-examining low-rank adaptation for private LLM fine-tuning</a> · 论文 · 作者：Ali Dadsetan</li>
+<li><a href="https://arxiv.org/abs/2601.21003">Bayesian-LoRA: Probabilistic Low-Rank Adaptation of Large Language Models</a> · 论文 · 作者：Moule Lin</li>
+<li><a href="https://arxiv.org/abs/2610.04226">PaLoRA: Paced Low-Rank Adaptation for Continual Learning</a> · 论文 · 作者：Yuxuan Li</li>
+<li><a href="https://arxiv.org/abs/2602.09492">Beware of the Batch Size: Hyperparameter Bias in Evaluating LoRA</a> · 论文 · 作者：Sangyoon Lee</li>
+<li><a href="https://arxiv.org/abs/2606.12704">Fine-tuning MLIP foundation models: strategies for accuracy and transferability</a> · 论文 · 作者：Tamás Lajos Tompa</li>
+<li><a href="https://arxiv.org/abs/2602.03493">Least but not Last: Fine-tuning Intermediate Principal Components for Better Performance-Forgetting Trade-Offs</a> · 论文 · 作者：Alessio Quercia</li>
+<li><a href="https://arxiv.org/abs/2612.13730">KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning</a> · 论文 · 作者：Peilin Li</li>
+<li><a href="https://arxiv.org/abs/2612.02766">Predicting End-to-End Fine-Tuning Time for Generative Language Models</a> · 论文 · 作者：Breno Beleza</li>
+<li><a href="https://arxiv.org/abs/2608.10709">SQuaT: Self-Supervised Knowledge Distillation via Student-Aware Quantized Teacher Features</a> · 论文 · 作者：HyeonJun Lee</li>
+<li><a href="https://arxiv.org/abs/2602.12609">QuEPT: Quantized Elastic Precision Transformers with One-Shot Calibration for Multi-Bit Switching</a> · 论文 · 作者：Ke Xu</li>
+<li><a href="https://arxiv.org/abs/2606.10531">LC-QAT: Data-Efficient 2-Bit QAT for LLMs via Linear-Constrained Vector Quantization</a> · 论文 · 作者：Haoyu Wang</li>
+<li><a href="https://arxiv.org/abs/2610.29378">Right On Q: Recovering Reasoning under Quantization via Self-Generated Trajectories</a> · 论文 · 作者：Boyuan Zheng</li>
+<li><a href="https://arxiv.org/abs/2612.00568">Quantization Everywhere with Rotated Fourier Surrogate</a> · 论文 · 作者：Tianyi Chen</li>
+<li><a href="https://arxiv.org/abs/2604.11501">Quantization Dominates Rank Reduction for KV-Cache Compression</a> · 论文 · 作者：Samuel Salfati</li>
+<li><a href="https://arxiv.org/abs/2603.18742">6Bit-Diffusion: Inference-Time Mixed-Precision Quantization for Video Diffusion Models</a> · 论文 · 作者：Rundong Su</li>
+<li><a href="https://arxiv.org/abs/2611.23229">Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching</a> · 论文 · 作者：Giannis Daras</li>
+<li><a href="https://arxiv.org/abs/2610.17713">Confine to the Task, Anchor the Rest: Concept-Guided Retention Regularizer for Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Ibna Kowsar</li>
+<li><a href="https://arxiv.org/abs/2606.31456">Zero-Shot Quantization for Object Detectors using Off-the-Shelf Generative Models</a> · 论文 · 作者：Hyunho Lee</li>
+<li><a href="https://github.com/sandy1990418/Finetune-Qwen2.5-VL">Finetune-Qwen2.5-VL</a> · 仓库 · 作者：sandy1990418</li>
+<li><a href="https://arxiv.org/abs/2503.04918">Fine-Tuning Florence2 for Enhanced Object Detection in Un-constructed Environments: Vision-Language Model Approach</a> · 论文 · 作者：Aysegul Ucar</li>
+<li><a href="https://arxiv.org/abs/2510.16830">Verifiable Fine-Tuning for LLMs: Zero-Knowledge Training Proofs Bound to Data Provenance and Policy</a> · 论文 · 作者：Hasan Akgul</li>
+<li><a href="https://arxiv.org/abs/2511.21285">PEFT-Bench: A Parameter-Efficient Fine-Tuning Methods Benchmark</a> · 论文 · 作者：Robert Belanec</li>
+<li><a href="https://arxiv.org/abs/2501.02625">HALO: Hadamard-Assisted Lossless Optimization for Efficient Low-Precision LLM Training and Fine-Tuning</a> · 论文 · 作者：Saleh Ashkboos</li>
+<li><a href="https://arxiv.org/abs/2511.00101">Loquetier: A Virtualized Multi-LoRA Framework for Unified LLM Fine-tuning and Serving</a> · 论文 · 作者：Yuchen Zhang</li>
+<li><a href="https://arxiv.org/abs/2504.15610">A LoRA-Based Approach to Fine-Tuning LLMs for Educational Guidance in Resource-Constrained Settings</a> · 论文 · 作者：Md Millat Hosen</li>
+<li><a href="https://arxiv.org/abs/2508.05232">Cross-LoRA: A Data-Free LoRA Transfer Framework across Heterogeneous LLMs</a> · 论文 · 作者：Feifan Xia</li>
+<li><a href="https://arxiv.org/abs/2502.13533">Train Small, Infer Large: Memory-Efficient LoRA Training for Large Language Models</a> · 论文 · 作者：Jun Zhang</li>
+<li><a href="https://arxiv.org/abs/2505.19819">FinLoRA: Benchmarking LoRA Methods for Fine-Tuning LLMs on Financial Datasets</a> · 论文 · 作者：Dannong Wang</li>
+<li><a href="https://arxiv.org/abs/2509.22935">Compute-Optimal Quantization-Aware Training</a> · 论文 · 作者：Aleksandr Dremov</li>
+<li><a href="https://arxiv.org/abs/2503.01297">Regularization-based Framework for Quantization-, Fault- and Variability-Aware Training</a> · 论文 · 作者：Anmol Biswas</li>
+<li><a href="https://arxiv.org/abs/2501.13484">MambaQuant: Quantizing the Mamba Family with Variance Aligned Rotation Methods</a> · 论文 · 作者：Zukang Xu</li>
+<li><a href="https://arxiv.org/abs/2505.11170">Gaussian Weight Sampling for Scalable, Efficient and Stable Pseudo-Quantization Training</a> · 论文 · 作者：Myeonghwan Ahn</li>
+<li><a href="https://arxiv.org/abs/2405.14700">Sparse-Tuning: Adapting Vision Transformers with Efficient Fine-tuning and Inference</a> · 论文 · 作者：Ting Liu</li>
+<li><a href="https://arxiv.org/abs/2510.09885">Demasking Fine-Tuning for Knowledge Injection in Autoregressive and Diffusion LLMs</a> · 论文 · 作者：Xu Dong Pan</li>
+<li><a href="https://arxiv.org/abs/2510.05020">Comparing fine-tuning strategies for machine learning force fields in lithium-ion diffusion</a> · 论文 · 作者：Nada M. Alghamdi</li>
+<li><a href="https://link.springer.com/10.1186/s13321-026-01214-5">Efficient fine-tuning of vision-language adapters in chemical VLMs for molecular image-text tasks</a> · 论文 · 作者：Hyukjun Choi</li>
+<li><a href="https://github.com/modelscope/ms-swift">ms-swift</a> · 仓库 · 作者：modelscope</li>
+<li><a href="https://arxiv.org/abs/2510.15962">CTR-LoRA: Curvature-Aware and Trust-Region Guided Low-Rank Adaptation for Large Language Models</a> · 论文 · 作者：Zhuxuanzi Wang</li>
+<li><a href="https://arxiv.org/abs/2508.17337">DropLoRA: Sparse Low-Rank Adaptation for Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Haojie Zhang</li>
+<li><a href="https://arxiv.org/abs/2508.08382">UrzaGPT: LoRA-Tuned Large Language Models for Card Selection in Collectible Card Games</a> · 论文 · 作者：Timo Bertram</li>
+<li><a href="https://arxiv.org/abs/2506.05928">MoA: Heterogeneous Mixture of Adapters for Parameter-Efficient Fine-Tuning of Large Language Models</a> · 论文 · 作者：Jie Cao</li>
+<li><a href="https://arxiv.org/abs/2502.04958">SSMLoRA: Enhancing Low-Rank Adaptation with State Space Model</a> · 论文 · 作者：Jiayang Yu</li>
+<li><a href="https://arxiv.org/abs/2502.14482">NLoRA: Nyström-Initiated Low-Rank Adaptation for Large Language Models</a> · 论文 · 作者：Chenlu Guo</li>
+<li><a href="https://arxiv.org/abs/2505.23808">DenseLoRA: Dense Low-Rank Adaptation of Large Language Models</a> · 论文 · 作者：Lin Mu</li>
+<li><a href="https://arxiv.org/abs/2503.21838">MSPLoRA: A Multi-Scale Pyramid Low-Rank Adaptation for Efficient Model Fine-Tuning</a> · 论文 · 作者：Jiancheng Zhao</li>
+<li><a href="https://arxiv.org/abs/2510.18725">SemiAdapt and SemiLoRA: Efficient Domain Adaptation for Transformer-based Low-Resource Language Translation with a Case Study on Irish</a> · 论文 · 作者：Josh McGiff</li>
+<li><a href="https://arxiv.org/abs/2501.19389">Federated Sketching LoRA: On-Device Collaborative Fine-Tuning of Large Language Models</a> · 论文 · 作者：Wenzhi Fang</li>
+<li><a href="https://arxiv.org/abs/2503.01419">Parameter-Efficient Fine-Tuning of Large Language Models via Deconvolution in Subspace</a> · 论文 · 作者：Jia-Chen Zhang</li>
+<li><a href="https://arxiv.org/abs/2512.02764">PEFT-Factory: Unified Parameter-Efficient Fine-Tuning of Autoregressive Large Language Models</a> · 论文 · 作者：Robert Belanec</li>
+<li><a href="https://arxiv.org/abs/2501.08008">TriAdaptLoRA: Brain-Inspired Triangular Adaptive Low-Rank Adaptation for Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Yao Liang</li>
+<li><a href="https://arxiv.org/abs/2510.00206">LoRAFusion: Efficient LoRA Fine-Tuning for LLMs</a> · 论文 · 作者：Zhanda Zhu</li>
+<li><a href="https://arxiv.org/abs/2411.04358">Robust and Efficient Fine-tuning of LLMs with Bayesian Reparameterization of Low-Rank Adaptation</a> · 论文 · 作者：Ayan Sengupta</li>
+<li><a href="https://arxiv.org/abs/2503.19353">QUAD: Quantization and Parameter-Efficient Tuning of LLM with Activation Decomposition</a> · 论文 · 作者：Yuxuan Hu</li>
+<li><a href="https://arxiv.org/abs/2505.20154">UORA: Uniform Orthogonal Reinitialization Adaptation in Parameter-Efficient Fine-Tuning of Large Models</a> · 论文 · 作者：Xueyan Zhang</li>
+<li><a href="https://arxiv.org/abs/2507.02851">MOTIF: Modular Thinking via Reinforcement Fine-tuning in LLMs</a> · 论文 · 作者：Purbesh Mitra</li>
+<li><a href="https://arxiv.org/abs/2502.08905">DiffoRA: Enabling Parameter-Efficient LLM Fine-Tuning via Differential Low-Rank Matrix Adaptation</a> · 论文 · 作者：Tangyu Jiang</li>
+<li><a href="https://arxiv.org/abs/2508.09240">NEFMind: Parameter-Efficient Fine-Tuning of Open-Source LLMs for Telecom APIs Automation</a> · 论文 · 作者：Zainab Khan</li>
+<li><a href="https://arxiv.org/abs/2504.20570">ReCIT: Reconstructing Full Private Data from Gradient in Parameter-Efficient Fine-Tuning of Large Language Models</a> · 论文 · 作者：Jin Xie</li>
+<li><a href="https://arxiv.org/abs/2402.04401">Democratizing Large Language Models via Personalized Parameter-Efficient Fine-tuning</a> · 论文 · 作者：Zhaoxuan Tan</li>
+<li><a href="https://arxiv.org/abs/2506.16500">SparseLoRA: Accelerating LLM Fine-Tuning with Contextual Sparsity</a> · 论文 · 作者：Samir Khaki</li>
+<li><a href="https://arxiv.org/abs/2510.05468">AMAQ: Adaptive Mixed-bit Activation Quantization for Collaborative Parameter Efficient Fine-tuning</a> · 论文 · 作者：Yurun Song</li>
+<li><a href="https://arxiv.org/abs/2508.17638">Dynamic Embedding of Hierarchical Visual Features for Efficient Vision-Language Fine-Tuning</a> · 论文 · 作者：Xinyu Wei</li>
+<li><a href="https://arxiv.org/abs/2508.21810">QR-LoRA: QR-Based Low-Rank Adaptation for Efficient Fine-Tuning of Large Language Models</a> · 论文 · 作者：Jessica Liang</li>
+<li><a href="https://arxiv.org/abs/2505.07877">Efficient Telecom Specific LLM: TSLAM-Mini with QLoRA and Digital Twin Data</a> · 论文 · 作者：Vignesh Ethiraj</li>
+<li><a href="https://arxiv.org/abs/2405.16833">Safe LoRA: the Silver Lining of Reducing Safety Risks when Fine-tuning Large Language Models</a> · 论文 · 作者：Chia-Yi Hsu</li>
+<li><a href="https://arxiv.org/abs/2510.11696">QeRL: Beyond Efficiency -- Quantization-enhanced Reinforcement Learning for LLMs</a> · 论文 · 作者：Wei Huang</li>
+<li><a href="https://arxiv.org/abs/2509.12229">Profiling LoRA/QLoRA Fine-Tuning Efficiency on Consumer GPUs: An RTX 4060 Case Study</a> · 论文 · 作者：MSR Avinash</li>
+<li><a href="https://arxiv.org/abs/2506.03295">Unleashing the Reasoning Potential of Pre-trained LLMs by Critique Fine-Tuning on One Problem</a> · 论文 · 作者：Yubo Wang</li>
+<li><a href="https://arxiv.org/abs/2503.01483">KurTail : Kurtosis-based LLM Quantization</a> · 论文 · 作者：Mohammad Sadegh Akhondzadeh</li>
+<li><a href="https://arxiv.org/abs/2506.12015">EMLoC: Emulator-based Memory-efficient Fine-tuning with LoRA Correction</a> · 论文 · 作者：Hsi-Che Lin</li>
+<li><a href="https://arxiv.org/abs/2503.14868">Efficient Personalization of Quantized Diffusion Model without Backpropagation</a> · 论文 · 作者：Hoigi Seo</li>
+<li><a href="https://arxiv.org/abs/2507.03211">DistZO2: High-Throughput and Memory-Efficient Zeroth-Order Fine-tuning LLMs with Distributed Parallel Computing</a> · 论文 · 作者：Liangyu Wang</li>
+<li><a href="https://arxiv.org/abs/2505.13430">Fine-tuning Quantized Neural Networks with Zeroth-order Optimization</a> · 论文 · 作者：Sifeng Shang</li>
+<li><a href="https://arxiv.org/abs/2510.18940">NeuroAda: Activating Each Neuron's Potential for Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Zhi Zhang</li>
+<li><a href="https://arxiv.org/abs/2512.20920">RevFFN: Memory-Efficient Full-Parameter Fine-Tuning of Mixture-of-Experts LLMs with Reversible Blocks</a> · 论文 · 作者：Ningyuan Liu</li>
+<li><a href="https://arxiv.org/abs/2508.00924">XAutoLM: Efficient Fine-Tuning of Language Models via Meta-Learning and AutoML</a> · 论文 · 作者：Ernesto L. Estevanell-Valladares</li>
+<li><a href="https://arxiv.org/abs/2502.00987">RandLoRA: Full-rank parameter-efficient fine-tuning of large models</a> · 论文 · 作者：Paul Albert</li>
+<li><a href="https://arxiv.org/abs/2503.12668">ZO2: Scalable Zeroth-Order Fine-Tuning for Extremely Large Language Models with Limited GPU Memory</a> · 论文 · 作者：Liangyu Wang</li>
+<li><a href="https://arxiv.org/abs/2501.13331">Qrazor: Reliable and Effortless 4-bit LLM Quantization by Significant Data Razoring</a> · 论文 · 作者：Dongyoung Lee</li>
+<li><a href="https://arxiv.org/abs/2506.10355">TreeLoRA: Efficient Continual Learning via Layer-Wise LoRAs Guided by a Hierarchical Gradient-Similarity Tree</a> · 论文 · 作者：Yu-Yang Qian</li>
+<li><a href="https://arxiv.org/abs/2512.14926">Parameter Efficient Multimodal Instruction Tuning for Romanian Vision Language Models</a> · 论文 · 作者：George-Andrei Dima</li>
+<li><a href="https://arxiv.org/abs/2502.13604">BeamLoRA: Beam-Constraint Low-Rank Adaptation</a> · 论文 · 作者：Naibin Gu</li>
+<li><a href="https://arxiv.org/abs/2510.13003">OPLoRA: Orthogonal Projection LoRA Prevents Catastrophic Forgetting during Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Yifeng Xiong</li>
+<li><a href="https://arxiv.org/abs/2512.18551">Neologism Learning as a Parameter-Efficient Alternative to Fine-Tuning for Model Steering</a> · 论文 · 作者：Sungjoon Park</li>
+<li><a href="https://arxiv.org/abs/2506.06844">Adapt Once, Thrive with Updates: Transferable Parameter-Efficient Fine-Tuning on Evolving Base Models</a> · 论文 · 作者：Naibin Gu</li>
+<li><a href="https://arxiv.org/abs/2502.14502">How Much Knowledge Can You Pack into a LoRA Adapter without Harming LLM?</a> · 论文 · 作者：Sergey Pletenev</li>
+<li><a href="https://arxiv.org/abs/2505.21289">LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning</a> · 论文 · 作者：Nurbek Tastan</li>
+<li><a href="https://arxiv.org/abs/2508.00230">Towards Higher Effective Rank in Parameter-efficient Fine-tuning using Khatri--Rao Product</a> · 论文 · 作者：Paul Albert</li>
+<li><a href="https://arxiv.org/abs/2505.11497">QVGen: Pushing the Limit of Quantized Video Generative Models</a> · 论文 · 作者：Yushi Huang</li>
+<li><a href="https://arxiv.org/abs/2504.17263">Precision Neural Network Quantization via Learnable Adaptive Modules</a> · 论文 · 作者：Wenqiang Zhou</li>
+<li><a href="https://arxiv.org/abs/2505.14638">Dual Precision Quantization for Efficient and Accurate Deep Neural Networks Inference</a> · 论文 · 作者：Tomer Gafni</li>
+<li><a href="https://arxiv.org/abs/2509.20854">Punching Above Precision: Small Quantized Model Distillation with Learnable Regularizer</a> · 论文 · 作者：Abdur Rehman</li>
+<li><a href="https://arxiv.org/abs/2503.06545">QuantCache: Adaptive Importance-Guided Quantization with Hierarchical Latent and Layer Caching for Video Generation</a> · 论文 · 作者：Junyi Wu</li>
+<li><a href="https://arxiv.org/abs/2510.04044">Quantization Range Estimation for Convolutional Neural Networks</a> · 论文 · 作者：Bingtao Yang</li>
+<li><a href="https://arxiv.org/abs/2502.09969">Data Valuation using Neural Networks for Efficient Instruction Fine-Tuning</a> · 论文 · 作者：Ishika Agarwal</li>
+<li><a href="https://arxiv.org/abs/2508.06202">LoRA in LoRA: Towards Parameter-Efficient Architecture Expansion for Continual Visual Instruction Tuning</a> · 论文 · 作者：Chang Che</li>
+<li><a href="https://arxiv.org/abs/2509.13240">Don't Forget the Nonlinearity: Unlocking Activation Functions in Efficient Fine-Tuning</a> · 论文 · 作者：Bo Yin</li>
+<li><a href="https://arxiv.org/abs/2512.15943">Small Language Models for Efficient Agentic Tool Calling: Outperforming Large Models with Targeted Fine-tuning</a> · 论文 · 作者：Polaris Jhandi</li>
+<li><a href="https://arxiv.org/abs/2503.01905">PaCA: Partial Connection Adaptation for Efficient Fine-Tuning</a> · 论文 · 作者：Sunghyeon Woo</li>
+<li><a href="https://arxiv.org/abs/2402.07148">X-LoRA: Mixture of Low-Rank Adapter Experts, a Flexible Framework for Large Language Models with Applications in Protein Mechanics and Design</a> · 论文 · 作者：Eric L. Buehler</li>
+<li><a href="https://arxiv.org/abs/2409.15371">Bone: Block Affine Transformation as Parameter Efficient Fine-tuning Methods for Large Language Models</a> · 论文 · 作者：Jiale Kang</li>
+<li><a href="https://arxiv.org/abs/2404.14779">Med42 -- Evaluating Fine-Tuning Strategies for Medical LLMs: Full-Parameter vs. Parameter-Efficient Approaches</a> · 论文 · 作者：Clément Christophe</li>
+<li><a href="https://arxiv.org/abs/2404.01430">Position-Aware Parameter Efficient Fine-Tuning Approach for Reducing Positional Bias in LLMs</a> · 论文 · 作者：Zheng Zhang</li>
+<li><a href="https://arxiv.org/abs/2410.16029">Natural GaLore: Accelerating GaLore for memory-efficient LLM Training and Fine-tuning</a> · 论文 · 作者：Arijit Das</li>
+<li><a href="https://arxiv.org/abs/2405.16528">LoQT: Low Rank Adapters for Quantized Training</a> · 论文 · 作者：Sebastian Loeschcke</li>
+<li><a href="https://arxiv.org/abs/2406.06385">Low-Rank Quantization-Aware Training for LLMs</a> · 论文 · 作者：Yelysei Bondarenko</li>
+<li><a href="https://arxiv.org/abs/2410.07383">SparseGrad: A Selective Method for Efficient Fine-tuning of MLP Layers</a> · 论文 · 作者：Viktoriia Chekalina</li>
+<li><a href="https://arxiv.org/abs/2405.17991">VeLoRA: Memory Efficient Training using Rank-1 Sub-Token Projections</a> · 论文 · 作者：Roy Miles</li>
+<li><a href="https://arxiv.org/abs/2405.13155">ReALLM: A general framework for LLM compression and fine-tuning</a> · 论文 · 作者：Louis Leconte</li>
+<li><a href="https://arxiv.org/abs/2402.11592">Revisiting Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning: A Benchmark</a> · 论文 · 作者：Yihua Zhang</li>
+<li><a href="https://arxiv.org/abs/2403.13037">BiLoRA: A Bi-level Optimization Framework for Overfitting-Resilient Low-Rank Adaptation of Large Pre-trained Models</a> · 论文 · 作者：Rushi Qiang</li>
+<li><a href="https://arxiv.org/abs/2403.20320">MTLoRA: A Low-Rank Adaptation Approach for Efficient Multi-Task Learning</a> · 论文 · 作者：Ahmed Agiza</li>
+<li><a href="https://arxiv.org/abs/2409.19457">A Parameter-Efficient Tuning Framework for Language-guided Object Grounding and Robot Grasping</a> · 论文 · 作者：Houjian Yu</li>
+<li><a href="https://arxiv.org/abs/2409.00887">User-Specific Dialogue Generation with User Profile-Aware Pre-Training Model and Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Atsushi Otsuka</li>
+<li><a href="https://arxiv.org/abs/2406.08582">Exploring Fact Memorization and Style Imitation in LLMs Using QLoRA: An Experimental Study and Quality Assessment Methods</a> · 论文 · 作者：Eugene Vyborov</li>
+<li><a href="https://arxiv.org/abs/2401.07598">MAPLE: Multilingual Evaluation of Parameter Efficient Finetuning of Large Language Models</a> · 论文 · 作者：Divyanshu Aggarwal</li>
+<li><a href="https://arxiv.org/abs/2408.06634">Harnessing Earnings Reports for Stock Predictions: A QLoRA-Enhanced LLM Approach</a> · 论文 · 作者：Haowei Ni</li>
+<li><a href="https://arxiv.org/abs/2403.02247">Birbal: An efficient 7B instruct-model fine-tuned with curated datasets</a> · 论文 · 作者：Ashvini Kumar Jindal</li>
+<li><a href="https://arxiv.org/abs/2403.12422">Jetfire: Efficient and Accurate Transformer Pretraining with INT8 Data Flow and Per-Block Quantization</a> · 论文 · 作者：Haocheng Xi</li>
+<li><a href="https://arxiv.org/abs/2411.11038">EfQAT: An Efficient Framework for Quantization-Aware Training</a> · 论文 · 作者：Saleh Ashkboos</li>
+<li><a href="https://arxiv.org/abs/2408.14267">1-Bit FQT: Pushing the Limit of Fully Quantized Training to 1-bit</a> · 论文 · 作者：Chang Gao</li>
+<li><a href="https://arxiv.org/abs/2402.05628">RepQuant: Towards Accurate Post-Training Quantization of Large Transformer Models via Scale Reparameterization</a> · 论文 · 作者：Zhikai Li</li>
+<li><a href="https://arxiv.org/abs/2402.10787">EdgeQAT: Entropy and Distribution Guided Quantization-Aware Training for the Acceleration of Lightweight LLMs on the Edge</a> · 论文 · 作者：Xuan Shen</li>
+<li><a href="https://arxiv.org/abs/2408.17131">VQ4DiT: Efficient Post-Training Vector Quantization for Diffusion Transformers</a> · 论文 · 作者：Juncan Deng</li>
+<li><a href="https://arxiv.org/abs/2408.12226">EvalYaks: Instruction Tuning Datasets and LoRA Fine-tuned Models for Automated Scoring of CEFR B2 Speaking Assessment Transcripts</a> · 论文 · 作者：Nicy Scaria</li>
+<li><a href="https://arxiv.org/abs/2408.08670">Adaptive layer and token selection for efficient fine-tuning of vision transformers</a> · 论文 · 作者：Alessio Devoto</li>
+<li><a href="https://arxiv.org/abs/2402.10462">QDyLoRA: Quantized Dynamic Low-Rank Adaptation for Efficient Large Language Model Tuning</a> · 论文 · 作者：Hossein Rajabzadeh</li>
+<li><a href="https://arxiv.org/abs/2406.10777">RoseLoRA: Row and Column-wise Sparse Low-rank Adaptation of Pre-trained Language Model for Knowledge Editing and Fine-tuning</a> · 论文 · 作者：Haoyu Wang</li>
+<li><a href="https://arxiv.org/abs/2406.01775">OLoRA: Orthonormal Low-Rank Adaptation of Large Language Models</a> · 论文 · 作者：Kerim Büyükakyüz</li>
+<li><a href="https://arxiv.org/abs/2406.10785">ShareLoRA: Parameter Efficient and Robust Large Language Model Fine-tuning via Shared Low-Rank Adaptation</a> · 论文 · 作者：Yurun Song</li>
+<li><a href="https://arxiv.org/abs/2403.17919">LISA: Layerwise Importance Sampling for Memory-Efficient Large Language Model Fine-Tuning</a> · 论文 · 作者：Rui Pan</li>
+<li><a href="https://arxiv.org/abs/2412.09936">CaLoRAify: Calorie Estimation with Visual-Text Pairing and LoRA-Driven Visual Language Models</a> · 论文 · 作者：Dongyu Yao</li>
+<li><a href="https://arxiv.org/abs/2410.09692">ALLoRA: Adaptive Learning Rate Mitigates LoRA Fatal Flaws</a> · 论文 · 作者：Hai Huang</li>
+<li><a href="https://arxiv.org/abs/2405.15179">VB-LoRA: Extreme Parameter Efficient Fine-Tuning with Vector Banks</a> · 论文 · 作者：Yang Li</li>
+<li><a href="https://arxiv.org/abs/2408.04556">BA-LoRA: Bias-Alleviating Low-Rank Adaptation to Mitigate Catastrophic Inheritance in Large Language Models</a> · 论文 · 作者：Yupeng Chang</li>
+<li><a href="https://arxiv.org/abs/2402.11417">LoRETTA: Low-Rank Economic Tensor-Train Adaptation for Ultra-Low-Parameter Fine-Tuning of Large Language Models</a> · 论文 · 作者：Yifan Yang</li>
+<li><a href="https://arxiv.org/abs/2405.00361">AdaMoLE: Fine-Tuning Large Language Models with Adaptive Mixture of Low-Rank Adaptation Experts</a> · 论文 · 作者：Zefang Liu</li>
+<li><a href="https://arxiv.org/abs/2406.12832">LaMDA: Large Model Fine-Tuning via Spectrally Decomposed Low-Dimensional Adaptation</a> · 论文 · 作者：Seyedarmin Azizi</li>
+<li><a href="https://arxiv.org/abs/2410.13618">LoLDU: Low-Rank Adaptation via Lower-Diag-Upper Decomposition for Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Yiming Shi</li>
+<li><a href="https://arxiv.org/abs/2412.13488">Refining Salience-Aware Sparse Fine-Tuning Strategies for Language Models</a> · 论文 · 作者：Xinxin Liu</li>
+<li><a href="https://arxiv.org/abs/2411.02462">Parameter-Efficient Fine-Tuning of Large Language Models for Unit Test Generation: An Empirical Study</a> · 论文 · 作者：André Storhaug</li>
+<li><a href="https://arxiv.org/abs/2404.04522">Q-PEFT: Query-dependent Parameter Efficient Fine-tuning for Text Reranking with Large Language Models</a> · 论文 · 作者：Zhiyuan Peng</li>
+<li><a href="https://arxiv.org/abs/2407.12882">InstructAV: Instruction Fine-tuning Large Language Models for Authorship Verification</a> · 论文 · 作者：Yujia Hu</li>
+<li><a href="https://arxiv.org/abs/2412.17131">Hate Speech Detection and Target Identification in Devanagari Languages via Parameter Efficient Fine-Tuning of LLMs</a> · 论文 · 作者：Rushendra Sidibomma</li>
+<li><a href="https://arxiv.org/abs/2410.08661">QEFT: Quantization for Efficient Fine-Tuning of LLMs</a> · 论文 · 作者：Changhun Lee</li>
+<li><a href="https://arxiv.org/abs/2409.09510">Comparing Retrieval-Augmentation and Parameter-Efficient Fine-Tuning for Privacy-Preserving Personalization of Large Language Models</a> · 论文 · 作者：Alireza Salemi</li>
+<li><a href="https://arxiv.org/abs/2406.01563">LoFiT: Localized Fine-tuning on LLM Representations</a> · 论文 · 作者：Fangcong Yin</li>
+<li><a href="https://arxiv.org/abs/2401.16405">Scaling Sparse Fine-Tuning to Large Language Models</a> · 论文 · 作者：Alan Ansell</li>
+<li><a href="https://arxiv.org/abs/2404.06448">Automated Federated Pipeline for Parameter-Efficient Fine-Tuning of Large Language Models</a> · 论文 · 作者：Zihan Fang</li>
+<li><a href="https://arxiv.org/abs/2405.16057">SPP: Sparsity-Preserved Parameter-Efficient Fine-Tuning for Large Language Models</a> · 论文 · 作者：Xudong Lu</li>
+<li><a href="https://arxiv.org/abs/2402.15751">Sparse MeZO: Less Parameters for Better Performance in Zeroth-Order LLM Fine-Tuning</a> · 论文 · 作者：Yong Liu</li>
+<li><a href="https://arxiv.org/abs/2402.13671">KInIT at SemEval-2024 Task 8: Fine-tuned LLMs for Multilingual Machine-Generated Text Detection</a> · 论文 · 作者：Michal Spiegel</li>
+<li><a href="https://arxiv.org/abs/2405.18292">Semantic are Beacons: A Semantic Perspective for Unveiling Parameter-Efficient Fine-Tuning in Knowledge Learning</a> · 论文 · 作者：Renzhi Wang</li>
+<li><a href="https://arxiv.org/abs/2410.23822">Parameter-Efficient Fine-Tuning Medical Multimodal Large Language Models for Medical Visual Grounding</a> · 论文 · 作者：Jinlong He</li>
+<li><a href="https://arxiv.org/abs/2402.17263">Mini-Ensemble Low-Rank Adapters for Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Pengjie Ren</li>
+<li><a href="https://arxiv.org/abs/2410.11772">Layer-wise Importance Matters: Less Memory for Better Performance in Parameter-efficient Fine-tuning of Large Language Models</a> · 论文 · 作者：Kai Yao</li>
+<li><a href="https://arxiv.org/abs/2407.18078">PEFT-U: Parameter-Efficient Fine-Tuning for User Personalization</a> · 论文 · 作者：Christopher Clarke</li>
+<li><a href="https://arxiv.org/abs/2405.18380">OwLore: Outlier-weighed Layerwise Sampled Low-Rank Projection for Memory-Efficient LLM Fine-tuning</a> · 论文 · 作者：Pengxiang Li</li>
+<li><a href="https://arxiv.org/abs/2401.04679">RoSA: Accurate Parameter-Efficient Fine-Tuning via Robust Adaptation</a> · 论文 · 作者：Mahdi Nikdan</li>
+<li><a href="https://arxiv.org/abs/2405.12130">MoRA: High-Rank Updating for Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Ting Jiang</li>
+<li><a href="https://arxiv.org/abs/2402.12851">MoELoRA: Contrastive Learning Guided Mixture of Experts on Parameter-Efficient Fine-Tuning for Large Language Models</a> · 论文 · 作者：Tongxu Luo</li>
+<li><a href="https://arxiv.org/abs/2408.15300">GIFT-SW: Gaussian noise Injected Fine-Tuning of Salient Weights for LLMs</a> · 论文 · 作者：Maxim Zhelnin</li>
+<li><a href="https://arxiv.org/abs/2408.13296">The Ultimate Guide to Fine-Tuning LLMs from Basics to Breakthroughs: An Exhaustive Review of Technologies, Research, Best Practices, Applied Research Challenges and Opportunities</a> · 论文 · 作者：Venkatesh Balavadhani Parthasarathy</li>
+<li><a href="https://arxiv.org/abs/2401.00788">Astraios: Parameter-Efficient Instruction Tuning Code Large Language Models</a> · 论文 · 作者：Terry Yue Zhuo</li>
+<li><a href="https://arxiv.org/abs/2407.08044">RoLoRA: Fine-tuning Rotated Outlier-free LLMs for Effective Weight-Activation Quantization</a> · 论文 · 作者：Xijie Huang</li>
+<li><a href="https://arxiv.org/abs/2410.02062">TPP-LLM: Modeling Temporal Point Processes by Efficiently Fine-Tuning Large Language Models</a> · 论文 · 作者：Zefang Liu</li>
+<li><a href="https://arxiv.org/abs/2404.08699">Analyzing the Impact of Data Selection and Fine-Tuning on Economic and Political Biases in LLMs</a> · 论文 · 作者：Ahmed Agiza</li>
+<li><a href="https://arxiv.org/abs/2403.01165">STAR: Constraint LoRA with Dynamic Active Learning for Data-Efficient Fine-Tuning of Large Language Models</a> · 论文 · 作者：Linhai Zhang</li>
+<li><a href="https://arxiv.org/abs/2410.07698">Enhancing Zeroth-order Fine-tuning for Language Models with Low-rank Structures</a> · 论文 · 作者：Yiming Chen</li>
+<li><a href="https://arxiv.org/abs/2407.01906">Let the Expert Stick to His Last: Expert-Specialized Fine-Tuning for Sparse Architectural Large Language Models</a> · 论文 · 作者：Zihan Wang</li>
+<li><a href="https://arxiv.org/abs/2405.00732">LoRA Land: 310 Fine-tuned LLMs that Rival GPT-4, A Technical Report</a> · 论文 · 作者：Justin Zhao</li>
+<li><a href="https://arxiv.org/abs/2410.06364">Sketch to Adapt: Fine-Tunable Sketches for Efficient LLM Adaptation</a> · 论文 · 作者：Tianyi Zhang</li>
+<li><a href="https://arxiv.org/abs/2404.15159">MixLoRA: Enhancing Large Language Models Fine-Tuning with LoRA based Mixture of Experts</a> · 论文 · 作者：Dengchun Li</li>
+<li><a href="https://arxiv.org/abs/2407.08296">Q-GaLore: Quantized GaLore with INT4 Projection and Layer-Adaptive Low-Rank Gradients</a> · 论文 · 作者：Zhenyu Zhang</li>
+<li><a href="https://arxiv.org/abs/2408.10715">Fine-Tuning a Local LLaMA-3 Large Language Model for Automated Privacy-Preserving Physician Letter Generation in Radiation Oncology</a> · 论文 · 作者：Yihao Hou</li>
+<li><a href="https://arxiv.org/abs/2402.05445">Accurate LoRA-Finetuning Quantization of LLMs via Information Retention</a> · 论文 · 作者：Haotong Qin</li>
+<li><a href="https://arxiv.org/abs/2410.14713">QuAILoRA: Quantization-Aware Initialization for LoRA</a> · 论文 · 作者：Neal Lawton</li>
+<li><a href="https://arxiv.org/abs/2412.19509">MBQ: Modality-Balanced Quantization for Large Vision-Language Models</a> · 论文 · 作者：Shiyao Li</li>
+<li><a href="https://arxiv.org/abs/2411.13814">AutoMixQ: Self-Adjusting Quantization for High Performance Memory-Efficient Fine-Tuning</a> · 论文 · 作者：Changhai Zhou</li>
+<li><a href="https://arxiv.org/abs/2406.18060">AdaZeta: Adaptive Zeroth-Order Tensor-Train Adaption for Memory-Efficient Large Language Models Fine-Tuning</a> · 论文 · 作者：Yifan Yang</li>
+<li><a href="https://arxiv.org/abs/2405.15525">Sparse Matrix in Large Language Model Fine-tuning</a> · 论文 · 作者：Haoze He</li>
+<li><a href="https://arxiv.org/abs/2401.04339">Memory-Efficient Personalization using Quantized Diffusion Model</a> · 论文 · 作者：Hyogon Ryu</li>
+<li><a href="https://arxiv.org/abs/2403.06504">Adding NVMe SSDs to Enable and Accelerate 100B Model Fine-tuning on a Single GPU</a> · 论文 · 作者：Changyue Liao</li>
+<li><a href="https://arxiv.org/abs/2404.13506">Parameter Efficient Fine Tuning: A Comprehensive Analysis Across Applications</a> · 论文 · 作者：Charith Chandra Sai Balne</li>
+<li><a href="https://arxiv.org/abs/2403.08822">LoRA-SP: Streamlined Partial Parameter Adaptation for Resource-Efficient Fine-Tuning of Large Language Models</a> · 论文 · 作者：Yichao Wu</li>
+<li><a href="https://arxiv.org/abs/2402.08096">An Efficient Rehearsal Scheme for Catastrophic Forgetting Mitigation during Multi-stage Fine-tuning</a> · 论文 · 作者：Andrew Bai</li>
+<li><a href="https://arxiv.org/abs/2406.02913">Zeroth-Order Fine-Tuning of LLMs with Extreme Sparsity</a> · 论文 · 作者：Wentao Guo</li>
+<li><a href="https://arxiv.org/abs/2402.17081">A Fine-tuning Enhanced RAG System with Quantized Influence Measure as AI Judge</a> · 论文 · 作者：Keshav Rangan</li>
+<li><a href="https://arxiv.org/abs/2402.05147">ApiQ: Finetuning of 2-Bit Quantized Large Language Model</a> · 论文 · 作者：Baohao Liao</li>
+<li><a href="https://arxiv.org/abs/2409.05926">SVFit: Parameter-Efficient Fine-Tuning of Large Pre-Trained Models Using Singular Values</a> · 论文 · 作者：Chengwei Sun</li>
+<li><a href="https://arxiv.org/abs/2401.07159">Quantized Side Tuning: Fast and Memory-Efficient Tuning of Quantized Large Language Models</a> · 论文 · 作者：Zhengxin Zhang</li>
+<li><a href="https://arxiv.org/abs/2401.04151">Chain of LoRA: Efficient Fine-tuning of Language Models via Residual Learning</a> · 论文 · 作者：Wenhan Xia</li>
+<li><a href="https://arxiv.org/abs/2405.20202">One QuantLLM for ALL: Fine-tuning Quantized LLMs Once for Efficient Deployments</a> · 论文 · 作者：Ke Yi</li>
+<li><a href="https://arxiv.org/abs/2406.06564">SwitchLoRA: Switched Low-Rank Adaptation Can Learn Full-Rank Information</a> · 论文 · 作者：Kaiye Zhou</li>
+<li><a href="https://arxiv.org/abs/2312.03415">Run LoRA Run: Faster and Lighter LoRA Implementations</a> · 论文 · 作者：Daria Cherniuk</li>
+<li><a href="https://arxiv.org/abs/2402.18039">ResLoRA: Identity Residual Mapping in Low-Rank Adaption</a> · 论文 · 作者：Shuhua Shi</li>
+<li><a href="https://arxiv.org/abs/2402.15896">Multimodal Instruction Tuning with Conditional Mixture of LoRA</a> · 论文 · 作者：Ying Shen</li>
+<li><a href="https://arxiv.org/abs/2406.19486">LoPT: Low-Rank Prompt Tuning for Parameter Efficient Language Models</a> · 论文 · 作者：Shouchang Guo</li>
+<li><a href="https://arxiv.org/abs/2402.18789">FlexLLM: A System for Co-Serving Large Language Model Inference and Parameter-Efficient Finetuning</a> · 论文 · 作者：Xupeng Miao</li>
+<li><a href="https://arxiv.org/abs/2403.11621">Let's Focus on Neuron: Neuron-Level Supervised Fine-tuning for Large Language Model</a> · 论文 · 作者：Haoyun Xu</li>
+<li><a href="https://arxiv.org/abs/2402.18865">Analyzing and Reducing Catastrophic Forgetting in Parameter Efficient Tuning</a> · 论文 · 作者：Weijieying Ren</li>
+<li><a href="https://arxiv.org/abs/2410.15148">Less is More: Parameter-Efficient Selection of Intermediate Tasks for Transfer Learning</a> · 论文 · 作者：David Schulte</li>
+<li><a href="https://arxiv.org/abs/2403.09377">Introducing Routing Functions to Vision-Language Parameter-Efficient Fine-Tuning with Low-Rank Bottlenecks</a> · 论文 · 作者：Tingyu Qu</li>
+<li><a href="https://arxiv.org/abs/2407.01320">Increasing Model Capacity for Free: A Simple Strategy for Parameter Efficient Fine-tuning</a> · 论文 · 作者：Haobo Song</li>
+<li><a href="https://arxiv.org/abs/2406.13046">Bayesian-LoRA: LoRA based Parameter Efficient Fine-Tuning using Optimal Quantization levels and Rank Values trough Differentiable Bayesian Gates</a> · 论文 · 作者：Cristian Meo</li>
+<li><a href="https://arxiv.org/abs/2401.13942">StyleInject: Parameter Efficient Tuning of Text-to-Image Diffusion Models</a> · 论文 · 作者：Yalong Bai</li>
+<li><a href="https://arxiv.org/abs/2403.20284">LayerNorm: A key component in parameter-efficient fine-tuning</a> · 论文 · 作者：Taha ValizadehAslani</li>
+<li><a href="https://arxiv.org/abs/2410.09437">MTL-LoRA: Low-Rank Adaptation for Multi-Task Learning</a> · 论文 · 作者：Yaming Yang</li>
+<li><a href="https://arxiv.org/abs/2410.18035">MiLoRA: Efficient Mixture of Low-Rank Adaptation for Large Language Models Fine-tuning</a> · 论文 · 作者：Jingfan Zhang</li>
+<li><a href="https://arxiv.org/abs/2405.06368">DP-DyLoRA: Fine-Tuning Transformer-Based Models On-Device under Differentially Private Federated Learning using Dynamic Low-Rank Adaptation</a> · 论文 · 作者：Jie Xu</li>
+<li><a href="https://arxiv.org/abs/2403.13269">AFLoRA: Adaptive Freezing of Low Rank Adaptation in Parameter Efficient Fine-Tuning of Large Models</a> · 论文 · 作者：Zeyu Liu</li>
+<li><a href="https://arxiv.org/abs/2411.05663">Online-LoRA: Task-free Online Continual Learning via Low Rank Adaptation</a> · 论文 · 作者：Xiwen Wei</li>
+<li><a href="https://arxiv.org/abs/2403.16187">ALoRA: Allocating Low-Rank Adaptation for Fine-tuning Large Language Models</a> · 论文 · 作者：Zequan Liu</li>
+<li><a href="https://arxiv.org/abs/2405.09673">LoRA Learns Less and Forgets Less</a> · 论文 · 作者：Dan Biderman</li>
+<li><a href="https://arxiv.org/abs/2405.17357">DoRA: Enhancing Parameter-Efficient Fine-Tuning with Dynamic Rank Distribution</a> · 论文 · 作者：Yulong Mao</li>
+<li><a href="https://arxiv.org/abs/2409.16722">PMSS: Pretrained Matrices Skeleton Selection for LLM Fine-tuning</a> · 论文 · 作者：Qibin Wang</li>
+<li><a href="https://arxiv.org/abs/2312.05621">PILLOW: Enhancing Efficient Instruction Fine-tuning via Prompt Matching</a> · 论文 · 作者：Zhenting Qi</li>
+<li><a href="https://arxiv.org/abs/2401.15207">HiFT: A Hierarchical Full Parameter Fine-Tuning Strategy</a> · 论文 · 作者：Yongkang Liu</li>
+<li><a href="https://arxiv.org/abs/2408.04693">Understanding the Performance and Estimating the Cost of LLM Fine-Tuning</a> · 论文 · 作者：Yuchen Xia</li>
+<li><a href="https://arxiv.org/abs/2409.07756">DiTAS: Quantizing Diffusion Transformers via Enhanced Activation Smoothing</a> · 论文 · 作者：Zhenyuan Dong</li>
+<li><a href="https://arxiv.org/abs/2406.02540">ViDiT-Q: Efficient and Accurate Quantization of Diffusion Transformers for Image and Video Generation</a> · 论文 · 作者：Tianchen Zhao</li>
+<li><a href="https://arxiv.org/abs/2406.04333">BitsFusion: 1.99 bits Weight Quantization of Diffusion Model</a> · 论文 · 作者：Yang Sui</li>
+<li><a href="https://arxiv.org/abs/2407.09879">sPhinX: Sample Efficient Multilingual Instruction Fine-Tuning Through N-shot Guided Prompting</a> · 论文 · 作者：Sanchit Ahuja</li>
+<li><a href="https://arxiv.org/abs/2401.02731">Parameter-Efficient Sparsity Crafting from Dense to Mixture-of-Experts for Instruction Tuning on General Tasks</a> · 论文 · 作者：Haoyuan Wu</li>
+<li><a href="https://arxiv.org/abs/2403.03432">Mixture-of-LoRAs: An Efficient Multitask Tuning for Large Language Models</a> · 论文 · 作者：Wenfeng Feng</li>
+<li><a href="https://arxiv.org/abs/2403.11435">InsCL: A Data-efficient Continual Learning Paradigm for Fine-tuning Large Language Models with Instructions</a> · 论文 · 作者：Yifan Wang</li>
+<li><a href="https://arxiv.org/abs/2405.03003">Parameter-Efficient Fine-Tuning with Discrete Fourier Transform</a> · 论文 · 作者：Ziqi Gao</li>
+<li><a href="https://arxiv.org/abs/2412.06289">S^{2}FT: Efficient, Scalable and Generalizable LLM Fine-tuning by Structured Sparsity</a> · 论文 · 作者：Xinyu Yang</li>
+<li><a href="https://arxiv.org/abs/2411.04425">DELIFT: Data Efficient Language model Instruction Fine Tuning</a> · 论文 · 作者：Ishika Agarwal</li>
+<li><a href="https://arxiv.org/abs/2312.12148">Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment</a> · 论文 · 作者：Lingling Xu</li>
+<li><a href="https://arxiv.org/abs/2311.04879">LongQLoRA: Efficient and Effective Method to Extend Context Length of Large Language Models</a> · 论文 · 作者：Jianxin Yang</li>
+<li><a href="https://arxiv.org/abs/2305.18513">SlimFit: Memory-Efficient Fine-Tuning of Transformer-based Models Using Training Dynamics</a> · 论文 · 作者：Arash Ardakani</li>
+<li><a href="https://arxiv.org/abs/2308.10252">LMTuner: An user-friendly and highly-integrable Training Framework for fine-tuning Large Language Models</a> · 论文 · 作者：Yixuan Weng</li>
+<li><a href="https://arxiv.org/abs/2312.15603">A Split-and-Privatize Framework for Large Language Model Fine-Tuning</a> · 论文 · 作者：Xicong Shen</li>
+<li><a href="https://arxiv.org/abs/2308.12043">IncreLoRA: Incremental Parameter Allocation Method for Parameter-Efficient Fine-tuning</a> · 论文 · 作者：Feiyu Zhang</li>
+<li><a href="https://arxiv.org/abs/2107.13490">Adaptive Precision Training (AdaPT): A dynamic fixed point quantized training approach for DNNs</a> · 论文 · 作者：Lorenz Kummer</li>
+<li><a href="https://arxiv.org/abs/2310.17723">ZeroQuant-HERO: Hardware-Enhanced Robust Optimized Post-Training Quantization Framework for W8A8 Transformers</a> · 论文 · 作者：Zhewei Yao</li>
+<li><a href="https://arxiv.org/abs/2006.16669">EasyQuant: Post-training Quantization via Scale Optimization</a> · 论文 · 作者：Di Wu</li>
+<li><a href="https://arxiv.org/abs/2303.12557">Q-HyViT: Post-Training Quantization of Hybrid Vision Transformers with Bridge Block Reconstruction for IoT Systems</a> · 论文 · 作者：Jemin Lee</li>
+<li><a href="https://arxiv.org/abs/2308.10524">Dataset Quantization</a> · 论文 · 作者：Daquan Zhou</li>
+<li><a href="https://arxiv.org/abs/2001.00281">ZeroQ: A Novel Zero Shot Quantization Framework</a> · 论文 · 作者：Yaohui Cai</li>
+<li><a href="https://arxiv.org/abs/2202.05048">Quantune: Post-training Quantization of Convolutional Neural Networks using Extreme Gradient Boosting for Fast Deployment</a> · 论文 · 作者：Jemin Lee</li>
+<li><a href="https://arxiv.org/abs/2302.11812">Teacher Intervention: Improving Convergence of Quantization Aware Training for Ultra-Low Precision Transformers</a> · 论文 · 作者：Minsoo Kim</li>
+<li><a href="https://arxiv.org/abs/2312.04233">Fine-tuning vision foundation model for crack segmentation in civil infrastructures</a> · 论文 · 作者：Kang Ge</li>
+<li><a href="https://arxiv.org/abs/2309.15223">Low-rank Adaptation of Large Language Model Rescoring for Parameter-Efficient Speech Recognition</a> · 论文 · 作者：Yu Yu</li>
+<li><a href="https://arxiv.org/abs/2303.02861">Multitask Prompt Tuning Enables Parameter-Efficient Transfer Learning</a> · 论文 · 作者：Zhen Wang</li>
+<li><a href="https://arxiv.org/abs/2106.09685">LoRA: Low-Rank Adaptation of Large Language Models</a> · 论文 · 作者：Edward J. Hu</li>
+<li><a href="https://arxiv.org/abs/2311.12023">LQ-LoRA: Low-rank Plus Quantized Matrix Decomposition for Efficient Language Model Finetuning</a> · 论文 · 作者：Han Guo</li>
+<li><a href="https://arxiv.org/abs/2306.08162">INT2.1: Towards Fine-Tunable Quantized Large Language Models with Error Correction through Low-Rank Adaptation</a> · 论文 · 作者：Yuji Chai</li>
+<li><a href="https://arxiv.org/abs/2310.00819">Parameter-Efficient Tuning Helps Language Model Alignment</a> · 论文 · 作者：Tianci Xue</li>
+<li><a href="https://arxiv.org/abs/2309.14717">QA-LoRA: Quantization-Aware Low-Rank Adaptation of Large Language Models</a> · 论文 · 作者：Yuhui Xu</li>
+<li><a href="https://arxiv.org/abs/2309.00363">FederatedScope-LLM: A Comprehensive Package for Fine-tuning Large Language Models in Federated Learning</a> · 论文 · 作者：Weirui Kuang</li>
+<li><a href="https://arxiv.org/abs/2304.01933">LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models</a> · 论文 · 作者：Zhiqiang Hu</li>
+<li><a href="https://arxiv.org/abs/2312.15698">RepairLLaMA: Efficient Representations and Fine-Tuned Adapters for Program Repair</a> · 论文 · 作者：André Silva</li>
+<li><a href="https://arxiv.org/abs/2311.13126">Towards Better Parameter-Efficient Fine-Tuning for Large Language Models: A Position Paper</a> · 论文 · 作者：Chengyu Wang</li>
+<li><a href="https://arxiv.org/abs/2309.05173">DePT: Decomposed Prompt Tuning for Parameter-Efficient Fine-tuning</a> · 论文 · 作者：Zhengxiang Shi</li>
+<li><a href="https://arxiv.org/abs/2310.12100">Non-Intrusive Adaptation: Input-Centric Parameter-efficient Fine-Tuning for Versatile Multimodal Modeling</a> · 论文 · 作者：Yaqing Wang</li>
+<li><a href="https://arxiv.org/abs/2305.18403">LoRAPrune: Pruning Meets Low-Rank Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Mingyang Zhang</li>
+<li><a href="https://arxiv.org/abs/2309.12307">LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models</a> · 论文 · 作者：Yukang Chen</li>
+<li><a href="https://arxiv.org/abs/2306.09782">Full Parameter Fine-tuning for Large Language Models with Limited Resources</a> · 论文 · 作者：Kai Lv</li>
+<li><a href="https://arxiv.org/abs/2308.08469">LLM4TS: Two-Stage Fine-Tuning for Time-Series Forecasting with Pre-Trained LLMs</a> · 论文 · 作者：Ching Chang</li>
+<li><a href="https://arxiv.org/abs/2312.03732">A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA</a> · 论文 · 作者：Damjan Kalajdzievski</li>
+<li><a href="https://arxiv.org/abs/2305.14314">QLoRA: Efficient Finetuning of Quantized LLMs</a> · 论文 · 作者：Tim Dettmers</li>
+<li><a href="https://arxiv.org/abs/2305.10727">Boost Vision Transformer with GPU-Friendly Sparsity and Quantization</a> · 论文 · 作者：Chong Yu</li>
+<li><a href="https://arxiv.org/abs/2310.08041">QLLM: Accurate and Efficient Low-Bitwidth Quantization for Large Language Models</a> · 论文 · 作者：Jing Liu</li>
+<li><a href="https://arxiv.org/abs/2310.18547">Punica: Multi-Tenant LoRA Serving</a> · 论文 · 作者：Lequn Chen</li>
+<li><a href="https://arxiv.org/abs/2307.08941">NTK-approximating MLP Fusion for Efficient Language Model Fine-tuning</a> · 论文 · 作者：Tianxin Wei</li>
+<li><a href="https://arxiv.org/abs/2306.00477">Make Pre-trained Model Reversible: From Parameter to Memory Efficient Fine-Tuning</a> · 论文 · 作者：Baohao Liao</li>
+<li><a href="https://arxiv.org/abs/2305.08285">Parameter-Efficient Fine-Tuning with Layer Pruning on Free-Text Sequence-to-Sequence Modeling</a> · 论文 · 作者：Yunqi Zhu</li>
+<li><a href="https://arxiv.org/abs/2310.17752">PockEngine: Sparse and Efficient Fine-tuning in a Pocket</a> · 论文 · 作者：Ligeng Zhu</li>
+<li><a href="https://arxiv.org/abs/2205.11005">Parameter-Efficient Sparsity for Large Language Models Fine-Tuning</a> · 论文 · 作者：Yuchao Li</li>
+<li><a href="https://arxiv.org/abs/2305.17333">Fine-Tuning Language Models with Just Forward Passes</a> · 论文 · 作者：Sadhika Malladi</li>
+<li><a href="https://arxiv.org/abs/2209.09815">Towards Fine-tuning Pre-trained Language Models with Integer Forward and Backward Propagation</a> · 论文 · 作者：Mohammadreza Tayaranian</li>
+<li><a href="https://arxiv.org/abs/2309.16119">ModuLoRA: Finetuning 3-Bit LLMs on Consumer GPUs by Integrating with Modular Quantizers</a> · 论文 · 作者：Junjie Yin</li>
+<li><a href="https://arxiv.org/abs/2312.08900">Context-PEFT: Efficient Multi-Modal, Multi-Task Fine-Tuning</a> · 论文 · 作者：Avelina Asada Hadji-Kyriacou</li>
+<li><a href="https://arxiv.org/abs/2208.02070">Efficient Fine-Tuning of Compressed Language Models with Learners</a> · 论文 · 作者：Danilo Vucetic</li>
+<li><a href="https://arxiv.org/abs/2310.03059">Point-PEFT: Parameter-Efficient Fine-Tuning for 3D Pre-trained Models</a> · 论文 · 作者：Yiwen Tang</li>
+<li><a href="https://arxiv.org/abs/2306.07967">One-for-All: Generalized LoRA for Parameter-Efficient Fine-tuning</a> · 论文 · 作者：Arnav Chavan</li>
+<li><a href="https://arxiv.org/abs/2308.06522">SLoRA: Federated Parameter Efficient Fine-Tuning of Language Models</a> · 论文 · 作者：Sara Babakniya</li>
+<li><a href="https://arxiv.org/abs/2310.00035">LoRA ensembles for large language model fine-tuning</a> · 论文 · 作者：Xi Wang</li>
+<li><a href="https://arxiv.org/abs/2210.05643">A Kernel-Based View of Language Model Fine-Tuning</a> · 论文 · 作者：Sadhika Malladi</li>
+<li><a href="https://arxiv.org/abs/2205.12410">AdaMix: Mixture-of-Adaptations for Parameter-efficient Model Tuning</a> · 论文 · 作者：Yaqing Wang</li>
+<li><a href="https://arxiv.org/abs/2312.14327">Parameter Efficient Tuning Allows Scalable Personalization of LLMs for Text Entry: A Case Study on Abbreviation Expansion</a> · 论文 · 作者：Katrin Tomanek</li>
+<li><a href="https://arxiv.org/abs/2104.08691">The Power of Scale for Parameter-Efficient Prompt Tuning</a> · 论文 · 作者：Brian Lester</li>
+<li><a href="https://arxiv.org/abs/2301.11660">Probing Out-of-Distribution Robustness of Language Models with Parameter-Efficient Transfer Learning</a> · 论文 · 作者：Hyunsoo Cho</li>
+<li><a href="https://arxiv.org/abs/2311.13171">ComPEFT: Compression for Communicating Parameter Efficient Updates via Sparsification and Quantization</a> · 论文 · 作者：Prateek Yadav</li>
+<li><a href="https://arxiv.org/abs/2106.10199">BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models</a> · 论文 · 作者：Elad Ben Zaken</li>
+<li><a href="https://arxiv.org/abs/2304.01196">Baize: An Open-Source Chat Model with Parameter-Efficient Tuning on Self-Chat Data</a> · 论文 · 作者：Canwen Xu</li>
+<li><a href="https://arxiv.org/abs/2305.18993">ConES: Concept Embedding Search for Parameter Efficient Tuning Large Vision Language Models</a> · 论文 · 作者：Huahui Yi</li>
+<li><a href="https://arxiv.org/abs/2308.10172">VLN-PETL: Parameter-Efficient Transfer Learning for Vision-and-Language Navigation</a> · 论文 · 作者：Yanyuan Qiao</li>
+<li><a href="https://arxiv.org/abs/2112.06825">VL-Adapter: Parameter-Efficient Transfer Learning for Vision-and-Language Tasks</a> · 论文 · 作者：Yi-Lin Sung</li>
+<li><a href="https://arxiv.org/abs/2210.07558">DyLoRA: Parameter Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation</a> · 论文 · 作者：Mojtaba Valipour</li>
+<li><a href="https://arxiv.org/abs/2309.06922">Hydra: Multi-head Low-rank Adaptation for Parameter Efficient Fine-tuning</a> · 论文 · 作者：Sanghyeon Kim</li>
+<li><a href="https://arxiv.org/abs/2310.03270">EfficientDM: Efficient Quantization-Aware Fine-Tuning of Low-Bit Diffusion Models</a> · 论文 · 作者：Yefei He</li>
+<li><a href="https://arxiv.org/abs/2106.08295">A White Paper on Neural Network Quantization</a> · 论文 · 作者：Markus Nagel</li>
+<li><a href="https://arxiv.org/abs/1806.08342">Quantizing deep convolutional networks for efficient inference: A whitepaper</a> · 论文 · 作者：Raghuraman Krishnamoorthi</li>
+<li><a href="https://arxiv.org/abs/2401.00503">Viz: A QLoRA-based Copyright Marketplace for Legally Compliant Generative AI</a> · 论文 · 作者：Dipankar Sarkar</li>
+<li><a href="https://arxiv.org/abs/2306.02316">Temporal Dynamic Quantization for Diffusion Models</a> · 论文 · 作者：Junhyuk So</li>
+<li><a href="https://arxiv.org/abs/2205.00305">AdapterBias: Parameter-efficient Token-dependent Representation Shift for Adapters in NLP Tasks</a> · 论文 · 作者：Chin-Lun Fu</li>
+<li><a href="https://arxiv.org/abs/2205.07877">A Comprehensive Survey on Model Quantization for Deep Neural Networks in Image Classification</a> · 论文 · 作者：Babak Rokh</li>
+<li><a href="https://arxiv.org/abs/1802.05668">Model compression via distillation and quantization</a> · 论文 · 作者：Antonio Polino</li>
+<li><a href="https://arxiv.org/abs/2006.08509">APQ: Joint Search for Network Architecture, Pruning and Quantization Policy</a> · 论文 · 作者：Tianzhe Wang</li>
+<li><a href="https://arxiv.org/abs/2011.04212">PAMS: Quantized Super-Resolution via Parameterized Max Scale</a> · 论文 · 作者：Huixia Li</li>
+<li><a href="https://arxiv.org/abs/2307.10638">Quantized Feature Distillation for Network Quantization</a> · 论文 · 作者：Ke Zhu</li>
+<li><a href="https://arxiv.org/abs/2308.10515">QD-BEV : Quantization-aware View-guided Distillation for Multi-view 3D Object Detection</a> · 论文 · 作者：Yifan Zhang</li>
+<li><a href="https://arxiv.org/abs/2106.04489">Parameter-efficient Multi-task Fine-tuning for Transformers via Shared Hypernetworks</a> · 论文 · 作者：Rabeeh Karimi Mahabadi</li>
+<li><a href="https://arxiv.org/abs/2212.04780">Genie: Show Me the Data for Quantization</a> · 论文 · 作者：Yongkweon Jeon</li>
+<li><a href="https://arxiv.org/abs/2212.08663">Randomized Quantization: A Generic Augmentation for Data Agnostic Self-supervised Learning</a> · 论文 · 作者：Huimin Wu</li>
+<li><a href="https://arxiv.org/abs/1902.08153">Learned Step Size Quantization</a> · 论文 · 作者：Steven K. Esser</li>
+<li><a href="https://arxiv.org/abs/2312.03694">Parameter-Efficient Transfer Learning of Audio Spectrogram Transformers</a> · 论文 · 作者：Umberto Cappellazzo</li>
+<li><a href="https://arxiv.org/abs/2304.04947">Conditional Adapters: Parameter-efficient Transfer Learning with Fast Inference</a> · 论文 · 作者：Tao Lei</li>
+<li><a href="https://arxiv.org/abs/2308.12067">InstructionGPT-4: A 200-Instruction Paradigm for Fine-Tuning MiniGPT-4</a> · 论文 · 作者：Lai Wei</li>
+<li><a href="https://arxiv.org/abs/2308.09804">VL-PET: Vision-and-Language Parameter-Efficient Tuning via Granularity Control</a> · 论文 · 作者：Zi-Yuan Hu</li>
+<li><a href="https://arxiv.org/abs/2309.05444">Pushing Mixture of Experts to the Limit: Extremely Parameter Efficient MoE for Instruction Tuning</a> · 论文 · 作者：Ted Zadouri</li>
+<li><a href="https://www.scivolve.com/artificialintelligence/26-JAIAE-06.pdf">Multimodal AI: PaLM-E’s Role within Vision–Language–Robotics and Future of Fine-Tuning</a> · 论文 · 作者：Zarif Bin Akhtar</li>
+<li><a href="https://aei.ewapub.com/article/view/26796.pdf">LoRA fine-tuned Qwen2.5-VL large model for accurate description and location of steel surface defects</a> · 论文 · 作者：Jingliang Liu</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=hfJ4r7JM13Y">How To Fine-tune An LLM With Trump Persona (Unsloth Guide)</a> · 视频 · 作者：pookie</li>
+<li><a href="https://www.youtube.com/watch?v=hcgNRV5vDO0">Fine-Tune Your Own LLM with LoRA, for Free (AI Zero to Hero #8)</a> · 视频 · 作者：FasterFold</li>
+<li><a href="https://www.youtube.com/watch?v=7t6GJuxBom8">Unsloth Tutorial: Train Your Own Jev Decision Model on a Mac</a> · 视频 · 作者：Sumit Paul</li>
+<li><a href="https://www.youtube.com/watch?v=RnF2007HqtY">Fine-Tuning LLaMA-3 for Psychology Question Answering Using LoRA and Unsloth</a> · 视频 · 作者：UBIAI</li>
+<li><a href="https://www.youtube.com/watch?v=yCIn7uA83GQ">Fine-Tune Llama 3 with Unsloth LoRA for Business: Beginner Python Tutorial | Sharad Khare</a> · 视频 · 作者：Sharad Khare Code</li>
+<li><a href="https://www.youtube.com/watch?v=rer9qnuZUJc">Muse Glimmer-30B Fine-Tuning Guide | Train Meta's Multimodal AI with Unsloth Desktop</a> · 视频 · 作者：Micro Learning</li>
+<li><a href="https://www.youtube.com/watch?v=dMY3dBLojTk">Fast Fine Tuning with Unsloth</a> · 视频 · 作者：Matt Williams</li>
+<li><a href="https://www.youtube.com/watch?v=lixMONUAjfs">LoRA - Low-rank Adaption of AI Large Language Models: LoRA and QLoRA Explained Simply</a> · 视频 · 作者：Wes Roth</li>
+<li><a href="https://www.youtube.com/watch?v=YHtjQjd981g">Fine-Tune an LLM with Unsloth | LoRA + SFT + DPO on Google Colab (Complete Tutorial)</a> · 视频 · 作者：IT AI Enthusiast</li>
+<li><a href="https://www.youtube.com/watch?v=Jg0rT_fRvTg">How to Fine-Tune LLMs for AI Agents: SFT and QLoRA Guide using Unsloth</a> · 视频 · 作者：Real World Devs</li>
+<li><a href="https://www.youtube.com/watch?v=d9LGtygWEKQ">Fine-Tune Gemma 4 in Minutes (No Code!) 🔥 Unsloth Studio Tutorial</a> · 视频 · 作者：Prompt Engineer 48</li>
+<li><a href="https://www.youtube.com/watch?v=rdY0OXsXS5E">Train Your Own AI on a Gaming GPU: LoRA and QLoRA Fine-Tuning Explained</a> · 视频 · 作者：NELSON Thekkanath Ouseph</li>
+<li><a href="https://www.youtube.com/watch?v=JxSAhODVysA">Unsloth Studio: Computer Use, New Quants, and a Real Fine-Tune on a 16GB Card</a> · 视频 · 作者：Scottek</li>
+<li><a href="https://www.youtube.com/watch?v=bDAXigPFf2I">Fine Tuning de Modelos de Lenguaje 🚀 Guía con Unsloth y QLoRA</a> · 视频 · 作者：Nichonauta</li>
+<li><a href="https://www.youtube.com/watch?v=KEhr3cCW3oA">Fine-Tune an LLM for Free with Unsloth, Google Colab &amp; Hugging Face</a> · 视频 · 作者：Blessed Josiah</li>
+<li><a href="https://www.youtube.com/watch?v=yBEHeMHlwpE">Fine-tuning ERNIE-4.5 with Unsloth &amp; LoRA | Step-by-Step Tutorial (Colab Ready)</a> · 视频 · 作者：ERNIE for Developers</li>
+<li><a href="https://www.youtube.com/watch?v=y405-O3B_gE">🔥 Fine-tune Qwen3.5 Using Unsloth On Google Colab | Open Source Tools</a> · 视频 · 作者：MLWorks</li>
+<li><a href="https://www.youtube.com/watch?v=t9Vibz24cdw">Fix Your Stupid AI Coding Agent (Unsloth)</a> · 视频 · 作者：Locally</li>
+<li><a href="https://www.youtube.com/watch?v=BFH9D05UFvM">Unsloth Studio is insane… fine-tune any AI model locally</a> · 视频 · 作者：David Ondrej</li>
+<li><a href="https://www.youtube.com/watch?v=rckHNYGIXFs">Unsloth-MLX: Write Once, Train LLMs on Mac or CUDA GPUs with the Same Unsloth Python Code</a> · 视频 · 作者：The Smol Lab</li>
+<li><a href="https://www.youtube.com/watch?v=50XUr1-PbUk">How to Fine-Tune Any LLM in 10 Minutes (Unsloth Studio Tutorial)</a> · 视频 · 作者：databag</li>
+<li><a href="https://www.youtube.com/watch?v=0G6INWxzGLY">Unsloth, explained: fine-tune a big model on one graphics card</a> · 视频 · 作者：frameverything</li>
+<li><a href="https://www.youtube.com/watch?v=W_xh6qNSfAQ">Fine-Tuning Local LLMs with Unsloth &amp; Ollama</a> · 视频 · 作者：NeuralNine</li>
+<li><a href="https://www.youtube.com/watch?v=9VpaPURdBb4">Train Local Model on Your Own Codebase (Unsloth: Local &amp; Private)</a> · 视频 · 作者：Cloud Codes</li>
+<li><a href="https://www.youtube.com/watch?v=vhxglA0fURw">Fine-Tuning LLMs with Unsloth: LoRA, Pretraining, Reward Modeling &amp; Deployment</a> · 视频 · 作者：Praful John</li>
+<li><a href="https://www.youtube.com/watch?v=Gj-VG-XI90A">The Best Thing in Open-Source AI Right Now (Unsloth Studio Guide)</a> · 视频 · 作者：Scottek</li>
+<li><a href="https://www.youtube.com/watch?v=mkhF_egEtqU">Finetuning Explained - LoRA QLoRA IA3 Unsloth</a> · 视频 · 作者：Atharva Barve</li>
+<li><a href="https://www.youtube.com/watch?v=Us5ZFp16PaU">Fine-tuning LLMs with PEFT and LoRA</a> · 视频 · 作者：Sam Witteveen</li>
+<li><a href="https://www.youtube.com/watch?v=d42tRapkyCg">Full Fine-Tuning SmolLM2-135M with Unsloth | Step-by-Step LLM Fine-Tuning Tutorial</a> · 视频 · 作者：Apurva Reddy</li>
+<li><a href="https://www.youtube.com/watch?v=HsYpr0kttg4">Fine-Tune Gemma 3 270M on MacBook with Unsloth Studio (No Code)</a> · 视频 · 作者：Laxmi Kant | KGP Talkie</li>
+<li><a href="https://www.youtube.com/watch?v=k92fT_fYExQ">UnSloth LoRA Parameter-Efficient Fine-Tuning | SmolLM2-135M Coding Assistant Model</a> · 视频 · 作者：Apurva Reddy</li>
+<li><a href="https://www.youtube.com/watch?v=ODjWvnjim14">How I Built a Custom QA LLM Using Unsloth, LoRA &amp; Apple MLX — Complete Beginner Course</a> · 视频 · 作者：Execute Automation</li>
+<li><a href="https://www.youtube.com/watch?v=ljQHaPl3Pqk">Reinforcement Learning with unsloth DPO and LoRA</a> · 视频 · 作者：Rishi Patel</li>
+<li><a href="https://www.youtube.com/watch?v=RNZN5nbRv5U">I Fine-Tuned Llama 3.2 on My Own Writing Style Using LoRA, Unsloth, and a Free Colab GPU</a> · 视频 · 作者：Shrestha Pandey</li>
+<li><a href="https://www.youtube.com/watch?v=XDOSVh9jJiA">Fine-Tuning Local Models with LoRA in Python (Theory &amp; Code)</a> · 视频 · 作者：NeuralNine</li>
+<li><a href="https://www.youtube.com/watch?v=20jnb69IR6U">[LoRA] Unsloth Fine-Tuning: LoRA and QLoRA Guide. Efficient LLM fine-tuning using low-rank adapters</a> · 视频 · 作者：Byte Goose AI.</li>
+<li><a href="https://www.youtube.com/watch?v=WCqc6p92XsI">Fine-Tune Any LLM on 6GB VRAM: Unsloth QLoRA Guide</a> · 视频 · 作者：Scottek</li>
+<li><a href="https://www.youtube.com/watch?v=hAs9NbS4KLg">LLM Architecture &amp; Fine-Tuning Explained: Transformers, Unsloth, &amp; LoRA</a> · 视频 · 作者：System Decisions</li>
+<li><a href="https://www.youtube.com/watch?v=UZtrQa9Qh9Y">LoRA parameter-efficient fine-tuning | Unsloth.ai</a> · 视频 · 作者：Rishi Patel</li>
+<li><a href="https://www.youtube.com/watch?v=7YtBTManl1U">🚀 Fine-Tuning &amp; LoRA Explained — A Complete Beginner's Guide</a> · 视频 · 作者：Liv4IT</li>
+<li><a href="https://www.youtube.com/watch?v=HMu5xr52eAE">I Fine-Tuned an LLM on My Laptop in 3 Minutes (LoRA Explained)</a> · 视频 · 作者：Santosh Adhikari</li>
+<li><a href="https://www.youtube.com/watch?v=Lt7KrFMcCis">How to Fine-tune LLMs with Unsloth: Complete Guide</a> · 视频 · 作者：pookie</li>
+<li><a href="https://www.youtube.com/watch?v=ohcRjx4_Z88">AI Engineer #33: Fine-Tuning in Practice</a> · 视频 · 作者：Tohidify</li>
+<li><a href="https://www.youtube.com/watch?v=oDEr2GKbJcw">I Fine-Tuned a Tiny AI on My Laptop in 3 Hours</a> · 视频 · 作者：DevOps Toys</li>
+<li><a href="https://www.youtube.com/watch?v=v7qMjy_RxOs">The Honest Guide To Fine-Tuning Local AI In 2026</a> · 视频 · 作者：Zen van Riel</li>
+<li><a href="https://www.youtube.com/watch?v=T4hb_FaF26o">How to Fine-Tune a 35B Local Model Into a 34 MB LoRA (and Build a Product Support Bot)</a> · 视频 · 作者：Easy AI How-Tos</li>
+<li><a href="https://www.youtube.com/watch?v=yavK2HiR9Lc">Fine-tune Qwen 4 35B on an 8GB GPU! (New Unsloth Method)</a> · 视频 · 作者：AIex The AI Workbench</li>
+<li><a href="https://www.youtube.com/watch?v=4JofSJIrjwU">How to Fine-Tune any AI Model Locally (FULL Tutorial)</a> · 视频 · 作者：Tech With Tim</li>
+<li><a href="https://www.youtube.com/watch?v=MokE8_DkXPk">Fine-Tune Your Own AI Model with LoRA — on Your Laptop | Fine-Tuning vs Prompting vs RAG</a> · 视频 · 作者：Shweta Rani</li>
+<li><a href="https://www.youtube.com/watch?v=CpgyqJcli10">Gemma 4 12B Fine-Tuning on 8GB | Before vs After Chess Predictions</a> · 视频 · 作者：DIY Smart Code</li>
+<li><a href="https://www.youtube.com/watch?v=Yr0G1QbAsEE">How to Fine-Tune an AI Model Locally with Unsloth - Method That Actually Works!</a> · 视频 · 作者：Gary Explains</li>
+<li><a href="https://www.youtube.com/watch?v=VL10O4wkFu8">Fine-Tune MiniCPM5 on MacBook: SFT + DPO for a Brand-Voice Support Chatbot</a> · 视频 · 作者：Laxmi Kant | KGP Talkie</li>
+<li><a href="https://www.youtube.com/watch?v=3Mlwdba92R4">Fine-Tune Qwen4 35B A3B Locally On Your Own Dataset - Full Easy Guide</a> · 视频 · 作者：Fahd Mirza</li>
+<li><a href="https://www.youtube.com/watch?v=jPzL-TTKgMY">Fine tuning vs RAG | Real LoRA Demo on a Laptop, When to Use Which (EP 4 · 2026 update)</a> · 视频 · 作者：Dev in Diagrams</li>
+<li><a href="https://www.youtube.com/watch?v=Ek0_VRCjsT0">How to Fine-Tune a Large Language Model with Unsloth Studio (World Cup Dataset)</a> · 视频 · 作者：Blessed Josiah</li>
+<li><a href="https://www.youtube.com/watch?v=z3FuRoIj38g">How to Train AI to Think Like Your Business (Fine-Tuning It Locally)</a> · 视频 · 作者：The Art of Artificial Programming</li>
+<li><a href="https://www.youtube.com/watch?v=XSVtomgXu_M">Can You Fine-Tune Qwen 3.8 27B on a 16GB Laptop? (The Real Math)</a> · 视频 · 作者：Local Stack Pro</li>
+<li><a href="https://www.youtube.com/watch?v=0BZyCMb7ZhE">Fine-tuning Workshop: I Taught an AI to Sound Like Me With 9 Minutes of Audio</a> · 视频 · 作者：milesdusk</li>
+<li><a href="https://www.youtube.com/watch?v=pu3-PeBG0YU">Fine Tuning Large Language Models with InstructLab</a> · 视频 · 作者：IBM Technology</li>
+<li><a href="https://www.youtube.com/watch?v=tRJgmeAYKIQ">I Fine-Tuned a 0.6B Model on My Laptop. It Matched GPT-5.4-mini on One Job: LoRA, Measured</a> · 视频 · 作者：Slav Kurochkin</li>
+<li><a href="https://www.youtube.com/watch?v=ezdIOLbUSWg">Fine Tuning LLM Explained Simply</a> · 视频 · 作者：codebasics</li>
+<li><a href="https://www.youtube.com/watch?v=KP6oiyohzRA">Fine-Tune an 8B Model on a 4GB Laptop GPU (One YAML)</a> · 视频 · 作者：KuxAI.7x</li>
+<li><a href="https://www.youtube.com/watch?v=WWrFwePNpi0">🔥 Fine-tuning LLMs Using Apple MLX Under 10 Minutes | Master LLM Fine-tuning</a> · 视频 · 作者：MLWorks</li>
+<li><a href="https://www.youtube.com/watch?v=8wN4o6dmDcY">Fine-Tune an LLM on MacBook with MLX LoRA | Bank Statement to Budget</a> · 视频 · 作者：Laxmi Kant | KGP Talkie</li>
+<li><a href="https://www.youtube.com/watch?v=YGXe1QY_pEU">How to Fine-Tune an LLM Without a GPU! Together AI Tutorial</a> · 视频 · 作者：The Data and AI Guy</li>
+<li><a href="https://www.youtube.com/watch?v=oyQXSoHKRVk">How Models Are Made: Base, Instruct, Abliterated &amp; Fine-Tuning — explained on a laptop</a> · 视频 · 作者：CodeZen</li>
+<li><a href="https://www.youtube.com/watch?v=ORrMWQb05Cs">How Fine-Tuning Actually Works (A Real Run on My Laptop)</a> · 视频 · 作者：Steve Eichert</li>
+<li><a href="https://www.youtube.com/watch?v=NerEABa_Wls">Fine-Tune Qwen3-4B with LoRA: Plain English to a Working Map Query</a> · 视频 · 作者：ENPNOVA AI</li>
+<li><a href="https://www.youtube.com/watch?v=1eOEYhky3vo">LoRA &amp; QLoRA From Scratch | Fine-Tune a Model Without Changing Its Base Weights</a> · 视频 · 作者：Tapan kumar Barik</li>
+<li><a href="https://www.youtube.com/watch?v=bZcKYiwtw1I">Finetune LLMs to teach them ANYTHING with Huggingface and Pytorch | Step-by-step tutorial</a> · 视频 · 作者：Neural Breakdown with AVB</li>
+<li><a href="https://www.youtube.com/watch?v=-W2JdSl1v48">Is Fine-Tuning Still Needed? LLMs, RAG, &amp; LoRA</a> · 视频 · 作者：IBM Technology</li>
+<li><a href="https://www.youtube.com/watch?v=SPo1xtU3iGY">How to Fine-Tune an LLM From Zero (2026): Bits, LoRA, QLoRA, GRPO + Live Code</a> · 视频 · 作者：LeevaExplains</li>
+<li><a href="https://www.youtube.com/watch?v=XcniP0CD-bs">Can You Fine-Tune a 27B Model on a Laptop? (I Did the Math)</a> · 视频 · 作者：Cloud Codes</li>
+<li><a href="https://www.youtube.com/watch?v=wG28uxDGjHE">Fine-Tune a LLM on a MacBook Air Using Claude Code (Full Demo)</a> · 视频 · 作者：Hongliang Liu</li>
+<li><a href="https://www.youtube.com/watch?v=A-4JKxETWoI">LoRA and QLoRA Explained: Fine-Tune Big Models on a Small GPU</a> · 视频 · 作者：Automations arena</li>
+<li><a href="https://www.youtube.com/watch?v=afhLTIVWaJo">How to Train a Billion-Parameter AI on Your Laptop | LoRA Explained</a> · 视频 · 作者：With Sung</li>
+<li><a href="https://www.youtube.com/watch?v=2hoNAr-id-E">End-to-End (small) LLM Fine-tuning Tutorial (from data to model to live demo) | On DGX Spark</a> · 视频 · 作者：Daniel Bourke</li>
+<li><a href="https://www.youtube.com/watch?v=UCq68-wNy3Y">Fine-Tuning LLMs with LoRA: 0% → 100% in 30 Seconds</a> · 视频 · 作者：Shravan Tech Bytes</li>
+<li><a href="https://www.youtube.com/watch?v=bzf0nMvzYpc">Prompt Injection Firewall: Fine-Tune Falcon-H1 90M on MacBook with MLX</a> · 视频 · 作者：Laxmi Kant | KGP Talkie</li>
+<li><a href="https://www.youtube.com/watch?v=YxXBojdD1as">Fine-Tuning a Model: The Easiest Way to Start (Unsloth Tutorial)</a> · 视频 · 作者：Ugo Chukwu</li>
+<li><a href="https://www.youtube.com/watch?v=bCVXbnJ1_Xc">Fine Tuning vs RAG vs Prompting: When to Fine Tune | LLM Fine Tuning Part 1</a> · 视频 · 作者：Dev With Data</li>
+<li><a href="https://www.youtube.com/watch?v=NJuSw233cio">How to Fine-Tune Qwen3 Locally with Unsloth Using LoRA — Step-by-Step Tutorial</a> · 视频 · 作者：Advaith Labs</li>
+<li><a href="https://www.youtube.com/watch?v=Qt-nwl_XXN4">Fine-Tuning a 7B LLM on an 8 GB Laptop GPU in Pure C# — Inside Glacier.Tune (.NET 10)</a> · 视频 · 作者：Glacier Software</li>
+<li><a href="https://www.youtube.com/watch?v=g6VJryxC40M">Fine-Tune Your First LLM on a Mac in 3 Minutes (LoRA, Step by Step)</a> · 视频 · 作者：R Abdullah</li>
+<li><a href="https://www.youtube.com/watch?v=mC5ZHeUlLd0">Fine-tune a small model that beats a big one: classifier and LoRA | Hugging Face in 2027, E06</a> · 视频 · 作者：OakAI Lab</li>
+<li><a href="https://www.youtube.com/watch?v=01fO58fWs7A">Unsloth Tutorial: Fine-Tune Your First AI Model With No Code</a> · 视频 · 作者：The AI Toolbox</li>
+<li><a href="https://www.youtube.com/watch?v=37D_LS9ZVeM">LoRA and QLoRA: Can One Laptop Fine-Tune a Giant Model? | Episode 2 of 5</a> · 视频 · 作者：Sapiona</li>
+<li><a href="https://www.youtube.com/watch?v=3_r8pskROps">LoRA Explained: Train Your Own AI on Your PC for Free</a> · 视频 · 作者：Deploymentary</li>
+<li><a href="https://www.youtube.com/watch?v=pxhkDaKzBaY">EASIEST Way to Fine-Tune a LLM and Use It With Ollama</a> · 视频 · 作者：Warp</li>
+<li><a href="https://www.youtube.com/watch?v=g80Q1sVtikE">Fine-tune your own LLM in 13 minutes, here’s how</a> · 视频 · 作者：David Ondrej</li>
+<li><a href="https://www.youtube.com/watch?v=dJKAY3pOVkw">Fine-Tuning Explained: LoRA, QLoRA, DPO, and When You Don't Need Them</a> · 视频 · 作者：Gourav Kumar</li>
+<li><a href="https://www.youtube.com/watch?v=ToO5CBP5GMs">LoRA vs QLoRA: Fine-tune an LLM on an 8 GB Laptop GPU, Measured (LLM Ep 4)</a> · 视频 · 作者：Belgavi AI Lab</li>
+<li><a href="https://www.youtube.com/watch?v=f38HJQHTJhk">L37 — Fine Tuning LLM | Kaggle GPU, Unsloth, LoRA Matrix Math &amp; QLoRA Hands-On</a> · 视频 · 作者：NeuroVed</li>
+<li><a href="https://www.youtube.com/watch?v=v-m_cWnCkQU">LoRA Explained in 3D: Fine-Tune an LLM on a Laptop (14/50 → 47/50)</a> · 视频 · 作者：PermudaAI</li>
+<li><a href="https://www.youtube.com/watch?v=6FYFRhYvlA8">LLM fine-tuning with LoRA &amp; QLoRA</a> · 视频 · 作者：Union-ai</li>
+<li><a href="https://www.youtube.com/watch?v=Ghhd3xZzWxM">How LLMs Are Trained: Pretraining, Fine-Tuning &amp; RLHF</a> · 视频 · 作者：Just-Known</li>
+<li><a href="https://www.youtube.com/watch?v=ZzIn8SH6HH0">Fine-Tuning vs RAG vs Prompting: A Real LoRA Fine-Tune on a Laptop (and How to Choose)</a> · 视频 · 作者：kodblok</li>
+<li><a href="https://www.youtube.com/watch?v=lwK_kUVE5vI">I fine-tuned LLM on my MacBook | as AI engineer intern.</a> · 视频 · 作者：JeyScript</li>
+<li><a href="https://www.youtube.com/watch?v=zkzBocJcxK4">Fine-tuning a decision model on a laptop: LoRA, honest evaluation and serving | How Jev Works 8</a> · 视频 · 作者：Science Is Fun</li>
+<li><a href="https://www.youtube.com/watch?v=DquNyr0SeSE">Fine-Tuning and LoRA: When, Why and the Maths</a> · 视频 · 作者：The Math Experiment</li>
+<li><a href="https://www.youtube.com/watch?v=qpEzTxInz9o">LoRA, step by step: fine-tuning with two small matrices</a> · 视频 · 作者：Open Loop</li>
+<li><a href="https://www.youtube.com/watch?v=-ja5TmYhQks">Fine tuning Gemini with Google AI Studio</a> · 视频 · 作者：Google Cloud Tech</li>
+<li><a href="https://www.youtube.com/watch?v=oZSxMNEYDjQ">Fine-Tune a 4B LLM on a FREE GPU (Unsloth LoRA Tutorial)</a> · 视频 · 作者：LocalLayer</li>
+<li><a href="https://www.youtube.com/watch?v=H7IjyuNcoho">LoRA &amp; QLoRA Fine-Tuning in Python: 6 Real Apps to Production</a> · 视频 · 作者：Easy Coding with Azad</li>
+<li><a href="https://www.youtube.com/watch?v=BY722O_7198">RAG vs Fine-Tuning: The Six-Figure Mistake Enterprises Keep Making</a> · 视频 · 作者：AI Architecture Lab</li>
+<li><a href="https://www.youtube.com/watch?v=mmbkP8NARH4">Get Started with Unsloth Studio: Generate Data &amp; Fine-Tune LLMs Locally on any NVIDIA GPU</a> · 视频 · 作者：NVIDIA Developer</li>
+<li><a href="https://www.youtube.com/watch?v=Wx1oiBCmxjY">LLM Fine-Tuning Explained: The Complete Guide</a> · 视频 · 作者：Aishwarya Srinivasan</li>
+<li><a href="https://www.youtube.com/watch?v=1NUjaVvbX7A">I Fine-Tuned an AI Model on My Laptop… Here's What Happened</a> · 视频 · 作者：Error404 Labs</li>
+<li><a href="https://www.youtube.com/watch?v=3UQ7GY9hNwk">Fine Tune a model with MLX for Ollama</a> · 视频 · 作者：Matt Williams</li>
+<li><a href="https://github.com/nblt/Flat-LoRA">Flat-LoRA · Flat-LoRA: Low-Rank Adaptation over a Flat Loss Landscape</a> · 仓库 · 作者：nblt</li>
+<li><a href="https://github.com/Leopold1423/non_zero_lora-icml25">non_zero_lora-icml25 · Beyond Zero Initialization: Investigating the Impact of Non-Zero Initialization on LoRA Fine-Tuning Dynamics</a> · 仓库 · 作者：Leopold1423</li>
+<li><a href="https://github.com/Sylvie-X/DragLoRA">DragLoRA · DragLoRA: Online Optimization of LoRA Adapters for Drag-based Image Editing in Diffusion Model</a> · 仓库 · 作者：Sylvie-X</li>
+<li><a href="https://github.com/hyjwpk/ELoRA">ELoRA · ELoRA: Low-Rank Adaptation for Equivariant GNNs</a> · 仓库 · 作者：hyjwpk</li>
+<li><a href="https://github.com/Facico/GOAT-PEFT">GOAT-PEFT · Make LoRA Great Again: Boosting LoRA with Adaptive Singular Values and Mixture-of-Experts Optimization Alignment</a> · 仓库 · 作者：Facico</li>
+<li><a href="https://github.com/DonghaoLee/Shared-LoRA-Reward">Shared-LoRA-Reward · A Shared Low-Rank Adaptation Approach to Personalized RLHF</a> · 仓库 · 作者：DonghaoLee</li>
+<li><a href="https://github.com/csguoh/IntLoRA">IntLoRA · IntLoRA: Integral Low-rank Adaptation of Quantized Diffusion Models</a> · 仓库 · 作者：csguoh</li>
+<li><a href="https://github.com/zwebzone/coto">coto · Come Together, But Not Right Now: A Progressive Strategy to Boost Low-Rank Adaptation</a> · 仓库 · 作者：zwebzone</li>
+<li><a href="https://github.com/furiosa-ai/ssm-peft">ssm-peft · Parameter-Efficient Fine-Tuning of State Space Models</a> · 仓库 · 作者：furiosa-ai</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/34aae5b7991a4fb4fe3081ca4f94549c-Abstract-Conference.html">AuroRA: Breaking Low-Rank Bottleneck of LoRA with Nonlinear Mapping</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/0095274aecea2127c404fc6f7462aa44-Abstract-Conference.html">Block-Diagonal LoRA for Eliminating Communication Overhead in Tensor Parallel LoRA Serving</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/6cb0c6e7d50d5d65613f0456ca85e2db-Abstract-Conference.html">StelLA: Subspace Learning in Low-rank Adaptation using Stiefel Manifold</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v267/zhuang25a.html">TimeStep Master: Asymmetrical Mixture of Timestep LoRA Experts for Versatile and Efficient Diffusion Models in Vision</a> · 论文 · 作者：Shaobin Zhuang</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/369d5d79908d1f7d4b4ac42e68037a13-Abstract-Conference.html">Provable Meta-Learning with Low-Rank Adaptations</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/adf17e7346b6be4c2f2bb40de572e5bc-Abstract-Conference.html">Robust Federated Finetuning of LLMs via Alternating Optimization of LoRA</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/3e596a70b60dcf7c6e0ac1a2d73e7470-Abstract-Conference.html">Uni-LoRA: One Vector is All You Need</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v267/ge25d.html">Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning</a> · 论文 · 作者：Chendi Ge</li>
+<li><a href="https://proceedings.mlr.press/v267/dai25e.html">SAN: Hypothesizing Long-Term Synaptic Development and Neural Engram Mechanism in Scalable Model’s Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：Gaole Dai</li>
+<li><a href="https://proceedings.mlr.press/v267/truong25a.html">RepLoRA: Reparameterizing Low-rank Adaptation via the Perspective of Mixture of Experts</a> · 论文 · 作者：Tuan Truong</li>
+<li><a href="https://proceedings.mlr.press/v267/charakorn25a.html">Text-to-LoRA: Instant Transformer Adaption</a> · 论文 · 作者：Rujikorn Charakorn</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/58e6c003c9fb3992265005ff6aef1913-Abstract-Conference.html">You Only Communicate Once: One-shot Federated Low-Rank Adaptation of MLLM</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/0010665e949927b74faf6e3ada6d7f72-Abstract-Conference.html">The Primacy of Magnitude in Low-Rank Adaptation</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/413885e70482b95dcbeeddc1daf39177-Abstract-Conference.html">LoRA-EnVar: Parameter-Efficient Hybrid Ensemble Variational Assimilation for Weather Forecasting</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/85c1ee0b3cdf49b84f14b163b01f2711-Abstract-Conference.html">RefLoRA: Refactored Low-Rank Adaptation for Efficient Fine-Tuning of Large Models</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v267/galim25a.html">Parameter-Efficient Fine-Tuning of State Space Models</a> · 论文 · 作者：Kevin Galim</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/31dc7ab2a83641aa58b57017545f0e7e-Abstract-Conference.html">RidgeLoRA: Matrix Ridge Enhanced Low-Rank Adaptation of Large Language Models</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v267/gabrielsson25a.html">Compress then Serve: Serving Thousands of LoRA Adapters with Little Overhead</a> · 论文 · 作者：Rickard Brüel Gabrielsson</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/cfcb1905d4acb46df42bfb5bf204bd6a-Abstract-Conference.html">Towards Robust Parameter-Efficient Fine-Tuning for Federated Learning</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/c74429a930838b5bac03c681f0a0ce11-Abstract-Conference.html">Beyond Higher Rank: Token-wise Input-Output Projections for Efficient Low-Rank Adaptation</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/7c22f3719c9699c0ea4fe47fb536ff82-Abstract-Conference.html">Turning the Tables: Enabling Backward Transfer via Causal-Aware LoRA in Continual Learning</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/b295b3a940706f431076c86b78907757-Abstract-Conference.html">FALQON: Accelerating LoRA Fine-tuning with Low-Bit Floating-Point Arithmetic</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/4e8b59ecd89b997ffbb8f2d146397f52-Abstract-Conference.html">AC-LoRA: (Almost) Training-Free Access Control Aware Multi-Modal LLMs</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/89f8c6687c4adafe4d500444cd3db39a-Abstract-Conference.html">GraLoRA: Granular Low-Rank Adaptation for Parameter-Efficient Fine-Tuning</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/8cb564df771e9eacbfe9d72bd46a24a9-Abstract-Conference.html">HMVLM:Human Motion-Vision-Language Model via MoE LoRA</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v267/kim25n.html">LoRA Training Provably Converges to a Low-Rank Global Minimum Or It Fails Loudly (But it Probably Won’t Fail)</a> · 论文 · 作者：Junsu Kim</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/f8887787de8f39c9a3eb28e1afbe22ce-Abstract-Conference.html">LoRASuite: Efficient LoRA Adaptation Across Large Language Model Upgrades</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/ff541950d1e885af90f523571564a401-Abstract-Conference.html">LoRA vs Full Fine-tuning: An Illusion of Equivalence</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v267/xia25d.html">DragLoRA: Online Optimization of LoRA Adapters for Drag-based Image Editing in Diffusion Model</a> · 论文 · 作者：Siwei Xia</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/d147787263b9588e17d9445c193894a1-Abstract-Conference.html">HiMoLE: Towards OOD-Robust LoRA via Hierarchical Mixture of Experts</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v235/gao24o.html">Parameter-Efficient Fine-Tuning with Discrete Fourier Transform</a> · 论文 · 作者：Ziqi Gao</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/cd476d01692c508ddf1cb43c6279a704-Abstract-Conference.html">Customizing Language Models with Instance-wise LoRA for Sequential Recommendation</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/83f95bb0ac5046338ea2afe3390e9f4b-Abstract-Conference.html">CorDA: Context-Oriented Decomposition Adaptation of Large Language Models for Task-Aware Parameter-Efficient Fine-tuning</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://proceedings.mlr.press/v235/nikdan24a.html">RoSA: Accurate Parameter-Efficient Fine-Tuning via Robust Adaptation</a> · 论文 · 作者：Mahdi Nikdan</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/77baa7c2a3a675823e89131698fd6e19-Abstract-Conference.html">Safe LoRA: The Silver Lining of Reducing Safety Risks when Finetuning Large Language Models</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://proceedings.mlr.press/v235/qin24b.html">Accurate LoRA-Finetuning Quantization of LLMs via Information Retention</a> · 论文 · 作者：Haotong Qin</li>
+<li><a href="https://proceedings.mlr.press/v235/lu24p.html">SPP: Sparsity-Preserved Parameter-Efficient Fine-Tuning for Large Language Models</a> · 论文 · 作者：Xudong Lu</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/d4387c37b3b06e55f86eccdb8cd1f829-Abstract-Conference.html">The Impact of Initialization on LoRA Finetuning Dynamics</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://proceedings.mlr.press/v235/liu24bn.html">DoRA: Weight-Decomposed Low-Rank Adaptation</a> · 论文 · 作者：Shih-Yang Liu</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/123fd8a56501194823c8e0dca00733df-Abstract-Conference.html">HydraLoRA: An Asymmetric LoRA Architecture for Efficient Fine-Tuning</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://proceedings.mlr.press/v258/xu25h.html">Understanding the Learning Dynamics of LoRA: A Gradient Flow Perspective on Low-Rank Adaptation in Matrix Factorization</a> · 论文 · 作者：Ziqing Xu</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/ed9f00cb7dd5fbdc2175d55e2fdf1b05-Abstract-Conference.html">Unveiling LoRA Intrinsic Ranks via Salience Analysis</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/1e0d38c676d5855bcfab7f6d29d20ad9-Abstract-Conference.html">VB-LoRA: Extreme Parameter Efficient Fine-Tuning with Vector Banks</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/7d53575463291ea6b5a23cf6e571f59b-Abstract-Conference.html">BLoB: Bayesian Low-Rank Adaptation by Backpropagation for Large Language Models</a> · 论文 · 作者：NeurIPS 2024</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

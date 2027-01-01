@@ -13,3 +13,7 @@ jobs:
         run: python3 scripts/catalog.py --check
       - name: 校验文档本地链接与锚点
         run: python3 scripts/check_docs.py
+      - name: 校验静态站点是否为最新
+        run: |
+          python3 -m pip install --quiet mistune==3.4.0
+          python3 scripts/build_site.py --check

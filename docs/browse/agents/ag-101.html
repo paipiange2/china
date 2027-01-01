@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>智能体基础与工具调用 · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="智能体基础与工具调用">智能体基础与工具调用</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (210)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (19)</a> · <a href="#%E9%AB%98%E7%BA%A7">高级 (10)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (149)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview">Anthropic Prompt Engineering Guide</a> · 文档</li>
+<li><a href="https://huggingface.co/learn/training-agents-course">Welcome to the Training Agents course · Hugging Face</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/agent-harness-engineering">Agent Harness Engineering: Build an agent by wrapping an LLM with a harness</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/building-adaptive-ai-agents">Building Adaptive AI Agents</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/evaluating-and-improving-agentic-applications">Evaluating and Improving Agentic Applications</a> · 课程</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-trace-and-monitor-ai-agents-with-langsmith/">How to Trace and Monitor AI Agents with LangSmith</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-evaluate-ai-agents-with-an-llm-as-a-judge-harness-in-python/">How to Evaluate AI Agents with an LLM-as-a-Judge Harness in Python</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=w0H1-b044KY">How to Build &amp; Sell AI Agents: Ultimate Beginner’s Guide</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=bTMPwUgLZf0">Build an AI Agent From Scratch in Python - Tutorial for Beginners</a> · 视频</li>
+<li><a href="https://www.deeplearning.ai/courses/build-interactive-agents-with-generative-ui">Build Interactive Agents with Generative UI</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/agent-memory-building-memory-aware-agents">Agent Memory: Building Memory-Aware Agents</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/ai-agents-for-image-and-video-generation">AI Agents for Image and Video Generation</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/adapting-web-applications-for-ai-agents">Adapting Web Applications for AI Agents</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/ai-prompting-for-everyone">AI Prompting for Everyone</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/spec-driven-development-with-coding-agents">Spec-Driven Development with Coding Agents</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/agent-skills-with-anthropic">Agent Skills with Anthropic</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/gemini-cli-code-and-create-with-an-open-source-agent">Gemini CLI: Code &amp; Create with an Open-Source Agent</a> · 课程</li>
+<li><a href="https://www.coursera.org/specializations/deep-learning">Deep Learning Specialization</a> · 课程</li>
+<li><a href="https://www.youtube.com/watch?v=qU3fmidNbJE">AI Agents Fundamentals In 21 Minutes</a> · 视频</li>
+<li><a href="https://www.deeplearning.ai/courses/building-coding-agents-with-tool-execution">Building Coding Agents with Tool Execution</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/building-code-agents-with-hugging-face-smolagents">Building Code Agents with Hugging Face smolagents</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/build-apps-with-windsurfs-ai-coding-agents">Build Apps with Windsurf’s AI Coding Agents</a> · 课程</li>
+<li><a href="https://blog.n8n.io/llm-evaluation/">LLM Evaluation: How To Encourage Reliable Outputs</a> · 文章</li>
+<li><a href="https://blog.n8n.io/idempotency-api/">Build reliable workflows with API idempotency</a> · 文章</li>
+<li><a href="https://blog.n8n.io/api-rate-limiting/">A guide to API rate limiting for more reliable workflows</a> · 文章</li>
+<li><a href="https://blog.n8n.io/llm-observability/">LLM observability: What to instrument and how to act on it</a> · 文章</li>
+<li><a href="https://blog.n8n.io/how-to-monitor-usage-and-performance-of-ai-steps/">How to monitor usage and performance of AI steps</a> · 文章</li>
+<li><a href="https://blog.n8n.io/how-to-evaluate-the-performance-of-ai-agents/">How to evaluate the performance of AI agents?</a> · 文章</li>
+<li><a href="https://www.coursera.org/specializations/prompt-engineering">Prompt Engineering Specialization (Vanderbilt)</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/nvidia-nat-making-agents-reliable">Nvidia’s NeMo Agent Toolkit: Making Agents Reliable</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/evaluating-ai-agents">Evaluating AI Agents</a> · 课程</li>
+<li><a href="https://blog.n8n.io/make-ai-agents-more-reliable-and-restrict-the-actions-they-can-take/">How can I make AI agents more reliable?</a> · 文章</li>
+<li><a href="https://blog.n8n.io/integration-testing/">Integration Testing: Types, Strategies, and Examples</a> · 文章</li>
+<li><a href="https://blog.n8n.io/fault-tolerance/">Fault Tolerance: Promote Reliable AI Workflows</a> · 文章</li>
+<li><a href="https://blog.n8n.io/deterministic-ai/">Deterministic AI: Patterns for Reliable Pipelines</a> · 文章</li>
+<li><a href="https://blog.n8n.io/agent-identity-reliable-execution-and-intent-are-only-half-way-solved/">Agent identity, reliable execution, and intent are only half-way solved</a> · 文章</li>
+<li><a href="https://blog.n8n.io/etl-pipeline/">ETL pipeline patterns for reliable workflow automation</a> · 文章</li>
+<li><a href="https://blog.n8n.io/workflow-versioning/">Workflow versioning for reliable automation and maintenance</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=jGg_1h0qzaM">LangGraph Complete Course for Beginners – Complex AI Agents with Python</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=sVcwVQRHIc8">Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer</a> · 视频</li>
+<li><a href="https://www.deeplearning.ai/courses/voice-for-ai-agents-and-applications">Voice for AI Agents and Applications</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/loop-engineering-with-langchain-deep-agents">Loop Engineering with LangChain Deep Agents</a> · 课程</li>
+<li><a href="https://www.youtube.com/watch?v=T-D1OfcDW1M">What is Retrieval-Augmented Generation (RAG)?</a> · 视频</li>
+<li><a href="https://www.deeplearning.ai/short-courses/building-agentic-rag-with-llamaindex/">Building Agentic RAG with LlamaIndex</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/building-live-voice-agents-with-googles-adk">Building Live Voice Agents with Google’s ADK</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/building-ai-voice-agents-for-production">Building AI Voice Agents for Production</a> · 课程</li>
+<li><a href="https://www.youtube.com/watch?v=aywZrzNaKjs">LangChain Explained in 13 Minutes | QuickStart Tutorial for Beginners</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=UabBYexBD4k">Is RAG Still Needed? Choosing the Best Approach for LLMs</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=Ty8gcCKuwNI">What is RAG ? | Completely Explained in 15 Minutes</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=_HQ2H_0Ayy0">RAG Explained For Beginners</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=lG7Uxts9SXs">LangChain Crash Course for Beginners</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=mrjq3lFz23s">LangChain Explained In 15 Minutes - A MUST Learn For Python Programmers</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=dDkynerzV-Q">RAG Explained | All about RAG - Retrieval Augmented Generation</a> · 视频</li>
+<li><a href="https://docs.langchain.com/oss/python/langchain/multi-agent/router-knowledge-base">Build a multi-source knowledge base with routing - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/oss/python/langgraph/agentic-rag">Build a custom RAG agent with LangGraph - Docs by LangChain</a> · 文档</li>
+<li><a href="https://www.freecodecamp.org/news/build-a-private-rag-qa-ai-agent-for-your-documents-using-langchain/">How to Build a RAG Q&amp;A AI Agent for Your Documents Using LangChain v1</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/learn-rag-and-mcp-fundamentals/">Learn RAG &amp; MCP Fundamentals</a> · 文章</li>
+<li><a href="https://blog.n8n.io/llm-knowledge-graph/">LLM knowledge graph vs. vector RAG: A practical guide</a> · 文章</li>
+<li><a href="https://blog.n8n.io/build-multi-domain-rag-systems-with-specialized-knowledge-bases/">Build multi-domain RAG systems with specialized knowledge bases</a> · 文章</li>
+<li><a href="https://blog.n8n.io/rag-system-architecture/">RAG system architecture: A production implementation guide</a> · 文章</li>
+<li><a href="https://blog.n8n.io/ai-agent-memory/">AI agent memory: Types, storage, and retrieval guide</a> · 文章</li>
+<li><a href="https://docs.langchain.com/oss/python/langchain/voice-agent">Build a voice agent with LangChain - Docs by LangChain</a> · 文档</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-production-ready-voice-agents/">How to Build a Production-Ready Voice Agent Architecture with WebRTC</a> · 文章</li>
+<li><a href="https://docs.langchain.com/langsmith/agent-auth-verify-page">Build a verify page for connect links - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/agent-server-feedback">How to collect user feedback for Agent Server runs - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/annotation-queue-custom-views">Build custom views for annotation queues - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/audit-evaluator-scores">How to audit evaluator scores - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/background-run">How to kick off background runs - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/cancel-run">How to cancel a run - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/code-evaluator-sdk">How to define a code evaluator - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/compare-experiment-results">How to compare experiment results - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/composite-evaluators-sdk">How to create a composite evaluator - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/configure-ttl">How to add TTLs to your application - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/create-few-shot-evaluators">How to improve your evaluator with few-shot examples - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/custom-checkpointer">How to use a custom checkpointer - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/custom-docker">How to customize the Dockerfile - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/custom-lifespan">How to add custom lifespan events - Docs by LangChain</a> · 文档</li>
+<li><a href="https://docs.langchain.com/langsmith/custom-middleware">How to add custom server middleware - Docs by LangChain</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=f9uAG3AQGWM">How to Build RAG From Scratch in 50 Lines of Python - Full Tutorial</a> · 视频</li>
+<li><a href="https://www.deeplearning.ai/courses/multi-vector-image-retrieval">Multi-vector Image Retrieval</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/retrieval-augmented-generation">Retrieval Augmented Generation (RAG)</a> · 课程</li>
+<li><a href="https://n8n.io/workflows/2440-building-rag-chatbot-for-movie-recommendations-with-qdrant-and-open-ai/">Building RAG chatbot for movie recommendations with Qdrant and Open AI</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2436-siri-ai-agent-apple-shortcuts-powered-voice-template/">Siri AI agent: Apple Shortcuts powered voice template</a> · 仓库</li>
+<li><a href="https://www.deeplearning.ai/courses/long-term-agentic-memory-with-langgraph">Long-Term Agentic Memory With LangGraph</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/building-multimodal-search-and-rag">Building Multimodal Search and RAG</a> · 课程</li>
+<li><a href="https://docs.langchain.com/langsmith/trace-voice-fundamentals">Voice tracing fundamentals - Docs by LangChain</a> · 文档</li>
+<li><a href="https://www.freecodecamp.org/news/how-ai-receptionists-work-the-architecture-behind-ai-phone-agents/">How AI Receptionists Work: The Architecture Behind AI Phone Agents</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-a-voice-ai-agent-using-open-source-tools/">How to Build a Voice AI Agent Using Open-Source Tools</a> · 文章</li>
+<li><a href="https://x.com/ericzakariasson/status/2087258914060664902">Grok Bot is in beta! here are 100 use cases ive seen so far: 1) book meetings by writing personalized outbound in your own gmail voice, then sending the notes for you 2) take a sales play that used to</a> · 推文</li>
+<li><a href="https://n8n.io/workflows/2405-ai-voice-chat-using-webhook-memory-manager-openai-google-gemini-and-elevenlabs/">AI voice chat using webhook, Memory Manager, OpenAI, Google Gemini &amp; ElevenLabs</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2462-angie-personal-ai-assistant-with-telegram-voice-and-text/">Angie, personal AI assistant with Telegram voice and text</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2648-automate-blog-creation-in-brand-voice-with-ai/">Automate blog creation in brand voice with AI</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2846-ai-voice-chatbot-with-elevenlabs-and-openai-for-customer-service-and-restaurants/">AI voice chatbot with ElevenLabs &amp; OpenAI for customer service and restaurants</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2986-all-in-one-telegrambaserow-ai-assistant-voicephotosave-noteslong-term-mem/">All-in-one Telegram/Baserow AI assistant 🤖🧠 Voice/Photo/Save notes/Long term mem</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/3054-generate-ai-videos-from-text-with-heygen-and-voice-cloning/">Generate AI videos from text with HeyGen and voice cloning.</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/3142-mfa-multi-factor-authentication-voice-call-and-email-with-clicksend-and-smtp/">MFA multi-factor authentication (Voice call and Email) with ClickSend and SMTP</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/3194-automated-voice-appointment-reminders-with-google-calendar-gpt-elevenlabs-gmail/">Automated voice appointment reminders with Google Calendar GPT ElevenLabs Gmail</a> · 仓库</li>
+<li><a href="https://www.youtube.com/watch?v=ZmebRZOXV28">Vapi AI - Create AI Voice Agents in Minutes - Tutorial (2025)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=HGBMr1RQliY">I Built an AI Voice Agent That Never Misses a Call (No Code)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=D904X4VXXDA">Retell AI Basics: Everything You Need to Start Building Voice Agents</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=GkkzXdKC950">Retell AI Basics 2026: Everything You Need to Start Building Voice Agents (New &amp; Improved)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=2lgS9jaR3m8">Master Retell AI in 2 Hours: Complete Voice AI Beginner's Guide for 2025</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=kleB0BI2FY0">Retell AI Tutorial - 2027 | How to Build a Voice AI Agent &amp; Automate Calls | How to Use Retell AI</a> · 视频</li>
+<li><a href="https://www.deeplearning.ai/courses/ai-coding-workflows-from-cloud-to-local">AI Coding Workflows: From Cloud to Local</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/building-ai-browser-agents">Building AI Browser Agents</a> · 课程</li>
+<li><a href="https://www.youtube.com/watch?v=UV81LAb3x2g">crewAI Crash Course For Beginners-How To Create Multi AI Agent For Complex Usecases</a> · 视频</li>
+<li><a href="https://www.freecodecamp.org/news/build-and-deploy-multi-agent-ai-with-python-and-docker/">How to Build and Deploy a Multi-Agent AI System with Python and Docker</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/learn-system-design-for-ai-agents-build-a-production-ready-multi-agent-pr-reviewer/">Learn System Design for AI Agents: Build a Production-Ready Multi-Agent PR Reviewer</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/build-autonomous-agent-in-python-using-claude/">How to Build an Autonomous OSINT Agent in Python Using Claude's Tool Use API</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-ai-agent-function-calling-nodejs-gemini/">How to Build an AI Agent with Function Calling in Node.js Using Google Gemini</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-make-your-coding-agent-check-its-work-in-the-browser/">How to Make Your Coding Agent Check Its Work in the Browser</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-connect-your-ai-coding-agent-to-a-browser-on-macos/">How to Connect Your AI Coding Agent to a Browser on macOS</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/building-agents-with-pydantic-ai/">How to Build Production-Grade Agents with Pydantic AI</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-a-production-ready-ai-agent-for-0-month-using-php-cpanel-and-gemini-flash/">How to Build a Production-Ready AI Agent for $0/Month Using PHP, cPanel, and Gemini Flash</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/multi-agent-ai-swarms-tracing/">How to Trace Multi-Agent AI Swarms with Jaeger v2</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-apply-gan-architecture-to-multi-agent-code-generation/">How to Apply GAN Architecture to Multi-Agent Code Generation</a> · 文章</li>
+<li><a href="https://blog.n8n.io/node-spotlight-amazon-bedrock-agentcore/">Build multi-agent teams that remember every customer with Amazon Bedrock AgentCore</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-a-local-seo-audit-agent-with-browser-use-and-claude-api/">How to Build a Local SEO Audit Agent with Browser Use and Claude API</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-build-a-production-safe-agent-loop-from-exit-conditions-to-audit-trails/">How to Build a Production-Safe Agent Loop: From Exit Conditions to Audit Trails</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-use-bash-python-for-real-devops-automation-handbook-with-production-use-cases/">How to Use Bash &amp; Python for Real DevOps Automation – Full Handbook with 5 Production Use Cases</a> · 文章</li>
+<li><a href="https://www.freecodecamp.org/news/how-to-deploy-your-own-24x7-ai-agent-using-openclaw/">How to Deploy Your Own 24x7 AI Agent using OpenClaw</a> · 文章</li>
+<li><a href="https://blog.n8n.io/llm-guardrails/">A guide to securing production AI</a> · 文章</li>
+<li><a href="https://blog.n8n.io/self-hosted-llm/">Self-hosted LLM vs. cloud APIs: How to route between them</a> · 文章</li>
+<li><a href="https://www.youtube.com/watch?v=zGkVKix_CRU">Browser Use: This New AI Agent Can Do Anything (Full AI Scraping Tutorial)</a> · 视频</li>
+<li><a href="https://docs.crewai.com/edge/en/guides/coding-tools/build-with-ai">Build with AI - CrewAI</a> · 文档</li>
+<li><a href="https://docs.crewai.com/edge/en/guides/crews/first-crew">Build Your First Crew - CrewAI</a> · 文档</li>
+<li><a href="https://docs.crewai.com/edge/en/guides/flows/first-flow">Build Your First Flow - CrewAI</a> · 文档</li>
+<li><a href="https://docs.crewai.com/edge/en/learn/llm-selection-guide">Strategic LLM Selection Guide - CrewAI</a> · 文档</li>
+<li><a href="https://x.com/silentguyy66/status/2119866692532674605">Grok Bot and Cloud Agents: A Practical Guide to Building Your First App</a> · 推文</li>
+<li><a href="https://www.deeplearning.ai/courses/design-develop-and-deploy-multi-agent-systems-with-crewai">Design, Develop, and Deploy Multi-Agent Systems with CrewAI</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/orchestrating-workflows-for-genai-applications">Orchestrating Workflows for GenAI Applications</a> · 课程</li>
+<li><a href="https://blog.n8n.io/production-ai-playbook-introduction/">Production AI Playbook: Introduction</a> · 文章</li>
+<li><a href="https://docs.crewai.com/edge/en/introduction">Introduction - CrewAI</a> · 文档</li>
+<li><a href="https://docs.crewai.com/edge/en/concepts/agent-capabilities">Agent Capabilities - CrewAI</a> · 文档</li>
+<li><a href="https://docs.crewai.com/edge/en/concepts/agents">Agents - CrewAI</a> · 文档</li>
+<li><a href="https://docs.crewai.com/edge/en/concepts/artifacts">Artifacts - CrewAI</a> · 文档</li>
+<li><a href="https://docs.crewai.com/edge/en/concepts/checkpointing">Checkpointing - CrewAI</a> · 文档</li>
+<li><a href="https://docs.crewai.com/edge/en/concepts/cli">CLI - CrewAI</a> · 文档</li>
+<li><a href="https://docs.crewai.com/edge/en/concepts/collaboration">Collaboration - CrewAI</a> · 文档</li>
+<li><a href="https://docs.crewai.com/edge/en/concepts/crews">Crews - CrewAI</a> · 文档</li>
+<li><a href="https://n8n.io/workflows/1951-scrape-and-summarize-webpages-with-ai/">Scrape and summarize webpages with AI</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2006-ai-agent-that-can-scrape-webpages/">AI agent that can scrape webpages</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2023-monitor-g2-competitors-reviews-google-sheets-scrapingbee-slack/">Monitor G2 competitors reviews [Google Sheets, ScrapingBee, Slack]</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2275-automated-web-scraping-email-a-csv-save-to-google-sheets-and-microsoft-excel/">Automated web scraping: email a CSV, save to Google Sheets &amp; Microsoft Excel</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2299-scrape-every-url-on-the-web-without-getting-blocked-by-anti-bot-technologies-with-scrappey/">Scrape every URL on the web without getting blocked by Anti-Bot technologies with Scrappey</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2463-enrich-company-data-from-google-sheet-with-openai-agent-and-scrapingbee/">Enrich company data from Google Sheet with OpenAI Agent and ScrapingBee</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2552-ai-powered-web-scraping-with-jina-google-sheets-and-openai-the-easy-way/">AI powered web scraping with Jina, Google Sheets and OpenAI : the EASY way</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2563-vision-based-ai-agent-scraper-with-google-sheets-scrapingbee-and-gemini/">✨ Vision-based AI agent scraper - with Google Sheets, ScrapingBee, and Gemini</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2567-scrape-business-emails-from-google-maps-without-the-use-of-any-third-party-apis/">Scrape business emails from Google Maps without the use of any third party APIs</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2619-deduplicate-scraping-ai-grants-for-eligibility-using-ai/">Deduplicate scraping AI grants for eligibility using AI</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2698-scrape-producthunt-using-google-gemini/">Scrape ProductHunt using Google Gemini</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2792-scrape-trustpilot-reviews-with-deepseek-analyze-sentiment-with-openai/">Scrape Trustpilot reviews with DeepSeek, analyze sentiment with OpenAI</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2812-scrape-any-web-page-into-structured-json-data-with-scrapeninja-and-ai/">Scrape any web page into structured JSON data with ScrapeNinja and AI</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2832-scrape-latest-20-techcrunch-articles/">Scrape latest 20 TechCrunch articles</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2866-scrape-latest-github-trending-repositories/">Scrape latest Github trending repositories</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/2957-essential-multipage-website-scraper-with-jinaai/">💡🌐 Essential multipage website scraper with Jina.ai</a> · 仓库</li>
+<li><a href="https://n8n.io/workflows/3168-scrape-trustpilot-reviews-to-google-sheets-helpfulcrowd-compatible-csv/">Scrape Trustpilot reviews to Google Sheets + HelpfulCrowd compatible csv</a> · 仓库</li>
+<li><a href="https://www.youtube.com/watch?v=AK9mRsXdr4w">How to create your own Browser AI Agent using any LLM Model + Playwright + Browser-Use + Web-UI</a> · 视频</li>
+<li><a href="https://www.deeplearning.ai/courses/practical-multi-ai-agents-and-advanced-use-cases-with-crewai">Practical Multi AI Agents and Advanced Use Cases with crewAI</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/ai-agentic-design-patterns-with-autogen">AI Agentic Design Patterns with AutoGen</a> · 课程</li>
+<li><a href="https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai">Multi AI Agent Systems with crewAI</a> · 课程</li>
+<li><a href="https://learnprompting.org/courses/chatgpt-for-everyone">ChatGPT for Everyone</a> · 课程</li>
+<li><a href="https://learnprompting.org/courses/introduction_to_prompt_engineering">Introduction to Prompt Engineering</a> · 课程</li>
+<li><a href="https://learnprompting.org/courses/advanced-prompt-engineering">Advanced Prompt Engineering</a> · 课程</li>
+<li><a href="https://learnprompting.org/courses/intro-to-prompt-hacking">Introduction to Prompt Hacking</a> · 课程</li>
+<li><a href="https://learnprompting.org/courses/advanced-prompt-hacking">Advanced Prompt Hacking</a> · 课程</li>
+<li><a href="https://platform.claude.com/docs/en/test-and-evaluate/develop-tests">Define success criteria and build evaluations</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals">Streaming refusals</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/session-observability">Inspect sessions and track usage</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency">Reducing latency</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations">Reduce hallucinations</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/increase-consistency">Increase output consistency</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works">How tool use works</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent">Tutorial: Build a tool-using agent</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tool-loop">Build an async tool loop</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/environments">Cloud environment setup</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration">Multiagent orchestration</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use">Thinking with tool use</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview">Tool use with Claude</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools">Define tools</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls">Handle tool calls</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use">Parallel tool use</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner">Tool runner (SDK)</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use">Strict tool use</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools">Server tools</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool">Web search tool</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool">Web fetch tool</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool">Code execution tool</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool">Advisor tool</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool">Tool search tool</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool">Bash tool</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool">Text editor tool</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk">Browser and computer use with the SDK toolsets</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool">Computer use tool</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use">Troubleshooting tool use</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools">Async tools</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool">Browser use tool</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/cloud-sandboxes-reference">Cloud sandbox reference</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes">Self-hosted sandboxes</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-operations">Monitor and troubleshoot self-hosted workers</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-reference">Self-hosted worker reference</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted">Self-hosted Claude Managed Agents</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted/quickstart">Get started with self-hosted Claude Managed Agents</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted/call-the-api">Call the API on a self-hosted server</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes">Deploy on Kubernetes</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files">Sandbox files and time limit in self-hosted Claude Managed Agents</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted-data-and-access">Data and access in self-hosted Claude Managed Agents</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade">Upgrade self-hosted Claude Managed Agents</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases">Special cases for self-hosted upgrades</a> · 文档</li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools">Web tools for self-hosted Claude Managed Agents</a> · 文档</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://docs.langchain.com/oss/python/langchain/agents">Agents - Docs by LangChain</a> · 文档 · 作者：LangChain</li>
+<li><a href="https://learn.microsoft.com/en-us/semantic-kernel/get-started/quick-start-guide/">How to quickly start with Semantic Kernel | Microsoft Learn</a> · 课程 · 作者：Microsoft Learn</li>
+<li><a href="https://github.com/kajogo777/tutorial-agent-harness">kajogo777/tutorial-agent-harness</a> · 仓库 · 作者：George Fahmy</li>
+<li><a href="https://github.com/Azure-Samples/python-openai-demos/blob/main/function_calling_errors.py">python-openai-demos/function_calling_errors.py at main · Azure-Samples/python-openai-demos</a> · 仓库 · 作者：Microsoft Azure Samples</li>
+<li><a href="https://docs.langchain.com/oss/python/langchain/quickstart">Quickstart - Docs by LangChain</a> · 课程 · 作者：LangChain</li>
+<li><a href="https://ai.pydantic.dev/examples/weather-agent/">Weather Agent | Pydantic AI Docs</a> · 仓库 · 作者：Pydantic</li>
+<li><a href="https://huggingface.co/learn/agents-course/unit1/tutorial">Let’s Create Our First Agent Using smolagents · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+<li><a href="https://google.github.io/agents-cli/guide/hands-on-tutorial/">Tutorial: Manual workflow · agents-cli</a> · 课程 · 作者：Google</li>
+<li><a href="https://ai.pydantic.dev/testing/">Unit testing | Pydantic AI Docs</a> · 课程 · 作者：Pydantic</li>
+<li><a href="https://developers.openai.com/cookbook/examples/agents_sdk/session_memory/readme/">Context Engineering - Short-Term Memory Management with Sessions</a> · 课程 · 作者：OpenAI</li>
+<li><a href="https://github.com/openai/openai-agents-python/blob/main/docs/quickstart.md">openai-agents-python/docs/quickstart.md at main · openai/openai-agents-python · GitHub</a> · 课程 · 作者：OpenAI</li>
+<li><a href="https://platform.claude.com/cookbook/tool-use-parallel-tools">Encouraging parallel tool calls with a batch tool | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+<li><a href="https://platform.claude.com/cookbook/tool-use-tool-choice">Tool choice | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+<li><a href="https://platform.claude.com/cookbook/tool-use-tool-use-with-pydantic">Note-saving tool with Pydantic and Anthropic tool use | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+<li><a href="https://platform.claude.com/cookbook/tool-use-customer-service-agent">Creating a customer service agent with client-side tools | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+<li><a href="https://developers.openai.com/cookbook/examples/agents_api/apps/data_analyst/readme/">Build a data analyst with the Agents API</a> · 课程 · 作者：OpenAI</li>
+<li><a href="https://platform.claude.com/cookbook/claude-agent-sdk-00-the-one-liner-research-agent">The one-liner research agent | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+<li><a href="https://platform.claude.com/cookbook/claude-agent-sdk-01-the-chief-of-staff-agent">The chief of staff agent | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+<li><a href="https://developers.openai.com/cookbook/examples/agents_sdk/tool_recovery/readme/">Recover from timeouts and empty searches in an Agents SDK tool</a> · 课程 · 作者：OpenAI</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="高级">高级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://github.com/temporalio/ai-cookbook/blob/main/agents/tool_call_openai_python/README.md">ai-cookbook/agents/tool_call_openai_python/README.md at main · temporalio/ai-cookbook</a> · 文章 · 作者：Temporal</li>
+<li><a href="https://huggingface.co/learn/cookbook/agents">Build an agent with tool-calling superpowers 🦸 using smolagents · Hugging Face</a> · 课程 · 作者：Hugging Face</li>
+<li><a href="https://www.anthropic.com/research/writing-tools-for-agents">Writing effective tools for AI agents</a> · 文章 · 作者：Anthropic Engineering</li>
+<li><a href="https://github.com/openai/openai-agents-python/blob/main/docs/testing.md">openai-agents-python/docs/testing.md at main · openai/openai-agents-python</a> · 课程 · 作者：OpenAI</li>
+<li><a href="https://docs.langchain.com/oss/python/langgraph/thinking-in-langgraph">Thinking in the Graph API - Docs by LangChain</a> · 课程 · 作者：LangChain</li>
+<li><a href="https://platform.claude.com/cookbook/tool-use-memory-cookbook">Memory &amp; context management with Claude | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+<li><a href="https://docs.langchain.com/oss/python/langchain/multi-agent/skills-sql-assistant">Build a SQL assistant with on-demand skills - Docs by LangChain</a> · 课程 · 作者：LangChain</li>
+<li><a href="https://platform.claude.com/cookbook/tool-use-programmatic-tool-calling-ptc">Programmatic tool calling (PTC) | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+<li><a href="https://platform.claude.com/cookbook/tool-use-tool-search-with-embeddings">Tool search with embeddings | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+<li><a href="https://platform.claude.com/cookbook/claude-agent-sdk-08-dynamic-workflows">Orchestrate subagents at scale with dynamic workflows | Claude Cookbook</a> · 课程 · 作者：Anthropic</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=aHCDrAbH_go">Building Effective Agents with LangGraph</a> · 视频 · 作者：LangChain</li>
+<li><a href="https://www.youtube.com/watch?v=prfkJdhBzJI">Building Multi-Agent AI: LangGraph vs. CrewAI vs. AutoGen (2026 Guide)</a> · 视频 · 作者：PromptForges</li>
+<li><a href="https://www.youtube.com/watch?v=nNfi9H4mFFE">🔴 Build an Autonomous AI Agent with Javascript and LangGraph (tutorial for beginners)</a> · 视频 · 作者：notJust․dev</li>
+<li><a href="https://www.youtube.com/watch?v=HlZwJJYufF0">LangGraph Complete Tutorial for Beginners: Build Stateful AI Agents in Python</a> · 视频 · 作者：Yashpal Academy</li>
+<li><a href="https://www.youtube.com/watch?v=oUFcrjXIFqI">LangGraph Tutorial: Build Stateful AI Agents from Scratch | ReAct, Checkpointing &amp; LangSmith</a> · 视频 · 作者：Learn AI with Saurav</li>
+<li><a href="https://www.youtube.com/watch?v=ecqg4zH2iNk">LangGraph Tutorial for Beginners: Your First Agent Graph</a> · 视频 · 作者：The AI Toolbox</li>
+<li><a href="https://www.youtube.com/watch?v=yZGjVA4uDc4">How to build MCP Client using LangGraph | Agentic AI using LangGraph | CampusX</a> · 视频 · 作者：CampusX</li>
+<li><a href="https://www.youtube.com/watch?v=w_HeP0A2MF8">THE BEST Tool for AI Agent Workflows - LangGraph FULL Guide</a> · 视频 · 作者：Cole Medin</li>
+<li><a href="https://www.youtube.com/watch?v=fTQvEbWKJ6g">Build an Autonomous Data Analyst Agent with LangGraph (Python Tutorial)</a> · 视频 · 作者：EasyML_Guide</li>
+<li><a href="https://www.youtube.com/watch?v=Qa02h-SVL5M">Building An AI Agent in NodeJS using LangChain &amp; LangGraph</a> · 视频 · 作者：Manoj Singh Negi</li>
+<li><a href="https://www.youtube.com/watch?v=ReLIsU-tUfM">How to Build AI Agent Tools &amp; Routing | LangGraph Tutorial #2</a> · 视频 · 作者：Stingularity Tech</li>
+<li><a href="https://www.youtube.com/watch?v=5pkzxNq26Kc">LangGraph Tutorial: Agents, Human Approval &amp; Memory | Ep 14</a> · 视频 · 作者：Snehal K</li>
+<li><a href="https://www.youtube.com/watch?v=ib3lsDLrG7Q">LangChain vs LangGraph Explained | AI Agents, Workflows &amp; Python Tutorial (2027)</a> · 视频 · 作者：AI Scientors</li>
+<li><a href="https://www.youtube.com/watch?v=6FGV7ZndBwY">LangGraph Tutorial for Beginners 🔥 Build AI Agents with Tools &amp; Router (Part 1)</a> · 视频 · 作者：learnwithperumal</li>
+<li><a href="https://www.youtube.com/watch?v=jc8gSY3yYq0">LangGraph Tutorial: Mastering State and Memory Management for AI Agents</a> · 视频 · 作者：Analytics Vidhya</li>
+<li><a href="https://www.youtube.com/watch?v=LR1wyf3dWWw">LangGraph Tutorial in Python for Beginners: AI Agent with a Local Model (No API Key)</a> · 视频 · 作者：UpSkilliT Studio</li>
+<li><a href="https://www.youtube.com/watch?v=pfqxBAaCOu4">Build a Multi-Agent AI System in Python — CrewAI + LangGraph Tutorial (Full Project)</a> · 视频 · 作者：Simplified Dev Code Camp</li>
+<li><a href="https://www.youtube.com/watch?v=mEr-E-zqjvk">LangGraph Agents Guide</a> · 视频 · 作者：AI by Kiran Nagargoje</li>
+<li><a href="https://www.youtube.com/watch?v=xekw62yQu14">Python Advanced AI Agent Tutorial - LangGraph, LangChain, Firecrawl &amp; More!</a> · 视频 · 作者：Tech With Tim</li>
+<li><a href="https://www.youtube.com/watch?v=uWLJAtMOVT0">LangGraph Crash Course - Agent Workflows in Python</a> · 视频 · 作者：NeuralNine</li>
+<li><a href="https://www.youtube.com/watch?v=RPI8-ZyVhzU">AI Agent Tutorial From Scratch in 15 Minutes— LangChain + LangGraph + Ollama | No API Key Needed</a> · 视频 · 作者：AI With Soumya</li>
+<li><a href="https://www.youtube.com/watch?v=dBKv3n99EcI">LangGraph Tutorial for Beginners | Build a Weather AI Agent in Python</a> · 视频 · 作者：Cloudsoft Solutions</li>
+<li><a href="https://www.youtube.com/watch?v=_UuUigoM9MA">Tools in LangGraph | Agentic AI using LangGraph | CampusX</a> · 视频 · 作者：CampusX</li>
+<li><a href="https://www.youtube.com/watch?v=TD2ihEBkdkY">Building Intelligent Agents with Strands: A Hands-On Guide</a> · 视频 · 作者：AWS Developers</li>
+<li><a href="https://www.youtube.com/watch?v=ty8i2zl9q2c">LangChain vs. LangGraph vs. Deep Agents: When to Use Each One</a> · 视频 · 作者：LangChain</li>
+<li><a href="https://www.youtube.com/watch?v=cUC-hyjpNxk">How to Build an Advanced AI Agent with Search (LangGraph, Python, Bright Data &amp; More)</a> · 视频 · 作者：Tech With Tim</li>
+<li><a href="https://www.youtube.com/watch?v=b6lpdm2xhFM">LangGraph Tutorial | LangGraph Tutorials For Beginners | LangGraph agents | Simplilearn</a> · 视频 · 作者：Simplilearn</li>
+<li><a href="https://www.youtube.com/watch?v=Bugs0dVcNI8">How Uber Built AI Agents That Save 21,000 Developer Hours with LangGraph | LangChain Interrupt</a> · 视频 · 作者：LangChain</li>
+<li><a href="https://www.youtube.com/watch?v=DO6NaQHnhQQ">LangGraph Tutorial: Build a Job Search AI Agent in Python</a> · 视频 · 作者：GenAI with Sumeet Kharbanda</li>
+<li><a href="https://www.youtube.com/watch?v=59GB3tW2Kns">How to Add Memory in LangGraph AI Agents | Full Tutorial</a> · 视频 · 作者：Code With Aarohi</li>
+<li><a href="https://www.youtube.com/watch?v=kpY6hcqBvDc">Build a Human-in-the-Loop AI Agent with LangGraph | Full LLM Coding Tutorial</a> · 视频 · 作者：AmanAI Lab</li>
+<li><a href="https://www.youtube.com/watch?v=MXtqHa1UAlY">LangGraph Tutorial: Building Your First AI Agent Workflow with OpenAI</a> · 视频 · 作者：Analytics Vidhya</li>
+<li><a href="https://www.youtube.com/watch?v=a881mdyiHnI">I Built an AI Research Agent with LangGraph | Python AI Tutorial</a> · 视频 · 作者：AI with Naveed</li>
+<li><a href="https://www.youtube.com/watch?v=E0fQWFNqGgg">Building Agents And Multi Agents With LangGraph- Part 3</a> · 视频 · 作者：Krish Naik</li>
+<li><a href="https://www.youtube.com/watch?v=CnXdddeZ4tQ">Agentic AI Tutorial for Beginners | Langgraph Tutorial</a> · 视频 · 作者：codebasics</li>
+<li><a href="https://www.youtube.com/watch?v=io9oIBbmfIE">LangGraph Tutorial: Integrating External Tools and APIs into AI Agents</a> · 视频 · 作者：Analytics Vidhya</li>
+<li><a href="https://www.youtube.com/watch?v=S_Pp6HepT_U">Build Your Own Personal AI Agent: Beginner's Guide (ChatGPT, n8n, LangGraph)</a> · 视频 · 作者：Inference</li>
+<li><a href="https://www.youtube.com/watch?v=PDNTYS6U5Ts">LangGraph StateGraph Tutorial | How AI Agents ACTUALLY Work (Theory) | 01/04 |</a> · 视频 · 作者：honest pm iimbangalore</li>
+<li><a href="https://www.youtube.com/watch?v=OnG5E9WHbbs">Build Multi-Agent System with MCP on LangGraph | Advanced AI Agents Tutorial</a> · 视频 · 作者：Pavithra’s Podcast</li>
+<li><a href="https://www.youtube.com/watch?v=OX89LkTvNKQ">Using MCP with LangGraph agents</a> · 视频 · 作者：LangChain</li>
+<li><a href="https://www.youtube.com/watch?v=RXOvZIn-oSA">Multi Agent Systems - a complete guide with hands-on using LangGraph | Agent Design Pattern</a> · 视频 · 作者：AI Bites</li>
+<li><a href="https://www.youtube.com/watch?v=VF00kpIlAog">LangGraph Tutorial: Build AI Agents &amp; Real-World Workflows</a> · 视频 · 作者：Tech With Mala</li>
+<li><a href="https://www.youtube.com/watch?v=O6ryuSpqdOw">Parallel Workflows in LangGraph | Agentic AI using LangGraph | Video 6 | CampusX</a> · 视频 · 作者：CampusX</li>
+<li><a href="https://www.youtube.com/watch?v=29dF4CjBeIE">LangGraph Tutorial #3 | Build AI Agents with Tools | ToolNode, ReAct &amp; LLM Agents</a> · 视频 · 作者：santosh dataclass</li>
+<li><a href="https://www.youtube.com/watch?v=1Q_MDOWaljk">Agentic Framework LangGraph explained in 8 minutes | Beginners Guide</a> · 视频 · 作者：W.W. AI Adventures</li>
+<li><a href="https://www.youtube.com/watch?v=pEMhPBQMNjg">Building a LangGraph ReAct Mini Agent</a> · 视频 · 作者：Sam Witteveen</li>
+<li><a href="https://www.youtube.com/watch?v=ijaDepGBLJA">LangChain Full Course for Beginners: Build AI Agents and a RAG Chatbot in Python</a> · 视频 · 作者：Laxmi Kant | KGP Talkie</li>
+<li><a href="https://www.youtube.com/watch?v=plVTrkhqm_0">Multi-Agent Systems Tutorial: LangGraph and CrewAI Workflow Guide</a> · 视频 · 作者：BK'sTechStack</li>
+<li><a href="https://www.youtube.com/watch?v=b2iM9bPdAEs">Tutorials 2-Building Multi AI Agents Chatbots With External Tools With LangGraph</a> · 视频 · 作者：Krish Naik</li>
+<li><a href="https://www.youtube.com/watch?v=UklCxmEvz2w">LangGraph Tutorial for Beginners: Build Your First AI Agent</a> · 视频 · 作者：DataCamp</li>
+<li><a href="https://www.youtube.com/watch?v=ZVPlLaehjLk">Agentic AI Frameworks Explained: Workflows, Multi-Agent, &amp; Production</a> · 视频 · 作者：IBM Technology</li>
+<li><a href="https://www.youtube.com/watch?v=YD_zgHfwQhg">Build ReAct AI Agents &amp; Agentic Loops 🤖| LangGraph Tutorial #4</a> · 视频 · 作者：Stingularity Tech</li>
+<li><a href="https://www.youtube.com/watch?v=NV7m2lBKBFg">Build Your First AI Agent 🤖 | Basics | LangGraph Tutorial #1</a> · 视频 · 作者：Stingularity Tech</li>
+<li><a href="https://www.youtube.com/watch?v=Ux10qeAnP9A">LangChain Tutorial - Build an AI Agent with Tools | Chapter 10</a> · 视频 · 作者：Ease With Data</li>
+<li><a href="https://www.youtube.com/watch?v=IxfI2BLbs8Y">Agent development basics #1 | Tool calling | Agentflow</a> · 视频 · 作者：Agentflow Academy</li>
+<li><a href="https://www.youtube.com/watch?v=S5UwzzP_Qec">Bland AI Basics: Everything You Need to Start Building Voice Agents</a> · 视频 · 作者：Anthony Shoosh</li>
+<li><a href="https://www.youtube.com/watch?v=c9AnqCeyxbI">Building AI Agents in Pure Python - Beginner Course</a> · 视频 · 作者：Tech With Tim</li>
+<li><a href="https://www.youtube.com/watch?v=0ni5uLqkT4g">Pydantic AI Agent Fundamentals and Advanced Features - Part 6/17</a> · 视频 · 作者：TyrannoFlow</li>
+<li><a href="https://www.youtube.com/watch?v=vUYnRGotTbo">Building AI Agent from Scratch</a> · 视频 · 作者：Piyush Garg</li>
+<li><a href="https://www.youtube.com/watch?v=OFq_CvRCpA0">Orchestrating Complex AI Workflows with AI Agents &amp; LLMs</a> · 视频 · 作者：IBM Technology</li>
+<li><a href="https://www.youtube.com/watch?v=UsfpzxZNsPo">Python Essentials for AI Agents – Tutorial</a> · 视频 · 作者：freeCodeCamp.org</li>
+<li><a href="https://www.youtube.com/watch?v=OP4i9aOwmR8">Data driven AI Engineering Fundamentals Course - 1# Agent Evals</a> · 视频 · 作者：Serj Smor</li>
+<li><a href="https://www.youtube.com/watch?v=Q2OUCCy572w">05 – Agent Tool Basics | Empower Your Agents with Useful Tools</a> · 视频 · 作者：PolySynergy</li>
+<li><a href="https://www.youtube.com/watch?v=dRFkRWWx3AA">Agentic Fundamentals | TryHackMe Walkthrough: AI Agents Explained</a> · 视频 · 作者：ad4m Academy</li>
+<li><a href="https://www.youtube.com/watch?v=DUE9FM9gqjk">Fundamentals of AI Agents: Deep Dive and Full Course on LLM Function Calling, Learn build Production</a> · 视频 · 作者：Full Stack AI LAB</li>
+<li><a href="https://www.youtube.com/watch?v=x1ZDxlgBGfo">AI Agents Explained: Basics</a> · 视频 · 作者：Jordan McKinney</li>
+<li><a href="https://www.youtube.com/watch?v=FAgmR9VV0GQ">Amazon Bedrock for Beginners – From First Prompt to AI Agent (Full Tutorial)</a> · 视频 · 作者：AWS Developers</li>
+<li><a href="https://www.youtube.com/watch?v=CeVDVUQx4kY">AI Fundamentals: Machine Learning to LLMs &amp; AI Agents | AI Engineer Roadmap</a> · 视频 · 作者：Tech With Mala</li>
+<li><a href="https://www.youtube.com/watch?v=J7j5tCB_y4w">LangChain Full Crash Course - AI Agents in Python</a> · 视频 · 作者：NeuralNine</li>
+<li><a href="https://www.youtube.com/watch?v=WSW6-BivPb4">AI Agent Fundamentals: Models, Tools, Memory, Orchestration &amp; ReAct (ADK) | Agentic Architect 3</a> · 视频 · 作者：Gen AI Guru</li>
+<li><a href="https://www.youtube.com/watch?v=Pn95eOlw5qk">Complete Agentic AI Course - AI Agents, RAG, Embeddings, Architectures, Framework, VectorDB &amp; Memory</a> · 视频 · 作者：Tejas AI</li>
+<li><a href="https://www.youtube.com/watch?v=GScUjc-A4yE">AI Agent Fundamentals</a> · 视频 · 作者：codebasics</li>
+<li><a href="https://www.youtube.com/watch?v=eSP7PLTXNy8">Build a proactive agent workflow with Claude Code</a> · 视频 · 作者：Claude</li>
+<li><a href="https://www.youtube.com/watch?v=5_N84t1rUU0">Hermes Agent Fundamentals In 29 Minutes</a> · 视频 · 作者：Tina Huang</li>
+<li><a href="https://www.youtube.com/watch?v=WGgAFne2dW4">Manus Agents Tutorial (2026): The Basics</a> · 视频 · 作者：Tool Finder</li>
+<li><a href="https://www.youtube.com/watch?v=hCL0sWxWJKw">CLAUDE.md, AGENTS.md and SKILL.md Explained for Beginners</a> · 视频 · 作者：AI School 101</li>
+<li><a href="https://www.youtube.com/watch?v=YHrZGdzB-sU">Before Learning LangGraph, Build This AI Agent First | AI Engineering Fundamentals</a> · 视频 · 作者：4Bsouth</li>
+<li><a href="https://www.youtube.com/watch?v=dIb-DujRNEo">Agentic AI With Langgraph And MCP Crash Course-Part 1</a> · 视频 · 作者：Krish Naik</li>
+<li><a href="https://www.youtube.com/watch?v=D74el9mvNak">Agentic AI Crash Course using LangChain | LangChain Crash Course</a> · 视频 · 作者：codebasics</li>
+<li><a href="https://www.youtube.com/watch?v=FXfcjXpV6uw">OpenAI Agents SDK Tutorial: Build Multi-Agent Workflows with Handoffs &amp; Guardrails (Python) | EP39</a> · 视频 · 作者：CodeToAGI</li>
+<li><a href="https://www.youtube.com/watch?v=1a1VXDdIyrk">Agent Harness explained in 8min..</a> · 视频 · 作者：Caleb Writes Code</li>
+<li><a href="https://www.youtube.com/watch?v=z81-ZS-BmhU">AI Tool Calling Fundamentals in Python | MCP &amp; AI Agents Foundation | Day 11 of 100 Days of AI</a> · 视频 · 作者：SquareBrackets</li>
+<li><a href="https://www.youtube.com/watch?v=AZDSpS5v57w">AI Agents For Beginners – OpenClaw Case Study</a> · 视频 · 作者：freeCodeCamp.org</li>
+<li><a href="https://www.youtube.com/watch?v=kjuXkhHB4Rk">Tool Calling Basics: How Agents Use JSON Functions</a> · 视频 · 作者：Zero to Builder: Cloud, AI &amp; Blockchain</li>
+<li><a href="https://www.youtube.com/watch?v=EH5jx5qPabU">From Zero to Your First AI Agent in 25 Minutes (No Coding)</a> · 视频 · 作者：Futurepedia</li>
+<li><a href="https://www.youtube.com/watch?v=lOqyk9jR30Q">LLM Fundamentals &amp; Prompt Engineering for QA – EP39 Testing AI agents and tool calling</a> · 视频 · 作者：Test Factory</li>
+<li><a href="https://www.youtube.com/watch?v=aqdWSYWC_LI">OpenAI Function Calling - Full Beginner Tutorial</a> · 视频 · 作者：Dave Ebbelaar</li>
+<li><a href="https://github.com/flowersteam/MAGELLAN">MAGELLAN · MAGELLAN: Metacognitive predictions of learning progress guide autotelic LLM agents in large goal spaces</a> · 仓库 · 作者：flowersteam</li>
+<li><a href="https://dev.to/nisa_fatima_bcd75fa085b76/a-meal-planner-grocery-shopping-agent-in-typescript-with-hazeljs-43b1">A Meal Planner &amp; Grocery Shopping Agent in Typescript with HazelJS</a> · 文章 · 作者：Nisa Fatima</li>
+<li><a href="https://dev.to/daathwi/google-adk-vs-langgraph-the-definitive-comparison-for-agent-builders-jjm">Google ADK vs LangGraph — The Definitive Comparison for Agent Builders</a> · 文章 · 作者：Daathwi Naagh</li>
+<li><a href="https://dev.to/ai_made_tools/i-let-an-ai-agent-run-a-saas-like-a-solo-founder-it-made-the-same-mistakes-humans-make-3b6l">I Let an AI Agent Run a SaaS Like a Solo Founder. It Made the Same Mistakes Humans Make.</a> · 文章 · 作者：Joske Vermeulen</li>
+<li><a href="https://dev.to/dvaddi/who-is-the-agent-acting-as-why-ai-agents-become-confused-deputies-3ln5">Who Is the Agent Acting As? Why AI Agents Become Confused Deputies</a> · 文章 · 作者：Dushyanth V</li>
+<li><a href="https://dev.to/saad_eqbal/congrats-to-the-hermes-agent-challenge-winners-48jn">Congrats to the Hermes Agent Challenge Winners!</a> · 文章 · 作者：Saad Eqbal</li>
+<li><a href="https://dev.to/gde/six-cross-cloud-a2a-paths-one-benchmark-what-aws-azure-and-gcp-agents-actually-cost-each-other-13g0">Six Cross-Cloud A2A Paths, One Benchmark: How AWS, Azure, and GCP Agents Actually Work Together</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/quantoracle/agentkit-vs-langchain-vs-direct-http-picking-the-right-integration-for-paid-agent-apis-2582">AgentKit vs LangChain vs Direct HTTP — picking the right integration for paid agent APIs</a> · 文章 · 作者：quantoracledev</li>
+<li><a href="https://dev.to/akari_iku/is-your-claude-code-safe-from-base64-inside-2026-ai-agent-attacks-13ab">Is Your Claude Code Safe From Base64? Inside 2026 AI Agent Attacks</a> · 文章 · 作者：灯里/iku</li>
+<li><a href="https://dev.to/optyxstack/stop-confusing-langchain-langgraph-and-deep-agents-a-practical-playbook-for-building-real-ai-4f52">Stop Confusing LangChain, LangGraph, and Deep Agents: A Practical Playbook for Building Real AI Systems</a> · 文章 · 作者：Daniel R. Foster</li>
+<li><a href="https://dev.to/gde/mix-and-match-one-agent-three-clouds-one-protocol-4e5l">Mix and Match: One Agent, Three Clouds, One Protocol</a> · 文章 · 作者：xbill</li>
+<li><a href="https://dev.to/debashish_ghosal/context-engineering-over-prompt-engineering-architecting-codebases-for-ai-agents-5a56">Context Engineering over Prompt Engineering: Architecting Codebases for AI Agents</a> · 文章 · 作者：Debashish Ghosal</li>
+<li><a href="https://dev.to/richicodes/if-an-agent-shops-for-you-who-needs-a-marketplace-4ko3">If an agent shops for you, who needs a marketplace?</a> · 文章 · 作者：richi.codes</li>
+<li><a href="https://dev.to/otaready/one-contract-multiple-enforcement-points-for-safe-ai-agent-execution-15o8">One Contract, Multiple Enforcement Points for Safe AI Agent Execution</a> · 文章 · 作者：Bobai Kaeto</li>
+<li><a href="https://dev.to/ndreno/why-agents-break-where-developers-cope-api-governance-as-agent-readiness-1pop">Why agents break where developers cope: API governance as agent readiness</a> · 文章 · 作者：Nico</li>
+<li><a href="https://dev.to/fortune-ndlovu/build-a-rag-agent-with-langchain-and-ollama-469n">Build a RAG agent with LangChain and Ollama</a> · 文章 · 作者：Fortune Ndlovu</li>
+<li><a href="https://dev.to/emmakodes_/how-to-build-a-pitch-deck-triage-agent-with-langgraph-and-nango-1c9d">How to build a pitch deck triage agent with LangGraph and Nango</a> · 文章 · 作者：Emmanuel Onwuegbusi</li>
+<li><a href="https://dev.to/anviren/how-to-add-a-stateful-trust-boundary-to-a-langchain-agent-with-omega-walls-29pa">How to Add a Stateful Trust Boundary to a LangChain Agent with Omega Walls</a> · 文章 · 作者：Anton Fedotov</li>
+<li><a href="https://dev.to/egyjs/why-i-built-openagentflow-decoupling-multi-agent-workflows-from-framework-boilerplate-450p">Why I Built OpenAgentFlow: Decoupling Multi-Agent Workflows from Framework Boilerplate</a> · 文章 · 作者：AbdulRahman El-zahaby</li>
+<li><a href="https://dev.to/theagentloop/93-of-my-agents-tokens-were-context-it-had-already-seen-863">93% of my agent's tokens were context it had already seen</a> · 文章 · 作者：The Agent Loop</li>
+<li><a href="https://dev.to/eagleeyethinker/from-naive-to-agentic-the-complete-rag-evolution-in-21-patterns-1b8c">From Naive to Agentic: The Complete RAG Evolution in 21 Patterns</a> · 文章 · 作者：The Pragamatic Architect</li>
+<li><a href="https://dev.to/oracledevs/build-a-scalable-multi-agent-rag-system-with-a2a-protocol-oracle-ai-database-and-langchain-19c6">Build a Scalable Multi-Agent RAG System with A2A Protocol, Oracle AI Database and LangChain</a> · 文章 · 作者：Wojtek Pluta</li>
+<li><a href="https://dev.to/composiodev/how-to-use-fix-mcp-issue-in-langsmith-agent-builder-to-build-specialised-agents-2ggj">How to use Fix MCP issue in LangSmith Agent Builder to Build Specialized Agents</a> · 文章 · 作者：Developer Harsh</li>
+<li><a href="https://dev.to/smartgate/agentic-search-vs-rag-a-tool-call-or-an-index-you-own-ih4">Agentic Search vs RAG: A Tool Call or an Index You Own</a> · 文章 · 作者：lizer yang</li>
+<li><a href="https://dev.to/devopsdaily/we-gave-an-ai-agent-a-readonly-neon-role-here-is-what-it-blocked-o07">We Gave an AI Agent a read_only Neon Role. Here Is What It Blocked</a> · 文章 · 作者：DevOps Daily</li>
+<li><a href="https://dev.to/andrew_demczuk_dbf104decc/why-my-agents-talk-over-a-signed-message-bus-not-a-chat-log-h1i">Why my agents talk over a signed message bus, not a chat log</a> · 文章 · 作者：Andrew Demczuk</li>
+<li><a href="https://dev.to/rosen_hristov/why-i-split-one-langgraph-agent-into-four-running-in-parallel-2c65">Why I Split One LangGraph Agent into Four Running in Parallel</a> · 文章 · 作者：Rosen Hristov</li>
+<li><a href="https://dev.to/quantumbreakz/your-ai-agent-thinks-its-tasks-were-deleted-how-to-write-tool-errors-for-llm-agents-3e8j">Your AI agent thinks its tasks were deleted: how to write tool errors for LLM agents</a> · 文章 · 作者：Ali Ahmed</li>
+<li><a href="https://dev.to/devopsdaily/neon-branch-per-ai-agent-task-20-parallel-agents-measured-2h8i">Neon Branch per AI Agent Task: 20 Parallel Agents, Measured</a> · 文章 · 作者：DevOps Daily</li>
+<li><a href="https://dev.to/pockit_tools/how-to-build-ai-agents-that-actually-remember-memory-architecture-for-production-llm-apps-11fk">How to Build AI Agents That Actually Remember: Memory Architecture for Production LLM Apps</a> · 文章 · 作者：HK Lee</li>
+<li><a href="https://dev.to/networkandcode/set-up-langchain-deep-agents-and-read-conversation-history-282m">Set Up LangChain Deep Agents and Read Conversation History</a> · 文章 · 作者：Shakir</li>
+<li><a href="https://dev.to/devopsdaily/whos-on-call-for-the-ai-agent-a-production-runbook-715">Who's On Call for the AI Agent? A Production Runbook</a> · 文章 · 作者：DevOps Daily</li>
+<li><a href="https://dev.to/thecybersidekick/llm-security-on-kubernetes-why-standard-k8s-security-controls-are-not-enough-for-ai-agents-3oeh">LLM Security on Kubernetes: Why Standard K8s Security Controls Are Not Enough for AI Agents</a> · 文章 · 作者：The Cyber Sidekick</li>
+<li><a href="https://dev.to/jamilxt/meta-muse-vs-chatgpt-agent-two-companies-built-two-very-different-cages-for-ai-that-acts-like-you-1gg8">Meta Muse vs ChatGPT Agent: Two Companies Built Two Very Different Cages for AI That Acts Like You</a> · 文章 · 作者：jamilxt</li>
+<li><a href="https://dev.to/arthurpro/browsers-shipped-a-security-model-for-humans-agents-are-asking-us-to-keep-using-it-2jl3">Browsers shipped a security model for humans. Agents are asking us to keep using it.</a> · 文章 · 作者：Arthur</li>
+<li><a href="https://dev.to/abhirockzz/human-in-the-loop-with-langsmith-managed-agents-review-and-approve-actions-before-they-run-1j9l">Human-in-the-loop with LangSmith Managed Agents: review and approve actions before they run</a> · 文章 · 作者：Abhishek Gupta</li>
+<li><a href="https://dev.to/unicodeveloper/build-a-clinical-trial-ai-agent-with-mcp-and-valyu-9m8">Build a Clinical Trial AI Agent With MCP and Valyu</a> · 文章 · 作者：Prosper Otemuyiwa</li>
+<li><a href="https://dev.to/sodiqjimoh/the-agent-that-knows-when-not-to-act-building-neuroscale-autopilot-on-qwen-cloud-1lld">The Agent That Knows When Not to Act — Building NeuroScale Autopilot on Qwen Cloud</a> · 文章 · 作者：Sodiq Jimoh</li>
+<li><a href="https://dev.to/aws-builders/giving-deep-agents-postgresaurora-mcp-access-1em9">Giving Deep Agents Postgres(Aurora) MCP Access</a> · 文章 · 作者：Shakir</li>
+<li><a href="https://dev.to/christinewanjau/dont-hire-a-smarter-intern-build-a-better-office-why-llm-agents-need-langchain-langgraph-and-3om7">Don't Hire a Smarter Intern. Build a Better Office. Why LLM agents need LangChain, LangGraph and LangSmith</a> · 文章 · 作者：ChristineWanjau</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/ee46288ab2aaf5c6e53aebebe719712c-Abstract-Conference.html">Attractive Metadata Attack: Inducing LLM Agents to Invoke Malicious Tools</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/77f3b26c7907aa27b207df9b9d43f29a-Abstract-Conference.html">DRIFT: Dynamic Rule-Based Defense with Injection Isolation for Securing LLM Agents</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v267/patil25a.html">The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models</a> · 论文 · 作者：Shishir G Patil</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/5d1f02132ef51602adf07000ca5b6138-Abstract-Conference.html">Self-Generated In-Context Examples Improve LLM Agents for Sequential Decision-Making Tasks</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/f4e5cd2079f5a6cf5176818add841531-Abstract-Conference.html">ContextAgent: Context-Aware Proactive LLM Agents with Open-world Sensory Perceptions</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/95afdae06ae8d4ef6f82406ca5b4972d-Abstract-Conference.html">GraphMaster: Automated Graph Synthesis via LLM Agents in Data-Limited Environments</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v267/huang25an.html">Code-Generated Graph Representations Using Multiple LLM Agents for Material Properties Prediction</a> · 论文 · 作者：Jiao Huang</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/a9168f1c54e5147027f1e8cf83e1a775-Abstract-Conference.html">SEC-bench: Automated Benchmarking of LLM Agents on Real-World Software Security Tasks</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html">Memory Injection Attacks on LLM Agents via Query-Only Interaction</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/9549f7d06700f0966d5f938f1d11022a-Abstract-Conference.html">Agentic Plan Caching: Test-Time Memory for Fast and Cost-Efficient LLM Agents</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v267/sohrabizadeh25a.html">Nemotron-CORTEXA: Enhancing LLM Agents for Software Engineering Tasks via Improved Localization and Solution Diversity</a> · 论文 · 作者：Atefeh Sohrabizadeh</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/5e772a13ccba5255331240dcd99aa38b-Abstract-Conference.html">WALL-E: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents</a> · 论文 · 作者：NeurIPS 2025</li>
+<li><a href="https://proceedings.mlr.press/v235/wang24h.html">Executable Code Actions Elicit Better LLM Agents</a> · 论文 · 作者：Xingyao Wang</li>
+<li><a href="https://proceedings.mlr.press/v235/xu24ad.html">Language Agents with Reinforcement Learning for Strategic Play in the Werewolf Game</a> · 论文 · 作者：Zelai Xu</li>
+<li><a href="https://proceedings.mlr.press/v235/piterbarg24a.html">diff History for Neural Language Agents</a> · 论文 · 作者：Ulyana Piterbarg</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/2db8ce969b000fe0b3fb172490c33ce8-Abstract-Conference.html">AvaTaR: Optimizing LLM Agents for Tool Usage via Contrastive Reasoning</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://proceedings.mlr.press/v235/zhuge24a.html">GPTSwarm: Language Agents as Optimizable Graphs</a> · 论文 · 作者：Mingchen Zhuge</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/877b40688e330a0e2a3fc24084208dfa-Abstract-Datasets_and_Benchmarks_Track.html">AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/097c514162ea7126d40671d23e12f51b-Abstract-Conference.html">AGILE: A Novel Reinforcement Learning Framework of LLM Agents</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/bc09efb501c801ed92e181e26a885c2d-Abstract-Conference.html">Reinforcing LLM Agents via Policy Optimization with Action Decomposition</a> · 论文 · 作者：NeurIPS 2024</li>
+<li><a href="https://proceedings.mlr.press/v235/xie24j.html">TravelPlanner: A Benchmark for Real-World Planning with Language Agents</a> · 论文 · 作者：Jian Xie</li>
+<li><a href="https://papers.neurips.cc/paper_files/paper/2024/hash/f75744612447126da06767daecce1a84-Abstract-Conference.html">Aligning LLM Agents by Learning Latent Preference from User Edits</a> · 论文 · 作者：NeurIPS 2024</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

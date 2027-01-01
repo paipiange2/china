@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MQTT、Zigbee、Matter 与边缘视觉 · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="mqttzigbeematter-与边缘视觉">MQTT、Zigbee、Matter 与边缘视觉</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (1)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (232)</a> · <a href="#%E9%AB%98%E7%BA%A7">高级 (60)</a> · <a href="#%E4%B8%93%E5%AE%B6">专家 (14)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (37)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://learn.adafruit.com/networking-in-circuitpython/networking-with-the-wifi-module">Networking with the wifi module | Networking in CircuitPython | Adafruit Learning System</a> · 课程 · 作者：Adafruit</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://github.com/ersinkoc/phonebox">phonebox</a> · 仓库 · 作者：ersinkoc</li>
+<li><a href="https://www.home-assistant.io/docs/configuration/yaml">YAML syntax - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/cover.mqtt">MQTT Cover - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/http">HTTP - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/mqtt">MQTT - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/logger">Logger - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/fan.mqtt">MQTT Fan - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/tag.mqtt">MQTT tag scanner - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/date.mqtt">MQTT Date - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/lock.mqtt">MQTT Lock - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/text.mqtt">MQTT Text - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/time.mqtt">MQTT Time - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/event.mqtt">MQTT Event - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://github.com/soto74123695741-cpu/meow-ware">meow-ware</a> · 仓库 · 作者：soto74123695741-cpu</li>
+<li><a href="https://github.com/steelcuts/ir2mqtt">ir2mqtt</a> · 仓库 · 作者：steelcuts</li>
+<li><a href="https://github.com/QuackHack-McBlindy/zigduck">zigduck</a> · 仓库 · 作者：QuackHack-McBlindy</li>
+<li><a href="https://github.com/3dg1luk43/ha_washdata">ha_washdata</a> · 仓库 · 作者：3dg1luk43</li>
+<li><a href="https://github.com/fraisasghar/IOT-Based-Home-Automation-and-Safety-System">IOT-Based-Home-Automation-and-Safety-System</a> · 仓库 · 作者：fraisasghar</li>
+<li><a href="https://github.com/bourquep/mysa2mqtt">mysa2mqtt</a> · 仓库 · 作者：bourquep</li>
+<li><a href="https://github.com/mvkro1/Smart-Home-Automation">Smart-Home-Automation</a> · 仓库 · 作者：mvkro1</li>
+<li><a href="https://github.com/helgeklein/ha-smart-cover-automation">ha-smart-cover-automation</a> · 仓库 · 作者：helgeklein</li>
+<li><a href="https://github.com/Harky911/ReolinkANPR">ReolinkANPR</a> · 仓库 · 作者：Harky911</li>
+<li><a href="https://github.com/thena73/HomeSense">HomeSense</a> · 仓库 · 作者：thena73</li>
+<li><a href="https://arxiv.org/abs/2609.23508">Heating in human-HVAC interaction for smart homes: An interdisciplinary overview</a> · 论文 · 作者：Delong K. Du</li>
+<li><a href="https://github.com/OpenGrow-Box/OpenGrowBox">OpenGrowBox</a> · 仓库 · 作者：OpenGrow-Box</li>
+<li><a href="https://github.com/OpenGrow-Box/OpenGrowBox-HA">OpenGrowBox-HA</a> · 仓库 · 作者：OpenGrow-Box</li>
+<li><a href="https://github.com/nick28s/IoTProject-ZonePresenceDetection-LD2450">IoTProject-ZonePresenceDetection-LD2450</a> · 仓库 · 作者：nick28s</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s43926-025-00136-2.pdf">Smart home and spaces with multiple stakeholders: automation, conflicts, security and recommender systems</a> · 论文 · 作者：Eran Kaufman</li>
+<li><a href="https://link.springer.com/content/pdf/10.1186/s42162-025-00590-w.pdf">An effective IoT-based demand response for energy-efficient smart homes</a> · 论文 · 作者：Habibu M. A</li>
+<li><a href="https://link.springer.com/content/pdf/10.1186/s13635-025-00199-2.pdf">Jointly Achieving Smart Homes Security and Privacy through Bidirectional Trust</a> · 论文 · 作者：Osman Abul</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10586-024-04968-5.pdf">Smart home energy management with long-term memory artificial rabbit algorithm for cost and load optimization</a> · 论文 · 作者：Heba Youssef</li>
+<li><a href="https://github.com/judahpaul16/gpt-home">gpt-home</a> · 仓库 · 作者：judahpaul16</li>
+<li><a href="https://github.com/mqtt-smarthome/mqtt-smarthome">mqtt-smarthome</a> · 仓库 · 作者：mqtt-smarthome</li>
+<li><a href="https://github.com/Krazy998/mqtt-hisensetv">mqtt-hisensetv</a> · 仓库 · 作者：Krazy998</li>
+<li><a href="https://github.com/Homegear/Homegear">Homegear</a> · 仓库 · 作者：Homegear</li>
+<li><a href="https://github.com/ei23com/diy-smart-home">diy-smart-home</a> · 仓库 · 作者：ei23com</li>
+<li><a href="https://github.com/tiagofreire-pt/Home_Assistant_Hisense_TV">Home_Assistant_Hisense_TV</a> · 仓库 · 作者：tiagofreire-pt</li>
+<li><a href="https://github.com/abhijain2472/IoT-Smart-Home-Automation">IoT-Smart-Home-Automation</a> · 仓库 · 作者：abhijain2472</li>
+<li><a href="https://github.com/mhaack/mqtt-433mhz-gateway-homie">mqtt-433mhz-gateway-homie</a> · 仓库 · 作者：mhaack</li>
+<li><a href="https://github.com/narender-rk10/IoT-SMART-HOME-AUTOMATION-ARDUINO-FIREBASE-ESP32-ANDROID-MyHome">IoT-SMART-HOME-AUTOMATION-ARDUINO-FIREBASE-ESP32-ANDROID-MyHome</a> · 仓库 · 作者：narender-rk10</li>
+<li><a href="https://github.com/MrNeuronix/IRISv2">IRISv2</a> · 仓库 · 作者：MrNeuronix</li>
+<li><a href="https://github.com/SmartHome-Automation/CiscoPacketTracer">CiscoPacketTracer</a> · 仓库 · 作者：SmartHome-Automation</li>
+<li><a href="https://github.com/kirillsimin/zengge-lightbulbs">zengge-lightbulbs</a> · 仓库 · 作者：kirillsimin</li>
+<li><a href="https://github.com/kcofoni/ha-netro-watering">ha-netro-watering</a> · 仓库 · 作者：kcofoni</li>
+<li><a href="https://github.com/Enjoy-Mechatronics/ESP32-Smart-Home">ESP32-Smart-Home</a> · 仓库 · 作者：Enjoy-Mechatronics</li>
+<li><a href="https://github.com/quocbao238/Smart-Connect">Smart-Connect</a> · 仓库 · 作者：quocbao238</li>
+<li><a href="https://github.com/daniel-kun/Albuschat.LogicNodes">Albuschat.LogicNodes</a> · 仓库 · 作者：daniel-kun</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/6514899/10464301.pdf">Real-Time Energy Management in Smart Homes Through Deep Reinforcement Learning</a> · 论文 · 作者：Jamal Aldahmashi</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s00779-024-01827-3.pdf">Enhancing smart home interaction through multimodal command disambiguation</a> · 论文 · 作者：Tommaso Calò</li>
+<li><a href="https://arxiv.org/abs/2105.09787">Explainable Activity Recognition for Smart Home Systems</a> · 论文 · 作者：Devleena Das</li>
+<li><a href="https://arxiv.org/abs/2310.04447">A Survey on Conflict Detection in IoT-based Smart Homes</a> · 论文 · 作者：Bing Huang</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10796-021-10227-4.pdf">Bringing Smart Home Technology to Peer-to-Peer Accommodation: Exploring the Drivers of Intention to Stay in Smart Accommodation</a> · 论文 · 作者：Savvas Papagiannidis</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10209-022-00883-x.pdf">A user-guided personalization methodology to facilitate new smart home occupancy</a> · 论文 · 作者：Syed Mubarak Ali</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/9668973/09729817.pdf">Activities Recognition, Anomaly Detection and Next Activity Prediction Based on Neural Networks in Smart Homes</a> · 论文 · 作者：Khaled Abdulaziz Alaghbari</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/10005208/10024815.pdf">Use of Clustering Algorithms for Sensor Placement and Activity Recognition in Smart Homes</a> · 论文 · 作者：Simon Simonsson</li>
+<li><a href="https://link.springer.com/content/pdf/10.1186/s12889-023-15262-1.pdf">A study on the quality evaluation index system of smart home care for older adults in the community ——based on Delphi and AHP</a> · 论文 · 作者：Huaxiao Chen</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/8782711/9932544/10005800.pdf">Cyber-Security of Embedded IoTs in Smart Homes: Challenges, Requirements, Countermeasures, and Trends</a> · 论文 · 作者：Aaesha Aldahmani</li>
+<li><a href="https://link.springer.com/content/pdf/10.1007/s10055-023-00834-8.pdf">Assessment of a mixed reality smart home controller: HoloHome pilot study on healthy adults</a> · 论文 · 作者：Atieh Mahroo</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/10005208/10114922.pdf">Long Term Energy Savings Through User Behavior Modeling in Smart Homes</a> · 论文 · 作者：Bruno Miguel Mataloto</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/10005208/10141607.pdf">Design and Implementation of a Pilot Model for IoT Smart Home Networks</a> · 论文 · 作者：Amin S. Ibrahim</li>
+<li><a href="https://ieeexplore.ieee.org/ielx7/6287639/9312710/09335602.pdf">Smart Homes: How Much Will They Support Us? A Research on Recent Trends and Advances</a> · 论文 · 作者：Adam� Zielonka</li>
+<li><a href="https://www.mdpi.com/1424-8220/26/18/5893">Authentication Mechanisms in the Internet of Things: A Comparative Analysis Across RFID, Smart Grids, Vehicular Networks, and Smart Homes</a> · 论文 · 作者：Supraja Ayyamgari</li>
+<li><a href="https://cisai.com.pe/index.php/ojs/article/download/10/35">Cyber-physical systems in the smart home: a review</a> · 论文 · 作者：Enrique Ferruzola-Gómez</li>
+<li><a href="https://cyberleninka.ru/article/n/smart-homes-and-building-automation-the-intersection-of-iot-and-modern-living/pdf">SMART HOMES AND BUILDING AUTOMATION: THE INTERSECTION OF IOT AND MODERN LIVING</a> · 论文 · 作者：Тыллануров Ысламберди</li>
+<li><a href="https://revistatopicos.com.br/generate/pdf_zenodo/pub_779746219.pdf">SMART HOMES: TECHNOLOGIES, APPLICATIONS, BENEFITS, CHALLENGES, AND PERSPECTIVES</a> · 论文 · 作者：Humberto Rabelo</li>
+<li><a href="https://smarttechjournal.wcu.edu.az/image/smartTechJournalVol1Num1Article2.pdf">Smart Homes: Energy Efficiency and Safety Issues</a> · 论文 · 作者：Ghadyani Shokrollah</li>
+<li><a href="https://ijeecs.iaescore.com/index.php/IJEECS/article/download/43777/19890">Smart home automation using internet of things</a> · 论文 · 作者：Roopa Chandrika R</li>
+<li><a href="https://drpress.org/ojs/index.php/ajst/article/download/34252/33492">IoT Technologies for Smart Home Systems: Protocols and Architectures</a> · 论文 · 作者：Jiaxuan Niu</li>
+<li><a href="https://ijesat.com/ijesat/files/V26I30150_1774877289.pdf">IoT Based Smart Home Automation System</a> · 论文 · 作者：K. Durga Prasad</li>
+<li><a href="https://cspub-ijcisim.org/index.php/ijcisim/article/download/2715/2961">Feedback-Driven Coevolutionary Hybrid Intelligence for Personalized Recommendation in Smart Home Social Internet of Things: Enhancing User Satisfaction through Adaptive Learning</a> · 论文 · 作者：Kirthan K. M.</li>
+<li><a href="https://jurnal-edunitro.jedunitro.com/edunitro/article/download/2/1">Performance Evaluation of ESP32 Sensors for Blynk-Based Smart Home Monitoring</a> · 论文 · 作者：Fitri Puspasari</li>
+<li><a href="https://rspublisher.org/index.php/ijitss/article/download/6512/4982">SMART HOME SENSORS FOR AMBIENT ASSISTED LIVING IN THE GERIATRIC POPULATION: CLINICAL EFFICACY, ETHICAL CONSIDERATIONS, AND SOCIOECONOMIC DISPARITIES</a> · 论文 · 作者：Antoni Kantor</li>
+<li><a href="https://iiardjournals.org/get/IJCSMT/VOL.%2011%20NO.%2011%202025/Optimized%20Support%20Vector%20Machine%2062-75.pdf">Optimized Support Vector Machine for Human Activity Recognition in Smart Homes</a> · 论文 · 作者：Victor Peters</li>
+<li><a href="https://cspub-ijcisim.org/index.php/ijcisim/article/download/2759/2226">IoT-Based Smart Home Automation System Using Cloud Integration</a> · 论文 · 作者：Prathviraj Singh Rathore</li>
+<li><a href="https://drpress.org/ojs/index.php/ajst/article/download/33592/32874">Smart Home Security System Based on Digital Twin Technology</a> · 论文 · 作者：Fei Gao</li>
+<li><a href="https://abmyod.aydin.edu.tr/wp-content/uploads/2026/07/ABMYOD-Temmuz-2026-9.Makale.pdf">Bluetooth-controlled smart home automation with adaptive lighting and security</a> · 论文 · 作者：Kutay Damar</li>
+<li><a href="https://ijsrem.com/download/an-ai-enabled-smart-home-system-with-energy-monitoring-and-vision-security/fulltext.pdf">An AI Enabled Smart Home System with Energy Monitoring and Vision Security</a> · 论文 · 作者：SHITAL BHUJBAL</li>
+<li><a href="https://upsjournals.com/jcsee/article/download/2584/2317">SMART HOME SPACE DESIGN INTEGRATING XR AND AIGC</a> · 论文 · 作者：LingJuan Wang</li>
+<li><a href="https://ijsrem.com/download/ai-and-iot-transforming-smart-home-technology/fulltext.pdf">AI and IoT: Transforming Smart Home Technology</a> · 论文 · 作者：Ajeet Kumar</li>
+<li><a href="https://www.openscience.fr/IMG/pdf/iste_entropie26v7n3_4.pdf">The Perception of Smart Home Technology: A Determinant of the Transition Toward the Smart City in Casablanca</a> · 论文 · 作者：Hiba Raissi</li>
+<li><a href="https://www.irjmets.com/upload_newfiles/irjmets70700026241/paper_file/irjmets70700026241.pdf">AI-ENABLED SMART HOME AUTOMATION SYSTEM USING NODEMCU</a> · 论文</li>
+<li><a href="https://drpress.org/ojs/index.php/mmaa/article/download/35577/34751">A Comprehensive Review of IoT-Based Smart Home Systems: Architecture, Applications, and Challenges</a> · 论文 · 作者：Zixi Wang</li>
+<li><a href="https://assets-eu.researchsquare.com/files/rs-4761820/v1_covered_336b58a1-1bcd-4948-a0f0-ac2cbd601777.pdf?c=1723519380">Towards smart home automation based on containerization</a> · 论文 · 作者：Mounira Tarhouni</li>
+<li><a href="https://vfast.org/journals/index.php/VTSE/article/download/2102/1682">Assistive Living in IoT-Based Smart Home Systems for Aging in Place: A Review</a> · 论文 · 作者：Shahid Munir Shah</li>
+<li><a href="https://theaspd.com/index.php/ijes/article/download/977/710">DESIGN AND IMPLEMENTATION OF IOT-ENABLED EMBEDDED SYSTEMS FOR SMART HOME AUTOMATION</a> · 论文 · 作者：R Presilla</li>
+<li><a href="https://jisem-journal.com/index.php/journal/article/download/10716/4940">IoT-Enabled Laundry Drying Rack for Smart Home</a> · 论文 · 作者：Kobkiat Saraubon</li>
+<li><a href="https://stecep.deanfrancis.press/article/download/888/888">Improving the control system of smart home automation</a> · 论文 · 作者：Zekai Tang</li>
+<li><a href="https://mdpi-res.com/d_attachment/ai/ai-06-00017/article_deploy/ai-06-00017.pdf?version=1737103432">Multidisciplinary ML Techniques on Gesture Recognition for People with Disabilities in a Smart Home Environment</a> · 论文 · 作者：Christos Panagiotou</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-25-06082/article_deploy/sensors-25-06082.pdf?version=1759400387">Personalized Smart Home Automation Using Machine Learning: Predicting User Activities</a> · 论文 · 作者：Mark M. Gad</li>
+<li><a href="https://www.ewadirect.com/proceedings/ace/article/view/29887/pdf">Integration of Domestic and Foreign Technologies in Smart Home Systems for the Elderly in China</a> · 论文 · 作者：Yulin Zhang</li>
+<li><a href="https://mdpi-res.com/d_attachment/computers/computers-14-00149/article_deploy/computers-14-00149.pdf?version=1744813994">Enhancing Smart Home Efficiency with Heuristic-Based Energy Optimization</a> · 论文 · 作者：Yasir Khan</li>
+<li><a href="https://australiansciencejournals.com/ajiot/article/download/3009/3325">THE FUTURE OF IOT IN SMART HOMES: TRANSFORMING RESIDENTIAL LIVING</a> · 论文 · 作者：Haruto Suzuki</li>
+<li><a href="https://mdpi-res.com/d_attachment/sustainability/sustainability-17-02992/article_deploy/sustainability-17-02992-v2.pdf?version=1743163177">Factors Influencing Consumer Buying Behavior for Smart Home Technologies</a> · 论文 · 作者：Jung-Yi (Capacity) Lin</li>
+<li><a href="https://www.journalijar.com/uploads/2025/11/697b03612f9b9_NCS-016.pdf">AI-ENHANCED WI-FI SMART HOME WITH SENSOR FEEDBACK</a> · 论文 · 作者：Goregoundla Bharath Goud</li>
+<li><a href="https://aipublications.com/uploads/issue_files/5IJEBM-APR202587-Anomaly.pdf">Anomaly Detection in Smart Home IoT Systems Using Machine Learning Approaches</a> · 论文 · 作者：Rajesh Rajaan</li>
+<li><a href="https://www.ijsat.org/papers/2025/2/4955.pdf">Advanced IoT-Based Smart Home Security System</a> · 论文 · 作者：Yuvraj Singh Rathore -</li>
+<li><a href="https://zesterapublications.com/journals/index.php/ijaei/article/download/51/51">EMBEDDED SYSTEM DESIGN FOR SMART HOME AUTOMATION</a> · 论文 · 作者：Antoine Richard</li>
+<li><a href="https://www.ijraset.com/best-journal/generative-ai-in-smart-homes-implementation-challenges-and-future-directions">Generative AI in Smart Homes: Implementation, Challenges, and Future Directions</a> · 论文 · 作者：Ashwin Singh</li>
+<li><a href="https://mdpi-res.com/d_attachment/algorithms/algorithms-18-00131/article_deploy/algorithms-18-00131-v2.pdf?version=1740650446">Fine-Grained Mapping Between Daily Activity Features in Smart Homes</a> · 论文 · 作者：Yahui Wang</li>
+<li><a href="https://eccsubmit.com/index.php/congress/article/download/79/297">Federated Meta-Learning for Privacy-Preserving AI in Smart Home Ecosystems</a> · 论文 · 作者：C.C. Kingdon</li>
+<li><a href="https://www.ijitee.org/wp-content/uploads/papers/v14i8/F109314060525.pdf">Design and Implementation of a Voice-Controlled Smart Home Automation System</a> · 论文 · 作者：Stephen Eduku</li>
+<li><a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1520592/pdf">Integrating generative adversarial networks with IoT for adaptive AI-powered personalized elderly care in smart homes</a> · 论文 · 作者：Fawad Naseer</li>
+<li><a href="https://thescholarship.ecu.edu/bitstreams/4fd8de23-bd4b-4f31-9778-3ee5d10a87f4/download">ACTIVITY SIMULATION IN UNITY FOR OLDER ADULTS IN SMART HOMES</a> · 论文 · 作者：Kenly Montes</li>
+<li><a href="https://drpress.org/ojs/index.php/jeer/article/download/31374/30725">Exploration on the Integration of AI-Driven Urban Renewal Projects and Smart Home Technologies</a> · 论文 · 作者：Zepu Wang</li>
+<li><a href="https://ijarsct.co.in/Paper30650.pdf">Smart Home Automation Using IoT and AI</a> · 论文 · 作者：Amol Darekar</li>
+<li><a href="https://dergipark.org.tr/en/download/article-file/4878153">The Impact of IoT-Enabled Smart Home Systems on Energy Consumption</a> · 论文 · 作者：Ipek Unluakin</li>
+<li><a href="https://jisis.org/wp-content/uploads/2025/11/2025.I4.011.pdf">User-Centric Internet Performance Monitoring in Smart Homes</a> · 论文 · 作者：Manoranjan Parhi</li>
+<li><a href="https://ijiee.org/index.php/ijiee/article/download/1027/1006">Smart Home Surveillance, Monitoring, and Automation with Real-Time Alerts via Raspberry Pi</a> · 论文 · 作者：S. Sandhya Rani Srija Thatikonda</li>
+<li><a href="https://www.ijraset.com/best-journal/innovations-in-voice-controlled-smart-home-technology-exploring-ai-roles-and-future-potential-">Innovations in Voice-Controlled Smart Home Technology: Exploring AI Roles and Future Potential</a> · 论文 · 作者：Mrs. S. Sri Saye Lakshmi</li>
+<li><a href="https://www.ijraset.com/best-journal/privacy-threat-modeling-in-voice-activated-smart-home-devices">Privacy Threat Modeling in Voice-Activated Smart Home Devices</a> · 论文 · 作者：Komal Gawade</li>
+<li><a href="https://iaeme.com/MasterAdmin/Journal_uploads/IJITMIS/VOLUME_16_ISSUE_6/IJITMIS_16_06_001.pdf">ENHANCING SMART HOME AUTOMATION WITH AI AND TOPSIS-BASED DECISION MAKING</a> · 论文 · 作者：Suresh Deepak Gurubasannavar</li>
+<li><a href="https://www.ijraset.com/best-journal/iotbased-smart-home-security-system-with-aipowered-intrusion-detection">IoT-Based Smart Home Security System with AI-Powered Intrusion Detection</a> · 论文 · 作者：Kunal Singh Bisht</li>
+<li><a href="https://posthumanism.co.uk/jp/article/download/1715/908">Integration of Technologies in Daily Life in Smart Homes: A Bibliometric Approach</a> · 论文 · 作者：Luís Fernando Garcés Giraldo</li>
+<li><a href="https://brain.edusoft.ro/index.php/brain/article/download/1675/1997">An IoT Approach Enhanced with AI Capabilities for Predictive Neurology in Smart Homes</a> · 论文 · 作者：Daniel-Costin Ebâncă</li>
+<li><a href="https://dergipark.org.tr/en/download/article-file/2897423">IoT-based Smart Home Security System with Machine Learning Models</a> · 论文 · 作者：Selman Hızal</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-24-06583/article_deploy/sensors-24-06583.pdf?version=1728732834">Emergency Detection in Smart Homes Using Inactivity Score for Handling Uncertain Sensor Data</a> · 论文 · 作者：Sebastian Wilhelm</li>
+<li><a href="https://mdpi-res.com/d_attachment/buildings/buildings-14-01226/article_deploy/buildings-14-01226.pdf?version=1714047853">Barriers to Older Adults Adapting Smart Homes: Perceived Risk Scale Development</a> · 论文 · 作者：Yuqi Liu</li>
+<li><a href="https://journal.esrgroups.org/jes/article/download/2293/1811">Design and Implementation of a LoRa Technology - Based Smart Home Monitoring Circuit</a> · 论文 · 作者：Hussam Dheaa Kamel Al-Janabi</li>
+<li><a href="https://ijci.uoitc.edu.iq/index.php/ijci/article/download/465/230">Security Monitoring in Smart Homes Using IoT Data Analytics</a> · 论文 · 作者：Zahraa Al-smaysim</li>
+<li><a href="https://doisrpska.nub.rs/index.php/jita/article/download/11369/10953">Development of an Open-Source Voice-Controlled Smart Home System</a> · 论文 · 作者：Olja Krčadinac</li>
+<li><a href="https://drpress.org/ojs/index.php/fcis/article/download/22098/21632">Based on Raspberry Pi Voice Controlled Smart Home System</a> · 论文 · 作者：X. Zhang</li>
+<li><a href="https://ojs.library.queensu.ca/index.php/surveillance-and-society/en/article/download/16084/11735">User Perception of Smart Home Surveillance: An Integrative Review</a> · 论文 · 作者：Jessica Percy Campbell</li>
+<li><a href="https://gjmas.com/index.php/gjmas/article/download/98/131">Smart Home Automation Using Embedded Systems and AI Integration</a> · 论文 · 作者：Ali Imran</li>
+<li><a href="https://beei.org/index.php/EEI/article/download/7199/3867">The potential of light fidelity in smart home automation</a> · 论文 · 作者：Hakan Aydin</li>
+<li><a href="https://ojseditorahawking.com.br/RCS/pt_BR">Advancements in smart home automation through fuzzy logic systems</a> · 论文 · 作者：Fabiana de Sá Ferreira</li>
+<li><a href="https://ojs.southfloridapublishing.com/ojs/index.php/jdev/article/download/4428/3169">An appraisal of smart homes users’ perceptions in North Cyprus student housing</a> · 论文 · 作者：Praise Takpatore</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-24-01875/article_deploy/sensors-24-01875-v2.pdf?version=1710769812">A Scheduler for Smart Home Appliances Based on a Novel Concept of Tariff Space</a> · 论文 · 作者：Luís Rodolfo Rebouças Coutinho</li>
+<li><a href="https://ijnrd.org/papers/IJNRD2401344.pdf">Optimizing Smart Home Energy Management for Sustainability Using Machine Learning</a> · 论文 · 作者：Nikhil Jain</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S2405844024029682">Optimal control of cooling management system for energy conservation in smart home with ANNs-PSO data analytics microservice platform</a> · 论文 · 作者：Somporn Sirisumrannukul</li>
+<li><a href="https://ijsrem.com/download/cadio-interfaced-smart-home-with-iot-enabled-automation-systems?wpdmdl=31067&amp;refresh=665be6d015c061717298896">Cadio Interfaced Smart Home with IoT Enabled Automation Systems</a> · 论文 · 作者：Teena George</li>
+<li><a href="https://journals.tasued.edu.ng/index.php/josit/article/download/80/73">A Secure Smart Home Automation System with Mobile Platform</a> · 论文 · 作者：Tawakalitu Afoluwaso Giwa</li>
+<li><a href="https://doisrpska.nub.rs/index.php/IJEEC/article/download/11299/10886">MQTT Protocol in Smart Home Environments: Principles of Operation and Application</a> · 论文 · 作者：Tijana Begović</li>
+<li><a href="https://mdpi-res.com/d_attachment/futureinternet/futureinternet-16-00139/article_deploy/futureinternet-16-00139-v2.pdf?version=1713780741">A Comprehensive Review of Machine Learning Approaches for Anomaly Detection in Smart Homes: Experimental Analysis and Future Directions</a> · 论文 · 作者：Md. Motiur Rahman</li>
+<li><a href="https://public-pages-files-2025.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2024.1477501/pdf">Deep learning approaches for protecting IoT devices in smart homes from MitM attacks</a> · 论文 · 作者：Neder Karmous</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-24-00884/article_deploy/sensors-24-00884-v2.pdf?version=1706602736">Enhancing Human Activity Recognition in Smart Homes with Self-Supervised Learning and Self-Attention</a> · 论文 · 作者：Hui Chen</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-13-03507/article_deploy/electronics-13-03507.pdf?version=1725436071">Research on Designing Context-Aware Interactive Experiences for Sustainable Aging-Friendly Smart Homes</a> · 论文 · 作者：Yi Lu</li>
+<li><a href="https://hal.science/hal-04803327v1/file/Gramoli%20-%20Generating%20and%20Evaluating%20Data%20of%20Daily%20Activities%20with%20an%20Autonomous%20Agent%20in%20a%20Virtual%20Smart%20Home%20-%202024.pdf">Generating and Evaluating Data of Daily Activities with an Autonomous Agent in a Virtual Smart Home</a> · 论文 · 作者：Lysa Gramoli</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-13-02217/article_deploy/electronics-13-02217.pdf?version=1717674906">Matter Protocol Integration Using Espressif’s Solutions to Achieve Smart Home Interoperability</a> · 论文 · 作者：Afonso Mota</li>
+<li><a href="https://ejournal.unikl.edu.my/index.php/mjit/article/download/654/657">SMART HOME SOLUTIONS WITH SOLAR PANEL SYSTEMS</a> · 论文 · 作者：C. F. W. Che Daud</li>
+<li><a href="https://mdpi-res.com/d_attachment/sustainability/sustainability-16-04676/article_deploy/sustainability-16-04676-v2.pdf?version=1717748270">Smart Homes as Catalysts for Sustainable Consumption: A Digital Economy Perspective</a> · 论文 · 作者：Artur Strzelecki</li>
+<li><a href="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0300574&amp;type=printable">A study on smart home use intention of elderly consumers based on technology acceptance models</a> · 论文 · 作者：Chengmin Zhou</li>
+<li><a href="https://irojournals.com/tcsst/article/download/2072/1885">Secure and User-Friendly Smart Home Automation: A Mobile-Centric IoT Approach</a> · 论文 · 作者：Rishi Matura</li>
+<li><a href="https://thesai.org/Downloads/Volume15No2/Paper_55-An_Intelligent_Fuzzy_PID_Controller.pdf">An Intelligent Fuzzy-PID Controller for Supporting Comfort Microclimate in Smart Homes</a> · 论文 · 作者：Nazbek Katayev</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S2542660524002555">An optimized hybrid encryption framework for smart home healthcare: Ensuring data confidentiality and security</a> · 论文 · 作者：Olusogo Joshua Popoola</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S2405844024026513">Smart home system using blockchain technology in green lighting environment in rural areas</a> · 论文 · 作者：Ying Huang</li>
+<li><a href="https://mdpi-res.com/d_attachment/jal/jal-02-00013/article_deploy/jal-02-00013.pdf?version=1655373839">Perspectives on Wider Integration of the Health-Assistive Smart Home</a> · 论文 · 作者：Gordana Dermody</li>
+<li><a href="https://ajmimc.com/journal/index.php/ajmimc/article/download/49/49">IOTHEALTH: EDGE-BASED TRANSFER LEARNING FRAMEWORK FOR SMART HOME HEALTHCARE</a> · 论文 · 作者：Sakar Mizar</li>
+<li><a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.882709/pdf">Design of Aging Smart Home Products Based on Radial Basis Function Speech Emotion Recognition</a> · 论文 · 作者：Xu Wu</li>
+<li><a href="https://sei.ardascience.com/index.php/journal/article/download/210/177">Optimization of energy consumption in smart homes using firefly algorithm and deep neural networks</a> · 论文 · 作者：Rituraj Jain</li>
+<li><a href="https://ijece.iaescore.com/index.php/IJECE/article/download/29509/16565">Context-aware recommender system for multi-user smart home</a> · 论文 · 作者：Shymaa Sobhy</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-21-05464/article_deploy/sensors-21-05464.pdf?version=1628849298">An Accessible Smart Home Based on Integrated Multimodal Interaction</a> · 论文 · 作者：Ana Patrícia Rocha</li>
+<li><a href="https://mdpi-res.com/d_attachment/ijerph/ijerph-19-13279/article_deploy/ijerph-19-13279-v2.pdf?version=1666672429">The Acceptance Behavior of Smart Home Health Care Services in South Korea: An Integrated Model of UTAUT and TTF</a> · 论文 · 作者：Hyo‐Jin Kang</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-12-04453/article_deploy/electronics-12-04453.pdf?version=1698575946">General Overview and Proof of Concept of a Smart Home Energy Management System Architecture</a> · 论文 · 作者：Lucas Lui Motta</li>
+<li><a href="https://beei.org/index.php/EEI/article/download/4103/2896">Embedded control unit design for energy management in smart homes</a> · 论文 · 作者：Rawan Mazen Abusharia</li>
+<li><a href="https://mdpi-res.com/d_attachment/mathematics/mathematics-11-05001/article_deploy/mathematics-11-05001.pdf?version=1702907416">Semi-Markov Models for Process Mining in Smart Homes</a> · 论文 · 作者：Sally I. McClean</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-23-01626/article_deploy/sensors-23-01626.pdf?version=1675316712">A Graph-Attention-Based Method for Single-Resident Daily Activity Recognition in Smart Homes</a> · 论文 · 作者：Jiancong Ye</li>
+<li><a href="https://www.ecoeet.com/pdf-151627-77173?filename=Power%20Quality%20Enhancement.pdf">Power Quality Enhancement of Smart Home Energy Management System in Smart Grid Using MAORDF-CapSA Technique</a> · 论文 · 作者：Vinjamuri Usha Rani</li>
+<li><a href="https://managementpapers.polsl.pl/wp-content/uploads/2023/07/173-Kali%C5%84ska-Kula.pdf">CONSUMER DIMENSION OF SMART HOME IN THE PERSPECTIVE OF SOCIETY 5.0 DEVELOPMENT</a> · 论文 · 作者：Magdalena Kalińska-Kula</li>
+<li><a href="https://www.ijcert.org/index.php/ijcert/article/download/870/774/1556">A Blockchain-based Approach for Securing IoT Devices in Smart Homes</a> · 论文 · 作者：Omar Levano-Stella</li>
+<li><a href="https://thesai.org/Downloads/Volume13No4/Paper_55-Smart_Home_Automation_by_Internet_of_Things.pdf">Smart Home Automation by Internet-of-Things Edge Computing Platform</a> · 论文 · 作者：Zubair Sharif</li>
+<li><a href="https://jcoms.fesb.unist.hr/10.24138/jcomss-2021-0005/">Fast-prototyping Approach to Design and Validate Architectures for Smart Home</a> · 论文 · 作者：Teodoro Montanaro</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-22-07102/article_deploy/sensors-22-07102-v3.pdf?version=1663808902">Optimum Energy Management for Air Conditioners in IoT-Enabled Smart Home</a> · 论文 · 作者：Ashleigh Philip</li>
+<li><a href="https://thesai.org/Downloads/Volume14No4/Paper_75-A_PSL_based_Approach_to_Human_Activity_Recognition.pdf">A PSL-based Approach to Human Activity Recognition in Smart Home Environments</a> · 论文 · 作者：Yan Li</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-23-04459/article_deploy/sensors-23-04459.pdf?version=1683103189">Design and Implementation of a Framework for Smart Home Automation Based on Cellular IoT, MQTT, and Serverless Functions</a> · 论文 · 作者：Marco Esposito</li>
+<li><a href="https://www.australiansciencejournals.com/ajiot/article/download/2957/3273">The Evolution of Smart Homes: Iot Innovations for Improved Living Experiences</a> · 论文 · 作者：Thomas Keller</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S0167739X23003199">Complex online harms and the smart home: A scoping review</a> · 论文 · 作者：Shola Abidemi Olabode</li>
+<li><a href="https://mdpi-res.com/d_attachment/ijerph/ijerph-19-09105/article_deploy/ijerph-19-09105-v2.pdf?version=1659431868">An Empirical Study on the Influence of Smart Home Interface Design on the Interaction Performance of the Elderly</a> · 论文 · 作者：Chengmin Zhou</li>
+<li><a href="https://jad.shahroodut.ac.ir/article_2244_6aba33a13247f865c51941aa5a1e81e3.pdf">WSAMLP: Water Strider Algorithm and Artificial Neural Network-based Activity Detection Method in Smart Homes</a> · 论文 · 作者：J. Barazande</li>
+<li><a href="https://mdpi-res.com/d_attachment/mathematics/mathematics-10-04598/article_deploy/mathematics-10-04598-v2.pdf?version=1670395787">Intelligent Deep Learning for Anomaly-Based Intrusion Detection in IoT Smart Home Networks</a> · 论文 · 作者：Nazia Butt</li>
+<li><a href="https://www.techscience.com/cmc/v68n1/41837">Systematic Analysis of Safety and Security Risks in Smart Homes</a> · 论文 · 作者：Habib Ullah Khan</li>
+<li><a href="https://francis-press.com/uploads/papers/Oy9uAOKNFD4OdHaj2LArXVA20yvlAyeBYfQHdq6F.pdf">The Design of Environment Monitoring Systems Based on Digital Twins in Smart Home</a> · 论文 · 作者：Baichun Bing</li>
+<li><a href="https://mdpi-res.com/d_attachment/smartcities/smartcities-04-00063/article_deploy/smartcities-04-00063.pdf?version=1631797513">Optimal Planning of Electrical Appliance of Residential Units in a Smart Home Network Using Cloud Services</a> · 论文 · 作者：Morteza Azimi Nasab</li>
+<li><a href="https://ephijse.com/index.php/SE/article/download/293/432">ADVANCEMENTS IN AI-DRIVEN IOT SYSTEMS FOR SMART HOME ENERGY EFFICIENCY</a> · 论文 · 作者：Nikhil Jain</li>
+<li><a href="https://ijarsct.co.in/Paper13066.pdf">Internet of Things (IoT) and Smart Home Automation: Enhancing Living Spaces</a> · 论文 · 作者：Diksha Rambhad</li>
+<li><a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1097834/pdf">An empirical study on the collaborative usability of age-appropriate smart home interface design</a> · 论文 · 作者：Chengmin Zhou</li>
+<li><a href="https://www.philstat.org/index.php/MSEA/article/download/1197/758">Design of Smart Home Monitoring System Based on IOT and AWS</a> · 论文 · 作者：Thiyagesan M</li>
+<li><a href="https://sjuoz.uoz.edu.krd/index.php/sjuoz/article/download/1145/670">INTELLIGENT HOME: EMPOWERING SMART HOME WITH MACHINE LEARNING FOR USER ACTION PREDICTION</a> · 论文 · 作者：Ayad Abdulrahman Saleem</li>
+<li><a href="https://www.australiansciencejournals.com/ajsnwc/article/download/3178/3507">Smart Home Automation Using Wireless Sensor Network Protocols</a> · 论文 · 作者：Anna K. Li</li>
+<li><a href="https://mdpi-res.com/d_attachment/electronics/electronics-12-02627/article_deploy/electronics-12-02627.pdf?version=1686473071">Evaluation of IoT-Based Smart Home Assistance for Elderly People Using Robot</a> · 论文 · 作者：Abdulrahman A. Alshdadi</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S0268401223001019">Perceived creepiness in response to smart home assistants: A multi-method study</a> · 论文 · 作者：Stefan Raff</li>
+<li><a href="https://mdpi-res.com/d_attachment/ijerph/ijerph-19-14821/article_deploy/ijerph-19-14821-v2.pdf?version=1668590628">Global Research Trends on Smart Homes for Older Adults: Bibliometric and Scientometric Analyses</a> · 论文 · 作者：Yi-Kyung Hong</li>
+<li><a href="https://mdpi-res.com/d_attachment/energies/energies-14-07589/article_deploy/energies-14-07589-v2.pdf?version=1637028014">The Challenge for Energy Saving in Smart Homes: Exploring the Interest for IoT Devices Acquisition in Romania</a> · 论文 · 作者：Adrian Micu</li>
+<li><a href="https://mdpi-res.com/d_attachment/designs/designs-05-00070/article_deploy/designs-05-00070.pdf?version=1636092963">Analysis of Smart Home Technology Acceptance and Preference for Elderly in Dubai, UAE</a> · 论文 · 作者：Mohammad Shihadeh A. Arar</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-21-05108/article_deploy/sensors-21-05108-v2.pdf?version=1627539166">A Preference-Driven Smart Home Service for the Elderly’s Biophilic Experience</a> · 论文 · 作者：Eun Ji Lee</li>
+<li><a href="https://thesai.org/Downloads/Volume14No9/Paper_11-A_Bibliometric_Analysis_of_Smart_Home_Acceptance.pdf">A Bibliometric Analysis of Smart Home Acceptance by the Elderly (2004-2023)</a> · 论文 · 作者：Bo Yuan</li>
+<li><a href="https://jrtcse.com/index.php/home/article/download/JRTCSE.2022.2.7/JRTCSE.2022.2.7/499">Behavioral Biometrics for IoT Security: A Machine Learning Framework for Smart Homes</a> · 论文 · 作者：Arpit Garg</li>
+<li><a href="https://linkinghub.elsevier.com/retrieve/pii/S2096720923000532">A critical literature review of security and privacy in smart home healthcare schemes adopting IoT &amp; blockchain: Problems, challenges and solutions</a> · 论文 · 作者：Olusogo Joshua Popoola</li>
+<li><a href="https://thesai.org/Downloads/Volume12No3/Paper_29-Smart_Home_Energy_Management_System.pdf">Smart Home Energy Management System</a> · 论文 · 作者：Yasser AL Sultan</li>
+<li><a href="https://storage.googleapis.com/jnl-up-j-bc-files/journals/1/articles/220/submission/proof/220-1-6461-1-10-20220907.pdf">Attuning smart home scripts to household and energy care</a> · 论文 · 作者：Deborah A. Chambers</li>
+<li><a href="https://sensors.myu-group.co.jp/sm_pdf/SM2702.pdf">Development of Smart Home Gesture-based Control System</a> · 论文 · 作者：Rong-Jing Wang</li>
+<li><a href="https://mdpi-res.com/d_attachment/buildings/buildings-13-00134/article_deploy/buildings-13-00134.pdf?version=1672830036">Application of Scheduling Techniques for Load-Shifting in Smart Homes with Renewable-Energy-Sources Integration</a> · 论文 · 作者：Otilia Elena Dragomir</li>
+<li><a href="https://mdpi-res.com/d_attachment/applsci/applsci-13-05706/article_deploy/applsci-13-05706.pdf?version=1683288123">A Fine-Tuning Based Approach for Daily Activity Recognition between Smart Homes</a> · 论文 · 作者：Yunqian Yu</li>
+<li><a href="https://mdpi-res.com/d_attachment/smartcities/smartcities-05-00053/article_deploy/smartcities-05-00053-v2.pdf?version=1662702520">A Prosumer-Oriented, Interoperable, Modular and Secure Smart Home Energy Management System Architecture</a> · 论文 · 作者：Pedro Gonzalez-Gil</li>
+<li><a href="https://thesai.org/Downloads/Volume14No4/Paper_9-Human_Fall_Detection_for_Smart_Home_Caring.pdf">Human Fall Detection for Smart Home Caring using Yolo Networks</a> · 论文 · 作者：Bo LUO</li>
+<li><a href="https://mdpi-res.com/d_attachment/processes/processes-09-01593/article_deploy/processes-09-01593-v4.pdf?version=1631194121">Smart Home Gateway Based on Integration of Deep Reinforcement Learning and Blockchain Framework</a> · 论文 · 作者：Zeinab Shahbazi</li>
+<li><a href="https://mdpi-res.com/d_attachment/BDCC/BDCC-05-00006/article_deploy/BDCC-05-00006-v2.pdf?version=1617286215">Big Data and Personalisation for Non-Intrusive Smart Home Automation</a> · 论文 · 作者：Suriya Priya R. Asaithambi</li>
+<li><a href="https://mdpi-res.com/d_attachment/sustainability/sustainability-14-09053/article_deploy/sustainability-14-09053.pdf?version=1658642649">Identifying the Key Drivers and Barriers of Smart Home Adoption: A Thematic Analysis from the Business Perspective</a> · 论文 · 作者：Birgül Basarir-Ozel</li>
+<li><a href="https://mdpi-res.com/d_attachment/sensors/sensors-23-05263/article_deploy/sensors-23-05263.pdf?version=1685625879">Blockchain-Modeled Edge-Computing-Based Smart Home Monitoring System with Energy Usage Prediction</a> · 论文 · 作者：Faiza Iqbal</li>
+<li><a href="https://www.philstat.org/index.php/MSEA/article/download/2783/2212">Data Science and its Usage in the Application of Smart Home Environment</a> · 论文 · 作者：Neetu Agarwal, Sujata Veerangouda Patil</li>
+<li><a href="https://journalcontent.mediatheoryjournal.org/index.php/mt/article/download/911/599">Symmetrifying Smart Home: Topological Power and the New Governmentality of the Internet of Things</a> · 论文 · 作者：Sungyong Ahn</li>
+<li><a href="https://ijees.org/index.php/ijees/article/download/55/27">Smart Home Sensor Systems: Advancements and Applications</a> · 论文 · 作者：Ali Eltaleb</li>
+<li><a href="https://files.sciengine.com/pdfs/1003-9775/D1D88EF2F7F649EF91BACC5D8D206579.pdf">Research on Proactive Interaction Design for Smart Home System</a> · 论文 · 作者：Sen Ge</li>
+<li><a href="https://rebicte.org/index.php/rebicte/article/download/150/141">An Internet of Things based approach for Smart Home Management</a> · 论文 · 作者：Francesco Colace</li>
+<li><a href="https://mdpi-res.com/d_attachment/sustainability/sustainability-14-05524/article_deploy/sustainability-14-05524.pdf?version=1651740864">A Study for Development of Digital Contents Management Systems Based on Smart Home</a> · 论文 · 作者：Byeongtae Ahn</li>
+<li><a href="https://ijsrset.com/IJSRSET229130">IoT Based Smart Home and Plant Watering System</a> · 论文 · 作者：Prof . Pravin M. Tambe</li>
+<li><a href="https://ijeecs.iaescore.com/index.php/IJEECS/article/download/28335/16707">Secure smart home automation and monitoring system using internet of things</a> · 论文 · 作者：Mohamed Khudhair Al-Gburi</li>
+<li><a href="https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2021.772027/pdf">Investigation of Smart Home Energy Management System for Demand Response Application</a> · 论文 · 作者：Yunlong Ma</li>
+<li><a href="https://codelabs.developers.google.com/magicwand">AI Magic Wand with TensorFlow Lite for Microcontrollers and Arduino | Google Codelabs</a> · 课程 · 作者：Google</li>
+<li><a href="https://github.com/edgeimpulse/workshop-arduino-tinyml-roshambo">edgeimpulse/workshop-arduino-tinyml-roshambo</a> · 仓库 · 作者：Edge Impulse</li>
+<li><a href="https://docs.edgeimpulse.com/tutorials/end-to-end/image-classification">Image classification - Edge Impulse Documentation</a> · 课程 · 作者：Edge Impulse</li>
+<li><a href="https://codelabs.developers.google.com/codelabs/tensorflowjs-object-detection">Make a smart webcam in JavaScript with a TensorFlow.js pre-trained Machine Learning model | Google Codelabs</a> · 课程 · 作者：Google</li>
+<li><a href="https://codelabs.developers.google.com/codelabs/mlkit-android">Recognize text and facial features with ML Kit: Android | Google Codelabs</a> · 课程 · 作者：Google</li>
+<li><a href="https://github.com/ShawnHymel/openmv-lego-brick-finder">ShawnHymel/openmv-lego-brick-finder</a> · 仓库 · 作者：Shawn Hymel</li>
+<li><a href="https://github.com/Seeed-Studio/wiki-documents/blob/docusaurus-version/sites/en/docs/Sensor/SeeedStudio_XIAO/SeeedStudio_XIAO_ESP32S3/Application/Edgeimpulse/Image_classification_project.md">wiki-documents/sites/en/docs/Sensor/SeeedStudio_XIAO/SeeedStudio_XIAO_ESP32S3/Application/Edgeimpulse/Image_classification_project.md at docusaurus-version · Seeed-Studio/wiki-documents</a> · 课程 · 作者：Seeed Studio</li>
+<li><a href="https://github.com/Abhislit/ESP32-CAM-TinyML-Image-Classification---Fruits-vs-Veggies">Abhislit/ESP32-CAM-TinyML-Image-Classification---Fruits-vs-Veggies</a> · 仓库 · 作者：Abhislit</li>
+<li><a href="https://github.com/apicov/esp32s3_cam_mqtt">apicov/esp32s3_cam_mqtt</a> · 仓库 · 作者：Apicov</li>
+<li><a href="https://codelabs.developers.google.com/mp-digit-classifier-android">Build a handwritten digit classifier Android app with MediaPipe Tasks | Google Codelabs</a> · 课程 · 作者：Google</li>
+<li><a href="https://docs.edgeimpulse.com/tutorials/end-to-end/motion-recognition">Motion recognition with anomaly detection - Edge Impulse Documentation</a> · 课程 · 作者：Edge Impulse</li>
+<li><a href="https://docs.edgeimpulse.com/tutorials/end-to-end/keyword-spotting">Keyword spotting - Edge Impulse Documentation</a> · 课程 · 作者：Edge Impulse</li>
+<li><a href="https://docs.edgeimpulse.com/tutorials/end-to-end/sound-recognition">Sound recognition - Edge Impulse Documentation</a> · 课程 · 作者：Edge Impulse</li>
+<li><a href="https://learn.adafruit.com/running-tensorflow-lite-on-the-raspberry-pi-4?view=all">Overview | Running TensorFlow Lite Object Recognition on the Raspberry Pi 4 or Pi 5 | Adafruit Learning System</a> · 课程 · 作者：Adafruit</li>
+<li><a href="https://www.zigbee2mqtt.io/guide/usage/integrations/home_assistant.html">Home Assistant | Zigbee2MQTT</a> · 文档 · 作者：Zigbee2MQTT</li>
+<li><a href="https://learn.adafruit.com/teachable-machine-raspberry-pi-tensorflow-camera?view=all">Overview | Raspberry Pi + Teachable Machine = Teachable Pi | Adafruit Learning System</a> · 课程 · 作者：Adafruit</li>
+<li><a href="https://learn.adafruit.com/circuitpython-octoprint-controller-and-monitor?view=all">Overview | CircuitPython OctoPrint Controller and Monitor | Adafruit Learning System</a> · 课程 · 作者：Adafruit</li>
+<li><a href="https://github.com/edgeimpulse/expert-projects/blob/main/readme/prototype-and-concept-projects/getting-started-openmv-rt1062.md">expert-projects/readme/prototype-and-concept-projects/getting-started-openmv-rt1062.md at main · edgeimpulse/expert-projects</a> · 课程 · 作者：Edge Impulse / Roni Bandini</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/ml/foundations/hello-blazeface.html">7.3. Hello BlazeFace - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://www.zigbee2mqtt.io/advanced/support-new-devices/01_support_new_devices.html">Support new devices | Zigbee2MQTT</a> · 文档 · 作者：Zigbee2MQTT</li>
+<li><a href="https://www.zigbee2mqtt.io/guide/getting-started/">Getting started | Zigbee2MQTT</a> · 课程 · 作者：Zigbee2MQTT</li>
+<li><a href="https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/get-started/case-study/protocols-examples/mqtt-examples/mqtt-tcp-example.html">MQTT TCP Example - - — ESP-Techpedia latest documentation</a> · 课程 · 作者：Espressif</li>
+<li><a href="https://learn.adafruit.com/mqtt-adafruit-io-and-you/getting-started-on-adafruit-io">Getting Started on Adafruit IO | MQTT, Adafruit IO &amp; You! | Adafruit Learning System</a> · 课程 · 作者：Adafruit</li>
+<li><a href="https://www.hackster.io/umpheki/image-recognition-with-tinyml-nano-33-ble-and-ov7670-084b2a">Image Recognition with TinyML, Nano 33 BLE and OV7670 - Hackster.io</a> · 文章 · 作者：Hackster / Umpheki</li>
+<li><a href="https://www.zigbee2mqtt.io/guide/usage/binding.html">Binding | Zigbee2MQTT</a> · 文档 · 作者：Zigbee2MQTT</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="高级">高级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.home-assistant.io/integrations/bluetooth">Bluetooth - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/device_tracker">Device tracker - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/bluetooth_adapters">Bluetooth Adapters - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/camera">Camera - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/camera.ffmpeg">FFmpeg Camera - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/bosch_smart_camera">Bosch Smart Camera - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/motion">Motion - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/person">Person - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/motioneye">motionEye - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/occupancy">Occupancy - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/motionmount">Vogel's MotionMount - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/ffmpeg_motion">FFmpeg Motion - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/motion_blinds">Motionblinds - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/motionblinds_ble">Motionblinds Bluetooth - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/gardena_bluetooth">Gardena Bluetooth - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/motionblinds_matter">Motionblinds Matter - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/image">Image - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/reolink">Reolink - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/facebook">Facebook Messenger - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/hikvision">Hikvision - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/image_upload">Image upload - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/collection_image">Collection image - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/image_processing">Image processing - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/trafikverket_camera">Trafikverket Camera - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/category/security_safety/cameras">Cameras integrations - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/category/ai_voice/image_recognition">Image recognition integrations - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://developers.home.google.com/codelabs/matter-device">Build a Matter device | Google Home Developers</a> · 课程 · 作者：Google Home</li>
+<li><a href="https://developers.home.google.com/codelabs/matter-device-virtual">Build a Matter virtual device | Google Home Developers</a> · 课程 · 作者：Google Home</li>
+<li><a href="https://developers.home.google.com/codelabs/home-apis-android-build-mobile-app">Build a mobile app using the Home APIs on Android | Home APIs - Android | Google Home Developers</a> · 课程 · 作者：Google Home</li>
+<li><a href="https://developers.google.com/codelabs/tflite-object-detection-android">Build and deploy a custom object detection model with TensorFlow Lite (Android) | Google for Developers</a> · 课程 · 作者：Google</li>
+<li><a href="https://github.com/SiliconWit/edge-ai-tinyml/blob/main/camera-image-classification-esp32.mdx">edge-ai-tinyml/camera-image-classification-esp32.mdx at main · SiliconWit/edge-ai-tinyml</a> · 课程 · 作者：SiliconWit</li>
+<li><a href="https://github.com/edgeimpulse/ei-ming-stack-example">edgeimpulse/example-ming-stack: MING stack with Edge Impulse running on Docker for Arduino UNO Q</a> · 仓库 · 作者：Edge Impulse</li>
+<li><a href="https://docs.silabs.com/matter/2.8.0/matter-application-development/matter-scenes-quick-start-guide">Matter Scenes Quick Start Guide | Matter Application Development | Silicon Labs Matter | v2.8.0 | Silicon Labs</a> · 课程 · 作者：Silicon Labs</li>
+<li><a href="https://docs.edgeimpulse.com/tutorials/end-to-end/object-detection-bounding-boxes">Object detection with bounding boxes - Edge Impulse Documentation</a> · 课程 · 作者：Edge Impulse</li>
+<li><a href="https://docs.edgeimpulse.com/tutorials/end-to-end/visual-anomaly-detection">Visual anomaly detection - Edge Impulse Documentation</a> · 课程 · 作者：Edge Impulse</li>
+<li><a href="https://github.com/soham-2020/Edge-Visual-Inspection-ESP32">soham-2020/Edge-Visual-Inspection-ESP32</a> · 仓库 · 作者：Soham Vashistha</li>
+<li><a href="https://docs.edgeimpulse.com/tutorials/end-to-end/object-detection-centroids">Object detection with centroids - Edge Impulse Documentation</a> · 课程 · 作者：Edge Impulse</li>
+<li><a href="https://developers.home.google.com/codelabs/matter-sample-app">Build an Android App for Matter | Google Home Developers</a> · 课程 · 作者：Google Home</li>
+<li><a href="https://docs.edgeimpulse.com/tutorials/end-to-end/visual-regression">Visual regression - Edge Impulse Documentation</a> · 课程 · 作者：Edge Impulse</li>
+<li><a href="https://connectmq.com/blog/coral-edge-tpu/">Coral Edge TPU with MQTT on a Raspberry Pi | ConnectMQ</a> · 课程 · 作者：ConnectMQ</li>
+<li><a href="https://github.com/wxarm/tinyML/blob/master/README.md">tinyML/README.md at master · wxarm/tinyML</a> · 课程 · 作者：Arm / wxarm</li>
+<li><a href="https://developers.home.google.com/codelabs/smarthome-local">Enable local fulfillment for Cloud-to-cloud integrations | Google Home Developers</a> · 课程 · 作者：Google Home</li>
+<li><a href="https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_deploy_yolo11n.html">How to deploy YOLO11n - - - ESP-DL User Guide latest documentation</a> · 课程 · 作者：Espressif</li>
+<li><a href="https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_deploy_yolo11n-pose.html">How to deploy YOLO11n-pose - - - ESP-DL User Guide latest documentation</a> · 课程 · 作者：Espressif</li>
+<li><a href="https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_deploy_mobilenetv2.html">How to deploy MobileNetV2 - - — ESP-DL User Guide latest documentation</a> · 课程 · 作者：Espressif</li>
+<li><a href="https://github.com/SairamKotekar/Embedded-TinyML-Object-Detection">GitHub - SairamKotekar/Embedded-TinyML-Object-Detection · GitHub</a> · 仓库 · 作者：Sairam Kotekar</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/image/finding/blobs.html">5.25. Finding blobs - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/image/decoding/qr-apriltag.html">5.28. QR codes and AprilTags - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.espressif.com/projects/esp-zigbee-sdk/en/latest/esp32/developing.html">2. Developing with ESP Zigbee SDK - ESP32 - — ESP Zigbee SDK latest documentation</a> · 文档 · 作者：Espressif</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/ml/postprocessing/yolov8-walkthrough.html">7.14. YOLOv8 walkthrough - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/image/pixel-math/frame-differencing.html">5.11. Frame differencing - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/image/filters/gaussian-and-edges.html">5.14. Gaussian smoothing and edges - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/image/filters/morphology.html">5.15. Morphological operations - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/image/analysis/regression-and-similarity.html">5.20. Regression and similarity - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/image/transforms/lens-and-perspective.html">5.22. Lens and perspective correction - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/image/transforms/perspective-correction.html">5.23. Perspective correction - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/image/matching/template-and-similarity.html">5.30. Template matching - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.openmv.io/dev/openmvcam/tutorial/image/matching/displacement-and-keypoints.html">5.31. Displacement matching - OpenMV MicroPython 1.28 documentation</a> · 文档 · 作者：OpenMV</li>
+<li><a href="https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_quantize_model.html">How to quantize model - - — ESP-DL User Guide latest documentation</a> · 文档 · 作者：Espressif</li>
+<li><a href="https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_load_test_profile_model.html">How to load &amp; test &amp; profile model - - — ESP-DL User Guide latest documentation</a> · 文档 · 作者：Espressif</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="专家">专家</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.home-assistant.io/integrations/event">Event - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/esphome">ESPHome - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/organizing/areas">Areas - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/zha">Zigbee Home Automation - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/matter">Matter - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/thread">Thread - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/mqtt_json">MQTT JSON - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/mqtt_room">MQTT room presence - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/manual_mqtt">Manual MQTT alarm control panel - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/nuki_matter">Nuki Matter - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/homeassistant">Home Assistant Core Integration - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/mqtt_eventstream">MQTT Eventstream - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/mqtt_statestream">MQTT Statestream - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/switchbot_matter">SwitchBot Matter - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=G1e0n-7p28A">Livestream #3 MQTT Basics and Automation Troubleshooting</a> · 视频 · 作者：ResinChem Tech</li>
+<li><a href="https://www.youtube.com/watch?v=lHdtCQNudv4">How to Install MQTT for Home Assistant and Connect Your First Device in 2025</a> · 视频 · 作者：Byte of Geek</li>
+<li><a href="https://www.youtube.com/watch?v=EKwymNK8hls">Advanced Smart Home Automation Solutions with Home Assistant | 8. Exploring the MQTT Ecosystem</a> · 视频 · 作者：Code in Action</li>
+<li><a href="https://www.youtube.com/watch?v=s3Zfsr4dVSw">Build an MQTT Dashboard on iPhone to Monitor and Control a Greenhouse | Routix Dash</a> · 视频 · 作者：Routix Dash - MQTT, JSON API, WebSocket &amp; Modbus</li>
+<li><a href="https://www.youtube.com/watch?v=aJJj8YxK0QA">Home Assistant MQTT Explained: Full Setup, How It Works &amp; Live Examples</a> · 视频 · 作者：Lazy Tech Geek</li>
+<li><a href="https://www.youtube.com/watch?v=RFSa_13i4xE">Build a DIY ESP32 LoRa Gateway to MQTT &amp; Flask | RYLR998 &amp; DHT11</a> · 视频 · 作者：IoT Bhai</li>
+<li><a href="https://www.youtube.com/watch?v=fscFQVryskI">Lesson 11: Potentiometer &amp; MQTT</a> · 视频 · 作者：OSOYOO</li>
+<li><a href="https://www.youtube.com/watch?v=_gdXR1uklaY">449 OpenMQTTGateway Connects Many Things to Your Home Automation</a> · 视频 · 作者：Andreas Spiess</li>
+<li><a href="https://www.youtube.com/watch?v=1f2tuS_PxIE">Using Servo Motors in ESPHome and Home Assistant</a> · 视频 · 作者：3ATIVE VFX</li>
+<li><a href="https://www.youtube.com/watch?v=W0E-juQZDEY">Building a Smart Home with MQTT: Two-Way Communication using Home Assistant and ESP32 (Part. 1)</a> · 视频 · 作者：That Project</li>
+<li><a href="https://www.youtube.com/watch?v=xppw_gIaKNk">Connecting Victron to Home Assistant using MQTT</a> · 视频 · 作者：Melon Monkey Garage</li>
+<li><a href="https://www.youtube.com/watch?v=aR_XYwop1iQ">ESP32 Keycloak Authentication with MQTT &amp; OAuth2 (Full Guide)</a> · 视频 · 作者：IOT Station</li>
+<li><a href="https://www.youtube.com/watch?v=dMPjQpA3SYk">How to Use Advantech WISE-4060 with MQTT and Node-RED | Step-by-Step</a> · 视频 · 作者：Skillion Academy</li>
+<li><a href="https://www.youtube.com/watch?v=slzp2kBLiF4">Node-RED vs MQTT Explorer | Build Your Own Inspector</a> · 视频 · 作者：Csongor Varga</li>
+<li><a href="https://www.youtube.com/watch?v=x5A5S0hoyJ0">Simple ESP32 IoT Sensor Node Tutorial: WiFi Enabled MQTT Sensor Data Node</a> · 视频 · 作者：Learn Embedded Systems</li>
+<li><a href="https://www.youtube.com/watch?v=AqpCiIf_XJM">Super Simple ESPNow to Wi-Fi / MQTT Gateway &amp; Why I Use Two ESP8266s</a> · 视频 · 作者：MrDIY</li>
+<li><a href="https://www.youtube.com/watch?v=l8NB_Wk8uVw">🚀 ScanLabs iot MQTT Panel Layout Builder: Create Custom BMS Dashboards in Minutes | PART 1</a> · 视频 · 作者：ScanLabs Engineering</li>
+<li><a href="https://www.youtube.com/watch?v=tmUptv8wHMo">ESP32 Soil Moisture Sensor + MQTT + Home Assistant Dashboard Full Setup Tutorial</a> · 视频 · 作者：Evan HomeLab</li>
+<li><a href="https://www.youtube.com/watch?v=vZFC3IDGrS0">Getting Started with ESPHome on ESP32</a> · 视频 · 作者：ILoveBacteria</li>
+<li><a href="https://www.youtube.com/watch?v=3zxESiuPqnk">Exploring MQTT Protocol: Intercepting Webcam Streams | AoC2022 DAY21</a> · 视频 · 作者：fdvmlab</li>
+<li><a href="https://www.youtube.com/watch?v=5rHWeV0dwxo">How to Publish DHT11 Sensor Data from NodeMCU to Mosquitto MQTT Broker over LAN | NodeMCU | MQTT |</a> · 视频 · 作者：Fusion Automate</li>
+<li><a href="https://www.youtube.com/watch?v=BX6tDsux_X4">how to use ESPHome on Windows PC without home assistant &amp; raspberry pi</a> · 视频 · 作者：KinCony IoT</li>
+<li><a href="https://www.youtube.com/watch?v=OAoM5IV393o">Getting Started with ESP32 &amp; MQTT: The Complete Beginner's Guide</a> · 视频 · 作者：IoT Bhai</li>
+<li><a href="https://www.youtube.com/watch?v=M3YetBHXsaU">Tutorial - Multi-sensor setups for ESP32 &amp; Home Assistant</a> · 视频 · 作者：Byte My Bits</li>
+<li><a href="https://www.youtube.com/watch?v=a3iay-g1AsI">How to use ESPHome without Home Assistant</a> · 视频 · 作者：Csongor Varga</li>
+<li><a href="https://www.youtube.com/watch?v=jCzsN81Gvo0">ESP32 MQTT Tutorial: Publish &amp; Subscribe to Topics Using ESP-IDF</a> · 视频 · 作者：ControllersTech</li>
+<li><a href="https://www.youtube.com/watch?v=LvweY-6NV6A">ESP32 and Home Assistant MQTT Setup in 10 Minutes! [Lesson #3]</a> · 视频 · 作者：Built 4 Home Assistant</li>
+<li><a href="https://www.youtube.com/watch?v=GOFw5GytG5E">You can make your own Zigbee devices! DIY Zigbee How To</a> · 视频 · 作者：TechteamGB</li>
+<li><a href="https://www.youtube.com/watch?v=dqTn-Gk4Qeo">Home Assistant MQTT Install and Setup - A Beginner's Guide</a> · 视频 · 作者：Everything Smart Home</li>
+<li><a href="https://www.youtube.com/watch?v=5ghKIqYd_Bc">Sonoff NSPanel ESPHome Custom UI MQTT control HOWTO Part 2: Nextion Editor, Understanding, Flashing</a> · 视频 · 作者：Cables &amp; Coffee</li>
+<li><a href="https://www.youtube.com/watch?v=lnaCoZ_iRWw">How to Control Sonoff OpenEdge Devices via Local MQTT &amp; RPC</a> · 视频 · 作者：Csongor Varga</li>
+<li><a href="https://www.youtube.com/watch?v=Ibi5rX2ZcVs">The Zigbee2MQTT Setup Guide I WISH I Had When I Started...</a> · 视频 · 作者：Tom's Smart Home</li>
+<li><a href="https://www.youtube.com/watch?v=fHq2Bzrsnr8">Zigbee + Home Assistant: Ultimate Beginner's Guide (2024)</a> · 视频 · 作者：digiblur DIY</li>
+<li><a href="https://www.youtube.com/watch?v=dxgufYRcNDg">ESP32 embedded Rust setup explained</a> · 视频 · 作者：The Rusty Bits</li>
+<li><a href="https://www.youtube.com/watch?v=fbQRF_IKuo4">MQTT with ESP32 and DHT22 using Wokwi | Display on Node-Red Dashboard</a> · 视频 · 作者：IoT Frontier</li>
+<li><a href="https://www.youtube.com/watch?v=OD2pxBN-MyI">MQTT Explained: Basics, Components, Working, Methods, Advantages, and Applications</a> · 视频 · 作者：Engineering Funda</li>
+<li><a href="https://www.youtube.com/watch?v=xvVvBKk9dN4">How to Use Multiple Zigbee2MQTT Coordinators (Full Setup + Device Migration Guide)</a> · 视频 · 作者：Lazy Tech Geek</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

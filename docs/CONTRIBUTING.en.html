@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CONTRIBUTING.en.md · AI Skill Tree 中文版</title>
+<meta name="description" content="&gt; This is the English reference version of the contribution guide. The default guide for this repository is the Chinese CONTRIBUTING.md. Adapted from ">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="index.html">首页</a><a href="index.html#从这里开始">从这里开始</a><a href="index.html#浏览主题">全部主题</a><a href="translations/index.html">中英对照表</a><a href="CONTRIBUTING.html">参与贡献</a><a href="README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<article class="md">
+<p><a name="top"></a><img src="assets/contributing-2.png" alt="Contributing to AI Skill Tree" /></p>
+<p><a href="README.en.html">Home</a> · <a href="README.en.html#browse-topics">All topics</a> · <a href="#what-we-look-for">Quality checklist</a> · <a href="#review-and-merge">Review process</a> · <a href="CONTRIBUTING.html">中文版</a></p>
+<blockquote>
+<p>This is the English reference version of the contribution guide. The default guide for this repository is the Chinese <a href="CONTRIBUTING.html">CONTRIBUTING.md</a>. Adapted from the upstream AI Skill Tree repository: <a href="https://github.com/unicodef1wn/aiskilltree">https://github.com/unicodef1wn/aiskilltree</a>.</p>
+</blockquote>
+<p><strong>New to GitHub?</strong> Sign in and use the <strong>Issues</strong> tab at the top of the repository. An issue is a public message to the maintainers. You can suggest a resource there without editing any files.</p>
+<p>The easiest way to help is to share one resource you’ve used. Tell us what you built or learned with it.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>What you have</th>
+  <th>Where to start</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>A useful link and two minutes</td>
+  <td><a href="#suggest-a-link">Suggest a link</a></td>
+</tr>
+<tr>
+  <td>A dead URL, duplicate or wrong level</td>
+  <td><a href="#fix-a-listing">Fix a listing</a></td>
+</tr>
+<tr>
+  <td>A link ready to add yourself</td>
+  <td><a href="#edit-the-catalog">Edit the catalog</a></td>
+</tr>
+<tr>
+  <td>A walkthrough you wrote</td>
+  <td><a href="#write-a-guide">Write a guide</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="suggest-a-link">Suggest a link</h2>
+<ol>
+<li>Open the relevant <a href="README.en.html#browse-topics">topic</a> and choose the closest skill. Search the page for the title or URL first.</li>
+<li>Select <strong>Issues → New issue → Suggest a resource</strong>. Paste the original URL and the skill page. If you're unsure about placement, tell us what the reader will learn.</li>
+<li>Give your issue a title such as “Add a beginner tutorial for running Ollama”. Describe what you tried, costs and sign-in requirements. If you have no connection to the publisher, enter “None”. Click <strong>Create</strong> to send it.</li>
+</ol>
+<p>For example, “I used this to connect a local model to a Python script. The first example prints a response without a cloud API key. You need Ollama running first.”</p>
+<p>If you already opened an issue, you don't need to submit a pull request too.</p>
+<h2 id="fix-a-listing">Fix a listing</h2>
+<p>Use <strong>Issues → New issue → Report a catalog problem</strong>. Include the skill page, the current title and what happened. For a moved page, include the replacement URL if you found one. For a duplicate, link both entries. A login prompt or regional block alone doesn't prove a page is gone.</p>
+<p>Prefer a pull request? Correct the existing record in place. If moving it between skills, remove the old entry in the same change.</p>
+<h2 id="what-we-look-for">What we look for</h2>
+<ul>
+<li>Link directly to the original documentation, paper, repository, video or tutorial. Keep necessary identifiers such as a YouTube video ID. Remove referral codes and tracking parameters.</li>
+<li>Check the link in a signed-out browser. Explain any access limits in the issue or pull request. Never share temporary download links, credentials or private files.</li>
+<li>Choose one skill based on the main learning outcome. For example, a tutorial on building an MCP server belongs in AG-201 even if it uses a coding assistant.</li>
+<li>Use the publisher's title and public author credit. Avoid promotional claims, copied paywalled text and bulk link dumps. Your own work is welcome with disclosure.</li>
+<li>For a new topic or a large import, open a discussion in an issue first with a few examples and the gap they fill.</li>
+</ul>
+<h2 id="edit-the-catalog">Edit the catalog</h2>
+<p>This route is optional. A <strong>fork</strong> is your copy of the repository. A <strong>branch</strong> keeps your edits together. A <strong>pull request</strong> asks the maintainers to review and include them. If you prefer to skip these steps, <a href="#suggest-a-link">send a suggestion</a>.</p>
+<p>Fork the repository and create a branch. Find the skill under <a href="https://github.com/paipiange2/china/tree/main/browse/">browse</a> and match its path under <a href="https://github.com/paipiange2/china/tree/main/resources/">resources</a>. For example, <a href="browse/agents/ag-101.html">AG-101</a> comes from <a href="https://github.com/paipiange2/china/blob/main/resources/agents/ag-101.json">ag-101.json</a>.</p>
+<p>Append one object to the <code>resources</code> array. Put a comma after the previous object. This example already exists in AG-101, so use your own URL.</p>
+<pre><code class="language-json">{
+  &quot;title&quot;: &quot;Welcome to the Training Agents course · Hugging Face&quot;,
+  &quot;type&quot;: &quot;Course&quot;,
+  &quot;url&quot;: &quot;https://huggingface.co/learn/training-agents-course&quot;,
+  &quot;level&quot;: 1
+}
+</code></pre>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>Field</th>
+  <th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>title</code></td>
+  <td>Required. Use the original title.</td>
+</tr>
+<tr>
+  <td><code>url</code></td>
+  <td>Required. A unique, public HTTPS address.</td>
+</tr>
+<tr>
+  <td><code>type</code></td>
+  <td>Required. One of <code>Article</code>, <code>Course</code>, <code>Docs</code>, <code>Paper</code>, <code>Repo</code>, <code>Tool</code>, <code>Video</code>, <code>X</code>.</td>
+</tr>
+<tr>
+  <td><code>level</code></td>
+  <td>An integer from 1 to 4. Omit it if unsure. The entry will appear under Unrated.</td>
+</tr>
+<tr>
+  <td><code>author</code></td>
+  <td>Optional. Public name of the creator or organization.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Choose the level by what the reader needs <strong>before</strong> starting.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>Level</th>
+  <th>Prerequisites</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1 · Beginner</td>
+  <td>Can follow along from a fresh start.</td>
+</tr>
+<tr>
+  <td>2 · Intermediate</td>
+  <td>Knows the basic workflow and can adapt an example.</td>
+</tr>
+<tr>
+  <td>3 · Advanced</td>
+  <td>Can debug a system or evaluate trade-offs independently.</td>
+</tr>
+<tr>
+  <td>4 · Expert</td>
+  <td>Needs specialist knowledge to reproduce research or implement a complex method.</td>
+</tr>
+</tbody>
+</table></div>
+<p>From the repository root, run these commands with Python 3.10 or later. No packages are required.</p>
+<pre><code class="language-sh">python3 scripts/catalog.py
+python3 scripts/catalog.py --check
+git diff --stat
+</code></pre>
+<p>Commit the JSON, regenerated pages under <code>browse/</code> and any updated README count. The generator replaces manual edits to skill pages. The check catches malformed records, duplicate URL strings and stale pages. It doesn't visit external sites or detect every equivalent URL.</p>
+<h2 id="write-a-guide">Write a guide</h2>
+<ol>
+<li>Copy the <a href="articles/TEMPLATE.html">article template</a> to <code>articles/&lt;topic&gt;/&lt;short-title&gt;.md</code>, for example <code>articles/agents/test-a-tool-call.md</code>. Use lowercase words separated by hyphens.</li>
+<li>Write in Chinese (English submissions are also welcome). Name the skill, intended reader and result. Include setup, costs, tested versions, a reproducible example and a way to tell whether it worked.</li>
+<li>Credit sources and use only material you can share. Remove personal data and keys from examples and screenshots. Include a public byline if you want credit.</li>
+<li>Add a relative link to the <a href="articles/index.html">article index</a>. Preview the Markdown on GitHub and repeat the steps from a clean setup.</li>
+</ol>
+<p>For an article hosted elsewhere, submit its URL as an <code>Article</code> instead.</p>
+<h2 id="review-and-merge">Review and merge</h2>
+<p>Open a pull request against <code>main</code> with a focused title such as <code>Add an MCP debugging tutorial to AG-201</code>. Explain what you tested, link any related issue and disclose affiliations.</p>
+<p>Maintainers check relevance, originality, access and placement. They may request a narrower change, suggest an existing skill or decline a duplicate. Respond by updating the same branch. A merge adds your contribution to this repository. Website publication is a separate step.</p>
+<h2 id="contribution-terms">Contribution terms</h2>
+<p>By submitting original work for inclusion, you agree to share it under <a href="https://github.com/paipiange2/china/blob/main/LICENSE">MIT + NO CLAUDE (MITNC-1.0)</a>. Only submit work you have permission to license. For someone else's article or video, share the original link and credit the creator.</p>
+<p><a href="#top">Back to top</a> · <a href="README.en.html">Return to AI Skill Tree</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="assets/site.js"></script>
+</body>
+</html>

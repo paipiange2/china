@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blender Python 脚本与管线 · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="blender-python-脚本与管线">Blender Python 脚本与管线</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (76)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (5)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (80)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://extensions.blender.org/add-ons/polyquilt-fork/">PolyQuilt</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/looptools/">LoopTools</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/f2/">F2</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/auto-mirror/">Auto Mirror</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/tissue/">Tissue</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/cad-sketcher/">CAD Sketcher</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/print3d-toolbox/">3D Print Toolbox</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/snapsplit/">Snapsplit</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/click-joints/">Click Joints</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/bool-tool/">Bool Tool</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/nd/">ND</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/edgeflow/">EdgeFlow</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/mpfb/">MPFB</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/modular-tree/">Modular Tree</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/advanced/extensions/getting_started.html">Creating Extensions (Blender 4.2+)</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/advanced/command_line/extension_arguments.html">CLI Arguments</a> · 文档</li>
+<li><a href="https://threejs.org/docs/pages/GLTFLoader.html">GLTFLoader</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=cyt0O7saU4Q">Blender Python Tutorial : An Introduction to Scripting [how to learn python for beginners]</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=wnN2GskMtoE">[HD] Blender 2.6 Game Engine Python Scripting Tutorial - The Basics</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=F-cgCXg7Z3o">Blender 2.67 Tutorial - Basic Python Script</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=pfhht_67x3k">Blender Python Scripting Tutorial : 5 Scripting Tips for Beginners [learn python for beginners]</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=TFQMNcTj5Jw">Blender Scripting Guide: Mastering Mesh Editing with Python</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ZGU9VEst7hw">Blender Python Tutorial 1 - Interface</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=QrDt1_Bn670">Blender 4.2 Extensions vs Add-ons Explained by CG Python.</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=o_ifOAcnKvo">How to learn Blender Python with ChatGPT</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=gNOUqo7cLvs">My 14 Most Useful Python Scripts for Blender (2026)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=jQFR0oPS-XI">Blender Python Tutorial - 4 Operators</a> · 视频</li>
+<li><a href="https://github.com/mifsopo1/MifBlender">MifBlender</a> · 仓库</li>
+<li><a href="https://github.com/ranjian0/building_tools">Building Tools</a> · 仓库</li>
+<li><a href="https://github.com/artellblender/springbones">Spring Bones</a> · 仓库</li>
+<li><a href="https://github.com/u3dreal/molecular-plus">Molecular+</a> · 仓库</li>
+<li><a href="https://github.com/scorpion81/Blender-Molecular-Script">Molecular Script</a> · 仓库</li>
+<li><a href="https://github.com/apekshik/anymachine">AnyMachine</a> · 仓库</li>
+<li><a href="https://github.com/OllieBoyne/BlenderSynth">BlenderSynth</a> · 仓库</li>
+<li><a href="https://github.com/google-research/kubric">Kubric</a> · 仓库</li>
+<li><a href="https://github.com/mintdotgg/mint-blender-addon">Blender add-on</a> · 仓库</li>
+<li><a href="https://github.com/guillaumechereau/goxel">Goxel</a> · 仓库</li>
+<li><a href="https://github.com/nangtani/blender-addon-tester">blender-addon-tester</a> · 仓库</li>
+<li><a href="https://www.youtube.com/watch?v=YUytEtaVrrc">5 Steps to setup VSCode for Blender Python (on Windows)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=Is8Qu7onvzM">Master the Basics of Blender Python for Geo Nodes in Just One Video</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=W1cZXEs8EIo">Art with a Blender Python Script</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=Qyy_6N3JV3k">Create a Custom Blender Panel with less than 50 lines of Python code</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=TjJLIuFKA20">How to Animate 3D Characters in 1 Minute</a> · 视频</li>
+<li><a href="https://x.com/flxrnc/status/2129319997876961320">I can't live without AI making my animations now, these 13 GitHub repos are insane a f*cking goldmine for Fable 5.2 and Opus 5.5 animators D</a> · 推文</li>
+<li><a href="https://x.com/0xnicc0/status/2117592218663784631">Your AI videos look boring? Give Opus 5.5 these 14 repos</a> · 推文</li>
+<li><a href="https://www.youtube.com/watch?v=Ldki5txSn5U">BEGINNER Blender Rigging Course (2026)</a> · 视频</li>
+<li><a href="https://x.com/EHuanglu/status/2052453945583526349">one click to create this crazy 3D Pixar animation workflow + prompt below:</a> · 推文</li>
+<li><a href="https://www.youtube.com/watch?v=IyBhFma4H1A">React 3D Animation Website Tutorial with ThreeJS (WebGi) &amp; GSAP</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=5epzCprCdGc">Blender 2D Animation Tutorial for Beginners (Grease Pencil Tutorial)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=yaOEsAOnq7s">Blender 2D Animation Basics for Beginners - Grease pencil guide</a> · 视频</li>
+<li><a href="https://x.com/seergioo_gil/status/2124661708295897316">NO WAY! finally a decent competitor in the 3D Stickman niche 4.6M views in the past 8 days how?</a> · 推文</li>
+<li><a href="https://docs.blender.org/manual/en/latest/grease_pencil/animation/introduction.html">Blender Manual: Introduction</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=BiPoPMnU2VI">Tutorial: My New Rigging Workflow in Blender</a> · 视频</li>
+<li><a href="https://extensions.blender.org/add-ons/cloudrig/">CloudRig</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/animation/index.html">Animation &amp; Rigging Manual.</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/grease_pencil/index.html">Grease Pencil Manual.</a> · 文档</li>
+<li><a href="https://aistudio.google.com/docs/aistudio-agents">Agents in AI Studio</a> · 文档</li>
+<li><a href="https://developers.openai.com/workspace-agents/trigger-runs">Trigger workspace agent runs</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/grease_pencil/animation/index.html">Blender Manual: Animation</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/grease_pencil/animation/interpolation.html">Blender Manual: Interpolation</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/grease_pencil/animation/tools.html">Blender Manual: Animation Tools</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/grease_pencil/modes/selection.html">Blender Manual: Selecting Grease Pencil Strokes</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/grease_pencil/modes/stroke_editing.html">Blender Manual: Grease Pencil Editing</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=1khSuB6sER0">How to Rig and Animate in BLENDER!</a> · 视频</li>
+<li><a href="https://x.com/chrisdadiva/status/2074403045639852330">How to Create Unlimited 3D AI Documentary Videos for FREE (Complete Guide) In this video you will learn how to create high quality 3D docume</a> · 推文</li>
+<li><a href="https://x.com/EHuanglu/status/2054399965729091629">crazy.. AI made 3D Pixar animation with just one prompt</a> · 推文</li>
+<li><a href="https://www.youtube.com/watch?v=AEAc_lLjOMc">Animation For Beginners! Learn to Animate like a PRO in blender</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=JQT9sT1YuAI">How to Animate ANYTHING in Blender!</a> · 视频</li>
+<li><a href="https://x.com/everyonebpup/status/2136856763416584324">this is f*cking unreal - 22 GitHub repos just lowered the barrier to professional 3D modeling and animation</a> · 推文</li>
+<li><a href="https://www.youtube.com/watch?v=mHnoznNqlis">The COMPLETE BLENDER MASTERCOURSE (Part-1) #blender #b3d #animation</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=z4PKYW6DnKw">Full 3.5 Hour Product Animation Masterclass [Blender 4.3]</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=Y2SWwZmwrwM">How to Rig ANYTHING in Blender!</a> · 视频</li>
+<li><a href="https://x.com/flxrnc/status/2129687941824053366">I gave AI my animation job and it does it better, these 14 GitHub repos are my secret this is f*cking gold for every Claude user Loops.</a> · 推文</li>
+<li><a href="https://www.youtube.com/watch?v=PGvyBlgXHi8">First Steps in Blender Animation – A Comprehensive Tutorial</a> · 视频</li>
+<li><a href="https://studio.blender.org/characters/">Blender Studio Official Rigs</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=flP4csFnIOc">Automate Scene Creation with Python in Blender 3D | Beginner Tutorial</a> · 视频 · 作者：Tom mc donald</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://docs.blender.org/manual/en/latest/advanced/scripting/addon_tutorial.html">Add-on Tutorial</a> · 文档 · 作者：Blender Foundation</li>
+<li><a href="https://docs.blender.org/api/current/info_quickstart.html">Quickstart - Blender Python API</a> · 课程 · 作者：Blender Foundation</li>
+<li><a href="https://www.youtube.com/watch?v=wWTAQP7-ZUQ">Getting Started with Scripting in Python</a> · 视频 · 作者：Blender</li>
+<li><a href="https://github.com/lorenzo-stacchio/Blender-Python-Tutorial">lorenzo-stacchio/Blender-Python-Tutorial</a> · 仓库 · 作者：Lorenzo Stacchio</li>
+<li><a href="https://www.youtube.com/watch?v=suvTObn0Roc">Python + Blender = EASY Auto-Image/Video (Intro to Blender Scripting)</a> · 视频 · 作者：PageKey</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=fQIKEz8-Urs">Blender Python : Why YOU should LEARN PYTHON</a> · 视频 · 作者：Darkfall</li>
+<li><a href="https://www.youtube.com/watch?v=OZY5Ck0IfQw">AI-Driven Blender Scripting</a> · 视频 · 作者：CG Python</li>
+<li><a href="https://www.youtube.com/watch?v=YKjjSsnB21c">Stop Setting Up Blender by Hand — Let AI Write the Python Script</a> · 视频 · 作者：3d animation SH</li>
+<li><a href="https://www.youtube.com/watch?v=UJU20gOGAjo">Blender Snippet Vault – The Fastest Way to Reuse Your Best bpy Code (Showcase &amp; Tips)ult</a> · 视频 · 作者：Sam Miller</li>
+<li><a href="https://www.youtube.com/watch?v=0_QskeU8CPo">Blender Python scripting: Creating custom operators from scratch</a> · 视频 · 作者：CG Python</li>
+<li><a href="https://www.youtube.com/watch?v=oh6S1PiWrC0">Blender Python Script: Procedural Onshore to Offshore Wind Farm Scene (bpy)</a> · 视频 · 作者：Build With AI</li>
+<li><a href="https://www.youtube.com/watch?v=ViEiik4MV7A">Python Scripting Tutorial Creating a Panel That allows the User to Add and Place Bricks in Blender</a> · 视频 · 作者：Ian Scott 3D Games and Movies</li>
+<li><a href="https://www.youtube.com/watch?v=V342iPGOALo">3D Fireworks Over a Lake Created 100% with Python in Blender 5.3.1 (EEVEE)</a> · 视频 · 作者：Build With AI</li>
+<li><a href="https://www.youtube.com/watch?v=zVtoEGQ7EA0">Blender Addon #1 - Python Programming Introduction [Bpy Module, Data, Context and Types]</a> · 视频 · 作者：cordata</li>
+<li><a href="https://www.youtube.com/watch?v=dObIxpVbZ7k">Hands-on scripting in Blender and using the bpy module (Part 3/6)</a> · 视频 · 作者：SURF Visualisation</li>
+<li><a href="https://www.youtube.com/watch?v=Er51wzwZWzY">Adding a plane in blender, using python (bpy)</a> · 视频 · 作者：Python Blender</li>
+<li><a href="https://www.youtube.com/watch?v=ajayBfTBi2Q">bpy - blender python - generating geometry, shading and animation for a copper coil</a> · 视频 · 作者：Nadeem Elahi</li>
+<li><a href="https://www.youtube.com/watch?v=QnvN1dieIAU">Python Tutorial for Beginners - Unlocking the Animation Power of Python in Blender</a> · 视频 · 作者：CG Cookie – Learn Blender</li>
+<li><a href="https://www.youtube.com/watch?v=Gn0MpUvYtIk">Let's Show #228 - Blender Python Tutorial - Custom Property Slider UI</a> · 视频 · 作者：Event Handler</li>
+<li><a href="https://www.youtube.com/watch?v=8k28FvTMPZw">Blender Python Scripting Auto Model &amp; Animate a 3D Wooden Stool</a> · 视频 · 作者：Build With AI</li>
+<li><a href="https://www.youtube.com/watch?v=RZUExdcP1q0">Blender Python Tutorial: Application Timers [learn python for beginners]</a> · 视频 · 作者：Darkfall</li>
+<li><a href="https://www.youtube.com/watch?v=7DKxgw24u0o">Visual BPY Introduction</a> · 视频 · 作者：DragonFire360Media</li>
+<li><a href="https://www.youtube.com/watch?v=R4CEZgw7nJU">Blender+Python: Color Slices Tutorial Series, Part 2: Deforming a curve with noise</a> · 视频 · 作者：CG Python</li>
+<li><a href="https://www.youtube.com/watch?v=arfXrUV3cYw">Materials + bpy scripting in blender IEE1164</a> · 视频 · 作者：Mark Santolucito</li>
+<li><a href="https://www.youtube.com/watch?v=0ahvLTZ0ScA">Blender Python Tutorial: Auto-Generate 400+ Rigid Body Spheres Instantly</a> · 视频 · 作者：Build With AI</li>
+<li><a href="https://www.youtube.com/watch?v=jYXVkG54N5g">Make a Cube and a UV Sphere in Blender Python | Beginner 3D Modeling</a> · 视频 · 作者：Marble Notes</li>
+<li><a href="https://www.youtube.com/watch?v=4KwPhQX63SQ">Blender Python Tutorial : Creating the Text Tool Add-on [learn python for beginners]</a> · 视频 · 作者：Darkfall</li>
+<li><a href="https://www.youtube.com/watch?v=oT8tIwV5e4g">Blender Python Tutorial - Basic Python Programming - Part 21</a> · 视频 · 作者：Sci Fi Animator</li>
+<li><a href="https://www.youtube.com/watch?v=4gWqQ-BwQDw">Blender Python for Beginners: Code a Gingerbread Man, Rig It and Make It Walk</a> · 视频 · 作者：GreyFrogGames</li>
+<li><a href="https://www.youtube.com/watch?v=hF-cyH8Z7WQ">Blender Python Tutorial : Finishing the Object Adder Add-on [learn python for beginners]</a> · 视频 · 作者：Darkfall</li>
+<li><a href="https://www.youtube.com/watch?v=yY3M06BCdA8">Python In Blender | Creating Awesome 3D Animations</a> · 视频 · 作者：Farfalla Designer</li>
+<li><a href="https://www.youtube.com/watch?v=pftmoO1pK9I">Blender Python Tutorial — Lesson 1: Code a Cube Wave Animation with Python | Blender for Beginners</a> · 视频 · 作者：PySprint</li>
+<li><a href="https://www.youtube.com/watch?v=N15q6oAgxuE">Keyframes + bpy scripting in Blender for IEE1164</a> · 视频 · 作者：Mark Santolucito</li>
+<li><a href="https://www.youtube.com/watch?v=w9t_675NV_8">Blender scripting and using the context and ops in bpy (Part 4/6)</a> · 视频 · 作者：SURF Visualisation</li>
+<li><a href="https://www.youtube.com/watch?v=m1JQscSCO2c">Merlind 3D: Using Blender Python to Change Object Materials</a> · 视频 · 作者：John Capobianco</li>
+<li><a href="https://www.youtube.com/watch?v=pdN1-B69HVk">Blender Tutorial: Python Programming With Math, Part 1</a> · 视频 · 作者：Olav3D Tutorials</li>
+<li><a href="https://www.youtube.com/watch?v=zYi5JPmMG3w">Blender Python Tutorial : Add a keyframe &amp; Modifier with Python [learn python for beginners]</a> · 视频 · 作者：Darkfall</li>
+<li><a href="https://www.youtube.com/watch?v=RUto4gkKwGM">Beginner's Introduction to Python and Blender 3d Bpy.</a> · 视频 · 作者：Blender Game Master</li>
+<li><a href="https://www.youtube.com/watch?v=K2iwBjQjgRQ">Blender+Python: Color Slices Tutorial Series, Part 6: Creating a material</a> · 视频 · 作者：CG Python</li>
+<li><a href="https://www.youtube.com/watch?v=JRAhVamqzn8">Blender Python Script Study - Material Assign</a> · 视频 · 作者：도미노플롯</li>
+<li><a href="https://www.youtube.com/watch?v=bswG28yysx8">005 Blender 2.91 Python for Artists Tutorial</a> · 视频 · 作者：Shawn Irwin</li>
+<li><a href="https://www.youtube.com/watch?v=R4nS_0M_APw">3D ATM Animation in Blender using Python (bpy) | Auto Camera Switching</a> · 视频 · 作者：Build With AI</li>
+<li><a href="https://www.youtube.com/watch?v=GWD-s24YKCE">GCAP 2018: Procedural Generation by Automating Blender</a> · 视频 · 作者：GCAP</li>
+<li><a href="https://www.youtube.com/watch?v=XNiGuCZvtSA">GPT-6 Astra + Blender Tutorial: How the Viral 3D Demo Was Made</a> · 视频 · 作者：reAPI</li>
+<li><a href="https://www.youtube.com/watch?v=4ya9QPL3gLI">Generating 3D Assets in Blender Using Python and Gemini AI</a> · 视频 · 作者：Sparckman</li>
+<li><a href="https://www.youtube.com/watch?v=Un6fUop901I">Automate Blender with Anthropic Claude - Sync Python in your 3D Production Pipeline</a> · 视频 · 作者：Creatives Next</li>
+<li><a href="https://www.youtube.com/watch?v=dc4g1l4rxOU">Send To Blender || Houdini and Python Tutorial</a> · 视频 · 作者：Simon Houdini</li>
+<li><a href="https://www.youtube.com/watch?v=TpH9AWze0zk">Blender 2.5 Scripting -Part #1: Writing Python Script for Bird Leg IK</a> · 视频 · 作者：Tech With Subbu Addanki</li>
+<li><a href="https://www.youtube.com/watch?v=Ynxw5Z-HnZU">&quot;Blender Python Scripting for Beginners | Installation, Basics &amp; Physics&quot; Num 01</a> · 视频 · 作者：Parsa</li>
+<li><a href="https://www.youtube.com/watch?v=opl4Y7DfxR4">Blender Development 01 - Build and Compile Blender from Source codes</a> · 视频 · 作者：VFX Pipeline</li>
+<li><a href="https://www.youtube.com/watch?v=CS2QGmB6fDc">Custom Rig UI Tutorial for Blender</a> · 视频 · 作者：BlueEvilGFX</li>
+<li><a href="https://www.youtube.com/watch?v=xS9H8GSM6_Y">AI agents built this Blender drift film: the full pipeline, hardware and how to run it</a> · 视频 · 作者：mazadias_tech</li>
+<li><a href="https://www.youtube.com/watch?v=aGsbOGK9Ia8">Here's Everything You Need To Get Started With Blender Scripting!</a> · 视频 · 作者：Mina Pêcheux</li>
+<li><a href="https://www.youtube.com/watch?v=qGBx7DM8ABY">BSLIVE 0008 / Basic Pipeline Automation Blender to Pixar USDZ</a> · 视频 · 作者：Jimmy “Blender Sushi Guy” Gunawan</li>
+<li><a href="https://www.youtube.com/watch?v=WxzJ0gq_FTY">Daz to 3DX to iClone (by way of Blender) -- My workflow with Python</a> · 视频 · 作者：Kelleytoons</li>
+<li><a href="https://www.youtube.com/watch?v=6vdHwHSMeRQ">Blender rigging - IK FK auto snapping without scripting</a> · 视频 · 作者：Pierrick Picaut</li>
+<li><a href="https://www.youtube.com/watch?v=LEDqNN6RB2A">Rendering on Blender with YellowDog</a> · 视频 · 作者：YellowDog</li>
+<li><a href="https://www.youtube.com/watch?v=Sg6XOnJ5n1c">When Python Agents Meet 3D: Automating Blender from Natural Language - David Rousset</a> · 视频 · 作者：EuroPython Conference</li>
+<li><a href="https://www.youtube.com/watch?v=d61zE32O89Y">Exploring Python in Blender (first time) | Python for Blender</a> · 视频 · 作者：TD Academy</li>
+<li><a href="https://www.youtube.com/watch?v=LHbSZ0egIUI">Dev Wednesday: Using Python in Blender</a> · 视频 · 作者：Blockchain Center</li>
+<li><a href="https://www.youtube.com/watch?v=BXaL2TnzmJE">Build a Twisted Tower with Python in Blender | Step-by-Step bpy Tutorial</a> · 视频 · 作者：One Small Task</li>
+<li><a href="https://www.youtube.com/watch?v=GP53gDHGiIQ">import bpy: modern add-on development — Blender Conference 2025</a> · 视频 · 作者：Blender</li>
+<li><a href="https://www.youtube.com/watch?v=TT7ahueXAn4">How to use LM STUDIO for BLENDER scripting - FREE local solution @AtalantaLive</a> · 视频 · 作者：AtalantaLive</li>
+<li><a href="https://www.youtube.com/watch?v=hj3FtJsQFbA">Blender Python scripting for lazy 3D artists, or how I stopped worrying and started automating...</a> · 视频 · 作者：globglob</li>
+<li><a href="https://www.youtube.com/watch?v=rNTQ0HfwkL8">Creating a Real Sea | Blender 3.3Tutorial .</a> · 视频 · 作者：Ghazians</li>
+<li><a href="https://www.youtube.com/watch?v=opZy2OJp8co">Blender Collections | Scripting for Artists [6]</a> · 视频 · 作者：Blender</li>
+<li><a href="https://www.youtube.com/watch?v=Iv9o2PAXV8E">Continue exploring Python in Blender (first time) | Python Blender #2</a> · 视频 · 作者：TD Academy</li>
+<li><a href="https://www.youtube.com/watch?v=YRA40kj20Gk">Antik USD – Export Blender Scenes to Maya Arnold (Full Workflow Demo)</a> · 视频 · 作者：Antik Studio</li>
+<li><a href="https://www.youtube.com/watch?v=IeedFHrqrDE">How To Make A simple Animation In Blender In 10 Minutes | 3D Animate Zone</a> · 视频 · 作者：3D AnimateZone</li>
+<li><a href="https://www.youtube.com/watch?v=pYMdW3umcKo">create-blender-story-video tutorial: an AI 3D film pipeline in Blender that survives a crash</a> · 视频 · 作者：VietHung Art</li>
+<li><a href="https://www.youtube.com/watch?v=Fic3mQgZ04Y">Chris Want: Python &amp; Blender - Designing for 3D Printing (January 13, 2014)</a> · 视频 · 作者：Edmonton Py</li>
+<li><a href="https://www.youtube.com/watch?v=quXn5VoVyAI">Create a Simple Rig UI with Blender Python</a> · 视频 · 作者：CG Python</li>
+<li><a href="https://www.youtube.com/watch?v=mE9VeonE5rs">Blender Automated Rendering with Python Scripting Tutorial</a> · 视频 · 作者：CodeJos</li>
+<li><a href="https://www.youtube.com/watch?v=LV5W7FAobV0">Create Faceless 3D Animated Storytime Videos with Claude + Blender (FREE) 🚀</a> · 视频 · 作者：Too Fast To See: How Things Work</li>
+<li><a href="https://www.youtube.com/watch?v=7JiqF74-ZxQ">AI-Generated 3D: Three.js vs Blender vs Unreal Engine 5 — One Plan, Three Pipelines | EP01</a> · 视频 · 作者：Genesis ONE AI</li>
+<li><a href="https://www.youtube.com/watch?v=YE8iQm3-Z1Q">AnyScene GitHub Explained: Parametric Blender Scenes from a Text Brief</a> · 视频 · 作者：Alex Hitt</li>
+<li><a href="https://www.youtube.com/watch?v=J_2xfn0Xsi8">Blender Pipeline Series - Creating Your First Tool in Blender</a> · 视频 · 作者：VFX Kitchen.</li>
+<li><a href="https://www.youtube.com/watch?v=sfncXdkdwtw">Blender 5 3 Teacup Set Gemini AI Python Tutorial</a> · 视频 · 作者：Build With AI</li>
+<li><a href="https://www.youtube.com/watch?v=tC_Bu-VO8p0">Beginner Blender Python Tutorial: for loop practice (part 2)</a> · 视频 · 作者：CG Python</li>
+<li><a href="https://www.youtube.com/watch?v=9vaYAu0lwQM">Blender Make Video Game Production Pipeline</a> · 视频 · 作者：Farfalla Designer</li>
+<li><a href="https://www.youtube.com/watch?v=3Q5L1DZqBQw">Blender Python Scripting Example</a> · 视频 · 作者：Degolegodyl</li>
+<li><a href="https://www.youtube.com/watch?v=Fv41b-ttg7w">Master Blender Python API – Automate &amp; Create with Code in Blender</a> · 视频 · 作者：ojamboshop</li>
+<li><a href="https://www.youtube.com/watch?v=LbPJt9upyXs">Blender Pipeline Series - Installing Python Modules</a> · 视频 · 作者：VFX Kitchen.</li>
+<li><a href="https://www.youtube.com/watch?v=0rprazf2hRE">STOP Rendering Slow: Pro 3D Logos with Blender Python</a> · 视频 · 作者：ojamboshop</li>
+<li><a href="https://www.youtube.com/watch?v=pPRJnD9UVSo">Blender Pipeline Series - Pipeline Building Tips</a> · 视频 · 作者：VFX Kitchen.</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

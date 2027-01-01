@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>材质、灯光与渲染 · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="材质灯光与渲染">材质、灯光与渲染</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (56)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (13)</a> · <a href="#%E9%AB%98%E7%BA%A7">高级 (2)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (326)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=uHCJoNEWjXo">How to Texture in Blender</a> · 视频</li>
+<li><a href="https://x.com/everestchris6/status/2120175941616128277">claude fable 5.2 is f*cking insane it can turn 2d blueprints into full 3d walkthroughs that you can tour these go for $5k to $10k per plan a</a> · 推文</li>
+<li><a href="https://www.youtube.com/watch?v=5UCc3Z_-ibs">How to Make Studio Lighting in Blender</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=YuH455-CyrM">Tripo AI Tutorial - 2026 | How to Make Game-Ready 3D Models (4K Textures)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=TiSGfKm5cFQ">Photogrammetry Survival Guide | Free &amp; Easy | For 3D Printing | Art &amp; Game Assets | Phone or Camera</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=7Ker2Vxs2yM">How to Make 3D Models with AI (No 3D Skills)</a> · 视频</li>
+<li><a href="https://x.com/0xKense1/status/2134300535754805653">i can't f*cking believe this, it's insane.</a> · 推文</li>
+<li><a href="https://www.youtube.com/watch?v=WjS_zNQNVlw">Texture Painting - Quick Start Guide - Blender</a> · 视频</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/introduction.html">Blender Manual: Introduction</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=fZSD7pVIUkY">Blender 2.8 Beginner Textures and Materials Tutorial</a> · 视频</li>
+<li><a href="https://extensions.blender.org/add-ons/magic-uv/">Magic UV</a> · 文档</li>
+<li><a href="https://extensions.blender.org/add-ons/pseudo-rendering-farm/">PseudoRenderingFarm</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/index.html">Shader Nodes List.</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/editors/uv/index.html">UV Editor Manual.</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/index.html">Texture Paint Manual.</a> · 文档</li>
+<li><a href="https://threejs.org/docs/pages/TextureLoader.html">TextureLoader</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/grease_pencil/materials/index.html">Blender Manual: Materials</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/grease_pencil/materials/properties.html">Blender Manual: Properties</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/index.html">Blender Manual: Rendering</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/render_engines.html">Blender Manual: Render Engines</a> · 文档</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cameras.html">Blender Manual: Cameras</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=iwWoXMWzC_c">Blender 4.0 - Texture Painting quick start guide</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=iXOgG0m7fn8">Beginner Blender Intraduction Tutorial (Your first render!)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ilaD-V8R1gI">How to texture REALISTIC buildings in Blender #b3d</a> · 视频</li>
+<li><a href="https://x.com/anstapnever/status/2124135969884454975">these 20 free GitHub repos turn Fable 5.2 into a full Motion Design studio.</a> · 推文</li>
+<li><a href="https://x.com/thegreatest_sv/status/2122353750912483747">Claude drives Blender for you: models, materials, scenes, all from a prompt</a> · 推文</li>
+<li><a href="https://www.youtube.com/watch?v=EK6-tWUGljY">Blender Texturing tutorial - Blender Texture Mapping tutorial (Blender UV mapping simplified)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=c3FnWQTMo9s">How to get good lighting in blender</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=oKbCaj1J6EI">Three.js Shaders (GLSL) Crash Course For Absolute Beginners</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=si7UAgvBd4Y">Tutorial: Cinematic Lighting in Blender</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=kKXTU1EImF4">The Ultimate Guide to Portrait Lighting in Blender</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=dauEEPUyIV0">Add A Texture to An Object - Blender 4.5 Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=4Uy2SzB-Kuk">Three Point Lighting Tutorial | Blender Product Rendering Series</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=qxNzfllPSJc">How To Use Lighting In Your Renders | Blender Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=NGFhiCJEbdY">The Only Three.js Tutorial You'll Ever Need (Shaders, R3F, Real Project) | 11 Hours</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=nQaUsgf9ZUg">Beginners Guide To Texturing In Blender | How To Procedural Texture ANYTHING!</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ENnEYoUpFfU">Fundamentals of Lighting in Blender</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ZYk3OOf-gBk">8 Lighting Tricks I Wish I Knew Earlier (Blender Product Lighting Tutorial)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=1lsuB-teZ0E">Blender Lighting Tutorial (from Cinematic Lighting course) | (1/5)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=oS254f9aEkE">How To Master Lighting in Blender Fast | 1 Hour Full Course [FREE]</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=WobATxh3i-g">The Basics of Lighting and Rendering in Blender (Donut Finale)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=G4GKLFfVaQc">Learn EVERTYHING about Lighting in Blender 3D</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=thfXHrAZVJI">Is This ChatGPT for 3D Printing? | Create Printable 3D Models in SECONDS</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ElMM3u2MO5k">The Power of LIGHTING in Blender!</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=V2YOYRGAeh4">Turn ANY Photo in 3D Models with Meta's Sam 3D - 100% FREE</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=MjsQhbaonDc">My Complete FREE AI 3D Workflow — Characters &amp; Props Pipeline</a> · 视频</li>
+<li><a href="https://github.com/devanshutak25/3d-resources">3D Resources</a> · 仓库</li>
+<li><a href="https://www.youtube.com/watch?v=TkP-_LyacMI">Complete Free AI Workflow for Game-Ready 3D Characters</a> · 视频</li>
+<li><a href="https://github.com/rlguy/Blender-FLIP-Fluids">FLIP Fluids</a> · 仓库</li>
+<li><a href="https://github.com/sketchfab/blender-plugin">Sketchfab Blender Addon</a> · 仓库</li>
+<li><a href="https://github.com/micmacIGN/micmac">MicMac</a> · 仓库</li>
+<li><a href="https://www.youtube.com/watch?v=3Kqrdi6mi2w">How I use AI to make 3d models for my game</a> · 视频</li>
+<li><a href="https://developer.nvidia.com/texture-tools-exporter">NVIDIA Texture Tools Exporter</a> · 文档</li>
+<li><a href="https://docs.google.com/document/d/1hSVjUuQOEvJCHDx8JDGbgf_4Buv7kzVuT6wKdEY7U_g">Blender Material/Shader Design Patterns by Dev Null Productions.</a> · 文档</li>
+<li><a href="https://keentools.io/download/facebuilder-for-blender">FaceBuilder</a> · 文章</li>
+<li><a href="https://sketchfab.com/morethanadodo/collections/first-animals-f7736e90b06a49669e34356b65fb2659">First Animals by Oxford University</a> · 文章</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://learnopengl.com/index.php?p=Lighting/Basic-Lighting">LearnOpenGL - Basic Lighting</a> · 课程 · 作者：Joey de Vries</li>
+<li><a href="https://www.youtube.com/watch?v=kxKUnQLn8cQ">How to Create Photorealistic Interior Lighting in Blender</a> · 视频 · 作者：coral lab</li>
+<li><a href="https://learnopengl.com/Lighting/Lighting-maps">LearnOpenGL - Lighting maps</a> · 课程 · 作者：Joey de Vries</li>
+<li><a href="https://www.youtube.com/watch?v=7nlJAQe15c8">Understanding Products Lighting in Blender like a photographer (Blender Lighting 101 Series )</a> · 视频 · 作者：Wenbo Zhao</li>
+<li><a href="https://learnopengl.com/Lighting/Light-casters">LearnOpenGL - Light casters</a> · 课程 · 作者：Joey de Vries</li>
+<li><a href="https://learnopengl.com/Lighting/Multiple-lights">LearnOpenGL - Multiple lights</a> · 课程 · 作者：Joey de Vries</li>
+<li><a href="https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping">LearnOpenGL - Shadow Mapping</a> · 课程 · 作者：Joey de Vries</li>
+<li><a href="https://learnopengl.com/Advanced-Lighting/Shadows/Point-Shadows">LearnOpenGL - Point Shadows</a> · 课程 · 作者：Joey de Vries</li>
+<li><a href="https://learnopengl.com/Advanced-Lighting/Normal-Mapping">LearnOpenGL - Normal Mapping</a> · 课程 · 作者：Joey de Vries</li>
+<li><a href="https://learnopengl.com/Advanced-Lighting/Parallax-Mapping">LearnOpenGL - Parallax Mapping</a> · 课程 · 作者：Joey de Vries</li>
+<li><a href="https://learnopengl.com/Advanced-Lighting/Bloom">LearnOpenGL - Bloom</a> · 课程 · 作者：Joey de Vries</li>
+<li><a href="https://learnopengl.com/PBR/IBL/Diffuse-irradiance">LearnOpenGL - Diffuse irradiance</a> · 课程 · 作者：Joey de Vries</li>
+<li><a href="https://learnopengl.com/PBR/IBL/Specular-IBL">LearnOpenGL - Specular IBL</a> · 课程 · 作者：Joey de Vries</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="高级">高级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://learnopengl.com/PBR/Lighting">Lighting</a> · 文档 · 作者：Joey de Vries</li>
+<li><a href="https://studio.blender.org/blog/Sprite-Fright-Master-Class-Lighting-Rendering/">Sprite Fright Master Class: Lighting &amp; Rendering</a> · 文章 · 作者：Andy Goralczyk</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=OvSgbLVTmZI">tips for RENDERING Digital Art (coloring &amp; shading tutorial)</a> · 视频 · 作者：Kryjovnik</li>
+<li><a href="https://www.youtube.com/watch?v=BmamzZ7zD0c">Twinmotion NIGHT RENDER Tutorial - Setting Up LIGHTING! Prairie House Render Tutorial</a> · 视频 · 作者：The Rendering Essentials</li>
+<li><a href="https://www.youtube.com/watch?v=yqGlyhPXy5A">Rendering Characters in Unreal Engine 5 | Tutorial</a> · 视频 · 作者：J Hill</li>
+<li><a href="https://www.youtube.com/watch?v=YHKN6SEnRXw">3ds Max: Materials and Render Settings CRASH COURSE + Scene Files</a> · 视频 · 作者：Simulation Lab</li>
+<li><a href="https://www.youtube.com/watch?v=IjFXi2axl-8">Change Your Lighting Without Re-Rendering | Blender Light Groups Tutorial #b3d</a> · 视频 · 作者：CG Boost</li>
+<li><a href="https://www.youtube.com/watch?v=Ga-rYS23BsQ">Getting Started RENDERING in Rhino - Beginners Start Here!</a> · 视频 · 作者：The Rhino Essentials</li>
+<li><a href="https://www.youtube.com/watch?v=o--tFch23nY">VRay Interior Lighting &amp; Rendering Tutorial</a> · 视频 · 作者：3DAS</li>
+<li><a href="https://www.youtube.com/watch?v=Tl4IHkQ8i_E">How I Render My 3D Character In Marmoset | Full Workflow</a> · 视频 · 作者：Art of Haf</li>
+<li><a href="https://www.youtube.com/watch?v=jxQEPjPTJyw">How to Make Eevee More Realistic (Blender Tutorial)</a> · 视频 · 作者：Ryan King Art</li>
+<li><a href="https://www.youtube.com/watch?v=2wV3Hwd9QIo">Realistic Product Rendering in Blender under 10min. Modeling | Texturing | Lighting.</a> · 视频 · 作者：Blender To Browser</li>
+<li><a href="https://www.youtube.com/watch?v=xPgAolYL_qQ">Maya Tutorial | Improve your Renders and Portfolio!</a> · 视频 · 作者：Abe Leal 3D</li>
+<li><a href="https://www.youtube.com/watch?v=OdK7uVmjijU">Intro to Octane for Blender - Lighting, Materials, Rendering Basics</a> · 视频 · 作者：Octane Universe</li>
+<li><a href="https://www.youtube.com/watch?v=Wg244y2f9Fw">Learn the BASICS of Material Shading in BLENDER (Part 1)</a> · 视频 · 作者：Brandon 3D</li>
+<li><a href="https://www.youtube.com/watch?v=z7CeTsLm9Ig">Realistic Kids Room Interior in D5 Render | Lighting &amp; Materials Guide</a> · 视频 · 作者：Design Cave</li>
+<li><a href="https://www.youtube.com/watch?v=Maolj1L386E">100 Tips in 8 MINUTES to IMPROVE Your Enscape Renders!</a> · 视频 · 作者：Melos Azemi</li>
+<li><a href="https://www.youtube.com/watch?v=STHCuTK4qiE">Create a Living Room Visualization in D5 Render | Full Tutorial</a> · 视频 · 作者：Educk</li>
+<li><a href="https://www.youtube.com/watch?v=IljGIeCXdWg">Getting Started Rendering in Vray (EP 4) - Interior Lighting in Vray Using Artificial Lighting</a> · 视频 · 作者：The Rendering Essentials</li>
+<li><a href="https://www.youtube.com/watch?v=tDLAhCoa344">V-Ray Exterior Lighting / Rendering Tutorial</a> · 视频 · 作者：3DAS</li>
+<li><a href="https://www.youtube.com/watch?v=qi3IDz6RbKw">Tutorial 09 - 3D Rendering in Coohom: Camera Placement, Lighting Setup, and Final Settings.</a> · 视频 · 作者：ZKAcademy</li>
+<li><a href="https://www.youtube.com/watch?v=hPZvijDCV-M">Create a Perfect Studio Lighting FAST in 3ds Max | Corona or V-Ray Render Engines</a> · 视频 · 作者：Arch Viz Artist</li>
+<li><a href="https://www.youtube.com/watch?v=-gW6vk_OuNQ">How to use Eevee - Full Blender Course</a> · 视频 · 作者：Blender Guru</li>
+<li><a href="https://www.youtube.com/watch?v=aj_EmH-K8uA">A Beginner’s Guide to Lighting and Rendering a Realistic Scene in Redshift for Cinema 4d</a> · 视频 · 作者：MographPlus</li>
+<li><a href="https://www.youtube.com/watch?v=YoM8VzU4S5o">Corona Renderer Basics for Beginners | Learn Rendering in 3ds Max (Step-by-Step)</a> · 视频 · 作者：Apademy Company</li>
+<li><a href="https://www.youtube.com/watch?v=jLKoCXKGi6k">KeyShot Rendering: Hyper Realistic Plastic Material Tutorial | KeyShot Product Design</a> · 视频 · 作者：Will Gibbons | 3D Rendering</li>
+<li><a href="https://www.youtube.com/watch?v=oTeQ9uaV3GM">How to add Lights to your Design: Lumion 9 - 3D Render Tutorial</a> · 视频 · 作者：Lumion</li>
+<li><a href="https://www.youtube.com/watch?v=NimiqQAzRU4">D5 Render Tutorial: Step by Step Interior Render Setting + Lighting + Materials</a> · 视频 · 作者：DeArt24</li>
+<li><a href="https://www.youtube.com/watch?v=ZMxFdV9iEOw">How to Render in Marmoset</a> · 视频 · 作者：Dolinskyi</li>
+<li><a href="https://www.youtube.com/watch?v=6HIqF_MSnvU">Using Material Preview Lighting for Your Renders in Blender</a> · 视频 · 作者：CG Figures</li>
+<li><a href="https://www.youtube.com/watch?v=usDvvquCcIE">Interior Lighting &amp; Materials in D5 Render | Full Tutorial</a> · 视频 · 作者：Atelier 1209</li>
+<li><a href="https://www.youtube.com/watch?v=yPekIQMoKYM">The Only Product Lighting Video You'll Ever Need (Blender Tutorial)</a> · 视频 · 作者：The Blenderender</li>
+<li><a href="https://www.youtube.com/watch?v=HVFcjxk71Yo">Houdini Basics 4 - Lights, Materials and Rendering</a> · 视频 · 作者：UnreaLab</li>
+<li><a href="https://www.youtube.com/watch?v=l3YbmBT6Xto">Corona Render Lighting | HDRI + CORONA SKY for Realistic Renders I Material Tutorial</a> · 视频 · 作者：AFSHIN HONARPISHEH</li>
+<li><a href="https://www.youtube.com/watch?v=1kYlMKXfryg">Blender - Bedroom Tutorial [Modeling, Lighting, Materials, Rendering]</a> · 视频 · 作者：CG Arch</li>
+<li><a href="https://www.youtube.com/watch?v=t2fmTkuO7Ws">Vray 5 Sketchup Tutorial | REALISTIC INTERIOR LIGHTING | Rendering Tips You should Know</a> · 视频 · 作者：TN3D Studio</li>
+<li><a href="https://www.youtube.com/watch?v=jvC3zR0vFEI">How to Create a Translucent Curtain | Sunset Atmospheric Lighting | D5 Render</a> · 视频 · 作者：D5 Official</li>
+<li><a href="https://www.youtube.com/watch?v=JIMWEHawqZg">Interior Design Tutorial in D5 Render | Lighting, Materials &amp; Realistic Rendering</a> · 视频 · 作者：Vizora Studio</li>
+<li><a href="https://www.youtube.com/watch?v=1nYSVw6-GxA">Maya Three Point Lighting Tutorial for Rendering 3D Models</a> · 视频 · 作者：What Make Art</li>
+<li><a href="https://www.youtube.com/watch?v=GTCZBMUG_KA">Enscape Lighting Tips and Tricks</a> · 视频 · 作者：Architecture Inspirations</li>
+<li><a href="https://www.youtube.com/watch?v=JjuMoGOze1s">Blender Wireframe and Clay Render Tutorial</a> · 视频 · 作者：Juliestrator</li>
+<li><a href="https://www.youtube.com/watch?v=qvZfa8xSd-A">Jewelry KeyShot Rendering Tutorial - Diamond Ring Lighting</a> · 视频 · 作者：Will Gibbons | 3D Rendering</li>
+<li><a href="https://www.youtube.com/watch?v=meLE19qoqaw">D5 Render Interior Design Tutorial | Lighting, Materials &amp; Camera</a> · 视频 · 作者：Design Cave</li>
+<li><a href="https://www.youtube.com/watch?v=-F8uqz0W8qg">D5 Render Materials Tips and Tricks | Beginner's Guide</a> · 视频 · 作者：Architecture Inspirations</li>
+<li><a href="https://www.youtube.com/watch?v=6F7dS075fRU">MASTER EXTERIOR LIGHTING — 3ds Max + Corona Render Exterior Render tutorial</a> · 视频 · 作者：Simple or Difficult</li>
+<li><a href="https://www.youtube.com/watch?v=Hu2MWg55Qcc">3ds Max Lighting Tutorial With Arnold Render For Beginner</a> · 视频 · 作者：Mufasu CAD</li>
+<li><a href="https://www.youtube.com/watch?v=E422ZDnk7oo">How I render ☁ sketch to render process in Procreate</a> · 视频 · 作者：Hidari Mimi Art</li>
+<li><a href="https://www.youtube.com/watch?v=2c6YWw9j9Xo">How to Light Dark Interiors in D5 Render | Realistic Daylight Tutorial</a> · 视频 · 作者：D5 Official</li>
+<li><a href="https://www.youtube.com/watch?v=Njj2yYH_XSU">How to Render in Blender for beginners step by step | Blender 3D Rendering Tutorial</a> · 视频 · 作者：blenderian</li>
+<li><a href="https://www.youtube.com/watch?v=rScYcFBn9hs">Photorealistic Interior Rendering Tutorial | 3ds Max + Corona Renderer</a> · 视频 · 作者：AFSHIN HONARPISHEH</li>
+<li><a href="https://www.youtube.com/watch?v=a_IE40R4xsw">Blender 4.0: Create Stunning Renders for Your Portfolio Like a Pro</a> · 视频 · 作者：On Mars 3D</li>
+<li><a href="https://www.youtube.com/watch?v=oa8lkr5_nM8">How to Paint &amp; Light a Realistic Sphere | Light &amp; Shadow Rendering Basics Digital Painting Tutorial</a> · 视频 · 作者：The Geek Artist</li>
+<li><a href="https://www.youtube.com/watch?v=vk7_GxgVu1w">Must-known night city rendering &amp; lighting tips</a> · 视频 · 作者：D5 Official</li>
+<li><a href="https://www.youtube.com/watch?v=pqcphEe4xQk">Mastering Camera &amp; Lighting for Small Interiors | Modeling + Rendering Tutorial</a> · 视频 · 作者：VizAcademy UK</li>
+<li><a href="https://www.youtube.com/watch?v=Y5nE2gjL5Uo">D5 Render Interior Design Tutorial | Realistic Lighting, Materials &amp; Camera</a> · 视频 · 作者：Design Cave</li>
+<li><a href="https://www.youtube.com/watch?v=qaRhMf00RQ8">Keyshot Rendering tutorial: Realistic Lamp | KeyShot 2025.1</a> · 视频 · 作者：Will Gibbons | 3D Rendering</li>
+<li><a href="https://www.youtube.com/watch?v=APmw2Q8kBOM">BEGINNERS Guide to Rendering in Blender (it's really simple)</a> · 视频 · 作者：Josh - Blender Bros</li>
+<li><a href="https://www.youtube.com/watch?v=7oGKtvsoKxY">How to render ANYTHING in 5 minutes (Beginner friendly!)</a> · 视频 · 作者：Finalwish</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/wavelength.html">Blender Render · Wavelength Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/texture.html">Blender Render · Texture</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/components/displacement.html">Blender Render · Displacement</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/layers/filter.html">Blender Render · Filter</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/material.html">Blender Render · Material</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/menu.html">Blender Render · Menu Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/glossy.html">Blender Render · Glossy BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/separate_color.html">Blender Render · Separate Color Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/wood.html">Blender Render · Wood</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/spatial_noise.html">Blender Render · Spatial Noise</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_set.html">Blender Render · Line Set</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/components/volume.html">Blender Render · Volumes</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/noise.html">Blender Render · Noise</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/camera_data.html">Blender Render · Camera Data Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/integer_math.html">Blender Render · Integer Math Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/along_stroke.html">Blender Render · Along Stroke</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/fresnel.html">Blender Render · Fresnel Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/background.html">Blender Render · Background</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/output/properties/output.html">Blender Render · Output</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/gradient.html">Blender Render · Gradient Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/light_info.html">Blender Render · Light Info Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/boolean_math.html">Blender Render · Boolean Math Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/image_movie.html">Blender Render · Image or Movie</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/calligraphy.html">Blender Render · Calligraphy</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/combine_xyz.html">Blender Render · Combine XYZ Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/color.html">Blender Render · Color Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/marble.html">Blender Render · Marble</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/shadow_raycast.html">Blender Render · Shadow Raycast Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/bright_contrast.html">Blender Render · Brightness/Contrast Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/mix.html">Blender Render · Mix Color Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/emission.html">Blender Render · Emission</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/render_settings/raytracing.html">Blender Render · Raytracing</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/output/light.html">Blender Render · Light Output Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/gabor.html">Blender Render · Gabor Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/output/material.html">Blender Render · Material Output Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/combine_spherical.html">Blender Render · Combine Spherical Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/render_settings/film.html">Blender Render · Film</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/crease_angle.html">Blender Render · Crease Angle</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/render_settings/volumes.html">Blender Render · Volumes</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/workbench/color.html">Blender Render · Object Color</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/material.html">Blender Render · Material</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/layers/passes.html">Blender Render · Passes</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/image.html">Blender Render · Image Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/render_settings/film.html">Blender Render · Film</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/curvature_3d.html">Blender Render · Curvature 3D</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/light_path.html">Blender Render · Light Path Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/curves.html">Blender Render · Vector Curves Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/translucent.html">Blender Render · Translucent BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/output/warning.html">Blender Render · Warning Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/render_settings/hair.html">Blender Render · Curves</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/assignment.html">Blender Render · Assignment</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/transparent.html">Blender Render · Transparent BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/light_falloff.html">Blender Render · Light Falloff Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/string.html">Blender Render · String Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/uv_map.html">Blender Render · UV Map Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/sinus_displacement.html">Blender Render · Sinus Displacement</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/lights/light_linking.html">Blender Render · Light Linking</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/output/aov.html">Blender Render · AOV Output Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/render_settings/curves.html">Blender Render · Curves</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/hair_info.html">Blender Render · Curves Info Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/gamma.html">Blender Render · Gamma Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/baking.html">Blender Render · Render Baking</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/hue_saturation.html">Blender Render · Hue/Saturation/Value Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/checker.html">Blender Render · Checker Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/value.html">Blender Render · Value Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/holdout.html">Blender Render · Holdout</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/render_settings/volumes.html">Blender Render · Volumes</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/attribute.html">Blender Render · Attribute Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/guiding_lines.html">Blender Render · Guiding Lines</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/point_info.html">Blender Render · Point Info</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/layers/view_layer.html">Blender Render · View Layer</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/render_settings/performance.html">Blender Render · Performance</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/clouds.html">Blender Render · Clouds</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/tip_remover.html">Blender Render · Tip Remover</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/raycast.html">Blender Render · Raycast Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/displacement.html">Blender Render · Displacement Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/output/properties/format.html">Blender Render · Format</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/vector.html">Blender Render · Vector Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/noise.html">Blender Render · Noise</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/integer.html">Blender Render · Integer Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/combine_color.html">Blender Render · Combine Color Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/render_settings/grease_pencil.html">Blender Render · Grease Pencil</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/menu_switch.html">Blender Render · Menu Switch Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/tangent.html">Blender Render · Tangent</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/distance_from_camera.html">Blender Render · Distance from Camera</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/bundle/join_bundle.html">Blender Render · Join Bundle Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/bevel.html">Blender Render · Bevel Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/workbench/grease_pencil.html">Blender Render · Grease Pencil</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/repeat.html">Blender Render · Repeat Zone</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/find_in_string.html">Blender Render · Find in String Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/material_settings.html">Blender Render · Materials</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/curvature_3d.html">Blender Render · Curvature 3D</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/get_vector_component.html">Blender Render · Get Vector Component Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/blueprint.html">Blender Render · Blueprint</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/tangent.html">Blender Render · Tangent</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/sampling.html">Blender Render · Sampling</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/render_settings/motion_blur.html">Blender Render · Motion Blur</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/scene_time.html">Blender Render · Scene Time Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/render_settings/subdivision.html">Blender Render · Subdivision</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/render_settings/sampling.html">Blender Render · Sampling</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/object_settings/object_data.html">Blender Render · Object Properties</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/separate_spherical.html">Blender Render · Separate Spherical Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/color_management/opencolorio.html">Blender Render · OpenColorIO</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/distance_from_object.html">Blender Render · Distance from Object</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/implicit_conversion.html">Blender Render · Implicit Conversion</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/output/world.html">Blender Render · World Output Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/render_settings/depth_of_field.html">Blender Render · Depth of Field</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/thickness.html">Blender Render · Thickness</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/add.html">Blender Render · Add Shader</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/brick.html">Blender Render · Brick Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/material.html">Blender Render · Material</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/closure.html">Blender Render · Closure</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/vector_math.html">Blender Render · Vector Math Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/float_curve.html">Blender Render · Float Curve</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/perlin_noise_2d.html">Blender Render · Perlin Noise 2D</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/polygonization.html">Blender Render · Polygonization</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/separate_xyz.html">Blender Render · Separate XYZ Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/backbone_stretcher.html">Blender Render · Backbone Stretcher</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/musgrave.html">Blender Render · Musgrave</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/hair_principled.html">Blender Render · Principled Hair BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/2d_offset.html">Blender Render · 2D Offset</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/index_switch.html">Blender Render · Index Switch Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html">Blender Render · GPU Rendering</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/volume_scatter.html">Blender Render · Volume Scatter</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/rgb_to_bw.html">Blender Render · RGB to BW Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/script.html">Blender Render · Script Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/wireframe.html">Blender Render · Wireframe Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/distance_from_object.html">Blender Render · Distance from Object</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/bezier_curve.html">Blender Render · Bézier Curve</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/switch.html">Blender Render · Switch Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/workbench/sampling.html">Blender Render · Sampling</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/limitations/nodes_support.html">Blender Render · Supported Nodes</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/distorted_noise.html">Blender Render · Distorted Noise</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/ies.html">Blender Render · IES Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/light_settings.html">Blender Render · Light Settings (Cycles)</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/render_settings/performance.html">Blender Render · Performance</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/render_settings/light_paths.html">Blender Render · Light Paths</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/light_probes/volume.html">Blender Render · Light Probe Volume</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/reverse_string.html">Blender Render · Reverse String Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/replace_string.html">Blender Render · Replace String Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/geometry.html">Blender Render · Geometry</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/special_characters.html">Blender Render · Special Characters Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/string_to_value.html">Blender Render · String to Value Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/crease_angle.html">Blender Render · Crease Angle</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/vector_rotate.html">Blender Render · Vector Rotate Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/distance_from_object.html">Blender Render · Distance from Object</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/geometry.html">Blender Render · Geometry Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/sheen.html">Blender Render · Sheen BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/osl/camera.html">Blender Render · Custom Camera</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/output/audio/speaker.html">Blender Render · Speaker Objects</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/bundle/combine_bundle.html">Blender Render · Combine Bundle Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/ao.html">Blender Render · Ambient Occlusion Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/magic.html">Blender Render · Magic Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/preview.html">Blender Render · Preview</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/mix_vector.html">Blender Render · Mix Vector Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/line_art.html">Blender Render · Line Art</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/radial_tiling.html">Blender Render · Radial Tiling Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/scene_settings.html">Blender Render · Scene Settings</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/volume_principled.html">Blender Render · Principled Volume</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/workbench/performance.html">Blender Render · Performance</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/world_settings.html">Blender Render · World Settings</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/volume_absorption.html">Blender Render · Volume Absorption</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/blend.html">Blender Render · Blend</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/environment.html">Blender Render · Environment Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/vertex_color.html">Blender Render · Color Attribute Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/output/enable_output.html">Blender Render · Enable Output Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/voronoi.html">Blender Render · Voronoi Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/render_settings/light_paths.html">Blender Render · Light Paths</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/clamp.html">Blender Render · Clamp Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/layer_weight.html">Blender Render · Layer Weight Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/simplification.html">Blender Render · Simplification</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html">Blender Render · Principled BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/distance_from_camera.html">Blender Render · Distance from Camera</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/toon.html">Blender Render · Toon BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/color_management/system_configuration.html">Blender Render · System Configuration</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/noise.html">Blender Render · Noise</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/stucci.html">Blender Render · Stucci</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/output/properties/frame_range.html">Blender Render · Frame Range</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/render_settings/simplify.html">Blender Render · Simplify</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/volume_info.html">Blender Render · Volume Info Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/combine_cylindrical.html">Blender Render · Combine Cylindrical Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/mix.html">Blender Render · Mix Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/alpha.html">Blender Render · Alpha</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/lights/world.html">Blender Render · World Environment</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/evaluate_closure.html">Blender Render · Evaluate Closure</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/freestyle.html">Blender Render · Freestyle</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/crease_angle.html">Blender Render · Crease Angle</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/volume_coefficients.html">Blender Render · Volume Coefficients</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/slice_string.html">Blender Render · Slice String Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/shader_to_rgb.html">Blender Render · Shader To RGB Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/noise.html">Blender Render · Noise Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/color.html">Blender Render · Color</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/groups.html">Blender Render · Group</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/material_settings.html">Blender Render · Material Settings</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/python.html">Blender Render · Python Scripting</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/strokes.html">Blender Render · Strokes</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/render_settings/motion_blur.html">Blender Render · Motion Blur</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/light_settings.html">Blender Render · Light Settings (EEVEE)</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/noise.html">Blender Render · Noise</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/magic.html">Blender Render · Magic</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/boolean.html">Blender Render · Boolean Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/transform.html">Blender Render · Vector Transform Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/light_probes/plane.html">Blender Render · Light Probe Plane</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/mix.html">Blender Render · Mix Shader</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/mapping.html">Blender Render · Mapping Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/separate_cylindrical.html">Blender Render · Separate Cylindrical Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/map_range.html">Blender Render · Map Range Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/along_stroke.html">Blender Render · Along Stroke</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/object_settings/object_data.html">Blender Render · Object</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/curvature_3d.html">Blender Render · Curvature 3D</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/optimizations/nodes.html">Blender Render · Shader Nodes</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/specular_bsdf.html">Blender Render · Specular BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/refraction.html">Blender Render · Refraction BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/bump.html">Blender Render · Bump Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/set_string_case.html">Blender Render · Set String Case Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/components/surface.html">Blender Render · Surfaces</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/sky.html">Blender Render · Sky Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/object_settings/cameras.html">Blender Render · Cameras</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/render.html">Blender Render · Render Properties</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/world_settings.html">Blender Render · World Settings</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/color_management/color_spaces.html">Blender Render · Color Spaces</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/vector_displacement.html">Blender Render · Vector Displacement Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/sss.html">Blender Render · Subsurface Scattering</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/match_string.html">Blender Render · Match String Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/ray_portal.html">Blender Render · Ray Portal BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/normal.html">Blender Render · Normal Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/white_noise.html">Blender Render · White Noise Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/color_ramp.html">Blender Render · Color Ramp Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/output/properties/post_processing.html">Blender Render · Post Processing</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/particle_info.html">Blender Render · Particle Info Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/output/animation_player.html">Blender Render · Animation Player</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/optimizations/reducing_noise.html">Blender Render · Reducing Noise</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/math.html">Blender Render · Math Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/workbench/display_settings.html">Blender Render · Viewport Display</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/cycles/render_settings/sampling.html">Blender Render · Sampling</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/hair.html">Blender Render · Hair BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/light_evaluation.html">Blender Render · Light Evaluation Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/2d_transform.html">Blender Render · 2D Transform</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/along_stroke.html">Blender Render · Along Stroke</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/object_info.html">Blender Render · Object Info Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/output/properties/metadata.html">Blender Render · Metadata</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/layers/override.html">Blender Render · View Layer Override</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/perlin_noise_1d.html">Blender Render · Perlin Noise 1D</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/light_probes/sphere.html">Blender Render · Light Probe Sphere</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/glass.html">Blender Render · Glass BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/metallic.html">Blender Render · Metallic BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/output/animation.html">Blender Render · Rendering Animations</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/normal_map.html">Blender Render · Normal Map Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/string_length.html">Blender Render · String Length Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/texture_coordinate.html">Blender Render · Texture Coordinate Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/format_string.html">Blender Render · Format String Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/wave.html">Blender Render · Wave Texture Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/eevee/render_settings/grease_pencil.html">Blender Render · Grease Pencil</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/tangent.html">Blender Render · Tangent</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/invert_color.html">Blender Render · Invert Color Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/input/tangent.html">Blender Render · Tangent Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/rgb_curves.html">Blender Render · RGB Curves Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/material.html">Blender Render · Material Properties</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/colors.html">Blender Render · Colors</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/trim_string.html">Blender Render · Trim String Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/color_management/displays_views.html">Blender Render · Displays and Views</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/lights/light_object.html">Blender Render · Light Objects</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/color/blackbody.html">Blender Render · Blackbody Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/bundle/separate_bundle.html">Blender Render · Separate Bundle Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/workbench/lighting.html">Blender Render · Lighting</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/voronoi.html">Blender Render · Voronoi</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/light_accumulation.html">Blender Render · Light Accumulation</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/value_to_string.html">Blender Render · Value to String Node</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/diffuse.html">Blender Render · Diffuse BSDF</a> · 文档 · 作者：Blender</li>
+<li><a href="https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/distance_from_camera.html">Blender Render · Distance from Camera</a> · 文档 · 作者：Blender</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

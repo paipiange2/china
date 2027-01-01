@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS、网页与 GSAP 动画 · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="css网页与-gsap-动画">CSS、网页与 GSAP 动画</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (87)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (5)</a> · <a href="#%E9%AB%98%E7%BA%A7">高级 (4)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (93)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.figma.com/resource-library/design-systems/">Figma Official Design Systems Guide</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=1w6HIurOqjw">Framer Complete Course 2026</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=YszONjKpgg4">Learn CSS Animation In 15 Minutes</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=SuqU904ZHA4">Springy Animated Modals // Framer Motion &amp; React Tutorial for Beginners</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=m6PDUIF24v4">Learn GSAP In 23 Minutes</a> · 视频</li>
+<li><a href="https://www.remotion.dev/docs/gsap">@remotion/gsap</a> · 文档</li>
+<li><a href="https://hyperframes.heygen.com/guides/gsap-animation">Animate with GSAP</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=mGyOz4tkJKw">Framer Tutorial: Build a Site That Actually Looks &quot;Pro&quot; (2026)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=9e-qcpgKPpA">Free Framer Crash Course for Beginners 2026</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=SgmNxE9lWcY">Learn CSS Animations In 20 Minutes - For Beginners</a> · 视频</li>
+<li><a href="https://www.remotion.dev/docs/transitions">Transitions</a> · 文档</li>
+<li><a href="https://www.remotion.dev/docs/transitions/audio-transitions">Transitioning with audio</a> · 文档</li>
+<li><a href="https://www.remotion.dev/docs/transitions/presentations/custom-html-in-canvas">Custom HTML-in-canvas presentations</a> · 文档</li>
+<li><a href="https://www.remotion.dev/docs/transitions/presentations">Presentations</a> · 文档</li>
+<li><a href="https://www.remotion.dev/docs/transitions/presentations/custom">Custom presentations</a> · 文档</li>
+<li><a href="https://hyperframes.heygen.com/prompting/motion">Ask for smooth motion and transitions</a> · 文档</li>
+<li><a href="https://rive.app/docs/editor/state-machine/transitions">Transitions</a> · 文档</li>
+<li><a href="https://www.youtube.com/watch?v=P5H7zs0RsUM">Learn Framer in 20 Minutes (Crash Course)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=4PStxeSIL9I">How To Create Performant CSS Animations</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=aJmP2II5R4U">The Ultimate GSAP Crash Course for Absolute Beginners (2026)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=cDLVIoXW-OQ">CSS Animations | Sigma Web Development Course - Tutorial #46</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=xdap5e3-DwM">Learn All CSS Transition Property for Smooth Animation</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=81oDCTtIUXU">Best use of morph transition #presentationdesign #powerpointpresentationtutorial #infographic</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=z2LQYsZhsFw">Learn CSS Animations in 9 Minutes</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=aezzM70lWDo">Master ScrollTrigger with GSAP | Complete GSAP Course - Part 2</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ocrFvoNTg18">The only video you need to learn Framer scroll animations...</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=6xJWQRVl9nw">Framer: All Design, No Code, Real Websites</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=JALCoY9MQg8">Framer Motion Tutorial – Master React Animations (Beginner to Advanced)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=Bhj4miRkSOc">Master CSS Animation Property in 11 Minutes [Full Tutorial] 🚀</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=sND4EO6L4vA">GSAP ScrollTrigger Masterclass: Product Parallax &amp; Pinned Animations (2025)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=jsre8UOqNKA">Creating Website with Scroll Animation using GSAP &amp; Scroll Trigger | HTML, CSS, JS Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=EM8GdSR9w58">Learn CSS Animations Practically in 50 Minutes - For Beginners</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=zA9r5zTllx4">Build and Deploy an Awwwards Winning Website | React.js, Tailwind CSS, GSAP</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=u_GIT5MJAtc">Learn CSS animations in 15 minutes! 🎬</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=4HnLIAX0EoM">Framer Motion course from scratch - 🍃 Animations for your project with React</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=OEOwQRwX2h8">Learn Framer Scroll Animations in 13 Minutes</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=LCEgHntqBps">Learn CSS Animations Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=aMTRukxrjuE">Master JavaScript Animations With GSAP | Learn GSAP From Scratch |</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=HZHHBwzmJLk">CSS Animation in 100 Seconds</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=7qRek2GLbB8">Learn GSAP for Webflow</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=42SQ_BCosug">CapCut Music Video Tutorial [Add Lyrics, AI Visuals, Effects, Transitions, ...]</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=1NxUO3AOImc">Framer Tutorial: Image Sequence Scroll Animation (Step-by-Step)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=PrQeeUt49f4">Mastering Scroll Animations with GSAP ScrollTrigger</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=PczQ0qSwe1E">The Framer Motion Scroll Animation Masterclass</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=vX686jF715U">The only video you need to learn Framer micro-interactions...</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=m4YKslkob9Q">GSAP &amp; ScrollTrigger Crash Course for Webflow</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=fgPf1zgz_Uo">Advanced Animations in Webflow: GSAP Crash Course</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=znbCa4Rr054">The Framer Motion Crash Course || React Animation Library 2023</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=s7n9vRFvmM0">PLAY VIDEO ON SCROLL - GSAP Scrolltrigger Elementor (No plugin)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=Tyt2Sq1UMAY">Next JS Scroll Animation That Wows (A GSAP &amp; ScrollTrigger Tutorial)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=L4tUG7Jk6g0">GSAP Complete Crash Course - Trending Web Animation</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=tbnrx74iCl0">Master Web Animations With GSAP | Full Course | From Beginner to Advanced</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=cHyxtyjij80">Learn Framer Interactions (19 Minute Crash Course)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=gRKuzQTXq74">Easy Smooth Scroll in Webflow with Lenis + GSAP ScrollTrigger Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=uTZYizYPsjo">GSAP ScrollTrigger Website Animation Tutorial | Smooth Scroll #gsap #scrolltrigger</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=X7IBa7vZjmo">Introducing ScrollTrigger for GSAP</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=I4WLvJLaMFE">The Ultimate Guide to Scroll Animation (GSAP ScrollTrigger Techniques)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=yckafdqKd_k">Creating CSS Animations &amp; Effects - Beginner Tutorial (German)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=w5M638OxVhE">GSAP Full Course | Beginner to Advanced + Animated Website Project</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=MuWYQ_RM-2Q">CSS Animations &amp; Transitions Course - 20 Examples (transform, keyframes, transition, animation)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=Zl-MS9TY8_w">SNAP ON SCROLL - GSAP Elementor Scrolltrigger (No plugin slider)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=G0i-8MewcrU">Scroll-Controlled Horizontal Hero – Elementor GSAP Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=S-8eL-TDI6c">GSAP Course for Beginners | Build Your First Awwwards-Style Website</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=UTiCHu55ECg">Awwwards-Winning 3D Reveal Animation | GSAP ScrollTrigger Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=ITsJO1f7VI8">Framer Motion Tutorial – Master React Animations (Beginner to Advanced) 2 Hours</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=mciULR6y4ts">Play Video on Scroll Using HTML, CSS &amp; JavaScript | GSAP ScrollTrigger Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=9eHEOAn2FOA">My Top 5 Techniques for Web Animation</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=MgcZPw5dyrk">Build an INSANE Mask Cursor Animation with GSAP | HTML CSS JavaScript | GSAP Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=yezd-afdvjc">REVEAL CONTENT ON SCROLL - GSAP Elementor Scrolltrigger</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=pqYxZ8jd768">Build an Awwwards-winning Website on your First Try using React, TailwindCss, and GSAP</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=p10Xr_vdsAk">Awwwards-Worthy Scroll Animation | GSAP ScrollTrigger Tutorial</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=PAf8gN7p2eg">Watch GSAP Effortlessly Draw This SVG Path on Scroll Without Breaking a Sweat</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=DTTNSjyEtes">ScrollTrigger Hijacked My Video Playback (Now It Plays on Scroll)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=AiZsEIhIves">I finally used GSAP... and I get the hype now</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=_LWinkSulwU">ScrollTrigger: Responsive Pin with Horizontal Scroll (GSAP)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=CQHvWqYXI5s">GSAP ScrollTrigger Responsive Split Screen Pinning</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=4m0WNKxmUOU">Play Video on Scroll - GSAP Scrolltrigger Elementor</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=JLbCpUn6HAg">Animate Anything in WordPress with Claude Code + GSAP</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=6r-mUIPO4e0">GSAP Timeline Mastery: Create Professional Animations with Nesting</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=mZmzQuaNRxs">Create a 3d scrolling animation like Apple with GSAP and Veo 3</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=YuX4IMSWdbE">FULL PAGE SCROLL - GSAP Elementor ScrollTrigger</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=7mvcTPOmvbg">Master GSAP Animation 02 | Gravity Coding is Live 🔴</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=Qq8ht-fUY64">Choreographing a Scroll Animation That Hides Four Phases Inside One ScrollTrigger Pin (GSAP)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=PTD7t7IUE0Q">ScrollTrigger Taught This SVG Path to Snake Down the Page Without Ever Losing Your Place (GSAP)</a> · 视频</li>
+<li><a href="https://www.youtube.com/watch?v=kNTAJJhX-kY">The ABSOLUTE BEST Way to Make GSAP ScrollTrigger Animations Fully Responsive</a> · 视频</li>
+<li><a href="https://www.refactoringui.com/">Refactoring UI Principles</a> · 文档</li>
+<li><a href="https://web.dev/learn/css/animations">Animations | web.dev</a> · 课程 · 作者：Google</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://gsap.com/docs/v3/Plugins/ScrollTrigger/">ScrollTrigger</a> · 文档 · 作者：GSAP</li>
+<li><a href="https://gsap.com/docs/v3/GSAP/Timeline/">Timeline | GSAP | Docs &amp; Learning</a> · 文档 · 作者：GreenSock</li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API">Using the Web Animations API</a> · 文档 · 作者：MDN contributors</li>
+<li><a href="https://web.dev/learn/css/transitions">Transitions | web.dev</a> · 课程 · 作者：Google</li>
+<li><a href="https://web.dev/learn/css/view-transitions-spas">View transitions for single page applications | web.dev</a> · 课程 · 作者：Google</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="高级">高级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://tympanus.net/codrops/2022/01/03/building-a-scrollable-and-draggable-timeline-with-gsap/">Building a Scrollable and Draggable Timeline with GSAP | Codrops</a> · 课程 · 作者：Codrops</li>
+<li><a href="https://tympanus.net/codrops/2025/10/08/how-to-animate-webgl-shaders-with-gsap-ripples-reveals-and-dynamic-blur-effects/">How to Animate WebGL Shaders with GSAP: Ripples, Reveals, and Dynamic Blur Effects | Codrops</a> · 课程 · 作者：Codrops</li>
+<li><a href="https://tympanus.net/codrops/2026/05/21/creating-scroll-driven-svg-map-animations-with-gsap/">Creating Scroll-Driven SVG Map Animations with GSAP | Codrops</a> · 课程 · 作者：Codrops</li>
+<li><a href="https://tympanus.net/codrops/2026/05/20/made-with-gsap-building-a-fun-gravity-based-mouse-trail/">Made With Gsap: Building a Fun Gravity-Based Mouse Trail | Codrops</a> · 课程 · 作者：Codrops</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=OA1Mu8wMKjM">Advanced SaaS Scroll Animation with GSAP ScrollTrigger &amp; SVG from Scratch!</a> · 视频 · 作者：ITMaster</li>
+<li><a href="https://www.youtube.com/watch?v=ZE14A5u-Huc">The Award-Winning Sticky Section Scroll Animation with GSAP &amp; ScrollTrigger</a> · 视频 · 作者：Codegrid</li>
+<li><a href="https://www.youtube.com/watch?v=d1iKBakSDKs">GSAP ScrollTrigger Tutorial: Auto Theme Switching &amp; Timeline UI (Studio Ghibli Style) | Part - 06</a> · 视频 · 作者：Pixel Grid UI</li>
+<li><a href="https://www.youtube.com/watch?v=t38bIJQqoB8">Scroll Animation Showdown: GSAP &amp; ScrollTrigger vs One Innocent Hero Section</a> · 视频 · 作者：Codegrid</li>
+<li><a href="https://www.youtube.com/watch?v=RzzpTJ8j6IM">A GSAP Scroll Animation That Drops a Pebble at the Bottom and Lets It Carry You to the Next Section</a> · 视频 · 作者：Codegrid</li>
+<li><a href="https://www.youtube.com/watch?v=qehmR4GUneY">Animate Blog Posts on Scroll Tutorial - GSAP ScrollTrigger and Batch</a> · 视频 · 作者：DPlugins</li>
+<li><a href="https://www.youtube.com/watch?v=bFPBefcp-DY">GSAP Scroll Trigger Slider Animation - Awwwards Rebuild - HTML, CSS, Javascript</a> · 视频 · 作者：We Are Digital Makers</li>
+<li><a href="https://www.youtube.com/watch?v=aKRK9HXFTTQ">Create Stunning Zoom Effects with GSAP ScrollTrigger | Web Design Masterpiece Revealed</a> · 视频 · 作者：Pixel Grid UI</li>
+<li><a href="https://www.youtube.com/watch?v=0cd8_iUf5k0">Apple-Style SVG Scroll Animation | GSAP ScrollTrigger Tutorial</a> · 视频 · 作者：ITMaster</li>
+<li><a href="https://www.youtube.com/watch?v=h_ceOqPozGk">GSAP ScrollTrigger - ToggleActions - Tutorial # 3</a> · 视频 · 作者：The Developer Dude</li>
+<li><a href="https://www.youtube.com/watch?v=_-_JCocqNbw">Introducing ScrollSmoother for GSAP</a> · 视频 · 作者：GSAP Learning</li>
+<li><a href="https://www.youtube.com/watch?v=8oPrdZxpmr8">Trigger CSS Animation on scroll using gsap scrollTrigger | Animation on Page Scroll</a> · 视频 · 作者：Online Tutorials</li>
+<li><a href="https://www.youtube.com/watch?v=LC-3dUwzdC8">GSAP Scroll Effects: Card Stacking Animation Tutorial (2026) 🚀✨</a> · 视频 · 作者：Pixel Grid UI</li>
+<li><a href="https://www.youtube.com/watch?v=V2BNypdl7r0">ANIMAÇÕES? Conheça o GSAP c/ ScrollTrigger! Uma lib JAVASCRIPT para animações no FRONT-END!</a> · 视频 · 作者：Codeboost</li>
+<li><a href="https://www.youtube.com/watch?v=iS_7wJcYIqY">One ScrollTrigger Showcasing Curated Projects One by One (GSAP Tutorial)</a> · 视频 · 作者：CodeCrest_Studio</li>
+<li><a href="https://www.youtube.com/watch?v=NYnsV_US7gY">Image Parallax Effect with GSAP ScrollTrigger | Next.js Tutorial</a> · 视频 · 作者：Webdevwithabhi</li>
+<li><a href="https://www.youtube.com/watch?v=4zpindWksCk">Layered Image Reveal Animation using GSAP ScrollTrigger #gsap</a> · 视频 · 作者：Ecem Gokdogan</li>
+<li><a href="https://www.youtube.com/watch?v=hxBYfne5150">This Text Effect Takes 3 Minutes to Build | GSAP ScrollTrigger Tutorial</a> · 视频 · 作者：Valentin Descombes</li>
+<li><a href="https://www.youtube.com/watch?v=2zn4w6HwY-0">GSAP SCROLL TRIGGER CONTENT WITH PINNED IMAGES - Elementor Wordpress Tutorial Flex Container</a> · 视频 · 作者：andrea egli</li>
+<li><a href="https://www.youtube.com/watch?v=sWj43BS5zdg">GSAP ScrollTrigger Stacked Cards Animation with Drop and Shift Effects #gsap</a> · 视频 · 作者：Ecem Gokdogan</li>
+<li><a href="https://www.youtube.com/watch?v=nlm37S3PKG4">Awwwards-Level List Reveal Animation with GSAP ScrollTrigger | Cinematic View</a> · 视频 · 作者：HankTheTank</li>
+<li><a href="https://www.youtube.com/watch?v=IiAGaBQUBxM">Maîtriser les animations au SCROLL avec SCROLLTRIGGER de GSAP #js #scroll #gsap #scrolltrigger</a> · 视频 · 作者：front-end</li>
+<li><a href="https://www.youtube.com/watch?v=lle3IobX60g">GSAP Pin &amp; ScrollTrigger Tutorial | Horizontal Scroll Animation Step-by-Step. UMP Ep.3</a> · 视频 · 作者：Web artist</li>
+<li><a href="https://www.youtube.com/watch?v=y_q1NoiUpWU">Is GSAP ScrollTrigger the EASIEST Way to Create Scroll Animations?</a> · 视频 · 作者：Pixel Grid UI</li>
+<li><a href="https://www.youtube.com/watch?v=iXL5ENS7vL4">Build Scroll-Controlled Text Animations with GSAP ScrollTrigger in React</a> · 视频 · 作者：CodeRef</li>
+<li><a href="https://www.youtube.com/watch?v=PIYwI_4SybM">Building a Premium GSAP ScrollTrigger Parallax</a> · 视频 · 作者：Abderraouf Aouni</li>
+<li><a href="https://www.youtube.com/watch?v=PtMmMI8bk3Q">Next-Level Scrolling Effects with GSAP &amp; ScrollTrigger | Full Walkthrough</a> · 视频 · 作者：Code Lab</li>
+<li><a href="https://www.youtube.com/watch?v=c4wfl7hGYwk">Build Full website with gsap scrolltrigger</a> · 视频 · 作者：Grey Tech</li>
+<li><a href="https://www.youtube.com/watch?v=Eol5WWfur4w">Scroll triggered animation using gsap - scrollTrigger.</a> · 视频 · 作者：Pawsitive Code with Bruno</li>
+<li><a href="https://www.youtube.com/watch?v=wGlHUN8A6xU">ReCreate ep01 | Page-loader and scrollTrigger animation with GSAP and Webflow</a> · 视频 · 作者：Soma Szoboszlai</li>
+<li><a href="https://www.youtube.com/watch?v=_F1t2Ux-znk">This Scroll Animation Turns One Image Into Three Perfectly Flipping Cards (ScrollTrigger)</a> · 视频 · 作者：Codegrid</li>
+<li><a href="https://www.youtube.com/watch?v=mEslDllW2AM">How To Create Animated Responsive Website Using HTML CSS and GSAP|| Responsive Website Animation ||</a> · 视频 · 作者：coderell</li>
+<li><a href="https://www.youtube.com/watch?v=gIPk9j4byQs">This 3D Scroll Animation Makes Your Product Page Feel Alive (GSAP &amp; Three.js)</a> · 视频 · 作者：Codegrid</li>
+<li><a href="https://www.youtube.com/watch?v=K-LEuZiqmto">Luxury Website Animation with GSAP ScrollTrigger ✨ | Scroll Animation with No Code</a> · 视频 · 作者：Rupz Web</li>
+<li><a href="https://www.youtube.com/watch?v=YRv15yHRKv8">Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 1</a> · 视频 · 作者：The Bigtank</li>
+<li><a href="https://www.youtube.com/watch?v=63oo2RdFQZ8">Landing Page Animations Using GSAP | HTML, CSS &amp; JAVASCRIPT</a> · 视频 · 作者：Mr Coder</li>
+<li><a href="https://www.youtube.com/watch?v=tAvnnN8LQ5c">Animated Responsive Portfolio Website Design using HTML, CSS and GSAP</a> · 视频 · 作者：Taimoor Shahzada</li>
+<li><a href="https://www.youtube.com/watch?v=UywbTyHHnwc">Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 6</a> · 视频 · 作者：The Bigtank</li>
+<li><a href="https://www.youtube.com/watch?v=P-NdgryxNs4">Simple web animation with HTML , CSS &amp; Javascript (GSAP)</a> · 视频 · 作者：Grey Tech</li>
+<li><a href="https://www.youtube.com/watch?v=84-XZSC5Gvc">Animated Page Transition Tutorial - using Barba.js and GSAP - Part 1</a> · 视频 · 作者：MilkIsNice</li>
+<li><a href="https://www.youtube.com/watch?v=6nVJvSVceCM">How To Create Cards Reveal Animation With GSAP | HTML, CSS &amp; GSAP</a> · 视频 · 作者：Approvecode</li>
+<li><a href="https://www.youtube.com/watch?v=-7xBUCVtB0E">CREATE STUNNING GSAP Animations with Cursor AI on Webflow!</a> · 视频 · 作者：Yar</li>
+<li><a href="https://www.youtube.com/watch?v=LYE_U36IlWw">GSAP ScrollTrigger + MotionPath Animation Product Website Animation Tutorial HTML CSS JS</a> · 视频 · 作者：Design Synth</li>
+<li><a href="https://www.youtube.com/watch?v=fvHHD7LucSs">Animated Page Transitions Tutorial: SERIES 2 - Barba JS and GSAP - PART 1</a> · 视频 · 作者：MilkIsNice</li>
+<li><a href="https://www.youtube.com/watch?v=SuJ3Dtgy7tk">Mastering Website Animation with GSAP | Animated Web Design Tutorial</a> · 视频 · 作者：Technical Mickey</li>
+<li><a href="https://www.youtube.com/watch?v=UTHgr6NLeEw">Make Awesome SVG Animations with CSS // 7 Useful Techniques</a> · 视频 · 作者：Fireship</li>
+<li><a href="https://www.youtube.com/watch?v=AW1yfBKRMKc">Master Web Animations in 2 Hours | Build an Awwwards-Level Website</a> · 视频 · 作者：JS Mastery</li>
+<li><a href="https://www.youtube.com/watch?v=QRoQoVWaGag">Create a SVG GSAP Animation HTML CSS &amp; JS | Animation In html | Mouse Hover Animation | SVG GSAP CSS</a> · 视频 · 作者：Animation Coding</li>
+<li><a href="https://www.youtube.com/watch?v=aPKkYSMxSZ4">Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 4</a> · 视频 · 作者：The Bigtank</li>
+<li><a href="https://www.youtube.com/watch?v=zlOCqYMPDEo">05 Kenya HTML CSS Javascript GSAP Animation tutorial finale</a> · 视频 · 作者：The Bigtank</li>
+<li><a href="https://www.youtube.com/watch?v=JUB52h7EJJU">Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 5</a> · 视频 · 作者：The Bigtank</li>
+<li><a href="https://www.youtube.com/watch?v=hNQU2PzWFX8">How To Make Animated Website Design Using HTML, CSS And GSAP || Animated Website Landing Page ||</a> · 视频 · 作者：coderell</li>
+<li><a href="https://www.youtube.com/watch?v=2qm76aISy40">Modern Salon Website Landing Page Design With GSAP Animation | HTML CSS And GSAP</a> · 视频 · 作者：Rustcode</li>
+<li><a href="https://www.youtube.com/watch?v=JUhEPNqucQo">Harley UI HTML / SCSS / GSAP Animation Tutorial - Part 2</a> · 视频 · 作者：The Bigtank</li>
+<li><a href="https://www.youtube.com/watch?v=-iDet4p7484">Scroll Animation With GSAP | Creating Website with Scroll Animation Using HTML CSS JS</a> · 视频 · 作者：Mahmoud Reda (Reda Tech)</li>
+<li><a href="https://www.youtube.com/watch?v=noXW6EG_Fe8">Scroll Animation With GSAP ScrollTrigger | Lottie Scroll Animation | HTML, CSS &amp; JavaScript</a> · 视频 · 作者：Codegrid</li>
+<li><a href="https://www.youtube.com/watch?v=WW0-cohXhbs">03 Kenya HTML CSS Javascript GSAP Animation tutorial</a> · 视频 · 作者：The Bigtank</li>
+<li><a href="https://www.youtube.com/watch?v=BiPXMT28fy0">Creative Landing Page Design With Animation In GSAP | CSS Shape Animation | HTML, CSS, Greensock js</a> · 视频 · 作者：LearnDesign</li>
+<li><a href="https://www.youtube.com/watch?v=resp22FiQZU">Creative Web Animation with GSAP 3 [ JavaScript SVG CSS ]. Introductory lesson</a> · 视频 · 作者：Web Animation [Javascript, SVG,CSS, Canvas, GSAP]</li>
+<li><a href="https://www.youtube.com/watch?v=mXfnuyUU-a0">gsap animation tutorial - Responsive Sidebar Navigation Menu</a> · 视频 · 作者：FrontEndFunn</li>
+<li><a href="https://www.youtube.com/watch?v=Ddo2YLauRSA">SVG animation tutorial #1, quick overview (html, css, js, GSAP)</a> · 视频 · 作者：Spela Hvala</li>
+<li><a href="https://www.youtube.com/watch?v=uaPCoG5bmzY">Morph SVG Shapes with GSAP | Advanced Web Animation Tutorial</a> · 视频 · 作者：ITMaster</li>
+<li><a href="https://www.youtube.com/watch?v=SEFIIg9QnSw">Animated Page Transition Tutorial - using Barba.js and GSAP - Part 3</a> · 视频 · 作者：MilkIsNice</li>
+<li><a href="https://www.youtube.com/watch?v=VXdbAde_tJw">Build a Responsive Travel Website Using HTML CSS JavaScript | GSAP Animations</a> · 视频 · 作者：Bedimcode</li>
+<li><a href="https://www.youtube.com/watch?v=S8-_dIxoQYw">Complete Responsive GSAP Website Using HTML/CSS/JavaScript</a> · 视频 · 作者：Daily Tuition</li>
+<li><a href="https://www.youtube.com/watch?v=Pap0LjAJ2hI">Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 2</a> · 视频 · 作者：The Bigtank</li>
+<li><a href="https://www.youtube.com/watch?v=Obm184kGQX0">SVG Animations Could Look Like This — No Library, No GIF, Just Code</a> · 视频 · 作者：Pixel Grid UI</li>
+<li><a href="https://www.youtube.com/watch?v=mpg7UF5qt-I">Basic Animation Landing Page | HTML, CSS &amp; JAVASCRIPT (GSAP)</a> · 视频 · 作者：WebsCode Media</li>
+<li><a href="https://www.youtube.com/watch?v=O_CyVgMauvM">gsap 3 animation - gsap menu animation tutorial</a> · 视频 · 作者：FrontEndFunn</li>
+<li><a href="https://www.youtube.com/watch?v=GYw2X1Sp-HY">E-commerce Product Landing Page With GSAP Animations | HTML and CSS Tutorial</a> · 视频 · 作者：Amit Jha</li>
+<li><a href="https://www.youtube.com/watch?v=f4EmABLHyfI">GSAP Slider Tutorial – Part 5: Smooth Slide Animations &amp; Autoplay</a> · 视频 · 作者：Live Blogger</li>
+<li><a href="https://www.youtube.com/watch?v=p4tO3FfVawU">WordPress + GSAP ScrollTrigger Animation Tutorial | Elementor Website Design</a> · 视频 · 作者：Design Synth</li>
+<li><a href="https://www.youtube.com/watch?v=o0123QclL7I">Full Screen Music Landing Page Design | HTML, CSS, and GSAP Tutorial</a> · 视频 · 作者：Online Mentor</li>
+<li><a href="https://www.youtube.com/watch?v=lzeDapzQ-I8">Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 3</a> · 视频 · 作者：The Bigtank</li>
+<li><a href="https://www.youtube.com/watch?v=W6LiANv2Gao">This GSAP Site of the Week Scroll Animation Was TOO Good Not to Rebuild</a> · 视频 · 作者：Codegrid</li>
+<li><a href="https://www.youtube.com/watch?v=tk3ivPgOwpc">Multilayer Parallax Scroll Animation with HTML and GSAP</a> · 视频 · 作者：Lun Dev</li>
+<li><a href="https://www.youtube.com/watch?v=4UixscgNGPM">Website PreLoader Animation | Page Reveal Animation GSAP | HTML, CSS, JavaScript x Greensock</a> · 视频 · 作者：Codegrid</li>
+<li><a href="https://www.youtube.com/watch?v=x5-yb7St3-Q">Fashion Website Landing Page Design using HTML CSS and GSAP Animation | Website UI Design</a> · 视频 · 作者：Amit Jha</li>
+<li><a href="https://www.youtube.com/watch?v=_LV8QLPKF0U">GSAP Animation | Create Awesome Animations Using Javascript</a> · 视频 · 作者：Coding Gyan</li>
+<li><a href="https://www.youtube.com/watch?v=uDAgfh16rTU">01 Kenya HTML CSS Javascript GSAP Animation tutorial</a> · 视频 · 作者：The Bigtank</li>
+<li><a href="https://dev.to/jyotipathak__/how-to-choose-between-css-gsap-motion-and-threejs-for-website-animation-43na">How to Choose Between CSS, GSAP, Motion and Three.js for Website Animation</a> · 文章 · 作者：Jyoti Pathak</li>
+<li><a href="https://dev.to/fajar_khan_ceb4b3de576580/drawing-light-animating-islamic-patterns-and-calligraphy-with-skia-22n7">Drawing light: animating Islamic patterns and calligraphy with Skia</a> · 文章 · 作者：Fajar Khan</li>
+<li><a href="https://dev.to/jyotipathak__/how-to-keep-client-side-animation-from-taking-over-your-nextjs-architecture-26bj">How to Keep Client-Side Animation From Taking Over Your Next.js Architecture</a> · 文章 · 作者：Jyoti Pathak</li>
+<li><a href="https://dev.to/hyperiux-immersion-labs/declarative-vs-imperative-animation-in-react-where-each-model-wins-368">Declarative vs Imperative Animation in React: Where Each Model Wins</a> · 文章 · 作者：Hyperiux</li>
+<li><a href="https://dev.to/pjdeveloper896/manim-turning-mathematics-into-animation-with-python-5ae5">Manim: Turning Mathematics into Animation with Python</a> · 文章 · 作者：Prasoon Jadon</li>
+<li><a href="https://dev.to/amandamayfield/framer-motion-and-the-magic-of-css-fundamentals-20ec">Framer Motion and the &quot;Magic&quot; of CSS Fundamentals</a> · 文章 · 作者：Amanda Mayfield</li>
+<li><a href="https://dev.to/parsajiravand/css-transitions-skip-display-none-transition-behavior-fixes-that-14h5">CSS Transitions Skip display: none. transition-behavior Fixes That.</a> · 文章 · 作者：Parsa J</li>
+<li><a href="https://dev.to/infoinlet1/how-we-make-25-second-blocky-3d-shorts-with-threejs-and-remotion-no-3d-software-3mhl">How we make 25-second blocky 3D shorts with three.js and Remotion (no 3D software)</a> · 文章 · 作者：Info Inlet</li>
+<li><a href="https://dev.to/sheraz046/your-css-animations-are-doing-too-much-manual-labor-fix-it-with-fscss-52pf">Your CSS Animations Are Doing Too Much Manual Labor — Fix It With FSCSS</a> · 文章 · 作者：Muhammad Sheraz</li>
+<li><a href="https://dev.to/jyotipathak__/css-motion-or-gsap-i-choose-by-who-owns-the-animation-1nma">CSS, Motion, or GSAP? I Choose by Who Owns the Animation</a> · 文章 · 作者：Jyoti Pathak</li>
+<li><a href="https://dev.to/raphink/clean-edges-using-a-png-alpha-mask-on-ai-generated-animations-ifb">Clean Edges: Using a PNG Alpha Mask on AI-Generated Animations</a> · 文章 · 作者：Raphaël Pinson</li>
+<li><a href="https://dev.to/arqamwd/how-i-make-motion-videos-with-claude-opus-55-the-full-setup-prompts-and-numbers-2g09">How I make motion videos with Claude Opus 5.5 (the full setup, prompts and numbers)</a> · 文章 · 作者：Arqam Waheed</li>
+<li><a href="https://dev.to/behruamm/how-i-built-a-magic-move-animation-engine-for-excalidraw-from-scratch-published-4lmp">How I built a &quot;Magic Move&quot; animation engine for Excalidraw from scratch published</a> · 文章 · 作者：Behram</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

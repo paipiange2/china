@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Assistant 与智能家居 AI · AI Skill Tree 中文版</title>
+<meta name="description" content="点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../../index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
+    <nav class="nav"><a href="../../index.html">首页</a><a href="../../index.html#从这里开始">从这里开始</a><a href="../../index.html#浏览主题">全部主题</a><a href="../../translations/index.html">中英对照表</a><a href="../../CONTRIBUTING.html">参与贡献</a><a href="../../README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+  </div>
+</header>
+<main>
+<div class="toolbar"><input id="filter" type="search" placeholder="筛选资源：输入工具名、作者或关键词，例如 python / 视频 / freeCodeCamp" autocomplete="off" aria-label="筛选资源"><span class="count" id="filterCount"></span></div>
+<article class="md">
+<h1 id="home-assistant-与智能家居-ai">Home Assistant 与智能家居 AI</h1>
+<p><a href="../../index.html#%E6%B5%8F%E8%A7%88%E4%B8%BB%E9%A2%98">全部主题</a> · <a href="index.html">本主题技能</a> · <a href="../../CONTRIBUTING.html#%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5">推荐资源</a> · <a href="../../CONTRIBUTING.html#%E4%BF%AE%E6%AD%A3%E6%9D%A1%E7%9B%AE">报告问题</a></p>
+<h2 id="选择难度">选择难度</h2>
+<p><a href="#%E5%85%A5%E9%97%A8">入门 (761)</a> · <a href="#%E8%BF%9B%E9%98%B6">进阶 (60)</a> · <a href="#%E4%B8%93%E5%AE%B6">专家 (34)</a> · <a href="#%E6%9C%AA%E5%88%86%E7%BA%A7">未分级 (93)</a></p>
+<p>点击标题即可打开。未分级表示难度尚未确定。可用 Ctrl+F 或 ⌘F 搜索。</p>
+<h2 id="入门">入门</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.home-assistant.io/dashboards">Dashboards - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/energy">Home energy management - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/installation">Installation - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/ai">AI in Home Assistant - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/authentication">Authentication - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/automation/action">Actions in automations and scripts - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/scene">Scenes - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/tools">Tools - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/script">Scripts - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/automation/yaml">Automations in YAML - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/automation/modes">Automation modes - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/automation/basics">Understanding automations - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/automation/editor">Automation editors - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/automation/targets">Automation targets: entities, devices, areas, floors, and labels - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/automation/testing">Testing automations - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/release.md">Android release process</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/testing/e2e_testing.md">Why do we perform end-to-end testing?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/testing/integration_testing.md">Why perform integration testing?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/ai_policy.md">Autonomous agents</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android.md">Welcome to the Home Assistant Android project</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/app_flavors.md">Overview</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/architecture/frontend_screen.md">At a glance</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/best_practices.md">General principles</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/architecture/overview.md">Introduction</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/ci.md">Android Continuous Integration and Delivery</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/codestyle.md">Why enforcing code style</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/linter.md">What is a linter?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/strict_mode.md">StrictMode in debug builds</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/instance_discovery.md">Service record</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/testing/screenshot_testing.md">Why do we perform screenshot testing?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/testing/unit_testing.md">Why do we perform unit testing?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/testing/introduction.md">Why do we write tests?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/dependencies.md">Version catalog</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/compose_101.md">How to create a new screen in the existing app and iterate quickly</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/dev_playground.md">Why a developer playground?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/leak_canary.md">How to disable LeakCanary in debug builds</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api_lib_auth.md">Async example</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/websocket.md">Server states</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/submit.md">Submit your first contribution</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/targets.md">Android targets</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/native-app-integration/notifications.md">Enabling websocket push notifications</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/native-app-integration/sending-data.md">Sending webhook data via Rest API</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/native-app-integration/sensors.md">Registering a sensor</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/native-app-integration/setup.md">Authenticating the user</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/rest.md">History of the entity 'sensor.temperature' of the past day (default)</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/fcm_push_notification.md">FCM push notifications setup</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/configuration.md">App script</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/release.md">Building for release</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api_lib_index.md">Basic library requirements</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/architecture.md">Core principles</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/ci.md">Main CI workflow</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/codestyle.md">Why enforcing code style matters</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/architecture_components.md">Define an Internet of Things domain</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/submit.md">Checklist for submitting a PR</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/targets.md">Apple platform targets</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/index.md">Why contribute?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/testing.md">Why tests matter</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/asyncio_imports.md">Module level imports</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/presentation.md">Adding intro</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/publishing.md">Pre-built containers</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/repository.md">Installing a repository</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/security.md">API role</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/testing.md">Remote development</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/tutorial.md">Step 1: The basics</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/automations.md">Triggers</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/get_started.md">Requirements</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/architecture_index.md">Running parts of the stack</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/asyncio_categorizing_functions.md">The coroutine function</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/asyncio_blocking_operations.md">Solving blocking I/O in the event loop</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/asyncio_thread_safety.md">Solving thread safety errors</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/asyncio_working_with_async.md">Interacting with the core</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/auth_auth_module.md">Defining an mfa auth module</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/auth_auth_provider.md">Defining an auth provider</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/auth_index.md">Authentication providers</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/architecture/devices-and-services.md">Entity interaction with Home Assistant Core</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/auth_permissions.md">General permission structure</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/bluetooth/api.md">device.ble_device is a bleak `BLEDevice`</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/bluetooth/bluetooth_fetching_data.md">Choosing a method to fetch data</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/entity.md">Basic implementation</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/config_entries_index.md">Lifecycle</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/entity/ai-task.md">Properties</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/entity/infrared.md">Architecture overview</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/entity/device-tracker.md">BaseScannerEntity</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/integration/brand_images.md">How to add brand images</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/integration/config_flow.md">Updating the manifest</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/integration/options_flow.md">Options support</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/integration/yaml_configuration.md">Pre-processing</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/platform/application_credentials.md">Adding support</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/platform/media_source.md">Implementing a media source</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/creating_component_generic_discovery.md">Loading platforms when configured via a config entry</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/pr_review_guide.md">PR review guide</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/integration/contributing_to_core.md">Is the integration suitable to be included?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/creating_integration_file_structure.md">Integrating devices - `light.py`, `switch.py` etc</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/creating_integration_tests_file_structure.md">Sharing test fixtures with other integrations</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/deprecating.md">User-facing deprecations</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/data_entry_flow_index.md">Flow manager</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/dev_101_events.md">Firing events</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/dev_101_states.md">Using states in your component</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development/labs.md">What are Labs preview features?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development_catching_up.md">Run this from your feature branch</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development_environment.mdx">Developing with Visual Studio Code + devcontainer</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development_tips.md">Tips and tricks</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/platform/repairs.md">Creating an issue</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting.md">Documentation pull request review process</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/device_registry_index.md">What is a device?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting/integration-docs-examples.md">Basic structure of an integration page</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development_guidelines.md">Our recommendations</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting/topic-based-authoring.md">Put the UI first</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/llm/index.md">Built-in Assist API</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/integration_events.md">Making events accessible to users</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/instance_url.md">The URL helper</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/integration_listen_events.md">Available event helpers</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/integration_setup_failures.md">Handling offline or unavailable devices and services</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/intent_conversation_api.md">Conversation response</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/internationalization/core.md">Translation strings</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development_testing.md">Stop after the first test fails</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/network_discovery.md">mDNS/Zeroconf</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/modbus/introduction.md">Writing Modbus libraries</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/board-metadata.md">Board specific variables</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/boards/generic-x86-64.md">Supported Hardware</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/intent_builtin.md">Supported intents</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/entity_registry_disabled_by.md">Integration architecture</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/debugging.md">Enabling SSH access to the host</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/integration_fetching_data.md">Push vs poll</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/dev_101_services.md">configuration.yaml entry</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/partition.md">Partition table</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/update-system.md">RAUC and Home Assistant OS</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/review-process.md">Who is responsible for reviewing PRs?</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/setup_devcontainer_environment.mdx">Setup on Windows</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting/standards.md">Style guide</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting/testing.md">Running the tests locally</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/boards/ova.md">Supported Hypervisors</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/deployment.md">Branches</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/intent-recognition/template-sentence-syntax.md">Slot combinations</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/intent_firing.md">HTTP API</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/language-leaders.md">Losing language leader status</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/creating_component_index.md">The minimum</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/supervisor/debugging.md">Debug Supervisor</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/versioning.md">Pre-releases and development versions</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/supervisor.md">Architecture</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/supervisor/development.md">Supervisor development</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/intent-recognition/contributing.md">How to contribute</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/getting-started.md">Prepare development environment</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/overview.md">Capturing the user's speech</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/translations.md">Translation placeholders</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/contributing-your-voice.md">Speech-to-text</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/intent-recognition/test-syntax.md">Example tests/en/HassTurnOn/name_only.yaml</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting/create-page.md">About the integration page header format</a> · 文档 · 作者：home-assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/unifi/">UniFi Network - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/season/">Season - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/twinkly/">Twinkly - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/beverly/">Beverly - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/nextbus/">NextBus - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/voice_remote_local_assistant/">Set up a fully local voice assistant - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/pepco/">Potomac Electric Power Company (Pepco) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/rehlko/">Rehlko - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/twitch/">Twitch - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/lw12wifi/">LAGUTE LW-12 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/delmarva/">Delmarva Power - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/lookin/">LOOKin - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/doorbird/">DoorBird - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/light/">Light - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/awair/">Awair - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/debug_console/">Debug console - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/vivotek/">VIVOTEK - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/airtouch5/">AirTouch 5 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/hydroquebec_peak/">Hydro-Québec Peak Events - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/vehicles_transport/cars_evs/">Cars &amp; EVs integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/microbees/">microBees - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/todoist/">Todoist - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/iotorero/">IoTorero - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/map_tiles/">Map tiles - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/somfy/">Somfy - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/switchbee/">SwitchBee - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/humidifier/">Humidifier - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/azure_service_bus/">Azure Service Bus - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/toshiba_lifestyle/">Toshiba Lifestyle - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/linx/">Linx - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/igloohome/">igloohome - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/youless/">YouLess - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/mcp/">Model Context Protocol Client - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/zoneminder/">ZoneMinder - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/garages_amsterdam/">Garages Amsterdam - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/oru_opower/">Orange and Rockland Utilities (ORU) Opower - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/emby/">Emby - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/fujitsu_anywair/">Fujitsu anywAIR - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/utility_meter/">Utility Meter - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/syncthing/">Syncthing - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/dsmr_reader/">DSMR Reader - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/water/meters_leak_detection/">Meters &amp; leak detection integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/qrcode/">QR Code - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/uptime_kuma/">Uptime Kuma - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/flow_it/">AriaQ - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aranet/">Aranet - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/intesis_modbus/">Intesis Modbus - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/time/">Time - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/worlds-most-private-voice-assistant/">World's most private voice assistant - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/light.mqtt/">MQTT Light - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/templating/debugging/">Debugging templates - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/frontier_silicon/">Frontier Silicon - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/zunzunbee/">Zunzunbee - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/profiler/">Profiler - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/climate/fans_ventilation/">Fans &amp; ventilation integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/openrgb/">OpenRGB - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aws/">Amazon Web Services (AWS) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/marantz/">Marantz - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/lojack/">LoJack - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/synology_chat/">Synology Chat - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/dunehd/">Dune HD - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/energy/">Energy integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/surepetcare/">Sure Petcare - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/twilio_sms/">Twilio SMS - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/compensation/">Compensation - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/environment_canada/">Environment Canada - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/keyboard_remote/">Keyboard Remote - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tesla_fleet/">Tesla Fleet - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/meteoalarm/">MeteoAlarm - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/philips_js/">Philips TV - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/fireservicerota/">FireServiceRota - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/heiwa/">Heiwa - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/doorbell/">Doorbell - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/templating/loops-and-conditions/">Loops and conditions - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/simplefin/">SimpleFin - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/cover/">Cover - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/meater/">Meater - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/arris_tg2492lg/">Arris TG2492LG - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/fireavert/">FireAvert - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/automation/trigger-data/">Trigger data in templates - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/adguard/">AdGuard Home - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/mysensors/">MySensors - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/prusalink/">PrusaLink - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/epson/">Epson - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/idteck_prox/">IDTECK Proximity Reader - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/lyric/">Honeywell Lyric - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/adax/">Adax - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/group/">Group - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/abrp/">A Better Routeplanner - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/cmus/">cmus - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/vilfo/">Vilfo Router - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/rfxtrx/">RFXCOM RFXtrx - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/nx584/">NX584 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/lg_infrared/">LG Infrared - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/snmp/">SNMP - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/v2c/">V2C - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/mailgun/">Mailgun - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/dhcp/">DHCP discovery - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/bt_smarthub/">BT Smart Hub - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/buienradar/">Buienradar - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/duotecno/">Duotecno - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/configuration/packages/">Configuration packages - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/pegel_online/">PEGELONLINE - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/generic_thermostat/">Generic Thermostat - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/troubleshooting/">Troubleshooting Assist - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/humidity/">Humidity - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tesla_wall_connector/">Tesla Wall Connector - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/html5/">HTML5 Push Notifications - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/medcom_ble/">Medcom Bluetooth - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/clicksend_tts/">ClickSend TTS - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/influxdb/">InfluxDB - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sensibo/">Sensibo - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/vasttrafik/">Västtrafik - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/locative/">Locative - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sensorblue/">SensorBlue - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/denon_rs232/">Denon RS-232 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/forecast_solar/">Forecast.Solar - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/futurenow/">P5 FutureNow - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/emonitor/">SiteSage Emonitor - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ws66i/">Soundavo WS66i 6-Zone Amplifier - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/window/">Window - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/google_photos/">Google Photos - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/history_stats/">History Stats - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/dremel_3d_printer/">Dremel 3D Printer - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/logbook/">Activity - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/google_pubsub/">Google Pub/Sub - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/foursquare/">Foursquare - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/application_credentials/">Application credentials - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/android_ip_webcam/">Android IP Webcam - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/justnimbus/">JustNimbus - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/panel_custom/">Custom panel - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/automation/condition/">Automation conditions - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/manual/">Manual alarm control panel - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/kripsol_neopool/">Kripsol - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ptdevices/">PTDevices - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tado/">Tado - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/switch.rest/">RESTful Switch - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/lametric/">LaMetric - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/bayesian/">Bayesian - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/repetier/">Repetier-Server - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tautulli/">Tautulli - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/configuration/entities_domains/">Entities and domains - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/zamg/">GeoSphere Austria - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/hitron_coda/">Rogers Hitron CODA - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/message_bird/">MessageBird - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/geocaching/">Geocaching - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/gtfs/">General Transit Feed Specification (GTFS) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/peco/">PECO Outage Counter - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/3_day_blinds/">3 Day Blinds - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/blebox/">BleBox devices - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/teltonika/">Teltonika - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/version/">Version - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/media_player/">Media player - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/librenms/">LibreNMS - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/roku/">Roku - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/okok_scale/">OKOK Scale - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/lg_tv_rs232/">LG TV via Serial - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/make_your_own/">Make your own Assist device - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/fuelprices_dk/">Fuelprices.dk - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/voice_remote_expose_devices/">Exposing entities to voice assistants - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tolo/">TOLO Sauna - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/rachio/">Rachio - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/templating/states/">Working with states - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/melcloud/">MELCloud - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/neurio_energy/">Neurio energy - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/worxlandroid/">Worx Landroid - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/recollect_waste/">ReCollect Waste - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/recorder/">Recorder - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/solaredge/">SolarEdge - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/heltun/">HELTUN - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tomorrowio/">Tomorrow.io - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/xs1/">EZcontrol XS1 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/pilight/">Pilight - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/energenie_power_sockets/">Energenie Power Sockets - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/flock/">Flock - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/bluetooth_le_tracker/">Bluetooth LE Tracker - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/bliss_automation/">Bliss Automation - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/atlanticcityelectric/">Atlantic City Electric - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/heiman/">Heiman - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/honeywell/">Honeywell Total Connect Comfort (US) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/harman_luxury/">Harman Luxury Audio - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/my_pv/">my-PV - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/goodwe/">GoodWe Inverter - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/starlingbank/">Starling Bank - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/alexa.intent/">Amazon Alexa Custom Skill - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/wahin/">Wahin - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sinch/">Sinch SMS - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/habitica/">Habitica - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/temperature/">Temperature - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/wiffi/">Wiffi - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tile_ble/">Tile BLE - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/sensors/">Sensors integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/smarttub/">SmartTub - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/computers_network/routers_network/">Routers &amp; network integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/novy_cooker_hood/">Novy Cooker Hood - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/command_line/">Command line - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/vistapool/">Vistapool - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/nutrichef/">Nutrichef - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aussie_broadband/">Aussie Broadband - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/local_calendar/">Local calendar - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/indi_allsky/">INDI Allsky - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/valve/">Valve - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/mfi/">Ubiquiti mFi mPort - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/axle_energy/">Axle Energy - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/kulersky/">Kuler Sky - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/mealie/">Mealie - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ecobee/">ecobee - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/diy_makers/boards_hardware/">Boards &amp; hardware interfaces integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/google_wifi/">Google Wifi - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ledvance/">LEDVANCE - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aruba/">Aruba - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/carrier/">Carrier - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/whois/">Whois - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/emulated_kasa/">Emulated Kasa - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/skybeacon/">Skybeacon - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/linak/">LINAK - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sfr_box/">SFR Box - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/silvercrest_infrared/">SilverCrest Infrared - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/anwb_energie/">ANWB Energie - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/samsung_exlink/">Samsung TV via ExLink - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/hddtemp/">hddtemp - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/computers_network/cloud_developer_tools/">Cloud &amp; developer tools integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/xiaomi_tv/">Xiaomi TV - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/zerproc/">Zerproc - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/hyperion/">Hyperion - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tailscale/">Tailscale - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/nrgkick/">NRGkick - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aftership/">AfterShip - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/rova/">ROVA - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tapsaff/">Taps Aff - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/backblaze_b2/">Backblaze B2 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/quadrafire/">Quadra-Fire - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/smart_blinds/">Smartblinds - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/smhi/">SMHI - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/kaco_modbus/">KACO Modbus - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/geniushub/">Genius Hub - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/organizing/">Grouping your assets - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/cisco_webex_teams/">Cisco Webex Teams - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/opengarage/">OpenGarage - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/electric_kiwi/">Electric Kiwi - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/homekit_controller/">HomeKit Device - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/websocket_api/">Home Assistant WebSocket API - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/supervisord/">Supervisord - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/climate/water_heaters/">Water heaters integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/gaggenau/">Gaggenau - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/gdacs/">Global Disaster Alert and Coordination System (GDACS) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/configuration/remote/">Remote access to Home Assistant - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/airq/">air-Q - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sky_remote/">Sky Remote Control - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/harman_kardon_avr/">Harman Kardon AVR - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/neff/">Neff - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/busybar/">BUSY Bar - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/swiss_public_transport/">Swiss public transport - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/baf/">Big Ass Fans - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/openhardwaremonitor/">Open Hardware Monitor - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/builtin_sentences/">Talking to Assist - Sentences starter pack - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/google_health/">Google Health - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/onewire/">1-Wire - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/diy_makers/">DIY &amp; makers integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/renson/">Renson - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/volvo/">Volvo - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/unifi_direct/">UniFi AP - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/number.mqtt/">MQTT Number - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/powersensor_au/">Powersensor - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/coolmaster/">CoolMasterNet - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/presence_location/phones_companion_apps/">Phones &amp; companion apps integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/worldclock/">Worldclock - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/gitter/">Gitter - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/prosegur/">Prosegur Alarm - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/weatherflow/">WeatherFlow - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/derivative/">Derivative - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/kaleidescape/">Kaleidescape - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/joaoapps_join/">Joaoapps Join - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/airvisual_pro/">AirVisual Pro - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/homeseer/">HomeSeer - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/panasonic_viera/">Panasonic Viera - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/evergy/">Evergy - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aws_s3/">AWS S3 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/yeelight/">Yeelight - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/rocketchat/">Rocket.Chat - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/casper_glow/">Casper Glow - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/swepco/">Southwestern Electric Power Company (SWEPCO) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/flume/">Flume - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/appliances_cleaning/cooking/">Cooking integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/homeassistant_yellow/">Home Assistant Yellow - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/smarla/">Swing2Sleep Smarla - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/monzo/">Monzo - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/heatmiser/">Heatmiser - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/productivity_information/">Productivity &amp; information integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/uvc/">Ubiquiti UniFi Video - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/voice_support/">Voice support - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ogeneral/">O General - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/bt_home_hub_5/">BT Home Hub 5 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/computers_network/printers/">Printers integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/exicom_spin_ble/">Spin EV Charger - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/device_sun_light_trigger/">Presence-based lights - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/vehicles_transport/public_transport/">Public transport integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ohmconnect/">OhmConnect - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/withings/">Withings - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/python_script/">Python Scripts - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/organizing/tables/">Working with tables - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/pooldose/">SEKO PoolDose - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/skybell/">SkyBell - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/solyx_energy_cloud/">Solyx Energy Cloud - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/radarr/">Radarr - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tplink_omada/">TP-Link Omada - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/decora_wifi/">Leviton Decora Wi-Fi - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/homevolt/">Homevolt - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/chess_com/">Chess.com - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/eq3btsmart/">eQ-3 Bluetooth Smart Thermostats - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/notify.mqtt/">MQTT notify - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/weather/">Weather - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/min_max/">Min/Max - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/egardia/">Egardia - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/foscam/">Foscam - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/bluesound/">Bluesound - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ogemray/">Ogemray - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/automation/using_blueprints/">Using automation blueprints - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/using_tts_in_automation/">Using Piper TTS in automations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/alpha_vantage/">Alpha Vantage - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/flipr/">Flipr - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/lighting/">Lighting integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/systemnexa2/">System Nexa 2 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/opentherm_gw/">OpenTherm Gateway - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/threshold/">Threshold - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/device_trigger.mqtt/">MQTT Device trigger - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/xthings_cloud/">Xthings Cloud - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/persang_infrared/">Persang Infrared - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aosmith/">A. O. Smith - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/kaiser_nienhaus/">Kaiser Nienhaus - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ubiwizz/">Ubiwizz - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/configuration/overview/">Configuring Home Assistant - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/marytts/">MaryTTS - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sensor.xiaomi_aqara/">Xiaomi Sensor - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/datetime.mqtt/">MQTT Date/Time - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/weatherkit/">Apple WeatherKit - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/switch.mqtt/">MQTT Switch - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/google_air_quality/">Google Air Quality - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/pse/">Puget Sound Energy (PSE) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/generic/">Generic Camera - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/mullvad/">Mullvad VPN - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/blink/">Blink - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/climate/air_purifiers_humidifiers/">Air purifiers &amp; humidifiers integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/remote_rpi_gpio/">Raspberry Pi Remote GPIO - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/progettihwsw/">ProgettiHWSW Automation - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/simplisafe/">SimpliSafe - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/coinbase/">Coinbase - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/madeco/">Madeco - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/xiaomi_aqara/">Xiaomi Gateway (Aqara) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/google_sheets/">Google Sheets - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/presence_location/">Presence &amp; location integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/tools/check_config/">check_config - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/bitvis/">Bitvis Power Hub - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/automation/building-blocks/">Building blocks in automations and scripts - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/epic_games_store/">Epic Games Store - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/samsung_infrared/">Samsung Infrared - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/zbox_hub/">Z-Box Hub - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/temper/">TEMPer - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/smartyplants/">SmartyPlants - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/feedreader/">Feedreader - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/thermobeacon/">ThermoBeacon - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/emulated_hue/">Emulated Hue - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/button.mqtt/">MQTT button - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/netgear/">NETGEAR - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/itach/">Global Caché iTach TCP/IP to IR - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/illuminance/">Illuminance - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ambient_station/">Ambient Weather Station - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/openerz/">Open ERZ - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/nilu/">Norwegian Institute for Air Research (NILU) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/airvisual/">AirVisual Cloud - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/chacon_dio/">Chacon DiO - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/hexaom/">Hexaom Hexaconnect - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/xiaomi_ble/">Xiaomi BLE - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/balay/">Balay - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/mochad/">Mochad - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sleepiq/">SleepIQ - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/daikin_infrared/">Daikin Infrared - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/picnic/">Picnic - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/frankever/">FrankEver - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/backup/">Backup - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ourgroceries/">OurGroceries - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/atag/">Atag - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/blueprint/schema/">About the blueprint schema - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/energyzero/">EnergyZero - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/kira/">Kira - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/homeassistant_sky_connect/">Home Assistant Connect ZBT-1 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/pterodactyl/">Pterodactyl - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/intesishome/">IntesisHome - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/nut/">Network UPS Tools (NUT) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/havana_shade/">Havana Shade - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/templating/errors/">Troubleshooting template errors - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/rainforest_raven/">Rainforest RAVEn - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ffmpeg/">FFmpeg - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/energy/ev_charging/">EV charging integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/nature_remo/">Nature Remo - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/history/">History - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/upcloud/">UpCloud - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sensoterra/">Sensoterra - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/">Integrations - devices and services that work with Home Assistant - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/namecheapdns/">Namecheap DynamicDNS - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/plugwise/">Plugwise - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/soundtouch/">Bose SoundTouch - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/switch/">Switch - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/cloudflare_r2/">Cloudflare R2 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/irm_kmi/">IRM KMI Weather Belgium - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ping/">Ping (ICMP) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/transport_nsw/">Transport NSW - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/lg_soundbar/">LG Soundbars - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/infrared/">Infrared - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/huum/">Huum - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/dlink/">D-Link Wi-Fi Smart Plugs - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/pets/">Pets integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/bugu/">Bugu - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/co2signal/">Electricity Maps - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/holiday/">Holiday - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/toon/">Toon - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tibber/">Tibber - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/edifier_infrared/">Edifier Infrared - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/arest/">aREST - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/vitesy/">Vitesy - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/yolink/">YoLink - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/e3dc/">E3/DC - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/trafikverket_train/">Trafikverket Train - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/bge/">Baltimore Gas and Electric (BGE) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/purpleair/">PurpleAir - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sensereo/">Sensereo - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/atome/">Atome Linky - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/fivem/">FiveM - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aep_texas/">AEP Texas - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/steam_online/">Steam - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/snoo/">Happiest Baby Snoo - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/rabbitair/">Rabbit Air - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/comfee/">Comfee - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/yamaha_musiccast/">MusicCast - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/vehicles_transport/">Vehicles &amp; transport integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ecovacs/">Ecovacs - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/rtorrent/">rTorrent - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/govee_ble/">Govee Bluetooth - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/alert/">Alert - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/thinkingcleaner/">Thinking Cleaner - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/dormakaba_dkey/">Dormakaba dKey - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/trimlight/">Trimlight - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/upb/">Universal Powerline Bus (UPB) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/create_wake_word/">Wake words for Assist - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/google_drive/">Google Drive - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ridwell/">Ridwell - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/comelit/">Comelit SimpleHome - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/best_practices/">Best practices with Assist - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/mvglive/">MVG - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ign_sismologia/">IGN Sismología - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aqvify/">Aqvify - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/vagner_pool/">VÁGNER POOL - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/torque/">Torque - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/luxaflex/">Luxaflex - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/lock/">Lock - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/syslog/">Syslog - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/dropbox/">Dropbox - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/presence_location/network_presence/">Network presence integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/bitcoin/">Bitcoin - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/linode/">Linode - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/control4/">Control4 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/troubleshooting_the_s3_box/">Troubleshooting the ESP32-S3-BOX-3 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/vermont_castings/">Vermont Castings - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/seven_segments/">Seven Segments OCR - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/deako/">Deako - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ultraloq/">Ultraloq - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/besen/">Besen - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/emulated_roku/">Emulated Roku - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/tonewinner/">Tonewinner - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/analytics/">Analytics - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/chirpstack/">ChirpStack - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aerosmart/">aerosmart - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/templating/dates-and-times/">Working with dates and times - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/ifttt/">IFTTT - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/mpd/">Music Player Daemon (MPD) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/google_assistant_sdk/">Google Assistant SDK - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/fronius/">Fronius - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/triggercmd/">TRIGGERcmd - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sensorpush_cloud/">SensorPush Cloud - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/dacia/">Dacia - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/synology_dsm/">Synology DSM - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/monessen/">Monessen - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/scl/">Seattle City Light (SCL) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sensecap_lorawan/">SenseCAP - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/freebox/">Freebox - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/flo/">Flo - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/anova/">Anova - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/media_source/">Media source - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/eufylife_ble/">EufyLife - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/entur_public_transport/">Entur - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/indianamichiganpower/">Indiana Michigan Power - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/digital_ocean/">Digital Ocean - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/webostv/">LG webOS TV - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/uk_transport/">UK Transport - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/marantz_infrared/">Marantz Infrared - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/concord232/">Concord232 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/shelly/">Shelly - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/xiaomi_miio/">Xiaomi Home - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/zwave_me/">Z-Wave.Me - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/music_assistant/">Music Assistant - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/comed_hourly_pricing/">ComEd Hourly Pricing - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/inkbird/">INKBIRD - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/voip/">Voice over IP - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/random/">Random - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/kiwi/">KIWI - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/agent_dvr/">Agent DVR - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/overseerr/">Seerr - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/smart_home/">Smart Home - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/invicta/">Invicta - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/libre_hardware_monitor/">Libre Hardware Monitor - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/number/">Number - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/homekit/">HomeKit Bridge - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/london_underground/">London Underground - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/panasonic_bluray/">Panasonic Blu-Ray Player - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/myuplink/">myUplink - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/smlight/">SMLIGHT SLZB - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/niko_home_control/">Niko Home Control - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/security_safety/">Security &amp; safety integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/waterfurnace/">WaterFurnace - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/yale_home/">Yale Home - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/advantage_air/">Advantage Air - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/iotawatt/">IoTaWatt - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/cert_expiry/">Certificate Expiry - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/helpers/">Helpers integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/artsound/">ArtSound - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/templating/syntax/">Template syntax - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/abode/">Abode - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sugar_valley/">Sugar Valley - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/apcupsd/">APC UPS Daemon - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/hi_kumo/">Hitachi Hi Kumo - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/ai_voice/ai_models/">AI models integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/monoprice/">Monoprice 6-Zone Amplifier - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/xeoma/">Xeoma - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/peco_opower/">PECO Energy Company (PECO) - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/notion/">Notion - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/lighting/lighting_systems/">Lighting systems integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/openalpr_cloud/">OpenALPR Cloud - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/grandstream_home/">Grandstream Home - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/demo/">Demo - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/cisco_ios/">Cisco IOS - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/vesync/">VeSync - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/yardian/">Yardian - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/sleep_as_android/">Sleep as Android - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/transmission/">Transmission - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/screenaway/">ScreenAway - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/kraken/">Kraken - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/automation/">Automating Home Assistant - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/elv/">ELV PCA - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/security_safety/alarm_systems/">Alarm systems integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/vehicles_transport/bikes_scooters/">Bikes &amp; scooters integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/notify_events/">Notify.Events - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/switchbot_cloud/">SwitchBot Cloud - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/templating/">Templating - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/aep_ohio/">AEP Ohio - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/fritzbox_callmonitor/">FRITZ!Box Call Monitor - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/fail2ban/">Fail2Ban - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/channels/">Channels - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/route53/">AWS Route53 - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/drop_connect/">DROP - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/arcam_fmj/">Arcam FMJ Receivers - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/voice_control/">Assist - Talk to your smart home with Home Assistant - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/overkiz/">Overkiz - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/rhasspy/">Rhasspy - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/myneomitis/">MyNeomitis - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/open_meteo/">Open-Meteo - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/category/hubs_protocols/wireless_protocols/">Wireless protocols integrations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/pocketcasts/">Pocket Casts - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/google_mail/">Google Mail - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/mutesync/">mutesync - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/foobot/">Foobot - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/blueprint/tutorial/">Creating an automation blueprint - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/neopool/">NeoPool - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/raspberry_pi/">Raspberry Pi - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/baidu/">Baidu - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/zhong_hong/">ZhongHong - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/integrations/vlc_telnet/">VLC media player via Telnet - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/configuration/platform_options">Entity integration platform options - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/organizing/labels">Labels - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/configuration/iot-class">IoT class - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/automation/troubleshooting">Troubleshooting automations - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/glossary">Glossary - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/automation/trigger">Automation triggers - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/organizing/floors">Floors - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/tools/quick-search">Quick search - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/configuration/long-term-statistics">Long-term statistics - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/configuration/state_object">State and state object - Home Assistant</a> · 文档</li>
+<li><a href="https://www.home-assistant.io/docs/energy/solar-panels">Integrating your solar panels - Home Assistant</a> · 文档</li>
+<li><a href="https://github.com/trudenboy/sendspin-bt-bridge">sendspin-bt-bridge</a> · 仓库 · 作者：trudenboy</li>
+<li><a href="https://github.com/robsonfelix/robsonfelix-hass-addons">robsonfelix-hass-addons</a> · 仓库 · 作者：robsonfelix</li>
+<li><a href="https://github.com/DAB-LABS/smart-sniffer">smart-sniffer</a> · 仓库 · 作者：DAB-LABS</li>
+<li><a href="https://github.com/shuette42/ecoflow-energy-ha">ecoflow-energy-ha</a> · 仓库 · 作者：shuette42</li>
+<li><a href="https://github.com/HA-Update-Manager/ha-update-manager">ha-update-manager</a> · 仓库 · 作者：HA-Update-Manager</li>
+<li><a href="https://github.com/PaulBiod/ha-esphome-smart-updater">ha-esphome-smart-updater</a> · 仓库 · 作者：PaulBiod</li>
+<li><a href="https://github.com/ucxn/Mi-Stat_Max">Mi-Stat_Max</a> · 仓库 · 作者：ucxn</li>
+<li><a href="https://github.com/carsten19/carstensworld">carstensworld</a> · 仓库 · 作者：carsten19</li>
+<li><a href="https://github.com/bjrnptrsn/climate_group_helper">climate_group_helper</a> · 仓库 · 作者：bjrnptrsn</li>
+<li><a href="https://github.com/luuquangvu/tutorials">tutorials</a> · 仓库 · 作者：luuquangvu</li>
+<li><a href="https://github.com/jonducrou/ha_visualiser">ha_visualiser</a> · 仓库 · 作者：jonducrou</li>
+<li><a href="https://github.com/martinville/solarsynkv3">solarsynkv3</a> · 仓库 · 作者：martinville</li>
+<li><a href="https://github.com/Darkdragon14/ha-access-control-manager">ha-access-control-manager</a> · 仓库 · 作者：Darkdragon14</li>
+<li><a href="https://github.com/AlexeiakaTechnik/Integrating-Dahua-Cameras-CCTV-System-in-Home-Assistant">Integrating-Dahua-Cameras-CCTV-System-in-Home-Assistant</a> · 仓库 · 作者：AlexeiakaTechnik</li>
+<li><a href="https://github.com/PasevSU/homeassistant">homeassistant</a> · 仓库 · 作者：PasevSU</li>
+<li><a href="https://github.com/smkrv/ha-text-ai">ha-text-ai</a> · 仓库 · 作者：smkrv</li>
+<li><a href="https://github.com/isystemsautomation/homemaster-dev">homemaster-dev</a> · 仓库 · 作者：isystemsautomation</li>
+<li><a href="https://github.com/Flo-R1der/ambientika-smart_4_home-assistant">ambientika-smart_4_home-assistant</a> · 仓库 · 作者：Flo-R1der</li>
+<li><a href="https://github.com/KartoffelToby/better_thermostat">better_thermostat</a> · 仓库 · 作者：KartoffelToby</li>
+<li><a href="https://github.com/jseidl/magic-areas">magic-areas</a> · 仓库 · 作者：jseidl</li>
+<li><a href="https://github.com/dennisschroeder/khome">khome</a> · 仓库 · 作者：dennisschroeder</li>
+<li><a href="https://github.com/dornquast/home-assistant-watering">home-assistant-watering</a> · 仓库 · 作者：dornquast</li>
+<li><a href="https://github.com/PacktPublishing/Building-Smart-Home-Automation-Solutions-with-Home-Assistant">Building-Smart-Home-Automation-Solutions-with-Home-Assistant</a> · 仓库 · 作者：PacktPublishing</li>
+<li><a href="https://github.com/heinemannj/home-assistant-config">home-assistant-config</a> · 仓库 · 作者：heinemannj</li>
+<li><a href="https://ijsrem.com/download/development-of-an-ai-powered-virtual-personal-assistant-for-smart-homes?wpdmdl=46172&amp;refresh=67e5eb7b4b8a71743121275">Development of an AI-Powered Virtual Personal Assistant for Smart Homes</a> · 论文 · 作者：R G VELUMANI</li>
+<li><a href="https://www.ewadirect.com/proceedings/ace/article/view/28757/pdf">AI Voice Assistant Interaction Limitations in Smart Homes and Optimization Strategies</a> · 论文 · 作者：Xiaoyu A. Zheng</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="进阶">进阶</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.home-assistant.io/integrations/llm">LLM - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/ollama">Ollama - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/conversation">Conversation - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/ai_task">AI Task - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/anthropic">Anthropic - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/category/ai_voice">AI &amp; voice integrations - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/area">Area card - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/alert">Alert card - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/badges">Badges - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/stt">Speech-to-text (STT) - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/tts">Text-to-speech (TTS) - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/piper">Piper - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/voice_control/apple">Assist on Apple devices - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/whisper">Whisper - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/wyoming">Wyoming Protocol - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/voicerss">VoiceRSS - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/voice_control/aliases">Aliases - entity, area, and floor - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/voice_control/android">Assist on Android - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/google_generative_ai_conversation">Google Gemini - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/map">Map card - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/date">Date card - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/grid">Grid card - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/tile">Tile card - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/cards">Dashboard cards - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/clock">Clock card - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/gauge">Gauge card - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/light">Light card - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/views">Dashboard views - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/dashboards/button">Button card - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://github.com/je-empty/IntentCP">IntentCP</a> · 仓库 · 作者：je-empty</li>
+<li><a href="https://esphome.io/cookbook/bme280_environment/">BME280 Environment - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://esphome.io/cookbook/leak-detector-m5stickc/">ESP32 Water Leak Detector (with notification) - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://esphome.io/guides/getting_started_hassio/">Getting Started with ESPHome - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://esphome.io/cookbook/infostrip/">Infostripe - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://www.home-assistant.io/getting-started/onboarding_dashboard/">Introduction to dashboards - Home Assistant</a> · 课程 · 作者：Home Assistant</li>
+<li><a href="https://esphome.io/cookbook/power_meter/">Non-Invasive Power Meter - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://esphome.io/cookbook/sonoff-fishpond-pump/">Sonoff Fish Pond Pump - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://esphome.io/cookbook/display_time_temp_oled/">Time &amp; Temperature on OLED Display - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://www.home-assistant.io/getting-started/integration/">Tutorial: Add your first integration - Home Assistant</a> · 课程 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/getting-started/automation/">Tutorial: Create your first automation - Home Assistant</a> · 课程 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/getting-started/presence-detection/">Tutorial: Set up presence detection with your phone - Home Assistant</a> · 课程 · 作者：Home Assistant</li>
+<li><a href="https://esphome.io/cookbook/garage-door/">Simple Garage Door - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://github.com/patrickcollins12/esphome-fan-controller">patrickcollins12/esphome-fan-controller: ESPHome Fan Controller</a> · 仓库 · 作者：Авторы проекта</li>
+<li><a href="https://github.com/chatziko/audioengine-a5-controller/">chatziko/audioengine-a5-controller: Embedded controller for Audioengine A5+</a> · 仓库 · 作者：Авторы проекта</li>
+<li><a href="https://esphome.io/automations/actions/">Actions, Triggers, Conditions - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://www.home-assistant.io/docs/templating/tutorial-battery-alerts/">Tutorial: Get notified when a device needs a new battery - Home Assistant</a> · 课程 · 作者：Home Assistant</li>
+<li><a href="https://github.com/rmooreID/Home-Assistant-Appliance-Monitor/">rmooreID/Home-Assistant-Appliance-Monitor</a> · 仓库 · 作者：Авторы проекта</li>
+<li><a href="https://www.home-assistant.io/docs/templating/tutorial-average-temperature/">Tutorial: Show the average home temperature on your dashboard - Home Assistant</a> · 课程 · 作者：Home Assistant</li>
+<li><a href="https://github.com/bruxy70/Home-Assistant-ESPHome-Weather-Station">bruxy70/Home-Assistant-ESPHome-Weather-Station</a> · 仓库 · 作者：Авторы проекта</li>
+<li><a href="https://github.com/bruxy70/Irrigation-with-display">bruxy70/Irrigation-with-display: Garden irrigation based on Sonoff 4ch, with built-in Nextion display</a> · 仓库 · 作者：Авторы проекта</li>
+<li><a href="https://github.com/ingbenna/AZ-Touch_esphome_thermostat/">ingbenna/AZ-Touch_esphome_thermostat: Little thermostat based on AZ-Touch hardware and esphome</a> · 仓库 · 作者：Авторы проекта</li>
+<li><a href="https://learn.adafruit.com/integrating-adafruit-io-with-home-assistant/overview">Overview | Integrating Home Assistant with Adafruit IO | Adafruit Learning System</a> · 课程 · 作者：Adafruit</li>
+<li><a href="https://learn.adafruit.com/pyportal-mqtt-sensor-node-control-pad-home-assistant/overview">Overview | PyPortal MQTT Sensor Node/Control Pad for Home Assistant | Adafruit Learning System</a> · 课程 · 作者：Adafruit</li>
+<li><a href="https://esphome.io/automations/templates/">Templates - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://esphome.io/cookbook/lvgl/">LVGL: Tips and Tricks - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://github.com/Gio-dot/Washing-Machine-Sonoff-Pow-R2-Esphome">GitHub - gio-dot/Washing-Machine-Sonoff-Pow-R2-Esphome · GitHub</a> · 仓库 · 作者：Авторы проекта</li>
+<li><a href="https://esphome.io/guides/setting_up_rmt_devices/">Setting up RMT Devices</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://esphome.io/guides/yaml/">YAML Configuration in ESPHome</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://esphome.io/cookbook/lambda_magic/">Lambda Magic - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+<li><a href="https://esphome.io/cookbook/mitsubishi_cn105_remote_temp/">Remote sensor with Mitsubishi CN105 heatpump - ESPHome - Smart Home Made Simple</a> · 课程 · 作者：ESPHome</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="专家">专家</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.home-assistant.io/docs/energy/faq">Frequently Asked Questions about home energy management - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/energy/gas">Integrating your gas usage - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/docs/energy/battery">Integrating your home batteries - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://arxiv.org/abs/2611.35363">Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes</a> · 论文 · 作者：Tianle Hu</li>
+<li><a href="https://arxiv.org/abs/2611.23070">PAIR: Bringing Household Robots into the Smart Home</a> · 论文 · 作者：Junseong Pyo</li>
+<li><a href="https://arxiv.org/abs/2608.30738">Not All Fallbacks Are Failures: Understanding and Recovering from Fallbacks in Mobile Voice Assistants</a> · 论文 · 作者：Phillip Schneider</li>
+<li><a href="https://arxiv.org/abs/2512.10257">Reject or Not?: A Benchmark for Voice Assistant Query Rejection in Smart Home Scenario and an Improved Method Based on LLMs</a> · 论文 · 作者：Huichao Men</li>
+<li><a href="https://arxiv.org/abs/2507.10859">MultiVox: A Benchmark for Evaluating Voice Assistants for Multimodal Interactions</a> · 论文 · 作者：Ramaneswaran Selvakumar</li>
+<li><a href="https://www.home-assistant.io/docs/energy/water">Integrating your water usage - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/power">Power - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/opower">Opower - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/battery">Battery - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/energyid">EnergyID - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/powerfox">Powerfox Cloud - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/solarlog">Solar-Log - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/solarman">Solarman - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/osoenergy">OSO Energy - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/powerwall">Tesla Powerwall - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://www.home-assistant.io/integrations/rpi_power">Raspberry Pi Power Supply Checker - Home Assistant</a> · 文档 · 作者：Home Assistant</li>
+<li><a href="https://arxiv.org/abs/2506.12992">SmartHome-Bench: A Comprehensive Benchmark for Video Anomaly Detection in Smart Homes Using Multi-Modal Large Language Models</a> · 论文 · 作者：Xinyi Zhao</li>
+<li><a href="https://arxiv.org/abs/2601.02391">WearVox: An Egocentric Multichannel Voice Assistant Benchmark for Wearables</a> · 论文 · 作者：Zhaojiang Lin</li>
+<li><a href="https://arxiv.org/abs/2502.12923">On-Device LLMs for Home Assistant: Dual Role in Intent Detection and Response Generation</a> · 论文 · 作者：Rune Birkmose</li>
+<li><a href="https://arxiv.org/abs/2501.09645">CarMem: Enhancing Long-Term Memory in LLM Voice Assistants through Category-Bounding</a> · 论文 · 作者：Johannes Kirmayr</li>
+<li><a href="https://huggingface.co/papers/2511.12841">SoK: Synthesizing Smart Home Privacy Protection Mechanisms Across Academic Proposals and Commercial Documentations</a> · 论文 · 作者：Shuning Zhang</li>
+<li><a href="https://arxiv.org/abs/2410.17196">VoiceBench: Benchmarking LLM-Based Voice Assistants</a> · 论文 · 作者：Yiming Chen</li>
+<li><a href="https://arxiv.org/abs/2410.02678">Distilling an End-to-End Voice Assistant Without Instruction Training Data</a> · 论文 · 作者：William Held</li>
+<li><a href="https://arxiv.org/abs/2403.09043">How do Older Adults Set Up Voice Assistants? Lessons Learned from a Deployment Experience for Older Adults to Set Up Standalone Voice Assistants</a> · 论文 · 作者：Chen Chen</li>
+<li><a href="https://arxiv.org/abs/2111.04418">A Survey of Human Activity Recognition in Smart Homes Based on IoT Sensors Algorithms: Taxonomies, Challenges, and Opportunities with Deep Learning</a> · 论文 · 作者：Damien Bouchabou</li>
+<li><a href="https://arxiv.org/abs/2111.12158">Using Language Model to Bootstrap Human Activity Recognition Ambient Sensors Based in Smart Homes</a> · 论文 · 作者：Damien Bouchabou</li>
+<li><a href="https://arxiv.org/abs/2305.09802">Sasha: Creative Goal-Oriented Reasoning in Smart Homes with Large Language Models</a> · 论文 · 作者：Evan King</li>
+<li><a href="https://arxiv.org/abs/2307.01622">Renewable energy management in smart home environment via forecast embedded scheduling based on Recurrent Trend Predictive Neural Network</a> · 论文 · 作者：Mert Nakıp</li>
+<li><a href="https://arxiv.org/abs/2111.03756">Understanding Barriers and Design Opportunities to Improve Healthcare and QOL for Older Adults through Voice Assistants</a> · 论文 · 作者：Chen Chen</li>
+<li><a href="https://arxiv.org/abs/2307.07723">Screen or No Screen? Lessons Learnt from a Real-World Deployment Study of Using Voice Assistants With and Without Touchscreen for Older Adults</a> · 论文 · 作者：Chen Chen</li>
+<li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0355599">IoT-enabled smart home activity classification using BiLSTM and attention mechanisms</a> · 论文 · 作者：Pradhan SK</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+<h2 id="未分级">未分级</h2>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">切换难度</a> · <a href="index.html">其他技能</a></p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=iGUdMke-Ao4">Smart Home Automation: The Ultimate Beginner's Guide</a> · 视频 · 作者：yoyoTech</li>
+<li><a href="https://www.youtube.com/watch?v=qbj8vi_bweQ">Easy &amp; Effective: The Best 5 Home Assistant Automations for Beginners</a> · 视频 · 作者：Smart Home Junkie</li>
+<li><a href="https://www.youtube.com/watch?v=nETF43QJebA">YAML Basics // Level Up Your Home Assistant Skills</a> · 视频 · 作者：This Smart House</li>
+<li><a href="https://www.youtube.com/watch?v=oWXqHHlosVc">Simple Automations in Home Assistant – Install Node-RED – Here’s How!</a> · 视频 · 作者：CTech&amp;Media English</li>
+<li><a href="https://www.youtube.com/watch?v=s3r_42caK8I">How To Use Home Assistant Automations, Scene and Scripts!</a> · 视频 · 作者：Everything Smart Home</li>
+<li><a href="https://www.youtube.com/watch?v=usg8cB8sd8E">How To Use Timers To Build Reliable Automations in Home Assistant</a> · 视频 · 作者：Smart Home Junkie</li>
+<li><a href="https://www.youtube.com/watch?v=Pgt09s7OCaQ">5 Home Assistant Integrations I Can’t Live Without (2026)</a> · 视频 · 作者：Automation Addict</li>
+<li><a href="https://www.youtube.com/watch?v=qiPCFy2blWs">HS385 Home automation and Home Assistant simply explained</a> · 视频 · 作者：Haxby_Shed</li>
+<li><a href="https://www.youtube.com/watch?v=uxUlScaaxss">5 Home Assistant Tips You Are Probably Not Using Yet</a> · 视频 · 作者：Automation Addict</li>
+<li><a href="https://www.youtube.com/watch?v=qSnagBI3sVk">Home Assistant Automations Made Simple: (Beginner's Blueprint)</a> · 视频 · 作者：Daniel Barczak</li>
+<li><a href="https://www.youtube.com/watch?v=SGlkzKvJ96s">Home Assistant Automation Tutorial - Komplett &amp; verständlich erklärt 🦸‍♂️</a> · 视频 · 作者：simon42</li>
+<li><a href="https://www.youtube.com/watch?v=lVOOoND5Fbw">Easy Smart Home Automations For Home Assistant That Anyone Can Master!</a> · 视频 · 作者：Byte of Geek</li>
+<li><a href="https://www.youtube.com/watch?v=FfhHyEl_Dgg">Tips and techniques for better Home Assistant automations</a> · 视频 · 作者：Home Automation Guy</li>
+<li><a href="https://www.youtube.com/watch?v=N9S7rAP38KE">Introduction to Home Assistant Automations</a> · 视频 · 作者：Smart Home Addict</li>
+<li><a href="https://www.youtube.com/watch?v=akXurmGJ7oU">5 awesome home automations I use every day</a> · 视频 · 作者：Home Automation Guy</li>
+<li><a href="https://www.youtube.com/watch?v=pC-VBly1Y00">How to Build the PERFECT Home Assistant Dashboard!</a> · 视频 · 作者：Smart Home Solver</li>
+<li><a href="https://www.youtube.com/watch?v=oG8oRUcMbRo">Home Assistant Dashboards for Beginners in 2025 (+ custom cards)</a> · 视频 · 作者：Make It Work</li>
+<li><a href="https://www.youtube.com/watch?v=i72K1wyuTfg">Which Home Assistant install is right for you?</a> · 视频 · 作者：Home Automation Guy</li>
+<li><a href="https://www.youtube.com/watch?v=hho08ndqrOg">Top 7 overlooked Home Assistant automation trigger hacks</a> · 视频 · 作者：Smart Home Ideas</li>
+<li><a href="https://www.youtube.com/watch?v=R-WCebndcIc">Home Assistant Automation Intro</a> · 视频 · 作者：SlackerLabs</li>
+<li><a href="https://www.youtube.com/watch?v=EsFPaVeukEw">How To Build a Smart Home (101): The Ultimate Beginner's Guide to Home Automation</a> · 视频 · 作者：Automate Your Life</li>
+<li><a href="https://www.youtube.com/watch?v=LI3lhgOiZ-8">Home Assistant COMPLETE Beginners Guide</a> · 视频 · 作者：Paul Hibbert (Hibbert Home Tech)</li>
+<li><a href="https://www.youtube.com/watch?v=Uom2hZmc-qA">5 Home Assistant Automations For Better Smart Lights!</a> · 视频 · 作者：Everything Smart Home</li>
+<li><a href="https://www.youtube.com/watch?v=9PVBo0CtHz0">THIS Home Assistant Automation Integration Is Absolutely INCREDIBLE!</a> · 视频 · 作者：Byte of Geek</li>
+<li><a href="https://www.youtube.com/watch?v=FnB9uFPDIfo">Automatiseren met Home Assistant - zo doe je dat zonder stress!</a> · 视频 · 作者：Denie van Kleef</li>
+<li><a href="https://www.youtube.com/watch?v=PHr-JyMGsTc">NFC Tag based automations in Home Assistant | Android | iPhone</a> · 视频 · 作者：The Home Automation Project</li>
+<li><a href="https://www.youtube.com/watch?v=0ojMz1s3Y84">Home Assistant Always Knows When You're Home — Here's How to Set It Up</a> · 视频 · 作者：Smart Home Junkie</li>
+<li><a href="https://www.youtube.com/watch?v=SVbyc9AseqA">Home Assistant Automations versus Node-RED</a> · 视频 · 作者：Let's Automate</li>
+<li><a href="https://www.youtube.com/watch?v=n3rjTj7Mukg">Home Assistant Automations Explained in 5 Minutes (Beginner Tutorial)</a> · 视频 · 作者：Zyntra</li>
+<li><a href="https://www.youtube.com/watch?v=H_1sCUuRj8k">Home Assistant Automations for Beginners! (Scripts &amp; Scenes too)</a> · 视频 · 作者：Make It Work</li>
+<li><a href="https://www.youtube.com/watch?v=n9oj1An1U7c">New Home Assistant Installer on Proxmox! Running on a Beelink EQ mini Wildcat Lake Core 3 304</a> · 视频 · 作者：Simon Says Home Assistant</li>
+<li><a href="https://www.youtube.com/watch?v=eFVRy4b2CSE">How Trigger IDs will cleanup Your Home Assistant Automations! #TriggerIDs</a> · 视频 · 作者：IAMBUSCHI</li>
+<li><a href="https://www.youtube.com/watch?v=xnrod21mC9I">Home Assistant: Full Tutorial for Beginners</a> · 视频 · 作者：Cloud Explainers</li>
+<li><a href="https://www.youtube.com/watch?v=SuLPMxQUv0Q">Use Timers to build Reliable Automations in Home Assistant</a> · 视频 · 作者：SlackerLabs</li>
+<li><a href="https://www.youtube.com/watch?v=KXTs5_x_T5c">How to set up Automations in Home Assistant tutorial</a> · 视频 · 作者：Smart Home Junkie</li>
+<li><a href="https://www.youtube.com/watch?v=5OnhSDSpb-c">4 Weekend Projects to Elevate Your Home Assistant Setup</a> · 视频 · 作者：Byte of Geek</li>
+<li><a href="https://www.youtube.com/watch?v=WvrsEMmSfO4">Get Started with NFC Tags in Smart Home Automations</a> · 视频 · 作者：Michael Leen</li>
+<li><a href="https://www.youtube.com/watch?v=NPGviDCWf6A">How to Create Automations in Home Assistant (+ 5 You’ll Actually Use)</a> · 视频 · 作者：Rebecca Keys</li>
+<li><a href="https://www.youtube.com/watch?v=U-G1NxeD3Lo">One Year with Home Assistant: Tips &amp; Tricks &amp; What I Learned (HA Green)</a> · 视频 · 作者：TechMishka</li>
+<li><a href="https://www.youtube.com/watch?v=jXJcH0zqSqY">5 Home Assistant Automations We Actually Use!</a> · 视频 · 作者：Kiwi Smart Tech</li>
+<li><a href="https://www.youtube.com/watch?v=J9v8169lwXY">FIVE more STUNNING Home Assistant blueprints for FANTASTIC automations!</a> · 视频 · 作者：Byte of Geek</li>
+<li><a href="https://www.youtube.com/watch?v=8QKta7f5GI4">5 Home Assistant Automation Features You're Missing</a> · 视频 · 作者：Byte of Geek</li>
+<li><a href="https://www.youtube.com/watch?v=KXcwUdDqXXo">Beginners Guide to Node-RED in Home Assistant</a> · 视频 · 作者：Let's Automate</li>
+<li><a href="https://www.youtube.com/watch?v=Cv2IAiCFjCc">How I setup my Automations and Holiday Mode in Home Assistant</a> · 视频 · 作者：My Smart Home</li>
+<li><a href="https://www.youtube.com/watch?v=G0nUe95ThfY">Home Assistant Helpers: The Secret to Smarter Automations! Part 2</a> · 视频 · 作者：DIY Made Easy</li>
+<li><a href="https://www.youtube.com/watch?v=DaLMknlNwGY">Home Assistant and Claude: HA MCP Setup</a> · 视频 · 作者：Tolga Güldütuna</li>
+<li><a href="https://www.youtube.com/watch?v=sNmonuw4EHo">How to Combine BUTTONS and AUTOMATIONS in Home Assistant - Tutorial</a> · 视频 · 作者：Smart Home Junkie</li>
+<li><a href="https://www.youtube.com/watch?v=EZtHFyZEWok">Home Assistant Helpers: The Secret to Smarter Automations! Part 1</a> · 视频 · 作者：DIY Made Easy</li>
+<li><a href="https://www.youtube.com/watch?v=ZY1D1_IksVI">Beginner's Guide to Getting Started with Home Assistant (featuring Home Assistant Green!)</a> · 视频 · 作者：HiTech Life</li>
+<li><a href="https://www.youtube.com/watch?v=ylLDxozf6wI">Home Assistant Scripts: The Secret to Smarter Automations!</a> · 视频 · 作者：Tom's Smart Home</li>
+<li><a href="https://www.youtube.com/watch?v=2tRZ_WA8Xyc">How To Use HELPERS In Home Assistant - TUTORIAL</a> · 视频 · 作者：Smart Home Junkie</li>
+<li><a href="https://www.youtube.com/watch?v=CmOwy88fZlE">Home Assistant Automationen erklärt: Der komplette Beginner-Guide</a> · 视频 · 作者：Tristans Smartes Heim</li>
+<li><a href="https://www.youtube.com/watch?v=vD_xckjQxRk">Mastering Scripts in Home Assistant: A Comprehensive Guide</a> · 视频 · 作者：Smart Home Junkie</li>
+<li><a href="https://www.youtube.com/watch?v=0lv9TKxAENY">AI Agent for Home Assistant: Full Setup &amp; Demo</a> · 视频 · 作者：hometechfun</li>
+<li><a href="https://www.youtube.com/watch?v=gJFsZL5CTgM">Home automation that's private and local?! (Home Assistant Yellow)</a> · 视频 · 作者：Jeff Geerling</li>
+<li><a href="https://www.youtube.com/watch?v=aAgzNtb94lM">I Let Claude Build My Home Assistant Automations</a> · 视频 · 作者：Smart Life</li>
+<li><a href="https://www.youtube.com/watch?v=Hx2jWnGLGx0">20 Automations you’ll want to copy in your Smart Home</a> · 视频 · 作者：Smart Home Solver</li>
+<li><a href="https://www.youtube.com/watch?v=S6bDWcQ_xgU">I Let AI Build My Home Assistant Dashboard Without the AI Slop</a> · 视频 · 作者：Martin Argalaš</li>
+<li><a href="https://www.youtube.com/watch?v=-3kdTtP7-d4">I Let an AI Rebuild My Smart Home From 16,000 km Away</a> · 视频 · 作者：Lars Klint</li>
+<li><a href="https://www.youtube.com/watch?v=igqvm4dImfI">Claude vs OpenAI vs OpenCode: Who Builds the Best Home Assistant Dashboard?</a> · 视频 · 作者：Smart Life</li>
+<li><a href="https://www.youtube.com/watch?v=XxrsBZN9Wtg">Home Assistant Setup: AI Control for Your Smart Home with Tuya</a> · 视频 · 作者：RaspBerry Pi Made Easy</li>
+<li><a href="https://www.youtube.com/watch?v=ndutc4hwc-k">I'm Building an AI Desk Robot for Home Assistant</a> · 视频 · 作者：Lazy Tech Geek</li>
+<li><a href="https://www.youtube.com/watch?v=7OFHlTs8t3I">5 Home Assistant Automations I Actually Use Every Day</a> · 视频 · 作者：Scott's Tek</li>
+<li><a href="https://www.youtube.com/watch?v=hskY2qQ2LAs">Home Assistant 2026.7 Beta: The Automation Editor Just Changed Everything</a> · 视频 · 作者：Smart Home Junkie</li>
+<li><a href="https://www.youtube.com/watch?v=Y2_pRvhSaw0">Integrate Home Assistant with Ollama for seriously powerful local AI in your home</a> · 视频 · 作者：The Smart Workshop</li>
+<li><a href="https://www.youtube.com/watch?v=2ukCKTiFskA">The Home Assistant Voice Guide I Wish I Had From Day One</a> · 视频 · 作者：Tom's Smart Home</li>
+<li><a href="https://www.youtube.com/watch?v=zr48wGUjle8">ULTIMATE Home Assistant Beginner’s Guide!</a> · 视频 · 作者：Michael Leen</li>
+<li><a href="https://www.youtube.com/watch?v=axP6V465UAE">Home Assistant + AI via MCP: Setup, Capabilities, and Limitations</a> · 视频 · 作者：Alex Kvazis - технологии умного дома</li>
+<li><a href="https://www.youtube.com/watch?v=XbSTRweCcg8">🚀 Build Home Assistant Automations in Seconds! with AI 🤖</a> · 视频 · 作者：Smart Home Australia</li>
+<li><a href="https://www.youtube.com/watch?v=_UNJx4otboY">Home Assistant AI Voice Calls: My House Calls My iPhone</a> · 视频 · 作者：Teach Me Smart Life</li>
+<li><a href="https://www.youtube.com/watch?v=eBTRwECvjQY">Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)</a> · 视频 · 作者：Lazy Tech Geek</li>
+<li><a href="https://www.youtube.com/watch?v=-mWTsfPj8X8">I Scanned My House and Told AI to Build a Home Assistant 3D Floor Plan</a> · 视频 · 作者：Hollywood David</li>
+<li><a href="https://www.youtube.com/watch?v=4_5TQh9_yBs">HACS Integration: AI Automation Suggester for Home Assistant</a> · 视频 · 作者：Simon Says Home Assistant</li>
+<li><a href="https://www.youtube.com/watch?v=k02P5nghmfs">your home automation SUCKS!!</a> · 视频 · 作者：NetworkChuck</li>
+<li><a href="https://www.youtube.com/watch?v=rAZ3Hpvqb3I">Home Assistant setup: A step by step guide for beginners</a> · 视频 · 作者：Rebecca Keys</li>
+<li><a href="https://www.youtube.com/watch?v=ivoYNd2vMR0">Home Assistant AI Tutorial | Gemini + TTS Welcome Home &amp; Doorbell Person Description</a> · 视频 · 作者：Smart Home Junkie</li>
+<li><a href="https://www.youtube.com/watch?v=F7cMMCpVONc">Local AI Agent for Home Assistant — No Cloud, No Subscription</a> · 视频 · 作者：Kenneth Zhang</li>
+<li><a href="https://www.youtube.com/watch?v=R0TXkMXJDgk">Home Assistant FINALLY lets you use AI natively</a> · 视频 · 作者：Technithusiast</li>
+<li><a href="https://www.youtube.com/watch?v=iJJ3jUDh5bE">The Ultimate Home Assistant AI Agent: ha mcp &amp; OpenCode Setup Guide</a> · 视频 · 作者：hometechfun</li>
+<li><a href="https://www.youtube.com/watch?v=0uHbGumqQn8">Home Assistant + Claude AI: YAML Analysis, Error Detection, and Automation Creation</a> · 视频 · 作者：Alex Kvazis - технологии умного дома</li>
+<li><a href="https://www.youtube.com/watch?v=i1083cCR2CI">5 Home Assistant Beginner MISTAKES to Avoid!</a> · 视频 · 作者：Everything Smart Home</li>
+<li><a href="https://www.youtube.com/watch?v=Fbfq5-3qpso">Set Up Local AI with Home Assistant Using Ollama | Voice Assistant with Attitude!</a> · 视频 · 作者：DB Tech</li>
+<li><a href="https://www.youtube.com/watch?v=Z4gvkmJ8q48">Ultimate Home Assistant Beginner’s Guide!</a> · 视频 · 作者：Smart Home Solver</li>
+<li><a href="https://www.youtube.com/watch?v=Tk12gOkOdb4">11 Essential Tips For Home Assistant Beginners!</a> · 视频 · 作者：Everything Smart Home</li>
+<li><a href="https://www.youtube.com/watch?v=dzdWBId8fCI">Why you should be using Home Assistant in 2026</a> · 视频 · 作者：6 Months Later</li>
+<li><a href="https://www.youtube.com/watch?v=-IzyhLlGvd0">I Let AI Redesign My Home Assistant Dashboard in 30 Minutes</a> · 视频 · 作者：Smart Wired</li>
+<li><a href="https://www.youtube.com/watch?v=WYIqkPgGk4I">Hermes Agent + Home Assistant: Control Your Smart Home with AI - Tutorial</a> · 视频 · 作者：hometechfun</li>
+<li><a href="https://www.youtube.com/watch?v=wFsG-9-7JJQ">Home Assistant Voice + OpenAI Conversation Step-By-Step Guide (Part 2)</a> · 视频 · 作者：Lazy Tech Geek</li>
+<li><a href="https://www.youtube.com/watch?v=WduLaBVz208">BUILD, MAINTAIN, and TROUBLESHOOT Home Assistant with ha-mcp and your favorite AI.</a> · 视频 · 作者：mostlychris</li>
+<li><a href="https://www.youtube.com/watch?v=IUsloYjxdhM">Use Google Gemini AI for free in Home Assistant – Here's how!</a> · 视频 · 作者：CTech&amp;Media English</li>
+<li><a href="https://www.youtube.com/watch?v=1zaA6QlRScg">How I Control Home Assistant with Hermes Agent</a> · 视频 · 作者：Tailscale</li>
+<li><a href="https://www.youtube.com/watch?v=idWLTqgmJak">Homeassistant-ai/ha-mcp — Configure and automate Home Assistant with Claude, ChatGPT, and other AI's</a> · 视频 · 作者：Signal Coders</li>
+<li><a href="https://www.youtube.com/watch?v=UvrSZH1upx4">Home Assistant 2026.10: New Features, AI, Maps &amp; Easier Automations!</a> · 视频 · 作者：Smart Home Australia</li>
+</ul>
+<p><a href="#%E9%80%89%E6%8B%A9%E9%9A%BE%E5%BA%A6">返回难度选择</a></p>
+</article>
+</main>
+<footer class="site">
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
+  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
+  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
+  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+</footer>
+<button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="../../assets/site.js"></script>
+</body>
+</html>
