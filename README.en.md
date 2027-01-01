@@ -55,7 +55,7 @@ The [source files](resources/) under `resources/` generate the reading pages. Ch
 
 The initial collection is an import. Some links may be outdated, require an account or lead to paid material. Links point to the original publishers, who retain rights to their work.
 
-This repository is a third-party Chinese localization and is not affiliated with the upstream author. Localization scope and policies are documented in [REFERENCE.md](REFERENCE.md).
+This repository is a third-party Chinese localization and is not affiliated with the upstream author. Localization scope and policies are documented in [REFERENCE.md](REFERENCE.md). All 53,584 resource titles are also available in a [Chinese-English reference table](translations/README.md); skill pages themselves keep the original English titles.
 
 ## License
 

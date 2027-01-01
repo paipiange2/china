@@ -18,7 +18,7 @@
 
 - 默认文档为简体中文（`README.md`、`CONTRIBUTING.md` 等）；英文原版文档保留为 `README.en.md`、`CONTRIBUTING.en.md`，并在其中标注来源与许可证。
 - 站点生成脚本 `scripts/catalog.py` 已改为输出中文导航、难度等级与资源类型标签，资源数据中的 `type`、`level` 枚举值保持上游格式，便于与上游合并。
-- 技能名称（76 个）与主题说明已译为中文；资源标题属于第三方作品的原始名称，保留原文以便检索与溯源，不作改写。
+- 技能名称（76 个）与主题说明已译为中文；资源标题属于第三方作品的原始名称，资源页面保留原文以便检索与溯源，另在 [translations/titles-zh-en.csv](translations/titles-zh-en.csv) 提供全部 53,584 条标题的中英对照表（AI 辅助参考译文，由 `scripts/export_bilingual_titles.py` 生成），详见 [translations/README.md](translations/README.md)。
 - 第三方资源（教程、视频、论文、项目等）的版权归原作者所有，本仓库仅保留其标题与原始链接。
 - 本仓库的汉化修改同样遵循上游的 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 许可证，原版权声明与许可证全文保持不变。
 

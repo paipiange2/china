@@ -2,3 +2,5 @@
 __pycache__/
 .env
 .env.*
+translations/.title-cache.json
+translations/*.tmp
