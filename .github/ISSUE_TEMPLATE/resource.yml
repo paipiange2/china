@@ -1,28 +1,28 @@
-name: Suggest a resource
-description: Share a tutorial, paper, tool or other learning material.
+name: 推荐资源
+description: 分享教程、论文、工具或其他学习资料。
 body:
   - type: input
     id: link
     attributes:
-      label: Original URL
+      label: 原始 URL
     validations:
       required: true
   - type: input
     id: skill
     attributes:
-      label: Skill page or topic
-      placeholder: AG-201, MCP Servers & Workflow Automation
+      label: 技能页面或主题
+      placeholder: AG-201，MCP 服务器与工作流自动化
   - type: textarea
     id: outcome
     attributes:
-      label: What did you use it for?
-      description: Include prerequisites, difficulty, cost and sign-in requirements.
+      label: 你用它做了什么？
+      description: 请说明前置要求、难度、费用以及是否需要登录。
     validations:
       required: true
   - type: input
     id: affiliation
     attributes:
-      label: Your relationship to the publisher
-      placeholder: None, author, employee or sponsor
+      label: 你与发布者的关系
+      placeholder: 无、作者、员工或赞助商
     validations:
       required: true

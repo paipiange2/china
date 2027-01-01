@@ -1,20 +1,20 @@
-name: Report a catalog problem
-description: Report a broken link, duplicate or incorrect listing.
+name: 报告目录问题
+description: 报告失效链接、重复条目或错误的信息。
 body:
   - type: input
     id: location
     attributes:
-      label: Skill page and resource title
+      label: 技能页面与资源标题
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
-      label: What happened?
-      description: Include the error or explain the incorrect placement. Remove private details.
+      label: 发生了什么？
+      description: 请附上报错信息或说明归类为何不正确，并移除隐私细节。
     validations:
       required: true
   - type: input
     id: correction
     attributes:
-      label: Suggested correction or replacement URL
+      label: 建议的修正或替换 URL

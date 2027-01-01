@@ -1,11 +1,11 @@
-# ML & Research
+# 机器学习与研究
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Data Analytics, Excel, SQL & BI](ml-101.md) · 156 resources
-- [ML & Neural Networks Fundamentals](ml-201.md) · 2,245 resources
-- [LLM Engineering & Transformers](ml-301.md) · 2,278 resources
-- [AI for Science & Data Pipelines](ml-401.md) · 280 resources
-- [AI Research & Frontier Papers](ml-501.md) · 4,947 resources
+- [数据分析、Excel、SQL 与 BI](ml-101.md) · 156 个资源
+- [机器学习与神经网络基础](ml-201.md) · 2,245 个资源
+- [大模型工程与 Transformer](ml-301.md) · 2,278 个资源
+- [科学智能与数据管线](ml-401.md) · 280 个资源
+- [AI 研究与前沿论文](ml-501.md) · 4,947 个资源

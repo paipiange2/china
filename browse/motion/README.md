@@ -1,10 +1,10 @@
-# Motion Design
+# 动效设计
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Motion Principles & After Effects](md-101.md) · 355 resources
-- [CSS, Web & GSAP Animation](md-201.md) · 189 resources
-- [Remotion & Video-as-Code](md-301.md) · 118 resources
-- [AI Motion Graphics & Interactive Rive](md-401.md) · 224 resources
+- [动效原理与 After Effects](md-101.md) · 355 个资源
+- [CSS、网页与 GSAP 动画](md-201.md) · 189 个资源
+- [Remotion 与视频即代码](md-301.md) · 118 个资源
+- [AI 动态图形与交互式 Rive](md-401.md) · 224 个资源

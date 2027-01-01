@@ -1,9 +1,9 @@
-# Local & Edge AI
+# 本地与端侧 AI
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Local LLMs (Ollama, llama.cpp, LM Studio)](la-101.md) · 1,391 resources
-- [Fine-Tuning & LoRA on a Laptop](la-201.md) · 974 resources
-- [Phone & On-Device Mobile AI](la-301.md) · 765 resources
+- [本地大模型（Ollama、llama.cpp、LM Studio）](la-101.md) · 1,391 个资源
+- [笔记本上的微调与 LoRA](la-201.md) · 974 个资源
+- [手机与端侧移动 AI](la-301.md) · 765 个资源

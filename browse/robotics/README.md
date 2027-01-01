@@ -1,10 +1,10 @@
-# Robotics & Smart Home
+# 机器人与智能家居
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Home Assistant & Smart Home AI](rb-101.md) · 948 resources
-- [MQTT, Zigbee, Matter & Edge Vision](rb-201.md) · 344 resources
-- [Robotics Perception & Simulation](rb-301.md) · 989 resources
-- [Robot Navigation & Manipulation](rb-401.md) · 923 resources
+- [Home Assistant 与智能家居 AI](rb-101.md) · 948 个资源
+- [MQTT、Zigbee、Matter 与边缘视觉](rb-201.md) · 344 个资源
+- [机器人感知与仿真](rb-301.md) · 989 个资源
+- [机器人导航与操作](rb-401.md) · 923 个资源

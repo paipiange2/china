@@ -1,11 +1,11 @@
-# AI Foundations
+# AI 基础入门
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [AI Basics & Free Certificates](fd-101.md) · 302 resources
-- [Prompting & Context Design](fd-201.md) · 284 resources
-- [AI for Learning & Languages](fd-301.md) · 387 resources
-- [Productivity & Office Work](fd-401.md) · 376 resources
-- [Health, Fitness & Wellbeing](fd-501.md) · 281 resources
+- [AI 基础与免费证书](fd-101.md) · 302 个资源
+- [提示词与上下文设计](fd-201.md) · 284 个资源
+- [AI 助力学习与语言](fd-301.md) · 387 个资源
+- [效率与办公](fd-401.md) · 376 个资源
+- [健康、健身与身心福祉](fd-501.md) · 281 个资源

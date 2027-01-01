@@ -1,5 +1,5 @@
 {
-  "skill": "Local LLMs (Ollama, llama.cpp, LM Studio)",
+  "skill": "本地大模型（Ollama、llama.cpp、LM Studio）",
   "resources": [
     {
       "title": "llama.cpp/docs/models.md",

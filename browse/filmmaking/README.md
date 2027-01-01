@@ -1,11 +1,11 @@
-# AI Filmmaking
+# AI 影视制作
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Story, Script & Visual Look Dev](fm-101.md) · 252 resources
-- [AI Video Models (Kling, Veo, Sora, Seedance)](fm-201.md) · 681 resources
-- [AI Photo & Video Editing](fm-301.md) · 207 resources
-- [DaVinci Resolve & Finishing](fm-401.md) · 521 resources
-- [Open-Source Video & Audio Models](fm-501.md) · 485 resources
+- [故事、剧本与视觉风格开发](fm-101.md) · 252 个资源
+- [AI 视频模型（Kling、Veo、Sora、Seedance）](fm-201.md) · 681 个资源
+- [AI 图片与视频编辑](fm-301.md) · 207 个资源
+- [DaVinci Resolve 与成片输出](fm-401.md) · 521 个资源
+- [开源视频与音频模型](fm-501.md) · 485 个资源

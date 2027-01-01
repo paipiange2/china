@@ -1,7 +1,7 @@
-# Community guides
+# 社区指南
 
-[Write the first guide](../CONTRIBUTING.md#write-a-guide) · [Article template](TEMPLATE.md)
+[撰写第一篇指南](../CONTRIBUTING.md#撰写指南) · [文章模板](TEMPLATE.md)
 
-## Guides
+## 已收录指南
 
-No guides have been merged yet.
+目前还没有合并任何指南。

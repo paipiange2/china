@@ -1,25 +1,25 @@
-# What the reader will build
+# 读者将完成什么
 
-By [public name] · Skill [ID] · Tested [date and versions]
+作者：[公开署名] · 技能 [ID] · 测试环境 [日期与版本]
 
-## Result
+## 最终成果
 
-Describe the finished example and who it helps.
+描述完成后的示例，以及它能帮助哪些读者。
 
-## Before you start
+## 开始之前
 
-List tools, prior knowledge, accounts and costs.
+列出所需工具、前置知识、账号与费用。
 
-## Steps
+## 操作步骤
 
-1. Set up the example.
-2. Run it with sample input.
-3. Inspect the result.
+1. 搭建示例环境。
+2. 用示例输入运行。
+3. 检查输出结果。
 
-## Check your work
+## 检查是否成功
 
-Show expected output and one common failure with a fix.
+给出预期输出，以及一个常见失败情形和修复方法。
 
-## Sources
+## 参考来源
 
-Link to original sources and disclose relevant affiliations.
+链接到原始来源，并披露相关利益关系。

@@ -1,9 +1,9 @@
-# Evals & Safety
+# 评估与安全
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [AI Security, Red-Teaming & Failure Modes](ev-101.md) · 196 resources
-- [Automated Evals & Guardrails](ev-201.md) · 286 resources
-- [Privacy, Ethics & AI Governance](ev-301.md) · 160 resources
+- [AI 安全、红队测试与失效模式](ev-101.md) · 196 个资源
+- [自动化评估与护栏](ev-201.md) · 286 个资源
+- [隐私、伦理与 AI 治理](ev-301.md) · 160 个资源

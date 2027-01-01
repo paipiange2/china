@@ -1,4 +1,4 @@
-name: Check catalog
+name: 校验资源目录
 on: [pull_request, push]
 permissions:
   contents: read
@@ -9,5 +9,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 scripts/catalog.py --check
-      - run: python3 scripts/check_docs.py
+      - name: 校验生成的页面是否最新
+        run: python3 scripts/catalog.py --check
+      - name: 校验文档本地链接与锚点
+        run: python3 scripts/check_docs.py

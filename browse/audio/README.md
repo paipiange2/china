@@ -1,11 +1,11 @@
-# Audio & Voice
+# 音频与语音
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [AI Music Creation (Suno & Udio)](au-101.md) · 310 resources
-- [Mixing, Mastering & Releasing](au-201.md) · 217 resources
-- [Voiceover & Text-to-Speech (ElevenLabs)](au-301.md) · 309 resources
-- [Dubbing, Lip Sync & Talking Avatars](au-401.md) · 158 resources
-- [AI Podcasting & Audio Content](au-501.md) · 610 resources
+- [AI 音乐创作（Suno 与 Udio）](au-101.md) · 310 个资源
+- [混音、母带与发行](au-201.md) · 217 个资源
+- [配音与文本转语音（ElevenLabs）](au-301.md) · 309 个资源
+- [配音译制、口型同步与数字人](au-401.md) · 158 个资源
+- [AI 播客与音频内容](au-501.md) · 610 个资源

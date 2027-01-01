@@ -1,9 +1,9 @@
-# Ads, Growth & E-com
+# 广告、增长与电商
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Performance Ads & AI UGC Creative](ad-101.md) · 466 resources
-- [AI Marketing, SEO & Content Growth](ad-201.md) · 414 resources
-- [AI E-commerce & Shopify Automation](ad-301.md) · 95 resources
+- [效果广告与 AI UGC 创意](ad-101.md) · 466 个资源
+- [AI 营销、SEO 与内容增长](ad-201.md) · 414 个资源
+- [AI 电商与 Shopify 自动化](ad-301.md) · 95 个资源

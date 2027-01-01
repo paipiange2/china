@@ -1,10 +1,10 @@
-# Agents & Automation
+# 智能体与自动化
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Agent Fundamentals & Tool Calling](ag-101.md) · 388 resources
-- [MCP Servers & Workflow Automation](ag-201.md) · 702 resources
-- [AI Sales & Customer Support](ag-301.md) · 364 resources
-- [AI Agency & Freelancing](ag-401.md) · 81 resources
+- [智能体基础与工具调用](ag-101.md) · 388 个资源
+- [MCP 服务器与工作流自动化](ag-201.md) · 702 个资源
+- [AI 销售与客户支持](ag-301.md) · 364 个资源
+- [AI 代理机构与自由职业](ag-401.md) · 81 个资源

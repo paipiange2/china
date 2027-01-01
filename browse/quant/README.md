@@ -1,10 +1,10 @@
-# Trading & Finance
+# 交易与金融
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Quant Foundations & Market Data](qt-101.md) · 370 resources
-- [Backtesting, Risk & Quant Pipelines](qt-201.md) · 263 resources
-- [Accounting, Bookkeeping & Invoice OCR](qt-301.md) · 225 resources
-- [Real Estate & Geospatial AI](qt-401.md) · 321 resources
+- [量化基础与市场数据](qt-101.md) · 370 个资源
+- [回测、风控与量化管线](qt-201.md) · 263 个资源
+- [会计、记账与发票 OCR](qt-301.md) · 225 个资源
+- [房地产与地理空间 AI](qt-401.md) · 321 个资源

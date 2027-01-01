@@ -1,12 +1,12 @@
-# Content & Creators
+# 内容与创作者
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Channel Strategy, Hooks & Thumbnails](cr-101.md) · 597 resources
-- [Faceless YouTube & Automation](cr-201.md) · 1,106 resources
-- [Short-Form: Shorts, Reels & TikTok](cr-301.md) · 622 resources
-- [AI Influencers & Virtual Avatars](cr-401.md) · 574 resources
-- [Writing, Copywriting & Newsletters](cr-501.md) · 799 resources
-- [Books, KDP & AI Comics / Manga](cr-601.md) · 920 resources
+- [频道策略、钩子与缩略图](cr-101.md) · 597 个资源
+- [无脸 YouTube 与自动化](cr-201.md) · 1,106 个资源
+- [短视频：Shorts、Reels 与 TikTok](cr-301.md) · 622 个资源
+- [AI 网红与虚拟形象](cr-401.md) · 574 个资源
+- [写作、文案与 Newsletter](cr-501.md) · 799 个资源
+- [图书、KDP 与 AI 漫画](cr-601.md) · 920 个资源

@@ -1,12 +1,12 @@
-## What will a reader learn or find easier?
+## 读者会学到什么，或哪些事情会变得更简单？
 
-<!-- Mention the skill and any related issue. -->
+<!-- 说明所属技能与相关 issue。 -->
 
-## How did you check it?
+## 你是如何验证的？
 
-<!-- Describe the result, costs, login requirements and affiliations. -->
+<!-- 描述结果、费用、登录要求与利益关系。 -->
 
-- [ ] I checked for duplicates and picked the closest skill.
-- [ ] I tested the link or followed the guide and credited the source.
-- [ ] I removed private information and tracking parameters.
-- [ ] For catalog edits, I regenerated the pages and ran the check.
+- [ ] 我已检查过重复条目，并选择了最贴近的技能。
+- [ ] 我已测试链接或按指南实操，并注明了来源。
+- [ ] 我已移除个人隐私信息和跟踪参数。
+- [ ] 如果修改了目录数据，我已重新生成页面并运行校验。

@@ -1,11 +1,11 @@
-# Game Dev
+# 游戏开发
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [AI Game Art, Sprites & 3D Assets](gd-101.md) · 154 resources
-- [AI Coding for Games & Mechanics](gd-201.md) · 139 resources
-- [Godot, Web & Roblox Games](gd-301.md) · 588 resources
-- [Unity & Unreal Engine with AI](gd-401.md) · 143 resources
-- [Publishing & Marketing Games](gd-501.md) · 109 resources
+- [AI 游戏美术、精灵图与 3D 资产](gd-101.md) · 154 个资源
+- [AI 游戏编程与玩法机制](gd-201.md) · 139 个资源
+- [Godot、网页与 Roblox 游戏](gd-301.md) · 588 个资源
+- [用 AI 开发 Unity 与 Unreal Engine](gd-401.md) · 143 个资源
+- [游戏发行与营销](gd-501.md) · 109 个资源

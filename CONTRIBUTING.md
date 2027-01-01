@@ -1,49 +1,51 @@
-<a name="top"></a>![Contributing to AI Skill Tree](assets/contributing-2.png)
+<a name="top"></a>![为 AI Skill Tree 做贡献](assets/contributing-2.png)
 
-[Home](README.md) · [All topics](README.md#browse-topics) · [Quality checklist](#what-we-look-for) · [Review process](#review-and-merge)
+[首页](README.md) · [全部主题](README.md#浏览主题) · [质量清单](#我们看重什么) · [审核流程](#审核与合并)
 
-**New to GitHub?** Sign in and use the **Issues** tab at the top of the repository. An issue is a public message to the maintainers. You can suggest a resource there without editing any files.
+> 本文是英文原版贡献指南的中文版，英文原版见 [CONTRIBUTING.en.md](CONTRIBUTING.en.md)。
 
-The easiest way to help is to share one resource you’ve used. Tell us what you built or learned with it.
+**刚接触 GitHub？** 登录后点击仓库顶部的 **Issues** 标签页即可。Issue 是发给维护者的公开消息，你不需要编辑任何文件就能推荐资源。
 
-| What you have | Where to start |
+最简单的帮忙方式，是分享一个你实际用过的资源，并告诉我们你用它做了什么、学到了什么。
+
+| 你的情况 | 从这里开始 |
 | --- | --- |
-| A useful link and two minutes | [Suggest a link](#suggest-a-link) |
-| A dead URL, duplicate or wrong level | [Fix a listing](#fix-a-listing) |
-| A link ready to add yourself | [Edit the catalog](#edit-the-catalog) |
-| A walkthrough you wrote | [Write a guide](#write-a-guide) |
+| 有一个有用的链接，两分钟空闲 | [推荐一个链接](#推荐一个链接) |
+| 发现失效链接、重复条目或错误难度 | [修正条目](#修正条目) |
+| 已经准备好链接，想自己添加 | [编辑目录](#编辑目录) |
+| 写了一份实操教程 | [撰写指南](#撰写指南) |
 
-## Suggest a link
+## 推荐一个链接
 
-1. Open the relevant [topic](README.md#browse-topics) and choose the closest skill. Search the page for the title or URL first.
-2. Select **Issues → New issue → Suggest a resource**. Paste the original URL and the skill page. If you're unsure about placement, tell us what the reader will learn.
-3. Give your issue a title such as “Add a beginner tutorial for running Ollama”. Describe what you tried, costs and sign-in requirements. If you have no connection to the publisher, enter “None”. Click **Create** to send it.
+1. 打开相关[主题](README.md#浏览主题)，选择最贴近的技能。先在页面里搜索标题或 URL，确认没有重复。
+2. 选择 **Issues → New issue → Suggest a resource**（推荐资源）。粘贴原始 URL 和技能页面；如果拿不准放在哪个技能下，说明读者能学到什么。
+3. 标题可以写成“为运行 Ollama 添加一篇入门教程”这样的句子。说明你尝试了什么、是否收费、是否需要登录。如果你与发布者没有关系，填写“None”。点击 **Create** 提交。
 
-For example, “I used this to connect a local model to a Python script. The first example prints a response without a cloud API key. You need Ollama running first.”
+例如：“我用这篇教程把本地模型接入了 Python 脚本。第一个示例无需云端 API Key 就能打印回复，但需要先启动 Ollama。”
 
-If you already opened an issue, you don't need to submit a pull request too.
+如果已经提交了 issue，就不必再提 pull request。
 
-## Fix a listing
+## 修正条目
 
-Use **Issues → New issue → Report a catalog problem**. Include the skill page, the current title and what happened. For a moved page, include the replacement URL if you found one. For a duplicate, link both entries. A login prompt or regional block alone doesn't prove a page is gone.
+选择 **Issues → New issue → Report a catalog problem**（报告目录问题）。请写明技能页面、当前标题以及发生了什么：页面迁移请附上新 URL（如果找到了），重复条目请同时给出两条记录。仅有登录提示或地区限制并不能证明页面已失效。
 
-Prefer a pull request? Correct the existing record in place. If moving it between skills, remove the old entry in the same change.
+更习惯提 pull request？可以直接原位修正现有记录；如果要把条目移到其他技能下，请在同一次修改中删除旧条目。
 
-## What we look for
+## 我们看重什么
 
-- Link directly to the original documentation, paper, repository, video or tutorial. Keep necessary identifiers such as a YouTube video ID. Remove referral codes and tracking parameters.
-- Check the link in a signed-out browser. Explain any access limits in the issue or pull request. Never share temporary download links, credentials or private files.
-- Choose one skill based on the main learning outcome. For example, a tutorial on building an MCP server belongs in AG-201 even if it uses a coding assistant.
-- Use the publisher's title and public author credit. Avoid promotional claims, copied paywalled text and bulk link dumps. Your own work is welcome with disclosure.
-- For a new topic or a large import, open a discussion in an issue first with a few examples and the gap they fill.
+- 直接链接到原始文档、论文、代码仓库、视频或教程。保留必要的标识符（例如 YouTube 视频 ID），去掉推荐码和跟踪参数。
+- 在未登录的浏览器中检查链接，并在 issue 或 pull request 中说明访问限制。切勿分享临时下载链接、凭据或私人文件。
+- 按主要学习目标归入一个技能。例如，用编程助手搭建 MCP 服务器的教程应归入 AG-201。
+- 使用发布者原标题和公开作者署名。避免营销式夸大、复制付费墙内容或批量堆砌链接；也欢迎分享自己的作品，但请说明利益关系。
+- 新增主题或大批量导入时，请先在 issue 里发起讨论，给出几个示例以及它们填补的空白。
 
-## Edit the catalog
+## 编辑目录
 
-This route is optional. A **fork** is your copy of the repository. A **branch** keeps your edits together. A **pull request** asks the maintainers to review and include them. If you prefer to skip these steps, [send a suggestion](#suggest-a-link).
+这条路径是可选的。**Fork** 是仓库的副本，**branch**（分支）用来收拢你的修改，**pull request** 则请维护者审核并合并。如果你不想走这些流程，直接[推荐一个链接](#推荐一个链接)即可。
 
-Fork the repository and create a branch. Find the skill under [browse](browse/) and match its path under [resources](resources/). For example, [AG-101](browse/agents/ag-101.md) comes from [ag-101.json](resources/agents/ag-101.json).
+Fork 仓库并创建一个分支。在 [browse](browse/) 下找到对应技能，并在 [resources](resources/) 下找到同路径的 JSON 文件。例如 [AG-101](browse/agents/ag-101.md) 来自 [ag-101.json](resources/agents/ag-101.json)。
 
-Append one object to the `resources` array. Put a comma after the previous object. This example already exists in AG-101, so use your own URL.
+在 `resources` 数组末尾追加一个对象，并在前一个对象后补上逗号。下面的示例已存在于 AG-101，请换成你自己的 URL。
 
 ```json
 {
@@ -54,24 +56,24 @@ Append one object to the `resources` array. Put a comma after the previous objec
 }
 ```
 
-| Field | Rule |
+| 字段 | 规则 |
 | --- | --- |
-| `title` | Required. Use the original title. |
-| `url` | Required. A unique, public HTTPS address. |
-| `type` | Required. One of `Article`, `Course`, `Docs`, `Paper`, `Repo`, `Tool`, `Video`, `X`. |
-| `level` | An integer from 1 to 4. Omit it if unsure. The entry will appear under Unrated. |
-| `author` | Optional. Public name of the creator or organization. |
+| `title` | 必填。使用原始标题。 |
+| `url` | 必填。唯一的公开 HTTPS 地址。 |
+| `type` | 必填。取值为 `Article`、`Course`、`Docs`、`Paper`、`Repo`、`Tool`、`Video`、`X` 之一。 |
+| `level` | 1 到 4 的整数。不确定可省略，条目会出现在“未分级”下。 |
+| `author` | 可选。创作者或机构的公开名称。 |
 
-Choose the level by what the reader needs **before** starting.
+难度等级按读者**开始之前**需要具备的能力来选。
 
-| Level | Prerequisites |
+| 等级 | 前置要求 |
 | --- | --- |
-| 1 · Beginner | Can follow along from a fresh start. |
-| 2 · Intermediate | Knows the basic workflow and can adapt an example. |
-| 3 · Advanced | Can debug a system or evaluate trade-offs independently. |
-| 4 · Expert | Needs specialist knowledge to reproduce research or implement a complex method. |
+| 1 · 入门 | 零基础也能跟着做下来。 |
+| 2 · 进阶 | 了解基本工作流程，能修改示例。 |
+| 3 · 高级 | 能独立调试系统或评估方案取舍。 |
+| 4 · 专家 | 需要专业知识才能复现研究或实现复杂方法。 |
 
-From the repository root, run these commands with Python 3.10 or later. No packages are required.
+在仓库根目录用 Python 3.10 或更高版本运行以下命令，无需安装任何软件包。
 
 ```sh
 python3 scripts/catalog.py
@@ -79,25 +81,25 @@ python3 scripts/catalog.py --check
 git diff --stat
 ```
 
-Commit the JSON, regenerated pages under `browse/` and any updated README count. The generator replaces manual edits to skill pages. The check catches malformed records, duplicate URL strings and stale pages. It doesn't visit external sites or detect every equivalent URL.
+提交 JSON、重新生成的 `browse/` 页面，以及更新后的 README 统计数。生成脚本会覆盖对技能页面的手工修改。校验会拦截格式错误的记录、重复的 URL 字符串和过期页面，但不会访问外部网站，也无法识别所有等价 URL。
 
-## Write a guide
+## 撰写指南
 
-1. Copy the [article template](articles/TEMPLATE.md) to `articles/<topic>/<short-title>.md`, for example `articles/agents/test-a-tool-call.md`. Use lowercase words separated by hyphens.
-2. Write in English. Name the skill, intended reader and result. Include setup, costs, tested versions, a reproducible example and a way to tell whether it worked.
-3. Credit sources and use only material you can share. Remove personal data and keys from examples and screenshots. Include a public byline if you want credit.
-4. Add a relative link to the [article index](articles/README.md). Preview the Markdown on GitHub and repeat the steps from a clean setup.
+1. 把[文章模板](articles/TEMPLATE.md)复制到 `articles/<主题>/<短标题>.md`，例如 `articles/agents/test-a-tool-call.md`；文件名使用小写单词并以连字符分隔。
+2. 用中文撰写（英文投稿也欢迎）。写明技能、目标读者和最终成果，包含环境准备、费用、测试过的版本、可复现的示例以及判断是否成功的方法。
+3. 注明素材来源，只使用有权分享的内容。从示例和截图中移除个人信息与密钥；如需署名，请提供公开署名。
+4. 在[文章索引](articles/README.md)中加上相对链接，并在 GitHub 上预览 Markdown，再按步骤在干净环境中重跑一遍。
 
-For an article hosted elsewhere, submit its URL as an `Article` instead.
+如果文章发布在其他站点，请把它作为 `Article` 类型的资源链接提交。
 
-## Review and merge
+## 审核与合并
 
-Open a pull request against `main` with a focused title such as `Add an MCP debugging tutorial to AG-201`. Explain what you tested, link any related issue and disclose affiliations.
+向 `main` 分支提交 pull request，标题要聚焦，例如 `为 AG-201 添加 MCP 调试教程`。说明你测试了什么、关联相关 issue，并披露利益关系。
 
-Maintainers check relevance, originality, access and placement. They may request a narrower change, suggest an existing skill or decline a duplicate. Respond by updating the same branch. A merge adds your contribution to this repository. Website publication is a separate step.
+维护者会检查相关性、原创性、访问条件与归类是否合适，可能会要求缩小修改范围、建议已有的技能或拒绝重复内容。请在同一分支继续更新。合并后贡献即进入本仓库；发布到网站是单独的步骤。
 
-## Contribution terms
+## 贡献条款
 
-By submitting original work for inclusion, you agree to share it under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Only submit work you have permission to license. For someone else's article or video, share the original link and credit the creator.
+提交原创作品即表示你同意以 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) 许可证共享该作品。只提交你有权授权的作品；对于他人的文章或视频，请分享原始链接并注明创作者。
 
-[Back to top](#top) · [Return to AI Skill Tree](README.md)
+[返回顶部](#top) · [回到 AI Skill Tree](README.md)

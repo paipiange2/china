@@ -1,12 +1,12 @@
-# AI for Professions
+# 行业应用
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Doctors & Clinical Medical AI](pr-101.md) · 1,621 resources
-- [Lawyers, Contracts & Personal Admin](pr-201.md) · 1,134 resources
-- [HR, Recruiting & People Ops](pr-301.md) · 597 resources
-- [Product Management with AI](pr-401.md) · 1,534 resources
-- [Teachers & Classroom AI](pr-501.md) · 692 resources
-- [Translators & Localization Pipelines](pr-601.md) · 2,549 resources
+- [医生与临床医学 AI](pr-101.md) · 1,621 个资源
+- [律师、合同与个人事务](pr-201.md) · 1,134 个资源
+- [HR、招聘与人才运营](pr-301.md) · 597 个资源
+- [AI 产品管理](pr-401.md) · 1,534 个资源
+- [教师与课堂 AI](pr-501.md) · 692 个资源
+- [译者与本地化管线](pr-601.md) · 2,549 个资源

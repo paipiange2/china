@@ -1,11 +1,11 @@
-# 3D & Spatial
+# 3D 与空间
 
-[All topics](../../README.md#browse-topics) · [Start here](../../README.md#start-here)
+[全部主题](../../README.md#浏览主题) · [从这里开始](../../README.md#从这里开始)
 
-Choose a skill, then select your level.
+先选择一个技能，再选择难度等级。
 
-- [Blender Basics & 3D Modeling](sp-101.md) · 1,396 resources
-- [Materials, Lighting & Rendering](sp-201.md) · 397 resources
-- [Gaussian Splatting & Photogrammetry](sp-301.md) · 159 resources
-- [Interactive 3D & WebGL (Three.js)](sp-401.md) · 165 resources
-- [Blender Python Scripting & Pipelines](sp-501.md) · 161 resources
+- [Blender 基础与 3D 建模](sp-101.md) · 1,396 个资源
+- [材质、灯光与渲染](sp-201.md) · 397 个资源
+- [高斯泼溅与摄影测量](sp-301.md) · 159 个资源
+- [交互式 3D 与 WebGL（Three.js）](sp-401.md) · 165 个资源
+- [Blender Python 脚本与管线](sp-501.md) · 161 个资源
