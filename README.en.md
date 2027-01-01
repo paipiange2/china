@@ -2,7 +2,7 @@
 
 **[Explore the interactive skill tree at aiskilltree.xyz](https://aiskilltree.xyz)** · **[Read online](https://paipiange2.github.io/china/en/)**: [English](https://paipiange2.github.io/china/en/) · [中文](https://paipiange2.github.io/china/) · [日本語](https://paipiange2.github.io/china/ja/) · [한국어](https://paipiange2.github.io/china/ko/) · [Tiếng Việt](https://paipiange2.github.io/china/vi/)
 
-> **Chinese localization notice:** This repository is an unofficial Simplified Chinese localization of AI Skill Tree. The default documentation is [README.md](README.md) (Chinese); this file is the English reference version. See [REFERENCE.md](REFERENCE.md) for the upstream commit this snapshot is based on.
+> **Chinese localization notice:** This repository is an unofficial multilingual localization of AI Skill Tree. The default documentation is [README.md](README.md) (Chinese); this file is the English reference version, with [日本語](README.ja.md), [한국어](README.ko.md) and [Tiếng Việt](README.vi.md) also available. See [REFERENCE.md](REFERENCE.md) for the upstream commit this snapshot is based on.
 
 AI Skill Tree is a free learning roadmap for AI. Browse tutorials, courses, research papers and GitHub projects by skill, from prompt engineering and local LLMs to AI agents and video generation.
 
@@ -70,4 +70,4 @@ The original code, documentation, artwork and catalog arrangement use [MIT + NO 
 - **Localization:** Simplified Chinese translation of documentation, navigation, difficulty levels, type labels and skill names. Third-party resource titles remain in their original language for searchability and attribution; all links point to the original publishers.
 - **Full reference record:** [REFERENCE.md](REFERENCE.md)
 
-[Back to top](#top) · [中文版 README](README.md)
+[Back to top](#top) · [中文版 README](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md)

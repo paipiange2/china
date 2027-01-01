@@ -2,7 +2,7 @@
 
 **[在 aiskilltree.xyz 探索交互式技能树](https://aiskilltree.xyz)** · **[在线浏览网页版](https://paipiange2.github.io/china/)**（多语言：[English](https://paipiange2.github.io/china/en/) · [日本語](https://paipiange2.github.io/china/ja/) · [한국어](https://paipiange2.github.io/china/ko/) · [Tiếng Việt](https://paipiange2.github.io/china/vi/)）
 
-**本仓库是 [AI Skill Tree](https://github.com/unicodef1wn/aiskilltree) 的中文汉化版**，当前参考的上游提交与同步方式见 [REFERENCE.md](REFERENCE.md)，英文原版说明见 [README.en.md](README.en.md)。
+**本仓库是 [AI Skill Tree](https://github.com/unicodef1wn/aiskilltree) 的中文汉化版**，当前参考的上游提交与同步方式见 [REFERENCE.md](REFERENCE.md)。其他语言文档：[English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md)。
 
 AI Skill Tree 是一份免费的 AI 学习路线图。你可以按技能浏览教程、课程、研究论文和 GitHub 项目，内容从提示词工程、本地大模型，一直延伸到 AI 智能体和视频生成。
 

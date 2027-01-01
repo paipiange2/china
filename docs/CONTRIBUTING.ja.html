@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コントリビュート · AI Skill Tree</title>
+<meta name="description" content="&gt; これはコントリビューションガイドの日本語版です。このリポジトリの既定のガイドは中国語の CONTRIBUTING.md です。上流の AI Skill Tree リポジトリ（）のガイドを基にしています。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" hreflang="zh-CN" href="https://paipiange2.github.io/china/CONTRIBUTING.html">
+<link rel="alternate" hreflang="en" href="https://paipiange2.github.io/china/CONTRIBUTING.en.html">
+<link rel="alternate" hreflang="ja" href="https://paipiange2.github.io/china/CONTRIBUTING.ja.html">
+<link rel="alternate" hreflang="ko" href="https://paipiange2.github.io/china/CONTRIBUTING.ko.html">
+<link rel="alternate" hreflang="vi" href="https://paipiange2.github.io/china/CONTRIBUTING.vi.html">
+<link rel="alternate" hreflang="x-default" href="https://paipiange2.github.io/china/CONTRIBUTING.html">
+</head>
+<body>
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="ja/index.html"><span class="dot"></span>AI Skill Tree<span class="tag">日本語</span></a>
+    <nav class="nav"><a href="ja/index.html">ホーム</a><a href="ja/index.html#start">はじめに</a><a href="ja/index.html#topics">トピック</a><a href="translations/index.html">中英対訳表</a><a href="CONTRIBUTING.ja.html">コントリビュート</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <details class="langmenu"><summary>日本語</summary><div class="menu" role="menu"><a href="CONTRIBUTING.html" hreflang="zh-CN" lang="zh-CN">中文</a><a href="CONTRIBUTING.en.html" hreflang="en" lang="en">English</a><a href="CONTRIBUTING.ja.html" hreflang="ja" lang="ja" class="on">日本語</a><a href="CONTRIBUTING.ko.html" hreflang="ko" lang="ko">한국어</a><a href="CONTRIBUTING.vi.html" hreflang="vi" lang="vi">Tiếng Việt</a></div></details>
+    <button id="themeBtn" class="iconbtn" type="button" data-dark="ダーク" data-light="ライト" title="ダーク">ダーク</button>
+  </div>
+</header>
+<main>
+<article class="md">
+<p><a name="top"></a><img src="assets/contributing-2.png" alt="AI Skill Tree へのコントリビュート" /></p>
+<p><a href="README.ja.html">ホーム</a> · <a href="README.ja.html#%E3%83%88%E3%83%94%E3%83%83%E3%82%AF%E3%82%92%E8%A6%8B%E3%82%8B">すべてのトピック</a> · <a href="#%E9%87%8D%E8%A6%96%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8">品質チェックリスト</a> · <a href="#%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%A8%E3%83%9E%E3%83%BC%E3%82%B8">レビューとマージ</a> · <a href="CONTRIBUTING.html">中文版</a> · <a href="CONTRIBUTING.en.html">English</a> · <a href="CONTRIBUTING.ko.html">한국어</a> · <a href="CONTRIBUTING.vi.html">Tiếng Việt</a></p>
+<blockquote>
+<p>これはコントリビューションガイドの日本語版です。このリポジトリの既定のガイドは中国語の <a href="CONTRIBUTING.html">CONTRIBUTING.md</a> です。上流の AI Skill Tree リポジトリ（<a href="https://github.com/unicodef1wn/aiskilltree">https://github.com/unicodef1wn/aiskilltree</a>）のガイドを基にしています。</p>
+</blockquote>
+<p><strong>GitHub は初めてですか？</strong> ログインして、リポジトリ上部の <strong>Issues</strong> タブを使います。Issue はメンテナーへの公開メッセージで、ファイルを編集しなくてもリソースを提案できます。</p>
+<p>いちばん簡単な協力方法は、実際に使ったリソースを 1 つ共有することです。それで何を作ったか、何を学んだかを教えてください。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>現在の状況</th>
+  <th>まずここから</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>役に立つリンクと 2 分の時間がある</td>
+  <td><a href="#%E3%83%AA%E3%83%B3%E3%82%AF%E3%82%92%E6%8F%90%E6%A1%88%E3%81%99%E3%82%8B">リンクを提案する</a></td>
+</tr>
+<tr>
+  <td>リンク切れ・重複・誤った難易度を見つけた</td>
+  <td><a href="#%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%AE%E4%BF%AE%E6%AD%A3">リンクの修正</a></td>
+</tr>
+<tr>
+  <td>自分で追加できるリンクがある</td>
+  <td><a href="#%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0%E3%82%92%E7%B7%A8%E9%9B%86%E3%81%99%E3%82%8B">カタログを編集する</a></td>
+</tr>
+<tr>
+  <td>実践ガイドを書いた</td>
+  <td><a href="#%E3%82%AC%E3%82%A4%E3%83%89%E3%82%92%E6%9B%B8%E3%81%8F">ガイドを書く</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="リンクを提案する">リンクを提案する</h2>
+<ol>
+<li>該当する<a href="README.ja.html#%E3%83%88%E3%83%94%E3%83%83%E3%82%AF%E3%82%92%E8%A6%8B%E3%82%8B">トピック</a>を開き、最も近いスキルを選びます。まずページ内でタイトルまたは URL を検索し、重複がないか確認します。</li>
+<li><strong>Issues → New issue → Suggest a resource</strong> を選びます。元の URL とスキルページを貼り付けます。配置に迷う場合は、読者が何を学べるかを書いてください。</li>
+<li>タイトルは「Ollama を動かすための入門チュートリアルを追加」のように書きます。試したこと、費用、ログインの要否を説明します。発行元と関係がない場合は「None」と記入します。<strong>Create</strong> をクリックして送信します。</li>
+</ol>
+<p>例：「このチュートリアルでローカルモデルを Python スクリプトにつなぎました。最初の例はクラウド API キーなしで応答を出力しますが、先に Ollama を起動しておく必要があります。」</p>
+<p>すでに issue を作成した場合、pull request を出す必要はありません。</p>
+<h2 id="リンクの修正">リンクの修正</h2>
+<p><strong>Issues → New issue → Report a catalog problem</strong> を使います。スキルページ、現在のタイトル、何が起きたかを書いてください。ページが移転した場合は、見つかれば新しい URL を添えます。重複の場合は両方の項目を挙げます。ログインを求められただけ、または地域制限があるだけでは、ページが消えた証拠にはなりません。</p>
+<p>pull request のほうがよければ、既存のレコードをその場で修正します。別のスキルへ移動する場合は、同じ変更の中で古い項目を削除してください。</p>
+<h2 id="重視していること">重視していること</h2>
+<ul>
+<li>元のドキュメント、論文、リポジトリ、動画、チュートリアルに直接リンクします。YouTube の動画 ID など必要な識別子は残し、紹介コードやトラッキングパラメータは削除します。</li>
+<li>未ログインのブラウザでリンクを確認し、アクセス制限があれば issue や pull request に書きます。一時的なダウンロードリンク、認証情報、非公開ファイルは決して共有しないでください。</li>
+<li>主な学習成果に基づいて 1 つのスキルを選びます。たとえば、MCP サーバーの構築チュートリアルはコーディングアシスタントを使っていても AG-201 に属します。</li>
+<li>発行元のタイトルと公開されている著者名を使います。誇大な宣伝、有料コンテンツの転載、大量のリンクの貼り付けは避けます。自分の作品は歓迎しますが、関係を明記してください。</li>
+<li>新しいトピックや大規模なインポートは、まず issue で議論を始め、いくつかの例と埋まる空白を示してください。</li>
+</ul>
+<h2 id="カタログを編集する">カタログを編集する</h2>
+<p>この方法は任意です。<strong>fork</strong> はリポジトリのコピー、<strong>branch</strong> は編集をまとめる場所、<strong>pull request</strong> はメンテナーにレビューと取り込みを依頼するものです。こうした手順を省きたい場合は、<a href="#%E3%83%AA%E3%83%B3%E3%82%AF%E3%82%92%E6%8F%90%E6%A1%88%E3%81%99%E3%82%8B">リンクを提案する</a>だけで構いません。</p>
+<p>リポジトリを fork してブランチを作成します。<a href="https://github.com/paipiange2/china/tree/main/browse/">browse</a> で該当するスキルを探し、<a href="https://github.com/paipiange2/china/tree/main/resources/">resources</a> で同じパスの JSON ファイルを見つけます。たとえば <a href="browse/agents/ag-101.html">AG-101</a> は <a href="https://github.com/paipiange2/china/blob/main/resources/agents/ag-101.json">ag-101.json</a> から生成されます。</p>
+<p><code>resources</code> 配列の末尾にオブジェクトを 1 つ追加し、前のオブジェクトの後ろにカンマを付けます。下の例は AG-101 にすでに存在するので、自分の URL に置き換えてください。</p>
+<pre><code class="language-json">{
+  &quot;title&quot;: &quot;Welcome to the Training Agents course · Hugging Face&quot;,
+  &quot;type&quot;: &quot;Course&quot;,
+  &quot;url&quot;: &quot;https://huggingface.co/learn/training-agents-course&quot;,
+  &quot;level&quot;: 1
+}
+</code></pre>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>フィールド</th>
+  <th>ルール</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>title</code></td>
+  <td>必須。元のタイトルを使います。</td>
+</tr>
+<tr>
+  <td><code>url</code></td>
+  <td>必須。公開された一意の HTTPS アドレス。</td>
+</tr>
+<tr>
+  <td><code>type</code></td>
+  <td>必須。<code>Article</code>、<code>Course</code>、<code>Docs</code>、<code>Paper</code>、<code>Repo</code>、<code>Tool</code>、<code>Video</code>、<code>X</code> のいずれか。</td>
+</tr>
+<tr>
+  <td><code>level</code></td>
+  <td>1 から 4 の整数。不明なら省略でき、その場合は「未分類」に表示されます。</td>
+</tr>
+<tr>
+  <td><code>author</code></td>
+  <td>任意。制作者または組織の公開名。</td>
+</tr>
+</tbody>
+</table></div>
+<p>難易度は、読者が<strong>始める前に</strong>必要とするものを基準に選びます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>レベル</th>
+  <th>前提</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1 · 入門</td>
+  <td>まったくの初心者でも手順どおりに進められる。</td>
+</tr>
+<tr>
+  <td>2 · 中級</td>
+  <td>基本的な流れを理解し、サンプルを応用できる。</td>
+</tr>
+<tr>
+  <td>3 · 上級</td>
+  <td>システムを自分でデバッグし、トレードオフを評価できる。</td>
+</tr>
+<tr>
+  <td>4 · エキスパート</td>
+  <td>研究を再現したり複雑な手法を実装したりする専門知識がある。</td>
+</tr>
+</tbody>
+</table></div>
+<p>リポジトリのルートで Python 3.10 以上のコマンドを実行します。パッケージのインストールは不要です。</p>
+<pre><code class="language-sh">python3 scripts/catalog.py
+python3 scripts/catalog.py --check
+git diff --stat
+</code></pre>
+<p>JSON、再生成された <code>browse/</code> のページ、更新した README の件数をコミットします。生成スクリプトはスキルページへの手動編集を上書きします。チェックは形式エラー、重複 URL、古いページを検出しますが、外部サイトへのアクセスや、すべての同等 URL の判定は行いません。</p>
+<h2 id="ガイドを書く">ガイドを書く</h2>
+<ol>
+<li><a href="articles/TEMPLATE.html">記事テンプレート</a>を <code>articles/&lt;トピック&gt;/&lt;短いタイトル&gt;.md</code> にコピーします（例：<code>articles/agents/test-a-tool-call.md</code>）。ファイル名は小文字の単語をハイフンでつなぎます。</li>
+<li>中国語で書きます（英語の投稿も歓迎）。スキル、想定読者、到達点を明記し、環境構築、費用、検証したバージョン、再現可能な例、成功を確認する方法を含めます。</li>
+<li>出典を明記し、共有できる素材だけを使います。例やスクリーンショットから個人情報とキーを除き、クレジットが必要な場合は公開名を添えます。</li>
+<li><a href="articles/index.html">記事インデックス</a>に相対リンクを追加し、GitHub で Markdown をプレビューしてから、クリーンな環境で手順を再実行します。</li>
+</ol>
+<p>記事が他のサイトで公開されている場合は、<code>Article</code> として URL を提案してください。</p>
+<h2 id="レビューとマージ">レビューとマージ</h2>
+<p><code>main</code> に向けて、<code>AG-201 に MCP デバッグのチュートリアルを追加</code> のような焦点の絞られたタイトルで pull request を出します。テストした内容、関連する issue、利害関係を書いてください。</p>
+<p>メンテナーは関連性、独自性、アクセス条件、配置を確認します。範囲を狭めるよう依頼したり、既存のスキルを提案したり、重複として断ったりすることがあります。同じブランチを更新して対応してください。マージするとこのリポジトリに取り込まれ、ウェブサイトへの公開は別の手順です。</p>
+<h2 id="コントリビュート規約">コントリビュート規約</h2>
+<p>オリジナルの作品を投稿すると、<a href="https://github.com/paipiange2/china/blob/main/LICENSE">MIT + NO CLAUDE (MITNC-1.0)</a> で共有することに同意したものとみなされます。ライセンスする権利のある作品だけを投稿してください。他人の記事や動画は元のリンクを共有し、制作者を明記してください。</p>
+<p><a href="#top">トップへ戻る</a> · <a href="README.ja.html">AI Skill Tree に戻る</a></p>
+</article>
+</main>
+<footer class="site">
+  多言語版 · コンテンツはオープンソースプロジェクト <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a> に由来し、<a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> ライセンスで提供されます。<br>リソースタイトルは検索と出典のため英語原文のまま · このページは <code>scripts/build_site.py</code> がデータから自動生成 · <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub リポジトリ</a>
+</footer>
+<button id="toTop" type="button" aria-label="ページ上部へ" title="ページ上部へ">↑</button>
+<script src="assets/site.js"></script>
+</body>
+</html>

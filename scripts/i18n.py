@@ -227,6 +227,7 @@ TEXTS = {
         'home': {
             'tagline': 'A free learning roadmap for AI — browse tutorials, courses, papers and GitHub projects by skill and difficulty.',
             'notice': 'This is the multilingual site of AI Skill Tree. Chinese is the original language of this repository; switch editions with the language menu in the top bar.',
+            'doc_link': 'English README',
             'stats': '{topics} topics · {skills} skills · {resources} resources',
             'start_lead': 'Everything is readable in the browser. No download, account or coding experience needed. Some external sites may charge or ask you to sign in.',
             'steps': [
@@ -271,6 +272,7 @@ TEXTS = {
         'home': {
             'tagline': 'AI を無料で学べるロードマップ。スキルと難易度別に、チュートリアル・コース・論文・GitHub プロジェクトを探せます。',
             'notice': 'AI Skill Tree の多言語サイトです。このリポジトリの主言語は中国語で、右上の言語メニューから各言語版に切り替えられます。',
+            'doc_link': '日本語 README',
             'stats': '{topics} トピック · {skills} スキル · {resources} リソース',
             'start_lead': 'すべてブラウザで読めます。ダウンロードもアカウントもプログラミング経験も不要です。外部サイトは有料またはログインが必要な場合があります。',
             'steps': [
@@ -288,7 +290,7 @@ TEXTS = {
                       {'name': '研究', 'topics': ['ml', 'evals', 'quant']}, {'name': 'クリエイティブ', 'topics': ['imagegen', 'filmmaking', 'motion', 'audio', 'spatial', 'gamedev']},
                       {'name': '発信とグロース', 'topics': ['creators', 'ads']}],
             'contribute_head': '不足を埋める',
-            'contribute_html': '未分類のリンクを試したら、始める前に知りたかったことを教えてください。<a href="{root}CONTRIBUTING.en.html">コントリビューションガイド</a>（英語）に手順があり、<a href="{repo}/issues/new/choose" target="_blank" rel="noopener">Issue の作成</a>もできます。',
+            'contribute_html': '未分類のリンクを試したら、始める前に知りたかったことを教えてください。<a href="{root}CONTRIBUTING.ja.html">コントリビューションガイド</a>に手順があり、<a href="{repo}/issues/new/choose" target="_blank" rel="noopener">Issue の作成</a>もできます。',
             'about_head': 'このリポジトリについて',
             'about_html': 'カタログの原本は <a href="{repo}/tree/main/resources" target="_blank" rel="noopener">resources/</a> の JSON で、ページはそこから生成されます。外部リンクは原著者に帰属し、権利は各著者にあります。ローカライズとサイトの変更は MIT + NO CLAUDE で公開されています（<a href="{root}REFERENCE.html">REFERENCE.md</a>）。全 53,584 タイトルの<a href="{root}translations/index.html">中英対訳表</a>（中国語ページ）もあります。',
         },
@@ -315,6 +317,7 @@ TEXTS = {
         'home': {
             'tagline': '무료 AI 학습 로드맵 — 스킬과 난이도별로 튜토리얼, 강좌, 논문, GitHub 프로젝트를 찾아보세요.',
             'notice': 'AI Skill Tree의 다국어 사이트입니다. 이 저장소의 주 언어는 중국어이며, 상단 언어 메뉴에서 다른 언어판으로 바꿀 수 있습니다.',
+            'doc_link': '한국어 README',
             'stats': '{topics}개 주제 · {skills}개 스킬 · {resources}개 리소스',
             'start_lead': '모든 내용은 브라우저에서 바로 읽을 수 있습니다. 다운로드, 계정, 코딩 경험이 필요 없습니다. 일부 외부 사이트는 유료이거나 로그인이 필요할 수 있습니다.',
             'steps': [
@@ -332,7 +335,7 @@ TEXTS = {
                       {'name': '연구', 'topics': ['ml', 'evals', 'quant']}, {'name': '창작', 'topics': ['imagegen', 'filmmaking', 'motion', 'audio', 'spatial', 'gamedev']},
                       {'name': '발행과 성장', 'topics': ['creators', 'ads']}],
             'contribute_head': '빈틈 채우기',
-            'contribute_html': '미분류 링크를 써 봤다면 시작 전에 알고 싶었던 점을 알려 주세요. <a href="{root}CONTRIBUTING.en.html">기여 가이드</a>(영어)에 절차가 있고, <a href="{repo}/issues/new/choose" target="_blank" rel="noopener">이슈 작성</a>도 가능합니다.',
+            'contribute_html': '미분류 링크를 써 봤다면 시작 전에 알고 싶었던 점을 알려 주세요. <a href="{root}CONTRIBUTING.ko.html">기여 가이드</a>에 절차가 있고, <a href="{repo}/issues/new/choose" target="_blank" rel="noopener">이슈 작성</a>도 가능합니다.',
             'about_head': '저장소 안내',
             'about_html': '카탈로그 원본은 <a href="{repo}/tree/main/resources" target="_blank" rel="noopener">resources/</a>의 JSON이며 페이지는 여기서 생성되므로 직접 수정하면 덮어써집니다. 외부 링크의 권리는 각 원저자에게 있습니다. 번역과 사이트 변경은 MIT + NO CLAUDE로 배포됩니다(<a href="{root}REFERENCE.html">REFERENCE.md</a>). 53,584개 제목의 <a href="{root}translations/index.html">중영 대조표</a>(중국어 페이지)도 제공합니다.',
         },
@@ -359,6 +362,7 @@ TEXTS = {
         'home': {
             'tagline': 'Lộ trình học AI miễn phí — duyệt hướng dẫn, khóa học, bài báo và dự án GitHub theo kỹ năng và độ khó.',
             'notice': 'Đây là website đa ngôn ngữ của AI Skill Tree. Ngôn ngữ gốc của kho này là tiếng Trung; đổi bản ngôn ngữ ở menu phía trên.',
+            'doc_link': 'README tiếng Việt',
             'stats': '{topics} chủ đề · {skills} kỹ năng · {resources} tài nguyên',
             'start_lead': 'Mọi nội dung đều đọc trực tiếp trên trình duyệt, không cần tải về, tài khoản hay kinh nghiệm lập trình. Một số trang ngoài có thể thu phí hoặc yêu cầu đăng nhập.',
             'steps': [
@@ -376,7 +380,7 @@ TEXTS = {
                       {'name': 'Nghiên cứu', 'topics': ['ml', 'evals', 'quant']}, {'name': 'Sáng tạo', 'topics': ['imagegen', 'filmmaking', 'motion', 'audio', 'spatial', 'gamedev']},
                       {'name': 'Xuất bản & tăng trưởng', 'topics': ['creators', 'ads']}],
             'contribute_head': 'Cùng lấp khoảng trống',
-            'contribute_html': 'Đã thử một liên kết chưa phân loại? Hãy cho biết bạn cần biết gì trước khi bắt đầu. Quy trình nằm trong <a href="{root}CONTRIBUTING.en.html">hướng dẫn đóng góp</a> (tiếng Anh), hoặc <a href="{repo}/issues/new/choose" target="_blank" rel="noopener">tạo issue</a>.',
+            'contribute_html': 'Đã thử một liên kết chưa phân loại? Hãy cho biết bạn cần biết gì trước khi bắt đầu. Quy trình nằm trong <a href="{root}CONTRIBUTING.vi.html">hướng dẫn đóng góp</a>, hoặc <a href="{repo}/issues/new/choose" target="_blank" rel="noopener">tạo issue</a>.',
             'about_head': 'Về kho này',
             'about_html': 'Danh mục gốc là các tệp JSON trong <a href="{repo}/tree/main/resources" target="_blank" rel="noopener">resources/</a>; trang được sinh từ đó nên sửa tay sẽ bị ghi đè. Liên kết ngoài thuộc về nhà xuất bản gốc, bản quyền thuộc tác giả. Phần bản địa hóa và website phát hành theo MIT + NO CLAUDE; chi tiết ở <a href="{root}REFERENCE.html">REFERENCE.md</a>. Toàn bộ 53,584 tiêu đề có trong <a href="{root}translations/index.html">bảng đối chiếu Trung–Anh</a> (trang tiếng Trung).',
         },

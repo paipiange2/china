@@ -363,11 +363,61 @@ TOPIC_OF_SKILL: dict[str, str] = {}
 CATALOG: dict[str, list[tuple[str, dict]]] = {}
 TOTAL_RESOURCES = 0
 
-# 根目录下带英文 shell 但地址不在 /en/ 下的两个英文文档
-SPECIAL_ALT = {
-    'README.en.html': {'zh': 'index.html', 'en': 'README.en.html'},
-    'CONTRIBUTING.en.html': {'zh': 'CONTRIBUTING.html', 'en': 'CONTRIBUTING.en.html'},
+# 根目录下的文档各有五种语言版本：中文版即站点默认页（README.md → index.html）
+DOC_VERSIONS = {
+    'README': {
+        'zh': 'index.html',
+        'en': 'README.en.html',
+        'ja': 'README.ja.html',
+        'ko': 'README.ko.html',
+        'vi': 'README.vi.html',
+    },
+    'CONTRIBUTING': {
+        'zh': 'CONTRIBUTING.html',
+        'en': 'CONTRIBUTING.en.html',
+        'ja': 'CONTRIBUTING.ja.html',
+        'ko': 'CONTRIBUTING.ko.html',
+        'vi': 'CONTRIBUTING.vi.html',
+    },
 }
+DOC_TARGETS = {uri: (name, lang) for name, group in DOC_VERSIONS.items() for lang, uri in group.items()}
+
+DOC_LANGS = ('en', 'ja', 'ko', 'vi')
+
+# 无一级标题的根目录文档（README / CONTRIBUTING）的页面标题
+DOC_TITLES = {
+    'README.md': 'AI Skill Tree 中文版 · 按技能与难度整理的 AI 学习资源',
+    'README.en.md': 'AI Skill Tree · AI learning resources by skill and difficulty',
+    'README.ja.md': 'AI Skill Tree 日本語版 · スキルと難易度で探す AI 学習リソース',
+    'README.ko.md': 'AI Skill Tree 한국어판 · 스킬과 난이도별 AI 학습 리소스',
+    'README.vi.md': 'AI Skill Tree bản tiếng Việt · Tài nguyên học AI theo kỹ năng và độ khó',
+    'CONTRIBUTING.md': '参与贡献 · AI Skill Tree 中文版',
+    'CONTRIBUTING.en.md': 'Contributing · AI Skill Tree',
+    'CONTRIBUTING.ja.md': 'コントリビュート · AI Skill Tree',
+    'CONTRIBUTING.ko.md': '기여하기 · AI Skill Tree',
+    'CONTRIBUTING.vi.md': 'Đóng góp · AI Skill Tree',
+}
+
+DEFAULT_DESC = {
+    'zh': 'AI Skill Tree 中文版：按技能与难度整理的 AI 学习资源导航。',
+    'en': 'AI Skill Tree: AI learning resources by skill and difficulty.',
+    'ja': 'AI Skill Tree 日本語版：スキルと難易度で探す AI 学習リソース。',
+    'ko': 'AI Skill Tree 한국어판: 스킬과 난이도별 AI 학습 리소스.',
+    'vi': 'AI Skill Tree bản tiếng Việt: tài nguyên học AI theo kỹ năng và độ khó.',
+}
+
+
+def doc_lang(rel: str) -> str:
+    """Markdown 文件名后缀决定语言：README.ja.md → ja，其余默认中文。"""
+    for lang in DOC_LANGS:
+        if rel.endswith(f'.{lang}.md'):
+            return lang
+    return 'zh'
+
+
+def contributing_href(lang: str) -> str:
+    """站点根目录下对应语言的贡献指南：zh → CONTRIBUTING.html，ja → CONTRIBUTING.ja.html。"""
+    return 'CONTRIBUTING.html' if lang == 'zh' else f'CONTRIBUTING.{lang}.html'
 
 
 def collect_pages() -> dict[str, Path]:
@@ -426,13 +476,11 @@ def alt_map(uri: str) -> tuple[dict[str, str], str, bool]:
             lang, base = l, uri[len(l) + 1:]
             break
     if lang is None:
-        if uri in SPECIAL_ALT:
-            m = dict(SPECIAL_ALT[uri])
-            for l in ('ja', 'ko', 'vi'):
-                m[l] = f'{l}/index.html'
-            return m, ('en' if uri.endswith('.en.html') else 'zh'), True
         if uri in LOCAL_BASES:
             return {l: ('' if l == 'zh' else l + '/') + uri for l in I18N.LANGS}, 'zh', True
+        if uri in DOC_TARGETS:
+            name, doc_lang_ = DOC_TARGETS[uri]
+            return dict(DOC_VERSIONS[name]), doc_lang_, True
         return {l: ('' if l == 'zh' else l + '/') + 'index.html' for l in I18N.LANGS}, 'zh', False
     if base in LOCAL_BASES:
         return {l: ('' if l == 'zh' else l + '/') + base for l in I18N.LANGS}, lang, True
@@ -449,7 +497,7 @@ def anchors(lang: str) -> dict[str, str]:
 def nav_html(lang: str, langroot: str, root: str) -> str:
     t = I18N.TEXTS[lang]
     a = anchors(lang)
-    contribute = 'CONTRIBUTING.html' if lang == 'zh' else 'CONTRIBUTING.en.html'
+    contribute = contributing_href(lang)
     items = [
         (langroot + 'index.html', t['nav']['home'], False),
         (langroot + 'index.html#' + a['start'], t['nav']['start'], False),
@@ -531,11 +579,13 @@ def toolbar_html(t: dict) -> str:
 # --------------------------------------------------------------------------- #
 
 def title_of(body: str, rel: str) -> str:
+    lang = doc_lang(rel)
     m = re.search(r'(?m)^# (.+)$', body)
-    name = strip_tags(m.group(1)).replace('\\', '').strip() if m else rel
-    if rel.endswith('.en.md'):
-        return f'{name} · AI Skill Tree'
-    return f'{name} · AI Skill Tree 中文版'
+    suffix = ' · AI Skill Tree 中文版' if lang == 'zh' else ' · AI Skill Tree'
+    if m:
+        name = strip_tags(m.group(1)).replace('\\', '').strip()
+        return name + suffix
+    return DOC_TITLES.get(rel, rel + suffix)
 
 
 def desc_of(body: str, rel: str) -> str:
@@ -548,14 +598,14 @@ def desc_of(body: str, rel: str) -> str:
         text = re.sub(r'\s+', ' ', text).strip()
         if len(text) >= 12:
             return text[:150]
-    return 'AI Skill Tree 中文版：按技能与难度整理的 AI 学习资源导航。'
+    return DEFAULT_DESC[doc_lang(rel)]
 
 
 def render_markdown_pages(pages: dict[str, Path], files: dict[str, bytes]) -> None:
     for rel, path in pages.items():
         uri = PAGE_URI[rel]
         body_md = path.read_text(encoding='utf-8')
-        lang = 'en' if rel.endswith('.en.md') or '/README.en.md' in rel else 'zh'
+        lang = doc_lang(rel)
         page = {'rel': rel, 'uri': uri}
         renderer = Renderer(page)
         md = mistune.create_markdown(
@@ -600,11 +650,15 @@ def home_html(lang: str, t: dict) -> str:
 
     steps = ''.join(f'<li>{s}</li>' for s in h['steps'])
     context = {'root': prefix, 'repo': REPO}
+    doc_link = (
+        f' · <a href="{prefix}README.{lang}.html">{esc(h["doc_link"])}</a>'
+        if h.get('doc_link') else ''
+    )
     parts = [
         f'<img class="banner" src="{prefix}assets/library-2.png" alt="AI Skill Tree">',
         '<h1>AI Skill Tree</h1>',
         f'<p class="lead">{esc(h["tagline"])}</p>',
-        f'<p class="notice">{esc(h["notice"])}</p>',
+        f'<p class="notice">{esc(h["notice"])}{doc_link}</p>',
         f'<p><strong>{esc(h["stats"].format(topics=len(I18N.TOPIC_ORDER), skills=len(I18N.SKILLS), resources=f"{TOTAL_RESOURCES:,}"))}</strong></p>',
         f'<p class="cta"><a class="btn primary" href="#start">{esc(h["start_head"])}</a>'
         f'<a class="btn" href="#topics">{esc(h["topics_head"])}</a>'
@@ -631,7 +685,7 @@ def home_html(lang: str, t: dict) -> str:
 
 
 def topic_body(lang: str, topic: str, t: dict) -> str:
-    contribute = 'CONTRIBUTING.html' if lang == 'zh' else 'CONTRIBUTING.en.html'
+    contribute = contributing_href(lang)
     home = ('../../index.html' if lang == 'zh' else '../../../' + lang + '/index.html') + '#'
     a = anchors(lang)
     rows = []
@@ -657,7 +711,7 @@ def skill_body(lang: str, topic: str, stem: str, data: dict, t: dict) -> str:
         lv = item.get('level')
         groups[lv - 1 if lv else -1].append(item)
     home = '../../index.html' if lang == 'zh' else '../../../' + lang + '/index.html'
-    contribute = 'CONTRIBUTING.html' if lang == 'zh' else 'CONTRIBUTING.en.html'
+    contribute = contributing_href(lang)
     a = anchors(lang)
     s = t['skill']
     parts = [

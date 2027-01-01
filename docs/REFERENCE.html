@@ -95,29 +95,30 @@
 <tr>
   <td>English</td>
   <td><a href="https://paipiange2.github.io/china/en/">https://paipiange2.github.io/china/en/</a></td>
-  <td><code>resources/*.json</code> + <code>scripts/i18n.py</code> 生成</td>
+  <td><code>README.en.md</code>、<code>CONTRIBUTING.en.md</code> + <code>resources/*.json</code> + <code>scripts/i18n.py</code> 生成</td>
 </tr>
 <tr>
   <td>日本語</td>
   <td><a href="https://paipiange2.github.io/china/ja/">https://paipiange2.github.io/china/ja/</a></td>
-  <td>同上</td>
+  <td><code>README.ja.md</code>、<code>CONTRIBUTING.ja.md</code> + 同上</td>
 </tr>
 <tr>
   <td>한국어</td>
   <td><a href="https://paipiange2.github.io/china/ko/">https://paipiange2.github.io/china/ko/</a></td>
-  <td>同上</td>
+  <td><code>README.ko.md</code>、<code>CONTRIBUTING.ko.md</code> + 同上</td>
 </tr>
 <tr>
   <td>Tiếng Việt</td>
   <td><a href="https://paipiange2.github.io/china/vi/">https://paipiange2.github.io/china/vi/</a></td>
-  <td>同上</td>
+  <td><code>README.vi.md</code>、<code>CONTRIBUTING.vi.md</code> + 同上</td>
 </tr>
 </tbody>
 </table></div>
 <ul>
-<li>多语言仅覆盖站点文案：导航、首页、主题与技能名称（76 个）、难度等级（5 级）、资源类型标签（8 类）与页脚说明，词库见 <code>scripts/i18n.py</code>。</li>
+<li>每种语言都有一份完整的 <code>README.&lt;lang&gt;.md</code> 与 <code>CONTRIBUTING.&lt;lang&gt;.md</code> 文档（<code>en</code> / <code>ja</code> / <code>ko</code> / <code>vi</code>），中文默认文档为 <code>README.md</code>、<code>CONTRIBUTING.md</code>；文档的语言由文件名后缀决定（如 <code>README.ja.md</code>）。</li>
+<li>多语言覆盖：上述文档、站点首页文案、导航、主题与技能名称（76 个）、难度等级（5 级）、资源类型标签（8 类）与页脚说明，词库见 <code>scripts/i18n.py</code>。</li>
 <li>资源标题（53,584 条）属于第三方作品原名，所有语言版本一律保留英文原文，仅翻译其周围的界面标签；标题的中文参考译文见 <a href="https://github.com/paipiange2/china/blob/main/translations/titles-zh-en.csv">translations/titles-zh-en.csv</a>。</li>
-<li>每个页面顶部提供语言下拉菜单，可切换到同一页面的其他语言版本（<code>hreflang</code> 同步输出）；主题索引与技能页在各语言间一一对应。</li>
+<li>每个页面顶部提供语言下拉菜单，可切换到同一页面的其他语言版本（<code>hreflang</code> 同步输出）：主题索引与技能页在各语言间一一对应，<code>README</code> 与 <code>CONTRIBUTING</code> 也在五种语言文档间互相对应。</li>
 <li>站点由 <code>python3 scripts/build_site.py</code> 生成（依赖 <code>mistune==3.4.0</code>），<code>--check</code> 用于 CI 校验；<code>docs/</code> 为纯生成物，不要手工修改。</li>
 </ul>
 <h2 id="与上游同步">与上游同步</h2>

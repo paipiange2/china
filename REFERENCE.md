@@ -29,14 +29,15 @@
 | 语言 | 站点入口 | 来源 |
 | --- | --- | --- |
 | 简体中文（默认） | <https://paipiange2.github.io/china/> | 仓库内 Markdown（`README.md`、`CONTRIBUTING.md`、`browse/*.md` 等） |
-| English | <https://paipiange2.github.io/china/en/> | `resources/*.json` + `scripts/i18n.py` 生成 |
-| 日本語 | <https://paipiange2.github.io/china/ja/> | 同上 |
-| 한국어 | <https://paipiange2.github.io/china/ko/> | 同上 |
-| Tiếng Việt | <https://paipiange2.github.io/china/vi/> | 同上 |
+| English | <https://paipiange2.github.io/china/en/> | `README.en.md`、`CONTRIBUTING.en.md` + `resources/*.json` + `scripts/i18n.py` 生成 |
+| 日本語 | <https://paipiange2.github.io/china/ja/> | `README.ja.md`、`CONTRIBUTING.ja.md` + 同上 |
+| 한국어 | <https://paipiange2.github.io/china/ko/> | `README.ko.md`、`CONTRIBUTING.ko.md` + 同上 |
+| Tiếng Việt | <https://paipiange2.github.io/china/vi/> | `README.vi.md`、`CONTRIBUTING.vi.md` + 同上 |
 
-- 多语言仅覆盖站点文案：导航、首页、主题与技能名称（76 个）、难度等级（5 级）、资源类型标签（8 类）与页脚说明，词库见 `scripts/i18n.py`。
+- 每种语言都有一份完整的 `README.<lang>.md` 与 `CONTRIBUTING.<lang>.md` 文档（`en` / `ja` / `ko` / `vi`），中文默认文档为 `README.md`、`CONTRIBUTING.md`；文档的语言由文件名后缀决定（如 `README.ja.md`）。
+- 多语言覆盖：上述文档、站点首页文案、导航、主题与技能名称（76 个）、难度等级（5 级）、资源类型标签（8 类）与页脚说明，词库见 `scripts/i18n.py`。
 - 资源标题（53,584 条）属于第三方作品原名，所有语言版本一律保留英文原文，仅翻译其周围的界面标签；标题的中文参考译文见 [translations/titles-zh-en.csv](translations/titles-zh-en.csv)。
-- 每个页面顶部提供语言下拉菜单，可切换到同一页面的其他语言版本（`hreflang` 同步输出）；主题索引与技能页在各语言间一一对应。
+- 每个页面顶部提供语言下拉菜单，可切换到同一页面的其他语言版本（`hreflang` 同步输出）：主题索引与技能页在各语言间一一对应，`README` 与 `CONTRIBUTING` 也在五种语言文档间互相对应。
 - 站点由 `python3 scripts/build_site.py` 生成（依赖 `mistune==3.4.0`），`--check` 用于 CI 校验；`docs/` 为纯生成物，不要手工修改。
 
 ## 与上游同步

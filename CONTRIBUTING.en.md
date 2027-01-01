@@ -1,8 +1,8 @@
 <a name="top"></a>![Contributing to AI Skill Tree](assets/contributing-2.png)
 
-[Home](README.en.md) · [All topics](README.en.md#browse-topics) · [Quality checklist](#what-we-look-for) · [Review process](#review-and-merge) · [中文版](CONTRIBUTING.md)
+[Home](README.en.md) · [All topics](README.en.md#browse-topics) · [Quality checklist](#what-we-look-for) · [Review process](#review-and-merge) · [中文版](CONTRIBUTING.md) · [日本語](CONTRIBUTING.ja.md) · [한국어](CONTRIBUTING.ko.md) · [Tiếng Việt](CONTRIBUTING.vi.md)
 
-> This is the English reference version of the contribution guide. The default guide for this repository is the Chinese [CONTRIBUTING.md](CONTRIBUTING.md). Adapted from the upstream AI Skill Tree repository: <https://github.com/unicodef1wn/aiskilltree>.
+> This is the English reference version of the contribution guide. The default guide for this repository is the Chinese [CONTRIBUTING.md](CONTRIBUTING.md); [日本語](CONTRIBUTING.ja.md), [한국어](CONTRIBUTING.ko.md) and [Tiếng Việt](CONTRIBUTING.vi.md) versions are also available. Adapted from the upstream AI Skill Tree repository: <https://github.com/unicodef1wn/aiskilltree>.
 
 **New to GitHub?** Sign in and use the **Issues** tab at the top of the repository. An issue is a public message to the maintainers. You can suggest a resource there without editing any files.
 

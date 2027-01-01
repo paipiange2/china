@@ -1,8 +1,8 @@
 <a name="top"></a>![为 AI Skill Tree 做贡献](assets/contributing-2.png)
 
-[首页](README.md) · [全部主题](README.md#浏览主题) · [质量清单](#我们看重什么) · [审核流程](#审核与合并)
+[首页](README.md) · [全部主题](README.md#浏览主题) · [质量清单](#我们看重什么) · [审核流程](#审核与合并) · [English](CONTRIBUTING.en.md) · [日本語](CONTRIBUTING.ja.md) · [한국어](CONTRIBUTING.ko.md) · [Tiếng Việt](CONTRIBUTING.vi.md)
 
-> 本文是英文原版贡献指南的中文版，英文原版见 [CONTRIBUTING.en.md](CONTRIBUTING.en.md)。
+> 本文是贡献指南的中文版（默认版本）；其他语言：[English](CONTRIBUTING.en.md) · [日本語](CONTRIBUTING.ja.md) · [한국어](CONTRIBUTING.ko.md) · [Tiếng Việt](CONTRIBUTING.vi.md)。
 
 **刚接触 GitHub？** 登录后点击仓库顶部的 **Issues** 标签页即可。Issue 是发给维护者的公开消息，你不需要编辑任何文件就能推荐资源。
 
