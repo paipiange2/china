@@ -403,7 +403,7 @@ def main() -> None:
         stale = []
         for rel, data in files.items():
             target = OUT / rel
-            if not target.exists() or target.read_bytes() != data:
+            if not target.exists() or target.read_bytes().replace(b'\r\n', b'\n') != data.replace(b'\r\n', b'\n'):
                 stale.append(rel)
         for existing in OUT.rglob('*'):
             if existing.is_file():
