@@ -7,7 +7,7 @@
     return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
   }
   var btn=document.getElementById('themeBtn');
-  function sync(){ if(btn) btn.textContent=isDark()?'☀':'☾'; if(btn) btn.title=isDark()?'切换到浅色':'切换到深色'; }
+  function sync(){ if(!btn) return; btn.textContent=isDark()?'浅色模式':'深色模式'; btn.title=isDark()?'切换到浅色模式':'切换到深色模式'; btn.setAttribute('aria-pressed', isDark()?'true':'false'); }
   if(btn){ sync(); btn.addEventListener('click',function(){
     var next=isDark()?'light':'dark';
     root.setAttribute('data-theme',next);

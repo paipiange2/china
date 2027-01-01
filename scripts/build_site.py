@@ -70,8 +70,9 @@ a:hover{border-bottom-color:currentColor}
 .nav a.out::after{content:" ↗";font-size:.78em;opacity:.7}
 .iconbtn{
   border:1px solid var(--line);background:var(--card);color:var(--muted);cursor:pointer;
-  width:34px;height:34px;border-radius:10px;font-size:.95rem;line-height:1;display:inline-flex;
-  align-items:center;justify-content:center;flex:0 0 auto;
+  height:32px;padding:0 12px;border-radius:999px;font-size:.82rem;font-weight:600;line-height:1;
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;font-family:inherit;
+  white-space:nowrap;transition:background .15s ease,color .15s ease,border-color .15s ease;
 }
 .iconbtn:hover{color:var(--fg);border-color:var(--muted)}
 main{max-width:900px;margin:0 auto;padding:34px 20px 96px}
@@ -157,7 +158,7 @@ JS = r"""(function(){
     return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
   }
   var btn=document.getElementById('themeBtn');
-  function sync(){ if(btn) btn.textContent=isDark()?'☀':'☾'; if(btn) btn.title=isDark()?'切换到浅色':'切换到深色'; }
+  function sync(){ if(!btn) return; btn.textContent=isDark()?'浅色模式':'深色模式'; btn.title=isDark()?'切换到浅色模式':'切换到深色模式'; btn.setAttribute('aria-pressed', isDark()?'true':'false'); }
   if(btn){ sync(); btn.addEventListener('click',function(){
     var next=isDark()?'light':'dark';
     root.setAttribute('data-theme',next);
@@ -210,7 +211,7 @@ SHELL = """<!DOCTYPE html>
   <div class="inner">
     <a class="brand" href="{prefix}index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
     <nav class="nav">{nav}</nav>
-    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">☾</button>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">深色模式</button>
   </div>
 </header>
 <main>
