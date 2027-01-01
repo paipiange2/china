@@ -7,13 +7,15 @@
 <meta name="description" content="本仓库是 AI Skill Tree 的中文汉化版，内容与结构均基于以下上游快照。汉化过程中不改动上游的资源链接、资源数量与目录编排。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/site.css">
+
 </head>
 <body>
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="dot"></span>AI Skill Tree<span class="tag">中文版</span></a>
-    <nav class="nav"><a href="index.html">首页</a><a href="index.html#从这里开始">从这里开始</a><a href="index.html#浏览主题">全部主题</a><a href="translations/index.html">中英对照表</a><a href="CONTRIBUTING.html">参与贡献</a><a href="README.en.html">English</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
-    <button id="themeBtn" class="iconbtn" type="button" aria-label="切换深浅色" title="切换深浅色">深色模式</button>
+    <nav class="nav"><a href="index.html">首页</a><a href="index.html#从这里开始">从这里开始</a><a href="index.html#浏览主题">全部主题</a><a href="translations/index.html">中英对照表</a><a href="CONTRIBUTING.html">参与贡献</a><a class="out" href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub</a></nav>
+    <details class="langmenu"><summary>中文</summary><div class="menu" role="menu"><a href="index.html" hreflang="zh-CN" lang="zh-CN" class="on">中文</a><a href="en/index.html" hreflang="en" lang="en">English</a><a href="ja/index.html" hreflang="ja" lang="ja">日本語</a><a href="ko/index.html" hreflang="ko" lang="ko">한국어</a><a href="vi/index.html" hreflang="vi" lang="vi">Tiếng Việt</a></div></details>
+    <button id="themeBtn" class="iconbtn" type="button" data-dark="深色模式" data-light="浅色模式" title="深色模式">深色模式</button>
   </div>
 </header>
 <main>
@@ -74,6 +76,50 @@
 <li>第三方资源（教程、视频、论文、项目等）的版权归原作者所有，本仓库仅保留其标题与原始链接。</li>
 <li>本仓库的汉化修改同样遵循上游的 <a href="https://github.com/paipiange2/china/blob/main/LICENSE">MIT + NO CLAUDE（MITNC-1.0）</a> 许可证，原版权声明与许可证全文保持不变。</li>
 </ul>
+<h2 id="多语言站点">多语言站点</h2>
+<p><code>scripts/build_site.py</code> 会把仓库内容构建为静态站点到 <code>docs/</code>（GitHub Pages），并提供 5 个语言入口：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>语言</th>
+  <th>站点入口</th>
+  <th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>简体中文（默认）</td>
+  <td><a href="https://paipiange2.github.io/china/">https://paipiange2.github.io/china/</a></td>
+  <td>仓库内 Markdown（<code>README.md</code>、<code>CONTRIBUTING.md</code>、<code>browse/*.md</code> 等）</td>
+</tr>
+<tr>
+  <td>English</td>
+  <td><a href="https://paipiange2.github.io/china/en/">https://paipiange2.github.io/china/en/</a></td>
+  <td><code>resources/*.json</code> + <code>scripts/i18n.py</code> 生成</td>
+</tr>
+<tr>
+  <td>日本語</td>
+  <td><a href="https://paipiange2.github.io/china/ja/">https://paipiange2.github.io/china/ja/</a></td>
+  <td>同上</td>
+</tr>
+<tr>
+  <td>한국어</td>
+  <td><a href="https://paipiange2.github.io/china/ko/">https://paipiange2.github.io/china/ko/</a></td>
+  <td>同上</td>
+</tr>
+<tr>
+  <td>Tiếng Việt</td>
+  <td><a href="https://paipiange2.github.io/china/vi/">https://paipiange2.github.io/china/vi/</a></td>
+  <td>同上</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>多语言仅覆盖站点文案：导航、首页、主题与技能名称（76 个）、难度等级（5 级）、资源类型标签（8 类）与页脚说明，词库见 <code>scripts/i18n.py</code>。</li>
+<li>资源标题（53,584 条）属于第三方作品原名，所有语言版本一律保留英文原文，仅翻译其周围的界面标签；标题的中文参考译文见 <a href="https://github.com/paipiange2/china/blob/main/translations/titles-zh-en.csv">translations/titles-zh-en.csv</a>。</li>
+<li>每个页面顶部提供语言下拉菜单，可切换到同一页面的其他语言版本（<code>hreflang</code> 同步输出）；主题索引与技能页在各语言间一一对应。</li>
+<li>站点由 <code>python3 scripts/build_site.py</code> 生成（依赖 <code>mistune==3.4.0</code>），<code>--check</code> 用于 CI 校验；<code>docs/</code> 为纯生成物，不要手工修改。</li>
+</ul>
 <h2 id="与上游同步">与上游同步</h2>
 <pre><code class="language-sh">git remote add upstream https://github.com/unicodef1wn/aiskilltree.git
 git fetch upstream
@@ -83,10 +129,7 @@ git log upstream/main --oneline -5
 </article>
 </main>
 <footer class="site">
-  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，
-  遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>
-  资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从 Markdown 自动生成 ·
-  <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
+  中文汉化版 · 内容来自上游开源项目 <a href="https://github.com/unicodef1wn/aiskilltree" target="_blank" rel="noopener">unicodef1wn/aiskilltree</a>，遵循 <a href="https://github.com/paipiange2/china/blob/main/LICENSE" target="_blank" rel="noopener">MIT + NO CLAUDE</a> 许可。<br>资源标题保留英文原文以便检索与溯源 · 本页由 <code>scripts/build_site.py</code> 从数据自动生成 · <a href="https://github.com/paipiange2/china" target="_blank" rel="noopener">GitHub 仓库</a>
 </footer>
 <button id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
 <script src="assets/site.js"></script>

@@ -1,6 +1,6 @@
 <a name="top"></a>![AI Skill Tree | 按技能与难度整理的 AI 学习资源](assets/library-2.png)
 
-**[在 aiskilltree.xyz 探索交互式技能树](https://aiskilltree.xyz)** · **[在线浏览本汉化版（网页版）](https://paipiange2.github.io/china/)**
+**[在 aiskilltree.xyz 探索交互式技能树](https://aiskilltree.xyz)** · **[在线浏览网页版](https://paipiange2.github.io/china/)**（多语言：[English](https://paipiange2.github.io/china/en/) · [日本語](https://paipiange2.github.io/china/ja/) · [한국어](https://paipiange2.github.io/china/ko/) · [Tiếng Việt](https://paipiange2.github.io/china/vi/)）
 
 **本仓库是 [AI Skill Tree](https://github.com/unicodef1wn/aiskilltree) 的中文汉化版**，当前参考的上游提交与同步方式见 [REFERENCE.md](REFERENCE.md)，英文原版说明见 [README.en.md](README.en.md)。
 

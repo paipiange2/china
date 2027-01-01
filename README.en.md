@@ -1,6 +1,6 @@
 <a name="top"></a>![AI Skill Tree | AI learning resources by skill and difficulty](assets/library-2.png)
 
-**[Explore the interactive skill tree at aiskilltree.xyz](https://aiskilltree.xyz)** · **[Read this Chinese edition online](https://paipiange2.github.io/china/)**
+**[Explore the interactive skill tree at aiskilltree.xyz](https://aiskilltree.xyz)** · **[Read online](https://paipiange2.github.io/china/en/)**: [English](https://paipiange2.github.io/china/en/) · [中文](https://paipiange2.github.io/china/) · [日本語](https://paipiange2.github.io/china/ja/) · [한국어](https://paipiange2.github.io/china/ko/) · [Tiếng Việt](https://paipiange2.github.io/china/vi/)
 
 > **Chinese localization notice:** This repository is an unofficial Simplified Chinese localization of AI Skill Tree. The default documentation is [README.md](README.md) (Chinese); this file is the English reference version. See [REFERENCE.md](REFERENCE.md) for the upstream commit this snapshot is based on.
 

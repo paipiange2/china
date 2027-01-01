@@ -7,7 +7,12 @@
     return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
   }
   var btn=document.getElementById('themeBtn');
-  function sync(){ if(!btn) return; btn.textContent=isDark()?'浅色模式':'深色模式'; btn.title=isDark()?'切换到浅色模式':'切换到深色模式'; btn.setAttribute('aria-pressed', isDark()?'true':'false'); }
+  function sync(){
+    if(!btn) return;
+    btn.textContent=isDark()?(btn.dataset.light||btn.textContent):(btn.dataset.dark||btn.textContent);
+    btn.title=btn.textContent;
+    btn.setAttribute('aria-pressed', isDark()?'true':'false');
+  }
   if(btn){ sync(); btn.addEventListener('click',function(){
     var next=isDark()?'light':'dark';
     root.setAttribute('data-theme',next);
@@ -15,12 +20,23 @@
     sync();
   });}
 
+  var menus=[].slice.call(document.querySelectorAll('details.langmenu'));
+  if(menus.length){
+    document.addEventListener('click',function(e){
+      menus.forEach(function(d){ if(!d.contains(e.target)) d.open=false; });
+    });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') menus.forEach(function(d){ d.open=false; }); });
+  }
+
   var input=document.getElementById('filter');
   if(input){
     var items=[].slice.call(document.querySelectorAll('article.md ul > li'));
     var count=document.getElementById('filterCount');
     var total=items.length;
-    if(count) count.textContent='共 '+total+' 条';
+    var tplTotal=input.dataset.total||'{n}';
+    var tplMatch=input.dataset.match||'{shown}/{total}';
+    function fill(tpl,a,b){ return String(tpl).replace('{n}',a).replace('{shown}',a).replace('{total}',b); }
+    if(count) count.textContent=fill(tplTotal,total,total);
     var timer=null;
     input.addEventListener('input',function(){
       clearTimeout(timer);
@@ -31,7 +47,7 @@
           li.classList.toggle('hidden',!ok);
           if(ok) shown++;
         });
-        if(count) count.textContent=q?('匹配 '+shown+' / '+total+' 条'):('共 '+total+' 条');
+        if(count) count.textContent=q?fill(tplMatch,shown,total):fill(tplTotal,total,total);
       },90);
     });
   }

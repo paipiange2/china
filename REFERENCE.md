@@ -22,6 +22,23 @@
 - 第三方资源（教程、视频、论文、项目等）的版权归原作者所有，本仓库仅保留其标题与原始链接。
 - 本仓库的汉化修改同样遵循上游的 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 许可证，原版权声明与许可证全文保持不变。
 
+## 多语言站点
+
+`scripts/build_site.py` 会把仓库内容构建为静态站点到 `docs/`（GitHub Pages），并提供 5 个语言入口：
+
+| 语言 | 站点入口 | 来源 |
+| --- | --- | --- |
+| 简体中文（默认） | <https://paipiange2.github.io/china/> | 仓库内 Markdown（`README.md`、`CONTRIBUTING.md`、`browse/*.md` 等） |
+| English | <https://paipiange2.github.io/china/en/> | `resources/*.json` + `scripts/i18n.py` 生成 |
+| 日本語 | <https://paipiange2.github.io/china/ja/> | 同上 |
+| 한국어 | <https://paipiange2.github.io/china/ko/> | 同上 |
+| Tiếng Việt | <https://paipiange2.github.io/china/vi/> | 同上 |
+
+- 多语言仅覆盖站点文案：导航、首页、主题与技能名称（76 个）、难度等级（5 级）、资源类型标签（8 类）与页脚说明，词库见 `scripts/i18n.py`。
+- 资源标题（53,584 条）属于第三方作品原名，所有语言版本一律保留英文原文，仅翻译其周围的界面标签；标题的中文参考译文见 [translations/titles-zh-en.csv](translations/titles-zh-en.csv)。
+- 每个页面顶部提供语言下拉菜单，可切换到同一页面的其他语言版本（`hreflang` 同步输出）；主题索引与技能页在各语言间一一对应。
+- 站点由 `python3 scripts/build_site.py` 生成（依赖 `mistune==3.4.0`），`--check` 用于 CI 校验；`docs/` 为纯生成物，不要手工修改。
+
 ## 与上游同步
 
 ```sh
