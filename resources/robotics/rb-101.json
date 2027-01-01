@@ -1,0 +1,5961 @@
+{
+  "skill": "Home Assistant & Smart Home AI",
+  "resources": [
+    {
+      "title": "Dashboards - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Home energy management - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/energy",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Installation - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/installation",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "AI in Home Assistant - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/ai",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Authentication - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/authentication",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Actions in automations and scripts - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/action",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Scenes - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/scene",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Tools - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/tools",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Scripts - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/script",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Automations in YAML - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/yaml",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Automation modes - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/modes",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Understanding automations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/basics",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Automation editors - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/editor",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Automation targets: entities, devices, areas, floors, and labels - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/targets",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Testing automations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/testing",
+      "level": 1,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Android release process",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/release.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Why do we perform end-to-end testing?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/testing/e2e_testing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Why perform integration testing?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/testing/integration_testing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Autonomous agents",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/ai_policy.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Welcome to the Home Assistant Android project",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Overview",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/app_flavors.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "At a glance",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/architecture/frontend_screen.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "General principles",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/best_practices.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Introduction",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/architecture/overview.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Android Continuous Integration and Delivery",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/ci.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Why enforcing code style",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/codestyle.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "What is a linter?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/linter.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "StrictMode in debug builds",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/strict_mode.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Service record",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/instance_discovery.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Why do we perform screenshot testing?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/testing/screenshot_testing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Why do we perform unit testing?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/testing/unit_testing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Why do we write tests?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/testing/introduction.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Version catalog",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/dependencies.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "How to create a new screen in the existing app and iterate quickly",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/compose_101.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Why a developer playground?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/dev_playground.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "How to disable LeakCanary in debug builds",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/leak_canary.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Async example",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api_lib_auth.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Server states",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/websocket.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Submit your first contribution",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/submit.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Android targets",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/targets.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Enabling websocket push notifications",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/native-app-integration/notifications.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Sending webhook data via Rest API",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/native-app-integration/sending-data.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Registering a sensor",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/native-app-integration/sensors.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Authenticating the user",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/native-app-integration/setup.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "History of the entity 'sensor.temperature' of the past day (default)",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api/rest.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "FCM push notifications setup",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/fcm_push_notification.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "App script",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/configuration.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Building for release",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/android/tips/release.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Basic library requirements",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/api_lib_index.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Core principles",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/architecture.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Main CI workflow",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/ci.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Why enforcing code style matters",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/codestyle.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Define an Internet of Things domain",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/architecture_components.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Checklist for submitting a PR",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/submit.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Apple platform targets",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/targets.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Why contribute?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/index.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Why tests matter",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/testing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Module level imports",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/asyncio_imports.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Adding intro",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/presentation.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Pre-built containers",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/publishing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Installing a repository",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/repository.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "API role",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/security.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Remote development",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/testing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Step 1: The basics",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apps/tutorial.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Triggers",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/automations.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Requirements",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/apple/get_started.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Running parts of the stack",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/architecture_index.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "The coroutine function",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/asyncio_categorizing_functions.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Solving blocking I/O in the event loop",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/asyncio_blocking_operations.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Solving thread safety errors",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/asyncio_thread_safety.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Interacting with the core",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/asyncio_working_with_async.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Defining an mfa auth module",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/auth_auth_module.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Defining an auth provider",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/auth_auth_provider.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Authentication providers",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/auth_index.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Entity interaction with Home Assistant Core",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/architecture/devices-and-services.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "General permission structure",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/auth_permissions.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "device.ble_device is a bleak `BLEDevice`",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/bluetooth/api.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Choosing a method to fetch data",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/bluetooth/bluetooth_fetching_data.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Basic implementation",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/entity.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Lifecycle",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/config_entries_index.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Properties",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/entity/ai-task.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Architecture overview",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/entity/infrared.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "BaseScannerEntity",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/entity/device-tracker.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "How to add brand images",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/integration/brand_images.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Updating the manifest",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/integration/config_flow.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Options support",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/integration/options_flow.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Pre-processing",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/integration/yaml_configuration.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Adding support",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/platform/application_credentials.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Implementing a media source",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/platform/media_source.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Loading platforms when configured via a config entry",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/creating_component_generic_discovery.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "PR review guide",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/pr_review_guide.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Is the integration suitable to be included?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/integration/contributing_to_core.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Integrating devices - `light.py`, `switch.py` etc",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/creating_integration_file_structure.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Sharing test fixtures with other integrations",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/creating_integration_tests_file_structure.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "User-facing deprecations",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/deprecating.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Flow manager",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/data_entry_flow_index.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Firing events",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/dev_101_events.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Using states in your component",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/dev_101_states.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "What are Labs preview features?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development/labs.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Run this from your feature branch",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development_catching_up.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Developing with Visual Studio Code + devcontainer",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development_environment.mdx",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Tips and tricks",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development_tips.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Creating an issue",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/platform/repairs.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Documentation pull request review process",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "What is a device?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/device_registry_index.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Basic structure of an integration page",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting/integration-docs-examples.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Our recommendations",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development_guidelines.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Put the UI first",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting/topic-based-authoring.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Built-in Assist API",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/core/llm/index.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Making events accessible to users",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/integration_events.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "The URL helper",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/instance_url.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Available event helpers",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/integration_listen_events.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Handling offline or unavailable devices and services",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/integration_setup_failures.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Conversation response",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/intent_conversation_api.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Translation strings",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/internationalization/core.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Stop after the first test fails",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/development_testing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "mDNS/Zeroconf",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/network_discovery.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Writing Modbus libraries",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/modbus/introduction.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Board specific variables",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/board-metadata.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Supported Hardware",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/boards/generic-x86-64.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Supported intents",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/intent_builtin.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Integration architecture",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/entity_registry_disabled_by.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Enabling SSH access to the host",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/debugging.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Push vs poll",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/integration_fetching_data.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "configuration.yaml entry",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/dev_101_services.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Partition table",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/partition.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "RAUC and Home Assistant OS",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/update-system.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Who is responsible for reviewing PRs?",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/review-process.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Setup on Windows",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/setup_devcontainer_environment.mdx",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Style guide",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting/standards.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Running the tests locally",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting/testing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Supported Hypervisors",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/boards/ova.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Branches",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/deployment.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Slot combinations",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/intent-recognition/template-sentence-syntax.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "HTTP API",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/intent_firing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Losing language leader status",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/language-leaders.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "The minimum",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/creating_component_index.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Debug Supervisor",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/supervisor/debugging.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Pre-releases and development versions",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/versioning.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Architecture",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/supervisor.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Supervisor development",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/supervisor/development.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "How to contribute",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/intent-recognition/contributing.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Prepare development environment",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/operating-system/getting-started.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Capturing the user's speech",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/overview.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Translation placeholders",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/translations.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Speech-to-text",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/contributing-your-voice.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "Example tests/en/HassTurnOn/name_only.yaml",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/voice/intent-recognition/test-syntax.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "About the integration page header format",
+      "type": "Docs",
+      "url": "https://github.com/home-assistant/developers.home-assistant/blob/HEAD/docs/documenting/create-page.md",
+      "level": 1,
+      "author": "home-assistant"
+    },
+    {
+      "title": "UniFi Network - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/unifi/",
+      "level": 1
+    },
+    {
+      "title": "Season - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/season/",
+      "level": 1
+    },
+    {
+      "title": "Twinkly - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/twinkly/",
+      "level": 1
+    },
+    {
+      "title": "Beverly - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/beverly/",
+      "level": 1
+    },
+    {
+      "title": "NextBus - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/nextbus/",
+      "level": 1
+    },
+    {
+      "title": "Set up a fully local voice assistant - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/voice_remote_local_assistant/",
+      "level": 1
+    },
+    {
+      "title": "Potomac Electric Power Company (Pepco) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/pepco/",
+      "level": 1
+    },
+    {
+      "title": "Rehlko - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/rehlko/",
+      "level": 1
+    },
+    {
+      "title": "Twitch - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/twitch/",
+      "level": 1
+    },
+    {
+      "title": "LAGUTE LW-12 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/lw12wifi/",
+      "level": 1
+    },
+    {
+      "title": "Delmarva Power - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/delmarva/",
+      "level": 1
+    },
+    {
+      "title": "LOOKin - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/lookin/",
+      "level": 1
+    },
+    {
+      "title": "DoorBird - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/doorbird/",
+      "level": 1
+    },
+    {
+      "title": "Light - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/light/",
+      "level": 1
+    },
+    {
+      "title": "Awair - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/awair/",
+      "level": 1
+    },
+    {
+      "title": "Debug console - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/debug_console/",
+      "level": 1
+    },
+    {
+      "title": "VIVOTEK - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/vivotek/",
+      "level": 1
+    },
+    {
+      "title": "AirTouch 5 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/airtouch5/",
+      "level": 1
+    },
+    {
+      "title": "Hydro-Québec Peak Events - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/hydroquebec_peak/",
+      "level": 1
+    },
+    {
+      "title": "Cars & EVs integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/vehicles_transport/cars_evs/",
+      "level": 1
+    },
+    {
+      "title": "microBees - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/microbees/",
+      "level": 1
+    },
+    {
+      "title": "Todoist - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/todoist/",
+      "level": 1
+    },
+    {
+      "title": "IoTorero - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/iotorero/",
+      "level": 1
+    },
+    {
+      "title": "Map tiles - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/map_tiles/",
+      "level": 1
+    },
+    {
+      "title": "Somfy - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/somfy/",
+      "level": 1
+    },
+    {
+      "title": "SwitchBee - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/switchbee/",
+      "level": 1
+    },
+    {
+      "title": "Humidifier - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/humidifier/",
+      "level": 1
+    },
+    {
+      "title": "Azure Service Bus - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/azure_service_bus/",
+      "level": 1
+    },
+    {
+      "title": "Toshiba Lifestyle - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/toshiba_lifestyle/",
+      "level": 1
+    },
+    {
+      "title": "Linx - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/linx/",
+      "level": 1
+    },
+    {
+      "title": "igloohome - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/igloohome/",
+      "level": 1
+    },
+    {
+      "title": "YouLess - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/youless/",
+      "level": 1
+    },
+    {
+      "title": "Model Context Protocol Client - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mcp/",
+      "level": 1
+    },
+    {
+      "title": "ZoneMinder - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/zoneminder/",
+      "level": 1
+    },
+    {
+      "title": "Garages Amsterdam - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/garages_amsterdam/",
+      "level": 1
+    },
+    {
+      "title": "Orange and Rockland Utilities (ORU) Opower - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/oru_opower/",
+      "level": 1
+    },
+    {
+      "title": "Emby - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/emby/",
+      "level": 1
+    },
+    {
+      "title": "Fujitsu anywAIR - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/fujitsu_anywair/",
+      "level": 1
+    },
+    {
+      "title": "Utility Meter - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/utility_meter/",
+      "level": 1
+    },
+    {
+      "title": "Syncthing - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/syncthing/",
+      "level": 1
+    },
+    {
+      "title": "DSMR Reader - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/dsmr_reader/",
+      "level": 1
+    },
+    {
+      "title": "Meters & leak detection integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/water/meters_leak_detection/",
+      "level": 1
+    },
+    {
+      "title": "QR Code - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/qrcode/",
+      "level": 1
+    },
+    {
+      "title": "Uptime Kuma - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/uptime_kuma/",
+      "level": 1
+    },
+    {
+      "title": "AriaQ - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/flow_it/",
+      "level": 1
+    },
+    {
+      "title": "Aranet - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aranet/",
+      "level": 1
+    },
+    {
+      "title": "Intesis Modbus - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/intesis_modbus/",
+      "level": 1
+    },
+    {
+      "title": "Time - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/time/",
+      "level": 1
+    },
+    {
+      "title": "World's most private voice assistant - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/worlds-most-private-voice-assistant/",
+      "level": 1
+    },
+    {
+      "title": "MQTT Light - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/light.mqtt/",
+      "level": 1
+    },
+    {
+      "title": "Debugging templates - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/templating/debugging/",
+      "level": 1
+    },
+    {
+      "title": "Frontier Silicon - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/frontier_silicon/",
+      "level": 1
+    },
+    {
+      "title": "Zunzunbee - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/zunzunbee/",
+      "level": 1
+    },
+    {
+      "title": "Profiler - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/profiler/",
+      "level": 1
+    },
+    {
+      "title": "Fans & ventilation integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/climate/fans_ventilation/",
+      "level": 1
+    },
+    {
+      "title": "OpenRGB - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/openrgb/",
+      "level": 1
+    },
+    {
+      "title": "Amazon Web Services (AWS) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aws/",
+      "level": 1
+    },
+    {
+      "title": "Marantz - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/marantz/",
+      "level": 1
+    },
+    {
+      "title": "LoJack - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/lojack/",
+      "level": 1
+    },
+    {
+      "title": "Synology Chat - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/synology_chat/",
+      "level": 1
+    },
+    {
+      "title": "Dune HD - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/dunehd/",
+      "level": 1
+    },
+    {
+      "title": "Energy integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/energy/",
+      "level": 1
+    },
+    {
+      "title": "Sure Petcare - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/surepetcare/",
+      "level": 1
+    },
+    {
+      "title": "Twilio SMS - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/twilio_sms/",
+      "level": 1
+    },
+    {
+      "title": "Compensation - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/compensation/",
+      "level": 1
+    },
+    {
+      "title": "Environment Canada - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/environment_canada/",
+      "level": 1
+    },
+    {
+      "title": "Keyboard Remote - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/keyboard_remote/",
+      "level": 1
+    },
+    {
+      "title": "Tesla Fleet - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tesla_fleet/",
+      "level": 1
+    },
+    {
+      "title": "MeteoAlarm - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/meteoalarm/",
+      "level": 1
+    },
+    {
+      "title": "Philips TV - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/philips_js/",
+      "level": 1
+    },
+    {
+      "title": "FireServiceRota - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/fireservicerota/",
+      "level": 1
+    },
+    {
+      "title": "Heiwa - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/heiwa/",
+      "level": 1
+    },
+    {
+      "title": "Doorbell - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/doorbell/",
+      "level": 1
+    },
+    {
+      "title": "Loops and conditions - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/templating/loops-and-conditions/",
+      "level": 1
+    },
+    {
+      "title": "SimpleFin - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/simplefin/",
+      "level": 1
+    },
+    {
+      "title": "Cover - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/cover/",
+      "level": 1
+    },
+    {
+      "title": "Meater - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/meater/",
+      "level": 1
+    },
+    {
+      "title": "Arris TG2492LG - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/arris_tg2492lg/",
+      "level": 1
+    },
+    {
+      "title": "FireAvert - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/fireavert/",
+      "level": 1
+    },
+    {
+      "title": "Trigger data in templates - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/trigger-data/",
+      "level": 1
+    },
+    {
+      "title": "AdGuard Home - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/adguard/",
+      "level": 1
+    },
+    {
+      "title": "MySensors - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mysensors/",
+      "level": 1
+    },
+    {
+      "title": "PrusaLink - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/prusalink/",
+      "level": 1
+    },
+    {
+      "title": "Epson - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/epson/",
+      "level": 1
+    },
+    {
+      "title": "IDTECK Proximity Reader - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/idteck_prox/",
+      "level": 1
+    },
+    {
+      "title": "Honeywell Lyric - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/lyric/",
+      "level": 1
+    },
+    {
+      "title": "Adax - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/adax/",
+      "level": 1
+    },
+    {
+      "title": "Group - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/group/",
+      "level": 1
+    },
+    {
+      "title": "A Better Routeplanner - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/abrp/",
+      "level": 1
+    },
+    {
+      "title": "cmus - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/cmus/",
+      "level": 1
+    },
+    {
+      "title": "Vilfo Router - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/vilfo/",
+      "level": 1
+    },
+    {
+      "title": "RFXCOM RFXtrx - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/rfxtrx/",
+      "level": 1
+    },
+    {
+      "title": "NX584 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/nx584/",
+      "level": 1
+    },
+    {
+      "title": "LG Infrared - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/lg_infrared/",
+      "level": 1
+    },
+    {
+      "title": "SNMP - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/snmp/",
+      "level": 1
+    },
+    {
+      "title": "V2C - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/v2c/",
+      "level": 1
+    },
+    {
+      "title": "Mailgun - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mailgun/",
+      "level": 1
+    },
+    {
+      "title": "DHCP discovery - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/dhcp/",
+      "level": 1
+    },
+    {
+      "title": "BT Smart Hub - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bt_smarthub/",
+      "level": 1
+    },
+    {
+      "title": "Buienradar - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/buienradar/",
+      "level": 1
+    },
+    {
+      "title": "Duotecno - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/duotecno/",
+      "level": 1
+    },
+    {
+      "title": "Configuration packages - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/configuration/packages/",
+      "level": 1
+    },
+    {
+      "title": "PEGELONLINE - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/pegel_online/",
+      "level": 1
+    },
+    {
+      "title": "Generic Thermostat - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/generic_thermostat/",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting Assist - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/troubleshooting/",
+      "level": 1
+    },
+    {
+      "title": "Humidity - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/humidity/",
+      "level": 1
+    },
+    {
+      "title": "Tesla Wall Connector - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tesla_wall_connector/",
+      "level": 1
+    },
+    {
+      "title": "HTML5 Push Notifications - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/html5/",
+      "level": 1
+    },
+    {
+      "title": "Medcom Bluetooth - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/medcom_ble/",
+      "level": 1
+    },
+    {
+      "title": "ClickSend TTS - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/clicksend_tts/",
+      "level": 1
+    },
+    {
+      "title": "InfluxDB - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/influxdb/",
+      "level": 1
+    },
+    {
+      "title": "Sensibo - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sensibo/",
+      "level": 1
+    },
+    {
+      "title": "Västtrafik - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/vasttrafik/",
+      "level": 1
+    },
+    {
+      "title": "Locative - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/locative/",
+      "level": 1
+    },
+    {
+      "title": "SensorBlue - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sensorblue/",
+      "level": 1
+    },
+    {
+      "title": "Denon RS-232 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/denon_rs232/",
+      "level": 1
+    },
+    {
+      "title": "Forecast.Solar - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/forecast_solar/",
+      "level": 1
+    },
+    {
+      "title": "P5 FutureNow - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/futurenow/",
+      "level": 1
+    },
+    {
+      "title": "SiteSage Emonitor - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/emonitor/",
+      "level": 1
+    },
+    {
+      "title": "Soundavo WS66i 6-Zone Amplifier - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ws66i/",
+      "level": 1
+    },
+    {
+      "title": "Window - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/window/",
+      "level": 1
+    },
+    {
+      "title": "Google Photos - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/google_photos/",
+      "level": 1
+    },
+    {
+      "title": "History Stats - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/history_stats/",
+      "level": 1
+    },
+    {
+      "title": "Dremel 3D Printer - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/dremel_3d_printer/",
+      "level": 1
+    },
+    {
+      "title": "Activity - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/logbook/",
+      "level": 1
+    },
+    {
+      "title": "Google Pub/Sub - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/google_pubsub/",
+      "level": 1
+    },
+    {
+      "title": "Foursquare - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/foursquare/",
+      "level": 1
+    },
+    {
+      "title": "Application credentials - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/application_credentials/",
+      "level": 1
+    },
+    {
+      "title": "Android IP Webcam - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/android_ip_webcam/",
+      "level": 1
+    },
+    {
+      "title": "JustNimbus - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/justnimbus/",
+      "level": 1
+    },
+    {
+      "title": "Custom panel - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/panel_custom/",
+      "level": 1
+    },
+    {
+      "title": "Automation conditions - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/condition/",
+      "level": 1
+    },
+    {
+      "title": "Manual alarm control panel - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/manual/",
+      "level": 1
+    },
+    {
+      "title": "Kripsol - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/kripsol_neopool/",
+      "level": 1
+    },
+    {
+      "title": "PTDevices - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ptdevices/",
+      "level": 1
+    },
+    {
+      "title": "Tado - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tado/",
+      "level": 1
+    },
+    {
+      "title": "RESTful Switch - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/switch.rest/",
+      "level": 1
+    },
+    {
+      "title": "LaMetric - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/lametric/",
+      "level": 1
+    },
+    {
+      "title": "Bayesian - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bayesian/",
+      "level": 1
+    },
+    {
+      "title": "Repetier-Server - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/repetier/",
+      "level": 1
+    },
+    {
+      "title": "Tautulli - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tautulli/",
+      "level": 1
+    },
+    {
+      "title": "Entities and domains - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/configuration/entities_domains/",
+      "level": 1
+    },
+    {
+      "title": "GeoSphere Austria - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/zamg/",
+      "level": 1
+    },
+    {
+      "title": "Rogers Hitron CODA - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/hitron_coda/",
+      "level": 1
+    },
+    {
+      "title": "MessageBird - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/message_bird/",
+      "level": 1
+    },
+    {
+      "title": "Geocaching - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/geocaching/",
+      "level": 1
+    },
+    {
+      "title": "General Transit Feed Specification (GTFS) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/gtfs/",
+      "level": 1
+    },
+    {
+      "title": "PECO Outage Counter - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/peco/",
+      "level": 1
+    },
+    {
+      "title": "3 Day Blinds - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/3_day_blinds/",
+      "level": 1
+    },
+    {
+      "title": "BleBox devices - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/blebox/",
+      "level": 1
+    },
+    {
+      "title": "Teltonika - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/teltonika/",
+      "level": 1
+    },
+    {
+      "title": "Version - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/version/",
+      "level": 1
+    },
+    {
+      "title": "Media player - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/media_player/",
+      "level": 1
+    },
+    {
+      "title": "LibreNMS - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/librenms/",
+      "level": 1
+    },
+    {
+      "title": "Roku - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/roku/",
+      "level": 1
+    },
+    {
+      "title": "OKOK Scale - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/okok_scale/",
+      "level": 1
+    },
+    {
+      "title": "LG TV via Serial - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/lg_tv_rs232/",
+      "level": 1
+    },
+    {
+      "title": "Make your own Assist device - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/make_your_own/",
+      "level": 1
+    },
+    {
+      "title": "Fuelprices.dk - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/fuelprices_dk/",
+      "level": 1
+    },
+    {
+      "title": "Exposing entities to voice assistants - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/voice_remote_expose_devices/",
+      "level": 1
+    },
+    {
+      "title": "TOLO Sauna - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tolo/",
+      "level": 1
+    },
+    {
+      "title": "Rachio - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/rachio/",
+      "level": 1
+    },
+    {
+      "title": "Working with states - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/templating/states/",
+      "level": 1
+    },
+    {
+      "title": "MELCloud - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/melcloud/",
+      "level": 1
+    },
+    {
+      "title": "Neurio energy - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/neurio_energy/",
+      "level": 1
+    },
+    {
+      "title": "Worx Landroid - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/worxlandroid/",
+      "level": 1
+    },
+    {
+      "title": "ReCollect Waste - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/recollect_waste/",
+      "level": 1
+    },
+    {
+      "title": "Recorder - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/recorder/",
+      "level": 1
+    },
+    {
+      "title": "SolarEdge - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/solaredge/",
+      "level": 1
+    },
+    {
+      "title": "HELTUN - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/heltun/",
+      "level": 1
+    },
+    {
+      "title": "Tomorrow.io - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tomorrowio/",
+      "level": 1
+    },
+    {
+      "title": "EZcontrol XS1 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/xs1/",
+      "level": 1
+    },
+    {
+      "title": "Pilight - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/pilight/",
+      "level": 1
+    },
+    {
+      "title": "Energenie Power Sockets - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/energenie_power_sockets/",
+      "level": 1
+    },
+    {
+      "title": "Flock - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/flock/",
+      "level": 1
+    },
+    {
+      "title": "Bluetooth LE Tracker - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bluetooth_le_tracker/",
+      "level": 1
+    },
+    {
+      "title": "Bliss Automation - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bliss_automation/",
+      "level": 1
+    },
+    {
+      "title": "Atlantic City Electric - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/atlanticcityelectric/",
+      "level": 1
+    },
+    {
+      "title": "Heiman - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/heiman/",
+      "level": 1
+    },
+    {
+      "title": "Honeywell Total Connect Comfort (US) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/honeywell/",
+      "level": 1
+    },
+    {
+      "title": "Harman Luxury Audio - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/harman_luxury/",
+      "level": 1
+    },
+    {
+      "title": "my-PV - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/my_pv/",
+      "level": 1
+    },
+    {
+      "title": "GoodWe Inverter - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/goodwe/",
+      "level": 1
+    },
+    {
+      "title": "Starling Bank - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/starlingbank/",
+      "level": 1
+    },
+    {
+      "title": "Amazon Alexa Custom Skill - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/alexa.intent/",
+      "level": 1
+    },
+    {
+      "title": "Wahin - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/wahin/",
+      "level": 1
+    },
+    {
+      "title": "Sinch SMS - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sinch/",
+      "level": 1
+    },
+    {
+      "title": "Habitica - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/habitica/",
+      "level": 1
+    },
+    {
+      "title": "Temperature - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/temperature/",
+      "level": 1
+    },
+    {
+      "title": "Wiffi - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/wiffi/",
+      "level": 1
+    },
+    {
+      "title": "Tile BLE - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tile_ble/",
+      "level": 1
+    },
+    {
+      "title": "Sensors integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/sensors/",
+      "level": 1
+    },
+    {
+      "title": "SmartTub - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/smarttub/",
+      "level": 1
+    },
+    {
+      "title": "Routers & network integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/computers_network/routers_network/",
+      "level": 1
+    },
+    {
+      "title": "Novy Cooker Hood - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/novy_cooker_hood/",
+      "level": 1
+    },
+    {
+      "title": "Command line - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/command_line/",
+      "level": 1
+    },
+    {
+      "title": "Vistapool - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/vistapool/",
+      "level": 1
+    },
+    {
+      "title": "Nutrichef - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/nutrichef/",
+      "level": 1
+    },
+    {
+      "title": "Aussie Broadband - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aussie_broadband/",
+      "level": 1
+    },
+    {
+      "title": "Local calendar - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/local_calendar/",
+      "level": 1
+    },
+    {
+      "title": "INDI Allsky - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/indi_allsky/",
+      "level": 1
+    },
+    {
+      "title": "Valve - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/valve/",
+      "level": 1
+    },
+    {
+      "title": "Ubiquiti mFi mPort - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mfi/",
+      "level": 1
+    },
+    {
+      "title": "Axle Energy - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/axle_energy/",
+      "level": 1
+    },
+    {
+      "title": "Kuler Sky - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/kulersky/",
+      "level": 1
+    },
+    {
+      "title": "Mealie - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mealie/",
+      "level": 1
+    },
+    {
+      "title": "ecobee - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ecobee/",
+      "level": 1
+    },
+    {
+      "title": "Boards & hardware interfaces integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/diy_makers/boards_hardware/",
+      "level": 1
+    },
+    {
+      "title": "Google Wifi - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/google_wifi/",
+      "level": 1
+    },
+    {
+      "title": "LEDVANCE - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ledvance/",
+      "level": 1
+    },
+    {
+      "title": "Aruba - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aruba/",
+      "level": 1
+    },
+    {
+      "title": "Carrier - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/carrier/",
+      "level": 1
+    },
+    {
+      "title": "Whois - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/whois/",
+      "level": 1
+    },
+    {
+      "title": "Emulated Kasa - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/emulated_kasa/",
+      "level": 1
+    },
+    {
+      "title": "Skybeacon - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/skybeacon/",
+      "level": 1
+    },
+    {
+      "title": "LINAK - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/linak/",
+      "level": 1
+    },
+    {
+      "title": "SFR Box - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sfr_box/",
+      "level": 1
+    },
+    {
+      "title": "SilverCrest Infrared - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/silvercrest_infrared/",
+      "level": 1
+    },
+    {
+      "title": "ANWB Energie - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/anwb_energie/",
+      "level": 1
+    },
+    {
+      "title": "Samsung TV via ExLink - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/samsung_exlink/",
+      "level": 1
+    },
+    {
+      "title": "hddtemp - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/hddtemp/",
+      "level": 1
+    },
+    {
+      "title": "Cloud & developer tools integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/computers_network/cloud_developer_tools/",
+      "level": 1
+    },
+    {
+      "title": "Xiaomi TV - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/xiaomi_tv/",
+      "level": 1
+    },
+    {
+      "title": "Zerproc - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/zerproc/",
+      "level": 1
+    },
+    {
+      "title": "Hyperion - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/hyperion/",
+      "level": 1
+    },
+    {
+      "title": "Tailscale - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tailscale/",
+      "level": 1
+    },
+    {
+      "title": "NRGkick - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/nrgkick/",
+      "level": 1
+    },
+    {
+      "title": "AfterShip - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aftership/",
+      "level": 1
+    },
+    {
+      "title": "ROVA - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/rova/",
+      "level": 1
+    },
+    {
+      "title": "Taps Aff - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tapsaff/",
+      "level": 1
+    },
+    {
+      "title": "Backblaze B2 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/backblaze_b2/",
+      "level": 1
+    },
+    {
+      "title": "Quadra-Fire - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/quadrafire/",
+      "level": 1
+    },
+    {
+      "title": "Smartblinds - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/smart_blinds/",
+      "level": 1
+    },
+    {
+      "title": "SMHI - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/smhi/",
+      "level": 1
+    },
+    {
+      "title": "KACO Modbus - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/kaco_modbus/",
+      "level": 1
+    },
+    {
+      "title": "Genius Hub - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/geniushub/",
+      "level": 1
+    },
+    {
+      "title": "Grouping your assets - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/organizing/",
+      "level": 1
+    },
+    {
+      "title": "Cisco Webex Teams - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/cisco_webex_teams/",
+      "level": 1
+    },
+    {
+      "title": "OpenGarage - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/opengarage/",
+      "level": 1
+    },
+    {
+      "title": "Electric Kiwi - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/electric_kiwi/",
+      "level": 1
+    },
+    {
+      "title": "HomeKit Device - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/homekit_controller/",
+      "level": 1
+    },
+    {
+      "title": "Home Assistant WebSocket API - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/websocket_api/",
+      "level": 1
+    },
+    {
+      "title": "Supervisord - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/supervisord/",
+      "level": 1
+    },
+    {
+      "title": "Water heaters integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/climate/water_heaters/",
+      "level": 1
+    },
+    {
+      "title": "Gaggenau - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/gaggenau/",
+      "level": 1
+    },
+    {
+      "title": "Global Disaster Alert and Coordination System (GDACS) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/gdacs/",
+      "level": 1
+    },
+    {
+      "title": "Remote access to Home Assistant - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/configuration/remote/",
+      "level": 1
+    },
+    {
+      "title": "air-Q - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/airq/",
+      "level": 1
+    },
+    {
+      "title": "Sky Remote Control - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sky_remote/",
+      "level": 1
+    },
+    {
+      "title": "Harman Kardon AVR - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/harman_kardon_avr/",
+      "level": 1
+    },
+    {
+      "title": "Neff - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/neff/",
+      "level": 1
+    },
+    {
+      "title": "BUSY Bar - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/busybar/",
+      "level": 1
+    },
+    {
+      "title": "Swiss public transport - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/swiss_public_transport/",
+      "level": 1
+    },
+    {
+      "title": "Big Ass Fans - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/baf/",
+      "level": 1
+    },
+    {
+      "title": "Open Hardware Monitor - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/openhardwaremonitor/",
+      "level": 1
+    },
+    {
+      "title": "Talking to Assist - Sentences starter pack - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/builtin_sentences/",
+      "level": 1
+    },
+    {
+      "title": "Google Health - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/google_health/",
+      "level": 1
+    },
+    {
+      "title": "1-Wire - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/onewire/",
+      "level": 1
+    },
+    {
+      "title": "DIY & makers integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/diy_makers/",
+      "level": 1
+    },
+    {
+      "title": "Renson - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/renson/",
+      "level": 1
+    },
+    {
+      "title": "Volvo - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/volvo/",
+      "level": 1
+    },
+    {
+      "title": "UniFi AP - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/unifi_direct/",
+      "level": 1
+    },
+    {
+      "title": "MQTT Number - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/number.mqtt/",
+      "level": 1
+    },
+    {
+      "title": "Powersensor - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/powersensor_au/",
+      "level": 1
+    },
+    {
+      "title": "CoolMasterNet - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/coolmaster/",
+      "level": 1
+    },
+    {
+      "title": "Phones & companion apps integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/presence_location/phones_companion_apps/",
+      "level": 1
+    },
+    {
+      "title": "Worldclock - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/worldclock/",
+      "level": 1
+    },
+    {
+      "title": "Gitter - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/gitter/",
+      "level": 1
+    },
+    {
+      "title": "Prosegur Alarm - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/prosegur/",
+      "level": 1
+    },
+    {
+      "title": "WeatherFlow - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/weatherflow/",
+      "level": 1
+    },
+    {
+      "title": "Derivative - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/derivative/",
+      "level": 1
+    },
+    {
+      "title": "Kaleidescape - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/kaleidescape/",
+      "level": 1
+    },
+    {
+      "title": "Joaoapps Join - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/joaoapps_join/",
+      "level": 1
+    },
+    {
+      "title": "AirVisual Pro - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/airvisual_pro/",
+      "level": 1
+    },
+    {
+      "title": "HomeSeer - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/homeseer/",
+      "level": 1
+    },
+    {
+      "title": "Panasonic Viera - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/panasonic_viera/",
+      "level": 1
+    },
+    {
+      "title": "Evergy - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/evergy/",
+      "level": 1
+    },
+    {
+      "title": "AWS S3 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aws_s3/",
+      "level": 1
+    },
+    {
+      "title": "Yeelight - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/yeelight/",
+      "level": 1
+    },
+    {
+      "title": "Rocket.Chat - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/rocketchat/",
+      "level": 1
+    },
+    {
+      "title": "Casper Glow - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/casper_glow/",
+      "level": 1
+    },
+    {
+      "title": "Southwestern Electric Power Company (SWEPCO) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/swepco/",
+      "level": 1
+    },
+    {
+      "title": "Flume - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/flume/",
+      "level": 1
+    },
+    {
+      "title": "Cooking integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/appliances_cleaning/cooking/",
+      "level": 1
+    },
+    {
+      "title": "Home Assistant Yellow - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/homeassistant_yellow/",
+      "level": 1
+    },
+    {
+      "title": "Swing2Sleep Smarla - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/smarla/",
+      "level": 1
+    },
+    {
+      "title": "Monzo - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/monzo/",
+      "level": 1
+    },
+    {
+      "title": "Heatmiser - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/heatmiser/",
+      "level": 1
+    },
+    {
+      "title": "Productivity & information integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/productivity_information/",
+      "level": 1
+    },
+    {
+      "title": "Ubiquiti UniFi Video - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/uvc/",
+      "level": 1
+    },
+    {
+      "title": "Voice support - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/voice_support/",
+      "level": 1
+    },
+    {
+      "title": "O General - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ogeneral/",
+      "level": 1
+    },
+    {
+      "title": "BT Home Hub 5 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bt_home_hub_5/",
+      "level": 1
+    },
+    {
+      "title": "Printers integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/computers_network/printers/",
+      "level": 1
+    },
+    {
+      "title": "Spin EV Charger - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/exicom_spin_ble/",
+      "level": 1
+    },
+    {
+      "title": "Presence-based lights - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/device_sun_light_trigger/",
+      "level": 1
+    },
+    {
+      "title": "Public transport integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/vehicles_transport/public_transport/",
+      "level": 1
+    },
+    {
+      "title": "OhmConnect - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ohmconnect/",
+      "level": 1
+    },
+    {
+      "title": "Withings - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/withings/",
+      "level": 1
+    },
+    {
+      "title": "Python Scripts - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/python_script/",
+      "level": 1
+    },
+    {
+      "title": "Working with tables - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/organizing/tables/",
+      "level": 1
+    },
+    {
+      "title": "SEKO PoolDose - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/pooldose/",
+      "level": 1
+    },
+    {
+      "title": "SkyBell - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/skybell/",
+      "level": 1
+    },
+    {
+      "title": "Solyx Energy Cloud - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/solyx_energy_cloud/",
+      "level": 1
+    },
+    {
+      "title": "Radarr - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/radarr/",
+      "level": 1
+    },
+    {
+      "title": "TP-Link Omada - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tplink_omada/",
+      "level": 1
+    },
+    {
+      "title": "Leviton Decora Wi-Fi - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/decora_wifi/",
+      "level": 1
+    },
+    {
+      "title": "Homevolt - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/homevolt/",
+      "level": 1
+    },
+    {
+      "title": "Chess.com - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/chess_com/",
+      "level": 1
+    },
+    {
+      "title": "eQ-3 Bluetooth Smart Thermostats - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/eq3btsmart/",
+      "level": 1
+    },
+    {
+      "title": "MQTT notify - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/notify.mqtt/",
+      "level": 1
+    },
+    {
+      "title": "Weather - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/weather/",
+      "level": 1
+    },
+    {
+      "title": "Min/Max - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/min_max/",
+      "level": 1
+    },
+    {
+      "title": "Egardia - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/egardia/",
+      "level": 1
+    },
+    {
+      "title": "Foscam - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/foscam/",
+      "level": 1
+    },
+    {
+      "title": "Bluesound - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bluesound/",
+      "level": 1
+    },
+    {
+      "title": "Ogemray - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ogemray/",
+      "level": 1
+    },
+    {
+      "title": "Using automation blueprints - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/using_blueprints/",
+      "level": 1
+    },
+    {
+      "title": "Using Piper TTS in automations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/using_tts_in_automation/",
+      "level": 1
+    },
+    {
+      "title": "Alpha Vantage - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/alpha_vantage/",
+      "level": 1
+    },
+    {
+      "title": "Flipr - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/flipr/",
+      "level": 1
+    },
+    {
+      "title": "Lighting integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/lighting/",
+      "level": 1
+    },
+    {
+      "title": "System Nexa 2 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/systemnexa2/",
+      "level": 1
+    },
+    {
+      "title": "OpenTherm Gateway - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/opentherm_gw/",
+      "level": 1
+    },
+    {
+      "title": "Threshold - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/threshold/",
+      "level": 1
+    },
+    {
+      "title": "MQTT Device trigger - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/device_trigger.mqtt/",
+      "level": 1
+    },
+    {
+      "title": "Xthings Cloud - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/xthings_cloud/",
+      "level": 1
+    },
+    {
+      "title": "Persang Infrared - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/persang_infrared/",
+      "level": 1
+    },
+    {
+      "title": "A. O. Smith - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aosmith/",
+      "level": 1
+    },
+    {
+      "title": "Kaiser Nienhaus - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/kaiser_nienhaus/",
+      "level": 1
+    },
+    {
+      "title": "Ubiwizz - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ubiwizz/",
+      "level": 1
+    },
+    {
+      "title": "Configuring Home Assistant - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/configuration/overview/",
+      "level": 1
+    },
+    {
+      "title": "MaryTTS - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/marytts/",
+      "level": 1
+    },
+    {
+      "title": "Xiaomi Sensor - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sensor.xiaomi_aqara/",
+      "level": 1
+    },
+    {
+      "title": "MQTT Date/Time - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/datetime.mqtt/",
+      "level": 1
+    },
+    {
+      "title": "Apple WeatherKit - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/weatherkit/",
+      "level": 1
+    },
+    {
+      "title": "MQTT Switch - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/switch.mqtt/",
+      "level": 1
+    },
+    {
+      "title": "Google Air Quality - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/google_air_quality/",
+      "level": 1
+    },
+    {
+      "title": "Puget Sound Energy (PSE) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/pse/",
+      "level": 1
+    },
+    {
+      "title": "Generic Camera - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/generic/",
+      "level": 1
+    },
+    {
+      "title": "Mullvad VPN - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mullvad/",
+      "level": 1
+    },
+    {
+      "title": "Blink - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/blink/",
+      "level": 1
+    },
+    {
+      "title": "Air purifiers & humidifiers integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/climate/air_purifiers_humidifiers/",
+      "level": 1
+    },
+    {
+      "title": "Raspberry Pi Remote GPIO - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/remote_rpi_gpio/",
+      "level": 1
+    },
+    {
+      "title": "ProgettiHWSW Automation - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/progettihwsw/",
+      "level": 1
+    },
+    {
+      "title": "SimpliSafe - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/simplisafe/",
+      "level": 1
+    },
+    {
+      "title": "Coinbase - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/coinbase/",
+      "level": 1
+    },
+    {
+      "title": "Madeco - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/madeco/",
+      "level": 1
+    },
+    {
+      "title": "Xiaomi Gateway (Aqara) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/xiaomi_aqara/",
+      "level": 1
+    },
+    {
+      "title": "Google Sheets - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/google_sheets/",
+      "level": 1
+    },
+    {
+      "title": "Presence & location integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/presence_location/",
+      "level": 1
+    },
+    {
+      "title": "check_config - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/tools/check_config/",
+      "level": 1
+    },
+    {
+      "title": "Bitvis Power Hub - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bitvis/",
+      "level": 1
+    },
+    {
+      "title": "Building blocks in automations and scripts - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/building-blocks/",
+      "level": 1
+    },
+    {
+      "title": "Epic Games Store - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/epic_games_store/",
+      "level": 1
+    },
+    {
+      "title": "Samsung Infrared - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/samsung_infrared/",
+      "level": 1
+    },
+    {
+      "title": "Z-Box Hub - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/zbox_hub/",
+      "level": 1
+    },
+    {
+      "title": "TEMPer - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/temper/",
+      "level": 1
+    },
+    {
+      "title": "SmartyPlants - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/smartyplants/",
+      "level": 1
+    },
+    {
+      "title": "Feedreader - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/feedreader/",
+      "level": 1
+    },
+    {
+      "title": "ThermoBeacon - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/thermobeacon/",
+      "level": 1
+    },
+    {
+      "title": "Emulated Hue - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/emulated_hue/",
+      "level": 1
+    },
+    {
+      "title": "MQTT button - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/button.mqtt/",
+      "level": 1
+    },
+    {
+      "title": "NETGEAR - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/netgear/",
+      "level": 1
+    },
+    {
+      "title": "Global Caché iTach TCP/IP to IR - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/itach/",
+      "level": 1
+    },
+    {
+      "title": "Illuminance - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/illuminance/",
+      "level": 1
+    },
+    {
+      "title": "Ambient Weather Station - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ambient_station/",
+      "level": 1
+    },
+    {
+      "title": "Open ERZ - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/openerz/",
+      "level": 1
+    },
+    {
+      "title": "Norwegian Institute for Air Research (NILU) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/nilu/",
+      "level": 1
+    },
+    {
+      "title": "AirVisual Cloud - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/airvisual/",
+      "level": 1
+    },
+    {
+      "title": "Chacon DiO - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/chacon_dio/",
+      "level": 1
+    },
+    {
+      "title": "Hexaom Hexaconnect - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/hexaom/",
+      "level": 1
+    },
+    {
+      "title": "Xiaomi BLE - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/xiaomi_ble/",
+      "level": 1
+    },
+    {
+      "title": "Balay - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/balay/",
+      "level": 1
+    },
+    {
+      "title": "Mochad - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mochad/",
+      "level": 1
+    },
+    {
+      "title": "SleepIQ - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sleepiq/",
+      "level": 1
+    },
+    {
+      "title": "Daikin Infrared - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/daikin_infrared/",
+      "level": 1
+    },
+    {
+      "title": "Picnic - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/picnic/",
+      "level": 1
+    },
+    {
+      "title": "FrankEver - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/frankever/",
+      "level": 1
+    },
+    {
+      "title": "Backup - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/backup/",
+      "level": 1
+    },
+    {
+      "title": "OurGroceries - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ourgroceries/",
+      "level": 1
+    },
+    {
+      "title": "Atag - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/atag/",
+      "level": 1
+    },
+    {
+      "title": "About the blueprint schema - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/blueprint/schema/",
+      "level": 1
+    },
+    {
+      "title": "EnergyZero - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/energyzero/",
+      "level": 1
+    },
+    {
+      "title": "Kira - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/kira/",
+      "level": 1
+    },
+    {
+      "title": "Home Assistant Connect ZBT-1 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/homeassistant_sky_connect/",
+      "level": 1
+    },
+    {
+      "title": "Pterodactyl - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/pterodactyl/",
+      "level": 1
+    },
+    {
+      "title": "IntesisHome - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/intesishome/",
+      "level": 1
+    },
+    {
+      "title": "Network UPS Tools (NUT) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/nut/",
+      "level": 1
+    },
+    {
+      "title": "Havana Shade - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/havana_shade/",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting template errors - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/templating/errors/",
+      "level": 1
+    },
+    {
+      "title": "Rainforest RAVEn - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/rainforest_raven/",
+      "level": 1
+    },
+    {
+      "title": "FFmpeg - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ffmpeg/",
+      "level": 1
+    },
+    {
+      "title": "EV charging integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/energy/ev_charging/",
+      "level": 1
+    },
+    {
+      "title": "Nature Remo - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/nature_remo/",
+      "level": 1
+    },
+    {
+      "title": "History - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/history/",
+      "level": 1
+    },
+    {
+      "title": "UpCloud - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/upcloud/",
+      "level": 1
+    },
+    {
+      "title": "Sensoterra - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sensoterra/",
+      "level": 1
+    },
+    {
+      "title": "Integrations - devices and services that work with Home Assistant - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/",
+      "level": 1
+    },
+    {
+      "title": "Namecheap DynamicDNS - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/namecheapdns/",
+      "level": 1
+    },
+    {
+      "title": "Plugwise - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/plugwise/",
+      "level": 1
+    },
+    {
+      "title": "Bose SoundTouch - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/soundtouch/",
+      "level": 1
+    },
+    {
+      "title": "Switch - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/switch/",
+      "level": 1
+    },
+    {
+      "title": "Cloudflare R2 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/cloudflare_r2/",
+      "level": 1
+    },
+    {
+      "title": "IRM KMI Weather Belgium - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/irm_kmi/",
+      "level": 1
+    },
+    {
+      "title": "Ping (ICMP) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ping/",
+      "level": 1
+    },
+    {
+      "title": "Transport NSW - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/transport_nsw/",
+      "level": 1
+    },
+    {
+      "title": "LG Soundbars - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/lg_soundbar/",
+      "level": 1
+    },
+    {
+      "title": "Infrared - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/infrared/",
+      "level": 1
+    },
+    {
+      "title": "Huum - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/huum/",
+      "level": 1
+    },
+    {
+      "title": "D-Link Wi-Fi Smart Plugs - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/dlink/",
+      "level": 1
+    },
+    {
+      "title": "Pets integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/pets/",
+      "level": 1
+    },
+    {
+      "title": "Bugu - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bugu/",
+      "level": 1
+    },
+    {
+      "title": "Electricity Maps - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/co2signal/",
+      "level": 1
+    },
+    {
+      "title": "Holiday - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/holiday/",
+      "level": 1
+    },
+    {
+      "title": "Toon - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/toon/",
+      "level": 1
+    },
+    {
+      "title": "Tibber - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tibber/",
+      "level": 1
+    },
+    {
+      "title": "Edifier Infrared - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/edifier_infrared/",
+      "level": 1
+    },
+    {
+      "title": "aREST - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/arest/",
+      "level": 1
+    },
+    {
+      "title": "Vitesy - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/vitesy/",
+      "level": 1
+    },
+    {
+      "title": "YoLink - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/yolink/",
+      "level": 1
+    },
+    {
+      "title": "E3/DC - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/e3dc/",
+      "level": 1
+    },
+    {
+      "title": "Trafikverket Train - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/trafikverket_train/",
+      "level": 1
+    },
+    {
+      "title": "Baltimore Gas and Electric (BGE) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bge/",
+      "level": 1
+    },
+    {
+      "title": "PurpleAir - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/purpleair/",
+      "level": 1
+    },
+    {
+      "title": "Sensereo - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sensereo/",
+      "level": 1
+    },
+    {
+      "title": "Atome Linky - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/atome/",
+      "level": 1
+    },
+    {
+      "title": "FiveM - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/fivem/",
+      "level": 1
+    },
+    {
+      "title": "AEP Texas - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aep_texas/",
+      "level": 1
+    },
+    {
+      "title": "Steam - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/steam_online/",
+      "level": 1
+    },
+    {
+      "title": "Happiest Baby Snoo - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/snoo/",
+      "level": 1
+    },
+    {
+      "title": "Rabbit Air - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/rabbitair/",
+      "level": 1
+    },
+    {
+      "title": "Comfee - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/comfee/",
+      "level": 1
+    },
+    {
+      "title": "MusicCast - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/yamaha_musiccast/",
+      "level": 1
+    },
+    {
+      "title": "Vehicles & transport integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/vehicles_transport/",
+      "level": 1
+    },
+    {
+      "title": "Ecovacs - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ecovacs/",
+      "level": 1
+    },
+    {
+      "title": "rTorrent - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/rtorrent/",
+      "level": 1
+    },
+    {
+      "title": "Govee Bluetooth - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/govee_ble/",
+      "level": 1
+    },
+    {
+      "title": "Alert - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/alert/",
+      "level": 1
+    },
+    {
+      "title": "Thinking Cleaner - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/thinkingcleaner/",
+      "level": 1
+    },
+    {
+      "title": "Dormakaba dKey - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/dormakaba_dkey/",
+      "level": 1
+    },
+    {
+      "title": "Trimlight - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/trimlight/",
+      "level": 1
+    },
+    {
+      "title": "Universal Powerline Bus (UPB) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/upb/",
+      "level": 1
+    },
+    {
+      "title": "Wake words for Assist - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/create_wake_word/",
+      "level": 1
+    },
+    {
+      "title": "Google Drive - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/google_drive/",
+      "level": 1
+    },
+    {
+      "title": "Ridwell - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ridwell/",
+      "level": 1
+    },
+    {
+      "title": "Comelit SimpleHome - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/comelit/",
+      "level": 1
+    },
+    {
+      "title": "Best practices with Assist - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/best_practices/",
+      "level": 1
+    },
+    {
+      "title": "MVG - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mvglive/",
+      "level": 1
+    },
+    {
+      "title": "IGN Sismología - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ign_sismologia/",
+      "level": 1
+    },
+    {
+      "title": "Aqvify - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aqvify/",
+      "level": 1
+    },
+    {
+      "title": "VÁGNER POOL - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/vagner_pool/",
+      "level": 1
+    },
+    {
+      "title": "Torque - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/torque/",
+      "level": 1
+    },
+    {
+      "title": "Luxaflex - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/luxaflex/",
+      "level": 1
+    },
+    {
+      "title": "Lock - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/lock/",
+      "level": 1
+    },
+    {
+      "title": "Syslog - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/syslog/",
+      "level": 1
+    },
+    {
+      "title": "Dropbox - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/dropbox/",
+      "level": 1
+    },
+    {
+      "title": "Network presence integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/presence_location/network_presence/",
+      "level": 1
+    },
+    {
+      "title": "Bitcoin - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bitcoin/",
+      "level": 1
+    },
+    {
+      "title": "Linode - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/linode/",
+      "level": 1
+    },
+    {
+      "title": "Control4 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/control4/",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting the ESP32-S3-BOX-3 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/troubleshooting_the_s3_box/",
+      "level": 1
+    },
+    {
+      "title": "Vermont Castings - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/vermont_castings/",
+      "level": 1
+    },
+    {
+      "title": "Seven Segments OCR - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/seven_segments/",
+      "level": 1
+    },
+    {
+      "title": "Deako - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/deako/",
+      "level": 1
+    },
+    {
+      "title": "Ultraloq - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ultraloq/",
+      "level": 1
+    },
+    {
+      "title": "Besen - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/besen/",
+      "level": 1
+    },
+    {
+      "title": "Emulated Roku - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/emulated_roku/",
+      "level": 1
+    },
+    {
+      "title": "Tonewinner - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tonewinner/",
+      "level": 1
+    },
+    {
+      "title": "Analytics - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/analytics/",
+      "level": 1
+    },
+    {
+      "title": "ChirpStack - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/chirpstack/",
+      "level": 1
+    },
+    {
+      "title": "aerosmart - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aerosmart/",
+      "level": 1
+    },
+    {
+      "title": "Working with dates and times - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/templating/dates-and-times/",
+      "level": 1
+    },
+    {
+      "title": "IFTTT - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ifttt/",
+      "level": 1
+    },
+    {
+      "title": "Music Player Daemon (MPD) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mpd/",
+      "level": 1
+    },
+    {
+      "title": "Google Assistant SDK - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/google_assistant_sdk/",
+      "level": 1
+    },
+    {
+      "title": "Fronius - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/fronius/",
+      "level": 1
+    },
+    {
+      "title": "TRIGGERcmd - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/triggercmd/",
+      "level": 1
+    },
+    {
+      "title": "SensorPush Cloud - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sensorpush_cloud/",
+      "level": 1
+    },
+    {
+      "title": "Dacia - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/dacia/",
+      "level": 1
+    },
+    {
+      "title": "Synology DSM - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/synology_dsm/",
+      "level": 1
+    },
+    {
+      "title": "Monessen - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/monessen/",
+      "level": 1
+    },
+    {
+      "title": "Seattle City Light (SCL) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/scl/",
+      "level": 1
+    },
+    {
+      "title": "SenseCAP - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sensecap_lorawan/",
+      "level": 1
+    },
+    {
+      "title": "Freebox - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/freebox/",
+      "level": 1
+    },
+    {
+      "title": "Flo - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/flo/",
+      "level": 1
+    },
+    {
+      "title": "Anova - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/anova/",
+      "level": 1
+    },
+    {
+      "title": "Media source - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/media_source/",
+      "level": 1
+    },
+    {
+      "title": "EufyLife - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/eufylife_ble/",
+      "level": 1
+    },
+    {
+      "title": "Entur - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/entur_public_transport/",
+      "level": 1
+    },
+    {
+      "title": "Indiana Michigan Power - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/indianamichiganpower/",
+      "level": 1
+    },
+    {
+      "title": "Digital Ocean - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/digital_ocean/",
+      "level": 1
+    },
+    {
+      "title": "LG webOS TV - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/webostv/",
+      "level": 1
+    },
+    {
+      "title": "UK Transport - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/uk_transport/",
+      "level": 1
+    },
+    {
+      "title": "Marantz Infrared - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/marantz_infrared/",
+      "level": 1
+    },
+    {
+      "title": "Concord232 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/concord232/",
+      "level": 1
+    },
+    {
+      "title": "Shelly - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/shelly/",
+      "level": 1
+    },
+    {
+      "title": "Xiaomi Home - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/xiaomi_miio/",
+      "level": 1
+    },
+    {
+      "title": "Z-Wave.Me - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/zwave_me/",
+      "level": 1
+    },
+    {
+      "title": "Music Assistant - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/music_assistant/",
+      "level": 1
+    },
+    {
+      "title": "ComEd Hourly Pricing - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/comed_hourly_pricing/",
+      "level": 1
+    },
+    {
+      "title": "INKBIRD - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/inkbird/",
+      "level": 1
+    },
+    {
+      "title": "Voice over IP - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/voip/",
+      "level": 1
+    },
+    {
+      "title": "Random - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/random/",
+      "level": 1
+    },
+    {
+      "title": "KIWI - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/kiwi/",
+      "level": 1
+    },
+    {
+      "title": "Agent DVR - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/agent_dvr/",
+      "level": 1
+    },
+    {
+      "title": "Seerr - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/overseerr/",
+      "level": 1
+    },
+    {
+      "title": "Smart Home - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/smart_home/",
+      "level": 1
+    },
+    {
+      "title": "Invicta - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/invicta/",
+      "level": 1
+    },
+    {
+      "title": "Libre Hardware Monitor - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/libre_hardware_monitor/",
+      "level": 1
+    },
+    {
+      "title": "Number - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/number/",
+      "level": 1
+    },
+    {
+      "title": "HomeKit Bridge - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/homekit/",
+      "level": 1
+    },
+    {
+      "title": "London Underground - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/london_underground/",
+      "level": 1
+    },
+    {
+      "title": "Panasonic Blu-Ray Player - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/panasonic_bluray/",
+      "level": 1
+    },
+    {
+      "title": "myUplink - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/myuplink/",
+      "level": 1
+    },
+    {
+      "title": "SMLIGHT SLZB - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/smlight/",
+      "level": 1
+    },
+    {
+      "title": "Niko Home Control - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/niko_home_control/",
+      "level": 1
+    },
+    {
+      "title": "Security & safety integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/security_safety/",
+      "level": 1
+    },
+    {
+      "title": "WaterFurnace - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/waterfurnace/",
+      "level": 1
+    },
+    {
+      "title": "Yale Home - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/yale_home/",
+      "level": 1
+    },
+    {
+      "title": "Advantage Air - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/advantage_air/",
+      "level": 1
+    },
+    {
+      "title": "IoTaWatt - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/iotawatt/",
+      "level": 1
+    },
+    {
+      "title": "Certificate Expiry - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/cert_expiry/",
+      "level": 1
+    },
+    {
+      "title": "Helpers integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/helpers/",
+      "level": 1
+    },
+    {
+      "title": "ArtSound - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/artsound/",
+      "level": 1
+    },
+    {
+      "title": "Template syntax - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/templating/syntax/",
+      "level": 1
+    },
+    {
+      "title": "Abode - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/abode/",
+      "level": 1
+    },
+    {
+      "title": "Sugar Valley - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sugar_valley/",
+      "level": 1
+    },
+    {
+      "title": "APC UPS Daemon - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/apcupsd/",
+      "level": 1
+    },
+    {
+      "title": "Hitachi Hi Kumo - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/hi_kumo/",
+      "level": 1
+    },
+    {
+      "title": "AI models integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/ai_voice/ai_models/",
+      "level": 1
+    },
+    {
+      "title": "Monoprice 6-Zone Amplifier - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/monoprice/",
+      "level": 1
+    },
+    {
+      "title": "Xeoma - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/xeoma/",
+      "level": 1
+    },
+    {
+      "title": "PECO Energy Company (PECO) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/peco_opower/",
+      "level": 1
+    },
+    {
+      "title": "Notion - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/notion/",
+      "level": 1
+    },
+    {
+      "title": "Lighting systems integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/lighting/lighting_systems/",
+      "level": 1
+    },
+    {
+      "title": "OpenALPR Cloud - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/openalpr_cloud/",
+      "level": 1
+    },
+    {
+      "title": "Grandstream Home - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/grandstream_home/",
+      "level": 1
+    },
+    {
+      "title": "Demo - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/demo/",
+      "level": 1
+    },
+    {
+      "title": "Cisco IOS - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/cisco_ios/",
+      "level": 1
+    },
+    {
+      "title": "VeSync - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/vesync/",
+      "level": 1
+    },
+    {
+      "title": "Yardian - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/yardian/",
+      "level": 1
+    },
+    {
+      "title": "Sleep as Android - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/sleep_as_android/",
+      "level": 1
+    },
+    {
+      "title": "Transmission - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/transmission/",
+      "level": 1
+    },
+    {
+      "title": "ScreenAway - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/screenaway/",
+      "level": 1
+    },
+    {
+      "title": "Kraken - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/kraken/",
+      "level": 1
+    },
+    {
+      "title": "Automating Home Assistant - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/",
+      "level": 1
+    },
+    {
+      "title": "ELV PCA - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/elv/",
+      "level": 1
+    },
+    {
+      "title": "Alarm systems integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/security_safety/alarm_systems/",
+      "level": 1
+    },
+    {
+      "title": "Bikes & scooters integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/vehicles_transport/bikes_scooters/",
+      "level": 1
+    },
+    {
+      "title": "Notify.Events - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/notify_events/",
+      "level": 1
+    },
+    {
+      "title": "SwitchBot Cloud - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/switchbot_cloud/",
+      "level": 1
+    },
+    {
+      "title": "Templating - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/templating/",
+      "level": 1
+    },
+    {
+      "title": "AEP Ohio - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/aep_ohio/",
+      "level": 1
+    },
+    {
+      "title": "FRITZ!Box Call Monitor - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/fritzbox_callmonitor/",
+      "level": 1
+    },
+    {
+      "title": "Fail2Ban - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/fail2ban/",
+      "level": 1
+    },
+    {
+      "title": "Channels - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/channels/",
+      "level": 1
+    },
+    {
+      "title": "AWS Route53 - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/route53/",
+      "level": 1
+    },
+    {
+      "title": "DROP - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/drop_connect/",
+      "level": 1
+    },
+    {
+      "title": "Arcam FMJ Receivers - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/arcam_fmj/",
+      "level": 1
+    },
+    {
+      "title": "Assist - Talk to your smart home with Home Assistant - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/",
+      "level": 1
+    },
+    {
+      "title": "Overkiz - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/overkiz/",
+      "level": 1
+    },
+    {
+      "title": "Rhasspy - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/rhasspy/",
+      "level": 1
+    },
+    {
+      "title": "MyNeomitis - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/myneomitis/",
+      "level": 1
+    },
+    {
+      "title": "Open-Meteo - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/open_meteo/",
+      "level": 1
+    },
+    {
+      "title": "Wireless protocols integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/hubs_protocols/wireless_protocols/",
+      "level": 1
+    },
+    {
+      "title": "Pocket Casts - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/pocketcasts/",
+      "level": 1
+    },
+    {
+      "title": "Google Mail - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/google_mail/",
+      "level": 1
+    },
+    {
+      "title": "mutesync - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mutesync/",
+      "level": 1
+    },
+    {
+      "title": "Foobot - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/foobot/",
+      "level": 1
+    },
+    {
+      "title": "Creating an automation blueprint - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/blueprint/tutorial/",
+      "level": 1
+    },
+    {
+      "title": "NeoPool - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/neopool/",
+      "level": 1
+    },
+    {
+      "title": "Raspberry Pi - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/raspberry_pi/",
+      "level": 1
+    },
+    {
+      "title": "Baidu - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/baidu/",
+      "level": 1
+    },
+    {
+      "title": "ZhongHong - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/zhong_hong/",
+      "level": 1
+    },
+    {
+      "title": "VLC media player via Telnet - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/vlc_telnet/",
+      "level": 1
+    },
+    {
+      "title": "Entity integration platform options - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/configuration/platform_options",
+      "level": 1
+    },
+    {
+      "title": "Labels - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/organizing/labels",
+      "level": 1
+    },
+    {
+      "title": "IoT class - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/configuration/iot-class",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting automations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/troubleshooting",
+      "level": 1
+    },
+    {
+      "title": "Glossary - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/glossary",
+      "level": 1
+    },
+    {
+      "title": "Automation triggers - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/automation/trigger",
+      "level": 1
+    },
+    {
+      "title": "Floors - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/organizing/floors",
+      "level": 1
+    },
+    {
+      "title": "Quick search - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/tools/quick-search",
+      "level": 1
+    },
+    {
+      "title": "Long-term statistics - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/configuration/long-term-statistics",
+      "level": 1
+    },
+    {
+      "title": "State and state object - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/configuration/state_object",
+      "level": 1
+    },
+    {
+      "title": "Integrating your solar panels - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/energy/solar-panels",
+      "level": 1
+    },
+    {
+      "title": "sendspin-bt-bridge",
+      "type": "Repo",
+      "url": "https://github.com/trudenboy/sendspin-bt-bridge",
+      "level": 1,
+      "author": "trudenboy"
+    },
+    {
+      "title": "robsonfelix-hass-addons",
+      "type": "Repo",
+      "url": "https://github.com/robsonfelix/robsonfelix-hass-addons",
+      "level": 1,
+      "author": "robsonfelix"
+    },
+    {
+      "title": "smart-sniffer",
+      "type": "Repo",
+      "url": "https://github.com/DAB-LABS/smart-sniffer",
+      "level": 1,
+      "author": "DAB-LABS"
+    },
+    {
+      "title": "ecoflow-energy-ha",
+      "type": "Repo",
+      "url": "https://github.com/shuette42/ecoflow-energy-ha",
+      "level": 1,
+      "author": "shuette42"
+    },
+    {
+      "title": "ha-update-manager",
+      "type": "Repo",
+      "url": "https://github.com/HA-Update-Manager/ha-update-manager",
+      "level": 1,
+      "author": "HA-Update-Manager"
+    },
+    {
+      "title": "ha-esphome-smart-updater",
+      "type": "Repo",
+      "url": "https://github.com/PaulBiod/ha-esphome-smart-updater",
+      "level": 1,
+      "author": "PaulBiod"
+    },
+    {
+      "title": "Mi-Stat_Max",
+      "type": "Repo",
+      "url": "https://github.com/ucxn/Mi-Stat_Max",
+      "level": 1,
+      "author": "ucxn"
+    },
+    {
+      "title": "carstensworld",
+      "type": "Repo",
+      "url": "https://github.com/carsten19/carstensworld",
+      "level": 1,
+      "author": "carsten19"
+    },
+    {
+      "title": "climate_group_helper",
+      "type": "Repo",
+      "url": "https://github.com/bjrnptrsn/climate_group_helper",
+      "level": 1,
+      "author": "bjrnptrsn"
+    },
+    {
+      "title": "tutorials",
+      "type": "Repo",
+      "url": "https://github.com/luuquangvu/tutorials",
+      "level": 1,
+      "author": "luuquangvu"
+    },
+    {
+      "title": "ha_visualiser",
+      "type": "Repo",
+      "url": "https://github.com/jonducrou/ha_visualiser",
+      "level": 1,
+      "author": "jonducrou"
+    },
+    {
+      "title": "solarsynkv3",
+      "type": "Repo",
+      "url": "https://github.com/martinville/solarsynkv3",
+      "level": 1,
+      "author": "martinville"
+    },
+    {
+      "title": "ha-access-control-manager",
+      "type": "Repo",
+      "url": "https://github.com/Darkdragon14/ha-access-control-manager",
+      "level": 1,
+      "author": "Darkdragon14"
+    },
+    {
+      "title": "Integrating-Dahua-Cameras-CCTV-System-in-Home-Assistant",
+      "type": "Repo",
+      "url": "https://github.com/AlexeiakaTechnik/Integrating-Dahua-Cameras-CCTV-System-in-Home-Assistant",
+      "level": 1,
+      "author": "AlexeiakaTechnik"
+    },
+    {
+      "title": "homeassistant",
+      "type": "Repo",
+      "url": "https://github.com/PasevSU/homeassistant",
+      "level": 1,
+      "author": "PasevSU"
+    },
+    {
+      "title": "ha-text-ai",
+      "type": "Repo",
+      "url": "https://github.com/smkrv/ha-text-ai",
+      "level": 1,
+      "author": "smkrv"
+    },
+    {
+      "title": "homemaster-dev",
+      "type": "Repo",
+      "url": "https://github.com/isystemsautomation/homemaster-dev",
+      "level": 1,
+      "author": "isystemsautomation"
+    },
+    {
+      "title": "ambientika-smart_4_home-assistant",
+      "type": "Repo",
+      "url": "https://github.com/Flo-R1der/ambientika-smart_4_home-assistant",
+      "level": 1,
+      "author": "Flo-R1der"
+    },
+    {
+      "title": "better_thermostat",
+      "type": "Repo",
+      "url": "https://github.com/KartoffelToby/better_thermostat",
+      "level": 1,
+      "author": "KartoffelToby"
+    },
+    {
+      "title": "magic-areas",
+      "type": "Repo",
+      "url": "https://github.com/jseidl/magic-areas",
+      "level": 1,
+      "author": "jseidl"
+    },
+    {
+      "title": "khome",
+      "type": "Repo",
+      "url": "https://github.com/dennisschroeder/khome",
+      "level": 1,
+      "author": "dennisschroeder"
+    },
+    {
+      "title": "home-assistant-watering",
+      "type": "Repo",
+      "url": "https://github.com/dornquast/home-assistant-watering",
+      "level": 1,
+      "author": "dornquast"
+    },
+    {
+      "title": "Building-Smart-Home-Automation-Solutions-with-Home-Assistant",
+      "type": "Repo",
+      "url": "https://github.com/PacktPublishing/Building-Smart-Home-Automation-Solutions-with-Home-Assistant",
+      "level": 1,
+      "author": "PacktPublishing"
+    },
+    {
+      "title": "home-assistant-config",
+      "type": "Repo",
+      "url": "https://github.com/heinemannj/home-assistant-config",
+      "level": 1,
+      "author": "heinemannj"
+    },
+    {
+      "title": "LLM - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/llm",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Ollama - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ollama",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Conversation - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/conversation",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "AI Task - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ai_task",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Anthropic - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/anthropic",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "AI & voice integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/ai_voice",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Area card - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/area",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Alert card - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/alert",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Badges - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/badges",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Speech-to-text (STT) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/stt",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Text-to-speech (TTS) - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tts",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Piper - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/piper",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Assist on Apple devices - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/apple",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Whisper - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/whisper",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Wyoming Protocol - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/wyoming",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "VoiceRSS - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/voicerss",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Aliases - entity, area, and floor - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/aliases",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Assist on Android - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/voice_control/android",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Google Gemini - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/google_generative_ai_conversation",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Map card - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/map",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Date card - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/date",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Grid card - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/grid",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Tile card - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/tile",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Dashboard cards - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/cards",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Clock card - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/clock",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Gauge card - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/gauge",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Light card - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/light",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Dashboard views - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/views",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Button card - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/dashboards/button",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "IntentCP",
+      "type": "Repo",
+      "url": "https://github.com/je-empty/IntentCP",
+      "level": 2,
+      "author": "je-empty"
+    },
+    {
+      "title": "Frequently Asked Questions about home energy management - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/energy/faq",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Integrating your gas usage - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/energy/gas",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Integrating your home batteries - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/energy/battery",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.35363",
+      "level": 4,
+      "author": "Tianle Hu"
+    },
+    {
+      "title": "PAIR: Bringing Household Robots into the Smart Home",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.23070",
+      "level": 4,
+      "author": "Junseong Pyo"
+    },
+    {
+      "title": "Not All Fallbacks Are Failures: Understanding and Recovering from Fallbacks in Mobile Voice Assistants",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.30738",
+      "level": 4,
+      "author": "Phillip Schneider"
+    },
+    {
+      "title": "Reject or Not?: A Benchmark for Voice Assistant Query Rejection in Smart Home Scenario and an Improved Method Based on LLMs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.10257",
+      "level": 4,
+      "author": "Huichao Men"
+    },
+    {
+      "title": "MultiVox: A Benchmark for Evaluating Voice Assistants for Multimodal Interactions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.10859",
+      "level": 4,
+      "author": "Ramaneswaran Selvakumar"
+    },
+    {
+      "title": "Integrating your water usage - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/energy/water",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Power - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/power",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Opower - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/opower",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Battery - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/battery",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "EnergyID - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/energyid",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Powerfox Cloud - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/powerfox",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Solar-Log - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/solarlog",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Solarman - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/solarman",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "OSO Energy - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/osoenergy",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Tesla Powerwall - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/powerwall",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Raspberry Pi Power Supply Checker - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/rpi_power",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "SmartHome-Bench: A Comprehensive Benchmark for Video Anomaly Detection in Smart Homes Using Multi-Modal Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.12992",
+      "level": 4,
+      "author": "Xinyi Zhao"
+    },
+    {
+      "title": "WearVox: An Egocentric Multichannel Voice Assistant Benchmark for Wearables",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.02391",
+      "level": 4,
+      "author": "Zhaojiang Lin"
+    },
+    {
+      "title": "On-Device LLMs for Home Assistant: Dual Role in Intent Detection and Response Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.12923",
+      "level": 4,
+      "author": "Rune Birkmose"
+    },
+    {
+      "title": "CarMem: Enhancing Long-Term Memory in LLM Voice Assistants through Category-Bounding",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.09645",
+      "level": 4,
+      "author": "Johannes Kirmayr"
+    },
+    {
+      "title": "SoK: Synthesizing Smart Home Privacy Protection Mechanisms Across Academic Proposals and Commercial Documentations",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2511.12841",
+      "level": 4,
+      "author": "Shuning Zhang"
+    },
+    {
+      "title": "VoiceBench: Benchmarking LLM-Based Voice Assistants",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.17196",
+      "level": 4,
+      "author": "Yiming Chen"
+    },
+    {
+      "title": "Distilling an End-to-End Voice Assistant Without Instruction Training Data",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.02678",
+      "level": 4,
+      "author": "William Held"
+    },
+    {
+      "title": "How do Older Adults Set Up Voice Assistants? Lessons Learned from a Deployment Experience for Older Adults to Set Up Standalone Voice Assistants",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.09043",
+      "level": 4,
+      "author": "Chen Chen"
+    },
+    {
+      "title": "A Survey of Human Activity Recognition in Smart Homes Based on IoT Sensors Algorithms: Taxonomies, Challenges, and Opportunities with Deep Learning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2111.04418",
+      "level": 4,
+      "author": "Damien Bouchabou"
+    },
+    {
+      "title": "Using Language Model to Bootstrap Human Activity Recognition Ambient Sensors Based in Smart Homes",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2111.12158",
+      "level": 4,
+      "author": "Damien Bouchabou"
+    },
+    {
+      "title": "Sasha: Creative Goal-Oriented Reasoning in Smart Homes with Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.09802",
+      "level": 4,
+      "author": "Evan King"
+    },
+    {
+      "title": "Renewable energy management in smart home environment via forecast embedded scheduling based on Recurrent Trend Predictive Neural Network",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.01622",
+      "level": 4,
+      "author": "Mert Nakıp"
+    },
+    {
+      "title": "Understanding Barriers and Design Opportunities to Improve Healthcare and QOL for Older Adults through Voice Assistants",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2111.03756",
+      "level": 4,
+      "author": "Chen Chen"
+    },
+    {
+      "title": "Screen or No Screen? Lessons Learnt from a Real-World Deployment Study of Using Voice Assistants With and Without Touchscreen for Older Adults",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.07723",
+      "level": 4,
+      "author": "Chen Chen"
+    },
+    {
+      "title": "Development of an AI-Powered Virtual Personal Assistant for Smart Homes",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/development-of-an-ai-powered-virtual-personal-assistant-for-smart-homes?wpdmdl=46172&refresh=67e5eb7b4b8a71743121275",
+      "level": 1,
+      "author": "R G VELUMANI"
+    },
+    {
+      "title": "AI Voice Assistant Interaction Limitations in Smart Homes and Optimization Strategies",
+      "type": "Paper",
+      "url": "https://www.ewadirect.com/proceedings/ace/article/view/28757/pdf",
+      "level": 1,
+      "author": "Xiaoyu A. Zheng"
+    },
+    {
+      "title": "IoT-enabled smart home activity classification using BiLSTM and attention mechanisms",
+      "type": "Paper",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0355599",
+      "level": 4,
+      "author": "Pradhan SK"
+    },
+    {
+      "title": "Smart Home Automation: The Ultimate Beginner's Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iGUdMke-Ao4",
+      "author": "yoyoTech"
+    },
+    {
+      "title": "Easy & Effective: The Best 5 Home Assistant Automations for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qbj8vi_bweQ",
+      "author": "Smart Home Junkie"
+    },
+    {
+      "title": "YAML Basics // Level Up Your Home Assistant Skills",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nETF43QJebA",
+      "author": "This Smart House"
+    },
+    {
+      "title": "Simple Automations in Home Assistant – Install Node-RED – Here’s How!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oWXqHHlosVc",
+      "author": "CTech&Media English"
+    },
+    {
+      "title": "How To Use Home Assistant Automations, Scene and Scripts!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s3r_42caK8I",
+      "author": "Everything Smart Home"
+    },
+    {
+      "title": "How To Use Timers To Build Reliable Automations in Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=usg8cB8sd8E",
+      "author": "Smart Home Junkie"
+    },
+    {
+      "title": "5 Home Assistant Integrations I Can’t Live Without (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pgt09s7OCaQ",
+      "author": "Automation Addict"
+    },
+    {
+      "title": "HS385 Home automation and Home Assistant simply explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qiPCFy2blWs",
+      "author": "Haxby_Shed"
+    },
+    {
+      "title": "5 Home Assistant Tips You Are Probably Not Using Yet",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uxUlScaaxss",
+      "author": "Automation Addict"
+    },
+    {
+      "title": "Home Assistant Automations Made Simple: (Beginner's Blueprint)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qSnagBI3sVk",
+      "author": "Daniel Barczak"
+    },
+    {
+      "title": "Home Assistant Automation Tutorial - Komplett & verständlich erklärt 🦸‍♂️",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SGlkzKvJ96s",
+      "author": "simon42"
+    },
+    {
+      "title": "Easy Smart Home Automations For Home Assistant That Anyone Can Master!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lVOOoND5Fbw",
+      "author": "Byte of Geek"
+    },
+    {
+      "title": "Tips and techniques for better Home Assistant automations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FfhHyEl_Dgg",
+      "author": "Home Automation Guy"
+    },
+    {
+      "title": "Introduction to Home Assistant Automations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N9S7rAP38KE",
+      "author": "Smart Home Addict"
+    },
+    {
+      "title": "5 awesome home automations I use every day",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=akXurmGJ7oU",
+      "author": "Home Automation Guy"
+    },
+    {
+      "title": "How to Build the PERFECT Home Assistant Dashboard!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pC-VBly1Y00",
+      "author": "Smart Home Solver"
+    },
+    {
+      "title": "Home Assistant Dashboards for Beginners in 2025 (+ custom cards)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oG8oRUcMbRo",
+      "author": "Make It Work"
+    },
+    {
+      "title": "Which Home Assistant install is right for you?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i72K1wyuTfg",
+      "author": "Home Automation Guy"
+    },
+    {
+      "title": "Top 7 overlooked Home Assistant automation trigger hacks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hho08ndqrOg",
+      "author": "Smart Home Ideas"
+    },
+    {
+      "title": "Home Assistant Automation Intro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R-WCebndcIc",
+      "author": "SlackerLabs"
+    },
+    {
+      "title": "How To Build a Smart Home (101): The Ultimate Beginner's Guide to Home Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EsFPaVeukEw",
+      "author": "Automate Your Life"
+    },
+    {
+      "title": "Home Assistant COMPLETE Beginners Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LI3lhgOiZ-8",
+      "author": "Paul Hibbert (Hibbert Home Tech)"
+    },
+    {
+      "title": "5 Home Assistant Automations For Better Smart Lights!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uom2hZmc-qA",
+      "author": "Everything Smart Home"
+    },
+    {
+      "title": "THIS Home Assistant Automation Integration Is Absolutely INCREDIBLE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9PVBo0CtHz0",
+      "author": "Byte of Geek"
+    },
+    {
+      "title": "Automatiseren met Home Assistant - zo doe je dat zonder stress!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FnB9uFPDIfo",
+      "author": "Denie van Kleef"
+    },
+    {
+      "title": "NFC Tag based automations in Home Assistant | Android | iPhone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PHr-JyMGsTc",
+      "author": "The Home Automation Project"
+    },
+    {
+      "title": "Home Assistant Always Knows When You're Home — Here's How to Set It Up",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0ojMz1s3Y84",
+      "author": "Smart Home Junkie"
+    },
+    {
+      "title": "Home Assistant Automations versus Node-RED",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SVbyc9AseqA",
+      "author": "Let's Automate"
+    },
+    {
+      "title": "Home Assistant Automations Explained in 5 Minutes (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n3rjTj7Mukg",
+      "author": "Zyntra"
+    },
+    {
+      "title": "Home Assistant Automations for Beginners! (Scripts & Scenes too)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H_1sCUuRj8k",
+      "author": "Make It Work"
+    },
+    {
+      "title": "New Home Assistant Installer on Proxmox! Running on a Beelink EQ mini Wildcat Lake Core 3 304",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n9oj1An1U7c",
+      "author": "Simon Says Home Assistant"
+    },
+    {
+      "title": "How Trigger IDs will cleanup Your Home Assistant Automations! #TriggerIDs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eFVRy4b2CSE",
+      "author": "IAMBUSCHI"
+    },
+    {
+      "title": "Home Assistant: Full Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xnrod21mC9I",
+      "author": "Cloud Explainers"
+    },
+    {
+      "title": "Use Timers to build Reliable Automations in Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SuLPMxQUv0Q",
+      "author": "SlackerLabs"
+    },
+    {
+      "title": "How to set up Automations in Home Assistant tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KXTs5_x_T5c",
+      "author": "Smart Home Junkie"
+    },
+    {
+      "title": "4 Weekend Projects to Elevate Your Home Assistant Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5OnhSDSpb-c",
+      "author": "Byte of Geek"
+    },
+    {
+      "title": "Get Started with NFC Tags in Smart Home Automations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WvrsEMmSfO4",
+      "author": "Michael Leen"
+    },
+    {
+      "title": "How to Create Automations in Home Assistant (+ 5 You’ll Actually Use)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NPGviDCWf6A",
+      "author": "Rebecca Keys"
+    },
+    {
+      "title": "One Year with Home Assistant: Tips & Tricks & What I Learned (HA Green)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U-G1NxeD3Lo",
+      "author": "TechMishka"
+    },
+    {
+      "title": "5 Home Assistant Automations We Actually Use!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jXJcH0zqSqY",
+      "author": "Kiwi Smart Tech"
+    },
+    {
+      "title": "FIVE more STUNNING Home Assistant blueprints for FANTASTIC automations!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J9v8169lwXY",
+      "author": "Byte of Geek"
+    },
+    {
+      "title": "5 Home Assistant Automation Features You're Missing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8QKta7f5GI4",
+      "author": "Byte of Geek"
+    },
+    {
+      "title": "Beginners Guide to Node-RED in Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KXcwUdDqXXo",
+      "author": "Let's Automate"
+    },
+    {
+      "title": "How I setup my Automations and Holiday Mode in Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cv2IAiCFjCc",
+      "author": "My Smart Home"
+    },
+    {
+      "title": "Home Assistant Helpers: The Secret to Smarter Automations! Part 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G0nUe95ThfY",
+      "author": "DIY Made Easy"
+    },
+    {
+      "title": "Home Assistant and Claude: HA MCP Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DaLMknlNwGY",
+      "author": "Tolga Güldütuna"
+    },
+    {
+      "title": "How to Combine BUTTONS and AUTOMATIONS in Home Assistant - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sNmonuw4EHo",
+      "author": "Smart Home Junkie"
+    },
+    {
+      "title": "Home Assistant Helpers: The Secret to Smarter Automations! Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EZtHFyZEWok",
+      "author": "DIY Made Easy"
+    },
+    {
+      "title": "Beginner's Guide to Getting Started with Home Assistant (featuring Home Assistant Green!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZY1D1_IksVI",
+      "author": "HiTech Life"
+    },
+    {
+      "title": "Home Assistant Scripts: The Secret to Smarter Automations!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ylLDxozf6wI",
+      "author": "Tom's Smart Home"
+    },
+    {
+      "title": "How To Use HELPERS In Home Assistant - TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2tRZ_WA8Xyc",
+      "author": "Smart Home Junkie"
+    },
+    {
+      "title": "Home Assistant Automationen erklärt: Der komplette Beginner-Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CmOwy88fZlE",
+      "author": "Tristans Smartes Heim"
+    },
+    {
+      "title": "Mastering Scripts in Home Assistant: A Comprehensive Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vD_xckjQxRk",
+      "author": "Smart Home Junkie"
+    },
+    {
+      "title": "AI Agent for Home Assistant: Full Setup & Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0lv9TKxAENY",
+      "author": "hometechfun"
+    },
+    {
+      "title": "Home automation that's private and local?! (Home Assistant Yellow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gJFsZL5CTgM",
+      "author": "Jeff Geerling"
+    },
+    {
+      "title": "I Let Claude Build My Home Assistant Automations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aAgzNtb94lM",
+      "author": "Smart Life"
+    },
+    {
+      "title": "20 Automations you’ll want to copy in your Smart Home",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hx2jWnGLGx0",
+      "author": "Smart Home Solver"
+    },
+    {
+      "title": "I Let AI Build My Home Assistant Dashboard Without the AI Slop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S6bDWcQ_xgU",
+      "author": "Martin Argalaš"
+    },
+    {
+      "title": "I Let an AI Rebuild My Smart Home From 16,000 km Away",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-3kdTtP7-d4",
+      "author": "Lars Klint"
+    },
+    {
+      "title": "Claude vs OpenAI vs OpenCode: Who Builds the Best Home Assistant Dashboard?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=igqvm4dImfI",
+      "author": "Smart Life"
+    },
+    {
+      "title": "Home Assistant Setup: AI Control for Your Smart Home with Tuya",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XxrsBZN9Wtg",
+      "author": "RaspBerry Pi Made Easy"
+    },
+    {
+      "title": "I'm Building an AI Desk Robot for Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ndutc4hwc-k",
+      "author": "Lazy Tech Geek"
+    },
+    {
+      "title": "5 Home Assistant Automations I Actually Use Every Day",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7OFHlTs8t3I",
+      "author": "Scott's Tek"
+    },
+    {
+      "title": "Home Assistant 2026.7 Beta: The Automation Editor Just Changed Everything",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hskY2qQ2LAs",
+      "author": "Smart Home Junkie"
+    },
+    {
+      "title": "Integrate Home Assistant with Ollama for seriously powerful local AI in your home",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y2_pRvhSaw0",
+      "author": "The Smart Workshop"
+    },
+    {
+      "title": "The Home Assistant Voice Guide I Wish I Had From Day One",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2ukCKTiFskA",
+      "author": "Tom's Smart Home"
+    },
+    {
+      "title": "ULTIMATE Home Assistant Beginner’s Guide!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zr48wGUjle8",
+      "author": "Michael Leen"
+    },
+    {
+      "title": "Home Assistant + AI via MCP: Setup, Capabilities, and Limitations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=axP6V465UAE",
+      "author": "Alex Kvazis - технологии умного дома"
+    },
+    {
+      "title": "🚀 Build Home Assistant Automations in Seconds! with AI 🤖",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XbSTRweCcg8",
+      "author": "Smart Home Australia"
+    },
+    {
+      "title": "Home Assistant AI Voice Calls: My House Calls My iPhone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_UNJx4otboY",
+      "author": "Teach Me Smart Life"
+    },
+    {
+      "title": "Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eBTRwECvjQY",
+      "author": "Lazy Tech Geek"
+    },
+    {
+      "title": "I Scanned My House and Told AI to Build a Home Assistant 3D Floor Plan",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-mWTsfPj8X8",
+      "author": "Hollywood David"
+    },
+    {
+      "title": "HACS Integration: AI Automation Suggester for Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4_5TQh9_yBs",
+      "author": "Simon Says Home Assistant"
+    },
+    {
+      "title": "your home automation SUCKS!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k02P5nghmfs",
+      "author": "NetworkChuck"
+    },
+    {
+      "title": "Home Assistant setup: A step by step guide for beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rAZ3Hpvqb3I",
+      "author": "Rebecca Keys"
+    },
+    {
+      "title": "Home Assistant AI Tutorial | Gemini + TTS Welcome Home & Doorbell Person Description",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ivoYNd2vMR0",
+      "author": "Smart Home Junkie"
+    },
+    {
+      "title": "Local AI Agent for Home Assistant — No Cloud, No Subscription",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F7cMMCpVONc",
+      "author": "Kenneth Zhang"
+    },
+    {
+      "title": "Home Assistant FINALLY lets you use AI natively",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R0TXkMXJDgk",
+      "author": "Technithusiast"
+    },
+    {
+      "title": "The Ultimate Home Assistant AI Agent: ha mcp & OpenCode Setup Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iJJ3jUDh5bE",
+      "author": "hometechfun"
+    },
+    {
+      "title": "Home Assistant + Claude AI: YAML Analysis, Error Detection, and Automation Creation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0uHbGumqQn8",
+      "author": "Alex Kvazis - технологии умного дома"
+    },
+    {
+      "title": "5 Home Assistant Beginner MISTAKES to Avoid!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i1083cCR2CI",
+      "author": "Everything Smart Home"
+    },
+    {
+      "title": "Set Up Local AI with Home Assistant Using Ollama | Voice Assistant with Attitude!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fbfq5-3qpso",
+      "author": "DB Tech"
+    },
+    {
+      "title": "Ultimate Home Assistant Beginner’s Guide!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z4gvkmJ8q48",
+      "author": "Smart Home Solver"
+    },
+    {
+      "title": "11 Essential Tips For Home Assistant Beginners!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Tk12gOkOdb4",
+      "author": "Everything Smart Home"
+    },
+    {
+      "title": "Why you should be using Home Assistant in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dzdWBId8fCI",
+      "author": "6 Months Later"
+    },
+    {
+      "title": "I Let AI Redesign My Home Assistant Dashboard in 30 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-IzyhLlGvd0",
+      "author": "Smart Wired"
+    },
+    {
+      "title": "Hermes Agent + Home Assistant: Control Your Smart Home with AI - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WYIqkPgGk4I",
+      "author": "hometechfun"
+    },
+    {
+      "title": "Home Assistant Voice + OpenAI Conversation Step-By-Step Guide (Part 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wFsG-9-7JJQ",
+      "author": "Lazy Tech Geek"
+    },
+    {
+      "title": "BUILD, MAINTAIN, and TROUBLESHOOT Home Assistant with ha-mcp and your favorite AI.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WduLaBVz208",
+      "author": "mostlychris"
+    },
+    {
+      "title": "Use Google Gemini AI for free in Home Assistant – Here's how!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IUsloYjxdhM",
+      "author": "CTech&Media English"
+    },
+    {
+      "title": "How I Control Home Assistant with Hermes Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1zaA6QlRScg",
+      "author": "Tailscale"
+    },
+    {
+      "title": "Homeassistant-ai/ha-mcp — Configure and automate Home Assistant with Claude, ChatGPT, and other AI's",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=idWLTqgmJak",
+      "author": "Signal Coders"
+    },
+    {
+      "title": "Home Assistant 2026.10: New Features, AI, Maps & Easier Automations!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UvrSZH1upx4",
+      "author": "Smart Home Australia"
+    },
+    {
+      "title": "BME280 Environment - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/bme280_environment/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "ESP32 Water Leak Detector (with notification) - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/leak-detector-m5stickc/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Getting Started with ESPHome - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/guides/getting_started_hassio/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Infostripe - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/infostrip/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Introduction to dashboards - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/getting-started/onboarding_dashboard/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "Non-Invasive Power Meter - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/power_meter/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Sonoff Fish Pond Pump - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/sonoff-fishpond-pump/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Time & Temperature on OLED Display - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/display_time_temp_oled/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Add your first integration - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/getting-started/integration/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create your first automation - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/getting-started/automation/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Set up presence detection with your phone - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/getting-started/presence-detection/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "Simple Garage Door - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/garage-door/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "patrickcollins12/esphome-fan-controller: ESPHome Fan Controller",
+      "type": "Repo",
+      "url": "https://github.com/patrickcollins12/esphome-fan-controller",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "chatziko/audioengine-a5-controller: Embedded controller for Audioengine A5+",
+      "type": "Repo",
+      "url": "https://github.com/chatziko/audioengine-a5-controller/",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "Actions, Triggers, Conditions - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/automations/actions/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Get notified when a device needs a new battery - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/docs/templating/tutorial-battery-alerts/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "rmooreID/Home-Assistant-Appliance-Monitor",
+      "type": "Repo",
+      "url": "https://github.com/rmooreID/Home-Assistant-Appliance-Monitor/",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Show the average home temperature on your dashboard - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/docs/templating/tutorial-average-temperature/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "bruxy70/Home-Assistant-ESPHome-Weather-Station",
+      "type": "Repo",
+      "url": "https://github.com/bruxy70/Home-Assistant-ESPHome-Weather-Station",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "bruxy70/Irrigation-with-display: Garden irrigation based on Sonoff 4ch, with built-in Nextion display",
+      "type": "Repo",
+      "url": "https://github.com/bruxy70/Irrigation-with-display",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "ingbenna/AZ-Touch_esphome_thermostat: Little thermostat based on AZ-Touch hardware and esphome",
+      "type": "Repo",
+      "url": "https://github.com/ingbenna/AZ-Touch_esphome_thermostat/",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "Overview | Integrating Home Assistant with Adafruit IO | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/integrating-adafruit-io-with-home-assistant/overview",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "Overview | PyPortal MQTT Sensor Node/Control Pad for Home Assistant | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/pyportal-mqtt-sensor-node-control-pad-home-assistant/overview",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "Templates - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/automations/templates/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "LVGL: Tips and Tricks - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/lvgl/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "GitHub - gio-dot/Washing-Machine-Sonoff-Pow-R2-Esphome · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Gio-dot/Washing-Machine-Sonoff-Pow-R2-Esphome",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "Setting up RMT Devices",
+      "type": "Course",
+      "url": "https://esphome.io/guides/setting_up_rmt_devices/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "YAML Configuration in ESPHome",
+      "type": "Course",
+      "url": "https://esphome.io/guides/yaml/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Lambda Magic - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/lambda_magic/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Remote sensor with Mitsubishi CN105 heatpump - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/mitsubishi_cn105_remote_temp/",
+      "author": "ESPHome",
+      "level": 2
+    }
+  ]
+}

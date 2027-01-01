@@ -1,0 +1,2914 @@
+{
+  "skill": "Frontend, Full-Stack & APIs",
+  "resources": [
+    {
+      "title": "Anthropic Claude Code Best Practices",
+      "type": "Docs",
+      "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "level": 1
+    },
+    {
+      "title": "SWE-bench Evaluation Harness",
+      "type": "Docs",
+      "url": "https://github.com/SWE-bench/SWE-bench",
+      "level": 1
+    },
+    {
+      "title": "Project: Multi-agent PR review workflow",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions",
+      "level": 1
+    },
+    {
+      "title": "HTML Tutorial for Beginners: HTML Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qz0aGYrrlhU",
+      "level": 1
+    },
+    {
+      "title": "React JS - React Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ke90Tje7VS0",
+      "level": 1
+    },
+    {
+      "title": "Learn HTML5 and CSS3 From Scratch - Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mU6anWqZJcc",
+      "level": 1
+    },
+    {
+      "title": "Frontend Web Development Bootcamp Course (JavaScript, HTML, CSS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zJSY8tbf_ys",
+      "level": 1
+    },
+    {
+      "title": "Next.js in 100 Seconds // Plus Full Beginner's Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sklc_fQBmcs",
+      "level": 1
+    },
+    {
+      "title": "Learn React JS - Full Beginner’s Tutorial & Practice Projects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x4rFhThSX04",
+      "level": 1
+    },
+    {
+      "title": "React Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LDB4uaJ87e0",
+      "level": 1
+    },
+    {
+      "title": "Learn React With This One Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Rh3tobg7hEo",
+      "level": 1
+    },
+    {
+      "title": "HTML Tutorial for Beginners | Complete HTML with Notes & Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HcOc7P5BMi4",
+      "level": 1
+    },
+    {
+      "title": "HTML & CSS Full Course for free 🌎",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HGTJBPNC-Gw",
+      "level": 1
+    },
+    {
+      "title": "Learn HTML & CSS – Full Course for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a_iQb1lnAEQ",
+      "level": 1
+    },
+    {
+      "title": "Learn HTML in 1 hour 🌎",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HD13eq_Pmp8",
+      "level": 1
+    },
+    {
+      "title": "React Full Course for free ⚛️",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CgkZ7MvWUAA",
+      "level": 1
+    },
+    {
+      "title": "Next.js Tutorial 2026 (UPDATED) - Full Course - Start Your Next.js Journey Here",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jZInNd6djz4",
+      "level": 1
+    },
+    {
+      "title": "Next.js Full Tutorial - Beginner to Advanced",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k7o9R6eaSes",
+      "level": 1
+    },
+    {
+      "title": "Learn CSS in 1 hour 🎨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wRNinF7YQqQ",
+      "level": 1
+    },
+    {
+      "title": "HTML Tutorial For Beginners: HTML Crash Course (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2u4q2vDLiU0",
+      "level": 1
+    },
+    {
+      "title": "Learn Next.js 15 in 1 hour - Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_EgI9WH8q1A",
+      "level": 1
+    },
+    {
+      "title": "HTML and CSS Full Course | Beginner to Pro with 3 Mini Projects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HBqWsrqK89U",
+      "level": 1
+    },
+    {
+      "title": "React 19 Tutorial - 1 - Introduction",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H6QAY_VqvUc",
+      "level": 1
+    },
+    {
+      "title": "10 GitHub repos with 560k+ ⭐ combined stars that could save vibe coders $15,000+/year in SaaS bills 1.",
+      "type": "X",
+      "url": "https://x.com/unicodef1wn/status/2086138678280089830",
+      "level": 1
+    },
+    {
+      "title": "Web Development with HTML & CSS – Full Course for Beginners (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lI3iZ5xMII8",
+      "level": 1
+    },
+    {
+      "title": "NextJS 15 Full Course 2025 | Become a NextJS Pro in 1.5 Hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6jQdZcYY8OY",
+      "level": 1
+    },
+    {
+      "title": "Introduction to CSS layout",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Introduction",
+      "level": 1
+    },
+    {
+      "title": "\"Challenge: A mobile-first layout\"",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Mobile-first_challenge",
+      "level": 1
+    },
+    {
+      "title": "CSS styling basics",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics",
+      "level": 1
+    },
+    {
+      "title": "Sizing items in CSS",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Sizing",
+      "level": 1
+    },
+    {
+      "title": "What is CSS?",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS",
+      "level": 1
+    },
+    {
+      "title": "Getting started with CSS",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started",
+      "level": 1
+    },
+    {
+      "title": "Debugging CSS",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Debugging_CSS",
+      "level": 1
+    },
+    {
+      "title": "\"Challenge: Styling a home color scheme search app\"",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Home_color_scheme_search",
+      "level": 1
+    },
+    {
+      "title": "Organizing your CSS",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Organizing",
+      "level": 1
+    },
+    {
+      "title": "Basic CSS selectors",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Basic_selectors",
+      "level": 1
+    },
+    {
+      "title": "CSS values and units",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Values_and_units",
+      "level": 1
+    },
+    {
+      "title": "How to highlight the first line of a paragraph",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Solve_CSS_problems/Highlight_first_line",
+      "level": 1
+    },
+    {
+      "title": "How to highlight the first paragraph",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Solve_CSS_problems/Highlight_first_para",
+      "level": 1
+    },
+    {
+      "title": "HTML Full Course in Telugu | From a ZERO to HERO | Code With Swaroop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lGKGDxwvrEQ",
+      "level": 1
+    },
+    {
+      "title": "React Tutorial For Beginners: React Crash Course (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pBFWFswUK2c",
+      "level": 1
+    },
+    {
+      "title": "HTML & CSS for Beginners | FREE MEGA COURSE (7+ Hours!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iG2jotQo9NI",
+      "level": 1
+    },
+    {
+      "title": "HTML and CSS For Absolute Beginners | 2024 Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MBlkKE0GYGg",
+      "level": 1
+    },
+    {
+      "title": "Anthropic offers a free Program to become a Claude Certified Developer.",
+      "type": "X",
+      "url": "https://x.com/ZabihullahAtal/status/2128454376448544799",
+      "level": 1
+    },
+    {
+      "title": "How To Create a Free Website in 2026 (with Free Domain and Hosting)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=65ALoG4S4mU",
+      "level": 1
+    },
+    {
+      "title": "Supabase Tutorial for Beginners 2026: How to Use Supabase",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hVrSGKGU24g",
+      "level": 1
+    },
+    {
+      "title": "Learn Supabase (Firebase Alternative) – Full Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dU7GwCOgvNY",
+      "level": 1
+    },
+    {
+      "title": "Claude Ship",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/claude-ship",
+      "level": 1
+    },
+    {
+      "title": "Get a pull request ready with /ship and /steward",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/ship-command",
+      "level": 1
+    },
+    {
+      "title": "Supabase Tutorial #1 - What is Supabase?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ydz7Dj5QHKY",
+      "level": 1
+    },
+    {
+      "title": "Supabase Full Course 2025 | Become a Supabase Pro in 1.5 Hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kyphLGnSz6Q",
+      "level": 1
+    },
+    {
+      "title": "Supabase Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7uKQBl9uZ00",
+      "level": 1
+    },
+    {
+      "title": "Quickstart",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/managed-agents-quickstart",
+      "level": 1
+    },
+    {
+      "title": "Vercel Product Walkthrough (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zFXscjUoDDA",
+      "level": 1
+    },
+    {
+      "title": "Build apps — Publish your app",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/aistudio-deploying",
+      "level": 1
+    },
+    {
+      "title": "Build apps — Custom domains",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/aistudio-custom-domains",
+      "level": 1
+    },
+    {
+      "title": "Publish and distribute a plugin",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/plugins/publish",
+      "level": 1
+    },
+    {
+      "title": "Gemini and Temporal Durable Agent",
+      "type": "Docs",
+      "url": "https://ai.google.dev/gemini-api/docs/temporal-example",
+      "level": 1
+    },
+    {
+      "title": "Get started",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/get-started",
+      "level": 1
+    },
+    {
+      "title": "Decisions",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/decisions-api",
+      "level": 1
+    },
+    {
+      "title": "Nano Banana",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/image-generation",
+      "level": 1
+    },
+    {
+      "title": "Transcribe",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/transcribe",
+      "level": 1
+    },
+    {
+      "title": "Robotics — With streaming",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/robotics-streaming",
+      "level": 1
+    },
+    {
+      "title": "Text",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/text-generation",
+      "level": 1
+    },
+    {
+      "title": "Video — Video overview",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/video",
+      "level": 1
+    },
+    {
+      "title": "Thinking — Thinking",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/thinking",
+      "level": 1
+    },
+    {
+      "title": "Structured outputs",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/structured-output",
+      "level": 1
+    },
+    {
+      "title": "Function calling",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/function-calling",
+      "level": 1
+    },
+    {
+      "title": "Overview",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/agents",
+      "level": 1
+    },
+    {
+      "title": "Building managed agents",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/custom-agents",
+      "level": 1
+    },
+    {
+      "title": "How Garry Tan runs an autonomous software factory with Gemini 4",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/garry-tan-autonomous-software-factory-gemini-4",
+      "level": 1
+    },
+    {
+      "title": "Learn with Google AI Studio",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn",
+      "level": 1
+    },
+    {
+      "title": "Nano Banana 3: Developer guide",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/nano-banana-3-developer-guide",
+      "level": 1
+    },
+    {
+      "title": "Gemini 3.5 Flash Developer Guide",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/developer-guide-gemini-3-5-flash",
+      "level": 1
+    },
+    {
+      "title": "How To Deploy A Website On Vercel (Tutorial 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CXAzyKca1rA",
+      "level": 1
+    },
+    {
+      "title": "Vibe Coding Complete Course | Frontend, Backend, Database, Deployment, Payment Integration and more",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fOkdN8AldVc",
+      "level": 1
+    },
+    {
+      "title": "How To Create A Database In Supabase [Easy Guide 2026]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uwa3d9P1vnc",
+      "level": 1
+    },
+    {
+      "title": "Supabase Crash Course Soomaali 🇸🇴 | Bilow ilaa Xirfadle (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BtLn6ttOf7Q",
+      "level": 1
+    },
+    {
+      "title": "Learn 90% Of Supabase In Under 25 Minutes (2026 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pp6aTBoD0DM",
+      "level": 1
+    },
+    {
+      "title": "Supabase in 100 Seconds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zBZgdTb-dns",
+      "level": 1
+    },
+    {
+      "title": "How To Deploy GitHub Project on Vercel (Step By Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E8xaV6fiTaA",
+      "level": 1
+    },
+    {
+      "title": "Supabase Is INSANE in 2025 — Build Your Entire Backend in Minutes (Full Tutorial for Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pmJNbRl1tZ8",
+      "level": 1
+    },
+    {
+      "title": "Supabase Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T-qAtAKjqwc",
+      "level": 1
+    },
+    {
+      "title": "Supabase Explained in 15 Minutes 🤯 | Build Full Backend Without Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ML3t9t7l0xI",
+      "level": 1
+    },
+    {
+      "title": "How to Host a Website for Free on Vercel with Custom Domain",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9xlCggm1pDg",
+      "level": 1
+    },
+    {
+      "title": "How To Deploy A React App To Vercel (Simple)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hAuyNf0Uk-w",
+      "level": 1
+    },
+    {
+      "title": "🚀 Deploy MERN Stack Frontend & Backend on Vercel | Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mhQWPV8GUDw",
+      "level": 1
+    },
+    {
+      "title": "Translate a Public Domain Book",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Translate_a_Public_Domain_Book.ipynb",
+      "level": 1
+    },
+    {
+      "title": "LiveAPI plotting and mapping",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/LiveAPI_plotting_and_mapping.ipynb",
+      "level": 1
+    },
+    {
+      "title": "Get started LiveAPI tools",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_started_LiveAPI_tools.ipynb",
+      "level": 1
+    },
+    {
+      "title": "Get started LiveAPI",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_started_LiveAPI.ipynb",
+      "level": 1
+    },
+    {
+      "title": "How to deploy a website with Vercel in 10 minutes (for Free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y8ITX0-jcvw",
+      "level": 1
+    },
+    {
+      "title": "Swarm",
+      "type": "Repo",
+      "url": "https://github.com/openai/swarm",
+      "level": 1
+    },
+    {
+      "title": "How To Deploy A NextJS App To Vercel (Simple)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kXtWjQowvVw",
+      "level": 1
+    },
+    {
+      "title": "How to Deploy Your Website with GitHub + Vercel!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UulqISPPXAQ",
+      "level": 1
+    },
+    {
+      "title": "How to Create & Deploy a Free Portfolio Website on Vercel | Complete Guide in English",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=euhEh4IStYc",
+      "level": 1
+    },
+    {
+      "title": "How to Deploy a Website on Vercel for Free | Google AI Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TYyiBB_lMzY",
+      "level": 1
+    },
+    {
+      "title": "How to build an App with Replit and Deploy It! Replit Agent Modes Compared",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wk-x0TNEvCw",
+      "level": 1
+    },
+    {
+      "title": "How to Auto-Deploy Your Web App for FREE (GitHub & Vercel)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ix8seGdNK40",
+      "level": 1
+    },
+    {
+      "title": "How to Deploy a Website on Vercel & Set Up Google Search Console (With & Without GitHub)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mqu879J8dRI",
+      "level": 1
+    },
+    {
+      "title": "ship-learn-next",
+      "type": "Repo",
+      "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/ship-learn-next",
+      "level": 1
+    },
+    {
+      "title": "Ship-Ready Lite",
+      "type": "Repo",
+      "url": "https://github.com/getshipready/ship-ready-skills",
+      "level": 1
+    },
+    {
+      "title": "Fusion Harness",
+      "type": "Repo",
+      "url": "https://github.com/disler/fusion-harness",
+      "level": 1
+    },
+    {
+      "title": "How to Deploy Website on Vercel Using GitHub | Free Hosting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SqI1XaHQ2jI",
+      "level": 1
+    },
+    {
+      "title": "How to Deploy a Website on Vercel for FREE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ev8ffHdmhBo",
+      "level": 1
+    },
+    {
+      "title": "Deploy Your Website for FREE in 5 Minutes! 🚀 Vercel Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RYK7rTgSalw",
+      "level": 1
+    },
+    {
+      "title": "How to Deploy a Website on Vercel (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TOl7jztyFvw",
+      "level": 1
+    },
+    {
+      "title": "How To Deploy a Website on Vercel | How To Deploy a GitHub Project on Vercel",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F_rU3fesVio",
+      "level": 1
+    },
+    {
+      "title": "AgentGPT",
+      "type": "Repo",
+      "url": "https://github.com/reworkd/AgentGPT",
+      "level": 1
+    },
+    {
+      "title": "agentUniverse",
+      "type": "Repo",
+      "url": "https://github.com/alipay/agentUniverse",
+      "level": 1
+    },
+    {
+      "title": "ii-agent",
+      "type": "Repo",
+      "url": "https://github.com/Intelligent-Internet/ii-agent",
+      "level": 1
+    },
+    {
+      "title": "Git Worktrees Documentation",
+      "type": "Docs",
+      "url": "https://git-scm.com/docs/git-worktree",
+      "level": 1
+    },
+    {
+      "title": "Deploy workers",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-workers",
+      "level": 1
+    },
+    {
+      "title": "Scheduled deployments",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/scheduled-deployments",
+      "level": 1
+    },
+    {
+      "title": "Secure your deployment",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/secure-deployment",
+      "level": 1
+    },
+    {
+      "title": "Risks and boundaries",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/secure-deployment-risks",
+      "level": 1
+    },
+    {
+      "title": "OpenAI Assistants API",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/assistants/quickstart",
+      "level": 1
+    },
+    {
+      "title": "Firebase Studio",
+      "type": "Docs",
+      "url": "https://studio.firebase.google.com/",
+      "level": 1
+    },
+    {
+      "title": "LiteLLM",
+      "type": "Docs",
+      "url": "https://docs.litellm.ai/",
+      "level": 1
+    },
+    {
+      "title": "Built-in tools guide",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/guides/tools?api-mode=responses",
+      "level": 1
+    },
+    {
+      "title": "Reasoning guide",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/guides/reasoning?api-mode=responses",
+      "level": 1
+    },
+    {
+      "title": "Topcoat Tutorial: Full-Stack Rust Web Apps for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VCgUmW6WzsI",
+      "author": "Codynn"
+    },
+    {
+      "title": "FastAPI for Beginners - Python Web Framework",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lu8lXXlstvM",
+      "author": "Telusko"
+    },
+    {
+      "title": "COMPLETE Full Stack Development EXPLAINED in 10 MINS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iUXtYigZcI8",
+      "author": "CynoHub"
+    },
+    {
+      "title": "API Authentication Explained (Finally) — Basic Auth, Bearer & JWT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I747kI_y9eQ",
+      "author": "LearnThatStack"
+    },
+    {
+      "title": "Vue + Laravel API Full Stack App - Build and Deploy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qVi3vv9K8Fk",
+      "author": "The Codeholic"
+    },
+    {
+      "title": "Full Stack Task Management App | React + FastAPI + PostgreSQL | DB setup Part - 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GFGI4QEBsZA",
+      "author": "Imaginary Engineering"
+    },
+    {
+      "title": "How To Become a Full Stack Developer in 2025 - Full Roadmap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Je_KYIM9QJc",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "Frontend, API, Backend and Database explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NzEYYemQ3_8",
+      "author": "Tamara Jost"
+    },
+    {
+      "title": "MERN Stack Tutorial for Beginners | Part 14 — Project Frontend | Programming Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bfu34ziyvQk",
+      "author": "Programming Basics"
+    },
+    {
+      "title": "Complete Guide to Fullstack Development: React, Express, MySQL, Node.js - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WPIuGIAD4hY",
+      "author": "Lenntecs"
+    },
+    {
+      "title": "Full-Stack Development in the AI Era: What Changes, What Still Matters & a Roadmap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lJi2yXsZNIU",
+      "author": "Ahmed Dalab"
+    },
+    {
+      "title": "Build a Full-Stack Spring Boot + React App with Claude Code in IntelliJ IDEA",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y_bmrvzalRU",
+      "author": "LearningFromExperience"
+    },
+    {
+      "title": "This is how you’re going to be a Web Developer by the end of the year (2026 Roadmap)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jzfoFF_bZCI",
+      "author": "Developete"
+    },
+    {
+      "title": "How Full Stack Development Works | Frontend, Backend, API, Database & Server Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BnP1KvMZ5Vk",
+      "author": "CloudOptimix"
+    },
+    {
+      "title": "How to build a React + FastAPI application (Full Stack Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0zb2kohYZIM",
+      "author": "Eric Roby"
+    },
+    {
+      "title": "Learn React JS and .NET Core API by Creating a Full Stack Web App from Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gpfP60KjmZU",
+      "author": "Art of Engineer"
+    },
+    {
+      "title": "API Design and Architecture - Backend Engineering Intro (1 Hour)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XvFmUE-36Kc",
+      "author": "Caleb Curry"
+    },
+    {
+      "title": "Class 30 | ReactJS - Context API | Full Stack Web Development with Gen AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i6fROrwL514",
+      "author": "SKILL MADE EASY"
+    },
+    {
+      "title": "Full Stack Web Development for Beginners (Full Course on HTML, CSS, JavaScript, Node.js, MongoDB)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nu_pCVPKzTk",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Learn AI Full-Stack Development Fast: Next.js Frontend + ASP.NET Core Backend",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6l4V7lv5R0Y",
+      "author": "AI Lab with Zee"
+    },
+    {
+      "title": "Vue JS + Spring Boot REST API Tutorial | Full Stack Development",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hDC_kNlzz6c",
+      "author": "Java Guides"
+    },
+    {
+      "title": "FARM Stack Course – Full Stack Development with FastAPI, React MongoDB",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PWG7NlUDVaA",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Build Your First Fullstack App in Under 2 Hours withm NodeJS, MongoDB, HTML, CSS & JavaScript",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-cvpNPRje-U",
+      "author": "ATO Tech"
+    },
+    {
+      "title": "React + Laravel Full-stack Application | Build and Deploy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qJq9ZMB2Was",
+      "author": "The Codeholic"
+    },
+    {
+      "title": "Front End Development 8 Hour Course 2027 | Zero to Advanced: HTML CSS JS React Next.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tvVIboIkwBA",
+      "author": "Freelancing Earnings"
+    },
+    {
+      "title": "Python API Development - Comprehensive Course for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "How to Deploy Websites and Full Stack Apps for Free in Seconds | Sevalla Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=369EShl61lY",
+      "author": "iron coding"
+    },
+    {
+      "title": "How I do Full-Stack development with Claude Code!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GwRSdnDEPPc",
+      "author": "Saeed Esmaeelinejad"
+    },
+    {
+      "title": "React + Express: Build a Full-Stack GET & POST API",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4krui6M97-A",
+      "author": "el_gon31"
+    },
+    {
+      "title": "Full-stack on Cloudflare - The Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1-dXh8J08UI",
+      "author": "backpine labs"
+    },
+    {
+      "title": "How to Create a FastAPI & React Project - Python Backend + React Frontend",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aSdVU9-SxH4",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "How to connect frontend and backend in javascript | Fullstack Proxy and CORS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fFHyqhmnVfs",
+      "author": "Chai aur Code"
+    },
+    {
+      "title": "Full Stack React App Tutorial (Beginners) | Part #3 – Front End",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0RtSiP5Dnn8",
+      "author": "Bryce St. Pierre"
+    },
+    {
+      "title": "How to Approach a Fullstack Project? | Web Development",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vUXKot0bpWQ",
+      "author": "The Coding Koala"
+    },
+    {
+      "title": "Spotlight: web development certifications (Front-End, Backend & API, Full-Stack Engineer)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=14byx0UG5Sg",
+      "author": "Hootix Academy"
+    },
+    {
+      "title": "Build a Full-Stack API with Cloudflare Pages Functions | React JS Developer Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3zTJL3M57rE",
+      "author": "Cloudflare Developers"
+    },
+    {
+      "title": "Full Stack web application using Spring Boot and React | REST API | MySQL | React Hooks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O_XL9oQ1_To",
+      "author": "Code With Arjun"
+    },
+    {
+      "title": "MERN Stack Tutorial for Beginners | Part 11 — React Meets the API | Programming Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gk7Cj2jLTj8",
+      "author": "Programming Basics"
+    },
+    {
+      "title": "Connect Django Backend to React.js Frontend - Full Stack App Development Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fBA-jaWab9k",
+      "author": "BekBrace"
+    },
+    {
+      "title": "How To Build a FastAPI & React Full Stack App | Clerk, Databases, LLMs & More",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=13tMEW8r6C0",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "Claude Code Full-Stack Tutorial: Spring Boot + React + PostgreSQL (Real Dev Experience)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zx5vtxz47SM",
+      "author": "Learn With Ifte"
+    },
+    {
+      "title": "Python + JavaScript - Full Stack App Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PppslXOR7TA",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "RESTful APIs in 100 Seconds // Build an API from Scratch with Node.js Express",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-MTSQjw5DrM",
+      "author": "Fireship"
+    },
+    {
+      "title": "The Complete Frontend Developer Roadmap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Tef1e9FiSR0",
+      "author": "Programming with Mosh"
+    },
+    {
+      "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WXsD0ZgxjRw",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Every Type of API Simply Explained in 9 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pBASqUbZgkY",
+      "author": "Codist"
+    },
+    {
+      "title": "Full Stack Development Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7NaeDBTRY1k",
+      "author": "Andy Sterkowitz"
+    },
+    {
+      "title": "What Is REST API? Examples And How To Use It: Crash Course System Design #3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-mN3VyJuCjM",
+      "author": "ByteByteGo"
+    },
+    {
+      "title": "Build a Full-Stack Website: PHP, MySQL & AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zkcb6MV0YAw",
+      "author": "You B Tech"
+    },
+    {
+      "title": "Full Stack Development using Spring Boot, React & REST API | Employee Management System | Part -1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YxrJ-H7U8Ag",
+      "author": "Developer Coder"
+    },
+    {
+      "title": "What is an API ? Simply Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XGa4onZP66Q",
+      "author": "Apna College"
+    },
+    {
+      "title": "Fullstack application with .net core and react js | dotnet project for beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qcczkv-Hz5c",
+      "author": "Ravindra Devrani"
+    },
+    {
+      "title": "Go and React Full Stack App – Go Tutorial for Node Developers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lNd7XlXwlho",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Django & React Web App Tutorial - Authentication, Databases, Deployment & More...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c-QsfbznSXI",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "System Design Course – APIs, Databases, Caching, CDNs, Load Balancing & Production Infra",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C842vFY5kRo",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Full Stack Development with Java Spring Boot, React, and MongoDB – Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5PdEmeopJVQ",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "How to become a full stack developer 🚀 | Web Development Explained | Error Makes Clever Academy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5QzzeYHApV0",
+      "author": "Error Makes Clever"
+    },
+    {
+      "title": "React useCookie Hook: Cookies as Reactive State (2026)",
+      "type": "Article",
+      "url": "https://dev.to/childrentime/react-usecookie-hook-cookies-as-reactive-state-2026-1369",
+      "author": "ReactUse"
+    },
+    {
+      "title": "React 19 Actions: I Explained 3 Hooks Without Ever Explaining What an Action Is",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/react-19-actions-i-explained-3-hooks-without-ever-explaining-what-an-action-is-m79",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "Replacing a Plop React component generator with a Claude Code Skill",
+      "type": "Article",
+      "url": "https://dev.to/mbarzeev/replacing-a-plop-react-component-generator-with-a-claude-code-skill-5do",
+      "author": "Matti Bar-Zeev"
+    },
+    {
+      "title": "I built a React component library with Tailwind v4, Framer Motion & typed hooks",
+      "type": "Article",
+      "url": "https://dev.to/shubhamtiwari909/i-built-a-react-component-library-with-tailwind-v4-framer-motion-typed-hooks-19ci",
+      "author": "Shubham Tiwari"
+    },
+    {
+      "title": "Scope WebMCP Tools to the Open React Workflow",
+      "type": "Article",
+      "url": "https://dev.to/gde/scope-webmcp-tools-to-the-open-react-workflow-262o",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "TypeScript Compiler API: Preserving Child Node Narrowing in Reusable Type Guards 🔧",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/typescript-compiler-api-preserving-child-node-narrowing-in-reusable-type-guards-4pgh",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "Modern React template for 2026",
+      "type": "Article",
+      "url": "https://dev.to/asudbury/modern-react-template-for-2026-4clc",
+      "author": "Adrian Sudbury"
+    },
+    {
+      "title": "Declarative WebMCP in React: Read the Form Before Updating State",
+      "type": "Article",
+      "url": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "The Complete Full-Stack Developer Roadmap for 2026 🚀",
+      "type": "Article",
+      "url": "https://dev.to/thebitforge/the-complete-full-stack-developer-roadmap-for-2026-2i0j",
+      "author": "TheBitForge"
+    },
+    {
+      "title": "How to use Timberborn 🦫 (yes, the beaver city-building game) as a database 💾",
+      "type": "Article",
+      "url": "https://dev.to/thormeier/how-to-use-timberborn-yes-the-beaver-city-building-game-as-a-database-489c",
+      "author": "Pascal Thormeier"
+    },
+    {
+      "title": "Your React Fetch Requests Don't Care That You Left",
+      "type": "Article",
+      "url": "https://dev.to/highflyer910/your-react-fetch-requests-dont-care-that-you-left-n2j",
+      "author": "Thea"
+    },
+    {
+      "title": "Proofreader vs. Rewriter vs. Prompt API: Test the Task, Not the Demo",
+      "type": "Article",
+      "url": "https://dev.to/gde/proofreader-vs-rewriter-vs-prompt-api-test-the-task-not-the-demo-pi9",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "Stop Using useEffect Like This: 5 Patterns That Are Silently Breaking Your React App",
+      "type": "Article",
+      "url": "https://dev.to/gavincettolo/stop-using-useeffect-like-this-5-patterns-that-are-silently-breaking-your-react-app-5e5f",
+      "author": "Gavin Cettolo"
+    },
+    {
+      "title": "I Used gp-grid to Build a React Food Festival App with Advanced Data Grid Features",
+      "type": "Article",
+      "url": "https://dev.to/hadil/i-used-gp-grid-to-build-a-react-food-festival-app-with-advanced-data-grid-features-3l22",
+      "author": "Hadil Ben Abdallah"
+    },
+    {
+      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+      "type": "Article",
+      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "author": "Varshith V Hegde"
+    },
+    {
+      "title": "SQL makes me uncomfortable.",
+      "type": "Article",
+      "url": "https://dev.to/kay_singla/sql-makes-me-uncomfortable-420d",
+      "author": "Keshav Singla"
+    },
+    {
+      "title": "TypeScript Tips That Actually Matter in Real Projects (including the satisfies operator)",
+      "type": "Article",
+      "url": "https://dev.to/gavincettolo/typescript-tips-that-actually-matter-in-real-projects-including-the-satisfies-operator-2cfg",
+      "author": "Gavin Cettolo"
+    },
+    {
+      "title": "I Turned On Cache Components in Next.js 16.3. It Refused to Build My Simplest Page.",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/i-turned-on-cache-components-in-nextjs-163-it-refused-to-build-my-simplest-page-3ak0",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "Migrating a Real TypeScript OSS Library from tsup to tsdown 🔧",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/migrating-a-real-typescript-oss-library-from-tsup-to-tsdown-5b80",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "TanStack Is Eating React's Ecosystem — And Nobody Is Talking About It",
+      "type": "Article",
+      "url": "https://dev.to/harsh2644/tanstack-is-eating-reacts-ecosystem-and-nobody-is-talking-about-it-10n0",
+      "author": "Harsh"
+    },
+    {
+      "title": "What If Your AI Agent Never Had to Leave the Browser? (Demo 🚀)",
+      "type": "Article",
+      "url": "https://dev.to/sylwia-lask/what-if-your-ai-agent-never-had-to-leave-the-browser-demo--5g",
+      "author": "Sylwia Laskowska"
+    },
+    {
+      "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+      "type": "Article",
+      "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+      "author": "Sylwia Laskowska"
+    },
+    {
+      "title": "Are Frontend Developers Cooked? Is Frontend design safe?",
+      "type": "Article",
+      "url": "https://dev.to/erikch/are-frontend-developers-cooked-is-frontend-design-safe-nn8",
+      "author": "Erik Hanchett"
+    },
+    {
+      "title": "React 19's useOptimistic Fixed My Instant UI. Then Combining It With useActionState Broke My Reset Button",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/react-19s-useoptimistic-fixed-my-instant-ui-then-combining-it-with-useactionstate-broke-my-reset-41km",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "Frozendict 🧊: State of the Art Immutable Hashmap for Python and Node JS.",
+      "type": "Article",
+      "url": "https://dev.to/wiseai/frozendict-state-of-the-art-immutable-hashmap-for-python-and-node-js-284o",
+      "author": "Mahmoud 🦀"
+    },
+    {
+      "title": "How wrong can a JavaScript Date calculation go?",
+      "type": "Article",
+      "url": "https://dev.to/philnash/how-wrong-can-a-javascript-date-calculation-go-o26",
+      "author": "Phil Nash"
+    },
+    {
+      "title": "How I Smashed Image Compression in Laravel Using Node.js",
+      "type": "Article",
+      "url": "https://dev.to/msulaimanmisri/how-i-smashed-image-compression-in-laravel-using-nodejs-4pgb",
+      "author": "Muhamad Sulaiman"
+    },
+    {
+      "title": "Join our latest Frontend Challenge: Comfort Food Edition 🍲",
+      "type": "Article",
+      "url": "https://dev.to/devteam/join-our-latest-frontend-challenge-comfort-food-edition-28a0",
+      "author": "Jess Lee"
+    },
+    {
+      "title": "I Tested generateStaticParams in Next.js Cache Components. My Layout Broke Twice",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/i-tested-generatestaticparams-in-nextjs-cache-components-my-layout-broke-twice-502m",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "Build your first MCP server in TypeScript: the 2026 setup that takes 30 minutes.",
+      "type": "Article",
+      "url": "https://dev.to/thegdsks/build-your-first-mcp-server-in-typescript-the-2026-setup-that-takes-30-minutes-3m1n",
+      "author": "GDS K S"
+    },
+    {
+      "title": "Building a Production-Grade Table Editor with React and XState",
+      "type": "Article",
+      "url": "https://dev.to/keyurparalkar/building-a-production-grade-table-editor-with-react-and-xstate-41ke",
+      "author": "Keyur Paralkar"
+    },
+    {
+      "title": "I Compared 6 TypeScript Validation Libraries. Here's What Surprised Me 🤔",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "AI Writes Better UI Without React Than With It",
+      "type": "Article",
+      "url": "https://dev.to/endenwer/ai-writes-better-ui-without-react-than-with-it-26fl",
+      "author": "Stepan Lusnikov"
+    },
+    {
+      "title": "React Render vs Commit: What Actually Happens (DOM vs React Native)",
+      "type": "Article",
+      "url": "https://dev.to/mbugua70/react-render-vs-commit-what-actually-happens-dom-vs-react-native-2f7o",
+      "author": "john mbugua"
+    },
+    {
+      "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "I Like Enums. My Teammate Preferred Literals. TypeScript Let Us Have Both.",
+      "type": "Article",
+      "url": "https://dev.to/svs-nickm/i-like-enums-my-teammate-preferred-literals-typescript-let-us-have-both-4fi7",
+      "author": "NickM"
+    },
+    {
+      "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥",
+      "type": "Article",
+      "url": "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck",
+      "author": "QuantumTechCoder"
+    },
+    {
+      "title": "Fict – A compiler that makes JavaScript variables automatically reactive",
+      "type": "Article",
+      "url": "https://dev.to/unadlib/fict-a-compiler-that-makes-javascript-variables-automatically-reactive-36mb",
+      "author": "Michael Lin"
+    },
+    {
+      "title": "React: Singletons aren't as evil as you think",
+      "type": "Article",
+      "url": "https://dev.to/link2twenty/react-singletons-arent-as-evil-as-you-think-44m8",
+      "author": "Andrew Bone"
+    },
+    {
+      "title": "How React Actually Works Under the Hood (And Why Your Mental Model Might Be Wrong)",
+      "type": "Article",
+      "url": "https://dev.to/smtahosin/how-react-actually-works-under-the-hood-and-why-your-mental-model-might-be-wrong-12b8",
+      "author": "S M Tahosin"
+    },
+    {
+      "title": "Which OpenAPI Codegen Should You Choose in 2026? 🤔 openapi-typescript vs Hey API vs Orval vs Kubb v5 🔥",
+      "type": "Article",
+      "url": "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "Why Google Translate Crashes Your React App (and How to Fix It)",
+      "type": "Article",
+      "url": "https://dev.to/nirazanbasnet/why-google-translate-crashes-your-react-app-and-how-to-fix-it-391",
+      "author": "⚡ Nirazan Basnet ⚡"
+    },
+    {
+      "title": "What I Learned Shipping 3 Full-Stack MERN Projects as a Solo Developer",
+      "type": "Article",
+      "url": "https://dev.to/mohammad_haroon/what-i-learned-shipping-3-full-stack-mern-projects-as-a-solo-developer-1o1l",
+      "author": "Mohammad Haroon"
+    },
+    {
+      "title": "Your Type Guard Can Silently Drift from Your TypeScript Type 🔧",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/your-type-guard-can-silently-drift-from-your-typescript-type-o57",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
+      "type": "Article",
+      "url": "https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "Stop using the localStorage hack to sync browser tabs. BroadcastChannel does it natively.",
+      "type": "Article",
+      "url": "https://dev.to/parsajiravand/stop-using-the-localstorage-hack-to-sync-browser-tabs-broadcastchannel-does-it-natively-4an9",
+      "author": "Parsa J"
+    },
+    {
+      "title": "My Next.js 16 Auth Passed Every Test. Five Bugs That Only Showed Up When I Wired It Together.",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/my-nextjs-16-auth-passed-every-test-five-bugs-that-only-showed-up-when-i-wired-it-together-bgh",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "AI Deleted My Tests and Said 'All Tests Pass' — A Horror Story from Porting 'typia' from TypeScript to Go",
+      "type": "Article",
+      "url": "https://dev.to/samchon/ai-deleted-my-tests-and-said-all-tests-pass-a-horror-story-from-porting-typia-from-typescript-2bmf",
+      "author": "Jeongho Nam"
+    },
+    {
+      "title": "Your MCP Servers Are Silently Draining Your Context Window: The Hidden Cost of Tool-Heavy AI Agents",
+      "type": "Article",
+      "url": "https://dev.to/necoz/your-mcp-servers-are-silently-draining-your-context-window-the-hidden-cost-of-tool-heavy-ai-agents-fkl",
+      "author": "𝗝𝗼𝗵𝗻"
+    },
+    {
+      "title": "Moving my SAAS away from React (and Inertia) to Elixir",
+      "type": "Article",
+      "url": "https://dev.to/danielbergholz/moving-my-saas-away-from-react-and-inertia-to-elixir-50el",
+      "author": "Daniel Bergholz"
+    },
+    {
+      "title": "How a Broken Logo Animation Taught Me How Next.js Really Boots",
+      "type": "Article",
+      "url": "https://dev.to/suzyg38/how-a-broken-logo-animation-taught-me-how-nextjs-really-boots-cgh",
+      "author": "Sulagna Ghosh"
+    },
+    {
+      "title": "How to make Vue Dynamic Components more stable",
+      "type": "Article",
+      "url": "https://dev.to/jacobandrewsky/how-to-make-vue-dynamic-components-more-stable-k4m",
+      "author": "Jakub Andrzejewski"
+    },
+    {
+      "title": "React ref is null but the element is in the DOM?",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "Mastering the Latest TypeScript: What's New in 6.0 (and a Peek at 7)",
+      "type": "Article",
+      "url": "https://dev.to/erikch/mastering-the-latest-typescript-whats-new-in-60-and-a-peek-at-7-4m8o",
+      "author": "Erik Hanchett"
+    },
+    {
+      "title": "I'm Building a Game Engine in Node.js (Yes, Really)",
+      "type": "Article",
+      "url": "https://dev.to/sfundomhlungu/im-building-a-game-engine-in-nodejs-yes-really-53ka",
+      "author": "Sk"
+    },
+    {
+      "title": "I Over-Engineered My First Project: Bridging TypeScript and Zig with Bun! 🚀",
+      "type": "Article",
+      "url": "https://dev.to/powencu/i-over-engineered-my-first-project-bridging-typescript-and-zig-with-bun-2h8n",
+      "author": "Owen"
+    },
+    {
+      "title": "SQLite for JavaScript bundles, plus a distributed version on Lambda",
+      "type": "Article",
+      "url": "https://dev.to/aws/sqlite-for-javascript-bundles-plus-a-distributed-version-on-lambda-3c5g",
+      "author": "Edoardo Dusi"
+    },
+    {
+      "title": "Composition Pattern in React",
+      "type": "Article",
+      "url": "https://dev.to/gabrielenache/composition-pattern-in-react-1i52",
+      "author": "Gabriel-Ionut Enache"
+    },
+    {
+      "title": "TypeScript Patterns for Environment Variables",
+      "type": "Article",
+      "url": "https://dev.to/chocoscoding/typescript-patterns-for-environment-variables-5eeg",
+      "author": "Chocoscoding - Oyeti Timileyin"
+    },
+    {
+      "title": "I Built 101 Indian Monuments in the Browser Using Only Code (No 3D Models)",
+      "type": "Article",
+      "url": "https://dev.to/amananandrai/i-built-101-indian-monuments-in-the-browser-using-only-code-no-3d-models-3000",
+      "author": "amananandrai"
+    },
+    {
+      "title": "Modern JavaScript Features You're Still Not Using (But Should) 🐍",
+      "type": "Article",
+      "url": "https://dev.to/thebitforge/modern-javascript-features-youre-still-not-using-but-should-3925",
+      "author": "TheBitForge"
+    },
+    {
+      "title": "Why I Didn’t Let AI Handle My Scroll Animation: Astro, React, and TypeScript Architecture",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/why-i-didnt-let-ai-handle-my-scroll-animation-astro-react-and-typescript-architecture-37k2",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "Making my TypeScript types 15.7x faster",
+      "type": "Article",
+      "url": "https://dev.to/dzakh/making-my-typescript-types-157x-faster-4gcg",
+      "author": "Dmitry Zakharov"
+    },
+    {
+      "title": "29 React Codebase Red Flags from a Senior Frontend Developer",
+      "type": "Article",
+      "url": "https://dev.to/_ndeyefatoudiop/29-react-codebase-red-flags-from-a-senior-frontend-developer-5013",
+      "author": "Ndeye Fatou Diop"
+    },
+    {
+      "title": "You don't need CSS preprocessor",
+      "type": "Article",
+      "url": "https://dev.to/effnd/you-dont-need-css-preprocessor-202a",
+      "author": "Marat Sabitov"
+    },
+    {
+      "title": "CSS Optical Illusions: 50+ Visual Illusions Built with Pure CSS and HTML",
+      "type": "Article",
+      "url": "https://dev.to/alvaromontoro/css-optical-illusions-50-visual-illusions-built-with-pure-css-and-html-13o9",
+      "author": "Alvaro Montoro"
+    },
+    {
+      "title": "React useLatest Hook: Read Fresh State in Async Callbacks (2026)",
+      "type": "Article",
+      "url": "https://dev.to/childrentime/react-uselatest-hook-read-fresh-state-in-async-callbacks-2026-24hb",
+      "author": "ReactUse"
+    },
+    {
+      "title": "The CMYK Problem Nobody Warns You About When Building a PDF Editor in the Browser",
+      "type": "Article",
+      "url": "https://dev.to/vjmanoj/the-cmyk-problem-nobody-warns-you-about-when-building-a-pdf-editor-in-the-browser-3a02",
+      "author": "Manoj Vishwakarma"
+    },
+    {
+      "title": "React Components vs Spaghetti: 5 Signs Your UI Is Becoming Unmaintainable",
+      "type": "Article",
+      "url": "https://dev.to/gavincettolo/react-components-vs-spaghetti-5-signs-your-ui-is-becoming-unmaintainable-120m",
+      "author": "Gavin Cettolo"
+    },
+    {
+      "title": "Your React Compiler Is Opting Out and Not Telling You",
+      "type": "Article",
+      "url": "https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl",
+      "author": "𝗝𝗼𝗵𝗻"
+    },
+    {
+      "title": "Code Review for TypeScript React: What to Look For",
+      "type": "Article",
+      "url": "https://dev.to/tarunmj6/code-review-for-typescript-react-what-to-look-for-41nl",
+      "author": "Tarun Moorjani"
+    },
+    {
+      "title": "Code Your Own Virtual DOM in 100 Lines of JavaScript",
+      "type": "Article",
+      "url": "https://dev.to/luizgarcia/code-your-own-virtual-dom-in-100-lines-of-javascript-a7h",
+      "author": "Luiz Claudio Garcia"
+    },
+    {
+      "title": "asChild: Understanding the Slot Pattern in React",
+      "type": "Article",
+      "url": "https://dev.to/pandresdev/aschild-understanding-the-slot-pattern-in-react-ifo",
+      "author": "Andrés Valdivia Cuzcano"
+    },
+    {
+      "title": "Meet type-tune! 🦀 Give Your TypeScript Types a Better Home! 😸",
+      "type": "Article",
+      "url": "https://dev.to/necoz/meet-type-tune-give-your-typescript-types-a-better-home-1p6l",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "How to Pet Cats? Building Sub-2ms Optimistic Petting & a Zero-DB Leaderboard in React",
+      "type": "Article",
+      "url": "https://dev.to/katpolis/how-to-pet-cats-building-sub-2ms-optimistic-petting-a-zero-db-leaderboard-in-react-345i",
+      "author": "Katpolis"
+    },
+    {
+      "title": "React 19's useActionState Showed Me Why Disabling My Submit Button Was Never Enough",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/react-19s-useactionstate-showed-me-why-disabling-my-submit-button-was-never-enough-53jd",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "React 19's useFormStatus Fixed My Prop Drilling. Then It Sat There Returning False",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/react-19s-useformstatus-fixed-my-prop-drilling-then-it-sat-there-returning-false-30dl",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "Is Learning CSS a Waste of Time in 2026?",
+      "type": "Article",
+      "url": "https://dev.to/sylwia-lask/is-learning-css-a-waste-of-time-in-2026-nj3",
+      "author": "Sylwia Laskowska"
+    },
+    {
+      "title": "How I Made JavaScript Execution Visual and Rewindable (DSA View View 👀👀)",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/how-i-made-javascript-execution-visual-and-rewindable-dsa-view-view--42k4",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "Handling `unknown` in TypeScript… isn't it painful?",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/handling-unknown-in-typescript-isnt-it-painful-4dec",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "CSS – only a Nerdy Hobby?",
+      "type": "Article",
+      "url": "https://dev.to/ingosteinke/css-only-a-nerdy-hobby-17hf",
+      "author": "Ingo Steinke, web developer"
+    },
+    {
+      "title": "I Used React DataGrid to Build a Real Space Mission Explorer",
+      "type": "Article",
+      "url": "https://dev.to/hadil/i-used-react-datagrid-to-build-a-real-space-mission-explorer-4g8b",
+      "author": "Hadil Ben Abdallah"
+    },
+    {
+      "title": "The 4 classic bugs every multi-service Node.js app hits (and how to stop reinventing the wheel)",
+      "type": "Article",
+      "url": "https://dev.to/sirelves/the-4-classic-bugs-every-multi-service-nodejs-app-hits-and-how-to-stop-reinventing-the-wheel-4og7",
+      "author": "Elves Santos"
+    },
+    {
+      "title": "@ttsc/lint - I made 20x faster TS Lint by building it into typescript-go — one compile catches both",
+      "type": "Article",
+      "url": "https://dev.to/samchon/ttsclint-i-made-20x-faster-ts-lint-by-building-it-into-typescript-go-one-compile-catches-both-1e42",
+      "author": "Jeongho Nam"
+    },
+    {
+      "title": "The 7 Walls JavaScript Hits — and How WebAssembly Gets Past Them",
+      "type": "Article",
+      "url": "https://dev.to/james_anderson_h/the-7-walls-javascript-hits-and-how-webassembly-gets-past-them-3khk",
+      "author": "James Anderson"
+    },
+    {
+      "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+      "type": "Article",
+      "url": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
+      "author": "Luca Del Puppo"
+    },
+    {
+      "title": "When React Starts Acting Like jQuery (and You Can Totally Tell 😅)",
+      "type": "Article",
+      "url": "https://dev.to/sylwia-lask/when-react-starts-acting-like-jquery-and-you-can-totally-tell--3kpe",
+      "author": "Sylwia Laskowska"
+    },
+    {
+      "title": "Run Away From Work — Stopped Using React for the Game Loop",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/run-away-from-work-stopped-using-react-for-the-game-loop-3e0k",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "Why Your TypeScript Code Still Crashes in Production",
+      "type": "Article",
+      "url": "https://dev.to/smtahosin/why-your-typescript-code-still-crashes-in-production-2bf4",
+      "author": "S M Tahosin"
+    },
+    {
+      "title": "WebMCP in Practice - Turn an HTML Form into an Agent Tool",
+      "type": "Article",
+      "url": "https://dev.to/playfulprogramming/webmcp-in-practice-turn-an-html-form-into-an-agent-tool-38ja",
+      "author": "Luca Del Puppo"
+    },
+    {
+      "title": "Stop Using Default Node.js fetch() in Production Without These Two Fixes",
+      "type": "Article",
+      "url": "https://dev.to/johnnylemonny/stop-using-default-nodejs-fetch-in-production-without-these-two-fixes-4o5",
+      "author": "𝗝𝗼𝗵𝗻"
+    },
+    {
+      "title": "Lessons Learned: Wifi Server Disaster",
+      "type": "Article",
+      "url": "https://dev.to/annavi11arrea1/lessons-learned-wifi-server-disaster-16oc",
+      "author": "Anna Villarreal"
+    },
+    {
+      "title": "TypeScript 7 Is Up to 10x Faster. Should You Upgrade Now?",
+      "type": "Article",
+      "url": "https://dev.to/johnnylemonny/typescript-7-is-up-to-10x-faster-should-you-upgrade-now-4d3p",
+      "author": "𝗝𝗼𝗵𝗻"
+    },
+    {
+      "title": "You’re a Real TypeScript Developer Only If...",
+      "type": "Article",
+      "url": "https://dev.to/hadil/youre-a-real-typescript-developer-only-if-1d9o",
+      "author": "Hadil Ben Abdallah"
+    },
+    {
+      "title": "Open Source Minecraft Server Tools: Why We Built ServerHub and What We Learned",
+      "type": "Article",
+      "url": "https://dev.to/draginox/open-source-minecraft-server-tools-why-we-built-serverhub-and-what-we-learned-1ldo",
+      "author": "Draginox"
+    },
+    {
+      "title": "Building MCP Servers in TypeScript That Don't Fall Apart",
+      "type": "Article",
+      "url": "https://dev.to/mudassirworks/building-mcp-servers-in-typescript-that-dont-fall-apart-2m6a",
+      "author": "Mudassir Khan"
+    },
+    {
+      "title": "Learn how to build a disclosure component using the native HTML details tag",
+      "type": "Article",
+      "url": "https://dev.to/micaavigliano/learn-how-to-build-an-expandable-and-collapsible-component-using-the-native-html-details-tag-1h8j",
+      "author": "Mica"
+    },
+    {
+      "title": "React State Management: When to Use useState, Context, or Zustand",
+      "type": "Article",
+      "url": "https://dev.to/gavincettolo/react-state-management-when-to-use-usestate-context-or-zustand-4j1f",
+      "author": "Gavin Cettolo"
+    },
+    {
+      "title": "Turn an Event Poster into a Reviewable Draft with Chrome's Prompt API",
+      "type": "Article",
+      "url": "https://dev.to/gde/turn-an-event-poster-into-a-reviewable-draft-with-chromes-prompt-api-27kk",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "Two React Design Choices Developers Don’t Like—But Can’t Avoid",
+      "type": "Article",
+      "url": "https://dev.to/playfulprogramming/two-react-design-choices-developers-dont-like-but-cant-avoid-d6g",
+      "author": "Ryan Carniato"
+    },
+    {
+      "title": "Learning React Even on a “Busy Holiday” – Saving Data to Local Storage with useEffect",
+      "type": "Article",
+      "url": "https://dev.to/usama_dev/learning-react-even-on-a-busy-holiday-saving-data-to-local-storage-with-useeffect-1ofi",
+      "author": "Usama"
+    },
+    {
+      "title": "How I Built a Desktop Trading Journal with Electron, React, and SQLite",
+      "type": "Article",
+      "url": "https://dev.to/william_b898ff4ee6a7e992f/how-i-built-a-desktop-trading-journal-with-electron-react-and-sqlite-5hlo",
+      "author": "William"
+    },
+    {
+      "title": "I built a 200 line AI router in TypeScript. My monthly bill dropped 41%.",
+      "type": "Article",
+      "url": "https://dev.to/thegdsks/i-built-a-200-line-ai-router-in-typescript-my-monthly-bill-dropped-41-23ok",
+      "author": "GDS K S"
+    },
+    {
+      "title": "Stop Wrapping Everything in Promise.all: How Unbounded Concurrency Crashes APIs",
+      "type": "Article",
+      "url": "https://dev.to/johnnylemonny/stop-wrapping-everything-in-promiseall-how-unbounded-concurrency-crashes-apis-11ol",
+      "author": "𝗝𝗼𝗵𝗻"
+    },
+    {
+      "title": "Ozigi v2 Changelog: Building a Modular Agentic Content Engine with Next.js, Supabase, and Playwright",
+      "type": "Article",
+      "url": "https://dev.to/dumebii/ozigi-v2-changelog-building-a-modular-agentic-content-engine-with-nextjs-supabase-and-playwright-59mo",
+      "author": "Dumebi Okolo"
+    },
+    {
+      "title": "📘 Week 13 – The Week React Started Feeling Real",
+      "type": "Article",
+      "url": "https://dev.to/usama_dev/week-13-the-week-react-started-feeling-real-138p",
+      "author": "Usama"
+    },
+    {
+      "title": "Which OpenAPI Codegen Should You Choose? openapi-typescript vs hey-api vs Orval vs Kubb",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/which-openapi-codegen-should-you-choose-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-100p",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "Why I Rewrote type-tune from TypeScript to Rust 🦀",
+      "type": "Article",
+      "url": "https://dev.to/necoz/why-i-rewrote-type-tune-from-typescript-to-rust-1egg",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "I Got Tired of Maintaining Frontend Code. So I Built a Declarative UI Runtime.",
+      "type": "Article",
+      "url": "https://dev.to/thuangf45/i-got-tired-of-maintaining-frontend-code-so-i-built-a-declarative-ui-runtime-5dbl",
+      "author": "Thuangf45"
+    },
+    {
+      "title": "Build a Multilingual React Editor with Chrome’s Built-In AI",
+      "type": "Article",
+      "url": "https://dev.to/gde/build-a-multilingual-react-editor-with-chromes-built-in-ai-4863",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "🚀 Full-Stack Developer Roadmap 2026 (From Zero to Production-Ready)",
+      "type": "Article",
+      "url": "https://dev.to/kiran_ravi_092a2cfcf60389/full-stack-developer-roadmap-2026-from-zero-to-production-ready-30hh",
+      "author": "kiran ravi"
+    },
+    {
+      "title": "I Built a Zero-Dependency Env Validator with Full TypeScript Inference - Here's Why",
+      "type": "Article",
+      "url": "https://dev.to/gavincettolo/i-built-a-zero-dependency-env-validator-with-full-typescript-inference-heres-why-2f4n",
+      "author": "Gavin Cettolo"
+    },
+    {
+      "title": "Turning a 4,000-node DOM into 40 components: the hard part of website-to-React",
+      "type": "Article",
+      "url": "https://dev.to/url2code/turning-a-4000-node-dom-into-40-components-the-hard-part-of-website-to-react-3jfm",
+      "author": "url2code"
+    },
+    {
+      "title": "I Stopped Judging React State Libraries by DX Alone. AI Compatibility Matters Now.",
+      "type": "Article",
+      "url": "https://dev.to/zyf93/i-stopped-judging-react-state-libraries-by-dx-alone-ai-compatibility-matters-now-5bmm",
+      "author": "张一凡"
+    },
+    {
+      "title": "Integration testing with PostgreSQL, Drizzle and Vitest",
+      "type": "Article",
+      "url": "https://dev.to/dyedwiper/integration-testing-with-postgresql-drizzle-and-vitest-246l",
+      "author": "dyedwiper"
+    },
+    {
+      "title": "Codewars did not teach me JavaScript. My job did.",
+      "type": "Article",
+      "url": "https://dev.to/shannonianthe/codewars-did-not-teach-me-javascript-my-job-did-379k",
+      "author": "Shannon Mettry"
+    },
+    {
+      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+      "type": "Article",
+      "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+      "author": "Cathy Lai"
+    },
+    {
+      "title": "My 4KB React package was installing 116 dependencies. Here's what I found when I audited it.",
+      "type": "Article",
+      "url": "https://dev.to/saadahmad/my-4kb-react-package-was-installing-116-dependencies-heres-what-i-found-when-i-audited-it-47ig",
+      "author": "Saad Ahmad"
+    },
+    {
+      "title": "Next.js 16 Server Actions Security: The Auth Check Most Developers Miss",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/nextjs-16-server-actions-security-the-auth-check-most-developers-miss-1ei1",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "🐘 TypeScript for PHP? YES, that's possible! And it's not what you think...",
+      "type": "Article",
+      "url": "https://dev.to/0x1/typescript-for-php-yes-thats-possible-and-its-not-what-you-think-394f",
+      "author": "Kevin 心学"
+    },
+    {
+      "title": "Migrating Ekehi from Vanilla JS to a TypeScript Stack",
+      "type": "Article",
+      "url": "https://dev.to/aj1732/migrating-ekehi-from-vanilla-js-to-a-typescript-stack-16nm",
+      "author": "AJ"
+    },
+    {
+      "title": "How Do You Validate `unknown` in TypeScript Without a Schema Library? 🛡️",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/how-do-you-validate-unknown-in-typescript-without-a-schema-library-1a11",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "Kinetic SQL: Why I Ditched Heavy ORMs and Built a Real-Time SQL Engine for Node.js",
+      "type": "Article",
+      "url": "https://dev.to/iamkapilkumar/kinetic-sql-why-i-ditched-heavy-orms-and-built-a-real-time-sql-engine-for-nodejs-pm",
+      "author": "Kapil Kumar"
+    },
+    {
+      "title": "I Rewrote a OneNote MCP Server in TypeScript - Here's What I Learned About Microsoft Graph Auth",
+      "type": "Article",
+      "url": "https://dev.to/singhamandeep007/i-rewrote-a-onenote-mcp-server-in-typescript-heres-what-i-learned-about-microsoft-graph-auth-5933",
+      "author": "Amandeep Singh"
+    },
+    {
+      "title": "How terminal-sharing tools put your shell in a browser",
+      "type": "Article",
+      "url": "https://dev.to/lovestaco/how-terminal-sharing-tools-put-your-shell-in-a-browser-328",
+      "author": "Athreya aka Maneshwar"
+    },
+    {
+      "title": "Above the API: What Developers Contribute When AI Can Code",
+      "type": "Article",
+      "url": "https://dev.to/dannwaneri/above-the-api-what-developers-contribute-when-ai-can-code-5025",
+      "author": "Daniel Nwaneri"
+    },
+    {
+      "title": "How I built the fastest color manipulation library in TypeScript and the optimization techniques I learned",
+      "type": "Article",
+      "url": "https://dev.to/dkryaklin/how-i-built-the-fastest-color-manipulation-library-in-typescript-and-the-optimization-techniques-i-56al",
+      "author": "Dmitry Kryaklin"
+    },
+    {
+      "title": "I Stopped Using Next.js — Here's The Stack I Use Instead",
+      "type": "Article",
+      "url": "https://dev.to/harsh2644/i-stopped-using-nextjs-heres-the-stack-i-use-instead-3fh3",
+      "author": "Harsh"
+    },
+    {
+      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+      "type": "Article",
+      "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "React 19 useFormStatus Returning False? I Built a SubmitButton That Fixes It",
+      "type": "Article",
+      "url": "https://dev.to/shubhradev/react-19-useformstatus-returning-false-i-built-a-submitbutton-that-fixes-it-4o0j",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "Re-creating a Pantone Color Deck in CSS",
+      "type": "Article",
+      "url": "https://dev.to/madsstoumann/re-creating-a-pantone-color-deck-in-css-3108",
+      "author": "Mads Stoumann"
+    },
+    {
+      "title": "React Server and Client Components in Next.js: Understanding the Difference",
+      "type": "Article",
+      "url": "https://dev.to/u11d/react-server-and-client-components-in-nextjs-understanding-the-difference-4bml",
+      "author": "Paweł Sobolewski"
+    },
+    {
+      "title": "Build a React Budget Tracker App - Learn React & Context API with this Fun Project",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/react-budget-tracker-app",
+      "author": "Chris Blakely",
+      "level": 2
+    },
+    {
+      "title": "Fullstack part1 |",
+      "type": "Course",
+      "url": "https://fullstackopen.com/en/part1/a_more_complex_state_debugging_react_apps/",
+      "author": "University of Helsinki",
+      "level": 1
+    },
+    {
+      "title": "Fullstack part2 |",
+      "type": "Course",
+      "url": "https://fullstackopen.com/en/part2/adding_styles_to_react_app/",
+      "author": "University of Helsinki",
+      "level": 2
+    },
+    {
+      "title": "Fullstack part3 |",
+      "type": "Course",
+      "url": "https://fullstackopen.com/en/part3/saving_data_to_mongo_db/",
+      "author": "University of Helsinki",
+      "level": 2
+    },
+    {
+      "title": "Fullstack part4 |",
+      "type": "Course",
+      "url": "https://fullstackopen.com/en/part4/structure_of_backend_application_introduction_to_testing/",
+      "author": "University of Helsinki",
+      "level": 2
+    },
+    {
+      "title": "How to build a drawing app with p5js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-drawing-app-with-p5js-9b8d16e9364a",
+      "author": "Florin Pop",
+      "level": 2
+    },
+    {
+      "title": "Mail - CS50's Web Programming with Python and JavaScript",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/web/projects/3/mail/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Network - CS50's Web Programming with Python and JavaScript",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/web/projects/4/network/",
+      "author": "Harvard CS50",
+      "level": 3
+    },
+    {
+      "title": "Thinking in React - React",
+      "type": "Course",
+      "url": "https://react.dev/learn/thinking-in-react",
+      "author": "React",
+      "level": 2
+    },
+    {
+      "title": "Tutorial - Flask Documentation (3.1.x)",
+      "type": "Course",
+      "url": "https://flask.palletsprojects.com/en/stable/tutorial/",
+      "author": "Pallets",
+      "level": 2
+    },
+    {
+      "title": "Web Development Project - How to Make a Landing Page with HTML, CSS, and JavaScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-make-a-landing-page-with-html-css-and-javascript/",
+      "author": "Kolade Chris",
+      "level": 2
+    },
+    {
+      "title": "Writing Web Applications - The Go Programming Language",
+      "type": "Course",
+      "url": "https://go.dev/doc/articles/wiki/",
+      "author": "Go project",
+      "level": 2
+    },
+    {
+      "title": "Challenge: Fundamental layout comprehension - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Fundamental_Layout_Comprehension",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Challenge: Structuring a feedback form - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Forms_challenge",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Get Started with Apollo Server - Apollo GraphQL Docs",
+      "type": "Course",
+      "url": "https://www.apollographql.com/docs/apollo-server/getting-started",
+      "author": "Apollo GraphQL",
+      "level": 2
+    },
+    {
+      "title": "Getting Started | Accessing Data with JPA",
+      "type": "Course",
+      "url": "https://spring.io/guides/gs/accessing-data-jpa/",
+      "author": "Spring",
+      "level": 2
+    },
+    {
+      "title": "Getting Started | Building a RESTful Web Service",
+      "type": "Course",
+      "url": "https://spring.io/guides/gs/rest-service/",
+      "author": "Spring",
+      "level": 2
+    },
+    {
+      "title": "Getting Started | Handling Form Submission",
+      "type": "Course",
+      "url": "https://spring.io/guides/gs/handling-form-submission/",
+      "author": "Spring",
+      "level": 2
+    },
+    {
+      "title": "How to Build a Quiz App Using React -with Tips and Starter Code",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-quiz-app-using-react",
+      "author": "Chris Blakely",
+      "level": 2
+    },
+    {
+      "title": "How to Build a TODO App from Scratch with React.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-todo-app-from-scratch-with-reactjs/",
+      "author": "Spruce Emmanuel",
+      "level": 2
+    },
+    {
+      "title": "Project: Admin Dashboard | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-admin-dashboard",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Project: Library | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/library",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Project: Restaurant Page | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/javascript-restaurant-page",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Project: Sign-up Form | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Project: Todo List | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/javascript-todo-list",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Quickstart - Django REST framework",
+      "type": "Course",
+      "url": "https://www.django-rest-framework.org/tutorial/quickstart/",
+      "author": "Django REST framework",
+      "level": 2
+    },
+    {
+      "title": "Search - CS50's Web Programming with Python and JavaScript",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/web/projects/0/search/",
+      "author": "Harvard CS50",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: Build a Next.js user management app | Supabase Docs",
+      "type": "Course",
+      "url": "https://supabase.com/docs/guides/getting-started/tutorials/with-nextjs",
+      "author": "Supabase",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create a controller-based web API with ASP.NET Core | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-9.0",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create a Minimal API with ASP.NET Core | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/min-web-api",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Developing a RESTful API with Go and Gin - The Go Programming Language",
+      "type": "Course",
+      "url": "https://go.dev/doc/tutorial/web-service-gin",
+      "author": "Go project",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Using Lambda with API Gateway - AWS Lambda",
+      "type": "Course",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/services-apigateway-tutorial.html",
+      "author": "AWS",
+      "level": 3
+    },
+    {
+      "title": "How to build a calculator with React Hooks and the React Context API",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/building-a-calculator-with-react-hooks-and-react-context-api-debcabbc5f54/",
+      "author": "Theran Brigowatz",
+      "level": 2
+    },
+    {
+      "title": "Fullstack part3 |",
+      "type": "Course",
+      "url": "https://fullstackopen.com/en/part3/node_js_and_express",
+      "author": "University of Helsinki",
+      "level": 2
+    },
+    {
+      "title": "Challenge: Creepy-crawly splash page - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Splash_page",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "Using Rails for API-only Applications - Ruby on Rails Guides",
+      "type": "Docs",
+      "url": "https://guides.rubyonrails.org/api_app.html",
+      "author": "Ruby on Rails",
+      "level": 2
+    },
+    {
+      "title": "Developing Your First Spring Boot Application :: Spring Boot",
+      "type": "Course",
+      "url": "https://docs.spring.io/spring-boot/tutorial/first-application/index.html",
+      "author": "Spring",
+      "level": 2
+    },
+    {
+      "title": "Controllers | NestJS - A progressive Node.js framework",
+      "type": "Docs",
+      "url": "https://docs.nestjs.com/controllers",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "Eloquent: Getting Started | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/docs/12.x/eloquent",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "How to Build an Image Carousel with React and Framer Motion",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-an-image-carousel-with-react-and-framer-motion",
+      "author": "Clinton Joy",
+      "level": 2
+    },
+    {
+      "title": "Testing | NestJS - A progressive Node.js framework",
+      "type": "Docs",
+      "url": "https://docs.nestjs.com/fundamentals/testing",
+      "author": "NestJS",
+      "level": 3
+    },
+    {
+      "title": "Validation | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/docs/12.x/validation",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "How to Create a Reusable Modal Component in React",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-react-reusable-modal-component/",
+      "author": "Grant Riordan",
+      "level": 2
+    },
+    {
+      "title": "GraphQL + TypeScript | NestJS - A progressive Node.js framework",
+      "type": "Docs",
+      "url": "https://docs.nestjs.com/graphql/quick-start",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to Validate Forms in React - A Step-By-Step Tutorial for Beginners",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-validate-forms-in-react",
+      "author": "Yazdun Fadali",
+      "level": 2
+    },
+    {
+      "title": "Gateways | NestJS - A progressive Node.js framework",
+      "type": "Docs",
+      "url": "https://docs.nestjs.com/websockets/gateways",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to Build a Snake Game using Phaser.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-snake-game-using-phaserjs/",
+      "author": "Manish Shivanandhan",
+      "level": 2
+    },
+    {
+      "title": "How to Build an Accessible Custom Dropdown Select Element",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-accessible-custom-dropdown-select-element/",
+      "author": "Elizabeth Lola",
+      "level": 2
+    },
+    {
+      "title": "tokio-rs/mini-redis: Incomplete Redis client and server implementation using Tokio - for learning purposes only",
+      "type": "Repo",
+      "url": "https://github.com/tokio-rs/mini-redis",
+      "author": "Tokio",
+      "level": 3
+    },
+    {
+      "title": "Tutorial: Create a REST API with an HTTP non-proxy integration - Amazon API Gateway",
+      "type": "Course",
+      "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html",
+      "author": "AWS",
+      "level": 3
+    },
+    {
+      "title": "Create an HTTP endpoint using Azure Functions in the portal | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-http-endpoint",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Hello Cloud Run with Python (FastAPI) | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/cloud-run-hello-fastapi",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "ORM Quick Start - SQLAlchemy 2.1 Documentation",
+      "type": "Course",
+      "url": "https://docs.sqlalchemy.org/en/21/orm/quickstart.html",
+      "author": "SQLAlchemy",
+      "level": 3
+    },
+    {
+      "title": "Secure an API by requiring API keys | Apigee | Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/apigee/docs/api-platform/tutorials/secure-calls-your-api-through-api-key-validation",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Challenge: Sizing and decorating a content panel - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Size_decorate_content_panel",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "Quickstart: build and create a Python job in Cloud Run | Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/run/docs/quickstarts/jobs/build-create-python",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Project: CV Application | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/react-new-cv-application",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create a Node.js and Express app - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/javascript/tutorial-nodejs",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Quickstart: Deploy a Python (Flask) web app to Google Cloud with Cloud Run | Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/run/docs/quickstarts/build-and-deploy/deploy-python-service",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Creating an API proxy from an OpenAPI Specification | Apigee | Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/apigee/docs/api-platform/tutorials/create-api-proxy-openapi-spec",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Challenge: Fixing blog page styles - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Fixing_blog_styles",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Challenge: Typesetting a community school homepage - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Typesetting_a_homepage",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Project: Tic Tac Toe | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/javascript-tic-tac-toe",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Challenge: Structuring a planet data table - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Planet_data_table",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "How to build a project-management API in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/project-management-api",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to Create Tables Using the React-Data-Table-Component Library in React & TypeScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-tables-using-the-react-datatable-component-library",
+      "author": "Losalini Rokocakau",
+      "level": 2
+    },
+    {
+      "title": "How to Build an Admin Dashboard Sidebar with shadcn/ui and Base UI",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-an-admin-dashboard-sidebar-with-shadcn-ui-and-base-ui",
+      "author": "Vaibhav Gupta",
+      "level": 2
+    },
+    {
+      "title": "How to Build a High-Performance Tab Component in React",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-high-performance-tab-component/",
+      "author": "David Jaja",
+      "level": 2
+    },
+    {
+      "title": "Creating links",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Testing your application - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/getting-started-testing/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "How to create custom model fields | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/custom-model-fields/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "Controllers | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/php/docs/12.x/controllers",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "Bigger Applications - Multiple Files - FastAPI",
+      "type": "Course",
+      "url": "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+      "author": "FastAPI",
+      "level": 2
+    },
+    {
+      "title": "Selectors",
+      "type": "Course",
+      "url": "https://web.dev/learn/css/selectors",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "React.js: implement the drag and drop feature without using external libraries",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/reactjs-implement-drag-and-drop-feature-without-using-external-libraries-ad8994429f1a",
+      "author": "Rajesh Pillai",
+      "level": 2
+    },
+    {
+      "title": "How to Create A Color Picker Tool Using HTML, CSS, and JavaScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-color-picker-using-html-css-and-javascript/",
+      "author": "Fanny Nyayic",
+      "level": 1
+    },
+    {
+      "title": "HTML video and audio",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_video_and_audio",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "How to build an e-commerce backend in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/ecommerce-backend",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "SmallRye GraphQL - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/smallrye-graphql/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "How to create custom template tags and filters | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/custom-template-tags/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "Blade Templates | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/php/docs/12.x/blade",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "Hello World extension  |  Get started  |  Chrome for Developers",
+      "type": "Course",
+      "url": "https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Challenge: Styling a biography page - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Styling_a_bio_page",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Countdown Timer",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-countdown-timer/",
+      "author": "freeCodeCamp",
+      "level": 1
+    },
+    {
+      "title": "How to Draw with JavaScript on an HTML Canvas Element – Beginner's Guide",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/drawing-on-a-canvas-element-with-javascript/",
+      "author": "Hunor Márton Borbély",
+      "level": 1
+    },
+    {
+      "title": "1. Intro to Contexts — Phoenix v1.8.19",
+      "type": "Docs",
+      "url": "https://phoenix.hexdocs.pm/contexts.html",
+      "author": "Phoenix",
+      "level": 2
+    },
+    {
+      "title": "Basic HTML syntax",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "What's in the head? Web page metadata",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Headings and paragraphs",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Headings_and_paragraphs",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Advanced text features",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Advanced_text_features",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Structuring documents",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "HTML images",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "HTML table accessibility",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Table_accessibility",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Forms and buttons in HTML",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_forms",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Debugging HTML",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Debugging_HTML",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Attribute selectors",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Attribute_selectors",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Pseudo-classes and pseudo-elements",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Pseudo_classes_and_elements",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Combinators",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Combinators",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Keyboard focus",
+      "type": "Course",
+      "url": "https://web.dev/learn/accessibility/focus",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "The box model",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Handling conflicts",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Handling_conflicts",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Backgrounds and borders",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Backgrounds_and_borders",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Overflowing content",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Overflow",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Images, media, and form elements",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Images_media_forms",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Advanced styling effects",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Advanced_styling_effects",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Cascade layers",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Cascade_layers",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "CSS text styling",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Styling lists",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Styling_lists",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Styling links",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Styling_links",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Web fonts",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Web_fonts",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Positioning",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "CSS grid layout",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Grids",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Responsive web design",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "The cascade",
+      "type": "Course",
+      "url": "https://web.dev/learn/css/the-cascade",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How to build a multi-tenant SaaS backend in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/multi-tenant-saas",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to build a real-time chat backend in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/realtime-chat",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to build a booking system in Node.js without double bookings | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/booking-system",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to send emails and run background jobs in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/background-jobs",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to build a file upload service in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/file-uploads",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to accept payments with webhooks in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/payments-webhooks",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to build an AI chat backend in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/ai-chat-backend",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "Creating your first application - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/getting-started/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Your second Quarkus application - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/getting-started-dev-services/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using the REST Client - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/rest-client/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Writing JSON REST services - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/rest-json/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using OpenAPI and Swagger UI - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/openapi-swaggerui/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "SmallRye GraphQL Client - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/smallrye-graphql-client/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Getting started with WebSockets Next - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/websockets-next-tutorial/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Getting Started with Quarkus Data Hibernate - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/quarkus-data-hibernate-getting-started/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Simplified Hibernate ORM with Panache - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/hibernate-orm-panache/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using transactions - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/transaction/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using the MongoDB Client - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/mongodb/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Simplified MongoDB with Panache - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/mongodb-panache/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using the Redis Client - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/redis/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using OpenTelemetry Tracing - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/opentelemetry-tracing/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "SmallRye Fault Tolerance - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/smallrye-fault-tolerance/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Getting started with gRPC - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/grpc-getting-started/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Scheduling periodic tasks - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/scheduler/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Sending emails using SMTP - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/mailer/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "How to create database migrations | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/writing-migrations/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to write custom lookups | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/custom-lookups/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to create CSV output | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/outputting-csv/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to manage static files (e.g. images, JavaScript, CSS) | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/static-files/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to configure and use logging | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/logging/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to manage error reporting | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/error-reporting/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to use Django’s CSRF protection | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/csrf/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to create custom django-admin commands | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/custom-management-commands/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "Service Container | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/php/docs/12.x/container",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "Middleware | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/php/docs/12.x/middleware",
+      "author": "Laravel",
+      "level": 2
+    }
+  ]
+}

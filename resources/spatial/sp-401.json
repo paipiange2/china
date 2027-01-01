@@ -1,0 +1,1013 @@
+{
+  "skill": "Interactive 3D & WebGL (Three.js)",
+  "resources": [
+    {
+      "title": "Build a Mindblowing 3D Portfolio Website // Three.js Beginner’s Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q7AOvWpIVHU",
+      "level": 1
+    },
+    {
+      "title": "Build and Deploy an Amazing 3D Web Developer Portfolio in React JS | Beginner Three.js Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0fYi8SGA20k",
+      "level": 1
+    },
+    {
+      "title": "Learn Three.js by Building 5 Projects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UMqNHi1GDAE",
+      "level": 1
+    },
+    {
+      "title": "Installation",
+      "type": "Docs",
+      "url": "https://threejs.org/manual/#installation",
+      "level": 1
+    },
+    {
+      "title": "Build & Deploy an Amazing 3D Portfolio with React.js & Three.js | Beginner Three.js Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kt0FrkQgw8w",
+      "level": 1
+    },
+    {
+      "title": "TSL Guide",
+      "type": "Docs",
+      "url": "https://threejs.org/tsl/",
+      "level": 1
+    },
+    {
+      "title": "Object3D",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/Object3D.html",
+      "level": 1
+    },
+    {
+      "title": "BufferGeometry",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/BufferGeometry.html",
+      "level": 1
+    },
+    {
+      "title": "BufferAttribute",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/BufferAttribute.html",
+      "level": 1
+    },
+    {
+      "title": "PerspectiveCamera",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/PerspectiveCamera.html",
+      "level": 1
+    },
+    {
+      "title": "OrthographicCamera",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/OrthographicCamera.html",
+      "level": 1
+    },
+    {
+      "title": "WebGLRenderer",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/WebGLRenderer.html",
+      "level": 1
+    },
+    {
+      "title": "WebGPURenderer",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/WebGPURenderer.html",
+      "level": 1
+    },
+    {
+      "title": "Group",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/Group.html",
+      "level": 1
+    },
+    {
+      "title": "BoxGeometry",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/BoxGeometry.html",
+      "level": 1
+    },
+    {
+      "title": "SphereGeometry",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/SphereGeometry.html",
+      "level": 1
+    },
+    {
+      "title": "PlaneGeometry",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/PlaneGeometry.html",
+      "level": 1
+    },
+    {
+      "title": "AmbientLight",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/AmbientLight.html",
+      "level": 1
+    },
+    {
+      "title": "Three.js Tutorial For Absolute Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xJAfLdUgdc4",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Tutorial with Three.js – 5 Projects for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tPkJLnDqAKk",
+      "level": 1
+    },
+    {
+      "title": "20 GitHub repos that turn your Opus 5.5 into a f*cking 3D studio:",
+      "type": "X",
+      "url": "https://x.com/SolSt1ne/status/2108527285179473984",
+      "level": 1
+    },
+    {
+      "title": "🚀 Three.JS – Learn What Matters: Elevate Your Web Game! 🌐",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B-4eN1Pb7qo",
+      "level": 1
+    },
+    {
+      "title": "Three.js 101 Crash Course: Beginner’s Guide to 3D Web Design (7 HOURS!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KM64t3pA4fs",
+      "level": 1
+    },
+    {
+      "title": "Learn Three.js from Scratch: Crash Course Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YK1Sw_hnm58",
+      "level": 1
+    },
+    {
+      "title": "WebGPU & TSL in Three.js — The new course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8HeNnp9sdm4",
+      "level": 1
+    },
+    {
+      "title": "Creative Frontend Course | Master GSAP, Three.js & React in 10 Hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ATdaYQw0ptk",
+      "level": 1
+    },
+    {
+      "title": "How to Learn Three.js in 2024 ( Full Guide )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xu6oHc_20ow",
+      "level": 1
+    },
+    {
+      "title": "What is Three.js? | Three.js Explained in 2 Minutes For BEGINNERS.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZHZh6S9b6DY",
+      "level": 1
+    },
+    {
+      "title": "Add an Interactive 3D Model to Your Website // Three.js Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aOQuuotM-Ww",
+      "level": 1
+    },
+    {
+      "title": "Getting Started With Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8jP4xpga6yY",
+      "level": 1
+    },
+    {
+      "title": "3D Welt programmieren mit JavaScript (Three.js Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zip51bWSBzk",
+      "level": 1
+    },
+    {
+      "title": "Getting Started with Three.js: A Beginner's Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XPhAR1YdD6o",
+      "level": 1
+    },
+    {
+      "title": "How to Built a Cinematic 3D Website with Claude Code & Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uQ_nqJSrZ_s",
+      "level": 1
+    },
+    {
+      "title": "THREE.JS Tutorial [JavaScript]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vhK6o26OV4Q",
+      "level": 1
+    },
+    {
+      "title": "Build and Deploy a Unique 3D Web Developer Portfolio with React, Three JS & GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E-fdPfRxkzQ",
+      "level": 1
+    },
+    {
+      "title": "Create a 3D Web App in 5 MINUTES! // Three.js Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QCS1DOu2IzU",
+      "level": 1
+    },
+    {
+      "title": "3D Web Development with Blender and Three.js – Create a Cozy Café Portfolio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ozWrlHQGuvI",
+      "level": 1
+    },
+    {
+      "title": "Claude + Three.js: How to Make Viral 3D Shorts (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7tf-im_fLuw",
+      "level": 1
+    },
+    {
+      "title": "Three.js + Claude = CRAZY GOOD",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NH2pyPoNbG8",
+      "level": 1
+    },
+    {
+      "title": "From Pictures of Objects to 3D Three.js in MINUTES",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PxEK-k6Efi0",
+      "level": 1
+    },
+    {
+      "title": "Gemini 4 Argon Builders Showcase",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/gemini-4-argon-showcase",
+      "level": 1
+    },
+    {
+      "title": "Spline Tutorial for Beginners: 3D Website Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7vMRRT6nhKI",
+      "level": 1
+    },
+    {
+      "title": "How to create 3D paths in Spline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5pU7tGajw2E",
+      "level": 1
+    },
+    {
+      "title": "New to Spline? Watch This First! An Introduction to Spline 3D | Beginners Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Kxz8fzU2OUE",
+      "level": 1
+    },
+    {
+      "title": "Learn 3D with Spline Under 15 Minutes | Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TO-hT6jyDKU",
+      "level": 1
+    },
+    {
+      "title": "Spline for Beginners | FREE COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HKk4oLIzhhM",
+      "level": 1
+    },
+    {
+      "title": "React Three Fiber tutorial - 3D Product Configurator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LNvn66zJyKs",
+      "level": 1
+    },
+    {
+      "title": "A Game Card-Draw Animation",
+      "type": "X",
+      "url": "https://x.com/op7418/status/2104085484347818226",
+      "level": 1
+    },
+    {
+      "title": "How to create an interactive 3D Pufferfish using variables in Spline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eCxLYk2rNzg",
+      "level": 1
+    },
+    {
+      "title": "This is insane Opus 5.5 built THIS detailed 3d world with a lot of weird creative builds in one prompt and in less than 8h!",
+      "type": "X",
+      "url": "https://x.com/LexnLin/status/2103194052850241739",
+      "level": 1
+    },
+    {
+      "title": "1990s-Style Audiovisual Demo",
+      "type": "X",
+      "url": "https://x.com/gandamu_ml/status/2102919394775220530",
+      "level": 1
+    },
+    {
+      "title": "Opus 5.5 built this game in @unity.",
+      "type": "X",
+      "url": "https://x.com/froessell/status/2103789415323562325",
+      "level": 1
+    },
+    {
+      "title": "3D Icons for Beginners in Spline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yfNvUjxcG7M",
+      "level": 1
+    },
+    {
+      "title": "vibe coding a cozy metal detector game a few prompts in with opus 5.5 loving the sunset 😌",
+      "type": "X",
+      "url": "https://x.com/zacxbt/status/2103789882309234711",
+      "level": 1
+    },
+    {
+      "title": "challenge accepted opus 5.5 recreated this in pure code steal the prompt ↓ <inputs> Ask me for: a voiceover or song with a spoken line (the",
+      "type": "X",
+      "url": "https://x.com/twoclipping/status/2107822293653041659",
+      "level": 1
+    },
+    {
+      "title": "How to Easily Design a Glass Cube in 3D with Spline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c32GIZUrlgs",
+      "level": 1
+    },
+    {
+      "title": "How to Create a 3D Carousel Interaction in Spline | Beginner-Friendly Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pR2AhQ22KwM",
+      "level": 1
+    },
+    {
+      "title": "How to Create a 3D Gummy Bear Using Shape Blend in Spline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UKZ5dezNOeg",
+      "level": 1
+    },
+    {
+      "title": "Most warehouses run on spreadsheets so Opus 5.5 build one you can actually watch.",
+      "type": "X",
+      "url": "https://x.com/konstantinsaifo/status/2106855420237169107",
+      "level": 1
+    },
+    {
+      "title": "An interactive house from foundation to finish",
+      "type": "X",
+      "url": "https://x.com/techartist_/status/2105350783416021472",
+      "level": 1
+    },
+    {
+      "title": "好牛逼的文章，太太太干了，让我感觉没有什么是代码做不出来的，如果有就是模型还不够强，Opus5.5这波真赢麻了😅 Opus 5.5 尽管不能直接出视频，但它写代码（Canvas、WebGL、Three.js、Remotion），把每一帧画面画出来，拼成 MP4 好像更好诶 1、D",
+      "type": "X",
+      "url": "https://x.com/gkxspace/status/2105260627937923139",
+      "level": 1
+    },
+    {
+      "title": "How to Create a 3D game with React Three Fiber: Part 1 - Zustand",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zwNF1-lsia8",
+      "level": 1
+    },
+    {
+      "title": "Build Interactive 3D with Spline and ChatGPT - Spline Plugin Full Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9NogU-G4vVA",
+      "level": 1
+    },
+    {
+      "title": "React Three Fiber tutorial - 3D Table Configurator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wW0XwNhrDFQ",
+      "level": 1
+    },
+    {
+      "title": "A 3D Chest from Rare to Legendary",
+      "type": "X",
+      "url": "https://x.com/op7418/status/2103724883301814408",
+      "level": 1
+    },
+    {
+      "title": "Introducing Spline for ChatGPT 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tWNgzLG9-2c",
+      "level": 1
+    },
+    {
+      "title": "提示词: 帮我做一个原创的手游「高光时刻」动效：[主体，例如：开宝箱 / 段位晋升 / 成就解锁 / Boss 掉落 / 角色升级]。",
+      "type": "X",
+      "url": "https://x.com/op7418/status/2104085539419021491",
+      "level": 1
+    },
+    {
+      "title": "How to Learn 3D Design with Spline: A Practical Roadmap for Beginners to Pros",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B_BhauNnr6w",
+      "level": 1
+    },
+    {
+      "title": "Effort extra; prompt: Create a beautiful, interactive 3D browser artwork of a single stained-glass hibiscus flower.",
+      "type": "X",
+      "url": "https://x.com/ivanainai/status/2106481339193245918",
+      "level": 1
+    },
+    {
+      "title": "AntiGravity + Spline = INSANE 3D Websites (NEW Skill)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nhibi9TRgNc",
+      "level": 1
+    },
+    {
+      "title": "Create Interactive 3D Scrolling Effects Like Iron Man",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H2a3PpniX-c",
+      "level": 1
+    },
+    {
+      "title": "R3F - Conceitos Fundamentais e Tutorial Completo - React Three Fiber",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U14YGjqoBF0",
+      "level": 1
+    },
+    {
+      "title": "React Three Fiber (R3F) - The Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vTfMjI4rVSI",
+      "level": 1
+    },
+    {
+      "title": "Designing a Mini Room in 3D with Spline - Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XHvCk7Z2x1A",
+      "level": 1
+    },
+    {
+      "title": "Introducing Spline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sIfP9h-H23s",
+      "level": 1
+    },
+    {
+      "title": "Designing a glass cube in 3D with Spline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IKkRtimo7Qc",
+      "level": 1
+    },
+    {
+      "title": "Designing 3D Avatars with Spline - Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hVC2FZ0RIgk",
+      "level": 1
+    },
+    {
+      "title": "25 Best Spline 3D Website Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JGlmbElrGbo",
+      "level": 1
+    },
+    {
+      "title": "Three.js vs Spline vs Babylon.js – What Is the Best Tool to Use in 2026?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p-PWN-rGbKo",
+      "level": 1
+    },
+    {
+      "title": "Creating a mini house in 3D with Spline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3uK_UTrl2ns",
+      "level": 1
+    },
+    {
+      "title": "Creating Liquid Glass with Spline in 3D",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gnhUypBNMc0",
+      "level": 1
+    },
+    {
+      "title": "Spline in 15 Minutes | Design 15 Lesson #6/5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vpcnWR8Q2L0",
+      "level": 1
+    },
+    {
+      "title": "Abstract Animation With ThreeJS and GLSL For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ixEPBzrhgTg",
+      "author": "arya 3d"
+    },
+    {
+      "title": "Fragment Shader | ThreeJs | GLSL Basic concept | Write first fragment Shader | tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o_4UMji2LWk",
+      "author": "Amit Tripathi"
+    },
+    {
+      "title": "Learning THREE.js - 14 -- Blender OSL Cycles Baking and JSON Export with UVs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9MUTzn86XXQ",
+      "author": "Mad Dog Tutorials"
+    },
+    {
+      "title": "Mouse-Driven Fluid Animation with Three.js | Advanced GLSL Shaders",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2srrdEPKzK8",
+      "author": "Live Love Laugh (Життя, як воно є)"
+    },
+    {
+      "title": "How to Create a Scroll-Based Shader Transition (Three.js Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5posPiRm4DM",
+      "author": "WolfDev"
+    },
+    {
+      "title": "How to create animated shaders with three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e2ntx-fyXaE",
+      "author": "Wawa Sensei"
+    },
+    {
+      "title": "Learning THREE.js - 23 -- Creating Animated \"Energy\" Using Shader Materials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sTj2kUaS0k8",
+      "author": "Mad Dog Tutorials"
+    },
+    {
+      "title": "How to turn a Blender Sketch Shader Into a 3D Portfolio Website with Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JlmNBGcZ3Ik",
+      "author": "Andrew Woan"
+    },
+    {
+      "title": "Uniform | Varying | Attribute | ThreeJs Shader Material | Basic Concept | Fragment Shader | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E8qIH9cZ7pw",
+      "author": "Amit Tripathi"
+    },
+    {
+      "title": "How To Make Your Shader Material Affected By Light - Extend Three.js Built-in Materials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SOaJVCGiSrw",
+      "author": "Wael Yasmina"
+    },
+    {
+      "title": "Build a Wave Distortion Shader using Three.js and React",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yy2tdlYjXxU",
+      "author": "Olivier Larose"
+    },
+    {
+      "title": "Hands-On Three.js TSL Shader: Cube Melting into a Sphere + Energy Ripple (WebGPU / R3F)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2LB7NSKJAhg",
+      "author": "goodTSL"
+    },
+    {
+      "title": "The EASY WAY to use Shaders in Three.js | Don't Write Shaders from scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EjcoAkeI7L4",
+      "author": "Rajat Kumar Gupta"
+    },
+    {
+      "title": "Three.js: Introduction to WebGPU and TSL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sVz-HV2myjQ",
+      "author": "Robot Bobby"
+    },
+    {
+      "title": "Three.js Tutorial on Shaders (beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C8Cuwq1eqDw",
+      "author": "SimonDev"
+    },
+    {
+      "title": "Introduction to THREE.js - 3 - XYZ Axis of Blender vs. THREE.js and Enabling Shadows and Materials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ov7KkDvBakM",
+      "author": "Mad Dog Tutorials"
+    },
+    {
+      "title": "Phong Material with Shininess and Lighting HTML5 3D Using Threejs Linux Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=irqXayfZ4k4",
+      "author": "Kris Occhipinti"
+    },
+    {
+      "title": "Three.js Particle Tutorial: Folding a Sphere of 150,000 Points with GLSL Sine Waves",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4JAKt7bQhp4",
+      "author": "AITutorialLab_byAISysLab"
+    },
+    {
+      "title": "Three.js 3D Graphics for Web:Tips Tricks & Techniques: Course Overview | packtpub.com",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DXbGtIq3ois",
+      "author": "Packt"
+    },
+    {
+      "title": "Three.js fully interactive shader tutorial - perlin noise",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qZ2VpOOD9-0",
+      "author": "Mark Nguyen"
+    },
+    {
+      "title": "Understanding shaders is easy, actually",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xnZfMRTmfJY",
+      "author": "tEEvy"
+    },
+    {
+      "title": "How To Create Realistic Scenes In Three.js - Tone Mapping, HDR, Gamma Correction, sRGB Color Space",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6XvqaokjuYU",
+      "author": "Wael Yasmina"
+    },
+    {
+      "title": "Custom Shaders in ThreeJS - Animating individual vertices using geometry attributes in vertex shader",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VwSRizyr1pI",
+      "author": "Late Night Coders"
+    },
+    {
+      "title": "7 Examples Proving Shaders are Amazing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KGmGdtE2bZs",
+      "author": "DesignCourse"
+    },
+    {
+      "title": "Fog, Basic Fog, and Better Fog (Three.js Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k1zGz55EqfU",
+      "author": "SimonDev"
+    },
+    {
+      "title": "React & Three.js | Working with Shaders using React Three Fiber",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kxXaIHi1j4w",
+      "author": "Akram"
+    },
+    {
+      "title": "three.js WebGL Shaders Tutorial - For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DxCJmvUZJsc",
+      "author": "Genka"
+    },
+    {
+      "title": "Introduction to shaders: Learn the basics!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3mfvZ-mdtZQ",
+      "author": "Barney Codes"
+    },
+    {
+      "title": "Create a Stunning 3D Nebula Portal with Three.js | Interactive WebGL Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_QNIz5d9i7Q",
+      "author": "Coding Tips"
+    },
+    {
+      "title": "Getting started with three.js and WebGL by Jaume Sanchez Elias at JSConf Budapest 2015",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HwkGTYRopYg",
+      "author": "JSConf Budapest"
+    },
+    {
+      "title": "TUTORIAL: JavaScript A basic ThreeJS WebGL scene.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KJDfzU0-nFU",
+      "author": "AFTC"
+    },
+    {
+      "title": "Three.js Particle Morphing Tutorial: Sphere, Torus Knot and Galaxy in a GLSL Shader",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u2NE_xae6VI",
+      "author": "AITutorialLab_byAISysLab"
+    },
+    {
+      "title": "I Tried Making a 3D RPG Game in JavaScript",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SBfZAVzbhCg",
+      "author": "SimonDev"
+    },
+    {
+      "title": "Practical WebGL with Three.js - Martin Splitt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wRXLs-Ccj2o",
+      "author": "GDG Lviv"
+    },
+    {
+      "title": "Three.js Tutorial - Bringing 3D to the Web with WebGL and Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PT2AYnKpcZI",
+      "author": "Fullstack Academy"
+    },
+    {
+      "title": "Three.js Tutorial - A Demo of How the Three.js Library Works",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wBYnYWWOoWc",
+      "author": "Fullstack Academy"
+    },
+    {
+      "title": "threejs_playGnd - 2 ( three.js / webGL tutorial )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OBmONPNeuF8",
+      "author": "Nick Briz"
+    },
+    {
+      "title": "The Interactive Fluid Gradient You’ll Keep Reusing on Every Website",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wdyJr-UeiZs",
+      "author": "Codegrid"
+    },
+    {
+      "title": "How I Build Insane Three.js Websites With Claude Opus 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G-F5Qvy-7KM",
+      "author": "DesignCode"
+    },
+    {
+      "title": "Create a 3D Box with Three.js in React #threejs #webgl #javascript #frontend @Ajaylogics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k_pYrYc8tP8",
+      "author": "Ajay logics"
+    },
+    {
+      "title": "Introduction to 3D on the Web: Three.js Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=92xYjYxHA7k",
+      "author": "Mizu"
+    },
+    {
+      "title": "Three.js Cameras Explained | Tutorial for Beginners! (JavaScript)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FwcXultcBl4",
+      "author": "SimonDev"
+    },
+    {
+      "title": "Interactive 3D Mountain Ecosystem for International Mountain Day (Dec 11) | WebGL Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y3Zw5HWsX6I",
+      "author": "THE APARAJITA GROUP"
+    },
+    {
+      "title": "Three.js Tutorial - A Brief Introduction to Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nRGFzdYnl_c",
+      "author": "Fullstack Academy"
+    },
+    {
+      "title": "threejs_playGnd - 1 ( three.js / webGL tutorial )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k4gCqk6tkbE",
+      "author": "Nick Briz"
+    },
+    {
+      "title": "Three.js Tutorial - Examples using Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lshPMbN5ws8",
+      "author": "Fullstack Academy"
+    },
+    {
+      "title": "Adding a 3D model to a website using THREE.JS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lGokKxJ8D2c",
+      "author": "Gabriel Molter"
+    },
+    {
+      "title": "Three.js in FlowFuse Node-RED Dashboard - Part 14: Interactive 3D Visual Multi CNC Machining",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OiWDiUfAOA8",
+      "author": "Yaser Ali Husen"
+    },
+    {
+      "title": "Build a 3D Book Slider Landing Page with Three.js & React",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b7a_Y1Ja6js",
+      "author": "Wawa Sensei"
+    },
+    {
+      "title": "Getting started with WebGL and Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QlKlvYQ1QwU",
+      "author": "Parleys"
+    },
+    {
+      "title": "Introduction to WebGL and ThreeJS (Final Exam)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yvg8yWagwBM",
+      "author": "Bon Jo"
+    },
+    {
+      "title": "Add 3D model to your website just like that | Three.js Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gk_84KzeQlI",
+      "author": "Epic Programmer"
+    },
+    {
+      "title": "🔴 DEV STREAM — Making a 3D Fighting Game with WebGL + Three.js #15.10.2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GL9PJLXEGXM",
+      "author": "JOHN"
+    },
+    {
+      "title": "Three.js Tutorial - Essential Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O18Dq-QcfEE",
+      "author": "Fullstack Academy"
+    },
+    {
+      "title": "3D World Generation #8: Floating Origins for Bigger Worlds (JavaScript/Three.js)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qYdcynW94vM",
+      "author": "SimonDev"
+    },
+    {
+      "title": "Create 3D Website Using Three.js | Three.js and WebGL Course | Lesson 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tpcePz-cl8U",
+      "author": "Literate Code"
+    },
+    {
+      "title": "WebGL + ThreeJs Tutorial - Part 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sm50FYWWef0",
+      "author": "Shamar Kellman"
+    },
+    {
+      "title": "Learn How To Make Interactive 3D Apps With Svelte And Threlte",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tfq8OrvORYE",
+      "author": "Joy of Code"
+    },
+    {
+      "title": "Master Three.js & WebGL | Learn 3D Web Development — Sany Amin",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s3F5Jnfh9Fw",
+      "author": "sany amin"
+    },
+    {
+      "title": "3D Hand using WebGL, Three.js and JavaScript - Final",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ct3GLp4ALTE",
+      "author": "Thiago Ponte"
+    },
+    {
+      "title": "git blame 781 CE: How an 8th-Century Maya Mathematician Hit 20-Minute Planetary Precision Without Lenses (+ Three.js Astrolabe)",
+      "type": "Article",
+      "url": "https://dev.to/jsb-securedme/git-blame-781-ce-how-an-8th-century-maya-mathematician-hit-20-minute-planetary-precision-without-n3h",
+      "author": "Jean-Sebastien Beaulieu"
+    },
+    {
+      "title": "Five Palaces, One Model: Testing Google’s Gemini 4 Hydrogen in AI Studio",
+      "type": "Article",
+      "url": "https://dev.to/amananandrai/i-built-5-interactive-3d-palaces-with-googles-new-gemini-4-hydrogen-in-ai-studio-5g8h",
+      "author": "amananandrai"
+    },
+    {
+      "title": "Building “Unmask the City” – A Solo Game Jam Journey with AI Pair Programming",
+      "type": "Article",
+      "url": "https://dev.to/fur-gaming/building-unmask-the-city-a-solo-game-jam-journey-with-ai-pair-programming-44b4",
+      "author": "Richard Fu"
+    },
+    {
+      "title": "How I built a 3D video store in the browser with Three.js and zero assets",
+      "type": "Article",
+      "url": "https://dev.to/mostafamedhat19/how-i-built-a-3d-video-store-in-the-browser-with-threejs-and-zero-assets-28ne",
+      "author": "Mustafa Medhat"
+    },
+    {
+      "title": "Dancing Pixels: Building an Immersive Audio-Reactive 3D Web Experience with React Three Fiber",
+      "type": "Article",
+      "url": "https://dev.to/up_min_sparcs/dancing-pixels-building-an-immersive-audio-reactive-3d-web-experience-with-react-three-fiber-2ln6",
+      "author": "Von Jorge"
+    },
+    {
+      "title": "Optimize Lots of Objects",
+      "type": "Docs",
+      "url": "https://threejs.org/manual/pages/optimize-lots-of-objects.html",
+      "author": "Three.js contributors",
+      "level": 3
+    },
+    {
+      "title": "Shadows",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/shadows.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "Picking",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/picking.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "Three.js Raycasting Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QATefHrO4kg",
+      "author": "Dan Greenheck",
+      "level": 2
+    },
+    {
+      "title": "Loading a .GLTF File",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/load-gltf.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "Creating a scene",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/creating-a-scene.html",
+      "author": "three.js",
+      "level": 1
+    },
+    {
+      "title": "Responsive Design",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/responsive.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "Multiple Canvases Multiple Scenes",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/multiple-scenes.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 Rendering to a Texture",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-render-to-texture.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "Post Processing",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/post-processing.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D Perspective",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-perspective.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D - Cameras",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-camera.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D - Directional Lighting",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-lighting-directional.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D - Point Lighting",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-lighting-point.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D - Spot Lighting",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-lighting-spot.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 - Scene Graph",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-scene-graph.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D Geometry - Lathe",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-geometry-lathe.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 Load Obj",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-load-obj.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    }
+  ]
+}

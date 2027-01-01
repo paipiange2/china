@@ -1,0 +1,4082 @@
+{
+  "skill": "AI SaaS, Startups & Indie Hacking",
+  "resources": [
+    {
+      "title": "OWASP Top 10 Security Checklist",
+      "type": "Docs",
+      "url": "https://owasp.org/www-project-top-ten/",
+      "level": 1
+    },
+    {
+      "title": "Code Review",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/code-review",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/troubleshooting",
+      "level": 1
+    },
+    {
+      "title": "Troubleshoot installation and login",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/troubleshoot-install",
+      "level": 1
+    },
+    {
+      "title": "SDK and CLI compatibility",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-sdk/troubleshooting/compatibility",
+      "level": 1
+    },
+    {
+      "title": "Requesting a code review with GitHub Copilot CLI",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/agentic-code-review",
+      "level": 1
+    },
+    {
+      "title": "Generating unit tests",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/testing-code/generate-unit-tests",
+      "level": 1
+    },
+    {
+      "title": "Generate unit tests",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/tutorials/customization-library/prompt-files/generate-unit-tests",
+      "level": 1
+    },
+    {
+      "title": "Code review",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/code-review",
+      "level": 1
+    },
+    {
+      "title": "Writing tests with GitHub Copilot",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/tutorials/write-tests",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/reference/troubleshooting",
+      "level": 1
+    },
+    {
+      "title": "Review code changes for security",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/code-changes",
+      "level": 1
+    },
+    {
+      "title": "Using custom instructions to unlock the power of Copilot code review",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/tutorials/customize-code-review",
+      "level": 1
+    },
+    {
+      "title": "Build an optimized review process with Copilot",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/tutorials/optimize-code-reviews",
+      "level": 1
+    },
+    {
+      "title": "Viewing logs for GitHub Copilot in your environment",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/troubleshoot-copilot/view-logs",
+      "level": 1
+    },
+    {
+      "title": "Using GitHub Copilot code review",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review",
+      "level": 1
+    },
+    {
+      "title": "Debugging guide",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-sdk/troubleshooting/debugging",
+      "level": 1
+    },
+    {
+      "title": "Requesting an agentic code review in the GitHub Copilot app",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/agentic-code-review",
+      "level": 1
+    },
+    {
+      "title": "MCP server debugging guide",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-sdk/troubleshooting/mcp-debugging",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting common issues with GitHub Copilot",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/troubleshoot-copilot/troubleshoot-common-issues",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting network errors for GitHub Copilot",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/troubleshoot-copilot/troubleshoot-network-errors",
+      "level": 1
+    },
+    {
+      "title": "Review code",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/tutorials/customization-library/prompt-files/review-code",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting slow responses from GitHub Copilot",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/troubleshoot-copilot/troubleshoot-copilot-slowness",
+      "level": 1
+    },
+    {
+      "title": "Debugging invalid JSON",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/tutorials/copilot-cookbook/debug-errors/debug-invalid-json",
+      "level": 1
+    },
+    {
+      "title": "Configuring code review by GitHub Copilot",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review",
+      "level": 1
+    },
+    {
+      "title": "Using GitHub Copilot code review on GitHub",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/copilot-code-review",
+      "level": 1
+    },
+    {
+      "title": "Code reviewer",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/tutorials/customization-library/custom-instructions/code-reviewer",
+      "level": 1
+    },
+    {
+      "title": "Build and validate pipelines, containers, and artifacts with AI assistance - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-validate-pipelines-containers-artifacts-ai-assistance/",
+      "level": 1
+    },
+    {
+      "title": "Use Docker in Your Business Central Development Process - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/use-docker-business-central/",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Agentic DevOps Using Microsoft Tools on Azure - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-agentic-devops-microsoft-tools-azure/",
+      "level": 1
+    },
+    {
+      "title": "Manage Testing AI-Powered Business Solutions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-testing-ai-powered-business-solutions/",
+      "level": 1
+    },
+    {
+      "title": "Work smarter with an agent in Microsoft Copilot Studio - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-copilot-studio-agent/",
+      "level": 1
+    },
+    {
+      "title": "Explain DevOps Continuous Delivery and Continuous Quality - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explain-devops-continous-delivery-quality/",
+      "level": 1
+    },
+    {
+      "title": "Sharing actions and workflows with your organization - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/reuse-automations/share-with-your-organization",
+      "level": 1
+    },
+    {
+      "title": "Using secrets in GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets",
+      "level": 1
+    },
+    {
+      "title": "Automating migration with GitHub Actions Importer - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/automated-migrations/use-github-actions-importer",
+      "level": 1
+    },
+    {
+      "title": "Reuse workflows - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows",
+      "level": 1
+    },
+    {
+      "title": "Migrating from Bamboo with GitHub Actions Importer - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/automated-migrations/bamboo-migration",
+      "level": 1
+    },
+    {
+      "title": "Verifying attestations offline - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/verify-attestations-offline",
+      "level": 1
+    },
+    {
+      "title": "Migrating from Jenkins with GitHub Actions Importer - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/automated-migrations/jenkins-migration",
+      "level": 1
+    },
+    {
+      "title": "Migrating from CircleCI to GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/manual-migrations/migrate-from-circleci",
+      "level": 1
+    },
+    {
+      "title": "Concepts for GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/concepts",
+      "level": 1
+    },
+    {
+      "title": "Enforcing artifact attestations with a Kubernetes admission controller - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/enforce-artifact-attestations",
+      "level": 1
+    },
+    {
+      "title": "Migrating from CircleCI with GitHub Actions Importer - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/automated-migrations/circleci-migration",
+      "level": 1
+    },
+    {
+      "title": "Migrating from GitLab CI/CD to GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/manual-migrations/migrate-from-gitlab-cicd",
+      "level": 1
+    },
+    {
+      "title": "Creating workflow templates for your organization - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/reuse-automations/create-workflow-templates",
+      "level": 1
+    },
+    {
+      "title": "Migrating your enterprise to GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/migrate-an-enterprise",
+      "level": 1
+    },
+    {
+      "title": "Reusing automations - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/reuse-automations",
+      "level": 1
+    },
+    {
+      "title": "GitHub Actions vs GitHub Apps - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/get-started/actions-vs-apps",
+      "level": 1
+    },
+    {
+      "title": "Workflow commands for GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-commands",
+      "level": 1
+    },
+    {
+      "title": "Develop agentic workflows in GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/develop-agentic-workflows-in-github-actions",
+      "level": 1
+    },
+    {
+      "title": "Migrating from Travis CI to GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/manual-migrations/migrate-from-travis-ci",
+      "level": 1
+    },
+    {
+      "title": "Deploying with GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/control-deployments",
+      "level": 1
+    },
+    {
+      "title": "Migrating from Jenkins to GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/manual-migrations/migrate-from-jenkins",
+      "level": 1
+    },
+    {
+      "title": "Migrating from GitLab with GitHub Actions Importer - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/automated-migrations/gitlab-migration",
+      "level": 1
+    },
+    {
+      "title": "Viewing GitHub Actions metrics - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/administer/view-metrics",
+      "level": 1
+    },
+    {
+      "title": "Extending GitHub Actions Importer with custom transformers - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/reference/github-actions-importer/custom-transformers",
+      "level": 1
+    },
+    {
+      "title": "Supplemental arguments and settings - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/reference/github-actions-importer/supplemental-arguments-and-settings",
+      "level": 1
+    },
+    {
+      "title": "Managing your work with GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/manage-your-work",
+      "level": 1
+    },
+    {
+      "title": "Migrating from Azure Pipelines to GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/manual-migrations/migrate-from-azure-pipelines",
+      "level": 1
+    },
+    {
+      "title": "Getting help from GitHub Support about GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/get-support",
+      "level": 1
+    },
+    {
+      "title": "Workflow syntax for GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
+      "level": 1
+    },
+    {
+      "title": "Sharing actions and workflows from your private repository - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/reuse-automations/share-across-private-repositories",
+      "level": 1
+    },
+    {
+      "title": "About GitHub Actions metrics - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/concepts/metrics",
+      "level": 1
+    },
+    {
+      "title": "Quickstart for GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/get-started/quickstart",
+      "level": 1
+    },
+    {
+      "title": "Migrating from Bitbucket Pipelines with GitHub Actions Importer - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/automated-migrations/bitbucket-pipelines-migration",
+      "level": 1
+    },
+    {
+      "title": "Dockerfile support for GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/dockerfile-support",
+      "level": 1
+    },
+    {
+      "title": "Governing execution of GitHub Actions workflows - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/administer/control-workflow-execution",
+      "level": 1
+    },
+    {
+      "title": "Managing the lifecycle of artifact attestations - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/manage-attestations",
+      "level": 1
+    },
+    {
+      "title": "Migrating from Travis CI with GitHub Actions Importer - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/automated-migrations/travis-ci-migration",
+      "level": 1
+    },
+    {
+      "title": "Using artifact attestations to establish provenance for builds - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations",
+      "level": 1
+    },
+    {
+      "title": "Understanding GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "level": 1
+    },
+    {
+      "title": "Migrating from Azure DevOps with GitHub Actions Importer - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/migrate-to-github-actions/automated-migrations/azure-devops-migration",
+      "level": 1
+    },
+    {
+      "title": "Get started with GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/get-started",
+      "level": 1
+    },
+    {
+      "title": "RunTheRepo",
+      "type": "Repo",
+      "url": "https://github.com/Taiquan-Zhou/RunTheRepo",
+      "level": 1
+    },
+    {
+      "title": "agent-skills",
+      "type": "Repo",
+      "url": "https://github.com/moonlight-lupin/agent-skills",
+      "level": 1
+    },
+    {
+      "title": "universal-dev-standards",
+      "type": "Repo",
+      "url": "https://github.com/AsiaOstrich/universal-dev-standards",
+      "level": 1
+    },
+    {
+      "title": "REST API Testing in DevOps: A Study on an Evolving Healthcare IoT Application",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.12547",
+      "level": 1
+    },
+    {
+      "title": "PICKLES: a Natural Language Framework for Requirement Specification and Model-Based Testing.",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.26572",
+      "level": 1
+    },
+    {
+      "title": "Context-Aware Predictive Optimization of Non-Functional Requirement Conflicts in DevOps Using Machine Learning",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx8/6287639/11323511/11667339.pdf?arnumber=11667339",
+      "level": 1
+    },
+    {
+      "title": "An Agile and Adaptable DevOps Framework With Tunable Metrics for Enhanced Process Efficiency",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx8/6287639/11323511/11338762.pdf?arnumber=11338762",
+      "level": 1
+    },
+    {
+      "title": "Aligning DevOps and Microservice Architecture: Empirical Mapping, Taxonomy, and RAG-Based Decision Support",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/11224830.pdf?arnumber=11224830",
+      "level": 1
+    },
+    {
+      "title": "testkube",
+      "type": "Repo",
+      "url": "https://github.com/kubeshop/testkube",
+      "level": 1
+    },
+    {
+      "title": "CloudCaptain",
+      "type": "Repo",
+      "url": "https://github.com/nomadicmehul/CloudCaptain",
+      "level": 1
+    },
+    {
+      "title": "Cypress Copilot: Development of an AI Assistant for Boosting Productivity and Transforming Web Application Testing",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/10812696.pdf?arnumber=10812696",
+      "level": 1
+    },
+    {
+      "title": "A mixed method study of DevOps challenges",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.16436",
+      "level": 1
+    },
+    {
+      "title": "Using DevOps toolchains in Agile model-driven engineering",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2111.11607",
+      "level": 1
+    },
+    {
+      "title": "A Systematic Framework for Addressing Critical Challenges in Adopting DevOps Culture in Software Development: A PLS-SEM Perspective",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10286814.pdf",
+      "level": 1
+    },
+    {
+      "title": "Closing the Feedback Loop in DevOps Through Autonomous Monitors in Operations",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s42979-021-00826-y.pdf",
+      "level": 1
+    },
+    {
+      "title": "A microservice-based framework for multi-level testing of cyber-physical systems",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11219-023-09639-z.pdf",
+      "level": 1
+    },
+    {
+      "title": "Automatic feedback and assessment of team-coding assignments in a DevOps context",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s41239-023-00386-6.pdf",
+      "level": 1
+    },
+    {
+      "title": "The-PR-Agent/pr-agent",
+      "type": "Repo",
+      "url": "https://github.com/The-PR-Agent/pr-agent",
+      "level": 1
+    },
+    {
+      "title": "Arize-ai/phoenix",
+      "type": "Repo",
+      "url": "https://github.com/Arize-ai/phoenix",
+      "level": 1
+    },
+    {
+      "title": "qodo-ai/qodo-cover",
+      "type": "Repo",
+      "url": "https://github.com/qodo-ai/qodo-cover",
+      "level": 1
+    },
+    {
+      "title": "Claude Code GitHub Actions",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/github-actions",
+      "level": 1
+    },
+    {
+      "title": "Claude Code GitLab CI/CD",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/gitlab-ci-cd",
+      "level": 1
+    },
+    {
+      "title": "Copilot CLI in GitHub Actions",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/copilot-cli-in-github-actions",
+      "level": 1
+    },
+    {
+      "title": "Skyvern-AI/skyvern",
+      "type": "Repo",
+      "url": "https://github.com/Skyvern-AI/skyvern",
+      "level": 1
+    },
+    {
+      "title": "Non-interactive mode",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/non-interactive-mode",
+      "level": 1
+    },
+    {
+      "title": "Run Codex Security in GitHub Actions",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/cli/ci/github",
+      "level": 1
+    },
+    {
+      "title": "Run Codex Security in GitLab CI/CD",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/cli/ci/gitlab",
+      "level": 1
+    },
+    {
+      "title": "GitHub Actions helper",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/tutorials/customization-library/custom-instructions/github-actions-helper",
+      "level": 1
+    },
+    {
+      "title": "Pythagora-io/pythagora",
+      "type": "Repo",
+      "url": "https://github.com/Pythagora-io/pythagora",
+      "level": 1
+    },
+    {
+      "title": "Design Extensible Microsoft Power Platform Solution Components - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/design-power-platform-components/",
+      "level": 1
+    },
+    {
+      "title": "Manage monitoring for AI-Ready Infrastructure - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-monitoring-ai-ready-infrastructure/",
+      "level": 1
+    },
+    {
+      "title": "Scale Responsible AI Governance with Azure AI Content Safety and Microsoft Foundry - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/aaai-scale-responsible-ai-governance-multi-agent/",
+      "level": 1
+    },
+    {
+      "title": "Perform basic administrative tasks for Microsoft 365 Copilot agents - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/perform-admin-tasks-microsoft-365-copilot-agents/",
+      "level": 1
+    },
+    {
+      "title": "Describe how to close customer deals in Dynamics 365 - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-close-customer-deals/",
+      "level": 1
+    },
+    {
+      "title": "Build and manage an agent - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-manage-no-code-copilot-agent-sharepoint/",
+      "level": 1
+    },
+    {
+      "title": "Transition from Traditional Ops to Agentic DevOps Workflows - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/transition-traditional-ops-agent-automation/",
+      "level": 1
+    },
+    {
+      "title": "Design observability and feedback for agentic DevOps - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/design-observability-feedback-agentic-devops/",
+      "level": 1
+    },
+    {
+      "title": "Troubleshoot Web App Down Scenarios with App Service Diagnostics - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/troubleshoot-web-app-down-scenarios-app-service-diagnostics/",
+      "level": 1
+    },
+    {
+      "title": "Design Evaluation Frameworks for Multi-Agent Solutions with Microsoft Foundry - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/aaai-design-evaluation-frameworks-multi-agent-azure/",
+      "level": 1
+    },
+    {
+      "title": "Develop AI agents with Microsoft Foundry and Visual Studio Code - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/develop-ai-agents-azure-vs-code/",
+      "level": 1
+    },
+    {
+      "title": "Build Connected Agent Solutions in Microsoft Copilot Studio (Microsoft Copilot) - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-connected-agent-solutions-github-copilot/",
+      "level": 1
+    },
+    {
+      "title": "Monitor and maintain devices using Microsoft Intune - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/monitor-maintain-devices-intune/",
+      "level": 1
+    },
+    {
+      "title": "Improve your reliability with modern operations practices: Monitoring - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/improve-reliability-monitoring/",
+      "level": 1
+    },
+    {
+      "title": "Manage Microsoft 365 Copilot Extensibility - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-microsoft-365-copilot-extensibility/",
+      "level": 1
+    },
+    {
+      "title": "Design release strategies and AI-assisted deployment pipelines - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/design-release-strategies-ai-assisted-deployment-pipelines/",
+      "level": 1
+    },
+    {
+      "title": "Integrate your agent with Microsoft 365 - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/integrate-foundry-agent-with-m365/",
+      "level": 1
+    },
+    {
+      "title": "Develop Monitor and Status Dashboards - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/develop-monitor-status-dashboards/",
+      "level": 1
+    },
+    {
+      "title": "Enumerate objects in the pipeline - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enumerate-objects-pipeline/",
+      "level": 1
+    },
+    {
+      "title": "Diagnose And Support Surface Devices With Surface Repair Tool - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/surface-repair-tool/",
+      "level": 1
+    },
+    {
+      "title": "Manage the Semantic Model Development Lifecycle - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-semantic-model-lifecycle/",
+      "level": 1
+    },
+    {
+      "title": "Get started with voice agents in Microsoft Foundry - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-voice-agents/",
+      "level": 1
+    },
+    {
+      "title": "Use Adaptive Cards to show data in API plugins for declarative agents - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/copilot-declarative-agent-action-api-plugin-adaptive-cards-vsc/",
+      "level": 1
+    },
+    {
+      "title": "Deploy a .NET microservice to Kubernetes - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/dotnet-deploy-microservices-kubernetes/",
+      "level": 1
+    },
+    {
+      "title": "Extend Declarative Agents with Prompt Tools in Copilot Studio - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/extend-declarative-agents-prompt-actions-copilot-studio/",
+      "level": 1
+    },
+    {
+      "title": "Evaluate, Publish, and Manage Agents in Microsoft Copilot Studio - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/evaluate-publish-manage-agents-copilot-studio/",
+      "level": 1
+    },
+    {
+      "title": "Secure AI Agents And Workloads On Windows - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/secure-ai-agents-windows/",
+      "level": 1
+    },
+    {
+      "title": "Configure monitoring for virtual machines - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-monitoring-virtual-machines/",
+      "level": 1
+    },
+    {
+      "title": "Monitoring and troubleshooting self-hosted runners - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/monitor-and-troubleshoot",
+      "level": 1
+    },
+    {
+      "title": "Building and testing your code - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code",
+      "level": 1
+    },
+    {
+      "title": "Building and testing Java with Ant - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/java-with-ant",
+      "level": 1
+    },
+    {
+      "title": "Building and testing Java with Gradle - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/java-with-gradle",
+      "level": 1
+    },
+    {
+      "title": "Building and testing PowerShell - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/powershell",
+      "level": 1
+    },
+    {
+      "title": "Building and testing Xamarin applications - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/xamarin-apps",
+      "level": 1
+    },
+    {
+      "title": "Building and testing Java with Maven - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/java-with-maven",
+      "level": 1
+    },
+    {
+      "title": "terraform-skill",
+      "type": "Repo",
+      "url": "https://github.com/antonbabenko/terraform-skill",
+      "level": 1
+    },
+    {
+      "title": "AngusKit",
+      "type": "Repo",
+      "url": "https://github.com/AngusKit/AngusKit",
+      "level": 1
+    },
+    {
+      "title": "qualityfolio",
+      "type": "Repo",
+      "url": "https://github.com/opsfolio/qualityfolio",
+      "level": 1
+    },
+    {
+      "title": "claude-skills-collection",
+      "type": "Repo",
+      "url": "https://github.com/vantaflow/claude-skills-collection",
+      "level": 1
+    },
+    {
+      "title": "foundry-cicd",
+      "type": "Repo",
+      "url": "https://github.com/leestott/foundry-cicd",
+      "level": 1
+    },
+    {
+      "title": "engineering-prompts",
+      "type": "Repo",
+      "url": "https://github.com/keploy/engineering-prompts",
+      "level": 1
+    },
+    {
+      "title": "Impact of code context and prompting strategies on automated unit test generation with modern general-purpose large language models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.14256",
+      "level": 1
+    },
+    {
+      "title": "Exploring the integration of large language models in industrial test maintenance processes",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.06416",
+      "level": 1
+    },
+    {
+      "title": "Deployability-Centric Infrastructure-as-Code Generation: Fail, Learn, Refine, and Succeed through LLM-Empowered DevOps Simulation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.05623",
+      "level": 1
+    },
+    {
+      "title": "Governance Controls For AI-Generated Test Artifacts In Autonomous Software Testing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.08806",
+      "level": 1
+    },
+    {
+      "title": "Requirements-Based Test Generation: A Comprehensive Survey",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.02015",
+      "level": 1
+    },
+    {
+      "title": "From Code Generation to Software Testing: AI Copilot With Context-Based Retrieval-Augmented Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.01866",
+      "level": 1
+    },
+    {
+      "title": "testsigma",
+      "type": "Repo",
+      "url": "https://github.com/testsigmahq/testsigma",
+      "level": 1
+    },
+    {
+      "title": "Technology adoption performance evaluation applied to testing industrial REST APIs",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10515-024-00477-2.pdf",
+      "level": 1
+    },
+    {
+      "title": "Run bulk security scans",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/cli/bulk-scans",
+      "level": 1
+    },
+    {
+      "title": "Run a deep security scan",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/deep-scans",
+      "level": 1
+    },
+    {
+      "title": "Review findings and fixes in Daybreak",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/findings-and-fixes",
+      "level": 1
+    },
+    {
+      "title": "Fix and verify security findings",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/fix-findings",
+      "level": 1
+    },
+    {
+      "title": "Export and track security findings",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/export-findings",
+      "level": 1
+    },
+    {
+      "title": "Scan for secrets in an on-demand security review",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-secret-scanning-in-security-review",
+      "level": 1
+    },
+    {
+      "title": "Desktop application",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/desktop",
+      "level": 1
+    },
+    {
+      "title": "Improve the repository threat model",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/threat-model",
+      "level": 1
+    },
+    {
+      "title": "Run a Codex Security scan",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/scans",
+      "level": 1
+    },
+    {
+      "title": "Use the Codex Security workbench",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/workbench",
+      "level": 1
+    },
+    {
+      "title": "Triage a backlog",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/triage-backlog",
+      "level": 1
+    },
+    {
+      "title": "Production monitoring with Codex",
+      "type": "Article",
+      "url": "https://learn.chatgpt.com/blog/production-monitoring-with-codex",
+      "level": 1
+    },
+    {
+      "title": "Propose security hardening",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/security-hardening",
+      "level": 1
+    },
+    {
+      "title": "Configure AI Gateway Security in Microsoft Foundry - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-ai-gateway-security-foundry/",
+      "level": 1
+    },
+    {
+      "title": "Collect guest operating system monitoring data from Azure and hybrid virtual machines using Azure Monitor Agent - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-integrate-analytics-agent-defender-cloud/",
+      "level": 1
+    },
+    {
+      "title": "Understand Microsoft 365 audit logging and monitoring - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/audit-logging-monitoring/",
+      "level": 1
+    },
+    {
+      "title": "Introduction to AI security testing - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-ai-security-testing/",
+      "level": 1
+    },
+    {
+      "title": "Configure Trusted Launch Security Features for Azure Virtual Machines - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-trusted-launch-azure-virtual-machines/",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Microsoft Foundry Agent Service security controls - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-ai-agent-service-security-controls/",
+      "level": 1
+    },
+    {
+      "title": "Using artifact attestations and reusable workflows to achieve SLSA v1 Build Level 3 - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/increase-security-rating",
+      "level": 1
+    },
+    {
+      "title": "Security in GitHub Actions - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/concepts/security",
+      "level": 1
+    },
+    {
+      "title": "Artifact attestations - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/concepts/security/artifact-attestations",
+      "level": 1
+    },
+    {
+      "title": "Customize Code Review",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/code-review-customize",
+      "level": 1
+    },
+    {
+      "title": "Read and request reviews on a pull request",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/code-review-pull-requests",
+      "level": 1
+    },
+    {
+      "title": "Troubleshoot Code Review",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/code-review-troubleshooting",
+      "level": 1
+    },
+    {
+      "title": "Catch security issues as Claude writes code",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/security-guidance",
+      "level": 1
+    },
+    {
+      "title": "Latest Gemini models",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/latest-model",
+      "level": 1
+    },
+    {
+      "title": "Feedback information",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/feedback-policies",
+      "level": 1
+    },
+    {
+      "title": "Work with files",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/artifacts-viewer",
+      "level": 1
+    },
+    {
+      "title": "Review GitHub pull requests with Codex",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/third-party/github",
+      "level": 1
+    },
+    {
+      "title": "Review GitLab merge requests with Codex",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/third-party/gitlab",
+      "level": 1
+    },
+    {
+      "title": "Basic Code Review",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/prompting/Basic_Code_Review.ipynb",
+      "level": 1
+    },
+    {
+      "title": "Claude Code Security Review",
+      "type": "Repo",
+      "url": "https://github.com/anthropics/claude-code-security-review",
+      "level": 1
+    },
+    {
+      "title": "Frontend testing demo",
+      "type": "Repo",
+      "url": "https://github.com/openai/openai-testing-agent-demo",
+      "level": 1
+    },
+    {
+      "title": "test-driven-development",
+      "type": "Repo",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+      "level": 1
+    },
+    {
+      "title": "review-implementing",
+      "type": "Repo",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/review-implementing",
+      "level": 1
+    },
+    {
+      "title": "test-fixing",
+      "type": "Repo",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/test-fixing",
+      "level": 1
+    },
+    {
+      "title": "Ponder",
+      "type": "Repo",
+      "url": "https://github.com/Quinnod345/ponder",
+      "level": 1
+    },
+    {
+      "title": "Review Inbox",
+      "type": "Repo",
+      "url": "https://github.com/SummerRiversound/review-inbox",
+      "level": 1
+    },
+    {
+      "title": "bdg (Browser Debugger CLI)",
+      "type": "Repo",
+      "url": "https://github.com/szymdzum/browser-debugger-cli",
+      "level": 1
+    },
+    {
+      "title": "Gryph",
+      "type": "Repo",
+      "url": "https://github.com/safedep/gryph",
+      "level": 1
+    },
+    {
+      "title": "AgentSys",
+      "type": "Repo",
+      "url": "https://github.com/avifenesh/agentsys",
+      "level": 1
+    },
+    {
+      "title": "The Fastest Way to Get Realistic AI Backgrounds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NxSZOfBPF48",
+      "level": 1
+    },
+    {
+      "title": "5min-drama-contest",
+      "type": "Repo",
+      "url": "https://github.com/SoloEnt-AI/5min-drama-contest",
+      "level": 1
+    },
+    {
+      "title": "FastAgency",
+      "type": "Repo",
+      "url": "https://github.com/airtai/fastagency",
+      "level": 1
+    },
+    {
+      "title": "Cloi CLI",
+      "type": "Repo",
+      "url": "https://github.com/cloi-ai/cloi",
+      "level": 1
+    },
+    {
+      "title": "Codealong",
+      "type": "Repo",
+      "url": "https://github.com/codealong/codealong",
+      "level": 1
+    },
+    {
+      "title": "Node9",
+      "type": "Repo",
+      "url": "https://github.com/node9-ai/node9-proxy",
+      "level": 1
+    },
+    {
+      "title": "Claude Code Workflows",
+      "type": "Repo",
+      "url": "https://github.com/OneRedOak/claude-code-workflows",
+      "level": 1
+    },
+    {
+      "title": "365 Days of Testing ALL AI App Builders — This ONE I’ll Use in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n2GWy3O4uAc",
+      "level": 1
+    },
+    {
+      "title": "Full Stack Open (University of Helsinki)",
+      "type": "Docs",
+      "url": "https://fullstackopen.com/en/",
+      "level": 1
+    },
+    {
+      "title": "Playwright E2E Testing Docs",
+      "type": "Docs",
+      "url": "https://playwright.dev/docs/intro",
+      "level": 1
+    },
+    {
+      "title": "Debugging Tests",
+      "type": "Docs",
+      "url": "https://playwright.dev/docs/debug",
+      "level": 1
+    },
+    {
+      "title": "Cognitive DevOps: AI-Driven Anomaly Detection and Self-Healing Pipelines in Cloud-Native CI/CD",
+      "type": "Paper",
+      "url": "https://jidmis.org/index.php/jidmis/article/download/2699/1145",
+      "level": 1
+    },
+    {
+      "title": "AI-Enabled DevOps and Automated CI/CD Pipelines for Reliable Cloud Service Delivery in Saudi Arabia",
+      "type": "Paper",
+      "url": "https://www.gajrc.com/media/articles/GAJEB_85_1875-1886.pdf",
+      "level": 1
+    },
+    {
+      "title": "INTEGRATION OF ARTIFICIAL INTELLIGENCE TOOLS INTO AUTOMATED SOFTWARE TESTING: INCREASING ACCURACY AND EFFICIENCY",
+      "type": "Paper",
+      "url": "https://tech.vernadskyjournals.in.ua/journals/2026/1_2026/part_2/15.pdf",
+      "level": 1
+    },
+    {
+      "title": "Application of Actor Network Theory and Diffusion of Innovation in Evaluating and Testing of the Software within the Company: Case of Private Company",
+      "type": "Paper",
+      "url": "https://redfame.com/journal/index.php/bms/article/download/9266/7571",
+      "level": 1
+    },
+    {
+      "title": "AGENTIC AI-BASED AUTOMATED SOFTWARE DEVELOPMENT AND TESTING SYSTEM",
+      "type": "Paper",
+      "url": "https://ijdim.com/journal/index.php/ijdim/article/download/1379/1314",
+      "level": 1
+    },
+    {
+      "title": "DevOps-Driven Product Development: Integrating CI/CD Pipelines with Agile Engineering Practices",
+      "type": "Paper",
+      "url": "https://mathsapplication.com/submissions/index.php/ma/article/download/225/89/429",
+      "level": 1
+    },
+    {
+      "title": "Evidence-Based Guidance for Enterprise DevOps: Integrated Frameworks for Reliability and Excellence",
+      "type": "Paper",
+      "url": "https://eudoxuspress.com/index.php/pub/article/view/4864",
+      "level": 1
+    },
+    {
+      "title": "A Brief Discussion on the Challenges and Career Development Paths in the Software Testing Industry Driven by AI",
+      "type": "Paper",
+      "url": "https://pdf.hanspub.org/ve_1722774.pdf",
+      "level": 1
+    },
+    {
+      "title": "DOMAIN-SPECIFIC LANGUAGE FOR INTELLIGENT TESTING OF MICROSERVICE SOFTWARE SYSTEMS BASED ON MOCK-OBJECT TECHNOLOGY",
+      "type": "Paper",
+      "url": "https://samit.khpi.edu.ua/article/download/361643/346900",
+      "level": 1
+    },
+    {
+      "title": "Enhancing DevOps Pipelines With Viral Spread Optimization and Hybrid Deep Learning",
+      "type": "Paper",
+      "url": "https://thescipub.com/jcs/jcssp.2026.1991.2005.pdf",
+      "level": 1
+    },
+    {
+      "title": "Agentic AI for Salesforce Ecosystems with DevOps Integration",
+      "type": "Paper",
+      "url": "https://wjftcse.org/index.php/wjftcse/article/download/160/294",
+      "level": 1
+    },
+    {
+      "title": "Autonomous Financial DevOps Using Agentic AI in Cloud-Native Enterprise Environments",
+      "type": "Paper",
+      "url": "https://internationaljournalssrp.org/index.php/ijcsei/article/download/450/319",
+      "level": 1
+    },
+    {
+      "title": "AI-Enhanced CICD Governance for Regulated Cloud Applications: A Compliance-Aware DevOps Framework",
+      "type": "Paper",
+      "url": "https://ijsra.net/sites/default/files/fulltext_pdf/IJSRA-2026-1034.pdf",
+      "level": 1
+    },
+    {
+      "title": "An Intelligent Multi-Class XGBoost-Based Model for Optimizing DevOps Continuous Integration and Continuous Deployment Failure Prediction",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/information/information-17-00178/article_deploy/information-17-00178.pdf?version=1770702053",
+      "level": 1
+    },
+    {
+      "title": "AI-Driven DevOps in Cloud-Native Environments: Opportunities, Architectures, and Challenges",
+      "type": "Paper",
+      "url": "https://ijisae.org/index.php/IJISAE/article/download/8212/7208",
+      "level": 1
+    },
+    {
+      "title": "Reinforcing DevOps team roles with ISO/IEC 29110 practices",
+      "type": "Paper",
+      "url": "https://ijcopi.org/ojs/article/download/1430/675",
+      "level": 1
+    },
+    {
+      "title": "TestVerse: An AI-Powered Unified Platform for Automated Software Testing Using Generative Models",
+      "type": "Paper",
+      "url": "https://www.ijcaonline.org/archives/volume187/number105/more-ijca-2026-ec58112ccf72.pdf",
+      "level": 1
+    },
+    {
+      "title": "Towards Green DevOps: Measuring and Improving Sustainability in AI-Enabled Microservices Architectures",
+      "type": "Paper",
+      "url": "https://e-journal.gomit.id/jsseis/article/download/260/252",
+      "level": 1
+    },
+    {
+      "title": "Human-AI Collaboration Models for Scalable Enterprise Software Testing",
+      "type": "Paper",
+      "url": "https://ijesty.org/index.php/ijesty/article/download/1872/758",
+      "level": 1
+    },
+    {
+      "title": "A Hardware-In-The-Loop CI/CD Validation Framework for IoT and Vehicle Embedded Systems Using C# and Azure Devops",
+      "type": "Paper",
+      "url": "https://gjetr.ep-journals.org/index.php/gjetr/article/download/113/88",
+      "level": 1
+    },
+    {
+      "title": "Enhancing Cyber Resilience In Retail Cloud Environments Through Secure Devops Integration",
+      "type": "Paper",
+      "url": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/03/National-Cybersecurity-Strategy-2023.pdf",
+      "level": 1
+    },
+    {
+      "title": "Enhancing Software Reliability Through Automated Testing and Continuous Integration",
+      "type": "Paper",
+      "url": "https://ijhit.info/index.php/ijhit/article/download/555/514",
+      "level": 1
+    },
+    {
+      "title": "A Scalable AWS-Native Architecture for Modernizing Legacy Healthcare Information Systems Through Secure Microservices and Automated DevOps Pipelines",
+      "type": "Paper",
+      "url": "https://theamericanjournals.com/index.php/tajet/article/download/8035/7328/12032",
+      "level": 1
+    },
+    {
+      "title": "Secure DevOps for Financial Middleware: Integrating Compliance into CI/CD Pipelines",
+      "type": "Paper",
+      "url": "https://gprjournals.org/journals/index.php/ajt/article/download/617/594",
+      "level": 1
+    },
+    {
+      "title": "QUALTAN: A Governed Agentic Architecture for Specification-Driven and Execution-Grounded Autonomous Software Testing",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/qualtan-a-governed-agentic-architecture-for-specification-driven-and-execution-grounded-autonomous-software-testing/fulltext.pdf",
+      "level": 1
+    },
+    {
+      "title": "Intelligent DevOps and Artificial Intelligence–Driven Continuous Delivery Framework for Secure Enterprise and Logistics Platforms",
+      "type": "Paper",
+      "url": "https://ijtmh.com/index.php/ijtmh/article/download/284/277",
+      "level": 1
+    },
+    {
+      "title": "Agentic AI for DevOps: A Structured Evidence Map of Verification and Operational Authority in CI/CD, Incident Response, and Infrastructure Management",
+      "type": "Paper",
+      "url": "https://jidmis.org/index.php/jidmis/article/download/4823/2084",
+      "level": 1
+    },
+    {
+      "title": "Streamlining DevOps Pipelines with AI-Augmented Feature Flagging for Microservices Architectures",
+      "type": "Paper",
+      "url": "https://al-kindipublisher.com/index.php/jcsts/article/download/11990/10694",
+      "level": 1
+    },
+    {
+      "title": "Generative AI-Powered Self-Healing Framework for Automated Software Testing",
+      "type": "Paper",
+      "url": "https://jchr.org/index.php/JCHR/article/download/17666/9380",
+      "level": 1
+    },
+    {
+      "title": "AI Self-Healing DevOps: A Closed-Loop Framework for Anomaly Detection, Contextual Root-Cause Analysis and Policy-Governed Automated Recovery",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/ai-selfhealing-devops-a-closedloop-framework-for-anomaly-detection-contextual-rootcause-analysis-and-policygoverned-automated-recovery",
+      "level": 1
+    },
+    {
+      "title": "EXPERIMENTAL STUDY OF AUTOMATED DEVOPS SKILL ASSESSMENT METHODS IN AN AI-BASED WEB PLATFORM",
+      "type": "Paper",
+      "url": "https://isu-conference.com/wp-content/uploads/2026/11/DOI_011_Naumchyk_Shapovalova.pdf",
+      "level": 1
+    },
+    {
+      "title": "A FRAMEWORK FOR AUTOMATED SOFTWARE TESTING USING MACHINE LEARNING AND ARTIFICIAL INTELLIGENCE",
+      "type": "Paper",
+      "url": "https://utilitasmathematica.com/index.php/Index/article/download/2150/284",
+      "level": 1
+    },
+    {
+      "title": "FRAMEWORK FOR AUTOMATED SOFTWARE TESTING USING MACHINE LEARNING AND ARTIFICIAL INTELLIGENCE",
+      "type": "Paper",
+      "url": "https://lex-localis.org/index.php/LexLocalis/article/download/800936/1620",
+      "level": 1
+    },
+    {
+      "title": "Integrating Scrum and DevOps for Very Small Entities in South America: Design of an Implementation Guide",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-15-06116/article_deploy/applsci-15-06116.pdf?version=1748509757",
+      "level": 1
+    },
+    {
+      "title": "AI-Driven Healthcare Governance and Software Testing Framework for Cloud-Based Medical Systems using Multimodal BERT and Imaging Augmentation",
+      "type": "Paper",
+      "url": "https://ijctece.com/index.php/IJCTEC/article/download/297/256",
+      "level": 1
+    },
+    {
+      "title": "AI-Assisted Software Testing and Bug Prediction",
+      "type": "Paper",
+      "url": "https://rjsaonline.org/index.php/ComputeX/article/download/124/143",
+      "level": 1
+    },
+    {
+      "title": "Transforming Software Testing: The Influence of Artificial Intelligence",
+      "type": "Paper",
+      "url": "https://www.ijisrt.com/assets/upload/files/IJISRT25MAY1017.pdf",
+      "level": 1
+    },
+    {
+      "title": "Neuroadaptive DevOps: Real-Time ML-Driven Adaptation of Deployment Pipelines in Edge Environments",
+      "type": "Paper",
+      "url": "https://jdacm.com/index.php/jdacm/article/download/50/43",
+      "level": 1
+    },
+    {
+      "title": "The Role of AI/ML in Modern DevOps: From Anomaly Detection to Predictive Operations",
+      "type": "Paper",
+      "url": "https://www.ijcttjournal.org/2025/Volume-73%20Issue-1/IJCTT-V73I1P102.pdf",
+      "level": 1
+    },
+    {
+      "title": "AI IN DEVOPS: A FRAMEWORK FOR PREDICTIVE MAINTENANCE AND AUTOMATED ISSUE RESOLUTION",
+      "type": "Paper",
+      "url": "https://ijamjournal.org/ijam/publication/index.php/ijam/article/download/83/81",
+      "level": 1
+    },
+    {
+      "title": "Leveraging AI for Bug Detection and Resolution in Software Testing",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/leveraging-ai-for-bug-detection-and-resolution-in-software-testing?wpdmdl=48035&refresh=67fd9673691201744672371",
+      "level": 1
+    },
+    {
+      "title": "Securing DevOps Pipelines in the Age of AI: Comparative Insights and Best Practices",
+      "type": "Paper",
+      "url": "https://www.ijcttjournal.org/2025/Volume-73/Issue-7/IJCTT-V73I7P112.pdf",
+      "level": 1
+    },
+    {
+      "title": "Innovative Strategies for Integrating Artificial Intelligence into DevOps Environments: an Approach",
+      "type": "Paper",
+      "url": "https://theaspd.com/index.php/ijes/article/download/10617/7617",
+      "level": 1
+    },
+    {
+      "title": "AI-Augmented Software Testing for Large-Scale Systems: A Comprehensive Framework and Empirical Analysis",
+      "type": "Paper",
+      "url": "https://www.eduresearchjournal.com/index.php/ijtrs/article/download/392/400",
+      "level": 1
+    },
+    {
+      "title": "Multi-Agent AI Orchestration for DevOps Incident Resolution and Service Reliability in Distributed Cloud Environments",
+      "type": "Paper",
+      "url": "https://ijhit.info/index.php/ijhit/article/download/382/357",
+      "level": 1
+    },
+    {
+      "title": "Intelligent Change Management in CI/CD Pipelines: Automating DevOps Governance at Scale",
+      "type": "Paper",
+      "url": "https://jisem-journal.com/index.php/journal/article/download/13426/6299",
+      "level": 1
+    },
+    {
+      "title": "Research on Building and Optimizing Software Testing Asset Library for Financial Scenarios",
+      "type": "Paper",
+      "url": "https://scholar-press.com/uploads/papers/D0auhhbXnaTyP6rOAudIgRJRGZEhDqEBUJ4jA5vQ.pdf",
+      "level": 1
+    },
+    {
+      "title": "AI-Driven Software Testing: Reducing Bugs with Predictive Models",
+      "type": "Paper",
+      "url": "https://www.ijprems.com/uploadedfiles/paper//issue_4_april_2025/40801/final/fin_ijprems1746299382.pdf",
+      "level": 1
+    },
+    {
+      "title": "Adaptive Approaches to Software Testing with Embedded Artificial Intelligence in Dynamic Environments",
+      "type": "Paper",
+      "url": "https://ijcsrr.org/single-view/?id=22374&pid=22324",
+      "level": 1
+    },
+    {
+      "title": "AI in Healthcare DevOps: Leveraging Data Analytics for Continuous Improvement and Innovation",
+      "type": "Paper",
+      "url": "https://www.ijirset.com/upload/2025/january/73_AI.pdf",
+      "level": 1
+    },
+    {
+      "title": "Role of Quality Assurance in DevOps: Bridging the Gap Between Development and Operations",
+      "type": "Paper",
+      "url": "https://researchlakejournals.com/index.php/AAIML/article/download/563/453",
+      "level": 1
+    },
+    {
+      "title": "Intelligent Cloud-Native AI-Powered Devops Copilot",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/intelligent-cloud-native-ai-powered-devops-copilot?wpdmdl=61525&refresh=69271982de0771764170114",
+      "level": 1
+    },
+    {
+      "title": "AI-Augmented DevOps Strategies for Scalable WSN Data Processing and Compression",
+      "type": "Paper",
+      "url": "https://www.ijcttjournal.org/2025/Volume-73/Issue-4/IJCTT-V73I4P103.pdf",
+      "level": 1
+    },
+    {
+      "title": "AWS TECHNOLOGY: The Ultimate CI/CD Devops Pipeline Technology with the Help of Jenkins.",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/aws-technology-the-ultimate-ci-cd-devops-pipeline-technology-with-the-help-of-jenkins?wpdmdl=47259&refresh=67f4c3c8af4571744094152",
+      "level": 1
+    },
+    {
+      "title": "The benefits of testing software in SE research: Lessons learned from two PhD projects",
+      "type": "Paper",
+      "url": "https://journals.agh.edu.pl/csci/article/download/6702/3313",
+      "level": 1
+    },
+    {
+      "title": "Advancing Software Testing: Integrating AI, Machine Learning, and Emerging Technologies",
+      "type": "Paper",
+      "url": "https://journal.ijresm.com/index.php/ijresm/article/download/3198/3253",
+      "level": 1
+    },
+    {
+      "title": "Assessing Kanban Implementation for Secure Workflow Optimization in Cloud DevOps Using Zero Trust Architecture Enhancements",
+      "type": "Paper",
+      "url": "https://msarr.magnascientiapub.com/sites/default/files/fulltext_pdf/MSARR-2025-0072.pdf",
+      "level": 1
+    },
+    {
+      "title": "Exploring full stack development and DevOps Integration: A case study on 'skill-swap' web application",
+      "type": "Paper",
+      "url": "https://ijsra.net/content/exploring-full-stack-development-and-devops-integration-case-study-skill-swap-web",
+      "level": 1
+    },
+    {
+      "title": "Optimizing Performance in Ruby on Rails Applications with Azure DevOps Integration",
+      "type": "Paper",
+      "url": "https://al-kindipublisher.com/index.php/jcsts/article/download/10883/9651",
+      "level": 1
+    },
+    {
+      "title": "Automated Unit Testing Practice Based on the Embedded Software Development Platform",
+      "type": "Paper",
+      "url": "https://karyailham.com.my/index.php/arca/article/download/465/683",
+      "level": 1
+    },
+    {
+      "title": "Reducing Release Failures by 35%: A Case Study on Jira-Jenkins-Azure DevOps Integration",
+      "type": "Paper",
+      "url": "https://jisem-journal.com/index.php/journal/article/download/8904/4116",
+      "level": 1
+    },
+    {
+      "title": "INCREASING THE EFFICIENCY OF DEVOPS THROUGH THE USE OF ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING",
+      "type": "Paper",
+      "url": "https://heraldts.khmnu.edu.ua/index.php/heraldts/article/download/1453/1727",
+      "level": 1
+    },
+    {
+      "title": "DevOps Best Practices: Automating Deployment for Faster Delivery",
+      "type": "Paper",
+      "url": "https://ijunu.com/article/devops-best-practices-automating-deployment-for-faster-delivery",
+      "level": 1
+    },
+    {
+      "title": "DevOps Assistants: The Rise of AI Co-Pilots in Cloud Infrastructure Management",
+      "type": "Paper",
+      "url": "https://al-kindipublisher.com/index.php/jcsts/article/download/9696/8340",
+      "level": 1
+    },
+    {
+      "title": "Generative AI in Automated Software Testing: A Comparative Study",
+      "type": "Paper",
+      "url": "https://www.ijstjournal.com/papers/volume-2/issue-1/ijst241006/ijst241006.pdf",
+      "level": 1
+    },
+    {
+      "title": "Design and Implementation of a Backend System and DevOps Workflow for Interactive Learning Applications",
+      "type": "Paper",
+      "url": "https://jurnal.polibatam.ac.id/index.php/JAIC/article/download/11338/3214",
+      "level": 1
+    },
+    {
+      "title": "DEVOPS AND AI FOR PREDICTIVE MAINTENANCE IN HEALTHCARE IT INFRASTRUCTURE",
+      "type": "Paper",
+      "url": "https://iaeme.com/MasterAdmin/Journal_uploads/IJCET/VOLUME_16_ISSUE_1/IJCET_16_01_108.pdf",
+      "level": 1
+    },
+    {
+      "title": "Impact of AI on Software Development and Testing",
+      "type": "Paper",
+      "url": "https://journals.mriindia.com/index.php/ijacect/article/download/457/494",
+      "level": 1
+    },
+    {
+      "title": "Reducing Deployment Time in Large-Scale Cloud Systems Through Automated DevOps Pipelines",
+      "type": "Paper",
+      "url": "https://theamericanjournals.com/index.php/tajet/article/download/6199/5729/7701",
+      "level": 1
+    },
+    {
+      "title": "Approaches to Fault Tolerance and Disaster Recovery in DevOps Processes",
+      "type": "Paper",
+      "url": "https://premierscience.com/wp-content/uploads/2025/11/5-pjs-25-1289.pdf",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Generative AI and DevOps: Synergies, Challenges and Applications",
+      "type": "Paper",
+      "url": "https://ijarsct.co.in/Paper23634.pdf",
+      "level": 1
+    },
+    {
+      "title": "From Scripts to Intelligence: How AI is Reshaping the Future of Software Testing",
+      "type": "Paper",
+      "url": "https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2024-0449.pdf",
+      "level": 1
+    },
+    {
+      "title": "Intelligent and Secure Enterprise Platforms: Converging AI Cloud Computing CRM Systems DevOps and Financial Technologies",
+      "type": "Paper",
+      "url": "https://ijhit.info/index.php/ijhit/article/download/470/438",
+      "level": 1
+    },
+    {
+      "title": "Transforming DevOps Practices with Serverless Architectures in Cloud Infrastructure: A Comprehensive Analysis",
+      "type": "Paper",
+      "url": "https://nano-ntp.com/index.php/nano/article/download/4490/3462",
+      "level": 1
+    },
+    {
+      "title": "A Hybrid Framework to Implement DevOps Practices on Blockchain Applications (DevChainOps)",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume15No6/Paper_47-A_Hybrid_Framework_to_Implement_DevOps_Practices.pdf",
+      "level": 1
+    },
+    {
+      "title": "Pega Pipeline Management: Revolutionizing DevOps Practices",
+      "type": "Paper",
+      "url": "https://www.ijsr.net/archive/v13i1/SR24110103418.pdf",
+      "level": 1
+    },
+    {
+      "title": "Evolution of DevOps: Lessons learned for success as part of digital strategy",
+      "type": "Paper",
+      "url": "https://revistas.tec.ac.cr/index.php/tec_marcha/article/download/6743/6889",
+      "level": 1
+    },
+    {
+      "title": "Enhancing DevOps Risk Assessment with Cross-Domain Knowledge",
+      "type": "Paper",
+      "url": "https://ijsrset.com/home/article/download/IJSRSET241026971/IJSRSET241026971",
+      "level": 1
+    },
+    {
+      "title": "Improving DevOps team performance through context-capability coalignment: Towards a profile for public sector organizations",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0950584924001903",
+      "level": 1
+    },
+    {
+      "title": "Challenges and Barriers to Software Testing",
+      "type": "Paper",
+      "url": "https://bbejournal.com/index.php/BBE/article/download/741/694",
+      "level": 1
+    },
+    {
+      "title": "Transforming QA Efficiency: Leveraging Predictive Analytics to Minimize Costs in Business-Critical Software Testing for the US Market",
+      "type": "Paper",
+      "url": "https://ojs.boulibrary.com/index.php/JAIGS/article/download/297/235",
+      "level": 1
+    },
+    {
+      "title": "OPTIMAL WORKFORCE ALLOCATION FOR QUALITY DELIVERY IN DEVOPS TEAMS: A CASE STUDY",
+      "type": "Paper",
+      "url": "https://www.iadisportal.org/ijcsis/papers/2024190107.pdf",
+      "level": 1
+    },
+    {
+      "title": "Cloud-Native DevOps with Federated Learning and Scalable Enterprise Infrastructure Modernization",
+      "type": "Paper",
+      "url": "https://ijtmh.com/index.php/ijtmh/article/download/339/324",
+      "level": 1
+    },
+    {
+      "title": "Software Quality Assurance through Automated Testing Frameworks",
+      "type": "Paper",
+      "url": "https://gjmas.com/index.php/gjmas/article/download/102/138",
+      "level": 1
+    },
+    {
+      "title": "Strategies for implementing or strengthening the DevOps approach in organizations: Analysis and examples",
+      "type": "Paper",
+      "url": "https://bulletin-chstu.com.ua/web/uploads/pdf/Bulletin%20of%20Cherkasy%20State%20Technological%20University,%20Vol%2029,%20No%202,%202024-57-69.pdf",
+      "level": 1
+    },
+    {
+      "title": "The Power of Convergence: Platform Ops as the Unifying Force for DevOps, DataOps, and MLOps",
+      "type": "Paper",
+      "url": "https://www.ijsr.net/archive/v13i9/SR24831222641.pdf",
+      "level": 1
+    },
+    {
+      "title": "Evidence-Grounded RAG for Cloud-Native DevOps: Hallucination-Resistant AIOps Question Answering over Private Operations Documents",
+      "type": "Paper",
+      "url": "https://scipublication.com/index.php/JACS/article/download/388/356",
+      "level": 1
+    },
+    {
+      "title": "End-to-End ML-Driven Feedback Loops in DevOps Pipelines",
+      "type": "Paper",
+      "url": "https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2024-0424.pdf",
+      "level": 1
+    },
+    {
+      "title": "Practices for conducting value stream traceability in DevOps: A systematic literature mapping",
+      "type": "Paper",
+      "url": "https://pen.ius.edu.ba/index.php/pen/article/view/55",
+      "level": 1
+    },
+    {
+      "title": "Towards DevOps for Cyber-Physical Systems (CPSs): Resilient Self-Adaptive Software for Sustainable Human-Centric Smart CPS Facilitated by Digital Twins",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/machines/machines-11-00973/article_deploy/machines-11-00973.pdf?version=1697723501",
+      "level": 1
+    },
+    {
+      "title": "Integrating AI-Driven Insights into DevOps Practices",
+      "type": "Paper",
+      "url": "https://thesciencebrigade.com/jst/article/download/512/484",
+      "level": 1
+    },
+    {
+      "title": "A DevOps Maturity Framework for Enhancing Cross-Functional Collaboration and Continuous Deployment Efficiency",
+      "type": "Paper",
+      "url": "https://www.multiresearchjournal.com/admin/uploads/archives/archive-1768453780.pdf",
+      "level": 1
+    },
+    {
+      "title": "Adopting Continuous Integration Practices to Achieve Quality in DevOps",
+      "type": "Paper",
+      "url": "https://ijarsct.co.in/Paper8368.pdf",
+      "level": 1
+    },
+    {
+      "title": "A Comparative Study for Evaluating Automated Software Testing Tools",
+      "type": "Paper",
+      "url": "https://dergipark.org.tr/en/download/article-file/2190303",
+      "level": 1
+    },
+    {
+      "title": "A machine learning approach to predict DevOps readiness and adaptation in a heterogeneous IT environment",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2023.1214722/pdf",
+      "level": 1
+    },
+    {
+      "title": "Platform Engineering for Enterprise Cloud Architecture: Integrating DevOps and Continuous Delivery for Seamless Cloud Operations",
+      "type": "Paper",
+      "url": "https://thesciencebrigade.com/jst/article/download/506/478",
+      "level": 1
+    },
+    {
+      "title": "Revolutionizing DevOps practices with deep learning: Towards autonomous pipeline management and error prediction",
+      "type": "Paper",
+      "url": "https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2023-2090.pdf",
+      "level": 1
+    },
+    {
+      "title": "Enabling Zero-Touch Operations in Telecom: The Convergence of Agentic AI and Advanced DevOps for OSS/BSS Ecosystems",
+      "type": "Paper",
+      "url": "https://kurdishstudies.net/menu-script/index.php/KS/article/download/3833/2594/7362",
+      "level": 1
+    },
+    {
+      "title": "A Structured Cloud-Based Software Testing Model with a Case Study Implementation",
+      "type": "Paper",
+      "url": "https://ijritcc.org/index.php/ijritcc/article/download/8712/6795",
+      "level": 1
+    },
+    {
+      "title": "Leveraging AI and ML to Enhance Devops Practices and Automate Cloud Operations",
+      "type": "Paper",
+      "url": "https://www.ijsr.net/archive/v12i6/SR24819213805.pdf",
+      "level": 1
+    },
+    {
+      "title": "Multi-Project Multi-Environment Approach—An Enhancement to Existing DevOps and Continuous Integration and Continuous Deployment Tools",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/computers/computers-12-00254/article_deploy/computers-12-00254-v2.pdf?version=1703209610",
+      "level": 1
+    },
+    {
+      "title": "ORGANISATIONAL LEADERSHIP CHALLENGES IN ADOPTING DEVOPS IN NORTHERN NIGERIA SMES",
+      "type": "Paper",
+      "url": "https://gaexcellence.com/jistm/article/download/2718/2385",
+      "level": 1
+    },
+    {
+      "title": "DESIGN METHODS FOR DIAGNOSING AND LOCATING ENTANGLED TECHNICAL DEBT IN DEVOPS FRAMEWORKS",
+      "type": "Paper",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/67916649B575A79637A29AA6E091648B/S2732527X2300127Xa.pdf/div-class-title-design-methods-for-diagnosing-and-locating-entangled-technical-debt-in-devops-frameworks-div.pdf",
+      "level": 1
+    },
+    {
+      "title": "DevOps Metrics for Product Managers: Aligning Engineering Efforts with Business Goals",
+      "type": "Paper",
+      "url": "https://ephijse.com/index.php/SE/article/download/269/313",
+      "level": 1
+    },
+    {
+      "title": "Embedding Artificial Intelligence in Deployment Pipelines: A Framework for Predictive and Autonomous DevOps",
+      "type": "Paper",
+      "url": "https://www.ijsr.net/archive/v12i5/SR2506133231.pdf",
+      "level": 1
+    },
+    {
+      "title": "Enhancing Software Reliability through Automated Testing Strategies and Frameworks in Cross-Platform Digital Application Environments",
+      "type": "Paper",
+      "url": "https://www.multidisciplinaryfrontiers.com/uploads/archives/20250721163044_FMR-2025-2-029.1.pdf",
+      "level": 1
+    },
+    {
+      "title": "Integrating AI and cloud computing for automated DevOps: Developing intelligent systems for continuous integration and deployment",
+      "type": "Paper",
+      "url": "https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2023-0686.pdf",
+      "level": 1
+    },
+    {
+      "title": "A Survey of Testing for Instruction Sequence Theory",
+      "type": "Paper",
+      "url": "https://publications.info.uaic.ro/files/sacs/XXXII1/XXXII1_1.pdf",
+      "level": 1
+    },
+    {
+      "title": "Artificial Intelligence in Automated Testing Environments",
+      "type": "Paper",
+      "url": "https://sjmars.com/index.php/sjmars/article/download/105/106",
+      "level": 1
+    },
+    {
+      "title": "ANALYSIS OF THE EFFECTIVENESS OF SOFTWARE TESTING TECHNOLOGIES FOR INFORMATION SYSTEMS",
+      "type": "Paper",
+      "url": "https://www.sworldjournal.com/index.php/swj/article/view/swj35-01-043",
+      "level": 1
+    },
+    {
+      "title": "Cost-Aware DevOps Resource Scheduling Using Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://ijrmp.org/wp-content/uploads/2023/05/IJRMPv12i5res6_PDF.pdf",
+      "level": 1
+    },
+    {
+      "title": "Clean Energy Solutions in Data Centers: Leveraging Advanced Materials and AI for Sustainable DevOps Operations",
+      "type": "Paper",
+      "url": "https://jrps.shodhsagar.com/index.php/j/article/download/1542/1579",
+      "level": 1
+    },
+    {
+      "title": "Jenkins for Continuous Integration and Deployment in DevOps Engineer: A Deep Dive into Features and Best Practices",
+      "type": "Paper",
+      "url": "https://www.ijsr.net/archive/v10i12/SR20216084821.pdf",
+      "level": 1
+    },
+    {
+      "title": "TECHNOLOGY BASED OVERVIEW ON SOFTWARE TESTING TRENDS, TECHNIQUES, AND CHALLENGES",
+      "type": "Paper",
+      "url": "https://ijeast.com/papers/94-98,Tesma601,IJEAST.pdf",
+      "level": 1
+    },
+    {
+      "title": "Integrating AI-driven predictive analytics with devops for real-time fraud detection in financial institutions",
+      "type": "Paper",
+      "url": "https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2023-1566.pdf",
+      "level": 1
+    },
+    {
+      "title": "Synergizing AWS DevOps and AI for Predictive Scaling in Legacy IT Transformations: Enhancing Efficiency and Innovation in Traditional Environments",
+      "type": "Paper",
+      "url": "https://www.ijsr.net/archive/v11i9/SR24708022631.pdf",
+      "level": 1
+    },
+    {
+      "title": "Bridging the Gap: How DevOps and Product Managers Can Drive Continuous Innovation",
+      "type": "Paper",
+      "url": "https://ephijse.com/index.php/SE/article/download/270/309",
+      "level": 1
+    },
+    {
+      "title": "AI-Powered DevOps: Leveraging machine intelligence for seamless CI/CD and infrastructure optimization",
+      "type": "Paper",
+      "url": "https://ijsra.net/sites/default/files/fulltext_pdf/IJSRA-2022-0150.pdf",
+      "level": 1
+    },
+    {
+      "title": "Cloud-Native Banking Quality Assurance Frameworks Powered by Azure DevOps and Intelligent Observability",
+      "type": "Paper",
+      "url": "https://espjeta.org/Volume1-Issue2/JETA-V1I2P132.pdf",
+      "level": 1
+    },
+    {
+      "title": "DevOps-Enabled Tax Intelligence: A Scalable Architecture for Real-Time Compliance in Insurance Advisory",
+      "type": "Paper",
+      "url": "https://jrtdd.com/index.php/journal/article/download/3548/2676",
+      "level": 1
+    },
+    {
+      "title": "DevOps Implementation Challenges in the Indonesian Public Health Organization",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume14No9/Paper_10-DevOps_Implementation_Challenges_in_the_Indonesian_Public_Health.pdf",
+      "level": 1
+    },
+    {
+      "title": "Integrating Agentic AI and Generative AI into Cloud-Native DevOps Pipelines for Financial Payment Systems",
+      "type": "Paper",
+      "url": "https://iadier-academy.org/index.php/IJAESIT/article/download/510/430",
+      "level": 1
+    },
+    {
+      "title": "Advances in Artificial Intelligence Techniques for Secure Software Testing and Automated Regression Control Mechanisms",
+      "type": "Paper",
+      "url": "https://ijsrcseit.com/CSEIT217565",
+      "level": 1
+    },
+    {
+      "title": "Development of an Ontology-based Approach for Knowledge Management in Software Testing: an Experience Report",
+      "type": "Paper",
+      "url": "https://journals-sol.sbc.org.br/index.php/jserd/article/download/1898/1834",
+      "level": 1
+    },
+    {
+      "title": "Automated Word App Using DevOps Technology",
+      "type": "Paper",
+      "url": "https://zenodo.org/records/7883225",
+      "level": 1
+    },
+    {
+      "title": "AI-Augmented DevOps Frameworks for Accelerating Cloud-Native Platform Engineering at Scale",
+      "type": "Paper",
+      "url": "https://ijarety.in/admin/img/29_AI-Augmented%20DevOps%20Frameworks%20for%20Accelerating%20Cloud-Native%20Platform%20Engineering%20at%20Scale.pdf",
+      "level": 1
+    },
+    {
+      "title": "Continuous Software Engineering and Unit Testing: From Theory to Practice",
+      "type": "Paper",
+      "url": "https://wseas.com/journals/cr/2021/a285118-013(2021).pdf",
+      "level": 1
+    },
+    {
+      "title": "Set up tracing",
+      "type": "Docs",
+      "url": "https://arize.com/docs/phoenix/get-started/get-started-tracing",
+      "level": 1
+    },
+    {
+      "title": "Monitor project evaluators",
+      "type": "Docs",
+      "url": "https://arize.com/docs/phoenix/evaluation/project-evaluators/monitor",
+      "level": 1
+    },
+    {
+      "title": "Playwright Test Agents",
+      "type": "Docs",
+      "url": "https://playwright.dev/docs/test-agents",
+      "level": 1
+    },
+    {
+      "title": "Metrics dashboard",
+      "type": "Docs",
+      "url": "https://arize.com/docs/phoenix/tracing/llm-traces/metrics",
+      "level": 1
+    },
+    {
+      "title": "Cost tracking",
+      "type": "Docs",
+      "url": "https://arize.com/docs/phoenix/tracing/how-to-tracing/cost-tracking",
+      "level": 1
+    },
+    {
+      "title": "LLM Tracing",
+      "type": "Docs",
+      "url": "https://deepeval.com/docs/evaluation-llm-tracing",
+      "level": 1
+    },
+    {
+      "title": "Getting started",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/getting-started/",
+      "level": 1
+    },
+    {
+      "title": "Evaluating RAG pipelines",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/evaluate-rag/",
+      "level": 1
+    },
+    {
+      "title": "End-to-End LLM Evaluation",
+      "type": "Docs",
+      "url": "https://deepeval.com/docs/evaluation-end-to-end-llm-evals",
+      "level": 1
+    },
+    {
+      "title": "Trajectory-Based Evaluation",
+      "type": "Docs",
+      "url": "https://deepeval.com/docs/evaluation-trajectory-based-llm-evals",
+      "level": 1
+    },
+    {
+      "title": "Component-Level LLM Evaluation",
+      "type": "Docs",
+      "url": "https://deepeval.com/docs/evaluation-component-level-llm-evals",
+      "level": 1
+    },
+    {
+      "title": "Artificial Intelligence-Driven Optimization of DevOps and Cloud Infrastructure: A Comprehensive Review of Intelligent Automation, Predictive Analytics, and IT Service Management",
+      "type": "Paper",
+      "url": "https://eijmr.org/index.php/eijmr/article/download/5064/6444/11247",
+      "level": 1
+    },
+    {
+      "title": "From YAML to Queue: DevOps Automation for Reproducible Benchmarks",
+      "type": "Paper",
+      "url": "https://journals.femington.com/ijisds/article/download/490/18",
+      "level": 1
+    },
+    {
+      "title": "Harnessing Artificial Intelligence for Next-Generation Software Testing Strategies",
+      "type": "Paper",
+      "url": "https://www.ijcrt.org/papers/IJCRT2601693.pdf",
+      "level": 1
+    },
+    {
+      "title": "Devops Automation Pipeline Deployment using Infrastructure as Code (Iac)",
+      "type": "Paper",
+      "url": "https://ijcope.org/wp-content/uploads/2026/05/Devops-Automation-Pipeline-Deployment-using-Infrastructure-as-Code-Iac.pdf",
+      "level": 1
+    },
+    {
+      "title": "From Requirements to Executable Tests: LLM-Based System Test Generation for REST APIs",
+      "type": "Paper",
+      "url": "https://www.zurnalai.vu.lt/open-series/en/article/download/46744/42290",
+      "level": 1
+    },
+    {
+      "title": "Autonomous DevOps and AIOps Frameworks for Intelligent Cloud Monitoring Incident Response and Cost Optimization",
+      "type": "Paper",
+      "url": "https://jocpsr.com/index.php/journal/article/download/63/54",
+      "level": 1
+    },
+    {
+      "title": "Cognitive DevOps and Intelligent Enterprise Automation: A Multidisciplinary Framework for Machine Learning Driven Software Deployment, Maintenance, and Organizational Transformation",
+      "type": "Paper",
+      "url": "https://eipublication.com/index.php/eijmrms/article/download/4048/3705/5687",
+      "level": 1
+    },
+    {
+      "title": "AutoInfraOps: An Agentic DevOps Coordinator for Autonomous Multi-Cloud Monitoring, Optimization, Governance, and Self-Healing Infrastructure Operations",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/autoinfraops-an-agentic-devops-coordinator-for-autonomous-multicloud-monitoring-optimization-governance-and-selfhealing-infrastructure-operations",
+      "level": 1
+    },
+    {
+      "title": "Development of the integrated software tool for automation of manual testing processes of web applications",
+      "type": "Paper",
+      "url": "https://libeldoc.bsuir.by/bitstream/123456789/64825/1/Voynilovich_Razrabotka.pdf",
+      "level": 1
+    },
+    {
+      "title": "Cross-Domain AI Architecture for Secure Automation and Predictive Maintenance in Solar Infrastructure and DevOps-Enabled Cyber-Resilient Systems",
+      "type": "Paper",
+      "url": "https://parthenonfrontiers.com/index.php/ejeai/article/download/589/456/930",
+      "level": 1
+    },
+    {
+      "title": "AI/ML-Driven DevOps Automation: Transforming Software Delivery Through Intelligent Automation",
+      "type": "Paper",
+      "url": "https://theamericanjournals.com/index.php/tajet/article/download/8279/7610/12559",
+      "level": 1
+    },
+    {
+      "title": "INFRASTRUCTURE AS CODE–DRIVEN GOVERNANCE, RESILIENCE, AND DEVOPS INTEGRATION FOR ENTERPRISE MULTI-CLOUD SYSTEMS",
+      "type": "Paper",
+      "url": "https://eijmr.org/index.php/eijmr/article/download/4843/6249/10687",
+      "level": 1
+    },
+    {
+      "title": "AI-Driven Intelligent Automation in DevOps Ecosystems: Theoretical Foundations, Organizational Transformation, and Ethical Governance in Modern Software Engineering",
+      "type": "Paper",
+      "url": "https://eipublication.com/index.php/eijmrms/article/download/4047/3704/5647",
+      "level": 1
+    },
+    {
+      "title": "Auto-Devops GPT: An Agentic AI Framework for Self-Healing CI/CD Pipelines Using LLM-Based Root Cause Analysis and Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/autodevops-gpt-an-agentic-ai-framework-for-selfhealing-ci-cd-pipelines-using-llmbased-root-cause-analysis-and-reinforcement-learning",
+      "level": 1
+    },
+    {
+      "title": "Deployio – AI-Powered Devops Automation Platform",
+      "type": "Paper",
+      "url": "https://irjaeh.com/index.php/journal/article/download/1841/1684",
+      "level": 1
+    },
+    {
+      "title": "Practice-Driven Enterprise DevOps: Risk Management, Scalability, Automation, and Prevention",
+      "type": "Paper",
+      "url": "https://www.ijcesen.com/index.php/ijcesen/article/download/4903/1830",
+      "level": 1
+    },
+    {
+      "title": "Software Testing in the SDLC: A Structured Review of Testing Levels, Principles, and Lifecycle Practices",
+      "type": "Paper",
+      "url": "https://knovell.org/MnA/index.php/ojs/article/download/99/74",
+      "level": 1
+    },
+    {
+      "title": "Cog Test-Green: An Artificial Intelligence-Based Cognitive Decision Support Framework for Resource-Optimized Sustainable Software Testing in Small and Medium-Sized Enterprises",
+      "type": "Paper",
+      "url": "https://jidmis.org/index.php/jidmis/article/download/1613/636",
+      "level": 1
+    },
+    {
+      "title": "Automating DevOps: A Review of AI-Powered SaaS Platforms for Deploying and Scaling MERN Applications",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/automating-devops-a-review-of-ai-powered-saas-platforms-for-deploying-and-scaling-mern-applications/fulltext.pdf",
+      "level": 1
+    },
+    {
+      "title": "Quality-Driven DevOps Pipelines for Cloud Warehouse Management Systems: Integrating CI/CD Automation and Adaptive Quality Gates",
+      "type": "Paper",
+      "url": "https://ijcseonline.org/index.php/j/article/download/7334/7341",
+      "level": 1
+    },
+    {
+      "title": "Artificial Intelligence in Software Testing and Beyond: A Review of Current Practices and Emerging Challenges",
+      "type": "Paper",
+      "url": "https://aip.vse.cz/pdfs/aip/2026/02/11.pdf",
+      "level": 1
+    },
+    {
+      "title": "CART: Testing Authorization Preservation During Failure Recovery in Language-Model Agents",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-15-05784/article_deploy/electronics-15-05784-v2.pdf?version=1797912194",
+      "level": 1
+    },
+    {
+      "title": "Test Automation Revisited: Comparative Analysis of Tools and Frameworks for Scalable Software Testing",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/test-automation-revisited-comparative-analysis-of-tools-and-frameworks-for-scalable-software-testing",
+      "level": 1
+    },
+    {
+      "title": "AI- AND ML-DRIVEN PREDICTIVE QUALITY ORCHESTRATION FOR U.S. HEALTHCARE AND HRM SYSTEMS: ENHANCING TEST INTELLIGENCE, DEFECT FORECASTING, AND COMPLIANCE OPTIMIZATION IN AGILE DEVOPS ENVIRONMENTS",
+      "type": "Paper",
+      "url": "https://ijamjournal.org/ijam/publication/index.php/ijam/article/download/1485/1351",
+      "level": 1
+    },
+    {
+      "title": "Review of AI-Driven Approaches for Automated Defect Detection and Classification in Software Testing",
+      "type": "Paper",
+      "url": "https://www.ijrrjournal.com/IJRR_Vol.12_Issue.6_June2025/IJRR19.pdf",
+      "level": 1
+    },
+    {
+      "title": "Integrating Azure Bot with Slack for Enhanced Communication and Automation in DevOps Pipelines.",
+      "type": "Paper",
+      "url": "https://jrpsjournal.in/index.php/j/article/download/204/265",
+      "level": 1
+    },
+    {
+      "title": "Impact of Automation in Software Testing on Defect Discovery Rates",
+      "type": "Paper",
+      "url": "https://srcpublishers.com/mathematical-computer-applicatio/article/view/5190/5404",
+      "level": 1
+    },
+    {
+      "title": "Next-Generation Software Testing with Generative AI: LLMs, Self-Healing Systems, and Implementation Insights",
+      "type": "Paper",
+      "url": "https://www.jestr.org/downloads/Volume18Issue6/fulltext211862025.pdf",
+      "level": 1
+    },
+    {
+      "title": "Leveraging Artificial Intelligence for Efficient Test Generation in API Contract Testing",
+      "type": "Paper",
+      "url": "https://www.ijrrjournal.com/IJRR_Vol.12_Issue.6_June2025/IJRR65.pdf",
+      "level": 1
+    },
+    {
+      "title": "Designing Secure AI-Driven Enterprise Platforms with Intelli-gent Automation Cloud Computing and Continuous DevOps",
+      "type": "Paper",
+      "url": "https://jocpsr.com/index.php/journal/article/download/101/90",
+      "level": 1
+    },
+    {
+      "title": "SUITABLE SOFTWARE AUTOMATION TESTING TOOLS FOR MICROSERVICES ARCHITECTURES API TESTING",
+      "type": "Paper",
+      "url": "https://iaeme.com/MasterAdmin/Journal_uploads/IJCSA/VOLUME_4_ISSUE_3/IJCSA_04_03_002.pdf",
+      "level": 1
+    },
+    {
+      "title": "EMPIRICAL EVALUATION OF AI-DRIVEN ASSURANCE FOR INTELLIGENT SOFTWARE QUALITY TESTING",
+      "type": "Paper",
+      "url": "https://policyrj.com/1/article/download/1390/1223",
+      "level": 1
+    },
+    {
+      "title": "AI-driven software testing: A state-of-the-art review of techniques",
+      "type": "Paper",
+      "url": "https://www.computersciencejournals.com/ijecs/archives/2025/vol7issue2/PartD/8-1-66-641.pdf",
+      "level": 1
+    },
+    {
+      "title": "Information technology for automation of server infrastructure management using DevOps tools",
+      "type": "Paper",
+      "url": "https://nti.khai.edu/index.php/reks/article/download/reks.2025.3.18/2883",
+      "level": 1
+    },
+    {
+      "title": "Application of Retrieval-Augmented Generation (RAG) Systems in Software Engineering Education: An Approach Based on Generative AI and DevOps",
+      "type": "Paper",
+      "url": "https://ijcopi.org/ojs/article/download/1003/457",
+      "level": 1
+    },
+    {
+      "title": "Continual Improvement of Automation in Infrastructural Management Using Devops with Artificial Intelligence Approach",
+      "type": "Paper",
+      "url": "https://restpublisher.com/wp-content/uploads/2025/06/Continual-Improvement-of-Automation-in-Infrastructural-Management-Using-Devops-with-Artificial-Intelligence-Approach.pdf",
+      "level": 1
+    },
+    {
+      "title": "Operationalizing Ethical AI in Financial DevOps: Balancing Intelligent Automation with Fairness and Accountability",
+      "type": "Paper",
+      "url": "https://www.ijlrp.com/papers/2025/9/1992.pdf",
+      "level": 1
+    },
+    {
+      "title": "INFORMATION SYSTEM FOR MONITORING SOFTWARE QUALITY WITH INTELLIGENT ANALYSIS OF TEST RESULTS",
+      "type": "Paper",
+      "url": "https://tech.vernadskyjournals.in.ua/journals/2025/6_2025/part_2/26.pdf",
+      "level": 1
+    },
+    {
+      "title": "The Synergistic Impact of Artificial Intelligence on DevOps: A Comprehensive Review",
+      "type": "Paper",
+      "url": "https://ijsrcseit.com/home/article/download/CSEIT251112343/CSEIT251112343",
+      "level": 1
+    },
+    {
+      "title": "Building an intelligent food assurance system based on DevOps: A review",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2666833525003065",
+      "level": 1
+    },
+    {
+      "title": "Smart Software Testing Using Artificial Intelligence andMachine Learning: A Review",
+      "type": "Paper",
+      "url": "https://lldims.edu.in/wp-content/uploads/2026/07/Smart-Software-Testing-Using-AI.pdf",
+      "level": 1
+    },
+    {
+      "title": "Critical Review of Software Testing Problems in the Current Decade",
+      "type": "Paper",
+      "url": "https://www.ijsat.org/papers/2025/2/9469.pdf",
+      "level": 1
+    },
+    {
+      "title": "Enhancing Invoice Processing Automation Through the Integration of DevOps Methodologies and Machine Learning",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/systems/systems-13-00087/article_deploy/systems-13-00087-v2.pdf?version=1738835447",
+      "level": 1
+    },
+    {
+      "title": "Future of DevOps Monitoring: Leveraging AI and Anomaly Detection for Innovation and Resilience",
+      "type": "Paper",
+      "url": "https://www.irjmets.com/upload_newfiles/irjmets70500011127/paper_file/irjmets70500011127.pdf",
+      "level": 1
+    },
+    {
+      "title": "Leveraging Robotic Process Automation (RPA) for End-To-End Testing in Agile and Devops Environments: A Comparative Study",
+      "type": "Paper",
+      "url": "https://srcpublishers.com/ai-cloud-computing/article/download/1510/1587/5453",
+      "level": 1
+    },
+    {
+      "title": "Advanced test automation techniques for DevOps: Bridging the gap between test-driven development and continuous deployment in agile environments",
+      "type": "Paper",
+      "url": "https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2024-2649.pdf",
+      "level": 1
+    },
+    {
+      "title": "Orchestrating AI Agents for Automated Infrastructure Provisioning in DevOps Workflows",
+      "type": "Paper",
+      "url": "https://ijiee.org/index.php/ijiee/article/download/1022/1001",
+      "level": 1
+    },
+    {
+      "title": "5G-Driven Edge Test Automation: AI-Orchestrated Cypress and Playwright Framework for Distributed Cloud Testing",
+      "type": "Paper",
+      "url": "https://newjaigs.com/index.php/JAIGS/article/download/340/267",
+      "level": 1
+    },
+    {
+      "title": "AI Agentic Scriptless Automation in Software Testing",
+      "type": "Paper",
+      "url": "https://www.ijcttjournal.org/Volume-72%20Issue-9/IJCTT-V72I9P118.pdf",
+      "level": 1
+    },
+    {
+      "title": "Enhancing Automated Test Case Generation Through KNN algorithm in Software Testing",
+      "type": "Paper",
+      "url": "https://www.journal.esrgroups.org/jes/article/download/1405/1734",
+      "level": 1
+    },
+    {
+      "title": "Driving Innovation and Compliance in Global Payment Platforms through Predictive Analytics and DevOps Automation",
+      "type": "Paper",
+      "url": "https://www.ijmrset.com/upload/77_Driving%20Innovation%20and%20Compliance%20in%20Global%20Payment%20Platforms.pdf",
+      "level": 1
+    },
+    {
+      "title": "A STUDY OF BUSINESS PROCESS AUTOMATION WITH DEVOPS: A DATA-DRIVEN APPROACH TO AGILE TECHNICAL SUPPORT",
+      "type": "Paper",
+      "url": "https://ajates-scholarly.com/index.php/ajates/article/download/31/29",
+      "level": 1
+    },
+    {
+      "title": "AI-Enhanced Automation for DevOps: Employing a Model-Driven Strategy to Facilitate Continuous Advancement in Cyber-Physical Systems",
+      "type": "Paper",
+      "url": "https://www.ijsr.net/archive/v13i3/SR24226073411.pdf",
+      "level": 1
+    },
+    {
+      "title": "Optimizing DevOps Pipelines with Automation: Ansible and Terraform in AWS Environments",
+      "type": "Paper",
+      "url": "https://ijsrset.com/home/article/download/IJSRSET2410614/IJSRSET2410614",
+      "level": 1
+    },
+    {
+      "title": "Empowering DevOps with Infrastructure as Code :Trends, Tools and Techniques",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/empowering-devops-with-infrastructure-as-code-trends-tools-and-techniques?wpdmdl=36084&refresh=6675ff43991c71719009091",
+      "level": 1
+    },
+    {
+      "title": "AI-Augmented Test Automation: Integrating Page Object Model and Behavior-Driven Development for Intelligent and Scalable Software Testing",
+      "type": "Paper",
+      "url": "https://www.allmultidisciplinaryjournal.com/uploads/archives/20250606182345_MGE-2025-3-265.1.pdf",
+      "level": 1
+    },
+    {
+      "title": "Integrating Generative Artificial Intelligence into Cloud-Based Layered System Architectures: Security, Automation, and DevOps Perspectives",
+      "type": "Paper",
+      "url": "https://ijsrset.com/home/article/download/IJSRSET2414888/IJSRSET2414888",
+      "level": 1
+    },
+    {
+      "title": "Automation Strategies for Medical Device Software Testing",
+      "type": "Paper",
+      "url": "https://urr.shodhsagar.com/index.php/j/article/download/1341/1396",
+      "level": 1
+    },
+    {
+      "title": "AI-Driven Test Case Optimization: Enhancing Efficiency in Software Testing Life Cycle",
+      "type": "Paper",
+      "url": "https://aircconline.com/ijcsit/V16N6/16624ijcsit06.pdf",
+      "level": 1
+    },
+    {
+      "title": "Artificial Intelligence in Software Testing for Emerging Fields: A Review of Technical Applications and Developments",
+      "type": "Paper",
+      "url": "https://www.ewadirect.com/proceedings/ace/article/view/18116/pdf",
+      "level": 1
+    },
+    {
+      "title": "AI-Enhanced Monitoring and Alerting in DevOps for Proactive Issue Resolution",
+      "type": "Paper",
+      "url": "https://ijisae.org/index.php/IJISAE/article/download/5081/3789",
+      "level": 1
+    },
+    {
+      "title": "AI-Enhanced Enterprise Cloud Systems with DevOps Automation and Adaptive Infrastructure Transformation",
+      "type": "Paper",
+      "url": "https://ijhit.info/index.php/ijhit/article/download/220/207",
+      "level": 1
+    },
+    {
+      "title": "Zero-touch DevOps: A GenAI-orchestrated SDLC automation framework",
+      "type": "Paper",
+      "url": "https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2023-0119.pdf",
+      "level": 1
+    },
+    {
+      "title": "IMPLEMENTATION OF DEVOPS METHOD FOR AUTOMATION OF SERVER MANAGEMENT USING ANSIBLE",
+      "type": "Paper",
+      "url": "https://journals.usm.ac.id/index.php/transformatika/en/article/download/2447/1919",
+      "level": 1
+    },
+    {
+      "title": "DevOps Methods for Automation of Server Management using Ansible",
+      "type": "Paper",
+      "url": "https://www.ijasi.org/index.php/ijasi/article/download/17/12/88",
+      "level": 1
+    },
+    {
+      "title": "Terraform IaC Migration Specialist: Enterprise Cloud Infrastructure Automation, SAN-to-EBS Migration and Multi-Environment DevOps Pipeline Orchestration",
+      "type": "Paper",
+      "url": "https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2023-0271.pdf",
+      "level": 1
+    },
+    {
+      "title": "AI-Driven Automation Techniques for Enhanced Software Testing Efficiency",
+      "type": "Paper",
+      "url": "https://ijisae.org/index.php/IJISAE/article/download/7961/6976",
+      "level": 1
+    },
+    {
+      "title": "Integrating Artificial Intelligence with DevOps: Enhancing continuous delivery, automation, and predictive analytics for high-performance software engineering",
+      "type": "Paper",
+      "url": "https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2023-0087.pdf",
+      "level": 1
+    },
+    {
+      "title": "A Graph-Based Metadata Model for DevOps in Simulation-Driven Development and Generation of DCP Configurations",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-11-03325/article_deploy/electronics-11-03325-v2.pdf?version=1666591201",
+      "level": 1
+    },
+    {
+      "title": "Advanced AI-Driven Techniques for Integrating DevOps and MLOps: Enhancing Continuous Integration, Deployment, and Monitoring in Machine Learning Projects",
+      "type": "Paper",
+      "url": "https://thesciencebrigade.com/jst/article/download/243/236",
+      "level": 1
+    },
+    {
+      "title": "Leveraging machine learning for intelligent test automation: Enhancing efficiency and accuracy in software testing",
+      "type": "Paper",
+      "url": "https://ijsra.net/sites/default/files/fulltext_pdf/IJSRA-2021-0027.pdf",
+      "level": 1
+    },
+    {
+      "title": "Software Testing Automation Through AI-Generated Scenarios",
+      "type": "Paper",
+      "url": "https://ijasc.com/index.php/ijasc/article/download/19/35",
+      "level": 1
+    },
+    {
+      "title": "Advancing DevOps Automation: A Framework for Efficient CI/CD Pipeline Orchestration",
+      "type": "Paper",
+      "url": "https://www.aijmr.com/papers/2023/3/1140.pdf",
+      "level": 1
+    },
+    {
+      "title": "From the Art of Software Testing to Test-as-a-Service in Cloud Computing",
+      "type": "Paper",
+      "url": "https://aircconline.com/ijsea/V13N6/13622ijsea01.pdf",
+      "level": 1
+    },
+    {
+      "title": "Role of GenAI in Automated Code Generation within DevOps Practices: Explore how Generative AI",
+      "type": "Paper",
+      "url": "https://jklst.org/index.php/home/en/article/download/193/166",
+      "level": 1
+    },
+    {
+      "title": "Scalability testing automation using multivariate characterization and detection of software performance antipatterns",
+      "type": "Paper",
+      "url": "https://publikationen.bibliothek.kit.edu/1000148922/149075912",
+      "level": 1
+    },
+    {
+      "title": "Scalable Multi-Cloud Infrastructure Management using AI-Powered DevOps Automation and Predictive Analytics",
+      "type": "Paper",
+      "url": "https://ijtmh.com/index.php/ijtmh/article/download/385/364",
+      "level": 1
+    },
+    {
+      "title": "Principles of software diagnosis and testing using test automation tools",
+      "type": "Paper",
+      "url": "https://managementpapers.polsl.pl/wp-content/uploads/2024/02/186-J%C3%B3%C5%BAwiak-J%C3%B3%C5%BAwiak-Switana.pdf",
+      "level": 1
+    },
+    {
+      "title": "Review and monitor sessions",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/secure-deployment-monitoring",
+      "level": 1
+    },
+    {
+      "title": "Analysis of GitHub Advanced Security: Security Integration in GitHub and Azure DevOps",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/futureinternet/futureinternet-18-00099/article_deploy/futureinternet-18-00099.pdf?version=1770993611",
+      "level": 1
+    },
+    {
+      "title": "Bridging Security Compliance and DevOps Velocity in Enterprise Platforms",
+      "type": "Paper",
+      "url": "https://www.ijfmr.com/papers/2026/2/75741.pdf",
+      "level": 1
+    },
+    {
+      "title": "Intelligent Vulnerability Prioritization and Remediation in CI/CD Pipelines Using Large Language Models and Knowledge Graphs",
+      "type": "Paper",
+      "url": "https://wjftcse.org/index.php/wjftcse/article/download/152/280",
+      "level": 1
+    },
+    {
+      "title": "LLM-Guided Dynamic Security Testing of Android Applications: A Comparative Study Across Selected Models",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-15-02106/article_deploy/electronics-15-02106-v2.pdf?version=1779181803",
+      "level": 1
+    },
+    {
+      "title": "DevOps: Practices, Metrics, Security, and Emerging Trends",
+      "type": "Paper",
+      "url": "https://ijsdai.com/index.php/IJSDAI/article/download/103/70",
+      "level": 1
+    },
+    {
+      "title": "AI for Continuous Security in DevOps (DevSecOps): Integrating Machine Learning into CI/CD Pipelines",
+      "type": "Paper",
+      "url": "https://ijisae.org/index.php/IJISAE/article/download/7603/6620",
+      "level": 1
+    },
+    {
+      "title": "The Role of DevOps in Financial Network Security",
+      "type": "Paper",
+      "url": "https://journals.stmjournals.com/wp-content/uploads/formidable/26/5dc4598e-21-28-the-role-of-devops-in-financial-network-security.pdf",
+      "level": 1
+    },
+    {
+      "title": "AI-Driven DevOps Practices for Healthcare Data Security and Compliance",
+      "type": "Paper",
+      "url": "https://ijisae.org/index.php/IJISAE/article/download/4822/3508",
+      "level": 1
+    },
+    {
+      "title": "Slide-block: End-to-end amplified security to improve DevOps resilience through pattern-based authentication",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2405844024023430",
+      "level": 1
+    },
+    {
+      "title": "Cloud Native DevOps and AI Powered Enterprise Platforms with Blockchain Security and ETL Workloads",
+      "type": "Paper",
+      "url": "https://ijhit.info/index.php/ijhit/article/download/165/160",
+      "level": 1
+    },
+    {
+      "title": "SAAS Automation Builder: Clerk Authentication, Neon Tech, Uploadcare, Ngrok, Nextjs 14, Stripe, Bun",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XkOXNlHJP6M",
+      "author": "Web Prodigies"
+    },
+    {
+      "title": "How to Set Up Stripe for Your SaaS App (Products, Prices, Webhooks + ngrok)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VwzpSZC1Sws",
+      "author": "AI Coding Tutorials"
+    },
+    {
+      "title": "Build a SaaS AI Platform with Next.js 13, React, Tailwind, Prisma, Stripe | Full Tutorial 2023",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ffJ38dBzrlY",
+      "author": "Code With Antonio"
+    },
+    {
+      "title": "SaaS App Full Course 2026 | Launch Your SaaS in Under 7 Days with Next JS, Supabase & Payments",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XUkNR-JfHwo",
+      "author": "JS Mastery"
+    },
+    {
+      "title": "What Is Stripe and How Does It Work? Quick Guide for Small Businesses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XSMfwiZBOvs",
+      "author": "Merchant Maverick"
+    },
+    {
+      "title": "Build a Software as a Service App - SaaS Tutorial in Rails 6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d8f1s-vW0Og",
+      "author": "David Battersby"
+    },
+    {
+      "title": "Building a SaaS Startup — LAUNCH (Day 9)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ao1sh3ie68o",
+      "author": "Marc Lou"
+    },
+    {
+      "title": "Create a SaaS Application with Next.js.14, Stripe, Kinde, Prisma, Supabase and Tailwind",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5dgYg10B9p0",
+      "author": "Jan Marshal"
+    },
+    {
+      "title": "10 - Build a JAMstack SaaS App with Gatsbyjs and friends: Stripe Plans",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ixXMQpSQJu4",
+      "author": "Khaled Garbaya"
+    },
+    {
+      "title": "Build a Fullstack AI SaaS Website with Authentication In NextJS 15, Stripe, TypeScript, TailwindCSS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RUE3nYI75VE",
+      "author": "PedroTech"
+    },
+    {
+      "title": "Build & Deploy AI SaaS with Reoccurring Revenue (Next.js, OpenAI, Stripe, Tailwind, Vercel)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r895rFUbGtE",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Building a SaaS with Lovable, Supabase, and Stripe",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9z54zkmK-to",
+      "author": "Supabase"
+    },
+    {
+      "title": "How to build AI Micro SaaS app with Stripe payment - in minutes with no code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GLHiWYBZH2M",
+      "author": "BuildShip"
+    },
+    {
+      "title": "160. How to Build and Launch a Multi-Tenant SaaS App Fast (Next.js & Stripe Template)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ph5dT-IMJxw",
+      "author": "CodersArts"
+    },
+    {
+      "title": "My NEW Course! Laravel SaaS with Stripe/Cashier - Inside Look",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jn-MJ_EzxYU",
+      "author": "Laravel Daily"
+    },
+    {
+      "title": "Build Your First SaaS with Next.js 16: Login, Postgres & Stripe",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PXN-D8KpNMM",
+      "author": "RKTech Learn"
+    },
+    {
+      "title": "Build a Full-Stack Restaurant POS System | Python, Dash & Stripe SaaS Template",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oo2-4FSis-Q",
+      "author": "Pip Install Python"
+    },
+    {
+      "title": "I Built A SaaS With Stripe Payments Using AI In 15 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kDssmU9pkEo",
+      "author": "Astro K Joseph"
+    },
+    {
+      "title": "Building a SaaS Startup — Day 8",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d0gatrMEXR0",
+      "author": "Marc Lou"
+    },
+    {
+      "title": "Building a SaaS Stack in 2026: Next.js, Supabase, Tailwind & Stripe",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hK7oYqJyYuc",
+      "author": "ZeroCode Labs"
+    },
+    {
+      "title": "How a SaaS App Is Built — Every File Explained (Next.js + Stripe)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=18XSZvlLcfM",
+      "author": "thuta studio"
+    },
+    {
+      "title": "How to Set Up SaaS Plans in Growtheon (Complete Reselling Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pyD79S8oEAM",
+      "author": "Growtheon | All-In-One AI CRM for Agencies"
+    },
+    {
+      "title": "Building a SaaS Startup — Day 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pM4LOw5xFcE",
+      "author": "Marc Lou"
+    },
+    {
+      "title": "ChatGPT: Build SAAS Project using MERN with Stripe Project demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=enMjyzKLrQE",
+      "author": "masynctech"
+    },
+    {
+      "title": "The Ultimate SAAS template for Bubble.io - Tutorial 1 - Set up Stripe dashboard",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NPWWx0qGaMA",
+      "author": "Code free blocks"
+    },
+    {
+      "title": "Stripe Checkout - Building SaaS with Python and Django #182",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EP7TY-JoZu0",
+      "author": "Matt Layman"
+    },
+    {
+      "title": "Build a SaaS App with Symfony 8, Stripe & PostgreSQL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=76vasm-o2uA",
+      "author": "AU Engineering Academy"
+    },
+    {
+      "title": "Python Tutorial: Build a SaaS App with Django, Stripe, Neon PostgreSQL, TailwindCSS, GitHub Actions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WbNNESIxJnY",
+      "author": "CodingEntrepreneurs"
+    },
+    {
+      "title": "How to Add Stripe Billing to Your SaaS (End-to-End with AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_oDnxARvKns",
+      "author": "AI Coding Tutorials"
+    },
+    {
+      "title": "Working on Landing page and payments with Stripe | Building a SaaS LIVE | Day 7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z5-xpuJZV5w",
+      "author": "Arif Logs"
+    },
+    {
+      "title": "The EASY way to set recurring payments (Stripe subscriptions)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ag7HXbgJtuk",
+      "author": "Marc Lou"
+    },
+    {
+      "title": "Build a Real SaaS From Zero — Next.js, TypeScript & Stripe",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aJzL9ikpgjY",
+      "author": "thuta studio"
+    },
+    {
+      "title": "23 - Build a JAMstack SaaS App Using Gatsbyjs: Exploring Stripe Webhooks and Netlify identity",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RLlUAQeKgpE",
+      "author": "Khaled Garbaya"
+    },
+    {
+      "title": "Build a Real SaaS Product | BookMe MERN Stack + Stripe (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lcbbUOnMdi4",
+      "author": "Hexagon Digital Services"
+    },
+    {
+      "title": "Canceling Stripe Subscriptions - Building SaaS with Python and Django #17",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o8bo6Ch90ik",
+      "author": "Matt Layman"
+    },
+    {
+      "title": "How to build payment gateway? Stripe, Braintree, PayPal clone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pfqbV3jWR9w",
+      "author": "Dennis Babych"
+    },
+    {
+      "title": "Build a Full-Stack SaaS in 60 Minutes (Astro, Clerk, Stripe & Appwrite)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kTFK5RMtxvY",
+      "author": "Code with Petipois"
+    },
+    {
+      "title": "Build and Deploy a Full Stack AI SaaS Platform with Next js, TypeScript, Stripe",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ahwoks_dawU",
+      "author": "JS Mastery"
+    },
+    {
+      "title": "I Built a SaaS App With Stripe in 20 Minutes Using DeepAgent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4amMDM_34NQ",
+      "author": "Shark Numbers"
+    },
+    {
+      "title": "Stripe metric billing 2021 guide for SaaS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UgHQ0L_wm8g",
+      "author": "Billflow"
+    },
+    {
+      "title": "Build an API SaaS using Next.js, Prisma, Stripe in under an hour (Get paid for your API)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vk5owoZRvO4",
+      "author": "Roman"
+    },
+    {
+      "title": "Fastest way to build a SaaS in 2024 - Next.js, Supabase & Stripe",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I7CFD99sp1g",
+      "author": "Supabase"
+    },
+    {
+      "title": "Build a Coin-Based SaaS System with Next.js & Stripe (Full-Stack Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4fnxrkDrCOg",
+      "author": "Cand Dev"
+    },
+    {
+      "title": "Stripe - Building a time tracking SaaS using Django and Vue - Part 11 (Django Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QQUhWzVj8n0",
+      "author": "Code With Stein"
+    },
+    {
+      "title": "How To Setup Stripe Recurring Payments (FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GpTzyPy6PL4",
+      "author": "Darrel Wilson"
+    },
+    {
+      "title": "Build an AI SaaS in 30 Minutes (Next.js, Supabase, Stripe, LEAP AI, Vercel)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aysrmDYhEqg",
+      "author": "Clever Programmer"
+    },
+    {
+      "title": "SaaS Website Builder, Project Management And Dashboard: Nextjs14, Bun, Stripe Connect, Prisma, MySQL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6omuUOZcWL0",
+      "author": "Web Prodigies"
+    },
+    {
+      "title": "How to Launch a Customer Referral Program for Your SaaS (Using Stripe)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yuc2ApkkOWA",
+      "author": "SaaS Report"
+    },
+    {
+      "title": "07 - Build a JAMstack SaaS App Using Gatsbyjs: First attempt at adding Stripe integration",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N2LvEPW9rZA",
+      "author": "Khaled Garbaya"
+    },
+    {
+      "title": "Building a multi-seller SaaS with Stripe Connect: journey and lessons learnt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qMkEvdJ4bmk",
+      "author": "Stripe Developers"
+    },
+    {
+      "title": "Build a Real SaaS Web & App Payment System | Free Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v9k9Udvp6CM",
+      "author": "Robert’s Tech Toolbox"
+    },
+    {
+      "title": "Stripe Tutorial for Beginners | Accept Payments Online",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tr1ZUkAqpdM",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "The Ultimate SAAS template for Bubble.io - Tutorial 2 - Set up your subscription based Bubble app",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4cUFzh4mwDc",
+      "author": "Code free blocks"
+    },
+    {
+      "title": "Implementing Stripe - Building a SaaS using Django and Vue.js - Part 16",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AqhmjaP4DR4",
+      "author": "Code With Stein"
+    },
+    {
+      "title": "How to Build SaaS from Scratch in 8 Simplified Steps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pFhVQo0YPyw",
+      "author": "Rob Walling"
+    },
+    {
+      "title": "Build and Deploy a Full Stack AI SaaS with Next.js 16, React, Stripe, Tailwind | Full Course (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ewxUC_zweBg",
+      "author": "Ankita Kulkarni"
+    },
+    {
+      "title": "How to Get Claude AI For Free! Full Step-by-step Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AhmGa61S0H0",
+      "author": "Tech Explained"
+    },
+    {
+      "title": "Building AI Apps, AI Websites & AI SaaS With Vibe Coding LIVE (Portrait)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FpWtH4pBWm0",
+      "author": "Strawberry Ai"
+    },
+    {
+      "title": "I Built a Money Making Micro-SaaS in 10 Minutes with Pure AI - No Code Vibe Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1FI4TOEB2Mc",
+      "author": "Coding Money"
+    },
+    {
+      "title": "Build Your Own SaaS With AI | But Start With the Right Foundation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zKYW1J8wA0E",
+      "author": "Carlos Lopez SWE_V3"
+    },
+    {
+      "title": "AI SaaS App Full Course | Launch Your AI Startup with Paying Customers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8atmlujgKVE",
+      "author": "AI with Hassan"
+    },
+    {
+      "title": "Building AI Apps, AI Websites & AI SaaS With Vibe Coding LIVE - Day 12 (Portrait)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gKv5rdXz1Ss",
+      "author": "Strawberry Ai"
+    },
+    {
+      "title": "Building AI Apps, AI Websites & AI SaaS With Vibe Coding LIVE - Day 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=skimj2HLbmY",
+      "author": "Strawberry Ai"
+    },
+    {
+      "title": "Al SaaS Startup That Makes Money Al Tools Without Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5m6o1cpMDCc",
+      "author": "NOX CUT"
+    },
+    {
+      "title": "Building AI Apps, AI Websites & AI SaaS With Vibe Coding LIVE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HZKDuApOHhQ",
+      "author": "Strawberry Ai"
+    },
+    {
+      "title": "How He Built an AI SaaS In 10 Days After Being Fired",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QoyTn8fBjgk",
+      "author": "AI Tomorrow Desk"
+    },
+    {
+      "title": "I Used AI to Build a SaaS App from Scratch (Insane Results)🤯",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7FY_CKMfhUY",
+      "author": "ShubOps"
+    },
+    {
+      "title": "Free AI Video Generator: Create Stunning Videos with AI (2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RwNz2kFvuCs",
+      "author": "ngram"
+    },
+    {
+      "title": "Building AI Apps, AI Websites & AI SaaS With Vibe Coding LIVE - Day 7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p6hiOFWFonk",
+      "author": "Strawberry Ai"
+    },
+    {
+      "title": "I Built a SaaS From Scratch… Here’s How Much Money It Made 💰",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W4CcitQmiFE",
+      "author": "Paper Code"
+    },
+    {
+      "title": "How to Find a SaaS Startup Idea That Actually Has Demand | Build the Prototype Same Day",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xb3LIRV0huA",
+      "author": "Unbuilt Lab"
+    },
+    {
+      "title": "7 AI SaaS Ideas That Could Make You Rich in 2025!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2KPrtNtiDho",
+      "author": "The Solo Entrepreneur"
+    },
+    {
+      "title": "Building AI Apps, AI Websites & AI SaaS With Vibe Coding LIVE - Day 13",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cHf8xjset_g",
+      "author": "Strawberry Ai"
+    },
+    {
+      "title": "Building AI Apps, AI Websites & AI SaaS With Vibe Coding LIVE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Makgvjek-0",
+      "author": "Strawberry Ai"
+    },
+    {
+      "title": "Building AI Apps, AI Websites & AI SaaS With Vibe Coding LIVE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mBRnEMmCm4Y",
+      "author": "Strawberry Ai"
+    },
+    {
+      "title": "Vibe Coding a SaaS LIVE with Claude Code | Building a Startup in Public",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fB3Lr77pe5w",
+      "author": "Aniket Singh"
+    },
+    {
+      "title": "Building AI Apps, AI Websites & AI SaaS With Vibe Coding LIVE - Day 12",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CadpQQ7ECvs",
+      "author": "Strawberry Ai"
+    },
+    {
+      "title": "How to Start a SaaS Business From Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lxpaSlImFHk",
+      "author": "Dan Martell"
+    },
+    {
+      "title": "Build an AI-Proof SaaS Business in 2026 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=koJIap_VWx4",
+      "author": "TechFuelAI"
+    },
+    {
+      "title": "I tried building SaaS for 300 days",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DJ4wg4eM1-o",
+      "author": "Tom Gregory"
+    },
+    {
+      "title": "Building AI Apps, AI Websites & AI SaaS With Vibe Coding LIVE - Day 7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_4oEi6sIivU",
+      "author": "Strawberry Ai"
+    },
+    {
+      "title": "AI no-code micro Startup SaaS will make you RICH in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=07otPtGfDAM",
+      "author": "Dennis Babych"
+    },
+    {
+      "title": "Liat Hoffman How To Self Fund A Startup In 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=89xetFKfBj0",
+      "author": "Jason Barrett"
+    },
+    {
+      "title": "Advice for the Pre-Product/Market Fit Days",
+      "type": "Article",
+      "url": "https://review.firstround.com/advice-for-the-pre-product-market-fit-days-this-founders-playbook-for-pivoting-with-purpose/",
+      "author": "Tara Viswanathan",
+      "level": 2
+    },
+    {
+      "title": "dijonmusters/build-a-saas-with-next-js-supabase-and-stripe",
+      "type": "Repo",
+      "url": "https://github.com/dijonmusters/build-a-saas-with-next-js-supabase-and-stripe",
+      "author": "Jon Meyers",
+      "level": 2
+    },
+    {
+      "title": "From Weekend Project to Fortune 10 Adoption - Reducto's Path to Product-Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/reductos-path-to-product-market-fit/",
+      "author": "Adit Abraham",
+      "level": 2
+    },
+    {
+      "title": "Gusto’s Path to Product-Market Fit - How Listening to Customers Built a $9.6B Company",
+      "type": "Article",
+      "url": "https://review.firstround.com/gustos-path-to-product-market-fit/",
+      "author": "Tomer London",
+      "level": 2
+    },
+    {
+      "title": "How Superhuman Built an Engine to Find Product Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/",
+      "author": "Rahul Vohra",
+      "level": 2
+    },
+    {
+      "title": "Integrate Firebase with a Next.js app | Firebase Codelabs",
+      "type": "Course",
+      "url": "https://firebase.google.com/codelabs/firebase-nextjs",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Merge’s Path to Product-Market Fit: The Importance of Founder-led Sales (Even for a Self-Serve Product)",
+      "type": "Article",
+      "url": "https://review.firstround.com/merges-path-to-product-market-fit/",
+      "author": "Shensi Ding",
+      "level": 2
+    },
+    {
+      "title": "Retool’s Path to Product-Market Fit - Lessons for Getting to 100 Happy Customers, Faster",
+      "type": "Article",
+      "url": "https://review.firstround.com/retools-path-to-product-market-fit-lessons-for-getting-to-100-happy-customers-faster/",
+      "author": "David Hsu",
+      "level": 2
+    },
+    {
+      "title": "stripe-samples/subscription-use-cases: Create subscriptions with fixed prices or usage based billing.",
+      "type": "Repo",
+      "url": "https://github.com/stripe-samples/subscription-use-cases",
+      "author": "Stripe",
+      "level": 3
+    },
+    {
+      "title": "Vanta's Path to Product-Market Fit - Solve the Customer’s Problem, Then Write Code",
+      "type": "Article",
+      "url": "https://review.firstround.com/vantas-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "AngularFire web codelab | Firebase Codelabs",
+      "type": "Course",
+      "url": "https://firebase.google.com/codelabs/firebase-web",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "boxyhq/saas-starter-kit",
+      "type": "Repo",
+      "url": "https://github.com/boxyhq/saas-starter-kit",
+      "author": "BoxyHQ",
+      "level": 3
+    },
+    {
+      "title": "calcom/cal.diy: Scheduling infrastructure for absolutely everyone.",
+      "type": "Repo",
+      "url": "https://github.com/calcom/cal.com",
+      "author": "Cal.diy",
+      "level": 3
+    },
+    {
+      "title": "documenso/documenso: The Open Source DocuSign Alternative.",
+      "type": "Repo",
+      "url": "https://github.com/documenso/documenso",
+      "author": "Documenso",
+      "level": 3
+    },
+    {
+      "title": "formbricks/formbricks: The Open Source Qualtrics Alternative",
+      "type": "Repo",
+      "url": "https://github.com/formbricks/formbricks",
+      "author": "Formbricks",
+      "level": 3
+    },
+    {
+      "title": "Lecture 1: What is Entrepreneurship",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-1/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 2: What is Innovation",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-2/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 3: Varieties of Innovation",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-3/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 4: Three Ways to Start a Company",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-4/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 6: How to Do Market Segmentation",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-6/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 7: What is a Beachhead Market",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-7/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 9: Market Segmentation with SensAble Technologies: Part I",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-9/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Next.js App Router | AI SDK",
+      "type": "Course",
+      "url": "https://ai-sdk.dev/docs/getting-started/nextjs-app-router",
+      "author": "Vercel",
+      "level": 2
+    },
+    {
+      "title": "nextjs/saas-starter: Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.",
+      "type": "Repo",
+      "url": "https://github.com/nextjs/saas-starter",
+      "author": "Vercel",
+      "level": 3
+    },
+    {
+      "title": "Start with Next.js - Docs - Appwrite",
+      "type": "Course",
+      "url": "https://appwrite.io/docs/quick-starts/nextjs",
+      "author": "Appwrite",
+      "level": 2
+    },
+    {
+      "title": "vercel/chatbot: A full-featured, hackable Next.js AI chatbot built by Vercel",
+      "type": "Repo",
+      "url": "https://github.com/vercel/ai-chatbot",
+      "author": "Vercel",
+      "level": 3
+    },
+    {
+      "title": "wasp-lang/open-saas",
+      "type": "Repo",
+      "url": "https://github.com/wasp-lang/open-saas",
+      "author": "Wasp",
+      "level": 3
+    },
+    {
+      "title": "Lecture 5: Six Myths of Entrepreneurship",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-5/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "supabase-community/nextjs-subscription-payments",
+      "type": "Repo",
+      "url": "https://github.com/supabase-community/nextjs-subscription-payments",
+      "author": "Supabase",
+      "level": 3
+    },
+    {
+      "title": "Sentry's Path to Product-Market Fit - A High School Dropout Turned an Open-Source Project into a $3B Company",
+      "type": "Article",
+      "url": "https://review.firstround.com/sentrys-path-to-product-market-fit/",
+      "author": "David Cramer",
+      "level": 2
+    },
+    {
+      "title": "How to Know if Your Idea’s the Right One - A Founder’s Guide for Successful Early-Stage Customer Discovery",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-know-if-your-ideas-the-right-one-a-founders-guide-for-successful-early-stage-customer-discovery/",
+      "author": "Jeanette Mellinger",
+      "level": 2
+    },
+    {
+      "title": "Founder-Led Growth Playbook",
+      "type": "Article",
+      "url": "https://review.firstround.com/founder-led-growth-playbook/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Don’t Ship Your Pitch Deck to Your Website. Here’s How to Translate Your Story for Customers",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-adapt-your-pitch-deck-into-your-website/",
+      "author": "Emily Kramer",
+      "level": 2
+    },
+    {
+      "title": "How to Validate a Business Idea & Its Potential in 5 Steps",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-test-a-business-idea-essential-tools-for-validating-before-you-launch/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "12 Frameworks for Finding Startup Ideas - Advice for Future Founders",
+      "type": "Article",
+      "url": "https://review.firstround.com/12-frameworks-for-finding-startup-ideas-advice-for-future-founders/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Three Frameworks You Need to Kick-start Sales",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-three-frameworks-you-need-to-kick-start-sales/",
+      "author": "Whitney Sales",
+      "level": 2
+    },
+    {
+      "title": "Serval's Path to Product-Market Fit - Win Enterprise Buyers by Treating Them Like Consumers",
+      "type": "Article",
+      "url": "https://review.firstround.com/servals-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "This GTM-Leader-Turned-Investor Crowdsources Early Lessons From Stripe, Figma & More",
+      "type": "Article",
+      "url": "https://review.firstround.com/this-gtm-leader-turned-investor-crowdsources-early-lessons-from-stripe-figma-and-more/",
+      "author": "Meka Asonye",
+      "level": 2
+    },
+    {
+      "title": "Your first 10 customers",
+      "type": "Docs",
+      "url": "https://stripe.com/guides/atlas/starting-sales",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "How to Get Startup Ideas",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/startupideas.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "Pricing low-touch SaaS",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/saas-pricing",
+      "author": "Patrick McKenzie",
+      "level": 2
+    },
+    {
+      "title": "Startup = Growth",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/growth.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "Do Things that Don't Scale",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/ds.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "What is a go-to-market strategy? A quick GTM guide | Stripe",
+      "type": "Docs",
+      "url": "https://stripe.com/resources/more/what-is-a-go-to-market-strategy-a-quick-gtm-guide-for-startups",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Strategy for Startups: Creating a Winning Startup Strategy | Stripe",
+      "type": "Docs",
+      "url": "https://stripe.com/resources/more/strategy-for-startups-a-guide-to-creating-a-winning-business-plan",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "The Playbook for Hiring the Right Marketer at the Right Time for Your Startup",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-playbook-for-hiring-the-right-marketer-at-the-right-time-for-your-startup/",
+      "author": "Maya Spivak",
+      "level": 2
+    },
+    {
+      "title": "Building a Deep Tech Company? Most Startup Advice Doesn’t Apply - Read This Instead",
+      "type": "Article",
+      "url": "https://review.firstround.com/building-a-deep-tech-company-most-startup-advice-doesnt-apply-read-this-instead/",
+      "author": "Celine Halioua",
+      "level": 2
+    },
+    {
+      "title": "The Simple Rules That Could Transform How You Launch Your Product",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-simple-rules-that-could-transform-how-you-launch-your-product/",
+      "author": "Brenden Mulligan",
+      "level": 2
+    },
+    {
+      "title": "Pricing Lessons from Working with 30+ Seed and Series A B2B Startups",
+      "type": "Article",
+      "url": "https://review.firstround.com/pricing-lessons-from-working-with-30-seed-and-series-a-b2b-startups/",
+      "author": "Gaffney",
+      "level": 2
+    },
+    {
+      "title": "The Price is Right: Essential Tips for Nailing Your Pricing Strategy",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-price-is-right-essential-tips-for-nailing-your-pricing-strategy/",
+      "author": "Patrick Campbell",
+      "level": 2
+    },
+    {
+      "title": "Don't Leave Money on the Table with This Crash Course in Pricing",
+      "type": "Article",
+      "url": "https://review.firstround.com/dont-leave-money-on-the-table-with-this-crash-course-in-pricing/",
+      "author": "Alex Rampell",
+      "level": 2
+    },
+    {
+      "title": "The Secret to a Great Planning Process - Lessons from Airbnb and Eventbrite",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-secret-to-a-great-planning-process-lessons-from-airbnb-and-eventbrite/",
+      "author": "Lenny Rachitsky and Nels Gilbreth",
+      "level": 2
+    },
+    {
+      "title": "Designing Your Sales Stack so that Customers Come to You",
+      "type": "Article",
+      "url": "https://review.firstround.com/designing-your-sales-stack-so-that-customers-come-to-you/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Here’s What You Can Really Expect When Pitching Your Seed-Stage Startup at a VC Partner Meeting",
+      "type": "Article",
+      "url": "https://review.firstround.com/heres-what-you-can-really-expect-when-pitching-your-seed-stage-startup-at-a-vc-partner-meeting/",
+      "author": "Liz Wessel",
+      "level": 2
+    },
+    {
+      "title": "Lecture 11: From Passion to Idea or Technology",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-11/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 12: What Makes a Business",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-12/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Vercel’s Path to Product-Market Fit — From Open-Source Project to Billion-Dollar Business",
+      "type": "Article",
+      "url": "https://review.firstround.com/vercels-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "OAuth 2.1 Flows | Supabase Docs",
+      "type": "Docs",
+      "url": "https://supabase.com/docs/guides/auth/oauth-server/oauth-flows",
+      "author": "Supabase",
+      "level": 3
+    },
+    {
+      "title": "Replit’s Path to Product-Market Fit — The $1 Billion Side Project",
+      "type": "Article",
+      "url": "https://review.firstround.com/replits-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "GitHub - aws-samples/aws-saas-factory-ref-solution-serverless-saas · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/aws-samples/aws-saas-factory-ref-solution-serverless-saas",
+      "author": "AWS",
+      "level": 3
+    },
+    {
+      "title": "How Zapier Pulled Off Its One-and-Done Approach to Fundraising",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-zapier-pulled-off-its-one-and-done-approach-to-fundraising/",
+      "author": "Wade Foster",
+      "level": 2
+    },
+    {
+      "title": "Build Your User Base with These Human Behavior Hacks",
+      "type": "Article",
+      "url": "https://review.firstround.com/build-your-user-base-with-these-human-behavior-hacks/",
+      "author": "Cindy Alvarez",
+      "level": 2
+    },
+    {
+      "title": "A 3X Founder's Guide to Intellectual Honesty",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-uncomfortable-truth-a-3x-founders-guide-to-intellectual-honesty/",
+      "author": "Bob Moore",
+      "level": 2
+    },
+    {
+      "title": "The Story Behind Owner’s Pivots to a Billion-Dollar Business",
+      "type": "Article",
+      "url": "https://review.firstround.com/owners-path-to-product-market-fit/",
+      "author": "Adam Guild",
+      "level": 2
+    },
+    {
+      "title": "The First-Time Founder’s Guide to Learning Everything the Hard Way",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-first-time-founders-guide-to-learning-everything-the-hard-way/",
+      "author": "Steve El-Hage",
+      "level": 2
+    },
+    {
+      "title": "Drive Growth by Picking the Right Lane — A Customer Acquisition Playbook for Consumer Startups",
+      "type": "Article",
+      "url": "https://review.firstround.com/drive-growth-by-picking-the-right-lane-a-customer-acquisition-playbook-for-consumer-startups/",
+      "author": "Dan Hockenmaier and Lenny Rachitsky",
+      "level": 2
+    },
+    {
+      "title": "Webflow’s Path to Product-Market Fit — Lessons on Creating a Market with Rigorous Customer Empathy",
+      "type": "Article",
+      "url": "https://review.firstround.com/webflows-path-to-product-market-fit-lessons-on-creating-a-market-with-rigorous-customer-empathy/",
+      "author": "Bryant Chou",
+      "level": 2
+    },
+    {
+      "title": "Airtable's Path to Product-Market Fit — Building Horizontal Products",
+      "type": "Article",
+      "url": "https://review.firstround.com/airtables-path-to-product-market-fit-lessons-for-building-horizontal-products/",
+      "author": "Airtable",
+      "level": 2
+    },
+    {
+      "title": "X1's Path to Product-Market Fit — How the Consumer Credit Card Company Pulled off a Pandemic Pivot",
+      "type": "Article",
+      "url": "https://review.firstround.com/x1s-path-to-product-market-fit-how-the-consumer-credit-card-company-pulled-off-a-pandemic-pivot/",
+      "author": "X1",
+      "level": 2
+    },
+    {
+      "title": "WorkOS’ Path to Product-Market Fit — Why Your ‘Bad’ Idea Might Actually Be the Best One",
+      "type": "Article",
+      "url": "https://review.firstround.com/workos-path-to-product-market-fit/",
+      "author": "WorkOS",
+      "level": 2
+    },
+    {
+      "title": "Mastering the Art of the Outcome: How Guru Turned Customer Success Into a Company Cornerstone",
+      "type": "Article",
+      "url": "https://review.firstround.com/mastering-the-art-of-the-outcome-how-guru-turned-customer-success-into-a-company-cornerstone/",
+      "author": "Guru",
+      "level": 2
+    },
+    {
+      "title": "AppNexus' First Pitch — Before It Steered Around the Cloud to Win Big in AdTech",
+      "type": "Article",
+      "url": "https://review.firstround.com/appnexus-first-pitch-before-it-steered-around-the-cloud-to-win-big-in-adtech/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Kubecost’s Path to Product-Market Fit — How the Co-Founders Validated Their Idea with 100 Customer Conversations",
+      "type": "Article",
+      "url": "https://review.firstround.com/kubecosts-path-to-product-market-fit-how-the-co-founders-validated-their-idea-with-100-customer-conversations/",
+      "author": "Kubecost",
+      "level": 2
+    },
+    {
+      "title": "This 23-Year-Old Built and Sold His Startup While in School - Here’s How He Did It",
+      "type": "Article",
+      "url": "https://review.firstround.com/this-23-year-old-built-and-sold-his-startup-while-in-school-heres-what-made-the-difference/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "This Founder Built Startups in 2008, 2016 and 2018. Here’s What He’s Learned About Resiliency",
+      "type": "Article",
+      "url": "https://review.firstround.com/this-founder-built-startups-in-2008-2016-and-2018-heres-what-hes-learned-about-resiliency/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "How to Win as a First-Time Founder, a Drew Houston Manifesto",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-win-as-a-first-time-founder-a-drew-houston-manifesto/",
+      "author": "Drew Houston",
+      "level": 2
+    },
+    {
+      "title": "8 Product Hurdles Every Founder Must Clear — This PM-Turned-Founder Shares His Playbooks",
+      "type": "Article",
+      "url": "https://review.firstround.com/8-product-hurdles-every-founder-must-clear-this-pm-turned-founder-shares-his-playbooks/",
+      "author": "Ryan Glasgow",
+      "level": 2
+    },
+    {
+      "title": "How to Build and Scale Onboarding",
+      "type": "Article",
+      "url": "https://review.firstround.com/superhuman-onboarding-playbook/",
+      "author": "Gaurav Vohra",
+      "level": 2
+    },
+    {
+      "title": "How to Scale Your Product from Figma's CPO",
+      "type": "Article",
+      "url": "https://review.firstround.com/lessons-in-product-scaling-and-storytelling-from-figmas-cpo/",
+      "author": "Yuhki Yamashita",
+      "level": 2
+    },
+    {
+      "title": "Test your Billing integration | Stripe Documentation",
+      "type": "Docs",
+      "url": "https://docs.stripe.com/billing/testing",
+      "author": "Stripe",
+      "level": 3
+    },
+    {
+      "title": "Using webhooks with subscriptions | Stripe Documentation",
+      "type": "Docs",
+      "url": "https://docs.stripe.com/billing/subscriptions/webhooks",
+      "author": "Stripe",
+      "level": 3
+    },
+    {
+      "title": "Subscription schedules | Stripe Documentation",
+      "type": "Docs",
+      "url": "https://docs.stripe.com/billing/subscriptions/subscription-schedules",
+      "author": "Stripe",
+      "level": 3
+    },
+    {
+      "title": "Auth Hooks | Supabase Docs",
+      "type": "Docs",
+      "url": "https://supabase.com/docs/guides/auth/auth-hooks",
+      "author": "Supabase",
+      "level": 3
+    },
+    {
+      "title": "To Learn a New Market, Start by Building Your Product — Tactics From a Twitter PM Turned Healthcare Founder",
+      "type": "Article",
+      "url": "https://review.firstround.com/to-learn-a-new-market-start-by-building-your-product/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Founder’s Guide to Building a V1 of Customer Success",
+      "type": "Article",
+      "url": "https://review.firstround.com/founders-guide-building-customer-success/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Guideline's Path to Product-Market Fit — The Early Decisions That Powered Its Acquisition by Gusto",
+      "type": "Article",
+      "url": "https://review.firstround.com/guidelines-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Applied Intuition’s Path to Product-Market Fit — The $15B Founder’s Formula for a Winning Company",
+      "type": "Article",
+      "url": "https://review.firstround.com/applied-intuitions-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Canva’s Path to Product-Market Fit — How a Two-Hour Founder Date Led To a $42B Design Platform",
+      "type": "Article",
+      "url": "https://review.firstround.com/canvas-path-to-product-market-fit-2/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "When Should You Stop Clinging to Product and Hire Your First PM? Advice From a Founder and CPO",
+      "type": "Article",
+      "url": "https://review.firstround.com/when-to-hire-your-first-pm/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Mercury’s Path to Product-Market Fit — Do the Hard Part First",
+      "type": "Article",
+      "url": "https://review.firstround.com/mercurys-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "21 Ways To Shore Up Your Customer Success Org",
+      "type": "Article",
+      "url": "https://review.firstround.com/21-ways-to-shore-up-your-customer-success-org/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Most Common Go-to-Market Questions This Expert Gets from Early Founders",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-most-common-go-to-market-questions-from-founders/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Startup’s Guide to Customer Advocacy: How to Get Closer to Your Champions",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-startups-guide-to-customer-advocacy-how-to-get-closer-to-your-champions/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Between Sales and Product: Building Out Self-Serve and Customer Experience at Notion & Dropbox",
+      "type": "Article",
+      "url": "https://review.firstround.com/between-sales-and-product--building-out-self-serve-and-customer-experience-at-notion-and-dropbox/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Linear’s Path to Product-Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/linears-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Clay’s Path to Product-Market Fit — A 7-Year 'Overnight Success'",
+      "type": "Article",
+      "url": "https://review.firstround.com/clays-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Finding Language/Market Fit: How to Make Customers Feel Like You’ve Read Their Minds",
+      "type": "Article",
+      "url": "https://review.firstround.com/finding-language-market-fit-how-to-make-customers-feel-like-youve-read-their-minds/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Organisations and hypergrowth",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/organizations-and-hypergrowth",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Starting your fundraising pitch deck",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/pitchdeck",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Pitching your early-stage startup",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/pitching",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Building your startup's finance team",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/building-your-finance-team",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Optimising customer sign-up and sign-in",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/optimize-your-customer-sign-up-and-sign-in-experience",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Investor Herd Dynamics",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/herd.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "How to Convince Investors",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/convince.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "High Resolution Fundraising",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/hiresfund.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "How to Be an Angel Investor",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/angelinvesting.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "A Fundraising Survival Guide",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/fundraising.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "The Hacker's Guide to Investors",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/guidetoinvestors.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "How to Present to Investors",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/investors.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "How to Build for a Market That Doesn’t Exist Yet — Braze’s Path to Product-Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/brazes-path-to-pmf/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Growth at All Costs is Perilous — This is How to Scale Sales Sustainably",
+      "type": "Article",
+      "url": "https://review.firstround.com/growth-at-all-costs-is-perilous-this-is-how-to-scale-sales-sustainably/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Start Up on the Right Foot — Build a Customer Advisory Board",
+      "type": "Article",
+      "url": "https://review.firstround.com/start-up-on-the-right-foot-build-a-customer-advisory-board/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Here are the Scripts for Sales Success — Emails, Calls and Demos That Close Deals",
+      "type": "Article",
+      "url": "https://review.firstround.com/here-are-the-scripts-for-sales-success-emails-calls-and-demos-that-close-deals/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Anatomy of the Perfect Sales Hiring Process",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-anatomy-of-the-perfect-sales-hiring-process/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "To Build An Amazing Sales Team, Start Here First",
+      "type": "Article",
+      "url": "https://review.firstround.com/to-build-an-amazing-sales-team-start-here-first/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Looking to Scale Your Sales? Seven Bullets to Dodge",
+      "type": "Article",
+      "url": "https://review.firstround.com/looking-to-scale-your-sales-seven-bullets-to-dodge/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Inside Story of How This Startup Turned a 216-Word Pitch Email into a $2.6 Billion Acquisition",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-inside-story-of-how-this-startup-turned-a-216-word-pitch-email-into-a-2-6-billion-acquisition/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Gong's Path to Product-Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/gongs-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Step-by-Step Fundraising Tactics from the NYC Legend Who Raised $750M",
+      "type": "Article",
+      "url": "https://review.firstround.com/step-by-step-fundraising-tactics-from-the-nyc-legend-who-raised-750m/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Fundraising Wisdom That Helped Our Founders Raise $18B in Follow-On Capital",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-fundraising-wisdom-that-helped-our-founders-raise-18b-in-follow-on-capital/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "You Aren't Getting the Most Out of Your Investors — This is How to Start",
+      "type": "Article",
+      "url": "https://review.firstround.com/you-arent-getting-the-most-out-of-your-investors-this-is-how-to-start/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "How to Launch Your Startup Out of Stealth, from Figma's First Marketer",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-launch-your-startup-out-of-stealth/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "9 Essential Skills for Marketing You Need on Your Resume",
+      "type": "Article",
+      "url": "https://review.firstround.com/9-marketing-skills-startups-want-on-their-teams/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Why Startup Marketers Should Be Diagnosticians",
+      "type": "Article",
+      "url": "https://review.firstround.com/why-startup-marketers-should-be-diagnosticians-advice-from-stripe-and-openais-first-marketing-hire/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "How Notion Does Marketing: A Deep-Dive Into its Community, Influencers & Growth Playbooks",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-notion-does-marketing-a-deep-dive-into-its-community-influencers-growth-playbooks/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "How to Build an Iconic Brand Without Breaking the Bank — This Founder's Formula for Early Marketing",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-build-an-iconic-brand-without-breaking-the-bank/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "A Founder’s Framework for Understanding Performance vs. Brand Marketing for Your Startup",
+      "type": "Article",
+      "url": "https://review.firstround.com/a-founders-framework-for-understanding-performance-vs-brand-marketing/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "How Did Slack Grow So Fast? Inside the Epic Launch Strategy",
+      "type": "Article",
+      "url": "https://review.firstround.com/from-0-to-1b-slacks-founder-shares-their-epic-launch-strategy/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Drew Houston’s Morph from Hacker to Hyper-Growth CEO",
+      "type": "Article",
+      "url": "https://review.firstround.com/drew-houstons-morph-from-hacker-to-hyper-growth-ceo/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "dbt Labs' Path to Product-Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/dbt-labs-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "GOAT’s Path to Product-Market Fit — How a Fake Sneaker Sparked a $4B Idea",
+      "type": "Article",
+      "url": "https://review.firstround.com/goats-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Pilot’s Path to Product-Market Fit — Three-Peat Founders on Picking the Right Team and the Right Market",
+      "type": "Article",
+      "url": "https://review.firstround.com/pilots-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Shippo’s Path to Product-Market Fit — The Upside of Being Industry Outsiders",
+      "type": "Article",
+      "url": "https://review.firstround.com/shippos-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Live Tinted’s Path to Product Market Fit: How to Build a Loyal and Passionate Community Before You Even Have a Brand",
+      "type": "Article",
+      "url": "https://review.firstround.com/live-tinteds-path-to-product-market-fit-how-to-build-a-loyal-and-passionate-community-before-you-even-have-a-brand/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Productboard’s Path to Product-Market Fit — Building a Unicorn Company with Lean Startup Principles",
+      "type": "Article",
+      "url": "https://review.firstround.com/productboards-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Material Security’s Path to Product-Market Fit — Find Your Winning Idea by Selling Products That Don’t Exist Yet",
+      "type": "Article",
+      "url": "https://review.firstround.com/material-securitys-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Zūm’s Path to Product-Market Fit — How The Student Transportation Company Found Product-Market Fit Twice",
+      "type": "Article",
+      "url": "https://review.firstround.com/zums-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Alma’s Path to Product-Market Fit — How to Pivot and Succeed as a Solo Non-Technical Founder",
+      "type": "Article",
+      "url": "https://review.firstround.com/almas-path-to-product-market-fit---8212--how-to-pivot-and-succeed-as-a-solo-non-technical-founder/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Binti’s Path to Product-Market Fit — Lessons in Immersive User Research",
+      "type": "Article",
+      "url": "https://review.firstround.com/bintis-path-to-product-market-fit---8212--lessons-in-immersive-user-research/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Maven's Path to Product-Market Fit — Lessons for Leveraging Community in the Early Days",
+      "type": "Article",
+      "url": "https://review.firstround.com/mavens-path-to-product-market-fit-lessons-for-leveraging-community-in-the-early-days/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Why old-school sales work still wins in the AI era",
+      "type": "Article",
+      "url": "https://review.firstround.com/why-old-school-sales-work-still-wins-in-the-ai-era-graham-moreno-head-of-gtm-parallel/",
+      "author": "First Round Review",
+      "level": 2
+    }
+  ]
+}

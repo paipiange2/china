@@ -1,0 +1,2888 @@
+{
+  "skill": "Image Prompting & Midjourney",
+  "resources": [
+    {
+      "title": "FREE AI Tools To Create Videos & Images 😳🔥 (Full Beginner Tutorial 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TtD3J57c-bU",
+      "level": 1,
+      "author": "Wokobucci coach"
+    },
+    {
+      "title": "Diffusion Models Course - Unit 1: An Introduction to Diffusion Models",
+      "type": "Course",
+      "url": "https://github.com/huggingface/diffusion-models-class/tree/main/unit1",
+      "level": 1,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "AI System Design Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S6jy0T85DFs",
+      "level": 1,
+      "author": "codebasics"
+    },
+    {
+      "title": "Design a Real Agentic AI System (Step by Step) - Demo to Production",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZIAzZtKWmbI",
+      "level": 1,
+      "author": "Applied with AI - Sanjay Kumar"
+    },
+    {
+      "title": "Diffusion Models Course - Unit 4: Going Further with Diffusion Models",
+      "type": "Course",
+      "url": "https://github.com/huggingface/diffusion-models-class/tree/main/unit4",
+      "level": 1,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "FULL Course On Surviving AI Graphic Design ♛",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DexSdZxisz8",
+      "level": 1,
+      "author": "Satori Graphics"
+    },
+    {
+      "title": "How Diffusion Models Work",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/diffusion-models",
+      "level": 1
+    },
+    {
+      "title": "Hugging Face Diffusion Models Course",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/diffusion-course/unit0/1",
+      "level": 1,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Prompt Engineering for Vision Models",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/prompt-engineering-for-vision-models",
+      "level": 1
+    },
+    {
+      "title": "How to Edit a Video from Start to Finish (Beginner Friendly) I Descript",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g2hehRIcdgA",
+      "level": 1,
+      "author": "Descript"
+    },
+    {
+      "title": "How to avoid AI detectors #carterpcs #tech #techtok #techfacts #ai #chatgpt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-7-9g2BU1C4",
+      "level": 1,
+      "author": "CarterPCs"
+    },
+    {
+      "title": "Claude Design 2.0 is Unbelievably Good (Master it in 17 min)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6JkQlMufzGE",
+      "level": 1,
+      "author": "Ben AI"
+    },
+    {
+      "title": "How to Make Realistic AI Images of Yourself using your Picture | Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eT5IYPxx1ac",
+      "level": 1,
+      "author": "Mobec Media"
+    },
+    {
+      "title": "Start a Record Label With AI for Under $100 (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zwDdKAnEZ_0",
+      "level": 1,
+      "author": "AI Music Business"
+    },
+    {
+      "title": "Best AI Tools for Design : The FULL GUIDE For Beginners (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tUsTsCVbr2Y",
+      "level": 1,
+      "author": "Hostinger Academy"
+    },
+    {
+      "title": "Google Flow AI Tutorial | Create Satisfying Miniature Art Videos with Just 3 Prompts (step by step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fLYqspPVmkA",
+      "level": 1,
+      "author": "3z Visuals"
+    },
+    {
+      "title": "How to Make a Full AI Music Video From ONE Single Image",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VYnvgau76s0",
+      "level": 1,
+      "author": "Isa does AI"
+    },
+    {
+      "title": "DeepL AI Tutorial 2026 | Translate Smarter with AI (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6VK2QAoNJPU",
+      "level": 1,
+      "author": "AI Mastery Studio"
+    },
+    {
+      "title": "Revit + AI Tutorial – Generate System Families from Image",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xJoHgjJ4kG4",
+      "level": 1,
+      "author": "BIM Pure"
+    },
+    {
+      "title": "Image to Video AI | Step-by-Step Beginners Tutorial (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_R9Q5zXmbec",
+      "level": 1,
+      "author": "AI Discovery"
+    },
+    {
+      "title": "The Power of Chat with the Codex (Ultimate Beginners Guide Part 8)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aGz7ssbT-i4",
+      "level": 1,
+      "author": "novelcrafter"
+    },
+    {
+      "title": "No Face, No Paid Tools: My Full Strategy to Start YouTube in 2027 With Muse AI FULL COURSE (FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tF1niSQbjSc",
+      "level": 1,
+      "author": "SHAHG"
+    },
+    {
+      "title": "80 Art Styles You Can Generate with ChatGPT-4o (AI Image Prompts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XAudCD4NgkI",
+      "level": 1,
+      "author": "AI2Play"
+    },
+    {
+      "title": "Master the ULTIMATE AI GRAPHIC DESIGN Tool! (Full Kittl AI Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rktHSL9rXaM",
+      "level": 1,
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "AI Image Generation Course (MASTER CLASS) - How to Write PERFECT AI Prompts for AI Image Generators",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MlvoT8G5i1I",
+      "level": 1,
+      "author": "MaxonShire"
+    },
+    {
+      "title": "How to Unblur Any Blurry Image with AI in 5 Seconds (FREE 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dfz3KbURmmw",
+      "level": 1,
+      "author": "FutureScope 2.0"
+    },
+    {
+      "title": "How to Unblur Images and Videos in Grok AI (2026 Step by Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I66ztjudVOA",
+      "level": 1,
+      "author": "Tutorialytics"
+    },
+    {
+      "title": "How to Create a Before & After Exterior Renovation Image with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kirztk_x0qQ",
+      "level": 1,
+      "author": "Ideal House AI"
+    },
+    {
+      "title": "Generate Exterior Design Concepts for a House | AI House Design Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2dd_im2OVB0",
+      "level": 1,
+      "author": "KENBY AI"
+    },
+    {
+      "title": "Make AI Covers of ANY Artist for FREE (RVC & Replay Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7yo1usJyXs0",
+      "level": 1,
+      "author": "SadPipo"
+    },
+    {
+      "title": "guided-diffusion",
+      "type": "Repo",
+      "url": "https://github.com/openai/guided-diffusion",
+      "level": 1,
+      "author": "openai"
+    },
+    {
+      "title": "How to Write Great Prompts for AI Image Generators",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6RAStep_3OI",
+      "level": 1,
+      "author": "Learn With Shopify"
+    },
+    {
+      "title": "Don't Write Prompts! Extract Them from Images using Windows & ChatGPT AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J6M6LC0Ao3I",
+      "level": 1,
+      "author": "Desire"
+    },
+    {
+      "title": "How to Create Stunning Designs Using AI | Free AI Tools Tutorial for Beginners (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W4DwgOw1hw8",
+      "level": 1,
+      "author": "BIG JOHNAB"
+    },
+    {
+      "title": "Graphic Designs Using AI | Free AI Tools Tutorial for Beginners (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CZUFrpGAqN8",
+      "level": 1,
+      "author": "Joseph Sunday"
+    },
+    {
+      "title": "I Designed a Dress Using AI… Then Created the Full Tech Pack",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6p6FzPeBhyw",
+      "level": 1,
+      "author": "Alice Oluyitan"
+    },
+    {
+      "title": "How to beat AI as a graphic designer 🤟🏼",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6plZeodORCQ",
+      "level": 1,
+      "author": "Will Paterson"
+    },
+    {
+      "title": "I Tried Fully Automating My Sound Design With AI (Raw Results)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zWIoico4DiE",
+      "level": 1,
+      "author": "Vlad Sateev"
+    },
+    {
+      "title": "I Used Claude to Design Better App Icons (Free Prompt Inside)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xzPL9pOR1qE",
+      "level": 1,
+      "author": "Airbridge"
+    },
+    {
+      "title": "A Demo of AI Design Tools | homedesigns.ai Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wCy3LuCZCZc",
+      "level": 1,
+      "author": "HomeDesignsAI"
+    },
+    {
+      "title": "wuyoscar/gpt_image_2_skill",
+      "type": "Repo",
+      "url": "https://github.com/wuyoscar/gpt_image_2_skill",
+      "level": 1,
+      "author": "wuyoscar"
+    },
+    {
+      "title": "sd-webui-prompt-all-in-one",
+      "type": "Repo",
+      "url": "https://github.com/Physton/sd-webui-prompt-all-in-one",
+      "level": 1,
+      "author": "Physton"
+    },
+    {
+      "title": "altryne/awesome-ai-art-image-synthesis",
+      "type": "Repo",
+      "url": "https://github.com/altryne/awesome-ai-art-image-synthesis",
+      "level": 1,
+      "author": "altryne"
+    },
+    {
+      "title": "From Sketch to AI Art: My Workflow With Adobe Firefly's Image Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LQAoVppCDY4",
+      "level": 2,
+      "author": "Yes I'm a Designer"
+    },
+    {
+      "title": "EASY Amazon Side Hustle Selling Ai Coloring Books (HOW TO START NOW)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2TnzXTzJ-N4",
+      "level": 2,
+      "author": "Baddie In Business"
+    },
+    {
+      "title": "How to Design a Brand Identity from Start to Finish in 2027 (Using AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aj6x7KLSywc",
+      "level": 2,
+      "author": "Jack Watson"
+    },
+    {
+      "title": "ChatGPT Image Generator Tutorial (Exact Prompts I Use)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EqEdnI3B23g",
+      "level": 2,
+      "author": "Jake Dawson"
+    },
+    {
+      "title": "Nano Banana 3 Just Changed Image Editing Forever (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RXMeuMluDU4",
+      "level": 2,
+      "author": "9x"
+    },
+    {
+      "title": "How to Use ChatGPT Image Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c8_fwGEQoUQ",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "How To Make AI Cartoon Animation Videos with Seedance 2.6 & Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gZP1wMuvpfg",
+      "level": 2,
+      "author": "Dan Kieft"
+    },
+    {
+      "title": "Nano Banana 3 Just KILLED Photoshop (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Mu7AoGCYBY",
+      "level": 2,
+      "author": "CyberJungle"
+    },
+    {
+      "title": "How to Make Consistent AI Characters for FREE with Nano Banana 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b1QgUBly5eA",
+      "level": 2,
+      "author": "CyberJungle"
+    },
+    {
+      "title": "How to Create the Most Realistic AI Images Possible",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gEHe1-1futI",
+      "level": 2,
+      "author": "Curious Refuge"
+    },
+    {
+      "title": "How to Use Nano Banana 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RUnmuAvYsqM",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Quick Tutorial: Ideogram Character Consistency from One Image",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ncwXwv2fVz8",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "The ULTIMATE Beginners Guide to Midjourney in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vUj4VNXXC1c",
+      "level": 2,
+      "author": "Future Tech Pilot"
+    },
+    {
+      "title": "How to Use Midjourney for Beginners in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xoZG5WQbgMw",
+      "level": 2,
+      "author": "The AI Advantage"
+    },
+    {
+      "title": "How to Design a $10,000 Brand with Google's Nano Banana AI (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=woE-5gO6alM",
+      "level": 2,
+      "author": "Build Great Products"
+    },
+    {
+      "title": "New to Midjourney? Get started with tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLlrmt-IxxiYjZ63LZ7DvjpKLjlVw5SSHK",
+      "level": 2,
+      "author": "Midjourney"
+    },
+    {
+      "title": "AI Branding Workflow: How to Create a Brand Identity with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zcv-ukngMV8",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "How to Make Full Cartoon Animation Stories With FREE AI (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T9dfP6bC2RY",
+      "level": 2,
+      "author": "Africa Amaze"
+    },
+    {
+      "title": "How to Make Studio-Quality Cartoons with AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zxBglN9b82U",
+      "level": 2,
+      "author": "Jack Vs. AI"
+    },
+    {
+      "title": "How to Make Animated Cartoon Videos with AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9l8LCZBDaiE",
+      "level": 2,
+      "author": "Youri van Hofwegen"
+    },
+    {
+      "title": "How to Make & Edit Images with ChatGPT for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JKQCWSVqNYc",
+      "level": 2,
+      "author": "The AI Advantage"
+    },
+    {
+      "title": "How to Make Images with ChatGPT for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bocO2GIPAdc",
+      "level": 2,
+      "author": "Aga Murdoch | AI Training"
+    },
+    {
+      "title": "ChatGPT Image Prompt Formula for Generating Great AI images (beginner friendly!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hB6ki9zzsF0",
+      "level": 2,
+      "author": "Aga Murdoch | AI Training"
+    },
+    {
+      "title": "Nano Banana AI Tutorial | How to Use Google’s Free Tool (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lfE-csUyPF4",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "ULTIMATE NANO BANANA TUTORIAL: 15 PROMPT TECHNIQUES",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nnlgMpyq-j0",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "How to Use Leonardo AI for FREE | Best Free AI Tools to Create Art #ai #aitools #leonardoai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j3oXl5AtTP4",
+      "level": 2,
+      "author": "Alamin"
+    },
+    {
+      "title": "Midjourney OMNI-REFERENCE Complete Guide (2025): Consistent Characters, Objects, Scenes | V7 Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RpSBVIVCPOs",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How To Use Nano Banana AI (EASY TUTORIAL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lUahfloeI9Y",
+      "level": 2,
+      "author": "Taylor Bay Studios"
+    },
+    {
+      "title": "Google Nano Banana Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q9dcZ51EEu0",
+      "level": 2,
+      "author": "Learn With Shopify"
+    },
+    {
+      "title": "Nano Banana 3 in Google Flow: Full Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x1xeJlcFaE0",
+      "level": 2,
+      "author": "AI2Play"
+    },
+    {
+      "title": "ChatGPT Images 2 Tutorial For Beginners (With New Tips And Tricks)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0BMUI061vAQ",
+      "level": 2,
+      "author": "TheAIGRID"
+    },
+    {
+      "title": "Get BETTER Midjourney Results: 4 Parameters to Master First | Beginner's Guide 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fSipjkYAMCA",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to Use Midjourney: Complete Beginner's Guide 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y1ehHKMVsSM",
+      "level": 2,
+      "author": "How to Digital"
+    },
+    {
+      "title": "15 Ways to Use Nano Banana Pro: How to Use Google's Best AI Image Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JDErfeSMfcM",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "Ultimate Nano Banana Pro Guide 2026: How to Use Gemini 3 Image AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZCw325FiS78",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "Best AI Logo Generator: How to Make Logo With AI (2026 Comparison)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JK5Mr9z4hvM",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "ChatGPT Image 2.0 Tutorial & Best Use Cases",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pJWjSBx9i3I",
+      "level": 2,
+      "author": "The Cutting Edge School"
+    },
+    {
+      "title": "How to Create Any Design Using AI (Flyers, Posters & More)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gwWbh46SSwk",
+      "level": 2,
+      "author": "BIG JOHNAB and JOHNAB COMPANY"
+    },
+    {
+      "title": "10 INSANE ways to Use Nano Banana Pro with GOOGLE EARTH: (Full Guide) Real World Locations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dEDtEmvwqyE",
+      "level": 2,
+      "author": "Urban Decoders"
+    },
+    {
+      "title": "How To Create Amazing Flyer Designs With Claude AI in Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TZ9LUI-xRgE",
+      "level": 2,
+      "author": "BIG JOHNAB"
+    },
+    {
+      "title": "How to Make Professional Posters Using AI for FREE (2026 Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R-XG85X0jzE",
+      "level": 2,
+      "author": "Qtro Edits"
+    },
+    {
+      "title": "How to Use the Nano Banana 3 AI Image Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VZTSYxsElbc",
+      "level": 2,
+      "author": "Alexander Führen"
+    },
+    {
+      "title": "Nano Banana 3 Tutorial | Here's Everything You Can Do with Nano Banana 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qrYdVIPq73k",
+      "level": 2,
+      "author": "Tasia Custode"
+    },
+    {
+      "title": "ULTIMATE GPT IMAGE 1.5 TUTORIAL: 15 PROMPT TECHNIQUES",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QT1nMo-QMDQ",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "How to design a logo with AI in under an hour",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i8EKGw8x5sc",
+      "level": 2,
+      "author": "Mahdi Farra"
+    },
+    {
+      "title": "How to Use Nano Banana 3 Better Than 99% of People (Claude Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=57aaWByeTcs",
+      "level": 2,
+      "author": "Duncan Rogoff | Learn Claude Code"
+    },
+    {
+      "title": "How to Use GPT Image 2 Better Than 99% of People",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q2dlWXrXVO0",
+      "level": 2,
+      "author": "Artturi Jalli"
+    },
+    {
+      "title": "How To Create Hyper-Realistic AI Images with Nano Banana Pro (Full Breakdown)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_D-7SamsJdY",
+      "level": 2,
+      "author": "Miko"
+    },
+    {
+      "title": "FULL Nano Banana 2.1 Tutorial: How to Use Google's AI Image Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=os6UjJXo0p8",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "🔥 ChatGPT Image Generator Just Got WAY Better - Full Images 2.5 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4AYlIbBL-X8",
+      "level": 2,
+      "author": "Alicia Lyttle"
+    },
+    {
+      "title": "ChatGPT Images 2 for Architects Full Tutorial | Better than Midjourney?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fpdecvBRsOk",
+      "level": 2,
+      "author": "altArch"
+    },
+    {
+      "title": "AI Icon Generator Tutorial: How To Create Own Brand Icons with AI in Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5sshRbPY0fQ",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "GPT Image 2.5 Tutorial: How to Use ChatGPT Image Generator Like a PRO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iSkLZIGjo1c",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "How to Design a Brand with AI in 1 Day (Nano Banana 2 + Recraft V4)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jHDJA5RZ_0A",
+      "level": 2,
+      "author": "Joseph Chandler"
+    },
+    {
+      "title": "Midjourney CHARACTER Consistency | How to Use the Edit Model | 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BLIJVEV7IjE",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How To Design a Complete Brand Identity With AI (Best AI Logo Maker)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NBZAHaE5jQk",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "How to Make Eye Catching Posters with AI (No Design Skills)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JYr1ATQ_qwQ",
+      "level": 2,
+      "author": "Isa does AI"
+    },
+    {
+      "title": "Midjourney STYLE CREATOR Complete Guide | Create Custom SREF Codes | Tips & Methods",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V3Xj52XSxVI",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "This is how Midjourney really works 📸 explained step by step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2xh3cJ9h9DE",
+      "level": 2,
+      "author": "Felicia Simon"
+    },
+    {
+      "title": "Midjourney IMAGE PROMPTS | Blending, Textures, Poses & More | Complete Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=40j3xDVrxCI",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How To Create Hyper-Realistic AI Images with Nano Banana 3 (Full Breakdown)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kqxM48Tl1Eg",
+      "level": 2,
+      "author": "Miko"
+    },
+    {
+      "title": "SREF, Moodboard, or Personalization? Which Should YOU Use? | Midjourney Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zUnqo9__NBY",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to Design Sticker Packs with AI (Sell on Gumroad)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ired8dNP4Ks",
+      "level": 2,
+      "author": "Isa does AI"
+    },
+    {
+      "title": "How to Use Leonardo AI Blueprints for Product and Brand Marketing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KmZPv6QArr4",
+      "level": 2,
+      "author": "Blog With Ben"
+    },
+    {
+      "title": "Master Logo Design with AI in 10 Minutes (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dveTmeQTlBc",
+      "level": 2,
+      "author": "Brendan Jowett"
+    },
+    {
+      "title": "How to use Midjourney in minutes, step by step guide in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fuSukS4GAiU",
+      "level": 2,
+      "author": "AI Mind Revolution"
+    },
+    {
+      "title": "freestylefly/awesome-gpt-image-2",
+      "type": "Repo",
+      "url": "https://github.com/freestylefly/awesome-gpt-image-2/tree/main",
+      "level": 2,
+      "author": "freestylefly"
+    },
+    {
+      "title": "PicoTrex/Awesome-Nano-Banana-images",
+      "type": "Repo",
+      "url": "https://github.com/PicoTrex/Awesome-Nano-Banana-images/",
+      "level": 2,
+      "author": "PicoTrex"
+    },
+    {
+      "title": "Leonardo AI - Tutorial for Beginners in 12 MINUTES ! [ 2027 ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qvip3iHJRSI",
+      "level": 2,
+      "author": "Skills Factory"
+    },
+    {
+      "title": "How to Make AI Stickers to Sell on Etsy (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IMlsIcO0DRM",
+      "level": 2,
+      "author": "Hannah Ebeling"
+    },
+    {
+      "title": "Midjourney PERSONALIZATION Guide (2026) | Build Your Own Custom Profile | Beginner to Advanced",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=szmdhOiQnJg",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Ideogram AI Tutorial for Beginners (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0v2eXIAwTTk",
+      "level": 2,
+      "author": "Emma's Productivity Lab"
+    },
+    {
+      "title": "Midjourney AI - Tutorial for Beginners in 11 MINUTES ! [ 2027 ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=okF1oo2p-l4",
+      "level": 2,
+      "author": "Skills Factory"
+    },
+    {
+      "title": "Leonardo AI Beginner Tutorial 2026 (This CHANGES Visual Creation)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DXvuUPAFiQg",
+      "level": 2,
+      "author": "Tutorials with Jordan"
+    },
+    {
+      "title": "How to Use Google Nano Banana 3 in Gemini (Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=16tbSJ4Jk8s",
+      "level": 2,
+      "author": "TechPP"
+    },
+    {
+      "title": "Leonardo AI Tutorial For Beginners: Step-By-Step Image Creation Tutorial!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7u41U8_BKoY",
+      "level": 2,
+      "author": "Just Ask Jon"
+    },
+    {
+      "title": "Ideogram AI Tutorial for Beginners — Free AI Image Generator (Day 1) | Sandeep Ranjan | #ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7dIP7mnsrTk",
+      "level": 2,
+      "author": "Sandeep Ranjan"
+    },
+    {
+      "title": "How to Use Leonardo AI for Beginners (Complete Beginner's Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b5ZFU-hdre8",
+      "level": 2,
+      "author": "TECH WORLD"
+    },
+    {
+      "title": "Master Midjourney - Updated Beginner to Advanced Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hZv1KGDHW7c",
+      "level": 2,
+      "author": "Futurepedia"
+    },
+    {
+      "title": "Leonardo AI - Tutorial for Beginners in 12 MINS! [ FULL GUIDE 2025 ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xbUE56kmVl0",
+      "level": 2,
+      "author": "Skills Factory"
+    },
+    {
+      "title": "Master Google Nano Banana Pro (Hidden Features)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eqf_TT1g8ws",
+      "level": 2,
+      "author": "Rourke"
+    },
+    {
+      "title": "Poster Design using AI & Photoshop | AI Images & Design Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kor43lq8iCI",
+      "level": 2,
+      "author": "Abhishek Soni"
+    },
+    {
+      "title": "How to build a full brand identity with ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OxH88YDbKII",
+      "level": 2,
+      "author": "Nathan Hodgson"
+    },
+    {
+      "title": "Master Nano Banana Pro JSON Prompting – Complete Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oQf49nMdo44",
+      "level": 2,
+      "author": "The School of Digital Marketing"
+    },
+    {
+      "title": "How To Create Amazing Stickers Using AI (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q6D6fz5a3nA",
+      "level": 2,
+      "author": "Kittl"
+    },
+    {
+      "title": "Ultimate Nano Banana 3 Tutorial: How to Use Gemini’s AI Image Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sah3evnmet0",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "How to Use an AI Logo Generator: Create Stunning Logos with Recraft V4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oiTxyBVbTis",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "How to Use ChatGPT Images 2.5 for Free? | Best AI Image Generator New Update!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GI5vjIeQxJ8",
+      "level": 2,
+      "author": "HitPaw"
+    },
+    {
+      "title": "Make Logo Design using Ai - FREE AI Logo Generator Tutorial 2026 | AI Logo Design Without Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i0xGC3lCizo",
+      "level": 2,
+      "author": "Frame Tv art 4K"
+    },
+    {
+      "title": "How to Use GPT Image 2.5 Like a Pro (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0PGxnwSqA9M",
+      "level": 2,
+      "author": "Artturi Jalli"
+    },
+    {
+      "title": "Massive 350+ Nano Banana Styles With Prompts (Ultimate Style Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4b84Qgg6QUU",
+      "level": 2,
+      "author": "Unhack Ai"
+    },
+    {
+      "title": "From AI Logo Idea to Vector Logo (Complete Adobe Firefly + Illustrator Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r55-UW8S7Gk",
+      "level": 2,
+      "author": "Skillademia"
+    },
+    {
+      "title": "NEW Ideogram Print On Demand Studio! Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FXogaWigxuA",
+      "level": 2,
+      "author": "Detour Shirts"
+    },
+    {
+      "title": "How to Recreate Any Image Style in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TSHTbY4XnrI",
+      "level": 2,
+      "author": "Ben Attanasio"
+    },
+    {
+      "title": "How to Create Consistent AI Clipart with Midjourney V8.2 | New Edit Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZT0NNkiVmS4",
+      "level": 2,
+      "author": "Diana Serra"
+    },
+    {
+      "title": "How to Create Professional Poster Style Images using ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2GkcIJKhSTQ",
+      "level": 2,
+      "author": "Danzy Design and Marketing"
+    },
+    {
+      "title": "How to Create a Brand Identity with AI (Kittl Creative Agent Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XcLaR7ao5UU",
+      "level": 2,
+      "author": "Mariana Montoya"
+    },
+    {
+      "title": "I Built an Entire Brand with Lovart AI — Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qinqCxMH-ys",
+      "level": 2,
+      "author": "MiladiCode"
+    },
+    {
+      "title": "How to Use Midjourney Character Reference to Keep the Same Face 2026 | Complete Working Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=31kLFQpR32Y",
+      "level": 2,
+      "author": "Funded Frog"
+    },
+    {
+      "title": "How To Generate AI Art Free Krea (Quick Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7lt7ChXOOkw",
+      "level": 2,
+      "author": "Harry Helps You"
+    },
+    {
+      "title": "How To Create A Professional Brand Kit In 5 Mins With AI 2026 (Lovart Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vLmyEKH6fGA",
+      "level": 2,
+      "author": "Glowithgia"
+    },
+    {
+      "title": "ChatGPT Image 2 Demo + Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tOCuN6Ejk-E",
+      "level": 2,
+      "author": "Excelerator"
+    },
+    {
+      "title": "Ideogram AI Text to Image Generator - Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QBgH8o6BoOE",
+      "level": 2,
+      "author": "AI Duniya with Nirdesh"
+    },
+    {
+      "title": "How To Create Long AI Cartoon With HappyWan",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JYc997sZGi0",
+      "level": 2,
+      "author": "Mira AI"
+    },
+    {
+      "title": "How to Use Ideogram AI to Generate Images & Characters 2026 (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cmm_n7ELXao",
+      "level": 2,
+      "author": "Emma's Productivity Lab"
+    },
+    {
+      "title": "How To Create Logos In Ideogram (2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=afGVl8RIR30",
+      "level": 2,
+      "author": "Harry Helps You"
+    },
+    {
+      "title": "Midjourney (Tutorial) 2026: Easily generate images & videos and much more!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Hbs-MAKTOU",
+      "level": 2,
+      "author": "Simon"
+    },
+    {
+      "title": "How to use IDEOGRAM AI for creating logos in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T-MzWCzbOXs",
+      "level": 2,
+      "author": "McClair Tech Guides"
+    },
+    {
+      "title": "How To Use Character Reference In Midjourney [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eHJ7VHoeGRQ",
+      "level": 2,
+      "author": "AJ Tech Tutorials"
+    },
+    {
+      "title": "How To Get Consistent Images In Midjourney [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WjkdA2PnGjc",
+      "level": 2,
+      "author": "AJ Tech Tutorials"
+    },
+    {
+      "title": "Ideogram AI Tutorial 2026 | Create Stunning AI Images & Designs Easily",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DhH236cwQlQ",
+      "level": 2,
+      "author": "Akash Designer 1.0"
+    },
+    {
+      "title": "Ideogram Vector 1.0: How to Make Editable SVG Logos From a Prompt or Image (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_fENrvfyXzA",
+      "level": 2,
+      "author": "Day One AI"
+    },
+    {
+      "title": "Midjourney AI Tutorial: How to Use Midjourney to Create Stunning Art",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9WVZbitXbck",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "How to Use AI in Illustrator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EGZ6biu5_4g",
+      "level": 2,
+      "author": "Bring Your Own Laptop"
+    },
+    {
+      "title": "Master The Ultimate Nano Banana Prompt Formula (Beginners Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KXYAji7-2wk",
+      "level": 2,
+      "author": "Taylor Bay Studios"
+    },
+    {
+      "title": "How to Make & Edit Images with Nano Banana for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-Yq1Yi0MpDQ",
+      "level": 2,
+      "author": "The AI Advantage"
+    },
+    {
+      "title": "How To Use Midjourney | The ULTIMATE Beginners Guide to Midjourney 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J3DWZ60ShzM",
+      "level": 2,
+      "author": "Wes Roth"
+    },
+    {
+      "title": "The ONLY Nano Banana Advice You Need: Sketch Your Prompts, Don't Text Them (Precise Results)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uflLxyz8Qhw",
+      "level": 2,
+      "author": "iPad For Architects"
+    },
+    {
+      "title": "Leonardo AI - Tutorial for Beginners - How to Use [ FULL GUIDE 2026 ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oitdcBS2yOk",
+      "level": 2,
+      "author": "Skills Factory"
+    },
+    {
+      "title": "I Created a Prompt That Unlocks ChatGPT Images 2.0",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=APaj_XE7Uuk",
+      "level": 2,
+      "author": "The AI Advantage"
+    },
+    {
+      "title": "ChatGPT Image Generator Tutorial for Beginners (FREE VERSION)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FvweL4gmLPA",
+      "level": 2,
+      "author": "Brendan Gillen"
+    },
+    {
+      "title": "The Ultimate ChatGPT Trick: IMAGE TO PROMPT from Pinterest!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B9W7OggqX3w",
+      "level": 2,
+      "author": "Desire"
+    },
+    {
+      "title": "Magnific (Freepik) For 3D Artists - Full AI Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r1rr8WB1_hY",
+      "level": 2,
+      "author": "Perqued"
+    },
+    {
+      "title": "Krea AI Walkthrough | Powerful AI Tools for Designers and Content Creators",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yxUxPxz3mvg",
+      "level": 2,
+      "author": "CRYPTO NATASHA"
+    },
+    {
+      "title": "Is Nano Banana 3 Actually Better? Same Prompts, Side by Side",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D56XQ2uMNqg",
+      "level": 2,
+      "author": "Hal Shin"
+    },
+    {
+      "title": "Master Nano Banana 2 Instantly – The SECRET JSON Prompt Engineering Formula",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d02VgEewRi0",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "Midjourney v7 AI Beginner Tutorial for Architecture (EASY METHOD)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SbUJJzwQ0Zc",
+      "level": 2,
+      "author": "altArch"
+    },
+    {
+      "title": "Write Prompts like THIS for Success in Midjourney V8",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ioJ6istzwHw",
+      "level": 2,
+      "author": "Future Tech Pilot"
+    },
+    {
+      "title": "AI Poster Design Cheat Code: 200 FREE Command Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s2WtxH8cNLY",
+      "level": 2,
+      "author": "Desire"
+    },
+    {
+      "title": "Free Ai Logo Maker | Create Professional 3D Logo Design using Ai for free | Ai Logo Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TKvVUHOmV5E",
+      "level": 2,
+      "author": "Frame Tv art 4K"
+    },
+    {
+      "title": "AI x Photoshop Sports Poster Design Tutorial | Make EPIC Posters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=acT_e_Teeoc",
+      "level": 2,
+      "author": "WINDY STUDIO"
+    },
+    {
+      "title": "Midjourney V7 Guide: Recreate Any Image or Style Consistently",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P5_oOykSjHY",
+      "level": 2,
+      "author": "CyberJungle"
+    },
+    {
+      "title": "Nano Banana Tutorial 🍌 Generate And Refine Images With Google Gemini",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hmb2ggarw2M",
+      "level": 2,
+      "author": "Ferdy․com | Ferdy Korpershoek"
+    },
+    {
+      "title": "Master Nano Banana Pro Json Prompting ( Ful Guide )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OLb0bPdccOw",
+      "level": 2,
+      "author": "Planet Ai"
+    },
+    {
+      "title": "Master Nano Banana 2: Architect's Ultimate Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SRny06vzcNI",
+      "level": 2,
+      "author": "altArch"
+    },
+    {
+      "title": "Recraft Tutorial - 2027 | Where AI meets Artistry | How to Use Recraft",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pAsj9wjPOSY",
+      "level": 2,
+      "author": "Dan - Smart Tutorials"
+    },
+    {
+      "title": "Midjourney SREF Complete Guide (2025) | Style References Explained from Basic to Advanced Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=guX3ljNH4I4",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to Build a Brand System with AI – Full Workflow Tutorial Using Weavy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EUoxqNlGOUM",
+      "level": 2,
+      "author": "Figma Weave"
+    },
+    {
+      "title": "Leonardo AI Tutorial: From Concept to Cinematic Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yH9z7X48uzA",
+      "level": 2,
+      "author": "Kevin Stratvert and LeonardoAi"
+    },
+    {
+      "title": "Midjourney V7: Style References (MAJOR UPDATE) + Full Guide to Image Prompts & Omni Reference",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J_PB6P02WzE",
+      "level": 2,
+      "author": "Critical Creator"
+    },
+    {
+      "title": "How To Use Nano Banana Pro | Detailed Guide + Prompt Pack",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Rsr_9TLuxOc",
+      "level": 2,
+      "author": "Aftab Khan"
+    },
+    {
+      "title": "How to Generate Amazing AI Images with Freepik – Step-by-Step Guide!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ppmZ5esdgP8",
+      "level": 2,
+      "author": "Edward Chechique"
+    },
+    {
+      "title": "Update: Mastering Midjourney V7 Omni-Reference – Full Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6XizvZIdNks",
+      "level": 2,
+      "author": "Critical Creator"
+    },
+    {
+      "title": "How to Combine Characters & Objects with Midjourney OREF | Omni-Reference Guide & V7 Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y9N3T2tfKec",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Midjourney V7 Editor – Step-by-Step Guide – THIS Changes The Game!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NHujwKyk9Kk",
+      "level": 2,
+      "author": "Critical Creator"
+    },
+    {
+      "title": "How To Use Nano Banana Pro (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EYn3OEsTlbY",
+      "level": 2,
+      "author": "Taylor Bay Studios"
+    },
+    {
+      "title": "VEO 3.1 + Midjourney V7 Create Surreal Cinematic Movie Scenes (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z9cNdTBuzOA",
+      "level": 2,
+      "author": "AI Simplified"
+    },
+    {
+      "title": "Leonardo AI Consistent Character Tutorial (2025 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v_vEe1Xt7eI",
+      "level": 2,
+      "author": "MaxAI Tech"
+    },
+    {
+      "title": "Midjourney TUTORIAL: Perfect Multiple Character Consistency SOLVED! (The Method Nobody Talks About)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=92KerQ3Fxp0",
+      "level": 2,
+      "author": "AV - AI Agent"
+    },
+    {
+      "title": "How to Use AI to Make Stickers for Free (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bvGyoHDPmUQ",
+      "level": 2,
+      "author": "Pretty Fabulous Designs"
+    },
+    {
+      "title": "Here’s how to make digital stickers using AI (even if you’re not a designer!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NKXerY24ef8",
+      "level": 2,
+      "author": "Inuri"
+    },
+    {
+      "title": "How to MASTER Midjourney Styles! (inc. NEW Style Explorer in Midjourney!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iwOPV4cAlSo",
+      "level": 2,
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Krea 2: Image Generation Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MXaJnQTUXTQ",
+      "level": 2,
+      "author": "KREA"
+    },
+    {
+      "title": "80 Art Styles You Can Create with Nano Banana 3 (AI Image Prompts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BuHGRA5u_Bc",
+      "level": 2,
+      "author": "AI2Play"
+    },
+    {
+      "title": "7 Ways to Use Midjourney's EDIT Mode | Sketch to Image, Texturize, Restyle & More | V8 Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=toXUubDOqVY",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "KREA AI 2026 Full Tutorial for Beginners | Best AI Art Generator Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S1h-9PMPcuY",
+      "level": 2,
+      "author": "Ryan Wei"
+    },
+    {
+      "title": "Create perfect AI images with Nano Banana Pro (for beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ND9ZYjS82Ro",
+      "level": 2,
+      "author": "Alexander Führen"
+    },
+    {
+      "title": "Leonardo AI Tutorial For Beginners | Leonardo AI Full Guide | How To Use Leonardo AI | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2PCGUV3Sj2g",
+      "level": 2,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "I Tested Every Nano Banana 3 Prompt So You Don't Have To",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YThSrnHwqaI",
+      "level": 2,
+      "author": "metricsmule"
+    },
+    {
+      "title": "MIDJOURNEY AI Tutorial for Beginners - Learn AI Image Generation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p3BRCi49sK8",
+      "level": 2,
+      "author": "Limenspace"
+    },
+    {
+      "title": "Leonardo AI Basic Course for Beginners | Part 1: Basics & Creating First Images - AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GE8ngmFPR-Q",
+      "level": 2,
+      "author": "3dtutor"
+    },
+    {
+      "title": "Complete Midjourney Tutorial for Beginners: From Prompt to Pro in 18 min",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YuhaMspUQCQ",
+      "level": 2,
+      "author": "AI plush monster"
+    },
+    {
+      "title": "Nano Banana Tutorial for Beginners (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E6nVKGHkylk",
+      "level": 2,
+      "author": "George Vlasyev"
+    },
+    {
+      "title": "Leonardo AI Prompt Engineering Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Q8SN8LDy24",
+      "level": 2,
+      "author": "MaxAI Tech"
+    },
+    {
+      "title": "ZeroLu/awesome-nanobanana-pro",
+      "type": "Repo",
+      "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+      "level": 2,
+      "author": "ZeroLu"
+    },
+    {
+      "title": "JimmyLv/awesome-nano-banana",
+      "type": "Repo",
+      "url": "https://github.com/JimmyLv/awesome-nano-banana",
+      "level": 2,
+      "author": "JimmyLv"
+    },
+    {
+      "title": "jamez-bondos/awesome-gpt4o-images",
+      "type": "Repo",
+      "url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
+      "level": 2,
+      "author": "jamez-bondos"
+    },
+    {
+      "title": "A Perfect Midjourney Prompt Formula (Great for Beginners or Advanced Users)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j-GZvXgfgaY",
+      "level": 2,
+      "author": "Theoretically Media"
+    },
+    {
+      "title": "The ONLY MidJourney Tutorial Beginners Need - Full Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rSOd2-SBsXQ",
+      "level": 2,
+      "author": "100x Engineers"
+    },
+    {
+      "title": "How to Use IDEOGRAM AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NENTuJ1y-J4",
+      "level": 2,
+      "author": "Tech Ninja"
+    },
+    {
+      "title": "How to Use Ideogram for High-Quality POD Designs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zln2RGcmVII",
+      "level": 2,
+      "author": "Daniel Scholtes"
+    },
+    {
+      "title": "Professional AI Poster Design Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xz_L_6QnhrM",
+      "level": 2,
+      "author": "GraFeeXa"
+    },
+    {
+      "title": "How to use the Midjourney STYLE CREATOR!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GYjXpY9plJI",
+      "level": 2,
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "MidJourney V7 Tutorial: Draft Mode and Everything You Need to Know!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f8Bs-KxN_8M",
+      "level": 2,
+      "author": "The AI Project"
+    },
+    {
+      "title": "How To Use a Style Reference (SREF) in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fEu6I3KQh9w",
+      "level": 2,
+      "author": "How I AI"
+    },
+    {
+      "title": "Is Leonardo AI The Best At Generative Art? (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NnoS74ju75Q",
+      "level": 2,
+      "author": "There's An AI For That"
+    },
+    {
+      "title": "Midjourney AI Tutorial for Beginners to Advanced (Easy Explanation)",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PL90LC6zq_LzfGDrsjiVhYEQrDS_5DMhDv",
+      "level": 2,
+      "author": "PromoAmbitions"
+    },
+    {
+      "title": "Tips to MASTER Midjourney Consistent Character Creation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nyp5KoHiz58",
+      "level": 2,
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Create Consistent Characters in Midjourney (Easy Tutorial!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M3VFpDFgoSM",
+      "level": 2,
+      "author": "Future Factors AI | AI Workshops for Non Techies"
+    },
+    {
+      "title": "glidea/banana-prompt-quicker",
+      "type": "Repo",
+      "url": "https://github.com/glidea/banana-prompt-quicker",
+      "level": 2,
+      "author": "glidea"
+    },
+    {
+      "title": "AI Visual Prompt Cookbook",
+      "type": "Repo",
+      "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/blob/main/README.zh-CN.md#all-styles",
+      "level": 2,
+      "author": "VigoZhao"
+    },
+    {
+      "title": "ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "type": "Repo",
+      "url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "level": 2,
+      "author": "ImgEdify"
+    },
+    {
+      "title": "How to use Figma agent in your design workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PJEfCwKpRP0",
+      "level": 3,
+      "author": "Figma"
+    },
+    {
+      "title": "CANVA TUTORIAL FOR BEGINNERS 2026 (How to start using Canva step by step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wz6LAD5A-7M",
+      "level": 3,
+      "author": "Kate Hayes"
+    },
+    {
+      "title": "Creator Of The Best Design Skill Just Unveiled His AI Design Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-bv2xKQzZio",
+      "level": 3,
+      "author": "AI LABS"
+    },
+    {
+      "title": "How To Use Claude AI to Create 100 Trendy T-Shirt Designs in Minutes (Print on Demand)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=koDGW5JGm9k",
+      "level": 3,
+      "author": "Adrian Vonarx"
+    },
+    {
+      "title": "Photoshop Tutorial Apply design on subject Can Mockup Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LjhoGuK5oDs",
+      "level": 3,
+      "author": "Smart Graphics"
+    },
+    {
+      "title": "How to Start a Print-on-Demand Business with AI | Printify + Etsy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=loNPkylr5qw",
+      "level": 3,
+      "author": "NexcopeAI"
+    },
+    {
+      "title": "Chat GPT Images 2.0 for Product Photography (2026 Step by Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6eG3T-Esp4E",
+      "level": 3,
+      "author": "Chris Rawlings"
+    },
+    {
+      "title": "Designing With AI: Claude, Codex, Figma | Full Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j_ZPV10bu54",
+      "level": 3,
+      "author": "UI Collective"
+    },
+    {
+      "title": "Design with AI - Full Guide (Tools, Workflows, Design Systems)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r-MPiu0E4W4",
+      "level": 3,
+      "author": "UI Collective"
+    },
+    {
+      "title": "Use AI Like a Senior Designer (3 Workflows)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Oo-5AWdQAt8",
+      "level": 3,
+      "author": "UI Collective"
+    },
+    {
+      "title": "Figma Make tutorial: Getting started",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LF-dUF-EYBs",
+      "level": 3,
+      "author": "Figma"
+    },
+    {
+      "title": "Learn Design Systems: Figma Variables, Components, AI, and More",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lsgVRCJ4fko",
+      "level": 3,
+      "author": "UI Collective"
+    },
+    {
+      "title": "How To Make A T-Shirt Design Using Canva! #canvatutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TCEp7-9LBfE",
+      "level": 3,
+      "author": "Inuri"
+    },
+    {
+      "title": "Figma Make Tutorial: Generate UI and Copy to Figma #figma #FigmaMake #UIDesign #FigmaTutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=34QxtSxAqkQ",
+      "level": 3,
+      "author": "Memorisely"
+    },
+    {
+      "title": "How To Use Canva AI To Design Anything With Text Prompts!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4fM1nghORSk",
+      "level": 3,
+      "author": "Aurelius Tjin"
+    },
+    {
+      "title": "ComfyUI Tutorial Series Ep 52: Master Flux Kontext – Inpainting, Editing & Character Consistency",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9-onDeEWWvU",
+      "level": 3,
+      "author": "pixaroma"
+    },
+    {
+      "title": "NEW Flux Kontext tutorial. Consistent Characters FREE & EASY!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bZy-BvO7Xk8",
+      "level": 3,
+      "author": "Sebastian Kamph"
+    },
+    {
+      "title": "Free Figma Make Course for Beginners 2026 | UI/UX Design (Figma Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w1IssNgKM28",
+      "level": 3,
+      "author": "DesignWithArash"
+    },
+    {
+      "title": "Printify Tutorial | Start a Print-on-Demand Store With AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v4rQDaIV72o",
+      "level": 3,
+      "author": "Liqui AI"
+    },
+    {
+      "title": "Google Stitch Tutorial for Beginners: Create AI UI Designs Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o6Gr7X9erF8",
+      "level": 3,
+      "author": "TechPP"
+    },
+    {
+      "title": "The Ultimate AI Design Workflow for UI/UX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GcNwDqqoafo",
+      "level": 3,
+      "author": "Griffin Wooldridge"
+    },
+    {
+      "title": "AI Tools for UX Designers: My Complete 2026 Design Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1ClbYm_mgpk",
+      "level": 3,
+      "author": "Griffin Wooldridge"
+    },
+    {
+      "title": "Nano Banana + Flow: The workflow to 100% Consistent AI Characters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=08B0YNt3bk0",
+      "level": 3,
+      "author": "AI Mind Revolution"
+    },
+    {
+      "title": "EASIEST AI Side Hustle (2026): How to Make $3,000 a MONTH Selling STICKERS on Etsy Print on Demand",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zGSsON2mSsM",
+      "level": 3,
+      "author": "Hannah Ebeling"
+    },
+    {
+      "title": "Using Claude to Make my Amazon Product Images (2026 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SOaXUiLyx2M",
+      "level": 3,
+      "author": "Chris Rawlings"
+    },
+    {
+      "title": "How to Design Without Figma | AI Design Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uzQCZD3w3hs",
+      "level": 3,
+      "author": "UI Collective"
+    },
+    {
+      "title": "My Simple AI Workflow for UI/UX Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PURKsOPzVJk",
+      "level": 3,
+      "author": "Griffin Wooldridge"
+    },
+    {
+      "title": "How to Design Figma-Quality UI with AI (Detailed Prompts, Skills & Gemini 3.1 Pro)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=de068yMaf88",
+      "level": 3,
+      "author": "Made by Sourasith"
+    },
+    {
+      "title": "How to Build an AI-Managed Design System on Top of shadcn/ui",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T4PKhhdEsQo",
+      "level": 3,
+      "author": "The Design Project"
+    },
+    {
+      "title": "How to Make Product Mockups with AI (No Photoshop)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jxrxUPbFMew",
+      "level": 3,
+      "author": "Isa does AI"
+    },
+    {
+      "title": "How I Create AI Mockups for My Etsy Shop (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G0JFn-KkpiY",
+      "level": 3,
+      "author": "Money With Mak"
+    },
+    {
+      "title": "How To Use Figma AI | How To Use Figma AI To Design A Website? | Figma AI Tutorial | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WpxO16-knIw",
+      "level": 3,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "EASIEST AI Side Hustle (2027): How to Make $3,000 a MONTH Selling STICKERS on Etsy Print on Demand",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fOHKPE6kWAs",
+      "level": 3,
+      "author": "Hannah Ebeling"
+    },
+    {
+      "title": "Stop Wasting Hours on T-Shirt Design. Do This Instead (AI Design Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vl2PLjhg98U",
+      "level": 3,
+      "author": "Adrian Vonarx"
+    },
+    {
+      "title": "AI Product Photography Tutorial (Nano Banana 2 & Freepik)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3njD_uZhIRg",
+      "level": 3,
+      "author": "Artturi Jalli"
+    },
+    {
+      "title": "How to Create AI Product Photos with OpenArt (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XgIP9PzHjmg",
+      "level": 3,
+      "author": "Automation Stack"
+    },
+    {
+      "title": "How to create mockups using Nano Banana (Google Gemini). Prompt + step-by-step instructions.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RP-KurR9KvY",
+      "level": 3,
+      "author": "Graphic Design with Elena"
+    },
+    {
+      "title": "List THIS Print on Demand Product Before Christmas (Full AI Design Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DpnEttqQm2w",
+      "level": 3,
+      "author": "Playground AI"
+    },
+    {
+      "title": "How To Use Canva AI To Design Like A Pro (Updated 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eR1R6lZTm04",
+      "level": 3,
+      "author": "AI Mastery"
+    },
+    {
+      "title": "How To Create AI Images With Canva AI (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DIq2krbcRzQ",
+      "level": 3,
+      "author": "MARK_bro"
+    },
+    {
+      "title": "Create CONSISTENT CHARACTERS for your projects with FLUX! (ComfyUI Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MbQv8zoNEfY",
+      "level": 3,
+      "author": "Mickmumpitz"
+    },
+    {
+      "title": "Ultimate AI UI/UX Design Course (Claude Opus 5.5)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FKDR5oLETzc",
+      "level": 3,
+      "author": "Brendan Jowett"
+    },
+    {
+      "title": "AI PRODUCT IMAGE PROMPTS (PROFESSIONAL RESULTS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cbd1r9bfBu8",
+      "level": 3,
+      "author": "Thomas Lundström"
+    },
+    {
+      "title": "Professional Case Study Mockups Masterclass | Figma Weave",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=md09wR88eFY",
+      "level": 3,
+      "author": "Jack Watson"
+    },
+    {
+      "title": "Create Amazing Product Photos with Google Gemini | Nano Banana Pro Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CINi8iduBuI",
+      "level": 3,
+      "author": "Ryan Wei"
+    },
+    {
+      "title": "How To Actually Use AI To Design T-shirts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=acdr_NZ4-V4",
+      "level": 3,
+      "author": "Santi Hustle"
+    },
+    {
+      "title": "Nano Banana Pro for Product Photography (Step by Step 2027 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=12pQ0W2bCDE",
+      "level": 3,
+      "author": "Chris Rawlings"
+    },
+    {
+      "title": "How to Get Better UI Design with Figma Make and AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tty90cDna3A",
+      "level": 3,
+      "author": "Sergei Chyrkov"
+    },
+    {
+      "title": "How To Design a T-Shirt You Can Actually Sell Online Using Canva + This Secret AI Tool 🤫",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V3nkVCStG4w",
+      "level": 3,
+      "author": "Inuri"
+    },
+    {
+      "title": "How to design mockups with AI using Mockup Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W6rgDT_L8Mc",
+      "level": 3,
+      "author": "Magnific"
+    },
+    {
+      "title": "This A.I. Just Changed Product Photography (NANO BANANA TUTORIAL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EQd0U0ohPZc",
+      "level": 3,
+      "author": "Design by Sander"
+    },
+    {
+      "title": "Canva AI Tutorial: Create designs in seconds – with AI features!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BlvL1z0LocM",
+      "level": 3,
+      "author": "Schulung Für Dich"
+    },
+    {
+      "title": "divamgupta/diffusionbee-stable-diffusion-ui",
+      "type": "Repo",
+      "url": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui",
+      "level": 3,
+      "author": "divamgupta"
+    },
+    {
+      "title": "Consistent Characters in ComfyUI: Train Your Own LoRA (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dp9fWSi7bQg",
+      "level": 4,
+      "author": "Promptus AI"
+    },
+    {
+      "title": "Apps and Workflows",
+      "type": "Docs",
+      "url": "https://docs.ideogram.ai/create/apps",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "Blueprints Guide",
+      "type": "Docs",
+      "url": "https://docs.leonardo.ai/docs/blueprints-guide",
+      "level": 2,
+      "author": "Leonardo.Ai"
+    },
+    {
+      "title": "Guide to Handling Not Safe for Work Image Generation (NSFW)",
+      "type": "Docs",
+      "url": "https://docs.leonardo.ai/docs/guide-to-handling-not-safe-for-work-image-generation-nsfw",
+      "level": 2,
+      "author": "Leonardo.Ai"
+    },
+    {
+      "title": "Pay-As-You-Go (PAYG) Guide",
+      "type": "Docs",
+      "url": "https://docs.leonardo.ai/docs/payg-guide",
+      "level": 2,
+      "author": "Leonardo.Ai"
+    },
+    {
+      "title": "Guide to Get API Code",
+      "type": "Docs",
+      "url": "https://docs.leonardo.ai/docs/get-api-code",
+      "level": 2,
+      "author": "Leonardo.Ai"
+    },
+    {
+      "title": "Generate with Hailuo 2.3 1080p 6s Using Start Frame",
+      "type": "Docs",
+      "url": "https://docs.leonardo.ai/recipes/generate-with-hailuo-23-1080p-6s-using-start-frame",
+      "level": 2,
+      "author": "Leonardo.Ai"
+    },
+    {
+      "title": "Generate with Hailuo 2.3 768p 10s Using Start Frame",
+      "type": "Docs",
+      "url": "https://docs.leonardo.ai/recipes/generate-with-hailuo-23-768p-10s-using-start-frame",
+      "level": 2,
+      "author": "Leonardo.Ai"
+    },
+    {
+      "title": "Character & Style Consistency",
+      "type": "Docs",
+      "url": "https://docs.bfl.ml/guides/usecases_editing_character_consistency",
+      "level": 3,
+      "author": "Black Forest Labs"
+    },
+    {
+      "title": "Transparent Backgrounds",
+      "type": "Docs",
+      "url": "https://docs.ideogram.ai/create/transparent-backgrounds",
+      "level": 3,
+      "author": "Ideogram"
+    },
+    {
+      "title": "Product Mockups",
+      "type": "Docs",
+      "url": "https://docs.bfl.ml/guides/usecases_t2i_product_mockups",
+      "level": 3,
+      "author": "Black Forest Labs"
+    },
+    {
+      "title": "Custom Workflow UI Tutorial",
+      "type": "Docs",
+      "url": "https://fal.ai/docs/examples/integrations/custom-workflow-ui",
+      "level": 3,
+      "author": "fal"
+    },
+    {
+      "title": "Product Consistency",
+      "type": "Docs",
+      "url": "https://docs.bfl.ml/guides/usecases_editing_product_consistency",
+      "level": 3,
+      "author": "Black Forest Labs"
+    },
+    {
+      "title": "Beginner's Guide to Style References (sref)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tx0DPppldwU",
+      "author": "Midjourney"
+    },
+    {
+      "title": "How to Create Consistent Styles in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ki41DubDKY0",
+      "author": "Technically Trent"
+    },
+    {
+      "title": "Emulating Artist Styles: The Ultimate Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ld5087YDGow",
+      "author": "Tokenized AI by Christian Heidorn"
+    },
+    {
+      "title": "Are You Using the New Midjourney 9 Styles? (Don't Miss This)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5HRw3HPn9H0",
+      "author": "Creative AI Show"
+    },
+    {
+      "title": "Beginner Friendly Guide to Midjourney Omni Reference",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ahzzuDraSYA",
+      "author": "Prompting Pixels"
+    },
+    {
+      "title": "How to BLEND SREFs in Midjourney | Mix, Weight & Lock In Your Favorite SREFs (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L2HR8xxR7Ho",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "20 Artists Styles To Make Your Midjourney AI Art Pop!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ImHZ8_A8-Rw",
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Advanced Midjourney V6 Guide (Ultra Realistic Fashion Photography)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GrFWqtKQtw0",
+      "author": "CyberJungle"
+    },
+    {
+      "title": "Recreate ANY Picture in Midjourney | 2025 Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hi5XMIU46ak",
+      "author": "Future Tech Pilot"
+    },
+    {
+      "title": "Midjourney SREF Deep Dive | Consistent Style Tutorial | Midjourney v6 Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bmMGIMRMi68",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "The ULTIMATE guide to Midjourney (AI Design Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h5nxat56wKI",
+      "author": "Greg Isenberg"
+    },
+    {
+      "title": "NEW Midjourney Moodboards & Personalization Update Guide | Create Custom Styles | Midjourney Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5PrcfuU4EXM",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Midjourney CREF Deep Dive | Consistent Character Ultimate Guide | Midjourney v6 Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BOgqKKRT7IE",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Midjourney Update | August 2026: New EDIT Model | How It Works & What It Can Do",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rnbE-HgwsGM",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Midjourney Styling - ADVANCED Tips & Concepts ANYONE can use!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xLx_nUDDAwY",
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Midjourney's STYLE EXPLORER! Choose Your Own SREF | Complete Guide & Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TpgbjChi6Io",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Create an UNBREAKABLE Consistent Image style in MIdjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YvNrRscWiHQ",
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Midjourney Alpha Website Guide (Image Prompting, Style Reference & Consistent Characters)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2aTWV8ewtWw",
+      "author": "CyberJungle"
+    },
+    {
+      "title": "10 Amazing SREF Styles for Illustrations & Storytelling | Midjourney V6 Style Reference Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x_3m0NNrk9E",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Midjourney Comic Book SREF Code Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4DtVxyK5YnU",
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "10 SREF Random STYLES | Midjourney Style Reference | Midjourney v6 Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JEyaRjF9igM",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to Use Midjourney Style References (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GlOsm6HKlqc",
+      "author": "Prompting Pixels"
+    },
+    {
+      "title": "15 INCREDIBLE SREF Styles & My SREF Collection | Midjourney Style Reference Guide | Midjourney Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4oN1eEXQpzw",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How To Use Style References In Midjourney (AI Art Tips & Tricks) (Tested)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UDnaqvd9DrY",
+      "author": "AI Mastery"
+    },
+    {
+      "title": "Midjourney EDIT Mode | How It Works & What It Can Do | Complete Guide (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5Br1m3XxGqU",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Midjourney Style Creator: Build a World, Not Just a Style",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hGCSx4X5mmg",
+      "author": "VVSVS"
+    },
+    {
+      "title": "Midjourney Style Creator Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hNvg2gBvEbk",
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "How to create INSANE AI art with Midjourney (Beginners Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5XdnzktR7Pw",
+      "author": "Success With Trey"
+    },
+    {
+      "title": "MASTER Midjourney V8.1 SREF STYLES (Full Midjourney tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PEl1Rb9spsk",
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "12 MUST KNOW Tips for the Midjourney Editor!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PrKczNQ90uI",
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Midjourney Tutorial - Learn Midjourney Ai In Next 10 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2ni8clOvYmw",
+      "author": "IDIGITALPRENEUR"
+    },
+    {
+      "title": "All 19 Midjourney Parameters Explained for 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Tv1dfGcOSnA",
+      "author": "Future Tech Pilot"
+    },
+    {
+      "title": "Midjourney Full Course: Prompts, Settings and Parameters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ACaiYB8q1fc",
+      "author": "MyAiForThat"
+    },
+    {
+      "title": "How to Use Midjourney AI in 2026 (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XC1YKBpKfAg",
+      "author": "Ava’s AI Tutorials"
+    },
+    {
+      "title": "Start Here: Making your First Image",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jDexcrChwRc",
+      "author": "Midjourney"
+    },
+    {
+      "title": "MIDJOURNEY AI - 10 UNCOMMON Styles - PROMPT Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EY-bwBW0ew4",
+      "author": "Olivio Sarikas"
+    },
+    {
+      "title": "Midjourney Image Prompt & Blend Feature Tips (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RBAiCli51EQ",
+      "author": "PromoAmbitions"
+    },
+    {
+      "title": "Explaining Prompting Techniques In 12 Minutes – Stable Diffusion Tutorial (Automatic1111)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dlUpSEbbCho",
+      "author": "Bitesized Genius"
+    },
+    {
+      "title": "The Ultimate MidJourney Prompting Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NBT7hJEZw4k",
+      "author": "Matt Wolfe"
+    },
+    {
+      "title": "How I Make the Coolest A.I Art - Image Prompting Tutorial | Midjourney Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t7b91-fr09A",
+      "author": "Future Tech Pilot"
+    },
+    {
+      "title": "Midjourney Prompt Builder - Create + Organize AI Image Generation Prompts - It's a CRM for Prompts!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GUdhd-9tqDg",
+      "author": "Jeff Solomon"
+    },
+    {
+      "title": "Make Your Pictures Into Artwork using AI | Midjourney v4 | Edit Images Using Mid Journey AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CB9yoaT4e0c",
+      "author": "Wealthy Tech"
+    },
+    {
+      "title": "How to create BETTER Midjourney Moodboards (and tips for using them!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HBFO8aQPNhY",
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "20 Tips for Midjourney V7 | Prompt Structure, SREF, Draft Mode & More",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hL3m4mukGlI",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "10 Midjourney V8 Tips for BETTER Results | Prompting, HD Mode, SREFs & More",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_txA-HyPOWQ",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Unlock the Power of Midjourney v5: A Prompting Guide!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hAovvEYR9sk",
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Prompt Engineering Tips for Midjourney & BETTER AI Art!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rg__-0WXctw",
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "5 Ways to Use Images in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lEKeShkzKnE",
+      "author": "Midjourney"
+    },
+    {
+      "title": "How Midjourney PROs Make Any Style Consistent...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BeOl7JwCL7g",
+      "author": "Glibatree"
+    },
+    {
+      "title": "The Ultimate Guide to Midjourney Image Prompts 📘 📷",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gcdOGrtdhv8",
+      "author": "AI Samson"
+    },
+    {
+      "title": "TOP Midjourney Prompt Tips, Codes & Tricks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8xePoQ6ZuXI",
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Midjourney Photography Prompts Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k3nxrSoefKw",
+      "author": "AI John"
+    },
+    {
+      "title": "Midjourney V5 - How To Upload A Reference Image Or Art And Use As A Prompt - Detailed Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hcdK-PTcVMo",
+      "author": "Kingy AI"
+    },
+    {
+      "title": "How To Edit Your Own Images In Midjourney (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VLgOHswnlxI",
+      "author": "AI Mastery"
+    },
+    {
+      "title": "Lesson 1: Midjourney Basics – Interface, Prompts, Reference Images and Settings (V9)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w1T82A5wbto",
+      "author": "Black Tide Cinema"
+    },
+    {
+      "title": "Midjourney Tutorial - How To Use Midjourney AI as Beginner to Create Arts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O4uCP_8fJAQ",
+      "author": "Sandeep Singh"
+    },
+    {
+      "title": "18 TIPS for Midjourney V9",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H_7TGeUZ7yI",
+      "author": "Future Tech Pilot"
+    },
+    {
+      "title": "MidJourney -Getting Started [New & Updated] A quick tutorial to get you started in AI art generation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sj88fbBg3IA",
+      "author": "Scott Detweiler"
+    },
+    {
+      "title": "NEW Midjourney V8.2 EDIT MODE is live! Here's how to use it.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dzai942PPbE",
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Master Image Prompting with These Techniques – Midjourney Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PAK873909S8",
+      "author": "Future Tech Pilot"
+    },
+    {
+      "title": "Midjourney Website Beginner's Guide: Basic Prompting, Tips & Techniques for Customization",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fjJDQdIbnHE",
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Midjourney Tutorial for Beginners: Text to Art (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JNA63SXXXpU",
+      "author": "AI Unboxed"
+    },
+    {
+      "title": "Full Midjourney Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NMsbdzOEH0c",
+      "author": "Brig Tutorials",
+      "level": 2
+    },
+    {
+      "title": "How to Create Consistent Characters in Midjourney! (Full Guide) ✨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z7_ta3RHijQ",
+      "author": "AI Foundations",
+      "level": 3
+    },
+    {
+      "title": "Visual Prompt Engineering | ROSE",
+      "type": "Course",
+      "url": "https://guildoftherose.org/workshops/visual-prompt-engineering",
+      "author": "ROSE",
+      "level": 2
+    },
+    {
+      "title": "--CREF: Create a Midjourney Consistent Character! (Full tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w_3erk8twN0",
+      "author": "Wade McMaster - Creator Impact",
+      "level": 2
+    },
+    {
+      "title": "Character Consistency SOLVED in Midjourney 5.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HMtIQfIhsk4",
+      "author": "Snowball AI",
+      "level": 3
+    },
+    {
+      "title": "Consistent Character Control in Midjourney (Including Multiple Characters)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2GDjxYwXorQ",
+      "author": "Glibatree",
+      "level": 2
+    },
+    {
+      "title": "Edit specific objects in images | Firefly",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/edit-specific-objects-in-images.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Edit text in images, preserving visual composition | Firefly",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/edit-text-in-images.html",
+      "author": "Adobe",
+      "level": 1
+    },
+    {
+      "title": "EVERY Midjourney Parameter You Need to Know | Complete Guide | Tips & Tricks | Free Cheat Sheet",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Ze2dhwK3tM",
+      "author": "Woollyfern",
+      "level": 2
+    },
+    {
+      "title": "How to Create Cinematic Prompts in Midjourney - The Ultimate Formula",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=doeMSB96JOA",
+      "author": "Theoretically Media",
+      "level": 2
+    },
+    {
+      "title": "How to Create Consistent Characters in Midjourney V6!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vi5KQUZSKkM",
+      "author": "Tao Prompts",
+      "level": 2
+    },
+    {
+      "title": "How to Use Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1_RBiBc-dJ4",
+      "author": "That Office Guy",
+      "level": 2
+    },
+    {
+      "title": "How to use Reference Images & Image Weights --iw MidJourney AI command [AI Art Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-AtYypAdV-I",
+      "author": "cyankatana",
+      "level": 2
+    },
+    {
+      "title": "Humanitariansai/Midjourney-Prompt-Patterns: Midjourney Prompt Patterns",
+      "type": "Repo",
+      "url": "https://github.com/Humanitariansai/Midjourney-Prompt-Patterns",
+      "author": "Humanitariansai",
+      "level": 1
+    },
+    {
+      "title": "Master Midjourney Styles: Prompting, SREF Codes, Moodboards & Style Consistency",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mNq5HqjrToM",
+      "author": "AI Creative Tools - Practical AI",
+      "level": 2
+    },
+    {
+      "title": "Midjourney - How to Create Consistent Characters with a Reference Image",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pWG1oW0Qlk4",
+      "author": "Photo Blue",
+      "level": 2
+    },
+    {
+      "title": "Midjourney AI Product Photography | Photoshop Generative Fill AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KRB0OG_n0xY",
+      "author": "Stancy Nova Photography",
+      "level": 3
+    },
+    {
+      "title": "Midjourney Architectural Design (Interior / Exterior)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sbdAc25X26M",
+      "author": "SynthArch",
+      "level": 3
+    },
+    {
+      "title": "Midjourney COMPOSITION Prompts Phrases & Tips (for Image Layouts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=10ADJQ4h5LY",
+      "author": "Wade McMaster - Creator Impact",
+      "level": 2
+    },
+    {
+      "title": "Midjourney Image Editing is Finally here - Vary Region Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BDDRkh7hfhk",
+      "author": "Howfinity",
+      "level": 2
+    },
+    {
+      "title": "Midjourney Logo Design: Prompts & Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eTgkOXV-MLg",
+      "author": "Wade McMaster - Creator Impact",
+      "level": 1
+    },
+    {
+      "title": "Prompt Basics - Midjourney",
+      "type": "Course",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics",
+      "author": "Midjourney",
+      "level": 1
+    },
+    {
+      "title": "The COMPLETE Midjourney Guide for Landscape Architects and Urban Designers (Become a PRO!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0pBzPphkPj8",
+      "author": "Design It Green",
+      "level": 1
+    },
+    {
+      "title": "A Story Creator's Guide to Midjourney AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AKa0w8IC1Y0",
+      "author": "Evan Ezquer | AI Filmmaker",
+      "level": 3
+    },
+    {
+      "title": "MIdjourney Watercolor Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9QqP1ITx750",
+      "author": "TrevorsTake",
+      "level": 2
+    },
+    {
+      "title": "5 steps to generate consistent brand images with Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2RD3FP5iWJY",
+      "author": "How I AI",
+      "level": 2
+    },
+    {
+      "title": "Midjourney Beginner Guide - Full Beginners Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6VYb_Usho90",
+      "author": "P A N T E R",
+      "level": 1
+    },
+    {
+      "title": "Design and Mockup Posters to Sell with Midjourney and ChatGPT!! [ AI Tutorial ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YCxljECe0I8",
+      "author": "Jam Design",
+      "level": 2
+    },
+    {
+      "title": "How to Character Design in Midjourney AI [Prompt Crafting Tutorial] - Ep.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xs1IS6sO3MI",
+      "author": "cyankatana",
+      "level": 2
+    },
+    {
+      "title": "How to Create Seamless Patterns in Midjourney! (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_7u3k6KM5gw",
+      "author": "AI Foundations",
+      "level": 1
+    },
+    {
+      "title": "Using Midjourney for Fashion Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6s5A1njCm3U",
+      "author": "Brig Tutorials",
+      "level": 1
+    },
+    {
+      "title": "How To Make INSANE Cover Art IN MINUTES! (Midjourney V4)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WA3SZ5ZfuLU",
+      "author": "Sarah2ill",
+      "level": 1
+    },
+    {
+      "title": "Design Posters in Midjourney (Perfect for Print on demand)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SCF_JIK6Nd0",
+      "author": "AI Samson",
+      "level": 2
+    },
+    {
+      "title": "How to Create Realistic Images in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3s0Oubupl78",
+      "author": "That Office Guy",
+      "level": 2
+    },
+    {
+      "title": "How to Use Midjourney for Icon Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EE6Btg_VwuM",
+      "author": "Brig Tutorials",
+      "level": 2
+    },
+    {
+      "title": "Exploring Fashion, Colors & Styling in Midjourney! - Ai Photography Prompt Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zg3opvRjm6A",
+      "author": "Tao Prompts",
+      "level": 2
+    },
+    {
+      "title": "Midjourney MOODBOARD Deep Dive | Better than SREF? | Complete Guide & Advanced Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h_LU6cN7JpI",
+      "author": "Woollyfern",
+      "level": 2
+    },
+    {
+      "title": "Creating Stunning Isometrics with Midjourney for Architecture and Design - Steal my prompt!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8IWu4ER5MkI",
+      "author": "Danny Loza",
+      "level": 2
+    },
+    {
+      "title": "Level Up Your Prompts in Midjourney V6! - Generate Better Ai Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B1hOFU-Wzf8",
+      "author": "Tao Prompts",
+      "level": 1
+    },
+    {
+      "title": "A developer's guide to Imagen 3 on Vertex AI | Google Cloud Blog",
+      "type": "Course",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/a-developers-guide-to-imagen-3-on-vertex-ai?hl=en",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Gen-4 Image Prompting Guide - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/35694045317139-Gen-4-Image-Prompting-Guide",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Create useful visuals with ChatGPT-and a cheat sheet to get started - Blog | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/government/blogs/create-useful-visuals-with-chatgpt-and-a-cheat-sheet-to-get-started",
+      "author": "OpenAI Academy",
+      "level": 1
+    },
+    {
+      "title": "Creating with Gen-4 Image References - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/40042718905875",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Creating with Gen-4 Image - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/37053594806419",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Insert objects into an image using inpaint | Generative AI on Vertex AI | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/edit-insert-objects",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Image generation | OpenAI API",
+      "type": "Docs",
+      "url": "https://developers.openai.com/api/docs/guides/image-generation",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "Remove objects from an image using inpaint | Generative AI on Vertex AI | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/edit-remove-objects",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Replace the background of an image | Generative AI on Vertex AI | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/edit-product-image",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Style Reference - Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference",
+      "author": "Midjourney",
+      "level": 2
+    },
+    {
+      "title": "Midjourney v5.1 Prompt Tutorial - Photography Style",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w46nfvD_su0",
+      "author": "Alie Jules",
+      "level": 1
+    },
+    {
+      "title": "Introduction · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/diffusion-course/en/unit3/2",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "How to Make COMICS in Midjourney | And Fix Them When They Go Wrong | V8.1 Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fDcqA1gTLAo",
+      "author": "Woollyfern",
+      "level": 2
+    },
+    {
+      "title": "Midjourney Multi Prompts Tutorial - Advanced Technique - Beginner Friendly - Prompts Shared",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EZh-nzHNb44",
+      "author": "Alie Jules",
+      "level": 3
+    },
+    {
+      "title": "Multi-Prompts & Weights – Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32658968492557",
+      "author": "Midjourney",
+      "level": 2
+    },
+    {
+      "title": "Image Evals for Image Generation and Editing Use Cases",
+      "type": "Course",
+      "url": "https://developers.openai.com/cookbook/examples/evals/imagegen_evals/readme",
+      "author": "OpenAI",
+      "level": 3
+    },
+    {
+      "title": "Generate Images Using Canvas Inpainting",
+      "type": "Docs",
+      "url": "https://docs.leonardo.ai/docs/generate-images-using-canvas-inpainting",
+      "author": "Leonardo AI",
+      "level": 2
+    },
+    {
+      "title": "Personalization – Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32433330574221",
+      "author": "Midjourney",
+      "level": 2
+    },
+    {
+      "title": "Creating images - Resource | OpenAI Academy",
+      "type": "Docs",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/creating-images",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "Getting Started Guide – Midjourney",
+      "type": "Course",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/33329261836941-Getting-Started-Guide/",
+      "author": "Midjourney",
+      "level": 1
+    },
+    {
+      "title": "Edit images with Gemini  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/multimodal/gemini-edit-images",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Rotate objects and adjust field of view | Firefly",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/rotate-objects-to-view-new-angles.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Learning-Prompt/docs/midjourney-learning-path.md at main · thinkingjimmy/Learning-Prompt · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/thinkingjimmy/Learning-Prompt/blob/main/docs/midjourney-learning-path.md",
+      "author": "thinkingjimmy",
+      "level": 1
+    },
+    {
+      "title": "Modifying Your Creations – Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/33329329805581",
+      "author": "Midjourney",
+      "level": 2
+    },
+    {
+      "title": "Edit Model – Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/48495453462797",
+      "author": "Midjourney",
+      "level": 2
+    },
+    {
+      "title": "Creating on Web – Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/33390732264589",
+      "author": "Midjourney",
+      "level": 1
+    },
+    {
+      "title": "Expand the content of an image using outpaint  |  Generative AI on Vertex AI  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/edit-outpainting",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "FLUX.1 Fill [pro] - Black Forest Labs",
+      "type": "Docs",
+      "url": "https://docs.bfl.ai/flux_1_fill",
+      "author": "Black Forest Labs",
+      "level": 2
+    },
+    {
+      "title": "Studio | Ideogram Docs",
+      "type": "Docs",
+      "url": "https://docs.ideogram.ai/edit/studio",
+      "author": "Ideogram",
+      "level": 2
+    }
+  ]
+}

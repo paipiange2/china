@@ -1,0 +1,842 @@
+{
+  "skill": "AI Coding for Games & Mechanics",
+  "resources": [
+    {
+      "title": "Real-Time AI Conversations & Facial Animation for MetaHumans | Convai Unreal Engine Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4fMCKkrfyaA",
+      "level": 1
+    },
+    {
+      "title": "How To Build Your First AI Video Game with Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sfbuU51vlIE",
+      "level": 1
+    },
+    {
+      "title": "Full Tutorial: Zero to Shipped Game with Claude Code in 20 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=247Z3jdw_hs",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Roblox Game With Claude AI Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QoP6S0bOoaI",
+      "level": 1
+    },
+    {
+      "title": "Bring AI Characters to Your Mixed Reality Projects in Meta Quest | Convai Unity 6 XR Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o7i7yeVpm5g",
+      "level": 1
+    },
+    {
+      "title": "Create Interactive AI Characters in Unity with Convai Actions | Unity 6 AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qXygySeLYg0",
+      "level": 1
+    },
+    {
+      "title": "Game Design",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/cms-608-game-design-fall-2010/",
+      "level": 1
+    },
+    {
+      "title": "MIT OCW: Game Design (CMS.608)",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2014/",
+      "level": 1
+    },
+    {
+      "title": "Vibe Coding 2D Games with Claude Code & Agent Skills (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QPZCMd5REP8",
+      "level": 1
+    },
+    {
+      "title": "Low-Latency 3D AI Characters in Unity with Real-Time Lip Sync | Convai Unity Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bxjGnOvNL4E",
+      "level": 1
+    },
+    {
+      "title": "How to Set Up Multiple AI Characters in One Unity Session - Part 1 | Convai Multi-Character Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GIejlNL6tfQ",
+      "level": 1
+    },
+    {
+      "title": "How to Add AI Characters to Unity 6 VR Projects (Meta Quest & PCVR) | Convai Unity VR Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CGPAG_CWGJw",
+      "level": 1
+    },
+    {
+      "title": "GPT-6 Astra Is INSANE For Building Video Games (Full Test)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HVrwoywwvdw",
+      "level": 1
+    },
+    {
+      "title": "GPT-6.3 Astra Built a Game in 5 Hours (Full Test)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xf_Ulv5Bsl0",
+      "level": 1
+    },
+    {
+      "title": "Claude + Godot + SpriteCook + ElevenLabs is my current stack for agentic game dev You don't need to know how to code or draw to make somethi",
+      "type": "X",
+      "url": "https://x.com/asynkimo/status/2127705500456288502",
+      "level": 1
+    },
+    {
+      "title": "Advanced Enemy NPC | Roblox Studio Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WIhm49putiA",
+      "level": 1
+    },
+    {
+      "title": "How Complete Beginners Master 85% of Claude to Make Games in 12 minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Kue-qS3AfKU",
+      "level": 1
+    },
+    {
+      "title": "How to Make a VIRAL Roblox Game From Scratch With Claude AI (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YBS8eG654zc",
+      "level": 1
+    },
+    {
+      "title": "How to Make Your First Viral Roblox Game with Claude AI (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NLwA5sjn93Y",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT 6.3 Astra Makes Insane Games (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8DG_aIUcSoU",
+      "level": 1
+    },
+    {
+      "title": "I Turned My Voice Into a Game Controller (Inworld AI Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dfgxmdkh42Y",
+      "level": 1
+    },
+    {
+      "title": "Learn how to build Video Games with Claude before 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9KMpt-WxYE0",
+      "level": 1
+    },
+    {
+      "title": "How to Make Your Own VIRAL Roblox Game Using Claude AI (100% EASY Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oh7NjYmxlzw",
+      "level": 1
+    },
+    {
+      "title": "How To Vibe Code Roblox Games With Claude (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=px_pTTIYITw",
+      "level": 1
+    },
+    {
+      "title": "Cyberpunk 2077 AI NPC Mod: Install Guide and Best Settings!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iR0lOYfrFx8",
+      "level": 1
+    },
+    {
+      "title": "How To Vibe Code Your First Game for levelsio's $35k Vibe Jam (Codex, Claude Code, Cursor)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yKyjcbQiar4",
+      "level": 1
+    },
+    {
+      "title": "EASILY Make an NPC System from Scratch | Godot 4 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TD5rOKY9RHw",
+      "level": 1
+    },
+    {
+      "title": "Quick Guide On Adding AI Characters to Your Unity Project | Convai SDK for Unity [Deprecated]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=anb9ityi0MQ",
+      "level": 1
+    },
+    {
+      "title": "AI NPCs Talking With Each Other | Convai Unreal Engine NPC to NPC tutorial [Deprecated]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tJ5DLgBat5I",
+      "level": 1
+    },
+    {
+      "title": "How To Talk To Any NPC In Skyrim And Skyrim VR Using Mantella And AI For Free! #skyrim #skyrimvr",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0YlccdAJIDg",
+      "level": 1
+    },
+    {
+      "title": "I Gave ChatGPT 1 Prompt to Make a Viral Roblox Game",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SVL-CSjCj9Y",
+      "level": 1
+    },
+    {
+      "title": "Smart NPCs in your Web Browser Using PlayCanvas | Convai PlayCanvas Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ck72gcSShVw",
+      "level": 1
+    },
+    {
+      "title": "Convai for Unity",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLn_7tCx0ChipYHtbe8yzdV5kMbozN2EeB",
+      "level": 1
+    },
+    {
+      "title": "Convai for Unreal Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLn_7tCx0ChiogfggG1AVo6IkELQSLt6o3",
+      "level": 1
+    },
+    {
+      "title": "AI Made My First Game… I Just Watched (Unity + Cursor Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uAQMSd3uwX8",
+      "level": 1
+    },
+    {
+      "title": "How to play AI NPC Games And Mods for Free!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cEpvnM4bjec",
+      "level": 1
+    },
+    {
+      "title": "Conversational AI in Unreal Engine Quick Setup Guide | MetaHumans, ReadyPlayerMe [Deprecated]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HHJvY9dmwwg",
+      "level": 1
+    },
+    {
+      "title": "Creating Talking AI Characters in VR and Android | Convai Unreal Engine Tutorial | [Deprecated]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HHhkBd6NOlo",
+      "level": 1
+    },
+    {
+      "title": "oobabooga/textgen",
+      "type": "Repo",
+      "url": "https://github.com/oobabooga/textgen",
+      "level": 1
+    },
+    {
+      "title": "janhq/jan",
+      "type": "Repo",
+      "url": "https://github.com/janhq/jan",
+      "level": 1
+    },
+    {
+      "title": "this is f*cking goldmine 🥇 these 20 GitHub repos can turn GPT-6.3 Astra into an entire game development studio. give your coding agent the r",
+      "type": "X",
+      "url": "https://x.com/RealMarvelX/status/2132909308845207562",
+      "level": 1
+    },
+    {
+      "title": "🚨 16 GitHub repos to turn your AI coding agent into a game development studio. Build games, generate 3D assets, design levels, create sound",
+      "type": "X",
+      "url": "https://x.com/AKhomssi/status/2133255334353309738",
+      "level": 1
+    },
+    {
+      "title": "YOU DON'T NEED A GAME STUDIO ANYMORE. THESE 20 FREE GITHUB REPOS TURN YOUR AI INTO ONE 670K+ GitHub stars between them. feed them to Fable 5",
+      "type": "X",
+      "url": "https://x.com/0xAlhimik/status/2133209520747024399",
+      "level": 1
+    },
+    {
+      "title": "🚨 These 10 GitHub projects can help turn your AI coding agent into a game development studio. Not just writing code. Build gameplay, control",
+      "type": "X",
+      "url": "https://x.com/AKhomssi/status/2132815184141987955",
+      "level": 1
+    },
+    {
+      "title": "8 repos that turn your AI agent into a full game studio 8 open-source AI game-dev repos on GitHub, by stage: Engines (MCP) ➜ Unity: https://",
+      "type": "X",
+      "url": "https://x.com/JilapiAi/status/2136849421891760346",
+      "level": 1
+    },
+    {
+      "title": "OpenAI got hooked on games with GPT-6.3 Astra. here's a tier list of 20 GitHub repos this is f*cking GOLD, they turn Codex into a full game",
+      "type": "X",
+      "url": "https://x.com/cryptowluha/status/2132522486327591126",
+      "level": 1
+    },
+    {
+      "title": "You can now build a real video game without knowing a single game engine. This new open-source pack gives your coding agent 76 game-dev skil",
+      "type": "X",
+      "url": "https://x.com/dr_cintas/status/2132667843845964280",
+      "level": 1
+    },
+    {
+      "title": "For anyone making games with Claude Code, Codex, or Antigravity, you can hand these 20 free open-source repos straight to your Agent. Curren",
+      "type": "X",
+      "url": "https://x.com/DailyAIObserver/status/2129071629951246842",
+      "level": 1
+    },
+    {
+      "title": "🚨 STOP using Antigravity as just another code editor. These 7 GitHub projects can turn your AI agent into a game studio, 3D creator and vide",
+      "type": "X",
+      "url": "https://x.com/AKhomssi/status/2132994113536495944",
+      "level": 1
+    },
+    {
+      "title": "stop shipping AI slop games with GPT-6.3 Astra until you send this list to Codex a f*cking cheat code for turning GPT-6.3 Astra into a real",
+      "type": "X",
+      "url": "https://x.com/molodoykiskaeb/status/2132565535611040154",
+      "level": 1
+    },
+    {
+      "title": "106,000 GitHub stars across 8 game dev repos, and you're still telling yourself you need a studio to ship a game: 1. Claude Code Game Studio",
+      "type": "X",
+      "url": "https://x.com/achxvi/status/2134982220058390680",
+      "level": 1
+    },
+    {
+      "title": "Your AI agent can now handle a big chunk of the game-dev pipeline. 6 open-source repos Blender MCP: https://t.co/X75TBOS6Xg TRELLIS.2: https",
+      "type": "X",
+      "url": "https://x.com/froessell/status/2130939784067526872",
+      "level": 1
+    },
+    {
+      "title": "Advance AI BOT NPC - Convai Series",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLmJfqIDHKVuAn_a_JUi7hiOEnxqaFRVam",
+      "level": 1
+    },
+    {
+      "title": "Game AI Mastery - NPC Behaviors in Unity",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLMNkk-YfpOgOkNiCuFr3TU1QVwsxxJeI9",
+      "level": 1
+    },
+    {
+      "title": "Game Design Stuff",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pb5oIIPO62g&list=PLZQDJJp3vTmB6awcmhFc9V6HG2bd9vofo&index=58",
+      "level": 1
+    },
+    {
+      "title": "Anatomy of Modern Game Design Documents",
+      "type": "Video",
+      "url": "https://youtu.be/vU302sLgMyM",
+      "level": 1
+    },
+    {
+      "title": "Extra Credits: So You Want To Be a Game Designer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zQvWMdWhFCc",
+      "level": 1
+    },
+    {
+      "title": "Connecting navigation meshes",
+      "type": "Docs",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_connecting_navmesh.html",
+      "level": 1
+    },
+    {
+      "title": "Optimizing Navigation Performance",
+      "type": "Docs",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_optimizing_performance.html",
+      "level": 1
+    },
+    {
+      "title": "Support different actor area access",
+      "type": "Docs",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_different_actor_area_access.html",
+      "level": 1
+    },
+    {
+      "title": "Support different actor types",
+      "type": "Docs",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_different_actor_types.html",
+      "level": 1
+    },
+    {
+      "title": "Using NavigationLayers",
+      "type": "Docs",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationlayers.html",
+      "level": 1
+    },
+    {
+      "title": "Using NavigationLinks",
+      "type": "Docs",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationlinks.html",
+      "level": 1
+    },
+    {
+      "title": "Using NavigationPathQueryObjects",
+      "type": "Docs",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationpathqueryobjects.html",
+      "level": 1
+    },
+    {
+      "title": "Using NavigationServer",
+      "type": "Docs",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationservers.html",
+      "level": 1
+    },
+    {
+      "title": "Using navigation meshes",
+      "type": "Docs",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html",
+      "level": 1
+    },
+    {
+      "title": "UE5 Level Design Tutorial: Adventure Game Locomotion System",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lu4mMM51pcw",
+      "level": 1
+    },
+    {
+      "title": "Procedural Dungeon Generation Explained - How to Create Random Dungeons in Your Godot Game",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yl4YrFRXNpk",
+      "level": 1
+    },
+    {
+      "title": "A Beginners Guide To Procedural Generation: Unity3D",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLu2uAkIZ4shpPdCTIjEpvhD8U-RRM3Y2F",
+      "level": 1
+    },
+    {
+      "title": "Procedural dungeon generation systems. Roblox studio Tutorial.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0xQQPq23MrY",
+      "level": 1
+    },
+    {
+      "title": "How to Procedurally Generate Terrain - Using Godot Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6qim01M1Yp0",
+      "level": 1
+    },
+    {
+      "title": "Unity Procedural Dungeon Generation",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLcRSafycjWFenI87z7uZHFv6cUG2Tzu9v",
+      "level": 1
+    },
+    {
+      "title": "Kenney Free Game Assets & Standards",
+      "type": "Docs",
+      "url": "https://kenney.nl/assets",
+      "level": 1
+    },
+    {
+      "title": "How to make a Game Design Document",
+      "type": "Course",
+      "url": "https://www.gamedesigning.org/learn/game-design-document/",
+      "level": 1
+    },
+    {
+      "title": "AI Workflow for Game Designers",
+      "type": "Article",
+      "url": "https://eremes81.github.io/game-design-ai-practice-en/",
+      "level": 1
+    },
+    {
+      "title": "Watch This Before You Waste Time and Money on Ai Game Development",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f3HoVJH6zUA",
+      "author": "Future Tech Pilot"
+    },
+    {
+      "title": "Claude Opus 5.6 Is INSANE! Can It Make a Spider-Man Game? 🔥 | AI Game Development",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fbYF4biKwao",
+      "author": "Code Lover"
+    },
+    {
+      "title": "How I Make Games with NO CODE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QaBilhT_QxU",
+      "author": "Jerbob"
+    },
+    {
+      "title": "Build a Solo Game with Claude Code Game Studios (49 AI Agents in VS Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cDQ9yQk23qw",
+      "author": "Deep Vector"
+    },
+    {
+      "title": "AI Made Everyone a Game Developer .. or did it?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I2VebbskzC8",
+      "author": "Next Level Game Art"
+    },
+    {
+      "title": "How to Create a GTA Style Game Using ChatGPT AI Coding Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vSa0y0xwVNk",
+      "author": "MATLAB ASSIGNMENTS AND PROJECTS"
+    },
+    {
+      "title": "Stop Asking AI To Build The Whole Game At Once",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mjg_JUMar04",
+      "author": "Can It Code?"
+    },
+    {
+      "title": "xQc making a game with AI is exactly why im learning systems programming",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kFIWno1d9Gc",
+      "author": "Gabe Sampson"
+    },
+    {
+      "title": "I Used 10 Billion Tokens to Build One Game With Claude Opus 5.6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZxOz0cq-Lz4",
+      "author": "Higgsfield AI"
+    },
+    {
+      "title": "Best AI for Game Development? Claude Opus 5.6 vs GPT-6.3 Astra",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ktkq8trCBVE",
+      "author": "The David Shutt"
+    },
+    {
+      "title": "AI Created My Game in 6 Hours... Vibe Coding so you don't have to",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y3vQBBmE3Cc",
+      "author": "Mos Nassar"
+    },
+    {
+      "title": "AI Game Dev Course for Beginners - Create a Game with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nupl-4qwqVo",
+      "author": "DevDude"
+    },
+    {
+      "title": "The Best Way to Make Games With GPT-6.3 Astra",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=16DEaqVG92U",
+      "author": "Stefan 3D AI"
+    },
+    {
+      "title": "How I Make Roblox VFX With AI (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gxi1sEUyLd0",
+      "author": "Kler Builds"
+    },
+    {
+      "title": "How to Make a Game with Canva AI Code (No Coding Skills Needed!) [Canva Tutorials]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7NCeG7C226E",
+      "author": "Jeff Evans"
+    },
+    {
+      "title": "The SECRET to making AWESOME Games with AI!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HneWznyXsSo",
+      "author": "Code Monkey"
+    },
+    {
+      "title": "I made this game in a single day using AI...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xLw3N9KhUw0",
+      "author": "Connor \"Bluedrake42\" Hill"
+    },
+    {
+      "title": "How AI is ACTUALLY used in Game Development",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a6NQctCzXqg",
+      "author": "Dallas Drapeau"
+    },
+    {
+      "title": "Part 6: Build a 2D & 3D Game with AI | React Native, PostgreSQL, OpenCode | Back to Primitive World",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4_wGvL3oWdM",
+      "author": "SoftwareTechIT"
+    },
+    {
+      "title": "Java Game Programming #16 - Shooting Mechanic",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qUp85ujb_sE",
+      "author": "RealTutsGML"
+    },
+    {
+      "title": "How to find amazing game ideas",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0m60QbT85Tc",
+      "author": "Game Maker's Toolkit"
+    },
+    {
+      "title": "Claude Opus 5.6 Makes Fortnite In Unreal Engine vs From Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d54mZUKwu0k",
+      "author": "Minimunch"
+    },
+    {
+      "title": "How To Think Like A Game Designer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iIOIT3dCy5w",
+      "author": "Game Maker's Toolkit"
+    },
+    {
+      "title": "Making a COZY Game in Scratch for the Day",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QEJovOpxOzo",
+      "author": "Goodgis"
+    },
+    {
+      "title": "Creting Building In Blender With Codex (Part 5) | Game Development With AI | Open AI Codex Unity 6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hMR_11C7Zgc",
+      "author": "incern"
+    },
+    {
+      "title": "GODOT: 🔥 How to Code a Punch Mechanic in Godot 4 (With Hit Detection!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PlfsHpZLjNQ",
+      "author": "SpaceFun"
+    },
+    {
+      "title": "I Made Complete Game Using Opus 5.6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XoFEchKm-1I",
+      "author": "Sam Lee"
+    },
+    {
+      "title": "Coding for Game Mechanic | Obstacles Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vQs8GzW8UnM",
+      "author": "TLD Productions"
+    },
+    {
+      "title": "Part 13: Build a 2D & 3D Game with AI | React Native, PostgreSQL, OpenCode | Back to Primitive World",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PFeudF_ckqc",
+      "author": "SoftwareTechIT"
+    },
+    {
+      "title": "🤯HOW TO MAKE GAMES IN MOBILE😱 | Tutorial #1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9y7JTG4pXjA",
+      "author": "RCG GameDev"
+    },
+    {
+      "title": "I thought making a game with AI would be easy..",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Aq9J_aArnWc",
+      "author": "Asmongold TV"
+    },
+    {
+      "title": "GPT-6.3 Astra: I Forced AI to Build a Bodycam Game (SORRY CLAUDE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DJTZQOWw3Y8",
+      "author": "Enigma"
+    },
+    {
+      "title": "Part 1: Build a 2D & 3D Game with AI | React Native, PostgreSQL, OpenCode | Back to Primitive World",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nMjPxb76fcQ",
+      "author": "SoftwareTechIT"
+    },
+    {
+      "title": "How To Make A Roblox Game With AI (No Coding)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lvhejNZA4Ss",
+      "author": "Doctor Glitch"
+    },
+    {
+      "title": "Coding in C++ Gameplay Platformer Mechanics - CRYENGINE Summer Academy S1E6 - [Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AY3t7EZAzQI",
+      "author": "CRYENGINE"
+    },
+    {
+      "title": "Chat GPT Pair Programming: Test Triangulation for Game Mechanics | Weapon & Character Selection",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mfyes87vP2I",
+      "author": "Chris Lucian"
+    },
+    {
+      "title": "How to program in Godot - GDScript Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e1zJS31tr88",
+      "author": "Brackeys"
+    },
+    {
+      "title": "Part 11: Build a 2D & 3D Game with AI | React Native, PostgreSQL, OpenCode | Back to Primitive World",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lebDG9oyPiY",
+      "author": "SoftwareTechIT"
+    },
+    {
+      "title": "How Stealth Game Guards See and Hear - School of Stealth Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ay-5g36oFfc",
+      "author": "Game Maker's Toolkit"
+    },
+    {
+      "title": "How Isometric Coordinates Work in 2D games",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=04oQ2jOUjkU",
+      "author": "Jordan West"
+    },
+    {
+      "title": "Coding the Mechanics That Every Puzzle Game Has ll A Rainy Day Devlog #1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_ai5ps_hm7E",
+      "author": "Rainy Studio Productions"
+    },
+    {
+      "title": "9 Lessons from xQc's INSANE AI Game Dev Experiment!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sqDva8FPA5Q",
+      "author": "Code Monkey"
+    },
+    {
+      "title": "How to Make a Boss Rush Game with AI (PixelLab + Claude)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eMevKYW4q_g",
+      "author": "PixelLab"
+    },
+    {
+      "title": "NO CODING GAME ENGINES | HOW TO SETUP BUS MECHANICS / VEHICLES IN MOST BASIC TUTORIAL FULL.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wPJPeX-XZ8Y",
+      "author": "@RUDERUDYTUTORIALS"
+    },
+    {
+      "title": "Making Games With Gemini 4 Neon, Unreal Engine 5.9 & Antigravity (Steal My Skill!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QgOX-7XbINQ",
+      "author": "Chong-U — AI Oriented Dev"
+    },
+    {
+      "title": "Unreal Engine 5: CODING WITH AI - Create Game Mechanics EASY",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dYbBhWQANiQ",
+      "author": "BelaMonte"
+    },
+    {
+      "title": "Roguelike Game Dev in C | Day 26 | Deck builder | No Game Engine | No AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lhipPDcoZ7Y",
+      "author": "notrobinnot"
+    },
+    {
+      "title": "I built a 3D game about my Nigerian childhood (and I'm not a game developer)",
+      "type": "Article",
+      "url": "https://dev.to/deborahemeni1/i-built-a-3d-game-about-my-nigerian-childhood-and-im-not-a-game-developer-281g",
+      "author": "Deborah Emeni"
+    },
+    {
+      "title": "How I Built a Full RPG Game in TypeScript — Zero Images, Pure Canvas 2D",
+      "type": "Article",
+      "url": "https://dev.to/yosvani_noriega_ed748d272/how-i-built-a-full-rpg-game-in-typescript-zero-images-pure-canvas-2d-38em",
+      "author": "Yosvani Noriega"
+    },
+    {
+      "title": "From Dev to Gamedev: How I Speedran Learning How to Make Video Games",
+      "type": "Article",
+      "url": "https://dev.to/kataraxie/from-dev-to-gamedev-how-i-speedran-learning-how-to-make-video-games-3ebh",
+      "author": "Kat"
+    },
+    {
+      "title": "I Built a “Run Away From Work” Browser Game with React and TypeScript",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/i-built-a-run-away-from-work-browser-game-with-react-and-typescript-44ol",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "I rebuilt Alan Turing's Bombe as a game where code-breaking turns dark to light",
+      "type": "Article",
+      "url": "https://dev.to/chintanonweb/i-rebuilt-alan-turings-bombe-as-a-game-where-code-breaking-turns-dark-to-light-11co",
+      "author": "chintanonweb"
+    },
+    {
+      "title": "Building a Browser Game with React: What Doesn’t work well (Run Away From Work)",
+      "type": "Article",
+      "url": "https://dev.to/nyaomaru/building-a-browser-game-with-react-what-doesnt-work-well-run-away-from-work-1khf",
+      "author": "nyaomaru"
+    },
+    {
+      "title": "ECHO PROTOCOL — I Built a Game Where You Play as Alan Turing's Last AI, Interrogated by a Live Gemini Model",
+      "type": "Article",
+      "url": "https://dev.to/_boweii/echo-protocol-i-built-a-game-where-you-play-as-alan-turings-last-ai-interrogated-by-a-live-f5n",
+      "author": "Tombri Bowei"
+    },
+    {
+      "title": "I finished 6 JavaScript games… and decided to sell them (with full source code)",
+      "type": "Article",
+      "url": "https://dev.to/modestus/i-finished-6-javascript-games-and-decided-to-sell-them-with-full-source-code-3dkm",
+      "author": "Modest Ticu"
+    },
+    {
+      "title": "How a browser god game simulates 45 eras of language and religion with no server and no LLM",
+      "type": "Article",
+      "url": "https://dev.to/mhomsi/how-a-browser-god-game-simulates-45-eras-of-language-and-religion-with-no-server-and-no-llm-41ah",
+      "author": "Mohamad Homsi"
+    },
+    {
+      "title": "How I Built an Action Game with Godot During a Global Teen Hackathon with Prizes",
+      "type": "Article",
+      "url": "https://dev.to/tyleruploads/how-i-built-an-action-game-with-godot-during-a-global-teen-hackathon-with-prizes-4db0",
+      "author": "Tyler N"
+    },
+    {
+      "title": "Zero to Game Dev – Thinking Like Coder (Before Writing Code)",
+      "type": "Article",
+      "url": "https://dev.to/kartik_patel/zero-to-game-dev-thinking-like-coder-before-writing-code-1be0",
+      "author": "Kartik Patel"
+    },
+    {
+      "title": "My 12-Month Journey Building 17 Browser Games (No Downloads, Just Play)",
+      "type": "Article",
+      "url": "https://dev.to/jasonguo/my-12-month-journey-building-17-browser-games-no-downloads-just-play-23jo",
+      "author": "Jason Guo"
+    },
+    {
+      "title": "Solstice Cipher: Routing Light to Crack Codes — A Puzzle Game for the June Solstice Game Jam",
+      "type": "Article",
+      "url": "https://dev.to/fanioz/solstice-cipher-routing-light-to-crack-codes-a-puzzle-game-for-the-june-solstice-game-jam-lcc",
+      "author": "fanioz"
+    },
+    {
+      "title": "Closing the Loop: How Clockwork's Built-in AI Agent Uses Kane CLI to Verify the Games It Builds",
+      "type": "Article",
+      "url": "https://dev.to/theatomicshift/closing-the-loop-how-clockworks-built-in-ai-agent-uses-kane-cli-to-verify-the-games-it-builds-17a9",
+      "author": "The Atomic Shift"
+    },
+    {
+      "title": "Make a Finite State Machine in Godot 4 · GDQuest",
+      "type": "Course",
+      "url": "https://www.gdquest.com/tutorial/godot/design-patterns/finite-state-machine/",
+      "author": "GDQuest",
+      "level": 2
+    },
+    {
+      "title": "Implementation of A*",
+      "type": "Docs",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/implementation.html",
+      "author": "Red Blob Games",
+      "level": 2
+    },
+    {
+      "title": "How to do top-down game movement in Godot · GDQuest",
+      "type": "Docs",
+      "url": "https://gdquest.com/tutorial/godot/2d/top-down-movement/",
+      "author": "GDQuest",
+      "level": 2
+    }
+  ]
+}

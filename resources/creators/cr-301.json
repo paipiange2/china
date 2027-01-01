@@ -1,0 +1,4065 @@
+{
+  "skill": "Short-Form: Shorts, Reels & TikTok",
+  "resources": [
+    {
+      "title": "Create social clips",
+      "type": "Article",
+      "url": "https://www.descript.com/templates/create-clips",
+      "level": 1
+    },
+    {
+      "title": "How to Create Instagram Reels with Canva AI - YouTube",
+      "type": "Article",
+      "url": "https://www.youtube.com/watch?v=qa03dwvVidE",
+      "level": 1
+    },
+    {
+      "title": "TikTok Creative Center Tutorial (2026 Beginner Guide) - YouTube",
+      "type": "Article",
+      "url": "https://www.youtube.com/watch?v=Y3GLZGxq0jo",
+      "level": 1
+    },
+    {
+      "title": "Captions - Descript Help Center",
+      "type": "Docs",
+      "url": "https://help.descript.com/visuals/captions",
+      "level": 2
+    },
+    {
+      "title": "Enhance your Shorts - Android phone and tablet - YouTube Help",
+      "type": "Docs",
+      "url": "https://support.google.com/youtube/answer/16215842",
+      "level": 2
+    },
+    {
+      "title": "AI video maker - Descript Help Center",
+      "type": "Docs",
+      "url": "https://help.descript.com/ai-assistant/ai-video-maker",
+      "level": 2
+    },
+    {
+      "title": "Underlord overview - Descript Help Center",
+      "type": "Docs",
+      "url": "https://help.descript.com/getting-started/underlord-overview",
+      "level": 2
+    },
+    {
+      "title": "Free AI Video Maker",
+      "type": "Article",
+      "url": "https://www.descript.com/video-generator/ai-video-generator",
+      "level": 2
+    },
+    {
+      "title": "Video script: How to write one, with a template",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-write-a-video-script-like-a-pro",
+      "level": 2
+    },
+    {
+      "title": "THE TIKTOK ALGORITHM EXPLAINED | Your 2026 Guide To TikTok Success!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=diJ172jDsxA",
+      "level": 2,
+      "author": "Modern Millie"
+    },
+    {
+      "title": "How to make shorts that go viral every time",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gEQ0BLyVJhY",
+      "level": 2,
+      "author": "LOGAN SMITH"
+    },
+    {
+      "title": "How to Start Mobile Game Development in 2025 (Full Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FD2OiJPSGx0",
+      "level": 2,
+      "author": "Creauctopus"
+    },
+    {
+      "title": "How long can YouTube Shorts be? The 3-min limit in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-long-can-youtube-shorts-be",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to add captions to TikTok: 3 quick methods in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-add-captions-on-tiktok",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to easily add captions to Instagram Reels in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-add-captions-to-reels",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to create YouTube shorts from existing videos in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-create-youtube-shorts-from-existing-video",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "Download TikTok videos (PC & more): easy guide in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-download-tiktok-videos",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to edit TikTok videos: 6 easy tips for success in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-edit-tiktok-videos",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to get more views on TikTok in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-get-more-views-on-tiktok",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to make a TikTok slideshow in 2026: step-by-step",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-make-slideshow-on-tiktok",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to post IG videos and reels on Instagram in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-post-a-video-on-instagram-including-reels-and-stories",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "TikTok video dimensions in 2026: the complete guide",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/tiktok-video-size",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to Build a Content Strategy That Drives Growth with Jon Youshaei",
+      "type": "Article",
+      "url": "https://www.youtube.com/watch?v=lY68hfm0PWM",
+      "level": 2
+    },
+    {
+      "title": "Video Clip Maker",
+      "type": "Article",
+      "url": "https://www.descript.com/tools/video-clip-maker",
+      "level": 2
+    },
+    {
+      "title": "How To Auto Transcribe Captions in Adobe Premiere Pro - YouTube",
+      "type": "Article",
+      "url": "https://www.youtube.com/watch?v=4GfFiT6rN-Y",
+      "level": 2
+    },
+    {
+      "title": "Introducing CapCut's New AI Storymaker",
+      "type": "Article",
+      "url": "https://www.youtube.com/watch?v=RIWWdAFzdrM",
+      "level": 2
+    },
+    {
+      "title": "Query Videos | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-api-v1-video-query",
+      "level": 2
+    },
+    {
+      "title": "List Videos | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-api-v2-video-list",
+      "level": 2
+    },
+    {
+      "title": "Send a Video File to TikTok | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-reference-send-video-file",
+      "level": 2
+    },
+    {
+      "title": "Upload a Video as a Draft | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-reference-upload-video",
+      "level": 2
+    },
+    {
+      "title": "Embed Videos | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/embed-videos",
+      "level": 2
+    },
+    {
+      "title": "Video Kit With Objective-C | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/video-kit-ios-video-kit-with-objective-c",
+      "level": 2
+    },
+    {
+      "title": "Post a Video Directly | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-reference-direct-post",
+      "level": 2
+    },
+    {
+      "title": "Get Post Status | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-reference-get-video-status",
+      "level": 2
+    },
+    {
+      "title": "Video Kit With Swift | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/video-kit-ios-video-kit-with-swift",
+      "level": 2
+    },
+    {
+      "title": "Video Object | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-api-v2-video-object",
+      "level": 2
+    },
+    {
+      "title": "Share Video API | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/web-video-kit-with-web",
+      "level": 2
+    },
+    {
+      "title": "10 realistic and proven ways to make money on TikTok in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/10-proven-ways-to-make-money-on-tiktok-in-2023",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "Tiktok video ideas for creativity in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/16-tiktok-video-ideas-for-when-your-creative-well-runs-dry",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "Who viewed your TikTok videos in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/can-you-see-who-viewed-your-tiktok",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "Master YouTube Shorts that actually get more views in 2026",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-make-youtube-shorts",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "20 Instagram reels ideas for 2026 success",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/instagram-reels-ideas",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to Make Viral Reels with AI in 2026 (AI Content Creation)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PT3-zta-OwY",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pb4JIH8FubE",
+      "level": 2,
+      "author": "Superwall"
+    },
+    {
+      "title": "How To Make Faceless YouTube Shorts with Claude (Free Skill/Automation)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n1N_ZIP5x3M",
+      "level": 2,
+      "author": "Nafay 3D"
+    },
+    {
+      "title": "how to make a tiktok edit on capcut in 1 minute *beginners tutorial* NO PRO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9In8pLz3OlI",
+      "level": 2,
+      "author": "Vivian Shea"
+    },
+    {
+      "title": "How to create a stand-out SOCIAL MEDIA STRATEGY for your small business + how to film & edit videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1WTD-V2F_N8",
+      "level": 2,
+      "author": "Chantal Leonhardt"
+    },
+    {
+      "title": "The World's Shortest YouTube Shorts Guide You'll Ever Need",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VCCB_WH0vug",
+      "level": 2,
+      "author": "Igor"
+    },
+    {
+      "title": "GROWING CANNABIS INDOORS: THE VEGETATION STAGE (BEGINNER GROW GUIDE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_oti8cYedoo",
+      "level": 2,
+      "author": "Mr. Grow It"
+    },
+    {
+      "title": "The Entire Shorts Algorithm Explained in 180 Seconds…",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N-q-XLQymnU",
+      "level": 2,
+      "author": "dmscales"
+    },
+    {
+      "title": "How to grow an Instagram account from SCRATCH (With ZERO Followers!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HURkewhFaso",
+      "level": 2,
+      "author": "Steven Wommack"
+    },
+    {
+      "title": "TikTok Growth Challenge Program ✅ Complete Guide 2026 | Challenge Jeeto",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tlK9WI_o798",
+      "level": 2,
+      "author": "Salaar Khan"
+    },
+    {
+      "title": "The Ultimate Guide to Master Short-Form Video Editing! (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R9Uu0JtvyMg",
+      "level": 2,
+      "author": "Joseph | Video Editing"
+    },
+    {
+      "title": "I have made $250,000 from Short form videos.",
+      "type": "X",
+      "url": "https://x.com/coryaslan/status/2058337184399446227",
+      "level": 2,
+      "author": "@coryaslan"
+    },
+    {
+      "title": "How To Grow On Instagram - 4 Easy Steps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Veqx9UJmiLw",
+      "level": 2,
+      "author": "Tube Sensei"
+    },
+    {
+      "title": "Your 30 day plan to blow up on TikTok in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MBxjPb8hRws",
+      "level": 2,
+      "author": "Mike Yanda"
+    },
+    {
+      "title": "How to Make YouTube Shorts with AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XX3JzfYo1Rk",
+      "level": 2,
+      "author": "Youri van Hofwegen"
+    },
+    {
+      "title": "How to Make VIRAL YouTube Shorts with Claude (Full Automation)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=thvBhKFX1YU",
+      "level": 2,
+      "author": "Zinho Automates"
+    },
+    {
+      "title": "How to get retention SO HIGH your shorts always go viral",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IPW-MF8Kp0I",
+      "level": 2,
+      "author": "LOGAN SMITH"
+    },
+    {
+      "title": "How I make my Instagram Reels | ULTIMATE Guide to Growing with Reels!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hRVZrFISlUk",
+      "level": 2,
+      "author": "Katie Steckly"
+    },
+    {
+      "title": "clipfactory",
+      "type": "Repo",
+      "url": "https://github.com/feyzilim/clipfactory",
+      "level": 2,
+      "author": "feyzilim"
+    },
+    {
+      "title": "A Beginners Guide to Game Development | Indie Game Dev Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wBfc80Uvi_Q",
+      "level": 2,
+      "author": "RETRODEAD"
+    },
+    {
+      "title": "How To Create & Monetise A Youtube Shorts Channel Using AI (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BPhsRMOmRfo",
+      "level": 2,
+      "author": "Glowithgia"
+    },
+    {
+      "title": "Looksmaxxing Guide: How To Improve Forward Facial Growth (blackpill analysis)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3XoxhDZNW78",
+      "level": 2,
+      "author": "Nero Angelo"
+    },
+    {
+      "title": "How to Make YouTube Shorts with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VVU3GLgk-R0",
+      "level": 2,
+      "author": "Youri van Hofwegen"
+    },
+    {
+      "title": "Beginner's Guide to Spec-Driven Development (SDD) With OpenSpec",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9MImID9o8MQ",
+      "level": 2,
+      "author": "Philipp Lackner"
+    },
+    {
+      "title": "How to Use YouTube's FREE AI Video Generator for Shorts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xHyZWhpQUbg",
+      "level": 2,
+      "author": "Justin Brown - Primal Video"
+    },
+    {
+      "title": "How To Create Viral Roblox Animation Shorts With Claude! - \"In This Town\" Shorts Full GUIDE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ucnu6MlhHo0",
+      "level": 2,
+      "author": "Cocajola"
+    },
+    {
+      "title": "Ultimate Beard Growth Guide: Minoxidil & Micro-Needling",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PhDHiaDLduU",
+      "level": 2,
+      "author": "Ryan Zaps"
+    },
+    {
+      "title": "How to make viral content for ANY business (full playbook)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KZX1nqrF6f4",
+      "level": 2,
+      "author": "orenmeetsworld"
+    },
+    {
+      "title": "How to Make AI Cartoon Shorts (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7SMsByrcehY",
+      "level": 2,
+      "author": "Roboverse"
+    },
+    {
+      "title": "The $30K/Month Al Faceless Shorts Method Nobody's Talking About (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iJiBJAJRRkk",
+      "level": 2,
+      "author": "Sanji Nai-Chien"
+    },
+    {
+      "title": "How to Make Your Short Form Content go Viral on Every Platform",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8ZsQIa-LBIQ",
+      "level": 2,
+      "author": "HubSpot Marketing"
+    },
+    {
+      "title": "How to Grow on Instagram in 2026 (Instagram Growth Strategy That Works)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mgRMJLrvdPQ",
+      "level": 2,
+      "author": "Rolly Konga"
+    },
+    {
+      "title": "Complete Guide To Growing On Instagram With Trial Reels",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GPfBBoroS-E",
+      "level": 2,
+      "author": "Build Your Tribe"
+    },
+    {
+      "title": "Substack Growth Guide | The only video you need to watch if you want to launch a Substack in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DnmIMORStJU",
+      "level": 2,
+      "author": "Jade Beason"
+    },
+    {
+      "title": "VFX Essentials - Attribute Growth / Propagation - Houdini Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0FX7tcrYR_0",
+      "level": 2,
+      "author": "Voxyde VFX"
+    },
+    {
+      "title": "How to get free TikTok likes (real, organic ways that work)",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/free-tiktok-likes",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "Great TikTok videos aren't just for Gen Z: A guide for millennials, Gen-X, and beyond",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/great-tiktok-videos-arent-just-for-gen-z-a-guide-for-millennials-gen-x-and-beyond",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "TikTok ads: How to advertise on TikTok successfully",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-advertise-on-tiktok",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to go viral on TikTok: What works and what doesn't",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-go-viral-on-tiktok-what-works-and-what-doesnt",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to make a TikTok video: A guide for newbies",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-make-tiktok-video",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to upload YouTube Shorts: A complete guide",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-make-youtube-shorts-that-work",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to use TikTok for business: An expert’s step-by-step guide",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-use-tiktok-for-business",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to use TikTok: Tips and tricks for creators",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-use-tiktok-tips-and-tricks-for-creators",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to use trending TikTok sounds for more engagement",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-use-trending-tiktok-sounds-for-more-engagement",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "YouTube RSS & a Shorts how-to: The Descript newsletter",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/youtube-rss-how-to-nail-shorts-descript-newsletter",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to Turn Long Videos Into Shorts with AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3ia_HMVgKcs",
+      "level": 2,
+      "author": "Creating with Conor"
+    },
+    {
+      "title": "How to Start YouTube Shorts Automation in 2027 - My Exact System",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FJgxXaXONNw",
+      "level": 2,
+      "author": "Alex Christian"
+    },
+    {
+      "title": "Quality and reliability of neonatal jaundice short videos on TikTok and Bilibili",
+      "type": "Paper",
+      "url": "https://link.springer.com/10.1186/s12887-026-06771-0",
+      "level": 2,
+      "author": "Zhendong Liu"
+    },
+    {
+      "title": "How to Make YouTube Shorts With AI (2027 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TtRuaWFJ2UA",
+      "level": 2,
+      "author": "Youri van Hofwegen"
+    },
+    {
+      "title": "ViralShortsAI",
+      "type": "Repo",
+      "url": "https://github.com/AndreasInk/ViralShortsAI",
+      "level": 2,
+      "author": "AndreasInk"
+    },
+    {
+      "title": "Boosting your social reach with short-form video: a #MadewithDescript Q&A",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/boosting-your-social-reach-with-short-form-video-a-madeindescript-q-a",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "YouTube Shorts length",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/youtube-shorts-length",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "Dissemination of obesity-related short videos on TikTok: content analysis",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s12982-025-00560-3.pdf",
+      "level": 2,
+      "author": "Li Wang"
+    },
+    {
+      "title": "Instagram Growth Tips 2027 🚀 | How to Get More Views on Instagram Reels & Go Viral",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uZJfri3L-eU",
+      "level": 2,
+      "author": "Shital Baranwal 🦋"
+    },
+    {
+      "title": "Use automatic dubbing - Android phone & tablet - YouTube Help",
+      "type": "Docs",
+      "url": "https://support.google.com/youtube/answer/15569972",
+      "level": 3
+    },
+    {
+      "title": "Create YouTube Shorts from your videos - Android phone & tablet - YouTube Help",
+      "type": "Docs",
+      "url": "https://support.google.com/youtube/answer/12836917",
+      "level": 3
+    },
+    {
+      "title": "Upload YouTube Shorts - Android phone & tablet - YouTube Help",
+      "type": "Docs",
+      "url": "https://support.google.com/youtube/answer/12779649",
+      "level": 3
+    },
+    {
+      "title": "Layout packs overview - Descript Help Center",
+      "type": "Docs",
+      "url": "https://help.descript.com/templates-and-presets/overview",
+      "level": 3
+    },
+    {
+      "title": "How to Get Started with Video Translation",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/10029081-how-to-get-started-with-video-translation",
+      "level": 3
+    },
+    {
+      "title": "Get started with Descript - Descript Help Center",
+      "type": "Docs",
+      "url": "https://help.descript.com/getting-started/get-started-with-descript",
+      "level": 3
+    },
+    {
+      "title": "How to use Auto Reframe in Premiere Pro",
+      "type": "Article",
+      "url": "https://www.youtube.com/watch?v=yNFFrn1WrR8",
+      "level": 3
+    },
+    {
+      "title": "How To Change From Horizontal To Vertical In CapCut (Easy Guide) - YouTube",
+      "type": "Article",
+      "url": "https://www.youtube.com/watch?v=ZR_8vS_eTmY",
+      "level": 3
+    },
+    {
+      "title": "ElevenLabs Dubbing Studio - YouTube",
+      "type": "Article",
+      "url": "https://www.youtube.com/watch?v=-5KlmJmdcas",
+      "level": 3
+    },
+    {
+      "title": "How to REMIX a Remix 🎬✨ - YouTube",
+      "type": "Article",
+      "url": "https://www.youtube.com/watch?v=1FwGFhMAmBo",
+      "level": 3
+    },
+    {
+      "title": "Content Publishing | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-publishing-landing",
+      "level": 3
+    },
+    {
+      "title": "How To Use TikTok in 2026: A Beginner’s Guide - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/how-to-use-tiktok",
+      "level": 3
+    },
+    {
+      "title": "Understand your YouTube content performance - Computer - YouTube Help",
+      "type": "Docs",
+      "url": "https://support.google.com/youtube/answer/12220281",
+      "level": 4
+    },
+    {
+      "title": "Search & discovery tips - Shorts - YouTube Help",
+      "type": "Docs",
+      "url": "https://support.google.com/youtube/answer/11914225",
+      "level": 4
+    },
+    {
+      "title": "HumanCentric-Scenes-AI: A Human-Curated Multimodal Dataset of AI-Generated Human-Centric Scenes Across Surveillance, Occupational Portraits, AI-Edited Images, and Short-Form Video",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2610.29045",
+      "level": 4,
+      "author": "Nima Kamali"
+    },
+    {
+      "title": "FGSVQA: Frequency-Guided Short-form Video Quality Assessment",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2605.20016",
+      "level": 4,
+      "author": "Xinyi Wang"
+    },
+    {
+      "title": "Short-Form Video Recommendations with Multimodal Embeddings: Addressing Cold-Start and Bias Challenges",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2507.19346",
+      "level": 4,
+      "author": "Andrii Dzhoha"
+    },
+    {
+      "title": "KVQ: Kwai Video Quality Assessment for Short-form Videos",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2402.07220",
+      "level": 4,
+      "author": "Yiting Lu"
+    },
+    {
+      "title": "Generative Outpainting To Enhance the Memorability of Short-Form Videos",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2411.14213",
+      "level": 4,
+      "author": "Alan Byju"
+    },
+    {
+      "title": "Making Short-Form Videos Accessible with Hierarchical Video Summaries",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2402.10382",
+      "level": 4,
+      "author": "Tess Van Daele"
+    },
+    {
+      "title": "Measure key moments for audience retention - Computer - YouTube Help",
+      "type": "Docs",
+      "url": "https://support.google.com/youtube/answer/9314415",
+      "level": 4
+    },
+    {
+      "title": "Get a Client Access Token | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/client-access-token-management",
+      "level": 4
+    },
+    {
+      "title": "Post or Upload Photos | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-reference-photo-post",
+      "level": 4
+    },
+    {
+      "title": "Query Creator Info | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-reference-query-creator-info",
+      "level": 4
+    },
+    {
+      "title": "Shop Management - ID Merchants | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/shop-management",
+      "level": 4
+    },
+    {
+      "title": "Add a Sandbox | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/add-a-sandbox",
+      "level": 4
+    },
+    {
+      "title": "Revisit Rewards | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-revisit-rewards",
+      "level": 4
+    },
+    {
+      "title": "Report Handling Guide | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-report-handling-guide",
+      "level": 4
+    },
+    {
+      "title": "Register Your App | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/getting-started-create-an-app",
+      "level": 4
+    },
+    {
+      "title": "Content Posting API Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-overview",
+      "level": 4
+    },
+    {
+      "title": "Mini Games Integration Workflow | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-integration-workflow",
+      "level": 4
+    },
+    {
+      "title": "Voucher Management - US Merchants | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/voucher-management-us-merchants",
+      "level": 4
+    },
+    {
+      "title": "Build Mini Games With Cocos | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/build-mini-games-with-cocos",
+      "level": 4
+    },
+    {
+      "title": "Run Acceptance Tests | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/run-acceptance-tests",
+      "level": 4
+    },
+    {
+      "title": "Home Screen Shortcut | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/home-screen-shortcut",
+      "level": 4
+    },
+    {
+      "title": "Dining Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-go-dining-overview",
+      "level": 4
+    },
+    {
+      "title": "Host and Cache Remote Assets | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-host-and-cache-remote-assets",
+      "level": 4
+    },
+    {
+      "title": "In-App Ads | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/in-app-ads",
+      "level": 4
+    },
+    {
+      "title": "Acceptance Testing Guidelines | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/acceptance-testing-guidlines",
+      "level": 4
+    },
+    {
+      "title": "Development Troubleshooting | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-development-troubleshooting",
+      "level": 4
+    },
+    {
+      "title": "TikTok Developer Docs",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/welcome",
+      "level": 4
+    },
+    {
+      "title": "Set Up Merchant Portal Account | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/set-up-merchant-portal-account",
+      "level": 4
+    },
+    {
+      "title": "Product Management - US Merchants | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/product-management-us-merchants",
+      "level": 4
+    },
+    {
+      "title": "Get Started | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/get-started",
+      "level": 4
+    },
+    {
+      "title": "Getting Started - Research API | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/research-api-get-started",
+      "level": 4
+    },
+    {
+      "title": "Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/green-screen-kit",
+      "level": 4
+    },
+    {
+      "title": "Navigation Bar | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-minis-navigation-bar",
+      "level": 4
+    },
+    {
+      "title": "Query Playlist Info | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/research-api-specs-query-playlist-info",
+      "level": 4
+    },
+    {
+      "title": "Legacy User Access Token Guide | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/legacy-user-access-guide",
+      "level": 4
+    },
+    {
+      "title": "Integration Capability Self-Check | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-integration-capability-check",
+      "level": 4
+    },
+    {
+      "title": "Codebook | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/research-api-codebook",
+      "level": 4
+    },
+    {
+      "title": "Configure Localization | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/configure-localization",
+      "level": 4
+    },
+    {
+      "title": "Integrate With Dining SaaS | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/integrate-with-dining-saas",
+      "level": 4
+    },
+    {
+      "title": "iOS Quickstart | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mobile-sdk-ios-quickstart",
+      "level": 4
+    },
+    {
+      "title": "In-App Purchases | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-sdk-payment",
+      "level": 4
+    },
+    {
+      "title": "App Review Guidelines | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/app-review-guidelines",
+      "level": 4
+    },
+    {
+      "title": "Mini Games | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-landing",
+      "level": 4
+    },
+    {
+      "title": "U.S. Launch Approval Process | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/us-launch-approval-process",
+      "level": 4
+    },
+    {
+      "title": "Transfer Media Files | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-media-transfer-guide",
+      "level": 4
+    },
+    {
+      "title": "Subscription APIs | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-subscription-apis",
+      "level": 4
+    },
+    {
+      "title": "Getting Started - Commercial Content API | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/commercial-content-api-getting-started",
+      "level": 4
+    },
+    {
+      "title": "Explicit Authorization | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-explicit-authorization",
+      "level": 4
+    },
+    {
+      "title": "Changelog | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/changelog",
+      "level": 4
+    },
+    {
+      "title": "Open APIs | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-sdk-login",
+      "level": 4
+    },
+    {
+      "title": "Manage OAuth Access Tokens | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/oauth-user-access-token-management",
+      "level": 4
+    },
+    {
+      "title": "Mini Games Quickstart | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-quickstart",
+      "level": 4
+    },
+    {
+      "title": "Get Popular Tracks from Commercial Music Library | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-reference-get-popular-tracks",
+      "level": 4
+    },
+    {
+      "title": "Enable Monetization Features | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/enable-monetization-features",
+      "level": 4
+    },
+    {
+      "title": "Share Kit for Android | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/share-kit-android-quickstart-v2",
+      "level": 4
+    },
+    {
+      "title": "Rate Limits | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-api-v2-rate-limit",
+      "level": 4
+    },
+    {
+      "title": "Monetization Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/monetization-overview",
+      "level": 4
+    },
+    {
+      "title": "Check Status of Data Request | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/data-portability-api-check-status-of-data-request",
+      "level": 4
+    },
+    {
+      "title": "Quickstart Objective-C | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/getting-started-ios-quickstart-objective-c",
+      "level": 4
+    },
+    {
+      "title": "Release Your Mini Game | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/submit-your-app-for-review",
+      "level": 4
+    },
+    {
+      "title": "In-App Ads: Rewarded Ads | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-minis-in-app-ads",
+      "level": 4
+    },
+    {
+      "title": "Mini Dramas Integration Workflow | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-minis-integration-workflow",
+      "level": 4
+    },
+    {
+      "title": "Mini Games Introduction | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-overview",
+      "level": 4
+    },
+    {
+      "title": "About Research Tools | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/about-research-api",
+      "level": 4
+    },
+    {
+      "title": "Mini Games Analytics Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-game-analytics",
+      "level": 4
+    },
+    {
+      "title": "TikTok GO | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-go-landing",
+      "level": 4
+    },
+    {
+      "title": "Content Display | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-display-landing",
+      "level": 4
+    },
+    {
+      "title": "Silent Login | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/silent-login",
+      "level": 4
+    },
+    {
+      "title": "Download | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/data-portability-api-download",
+      "level": 4
+    },
+    {
+      "title": "App Review FAQ | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/getting-started-faq",
+      "level": 4
+    },
+    {
+      "title": "Content Requirements | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-minis-content-requirements",
+      "level": 4
+    },
+    {
+      "title": "Compliance Enforcement | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/compliance-enforcement",
+      "level": 4
+    },
+    {
+      "title": "Mini Games Technical Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-technical-overview",
+      "level": 4
+    },
+    {
+      "title": "Build Mini Games With Unity | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/build-mini-games-with-unity",
+      "level": 4
+    },
+    {
+      "title": "Mini Dramas | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-dramas-landing",
+      "level": 4
+    },
+    {
+      "title": "Process Invoices and Payouts | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/process-invoices-and-payouts",
+      "level": 4
+    },
+    {
+      "title": "Prepare Your Developer Account | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/perpare-your-developer-account",
+      "level": 4
+    },
+    {
+      "title": "Manage Revenue Settlement | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/manage-revenue-settlement",
+      "level": 4
+    },
+    {
+      "title": "Revisit From Profile | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/revisit-from-profile",
+      "level": 4
+    },
+    {
+      "title": "Error Handling | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-api-v2-error-handling",
+      "level": 4
+    },
+    {
+      "title": "Shop Management - US Merchants | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/shop-management-us-merchants",
+      "level": 4
+    },
+    {
+      "title": "Android Quickstart | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mobile-sdk-android-quickstart",
+      "level": 4
+    },
+    {
+      "title": "Track Post Status | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-track-post-status",
+      "level": 4
+    },
+    {
+      "title": "User Info | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-api-v1-user-info",
+      "level": 4
+    },
+    {
+      "title": "Regional Launch Requirements | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/regional-launch-requirements",
+      "level": 4
+    },
+    {
+      "title": "Manage Roles and Access | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/manage-roles-and-access",
+      "level": 4
+    },
+    {
+      "title": "Media Asset Management Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/media-asset-management",
+      "level": 4
+    },
+    {
+      "title": "Dining SaaS Sample Code | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/dining-saas-sample-code",
+      "level": 4
+    },
+    {
+      "title": "Content Posting API Media Requirements | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-media-requirements",
+      "level": 4
+    },
+    {
+      "title": "Basic Information Specifications | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-minis-basic-information-specifications",
+      "level": 4
+    },
+    {
+      "title": "Verification | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/webhooks-verification",
+      "level": 4
+    },
+    {
+      "title": "Upload Content as a Draft | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-get-started-upload-content",
+      "level": 4
+    },
+    {
+      "title": "Submit an Infringement Report | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/submit-an-infringement-report",
+      "level": 4
+    },
+    {
+      "title": "Handling Errors | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/getting-started-ios-handling-errors",
+      "level": 4
+    },
+    {
+      "title": "Content Sharing Guidelines | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-sharing-guidelines",
+      "level": 4
+    },
+    {
+      "title": "Set Up Development Configuration | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/set-up-development-configuration",
+      "level": 4
+    },
+    {
+      "title": "Set Up Developer Portal Account | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/set-up-developer-portal-account",
+      "level": 4
+    },
+    {
+      "title": "TikTok Brand and Design Guidelines | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/getting-started-design-guidelines",
+      "level": 4
+    },
+    {
+      "title": "Data Portability FAQ | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/data-portability-api-faq",
+      "level": 4
+    },
+    {
+      "title": "Industry Qualification Review | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/industry-qualification-review",
+      "level": 4
+    },
+    {
+      "title": "Mini Dramas Introduction | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-overview",
+      "level": 4
+    },
+    {
+      "title": "Develop Your Mini Drama | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-minis-develop-your-mini-app",
+      "level": 4
+    },
+    {
+      "title": "Cancel Data Request | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/data-portability-api-cancel-data-request",
+      "level": 4
+    },
+    {
+      "title": "Embed Player | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/embed-player",
+      "level": 4
+    },
+    {
+      "title": "Migrating | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-api-v2-introduction",
+      "level": 4
+    },
+    {
+      "title": "Obtain Access Token for APIs | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/obtain-access-token-for-apis",
+      "level": 4
+    },
+    {
+      "title": "Voucher Management - ID Merchants | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/voucher-management",
+      "level": 4
+    },
+    {
+      "title": "Integrate Your Web Game | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-integrate-your-web-game",
+      "level": 4
+    },
+    {
+      "title": "Add Music to a Direct Post | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-add-music",
+      "level": 4
+    },
+    {
+      "title": "Batch Compliance APIs | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/batch-compliance-apis",
+      "level": 4
+    },
+    {
+      "title": "UI | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-sdk-ui",
+      "level": 4
+    },
+    {
+      "title": "Add Data Request | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/data-portability-api-add-data-request",
+      "level": 4
+    },
+    {
+      "title": "Working with Organizations | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/working-with-organizations",
+      "level": 4
+    },
+    {
+      "title": "Launch Your Solution | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/launch-your-solution",
+      "level": 4
+    },
+    {
+      "title": "Mini Dramas Analytics Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-drama-analytics",
+      "level": 4
+    },
+    {
+      "title": "Getting Started - VCE | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/vce-getting-started",
+      "level": 4
+    },
+    {
+      "title": "Scopes Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/scopes-overview",
+      "level": 4
+    },
+    {
+      "title": "Quickstart Swift | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/getting-started-ios-quickstart-swift",
+      "level": 4
+    },
+    {
+      "title": "Research & Insights | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/research-insights-landing",
+      "level": 4
+    },
+    {
+      "title": "Developer Guidelines | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/our-guidelines-developer-guidelines",
+      "level": 4
+    },
+    {
+      "title": "SDK Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-sdk-overview",
+      "level": 4
+    },
+    {
+      "title": "General Launch Approval Process | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/general-launch-approval-process",
+      "level": 4
+    },
+    {
+      "title": "Manage Packages and Assets | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/mini-games-manage-packages-and-assets",
+      "level": 4
+    },
+    {
+      "title": "Prepare Product Content | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/prepare-product-content",
+      "level": 4
+    },
+    {
+      "title": "Get User Info | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-api-v2-get-user-info",
+      "level": 4
+    },
+    {
+      "title": "Post Content Directly to TikTok | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-get-started",
+      "level": 4
+    },
+    {
+      "title": "Scopes Reference | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-api-scopes",
+      "level": 4
+    },
+    {
+      "title": "Develop Your Mini Game | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/develop-your-mini-game",
+      "level": 4
+    },
+    {
+      "title": "Subscriptions | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-sdk-subscriptions",
+      "level": 4
+    },
+    {
+      "title": "Data Types | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/data-portability-data-types",
+      "level": 4
+    },
+    {
+      "title": "Mini Dramas Technical Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-minis-technical-overview",
+      "level": 4
+    },
+    {
+      "title": "Product Management - ID Merchants | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/product-management",
+      "level": 4
+    },
+    {
+      "title": "Login and Authorization | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-sdk-login",
+      "level": 4
+    },
+    {
+      "title": "Get a User Access Token | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/oauth-get-a-user-access-token",
+      "level": 4
+    },
+    {
+      "title": "Data Portability Application Guidelines | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/data-portability-api-application-guidelines",
+      "level": 4
+    },
+    {
+      "title": "Debug Your Mini Drama | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/debug-your-mini-app",
+      "level": 4
+    },
+    {
+      "title": "Verify Your Business | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/verify-your-business",
+      "level": 4
+    },
+    {
+      "title": "Embed Creator Profiles | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/embed-creator-profiles",
+      "level": 4
+    },
+    {
+      "title": "OAuth for TikTok Minis | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-oauth",
+      "level": 4
+    },
+    {
+      "title": "Payment APIs | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-payment-apis",
+      "level": 4
+    },
+    {
+      "title": "Frequently Asked Questions | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/research-api-faq",
+      "level": 4
+    },
+    {
+      "title": "Debug Your Mini Game | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/debug-your-mini-game",
+      "level": 4
+    },
+    {
+      "title": "TikTok Minis Server APIs Overview | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-server-apis-overview",
+      "level": 4
+    },
+    {
+      "title": "TikTok Beans Pricing Tiers | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-beans-pricing-tiers",
+      "level": 4
+    },
+    {
+      "title": "Share Kit for iOS | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/share-kit-ios-quickstart-v2",
+      "level": 4
+    },
+    {
+      "title": "Preparation Stage | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/minis-preparation-stage",
+      "level": 4
+    },
+    {
+      "title": "Publish and Manage Collab Posts | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/content-posting-api-publish-and-manage-collab-posts",
+      "level": 4
+    },
+    {
+      "title": "Integrate Payments in TikTok Minis | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/tiktok-minis-in-app-purchases",
+      "level": 4
+    },
+    {
+      "title": "SKU Price Configuration | TikTok for Developers",
+      "type": "Docs",
+      "url": "https://developers.tiktok.com/docs/en/sku-price-configuration",
+      "level": 4
+    },
+    {
+      "title": "ai-factory-pipeline-tiktoker",
+      "type": "Repo",
+      "url": "https://github.com/shmlkv/ai-factory-pipeline-tiktoker",
+      "level": 4,
+      "author": "shmlkv"
+    },
+    {
+      "title": "How to use Trends",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/how-to-use-trends",
+      "level": 1
+    },
+    {
+      "title": "About Creative Centre",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/creative-center?lang=en-GB",
+      "level": 1
+    },
+    {
+      "title": "Stuck in a rut? 8 ideation strategies to spark your next video - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/8-ideation-strategies-to-spark-your-next-video",
+      "level": 1
+    },
+    {
+      "title": "How to Make YouTube Shorts with AI in CapCut for Free",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/make-youtube-shorts-with-ai",
+      "level": 1
+    },
+    {
+      "title": "Manage reels and video captions on Instagram",
+      "type": "Docs",
+      "url": "https://srt.facebook.com/help/instagram/225479678901832?cms_platform=android-app",
+      "level": 2
+    },
+    {
+      "title": "How to boost Instagram Reels: A 2026 step-by-step guide",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/boost-instagram-reels",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to make money on TikTok in 2026: 15 proven ways",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-to-make-money-on-tiktok",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to make short-form videos that stand out in 2026",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/short-form-video",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "TikTok Creative Codes: 6 Principles for Creating Effective Ads",
+      "type": "Article",
+      "url": "https://ads.tiktok.com/business/en/creative-codes",
+      "level": 2
+    },
+    {
+      "title": "How to Turn a Long Video into Shorts in CapCut",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/how-to-turn-a-long-video-into-shorts-in-capcut",
+      "level": 2
+    },
+    {
+      "title": "How do I recognise subtitles?",
+      "type": "Docs",
+      "url": "https://www.capcut.com/help/how-to-recognise-subtitles",
+      "level": 2
+    },
+    {
+      "title": "How the TikTok algorithm works in 2026",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-algorithm",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "TikTok Business vs. Personal account: 2026 guide",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-business-vs-personal",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "TikTok for business: How to grow your brand in 2026",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-for-business",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "TikTok marketing: How to build a winning 2026 strategy",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-marketing",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to Make Reels with Photos for Instagram (2026 Guide)",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/how-to-make-reels-with-photos",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "How to make an Instagram Reel in 2026: A step-by-step guide",
+      "type": "Article",
+      "url": "https://later.com/blog/create-instagram-reels",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "Instagram Reels in 2026: ultimate guide to grow your brand",
+      "type": "Article",
+      "url": "https://later.com/blog/instagram-reels",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to find and use Instagram Reels templates in 2026",
+      "type": "Article",
+      "url": "https://later.com/blog/instagram-reels-templates",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to create Facebook Reels that attract an audience in 2025",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/facebook-reels",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to get more views on Reels: Tips for 2025",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-to-get-more-views-on-instagram-reels",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to get verified on TikTok: 8 tips for 2025",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-to-get-verified-on-tiktok",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Instagram Reels Guide: Your Guide to Maximum Engagement in 2025",
+      "type": "Article",
+      "url": "https://www.veed.io/blog/instagram-reels-guide",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "How to Go Live on TikTok: Your Definitive 2025 Guide",
+      "type": "Article",
+      "url": "https://later.com/blog/how-to-go-live-on-tiktok-a-step-by-step-guide",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Effortlessly Schedule YouTube Shorts in Bulk (2025 Guide)",
+      "type": "Article",
+      "url": "https://later.com/blog/schedule-youtube-shorts",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Get Verified on TikTok in 2025",
+      "type": "Article",
+      "url": "https://later.com/blog/verified-tiktok",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "32 TikTok tools to boost your marketing strategy in 2026",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-tools",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "TikTok analytics: everything you need to know in 2026",
+      "type": "Article",
+      "url": "https://later.com/blog/tiktok-analytics",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "Introduction to OpusClip - Opus Clip",
+      "type": "Docs",
+      "url": "https://help.opus.pro/docs/article/introduction-to-opusclip",
+      "level": 2
+    },
+    {
+      "title": "Tips for Short-Form Video Scripts That Get You Views",
+      "type": "Article",
+      "url": "https://captions.ai/blog/how-to-write-short-form-video-scripts",
+      "level": 2
+    },
+    {
+      "title": "What Is Zero-Click Content and Why Should You Create It?",
+      "type": "Article",
+      "url": "https://buffer.com/resources/zero-click-content",
+      "level": 2
+    },
+    {
+      "title": "23 expert TikTok tips for viral success in 2025",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-tips",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "YouTube Shorts: Everything you need to know in 2025",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/youtube-shorts",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Experiment: Does Instagram Care If You Edit Your Reels with CapCut?",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/experiment-reels-editing-app",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Experiment: How Many Hashtags To Use on Reels?",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/experiment-reels-hashtags",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How Hootsuite Grew Our TikTok Following to 11.8K in Only 10 Months",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-hootsuite-grew-our-tiktok-following",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to get more views on TikTok: 15 Foolproof tips",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-to-get-more-views-on-tiktok",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to Get Followers on TikTok in 2024: 22 Proven Tips",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-to-get-tiktok-followers",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to Go Live on TikTok (With or Without 1,000 Followers)",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-to-go-live-on-tiktok",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How To Go Viral on TikTok: 11 Top Tips (and Why They Work)",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-to-go-viral-on-tiktok",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to Make a TikTok Video: Everything You Need to Know",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-to-make-a-tiktok",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How To Search on TikTok for Just About Anything",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-to-search-on-tiktok",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to use TikTok: A beginner’s guide for 2027",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/how-to-use-tiktok",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "The ultimate Instagram Reels cover guide (+ free templates)",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/instagram-reels-cover",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to Find, Use, and Create Instagram Reel Templates",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/instagram-reels-templates",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to schedule TikTok posts: Desktop, mobile, tools",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/schedule-posts-for-tiktok",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "The only TikTok advertising guide you’ll ever need",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-advertising",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "TikTok desktop: How to use and post TikToks from your computer",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-desktop",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to get on the TikTok FYP (For You Page): 20 expert hacks",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-for-you-page",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to Do That One Viral TikTok Photo Editing Hack on iPhone",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-photo-editing-hack",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to unlock and use TikTok’s secret emojis [FULL LIST]",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-secret-emojis",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How to avoid a TikTok shadowban: Tips from the experts",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-shadowban",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "How To Start Selling on TikTok Shop: 5 Top Tips",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-shopping",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "YouTube Shorts Monetization Guide [How Much Can You Make?]",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/youtube-shorts-monetization",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Steal Our Playbook! How We Used YT Shorts to Get 12M+ Views and 50K+ Subscribers",
+      "type": "Article",
+      "url": "https://www.veed.io/blog/how-veed-grew-with-youtube-shorts",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "Reverse engineering how TikTok algorithm works",
+      "type": "Article",
+      "url": "https://www.veed.io/blog/reverse-engineering-how-tiktok-algorithm-works",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "How to Use the Cartoon Filter on Snapchat, TikTok & Zoom Meetings (Fast & Easy)",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/cartoon-filter-snapchat-tiktok",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "How to Get Free TikTok Likes (The Right Way)",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/free-tiktok-likes",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "How to Make a Reel on Instagram (Like a Pro)",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/how-to-make-reels-on-instagram",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "How to Make Your Own TikTok Sound (and Upload it Too!)",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/how-to-make-your-own-tiktok-sound",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "How to Record a TikTok (On Desktop, iPhone, and Android)",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/record-a-tiktok",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "The Ultimate Guide to Short Form Video (Trends, Tips, and More!)",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/short-form-video",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "TikTok Video Size Guide: Everything You Need to Know",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/tiktok-video-dimensions",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "How to Get 10 Million YouTube Shorts Views: A 90-Day Plan",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/10-million-youtube-shorts-views-90-day-plan",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How to Clip a YouTube Video into Shorts",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/Clip-youtube-videos-long-to-short",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "Shorts, Longs, and Lives: How to Compare YouTube Views from All 3",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/compare-youtube-views-shorts-longs-lives",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How to Loop YouTube Shorts for More Watch Time",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/double-youtube-watch-time-looping-shorts",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How to Get More Views on YouTube Shorts (13 Proven Ways)",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/get-more-views-youtube-shorts",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How to Grow a YouTube Shorts Channel",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/grow-youtube-shorts-channel",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "YouTube Shorts: What We Know About How They Work",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/how-youtube-shorts-work",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How to Make Money on TikTok as a Creator [Step by Step]",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/make-money-tiktok-creator",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How Creators Can Get More Views With YouTube Shorts",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/more-views-youtube-shorts",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How to Optimize YouTube Shorts",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/optimize-youtube-shorts",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How to Choose Between a TikTok Business or Personal Account",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/tiktok-business-personal-account",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How to Use TikTok Hashtags in 5 Easy Steps",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/tiktok-hashtags",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How to Turn TikTok Followers Into YouTube Subscribers",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/tiktok-to-youtube",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How This YouTube Creator Got 1.5 Billion Views In Just 80 Days",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/youtube-creator-billion-views-shorts",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How Does the YouTube Shorts Algorithm Work in 2027?",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/youtube-shorts-algorithm",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "YouTube Shorts for Brands: How to Use Short-Form Video Without Killing Your Long-Form Strategy",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/youtube-shorts-for-brands",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "YouTube Shorts Size & Dimensions: The Complete Guide",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/youtube-shorts-vertical-video",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "How to Make a TikTok Video (a Step-by-step Guide)",
+      "type": "Article",
+      "url": "https://later.com/blog/get-started-on-tiktok",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How TikTok and creator Anna Sitar think about creator partnerships that convert",
+      "type": "Article",
+      "url": "https://later.com/blog/how-tiktok-and-creator-anna-sitar-think-about-creator-partnerships-that-convert",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to build a TikTok Shop holiday strategy that converts",
+      "type": "Article",
+      "url": "https://later.com/blog/how-to-build-a-tiktok-shop-holiday-strategy-that-converts",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Get More Views on TikTok",
+      "type": "Article",
+      "url": "https://later.com/blog/how-to-get-views-on-tiktok",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "A Beginner’s Guide to Using TikTok",
+      "type": "Article",
+      "url": "https://later.com/blog/how-to-use-tiktok",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "Why audio matters for Instagram Reels engagement, and how scheduling it actually helps",
+      "type": "Article",
+      "url": "https://later.com/blog/instagram-reels-audio",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Make Money on TikTok",
+      "type": "Article",
+      "url": "https://later.com/blog/make-money-on-tiktok",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Schedule Instagram Reels with Later",
+      "type": "Article",
+      "url": "https://later.com/blog/schedule-instagram-reels",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Schedule TikTok Posts With Later",
+      "type": "Article",
+      "url": "https://later.com/blog/schedule-tiktok-posts",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "The brand guide to TikTok Shop",
+      "type": "Article",
+      "url": "https://later.com/blog/the-brand-guide-to-tiktok-shop",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How the TikTok algorithm works in 2027 (+10 tips for more views)",
+      "type": "Article",
+      "url": "https://later.com/blog/tiktok-algorithm",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Optimize Your TikTok Bio",
+      "type": "Article",
+      "url": "https://later.com/blog/tiktok-bio",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Join the TikTok Creator Fund: A Step-by-step Guide",
+      "type": "Article",
+      "url": "https://later.com/blog/tiktok-creator-fund",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Add a Link to Your TikTok Bio to Drive Traffic & Sales",
+      "type": "Article",
+      "url": "https://later.com/blog/tiktok-link-in-bio",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "The Ultimate Guide to TikTok Marketing",
+      "type": "Article",
+      "url": "https://later.com/blog/tiktok-marketing",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Find, Use & Make TikTok Sounds in 2024",
+      "type": "Article",
+      "url": "https://later.com/blog/tiktok-sounds",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "TikTok Stories Have Arrived. Here’s How to Use Them",
+      "type": "Article",
+      "url": "https://later.com/blog/tiktok-stories",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to get more views on YouTube Shorts (12 tips)",
+      "type": "Article",
+      "url": "https://later.com/blog/youtube-shorts",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Get More Instagram Reels Views",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/get-more-reels-views",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "We Just Hit 50K Followers on TikTok! Here's How",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-later-got-50k-tiktok-followers",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Add a Voiceover on TikTok",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-add-a-voiceover-on-tiktok",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Easily Add Text to Your TikTok Videos",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-add-text-to-tiktok-videos",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Schedule Instagram Reels with Later Automatically (Tutorial)",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-automatically-schedule-instagram-reels",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Duet on TikTok (Easy Tutorial)",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-duet-on-tiktok",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Make Instagram Reels (Film & Edit - Full Beginner’s Tutorial!)",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-film-and-edit-instagram-reels",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How To Get More Views On Your Youtube Shorts Videos",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-get-more-views-on-your-youtube-shorts-videos",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Grow Your TikTok Following Fast",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-grow-your-tiktok-following-fast",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Upload High-Quality Reels on Instagram",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-upload-high-quality-reels-on-instagram",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Use CapCut Video Editing for TikTok",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-use-capcut-video-editing-tiktok",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Use Instagram Reels Templates (Quick Tutorial!)",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-use-instagram-reels-templates",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Use Instagram Reels: A Tutorial",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-use-instagram-reels-tutorial",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Use Text to Speech on TikTok (Robot Voice Tutorial!)",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-use-text-to-speech-on-tiktok",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Use TikTok for Business",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-use-tiktok-for-business",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Use the Green Screen Effect on TikTok",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/how-to-use-tiktok-green-screen",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How the TikTok Algorithm Works",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/tiktok-algorithm-2023",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "How to Never Run Out of TikTok Content Ideas",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/tiktok-content-ideas",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "The Impact of Short-Form Video Platforms on Youth's Cultural Identity and Social Interaction: A Case Study of TikTok",
+      "type": "Paper",
+      "url": "https://drpress.org/ojs/index.php/ajmss/article/download/34218/33460",
+      "level": 2,
+      "author": "钱钧强"
+    },
+    {
+      "title": "THE REASONS BEHIND TIKTOK SHORT VIDEOS' GLOBAL SUCCESS",
+      "type": "Paper",
+      "url": "https://upsjournals.com/tsshr/article/download/2579/2312",
+      "level": 2,
+      "author": "Pan Guo"
+    },
+    {
+      "title": "THE EFFECT OF TIKTOK SHORT VIDEOS ON STUDENTS' SPEAKING FLUENCY",
+      "type": "Paper",
+      "url": "https://journal.unpas.ac.id/index.php/pendas/article/download/65738/38105",
+      "level": 2,
+      "author": "Fadhillah Pebriani Tanjung"
+    },
+    {
+      "title": "The Effect of Influencer Credibility and Short-Form Video Ads on Brand Awareness on TikTok Shop",
+      "type": "Paper",
+      "url": "https://syariah.jurnalikhac.ac.id/index.php/majapahit/article/download/945/583",
+      "level": 2,
+      "author": "Aldi Saputra"
+    },
+    {
+      "title": "SHORT-FORM VIDEO MARKETING AND CONSUMERS' PURCHASE INTENTIONS: A STUDY OF TIKTOK AND INSTAGRAM REELS USERS IN NIGERIA",
+      "type": "Paper",
+      "url": "https://e-journal.unair.ac.id/JEBA/article/download/88421/42807",
+      "level": 2,
+      "author": "Olalekan Ezekiel Ajayi"
+    },
+    {
+      "title": "Short-Form Video Platforms and the Reactivation of Traditional Brands: A Case Study of Stanley’s Marketing on TikTok",
+      "type": "Paper",
+      "url": "https://fe.deanfrancis.press/article/download/111/111",
+      "level": 2,
+      "author": "Tianyi Yang"
+    },
+    {
+      "title": "The Impact of Short-Form Video Platforms (Tiktok) on Student Writing Performance in The Digital Era",
+      "type": "Paper",
+      "url": "https://ejournal.iainpalopo.ac.id/index.php/ideas/article/download/11763/8370",
+      "level": 2,
+      "author": "Rayyani"
+    },
+    {
+      "title": "From short-form video addiction to burnout: exploring the role of emotional enhancement (TikTok brain) and perceived video-attributed attentional decline through the I-PACE model",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1910124/pdf",
+      "level": 2,
+      "author": "Yanning Chen"
+    },
+    {
+      "title": "TikTok and Consumer Psychology: How Short Videos Influence Impulse Buying",
+      "type": "Paper",
+      "url": "https://aemps.ewapub.com/article/view/31710.pdf",
+      "level": 2,
+      "author": "Jiahe Zhang"
+    },
+    {
+      "title": "Role of Instagram Reels and Short Video Content on Impulse Buying Behaviour of Youth",
+      "type": "Paper",
+      "url": "https://ijpub.org/ijvra/papers/IJVRA2612373.pdf",
+      "level": 2,
+      "author": "Vikas Kumar Jain"
+    },
+    {
+      "title": "A Multimodal Discourse Analysis of Short-Form Fast-Food Advertising: Presupposition and Video Transitions in American and British Instagram Reels",
+      "type": "Paper",
+      "url": "https://so03.tci-thaijo.org/index.php/reru/article/download/297544/193470",
+      "level": 2,
+      "author": "Nitirat Boonnithi"
+    },
+    {
+      "title": "Exploring the Limits of Predicting User Watching Behavior with Short-Form Videos on TikTok",
+      "type": "Paper",
+      "url": "https://repository.tudelft.nl/file/File_e0fad1f4-1b3c-4ee5-b045-98cd78cce02f",
+      "level": 2,
+      "author": "Carolina Coimbra Vieira"
+    },
+    {
+      "title": "Experimentation on TikTok, Standardisation on Reels? Party Short-Form Video Use in the 2024 UK General Election",
+      "type": "Paper",
+      "url": "https://www.cogitatiopress.com/mediaandcommunication/article/download/11671/5048",
+      "level": 2,
+      "author": "Rosalynd Southern"
+    },
+    {
+      "title": "276 captions for Instagram Reels that will wow your audience",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/captions-for-instagram-reels",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Experiment: Do Instagram Carousels Still Outperform Reels?",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/experiment-carousels-vs-reels",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Experiment: Does Turning Stories Into Reels Actually Work?",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/experiment-instagram-reels-stories",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Experiment: Do Reels perform better than TikToks?",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/experiment-reels-vs-tiktok",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Experiment: Should You Share Facebook Reels?",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/experiment-should-you-share-facebook-reels",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Everything You Need to Know About Instagram Reels Ads",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/instagram-reels-ads",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Instagram Reels Algorithm: Everything You Need to Know",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/instagram-reels-algorithm",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Experiment: Do Reels improve your overall Instagram engagement?",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/instagram-reels-experiment",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Instagram Reels Hacks: 15 Tricks and Hidden Features",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/instagram-reels-hacks",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "3 Ways To Find Your Instagram Reels History",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/instagram-reels-history",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "15 Unique Instagram Reels Ideas for Your Business",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/instagram-reels-ideas",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "TikTok SEO made easy: Expert tips + a free tool for success",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-seo",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "The Easiest Way To Upload YouTube Shorts (Desktop + Mobile)",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/upload-youtube-shorts",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Why Can’t I Boost My Reel? 10 Troubleshooting Tips",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/why-cant-i-boost-my-reels",
+      "level": 2,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "Schedule your TikTok videos",
+      "type": "Article",
+      "url": "https://buffer.com/tiktok",
+      "level": 2,
+      "author": "Buffer"
+    },
+    {
+      "title": "Schedule YouTube Shorts",
+      "type": "Article",
+      "url": "https://buffer.com/youtube",
+      "level": 2,
+      "author": "Buffer"
+    },
+    {
+      "title": "80+ Hashtags for Instagram Reels You Must Try",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/hashtags-for-instagram-reels",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "Short-form video by repurposing your existing videos",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/short-form-video-by-repurposing-your-existing-videos",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "3 Reasons to Upload YouTube Shorts Before the Competition Gets Tough",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/3-reasons-upload-youtube-shorts",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "These 5 YouTube Shorts Upgrades Will Help You Make Better Content",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/5-youtube-shorts-upgrades",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "Analyzing Popular YouTube Shorts: What Makes Them Go Viral?",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/analyzing-popular-youtube-shorts-viral",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "Do This One Thing to Increase YouTube Shorts Views",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/increase-youtube-shorts-views",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "9 Video Ideas to Go Viral with YouTube Shorts",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/video-ideas-viral-youtube-shorts",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "YouTube Will Recommend Long-Form Videos to Shorts Viewers [Algorithm Update]",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/youtube-recommends-long-form-videos-shorts-viewers",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "YouTube Unveils 'Related Links' to Connect Shorts and Long-Form Videos",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/youtube-related-links-connect-shorts-long-videos",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "Why Some YouTube Shorts Don't Attract Long-Form Viewers [Algorithm Update]",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/youtube-shorts-long-form-viewers-algorithm",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "YouTube vs. TikTok for Brands: Where Should You Invest Your Video Budget?",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/youtube-vs-tiktok-for-brands",
+      "level": 2,
+      "author": "vidIQ"
+    },
+    {
+      "title": "12 Effective Instagram Reels Hacks That Help Videos Reach More People",
+      "type": "Article",
+      "url": "https://later.com/blog/instagram-reels-hacks",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "3 strategic ways to use Instagram trial Reels (and why you should be testing everything)",
+      "type": "Article",
+      "url": "https://later.com/blog/instagram-trial-reels-strategy-how-to-use",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "8 TikTok Filters to Level-up Your Videos",
+      "type": "Article",
+      "url": "https://later.com/blog/tiktok-filters",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "TikTok SEO: 4 Tips To Boost Your Reach",
+      "type": "Article",
+      "url": "https://later.com/blog/tiktok-seo",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "5 Instagram Reels Mistakes You Need to Stop Making",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/5-instagram-reels-mistakes",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "5 Instagram Reels Content Ideas - For Businesses!",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/5-reels-ideas-for-business",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "Easy Instagram Reels Ideas For Business Owners",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/instagram-reels-ideas-for-business-owners",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "Instagram Reels Ideas (Without Showing Your Face): Part 1",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/instagram-reels-without-showing-your-face-1",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "Instagram Reels Ideas (Without Showing Your Face): Part 2!",
+      "type": "Article",
+      "url": "https://later.com/resources/videos/instagram-reels-without-showing-your-face-2",
+      "level": 2,
+      "author": "Later"
+    },
+    {
+      "title": "Professional content analysis and quality assessment of cardiopulmonary resuscitation educational videos on social media platforms: a comparative study of YouTube, BiliBili, and TikTok",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1657233/pdf",
+      "level": 2,
+      "author": "Chuanliang Pan"
+    },
+    {
+      "title": "The Representation of Sharia Values of BSI Tiktok Educational Videos in Maqasid Sharia Index Perspective",
+      "type": "Paper",
+      "url": "https://stiealwashliyahsibolga.ac.id/jurnal/index.php/jesya/article/download/2213/1023",
+      "level": 2,
+      "author": "Tia Mardiana Indah"
+    },
+    {
+      "title": "TikTok Research on the Communication Effect of Short Video Clips Explaining Movies",
+      "type": "Paper",
+      "url": "https://www.ewadirect.com/proceedings/chr/article/view/24851/pdf",
+      "level": 2,
+      "author": "Yuan Gao"
+    },
+    {
+      "title": "Trust transference and cognitive affective trust dichotomy in TikTok short-form videos: The moderating role of source homophily",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2444569X25002355",
+      "level": 2,
+      "author": "Rajat Subhra Chatterjee"
+    },
+    {
+      "title": "TikTok-Enhanced Language Learning: Evaluating Short-Form Video Content Impacts on Thai EFL Students’ Vocabulary Growth",
+      "type": "Paper",
+      "url": "https://so05.tci-thaijo.org/index.php/reflections/article/download/285882/188256",
+      "level": 2,
+      "author": "Wunwisa Punkhoom"
+    },
+    {
+      "title": "TikTok Challenges and Cross-Cultural Success: BLACKPINK’s Global Reach Through Short-Form Video in the K-Pop Industry",
+      "type": "Paper",
+      "url": "https://ihcs.deanfrancis.press/article/download/430/429",
+      "level": 2,
+      "author": "Jingran Liang"
+    },
+    {
+      "title": "Potential Effect of Short Video Usage Intensity on Short Video Addiction, Perceived Mood Enhancement (‘TikTok Brain’), and Attention Control among Chinese Adolescents",
+      "type": "Paper",
+      "url": "https://cdn.techscience.press/files/ijmhp/2025/TSP_IJMHP-27-3/IntJMentHealthPromot-27-03-59929/IntJMentHealthPromot-27-59929.pdf",
+      "level": 2,
+      "author": "Jian‐Hong Ye"
+    },
+    {
+      "title": "Short-form Video Platforms and Participatory Culture: A Literature Review of TikTok's Impact on Digital Engagement",
+      "type": "Paper",
+      "url": "https://www.ewadirect.com/proceedings/chr/article/view/29699/pdf",
+      "level": 2,
+      "author": "Yukun Zhang"
+    },
+    {
+      "title": "Losing Track of Time on TikTok? An Experimental Study of Short Video Users’ Time Distortion",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/behavsci/behavsci-15-00930/article_deploy/behavsci-15-00930.pdf?version=1752131993",
+      "level": 2,
+      "author": "Yaqi Jiang"
+    },
+    {
+      "title": "YouTube Shorts Maker",
+      "type": "Tool",
+      "url": "https://www.veed.io/tools/ai-video/youtube-shorts-maker",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "Research on the Marketing Factors and Development Mechanism of Tiktok Short Video",
+      "type": "Paper",
+      "url": "https://propulsiontechjournal.com/index.php/journal/article/download/7442/4777",
+      "level": 2,
+      "author": "Li Haoyu"
+    },
+    {
+      "title": "Exploring the Adoption of Reels and Short Videos in the Nigerian News Industry",
+      "type": "Paper",
+      "url": "https://abjournals.org/article-pdf/BJMCMR_RXKZXVRI.pdf",
+      "level": 2,
+      "author": "Abubakar Farra’u"
+    },
+    {
+      "title": "Exploring the Influence of Reels and Short Videos on Hiking Motivation",
+      "type": "Paper",
+      "url": "https://ojs.amhinternational.com/index.php/imbr/article/download/4275/2821",
+      "level": 2,
+      "author": "Nor Intan Shafini Nasaruddin"
+    },
+    {
+      "title": "The Impact of Tiktok Short Videos on Minors under the Perspective of Cultivation Theory",
+      "type": "Paper",
+      "url": "https://ojs.scineer-pub.com/index.php/RCHA/article/download/4024/3786/0",
+      "level": 2,
+      "author": "Shiyi Chen"
+    },
+    {
+      "title": "TikTok study on the impact of short video marketing advertising on consumer purchase intention",
+      "type": "Paper",
+      "url": "https://www.clausiuspress.com/assets/default/article/2024/05/04/article_1714828651.pdf",
+      "level": 2,
+      "author": "Dhakir Abbas Ali"
+    },
+    {
+      "title": "TikTok research on the intermediary role of short video news in breaking through local relations",
+      "type": "Paper",
+      "url": "https://www.clausiuspress.com/assets/default/article/2024/05/04/article_1714836272.pdf",
+      "level": 2,
+      "author": "Ma Haitao"
+    },
+    {
+      "title": "The impact of TikTok short video factors on tourists’ behavioral intention among Generation Z and Millennials: The role of flow experience",
+      "type": "Paper",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0315140",
+      "level": 2,
+      "author": "Congying Liu"
+    },
+    {
+      "title": "Research on Rural Landscape Preference Based on TikTok Short Video Content and User Comments",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/ijerph/ijerph-19-10115/article_deploy/ijerph-19-10115-v2.pdf?version=1660718573",
+      "level": 2,
+      "author": "Hao Chen"
+    },
+    {
+      "title": "The Study of the Practical Effects of Background Music in TikTok Short Videos",
+      "type": "Paper",
+      "url": "https://www.ewadirect.com/proceedings/lnep/article/view/7608/pdf",
+      "level": 2,
+      "author": "Yuanquan Li"
+    },
+    {
+      "title": "What Drives the Digital Customer Experience and Customer Loyalty in Mobile Short-Form Video Shopping? Evidence from Douyin (TikTok)",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sustainability/sustainability-14-10890/article_deploy/sustainability-14-10890-v2.pdf?version=1662009540",
+      "level": 2,
+      "author": "Qin Yang"
+    },
+    {
+      "title": "The political irruption of short video: Is TikTok a new window for Spanish parties?",
+      "type": "Paper",
+      "url": "https://revistas.unav.edu/index.php/communication-and-society/article/download/41937/36038",
+      "level": 2,
+      "author": "José Gamir-Ríos"
+    },
+    {
+      "title": "Theorising TikTok cultures: Neuro-images in the era of short videos",
+      "type": "Paper",
+      "url": "https://pure.rug.nl/ws/files/836112633/lin-et-al-2023-theorising-tiktok-cultures-neuro-images-in-the-era-of-short-videos.pdf",
+      "level": 2,
+      "author": "Jian Lin"
+    },
+    {
+      "title": "The Impact of Short Videos on University Students - Evidence from Tiktok",
+      "type": "Paper",
+      "url": "https://www.ewadirect.com/proceedings/chr/article/view/6398/pdf",
+      "level": 2,
+      "author": "Xuanke Hu"
+    },
+    {
+      "title": "Why University Students are addicted to Short Video TikTok?: A Malaysian Case",
+      "type": "Paper",
+      "url": "https://scholar.ummetro.ac.id/index.php/soc/article/download/2342/1354",
+      "level": 2,
+      "author": "Nor Azilah Husin"
+    },
+    {
+      "title": "Record a reel on Instagram",
+      "type": "Docs",
+      "url": "https://srt.facebook.com/help/instagram/2720958398006062",
+      "level": 3
+    },
+    {
+      "title": "Collaborate with others on Instagram reels",
+      "type": "Docs",
+      "url": "https://srt.facebook.com/help/instagram/3526836317546926?cms_platform=iphone-app",
+      "level": 3
+    },
+    {
+      "title": "TikTok Auction In-Feed Ads",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads?lang=en",
+      "level": 3
+    },
+    {
+      "title": "Unlock Video Potential: Empower Your Videos with CapCut Voice Over",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/capcut-voice-over",
+      "level": 3
+    },
+    {
+      "title": "TikTok Video Size, Aspect Ratio and Safe Zones",
+      "type": "Article",
+      "url": "https://trendrole.com/blog/tiktok-video-size-safe-zones",
+      "level": 3
+    },
+    {
+      "title": "Content accuracy and reliability of pulmonary nodule information on social media platforms: a cross-platform study of YouTube, Bilibili, and TikTok",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1613526/pdf",
+      "level": 3,
+      "author": "Yunanji Zhou"
+    },
+    {
+      "title": "The Analysis of Content-type Short Video Platform TikTok’s Marketing Strategies in China",
+      "type": "Paper",
+      "url": "https://aemps.ewapub.com/article/view/12657",
+      "level": 3,
+      "author": "Kexin Deng"
+    },
+    {
+      "title": "The Influence of Short Video Platform on Audience Use and Reflections—Take TikTok as an example",
+      "type": "Paper",
+      "url": "https://francis-press.com/uploads/papers/OnPZQAZXvXeewH54RMThZcOsnOHSQ90K7w65QOIt.pdf",
+      "level": 3,
+      "author": "Guo Zhaoying"
+    },
+    {
+      "title": "The Research on the Usage Behavior of TikTok Short Video Platform in the Elderly Group",
+      "type": "Paper",
+      "url": "https://drpress.org/ojs/index.php/EHSS/article/download/2901/2787",
+      "level": 3,
+      "author": "Yihua Li"
+    },
+    {
+      "title": "View insights on your Instagram reels",
+      "type": "Docs",
+      "url": "https://srt.facebook.com/help/instagram/202865988324236",
+      "level": 4
+    },
+    {
+      "title": "TikTok analytics 2026: The ultimate guide for marketers",
+      "type": "Article",
+      "url": "https://blog.hootsuite.com/tiktok-analytics",
+      "level": 4,
+      "author": "Hootsuite"
+    },
+    {
+      "title": "TikTok Analytics: Where to Find Them and What They Mean",
+      "type": "Article",
+      "url": "https://www.zolyp.com/blog/tiktok-analytics-guide",
+      "level": 4
+    },
+    {
+      "title": "How to check TikTok Analytics?",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/how-to-check-tiktok-analytics",
+      "level": 4,
+      "author": "VEED"
+    },
+    {
+      "title": "AI-Augmented Short-Form Video Journalism and Audience Trust on Platforms Like YouTube Shorts",
+      "type": "Paper",
+      "url": "https://redfame.com/journal/index.php/smc/article/download/9043/7498",
+      "level": 4,
+      "author": "Khalilov Abdygany"
+    },
+    {
+      "title": "IMPACT OF INSTAGRAM AND TIKTOK ALGORITHMS ON YOUTH MENTAL HEALTH AND SCREEN TIME",
+      "type": "Paper",
+      "url": "https://iijhmss.com/IIJHMSS/index.php/IIJHMSS/article/download/526/546",
+      "level": 4,
+      "author": "Sana Javed"
+    },
+    {
+      "title": "From Scrolling to Travelling: How TikTok's Micro-Gamification and Recommendation Cues Shape Destination Visit Intentions Among Nepalese Users",
+      "type": "Paper",
+      "url": "https://ijwer.org/index.php/ojs/article/download/29/28",
+      "level": 4,
+      "author": "Prince Keshar Lamichhane"
+    },
+    {
+      "title": "A Study on TikTok’s Marketing Project – Audience, Offerings, GTM, and Brand Immersion",
+      "type": "Paper",
+      "url": "https://ihcs.deanfrancis.press/article/download/329/328",
+      "level": 4,
+      "author": "Lihan Wang"
+    },
+    {
+      "title": "Revolutionizing Visual Communication and Digital Creative Engagement: The Game-Changing Impact of TikTok",
+      "type": "Paper",
+      "url": "https://czasopisma.uni.lodz.pl/socjak/article/view/23742",
+      "level": 4,
+      "author": "Wojciech Kułaga"
+    },
+    {
+      "title": "TikTok Users among University Students in Sarawak, Malaysia",
+      "type": "Paper",
+      "url": "https://jonuns.com/index.php/journal/article/download/1411/1405",
+      "level": 4,
+      "author": "Arif Jawaid Parveen Kaur"
+    },
+    {
+      "title": "CapCut Tutorial: Character Introduction Edit | Step-by-Step Guide @TheTecNIL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GzODpc4g5Hs",
+      "author": "The TecNIL"
+    },
+    {
+      "title": "How To Edit Like Kami On CapCut | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nlrv4KMTiFE",
+      "author": "NDK Edit"
+    },
+    {
+      "title": "CapCut Desktop Tutorial for Beginners (PC & Mac, Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C5O353fpPwM",
+      "author": "Justin Brown - Primal Video"
+    },
+    {
+      "title": "How to Edit Videos on Your Phone Using CapCut (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CUlMEkbwyOM",
+      "author": "Create Your Influence"
+    },
+    {
+      "title": "Capcut Video Editing Tutorial 2022 | Professional Editing Advance Techniques Tips & Tricks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sqvOOB9WyPI",
+      "author": "Faisal Shabbir"
+    },
+    {
+      "title": "15 Pro Editing Techniques You Can Do in Free CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m-pKiIE2UH4",
+      "author": "Matt Loui"
+    },
+    {
+      "title": "How to Automate Video Editing With CapCut Plugin in ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2Dfq2sd1PSk",
+      "author": "Matteo AI"
+    },
+    {
+      "title": "How to Make Viral Minimal Reel Edits in CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MJHpo7pOaLg",
+      "author": "Zeven 7"
+    },
+    {
+      "title": "Master VIRAL REEL EDITING IN CAPCUT | BEGINNER TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ffASOO5LZ2g",
+      "author": "BeTheCut"
+    },
+    {
+      "title": "🎬 BEST CapCut Video Editing Tips and Tricks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ol7PQ_arWPg",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Simple Client Edits | Full Capcut Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Pt_hw2DS2Q",
+      "author": "Sonuedit-yt"
+    },
+    {
+      "title": "☠️AE Like ⚡ Aggressive Rotation Shake Edit 🥶 | Capcut Tutorial | Tr Editz",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OG3mLnaS4lk",
+      "author": "TR EDITZ"
+    },
+    {
+      "title": "CapCut Video Editing Tutorial 2026 🔥 Capcut Complete Mobile Editing Course for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kQl7OivUk1s",
+      "author": "AK - Educate"
+    },
+    {
+      "title": "Edit PRO Youtube Videos in Capcut | In Depth Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ex1R3rsdlms",
+      "author": "Content Creators"
+    },
+    {
+      "title": "\"I WAS IN THE THUMBNAIL\" | Walk + Outfit Swap | Edit TUTORIAL CAPCUT (NO PRO)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pNkke1Ryes0",
+      "author": "inkziety"
+    },
+    {
+      "title": "Stop making boring videos! | 10 MUST-KNOW Editing Hacks in CapCut (desktop)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Frmd15hWJXU",
+      "author": "Modern Millie"
+    },
+    {
+      "title": "How to Make SMOOTH TWIXTOR + 120FPS Edits on CapCut | Beginner Guide ✨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QTiTuerA0-c",
+      "author": "Exal.Visuals"
+    },
+    {
+      "title": "7 Editing Mistakes Every CapCut User Makes (And How to Fix Them!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yGx67o5zHOg",
+      "author": "Vaze9h"
+    },
+    {
+      "title": "LIVE Step by Step REEL VIDEO EDITING Tutorial in CapCut Mobile",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LTXpNz_ymrs",
+      "author": "NSB Pictures"
+    },
+    {
+      "title": "ChatGPT Video Editing With CapCut: AI Agent Editing Turns 6 Travel Clips Into One Story",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nteml3MeVV0",
+      "author": "BMF MEDIA"
+    },
+    {
+      "title": "Simple Client Edits | Full Capcut Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iQKfOUKK-Tw",
+      "author": "Sonuedit-yt"
+    },
+    {
+      "title": "CapCut AE like CAR Edit Tutorial | CAPCUT Tutorial ✨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1tS100TCiBo",
+      "author": "Exal.Visuals"
+    },
+    {
+      "title": "Create Professional Football Shorts in CapCut | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MmeIqjFTpFU",
+      "author": "ADN7"
+    },
+    {
+      "title": "Advanced CapCut Tutorial: How To Make Pro Level Edits",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TnnQRfQafVA",
+      "author": "Collin Michael"
+    },
+    {
+      "title": "How To Do A Reverse Edit On Capcut | Smooth Reverse | Capcut Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l2CFWFNBoHI",
+      "author": "Oriki Edit 2.0"
+    },
+    {
+      "title": "How to Edit Viral iShowSpeed Shorts in CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4veS2sXMYrA",
+      "author": "Sevqra"
+    },
+    {
+      "title": "How to Edit an Outro in CapCut (Beginner to Advanced)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iE4Rf_2tJVI",
+      "author": "NDK Edit"
+    },
+    {
+      "title": "The Easiest Tutorial on Mastering 3D in CAPCUT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WpPh0uYzuHQ",
+      "author": "BeTheCut"
+    },
+    {
+      "title": "How to Edit Viral Reels In 2025 (Full Capcut Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D1b_y0B-g7o",
+      "author": "Pablo Quesada"
+    },
+    {
+      "title": "ChatGPT Video Editing Tutorial: Edit Videos With Prompts Using CapCut Plugin (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X8nhKkG6ck4",
+      "author": "FinTech Channel"
+    },
+    {
+      "title": "CapCut UNIQUE Imitadora Funk Edit Tutorial Like Ae Style!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yS4RSXI0LBc",
+      "author": "Zalum Edit"
+    },
+    {
+      "title": "😱 Learn CAPCUT PC in 15 MINS ( Masterclass ) | Capcut PC Video Editing Tutorial for Beginners 2024",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GyYAbS2ViyI",
+      "author": "FINEST EDIT ACADEMY"
+    },
+    {
+      "title": "Keyframe Mastery Guide in CapCut | For Next level Edits!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fKNDlT5JbTY",
+      "author": "Zeven 7"
+    },
+    {
+      "title": "Best 3 Shakes Tutorial In Capcut 🔥 Aggressive Shake Edit Tutorial | AnilxEdit #capcut #shake #edit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r00k36mRDEE",
+      "author": "Anilx Edit"
+    },
+    {
+      "title": "How to Edit Videos With Capcut || Complete Tutorial || Step by Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d86u7QgLGVk",
+      "author": "J Royalty's Media"
+    },
+    {
+      "title": "10 CapCut Editing Hacks that will BLOW YOUR MIND🤯",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I49YEojjtf8",
+      "author": "Modern Millie"
+    },
+    {
+      "title": "Trending Cutout Reels Video Editing In Capcut | Capcut Cutout Transition Video Editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FvZkE5VAChk",
+      "author": "Ka Production"
+    },
+    {
+      "title": "Smooth Zoom Shake Effect in CapCut | Easy Beginner Tutorial..!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UnGCKW64H3Y",
+      "author": "Exal.Visuals"
+    },
+    {
+      "title": "Stop Using CapCut Like a Beginner! CapCut Advance Editing Tutorial (5 Pro Editing Hacks)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IksQeGWh3Bg",
+      "author": "SR Editing Zone"
+    },
+    {
+      "title": "Trending IMITADORA FUNK Anime Edit In Capcut Tutorial 🥵 || DarkJen",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V-l8UtXjWWM",
+      "author": "𝗗𝗮𝗿𝗸𝗝𝗲𝗻 𝟮.𝟬"
+    },
+    {
+      "title": "How to Make VIRAL EDITS on Capcut | Full Tutorial ✨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=grzBWXN0oxI",
+      "author": "Exal.Visuals"
+    },
+    {
+      "title": "CapCut full Zoom + Shake Edit Tutorial | Sale's man Edit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Tx3_I9TCYNA",
+      "author": "Exal.Visuals"
+    },
+    {
+      "title": "Capcut Basics Editing Tutorial | Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q0LzhdCpLi8",
+      "author": "RedGs"
+    },
+    {
+      "title": "Master VIRAL REEL EDITING IN CAPCUT | BEGINNER TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iKzntusx7UA",
+      "author": "Videotrix"
+    },
+    {
+      "title": "How I Edit My Mini Vlogs on CapCut (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h3pFOsaoEtY",
+      "author": "Adelaide Ann"
+    },
+    {
+      "title": "THE BEST CAPCUT TUTORIAL FOR ANIME EDITS!!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kziUXPqmrTE",
+      "author": "Boltzys"
+    },
+    {
+      "title": "5 CapCut Tricks That Make Your Edits Look PRO 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ocpOurH4w2k",
+      "author": "Matt Loui"
+    },
+    {
+      "title": "BEST CAPCUT TUTORIAL FOR ANIME EDITS!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XM5jhXO3Z_w",
+      "author": "Boltzys"
+    },
+    {
+      "title": "How to Master Smooth Text Animations in CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FBhiUxlE2Sw",
+      "author": "Zeven 7"
+    },
+    {
+      "title": "How To Edit Reels Like A PRO in CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FDOi29blAFI",
+      "author": "Ben Claremont"
+    },
+    {
+      "title": "How To Create 10 VIRAL Caption Styles Using CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q04FF5KZyt4",
+      "author": "Patrik Key"
+    },
+    {
+      "title": "Master Viral Sound Design for Short-Form Content! (The Ultimate Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HqPDRa7i97s",
+      "author": "Joseph | Video Editing"
+    },
+    {
+      "title": "Free Fire Viral AI Short Editing 🔥 | Best AI Editing Tutorial for Shorts | YFYT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tr1i7lAGHyI",
+      "author": "YFYT"
+    },
+    {
+      "title": "How I Make Zelva-Style 3D Shorts with Opus 5.6 + Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C6Uk6lRQqqw",
+      "author": "Goretska AI"
+    },
+    {
+      "title": "STEP-BY-STEP READING GUIDE FOR KIDS | LEARN TO READ | SHORT A SOUND | CVC WORDS | TEACHER AYA",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JYhGOcdgS_c",
+      "author": "Teacher Aya Online Tutor"
+    },
+    {
+      "title": "Montessori Inspired Lesson on Long and Short",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=29Z1CbgwLZU",
+      "author": "tigercub.productions"
+    },
+    {
+      "title": "How To Film HIGH QUALITY Short Form Content For Social Media - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W4tJuA8xMXs",
+      "author": "Connor Wells"
+    },
+    {
+      "title": "How I Got 1.8M Views on My Animation Short (Do This)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-TWgV77eiWo",
+      "author": "SK3d5000"
+    },
+    {
+      "title": "Adorable 😍 Kawaii Ice Cream🍦Popsicle Drawing | Easy Step-by-Step Coloring Page with Cute Hearts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V4JfWogsE0c",
+      "author": "CHIBITINT STUDIO"
+    },
+    {
+      "title": "How to Make Your First AI Short Film (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=47DH_VUa67A",
+      "author": "ElevenLabs"
+    },
+    {
+      "title": "Shorts Tutorial For Beginners | How To Sew A Shorts very easy , Short DIY",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BKS4mLFqrMg",
+      "author": "sara_hymy"
+    },
+    {
+      "title": "Seedance 2.6 + Kling Tutorial: I Made an AI Action Short Film in One Afternoon",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3-ITiE96DGc",
+      "author": "anyfilmAI"
+    },
+    {
+      "title": "Short Forms: 4 Point Directional Kata #1 — Detailed Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cSBJVC3XUhU",
+      "author": "IMAS: Institute of Martial Arts and Sciences"
+    },
+    {
+      "title": "Make Any Viral Animated Videos with Claude AI on Mobile (10 Skills)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3dbVro5FV8A",
+      "author": "Rebelvids"
+    },
+    {
+      "title": "[GENKI Lesson 8] Speak Casual Japanese with Informal Speech & Short Forms",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C9Pz3qC3v1M",
+      "author": "Shiro Neko Japanese"
+    },
+    {
+      "title": ". 🔥 TLS WARRIOR Funny Viral Editing Tutorial | Free fire funny short editing tutorial 🤣 YFYT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lLRMm6MoHtQ",
+      "author": "YFYT"
+    },
+    {
+      "title": "Short-Form Video Agency Pricing Guide (2024)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sLVD2ZV2ln0",
+      "author": "Nick Lauer"
+    },
+    {
+      "title": "What to learn after 20 Billion Short Form Views",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oxVkPlnCues",
+      "author": "Sayeef's Editing Lair Highlights"
+    },
+    {
+      "title": "Short nailart tutorial for Beginners 💅🏼",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9H9xG0VRh-w",
+      "author": "Polish & Papers"
+    },
+    {
+      "title": "Wedding Guest Makeup Easy Step By Step Tutorial ✨|#makeup #videos #lightmakeup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mwL_TEY_AlY",
+      "author": "Disha_makeover_02"
+    },
+    {
+      "title": "OBS Tutorial - How To Set Up Short Form Vertical Live Stream on YouTube Shorts in OBS Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p9m4shO7dSw",
+      "author": "Yang Approved"
+    },
+    {
+      "title": "Understanding the Fiscal Year 2026 Tribal Annual Report & Tribal Short Form",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-zv16u5j5u4",
+      "author": "Administration for Children and Families (ACF)"
+    },
+    {
+      "title": "Unity Tutorial (Short Version)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lGyb896ZNo0",
+      "author": "OptiTrack"
+    },
+    {
+      "title": "\"Vyro Full Tutorial: Get Paid Per View Posting Short Clips (Step by Step)\"",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ymJNG72gTs0",
+      "author": "Content Mars"
+    },
+    {
+      "title": "My Filming Setup for Long-Form, Short-Form Videos and Tutorials in my Small Bedroom",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zmpcgF_-_IU",
+      "author": "The Multicreative Studio"
+    },
+    {
+      "title": "How to Start Short Form Content - Beginner's Guide to TikTok and Instagram",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wi3j31icmX4",
+      "author": "Jun Yuh"
+    },
+    {
+      "title": "How to Edit Short Videos | Inshot Video Editing Tutorial For New Content Creators | @InShotApp",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_o3FwiMh5w4",
+      "author": "StoryTime With Shweta"
+    },
+    {
+      "title": "A Short & Sweet Seasonal Nail Tutorial 🍁💕",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9w-FE19K3IY",
+      "author": "Vera Wonderland"
+    },
+    {
+      "title": "How to Make 3D Horror Story Videos with AI for FREE (FULL COURSE) | Horror Video Kaise Banaye",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gzvH1DuCFmc",
+      "author": "Vikash AI Pro"
+    },
+    {
+      "title": "How To Start Making VIRAL Roblox Shorts With Claude (Free Skill)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ooJJav_7a4w",
+      "author": "Skai Generated"
+    },
+    {
+      "title": "Short-Form Video Structure: Tell a Story in Under a Minute | CRE-210 Lesson 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nh2u0q74FCE",
+      "author": "HSM Learning"
+    },
+    {
+      "title": "OpusClip - Full Tutorial 2025: Best Long Video To Short Video AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4mCU6HtvoAI",
+      "author": "OpusClip"
+    },
+    {
+      "title": "The Ultimate Guide to Editing Short-Form Content in 2026! (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ds7DDgGgiVs",
+      "author": "Joseph | Video Editing"
+    },
+    {
+      "title": "I Made VIRAL Kaagaz Lab Style 3D Videos Using AI – FULL COURSE | 3D Cartoon Video Kaise Banaye",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_sga6Ctu-gM",
+      "author": "Tech Unlocked 2.0"
+    },
+    {
+      "title": "Seedance 2.6, Flash & Kling 4.5 Preview: Make a Cinematic Short Film in CapCut Web",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ShY_AauFR5M",
+      "author": "AiBlockForge"
+    },
+    {
+      "title": "How to Film and Edit TikTok/Reels/Short Vlogs (Beginners Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v1nOFh0mLrc",
+      "author": "Marguerite Faure Videography"
+    },
+    {
+      "title": "How to Make Viral Ricks Clips Shorts With Claude (Free Skill)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cLiawBN39jg",
+      "author": "fullyprompted"
+    },
+    {
+      "title": "Create 3D Roblox Animation Shorts FREE | How To Make Viral Roblox Story Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5TMr0p-dgg4",
+      "author": "Editing with piyush"
+    },
+    {
+      "title": "CapCut Web AI Video Tutorial: Make a Short Film With Nano Banana 3 + Kling 4.5 Preview",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Popdoq3aBHk",
+      "author": "Adrian Vale"
+    },
+    {
+      "title": "Mozart – Rondo Alla Turca | Easy Guitar Tutorial | Short Version | Arranged by Özkan Gülhan",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VqcXaJ96Ps0",
+      "author": "Guitar Tab Studio"
+    },
+    {
+      "title": "Instagram Trending Free Fire Reels Editing Tutorial 🔥 | New Viral FF Short Video Kaise Banaye?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tJTQg7mogQM",
+      "author": "NICEGOD 2.0"
+    },
+    {
+      "title": "Submagic Tutorial for Beginners 2026 | How To Make VIRAL Short Form Videos with AI in Seconds!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NKl2VbKuLDw",
+      "author": "Vince Opra"
+    },
+    {
+      "title": "Aesthetic Short Edit Tutorial 💋🫶🏻 | Aesthetic Edit 💭❤️‍🩹#shorts #aesthetic #tutorial #viralvideo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b9jNMz9RoYw",
+      "author": "Mokalatte?"
+    },
+    {
+      "title": "Short-Form Video Ideas: How to Find, Sharpen and Test Strong Concepts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M9J-uquQ6Lo",
+      "author": "HSM Learning"
+    },
+    {
+      "title": "How to Make Viral Short Form Animations in After Effects! (2025 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=39WkSrZSZ7A",
+      "author": "Tarık | Video Editor"
+    },
+    {
+      "title": "Add Auto Reframe effect to sequences in Premiere | Premiere",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/add-auto-reframe-effect-to-a-sequence.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Add Auto Reframe effect to video clips in Premiere | Premiere",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/add-auto-reframe-effect-to-a-clip.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Cracking the code to YouTube Shorts: Part 2 - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/cracking-the-code-to-youtube-shorts-part-2/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "Creating Engaging Instagram Reels with James Bonanno",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6UXqEk4l1Dc",
+      "author": "Adobe Live",
+      "level": 2
+    },
+    {
+      "title": "Five tips to master Shorts - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/five-tips-to-master-shorts/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "How Gohar Khan experiments with titles on Shorts - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/how-to-write-youtube-video-titles-gohar-khan/",
+      "author": "YouTube",
+      "level": 1
+    },
+    {
+      "title": "How Jeison Rodriguez makes his viral artworks pop - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/how-jeison-rodriguez-makes-his-viral-artworks-pop/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "How to Edit Subtitles in CapCut and Fix Their Timing",
+      "type": "Docs",
+      "url": "https://www.capcut.com/resource/how-to-edit-subtitles-in-capcut",
+      "author": "CapCut",
+      "level": 2
+    },
+    {
+      "title": "How to Make HIGH QUALITY Instagram Reels (Complete In-App Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DtoXtnyA-GQ",
+      "author": "Justin Brown - Primal Video",
+      "level": 1
+    },
+    {
+      "title": "How To Make Instagram Reels in Adobe Premiere Pro (Captions, Workflow & Animation Effects)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9-6huWj5NVk",
+      "author": "Chriss Boustedt",
+      "level": 2
+    },
+    {
+      "title": "How to Make Instagram Reels in CapCut",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/how-to-make-instagram-reels-in-capcut",
+      "author": "CapCut",
+      "level": 1
+    },
+    {
+      "title": "How to Start Video Editing as a Complete Beginner (Free)",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/how-to-start-video-editing-as-a-complete-beginner",
+      "author": "CapCut",
+      "level": 1
+    },
+    {
+      "title": "How to Style Captions for Reels and TikTok in CapCut",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/how-to-style-captions-for-instagram-reels-and-tiktok-in-capcut",
+      "author": "CapCut",
+      "level": 2
+    },
+    {
+      "title": "Lesson: Create behind-the-scenes reels on Facebook and Instagram | Meta for Business",
+      "type": "Course",
+      "url": "https://en-gb.facebook.com/business/learn/lessons/fb-ig-reels-behind-scenes",
+      "author": "Meta",
+      "level": 1
+    },
+    {
+      "title": "Mobile VIDEO EDITING COURSE ✅ Edits App 🤩 100% FREE Course 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bZxzMaAOkss",
+      "author": "Raj Photo Editing and Much More",
+      "level": 2
+    },
+    {
+      "title": "Overview of captions in Premiere | Premiere",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-captions/about-captions.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Road to 1 million subscribers with Howieazy - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/road-to-1-million-subscribers-howieazy/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "Set sequence aspect ratio in Premiere | Premiere",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/intro-to-editing/set-the-aspect-ratio-of-a-sequence.html",
+      "author": "Adobe",
+      "level": 1
+    },
+    {
+      "title": "Content tab insights tips - Video - YouTube Help",
+      "type": "Course",
+      "url": "https://support.google.com/youtube/answer/12942217?hl=en",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "Vertical videos for social media | Adobe",
+      "type": "Article",
+      "url": "https://www.adobe.com/creativecloud/video/discover/vertical-videos",
+      "author": "Adobe",
+      "level": 1
+    },
+    {
+      "title": "CapCut App Video Editing Tutorial - How To Edit Videos On iPhone!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o6tcF1JLlwo",
+      "author": "Justin Brown - Primal Video",
+      "level": 1
+    },
+    {
+      "title": "How to Edit Videos for YouTube on CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rbIm5H6-FSA",
+      "author": "Kevin Stratvert",
+      "level": 1
+    },
+    {
+      "title": "How to Edit SHORTS & REELS Like a PRO For FREE! | CapCut Video Editing Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_o3KwJ0gUZI",
+      "author": "Joris Hermans",
+      "level": 2
+    },
+    {
+      "title": "How to Edit Reels/Shorts [Full Guide] | CapCut Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gc85y0VyavM",
+      "author": "Cole Corcoran",
+      "level": 2
+    },
+    {
+      "title": "\"How to Make TikTok Edits That BLOW UP (Step-by-Step)\"",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c2HcXwRtQ8I",
+      "author": "primeyet",
+      "level": 2
+    },
+    {
+      "title": "How to Edit on CAPCUT like a PRO! (Tutorial + Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pd5mGwJG8_A",
+      "author": "Alex",
+      "level": 2
+    },
+    {
+      "title": "How to make Reels on Instagram: a beginner's guide | Adobe Premiere on mobile India",
+      "type": "Course",
+      "url": "https://www.adobe.com/in/creativecloud/roc/blog/video/how-to-make-reels-on-instagram.html",
+      "author": "Adobe",
+      "level": 1
+    },
+    {
+      "title": "Full TikTok Edit Tutorial in After Effects || AFTER EFFECTS TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZntSsSn-IpM",
+      "author": "theRichy",
+      "level": 2
+    },
+    {
+      "title": "How To Edit & Export High Quality Instagram Reels In DaVinci Resolve 18",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hKkVVXs8YFg",
+      "author": "Matt WhoisMatt Johnson",
+      "level": 1
+    },
+    {
+      "title": "How to edit Reels & TikToks with Final Cut Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Re6vRP6jMEM",
+      "author": "Tyler Stalman",
+      "level": 2
+    },
+    {
+      "title": "How to EDIT Viral Reels in After Effects (Tutorial From Scratch)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ip2wxEvqnpQ",
+      "author": "Vane Motion",
+      "level": 3
+    },
+    {
+      "title": "How to create scroll-stopping social media videos | Adobe Premiere on mobile India",
+      "type": "Course",
+      "url": "https://www.adobe.com/in/creativecloud/roc/blog/video/scroll-stopping-social-media-videos.html",
+      "author": "Adobe",
+      "level": 1
+    },
+    {
+      "title": "How to edit Instagram Reels: a step-by-step guide | Adobe Premiere on mobile India",
+      "type": "Course",
+      "url": "https://www.adobe.com/in/creativecloud/roc/blog/video/how-to-edit-instagram-reels.html",
+      "author": "Adobe",
+      "level": 1
+    },
+    {
+      "title": "Cracking the code to YouTube Shorts - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/cracking-the-code-to-youtube-shorts/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "Creator to Creator: Learn from 6 APAC creators on how they create - YouTube Official Blog - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/apac-creator-to-creator/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "4 can't miss tips on Shorts from our Twitter Spaces creators - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/4-youtube-shorts-tips-twitter-spaces-creators/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "Learn how to edit video | Adobe",
+      "type": "Docs",
+      "url": "https://www.adobe.com/creativecloud/video/discover/edit-a-video.html",
+      "author": "Adobe",
+      "level": 1
+    },
+    {
+      "title": "How Brandon Baum is Using New YouTube Tools to Tell Stories - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/brandon-baum-youtube-storytelling/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "Master How to Make Trending Reels on Instagram for Viral Success",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/how-to-make-trending-reels-on-instagram",
+      "author": "CapCut",
+      "level": 2
+    },
+    {
+      "title": "How to Make Reels with Existing Videos: Discover Simple Ways",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/how-to-make-reels-with-existing-videos",
+      "author": "CapCut",
+      "level": 1
+    },
+    {
+      "title": "How to Edit TikTok Videos in Premiere Pro | Video Editing Tutorial with Drew Talbert | Adobe Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vvHAz1bW304",
+      "author": "Adobe Video",
+      "level": 2
+    },
+    {
+      "title": "How I Make and Post my Instagram Reels 🎬 Instagram Reels Tutorial 2022",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NsncnQp-hQw",
+      "author": "Katie Steckly",
+      "level": 1
+    },
+    {
+      "title": "How to Film Instagram Reels with Transitions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=arMIbLZzjIw",
+      "author": "Wonderful Ida",
+      "level": 1
+    },
+    {
+      "title": "How to do transitions in Instagram Reels | Snap/Jump Cuts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TQjgu0BUKIk",
+      "author": "Simply Create",
+      "level": 1
+    },
+    {
+      "title": "Edit Vertical Video in Davinci Resolve | Instagram Reels, Tiktok, IGTV, Shorts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DvEdbAwDv8M",
+      "author": "Andrik Langfield",
+      "level": 1
+    },
+    {
+      "title": "Tips to create YouTube Shorts - Shorts - YouTube Help",
+      "type": "Course",
+      "url": "https://support.google.com/youtube/answer/12948448?hl=en",
+      "author": "YouTube",
+      "level": 1
+    },
+    {
+      "title": "How to Make a YouTube Short in CapCut",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/how-to-make-a-youtube-short-in-capcut",
+      "author": "CapCut",
+      "level": 1
+    },
+    {
+      "title": "Up Your TikTok Game Using Premiere Pro | Jeremy Cohen TikTok Tutorial | Adobe Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8qqqf6sjuVs",
+      "author": "Adobe Video",
+      "level": 2
+    },
+    {
+      "title": "How to Create Vertical Videos for YouTube Shorts: Grab Viewers Attention",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/vertical-videos-for-youtube-shorts",
+      "author": "CapCut",
+      "level": 1
+    },
+    {
+      "title": "Your guide to getting started with YouTube Shorts\n            \n          \n           - YouTube Insider",
+      "type": "Course",
+      "url": "https://blog.youtube/creator-and-artist-stories/your-guide-to-getting-started-with-youtube-shorts/",
+      "author": "YouTube",
+      "level": 1
+    },
+    {
+      "title": "How to Make Instagram Reels With a Clear Sequence and Readable Captions",
+      "type": "Course",
+      "url": "https://www.capcut.com/features/how-to-make-instagram-reels-capcut-workflow",
+      "author": "CapCut",
+      "level": 1
+    },
+    {
+      "title": "From epic edits to quick clips: Transitioning your long-form content to YouTube Shorts\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/transitioning-your-long-form-content-to-youtube-shorts/",
+      "author": "YouTube",
+      "level": 1
+    },
+    {
+      "title": "UK creators share their pro tips for creating amazing Shorts\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/fitwaffle-joelm-chewz-mrwhosetheboss-pro-tips-shorts/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "Road to 1 Million Subscribers: Leanne Lee \n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/road-to-one-million-subscribers-with-leanne-lee/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "This is how Jasmin Corley films her outfit transitions\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/jasmin-corley-outfit-transitions-how-to/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "See how Sydney Morgan creates her smoothest makeup transformations\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/how-sydney-morgan-creates-the-smoothest-makeup-transformations/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "An In-depth YouTube Shorts Analytics Guide",
+      "type": "Article",
+      "url": "https://www.socialinsider.io/blog/youtube-shorts-analytics-guide/",
+      "author": "Socialinsider",
+      "level": 2
+    },
+    {
+      "title": "What are 'Engaged' Views on YouTube?",
+      "type": "Article",
+      "url": "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/",
+      "author": "YouTube",
+      "level": 2
+    },
+    {
+      "title": "Short-form video editing: How to cut for vertical feeds",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/edit-short-form-video",
+      "author": "Descript",
+      "level": 2
+    }
+  ]
+}

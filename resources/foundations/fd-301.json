@@ -1,0 +1,2503 @@
+{
+  "skill": "AI for Learning & Languages",
+  "resources": [
+    {
+      "title": "Claude Cookbooks",
+      "type": "Course",
+      "url": "https://github.com/anthropics/claude-cookbooks",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "Deep Learning Papers Reading Roadmap",
+      "type": "Repo",
+      "url": "https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap/blob/master/README.md",
+      "level": 1,
+      "author": "floodsung"
+    },
+    {
+      "title": "RL Course by David Silver - Lecture 2: Markov Decision Process",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=lfHX2hHRMVQ",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "RL Course by David Silver - Lecture 3: Planning by Dynamic Programming",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Nd1-UUMVfz4",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "RL Course by David Silver - Lecture 4: Model-Free Prediction",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=PnHCvfgC_ZA",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "An awesome Data Science repository to learn and apply for real world problems",
+      "type": "Repo",
+      "url": "https://github.com/okulbilisim/awesome-datascience",
+      "level": 1,
+      "author": "okulbilisim"
+    },
+    {
+      "title": "100 Days of ML Coding",
+      "type": "Repo",
+      "url": "https://github.com/Avik-Jain/100-Days-Of-ML-Code",
+      "level": 1,
+      "author": "Avik-Jain"
+    },
+    {
+      "title": "RL Course by David Silver - Lecture 5: Model Free Control",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=0g4j2k_Ggc4",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "RL Course by David Silver - Lecture 7: Policy Gradient Methods",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=KHZVXao4qXs",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "RL Course by David Silver - Lecture 6: Value Function Approximation",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=UoPei5o4fps",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 1/12 | Intro to Machine Learning & AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=7R52wiUgxZI",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "xgboost vs gbm",
+      "type": "Course",
+      "url": "https://kaggle.com/c/otto-group-product-classification-challenge/forums/t/13012/question-to-experienced-kagglers-and-anyone-who-wants-to-take-a-shot/68296",
+      "level": 1
+    },
+    {
+      "title": "RL Course by David Silver - Lecture 8: Integrating Learning and Planning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ItMutbeOHtc",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "RL Course by David Silver - Lecture 9: Exploration and Exploitation",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=sGuiWX07sKw",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Introduction to Reinforcement Learning [1/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=TCCjZe0y4Qc",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Andrew Ng Sparse Autoencoders pdf",
+      "type": "Course",
+      "url": "https://web.stanford.edu/class/cs294a/sparseAutoencoder.pdf",
+      "level": 1
+    },
+    {
+      "title": "RL Course by David Silver - Lecture 10: Classic Games",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=kZ_AUmFcZtk",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Minimum Viable Study Plan for Machine Learning Interviews",
+      "type": "Repo",
+      "url": "https://github.com/khangich/machine-learning-interview",
+      "level": 1,
+      "author": "khangich"
+    },
+    {
+      "title": "The Rise of Generative AI for Business",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=s4r5gXdSVPM",
+      "level": 1,
+      "author": "IBM Technology"
+    },
+    {
+      "title": "Deep Learning 1: Introduction to Machine Learning Based AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=iOh7QUZGyiU",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook",
+      "level": 1
+    },
+    {
+      "title": "Computer Vision",
+      "type": "Course",
+      "url": "https://kaggle.com/learn/computer-vision",
+      "level": 1
+    },
+    {
+      "title": "Predicting House Prices Using Linear Regression",
+      "type": "Course",
+      "url": "https://kaggle.com/competitions/home-data-for-ml-course",
+      "level": 1
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 2/12 | Neural Networks Foundations",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FBggC-XVF4M",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Exploration & Control [2/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=aQJP3Z2Ho8U",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Why foundation models are a paradigm shift for AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=1JzMSbcInxc",
+      "level": 1,
+      "author": "IBM Technology"
+    },
+    {
+      "title": "DeepLearning.AI Generative AI courses",
+      "type": "Course",
+      "url": "https://deeplearning.ai/courses",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Computational Thinking and Data Science",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016",
+      "level": 1
+    },
+    {
+      "title": "OpenAI Prompt Engineering Guide",
+      "type": "Docs",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "level": 1
+    },
+    {
+      "title": "Probability & Statistics",
+      "type": "Course",
+      "url": "https://web.stanford.edu/class/stats116/syllabus.html",
+      "level": 1
+    },
+    {
+      "title": "Multivariable Calculus",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/mathematics/18-02sc-multivariable-calculus-fall-2010/index.htm",
+      "level": 1
+    },
+    {
+      "title": "OpenAI API docs",
+      "type": "Docs",
+      "url": "https://developers.openai.com/api/docs",
+      "level": 1
+    },
+    {
+      "title": "Linear Algebra for Machine Learning",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010",
+      "level": 1
+    },
+    {
+      "title": "Reinforcement Learning: An Introduction",
+      "type": "Course",
+      "url": "https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf",
+      "level": 1
+    },
+    {
+      "title": "Deep Learning 7. Attention and Memory in Deep Learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Q57rzaHHO0k",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Choose the right AI model for your use case",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=aqWXSShwGO0",
+      "level": 1,
+      "author": "IBM Technology"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Multi-step & Off Policy [11/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=u84MFu1nG4g",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Become a value creator with generative AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=fBR42OxjWaM",
+      "level": 1,
+      "author": "IBM Technology"
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 8/12 | Attention and Memory in Deep Learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=AIiwuClvH6k",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Deep Learning 2: Introduction to TensorFlow",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=JO0LwmIlWw0",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 3/12 | Convolutional Neural Networks for Image Recognition",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=shVKhOmT0HE",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Putting AI to work for Customer Service",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=_3-ZOKKo7II",
+      "level": 1,
+      "author": "IBM Technology"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - MDPs and Dynamic Programming [3/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=zSOMeug_i_M",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Policy-Gradient and Actor-Critic methods [9/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=y3oqOjHilio",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 6/12 | Sequences and Recurrent Networks",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=87kLfzmYBy8",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 4/12 | Advanced Models for Computer Vision",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=_aUq7lmMfxo",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 5/12 | Optimization for Machine Learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=kVU8zTI-Od0",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Dive into Machine Learning",
+      "type": "Repo",
+      "url": "https://github.com/hangtwenty/dive-into-machine-learning",
+      "level": 1,
+      "author": "hangtwenty"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Model-free Prediction [5/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=eaWfWoVUTEw",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Microsoft Agent Framework",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/overview",
+      "level": 1
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 11/12 | Modern Latent Variable Models",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=7Pcvdo4EJeo",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 9/12 | Generative Adversarial Networks",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=wFsI2WqUfdA",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Deep Learning 3: Neural Networks Foundations",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=5eAXoPSBgnE",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Theoretical Fund. of Dynamic Programming Algorithms [4/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=XpbLq7rIJAA",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 10/12 | Unsupervised Representation Learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=f0s-uvvXvWg",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Function Approximation [7/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ook46h2Jfb4",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Model-free Control [6/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=t9uf9cuogBo",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Deep Reinforcement Learning #1 [12/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=cVzvNZOBaJ4",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Machine Learning",
+      "type": "Course",
+      "url": "https://deeplearning.ai/courses/machine-learning-specialization",
+      "level": 1
+    },
+    {
+      "title": "Semantic Kernel",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/semantic-kernel",
+      "level": 1
+    },
+    {
+      "title": "PyTorch Vision Docs",
+      "type": "Docs",
+      "url": "https://docs.pytorch.org/vision/stable/index.html",
+      "level": 1
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Deep Reinforcement Learning #2 [13/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=siDtNqlPoLk",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL | Deep Learning Lectures | 12/12 | Responsible Innovation",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=MhNcWxUs-PQ",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Planning & models [8/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FKl8kM4finE",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Deep Learning 4: Beyond Image Recognition, End-to-End Learning, Embeddings",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=OfKnA91zs9I",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Deep Learning 8: Unsupervised learning and generative models",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=H4VGSYGvJiA",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Suggest a course",
+      "type": "Course",
+      "url": "https://github.com/kabartay/openunivcourses",
+      "level": 1,
+      "author": "kabartay"
+    },
+    {
+      "title": "DeepMind x UCL RL Lecture Series - Approximate Dynamic Programming [10/13",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=AJejcug2brU",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Deep Learning 5: Optimization for Machine Learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ALdsqfrLieg",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Andrej Karpathy - Neural Networks: Zero to Hero",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+      "level": 1
+    },
+    {
+      "title": "Machine Learning by Andrew Ng",
+      "type": "Course",
+      "url": "https://coursera.org/learn/machine-learning",
+      "level": 1
+    },
+    {
+      "title": "Essence of Linear Algebra (3Blue1Brown)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+      "level": 1
+    },
+    {
+      "title": "Andrew Ng Machine Learning Specialization",
+      "type": "Course",
+      "url": "https://coursera.org/specializations/machine-learning-introduction",
+      "level": 1
+    },
+    {
+      "title": "Mathematics for Machine Learning (Imperial / Coursera free audit)",
+      "type": "Course",
+      "url": "https://coursera.org/specializations/mathematics-machine-learning",
+      "level": 1
+    },
+    {
+      "title": "Machine Learning Stanford Full Course on YouTube",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=PPLop4L2eGk",
+      "level": 1
+    },
+    {
+      "title": "Machine Learning From Scratch - Playlist on YouTube (Python Engineer)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ngLyX54e1LU",
+      "level": 1
+    },
+    {
+      "title": "PyTorch Free Course on YouTube (Python Engineer)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=EMXfZB8FVUA",
+      "level": 1
+    },
+    {
+      "title": "How to get started in machine learning - best books and sites for machine learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=itzmu0l93wM",
+      "level": 1
+    },
+    {
+      "title": "Essence of Calculus (3Blue1Brown)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+      "level": 1
+    },
+    {
+      "title": "Deep Learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=vT1JzLTH4G4",
+      "level": 1
+    },
+    {
+      "title": "Structured Machine Learning Projects",
+      "type": "Course",
+      "url": "https://coursera.org/learn/machine-learning-projects",
+      "level": 1
+    },
+    {
+      "title": "Advanced Learning Algorithms",
+      "type": "Course",
+      "url": "https://coursera.org/learn/advanced-learning-algorithms",
+      "level": 1
+    },
+    {
+      "title": "Unsupervised Learning, Recommenders, Reinforcement Learning",
+      "type": "Course",
+      "url": "https://coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning",
+      "level": 1
+    },
+    {
+      "title": "Stanford Lecture - Natural Language Processing with Deep Learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=8rXD5-xhemo",
+      "level": 1
+    },
+    {
+      "title": "Stanford Lecture- Reinforcement Learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FgzM3zpZ55o",
+      "level": 1
+    },
+    {
+      "title": "Data Warehouse Concepts, Design, and Data Integration",
+      "type": "Course",
+      "url": "https://coursera.org/learn/dwdesign",
+      "level": 1
+    },
+    {
+      "title": "Relational Database Support for Data Warehouses",
+      "type": "Course",
+      "url": "https://coursera.org/learn/dwrelational",
+      "level": 1
+    },
+    {
+      "title": "AI/ML YouTube Courses",
+      "type": "Course",
+      "url": "https://github.com/dair-ai/ML-YouTube-Courses",
+      "level": 2,
+      "author": "dair-ai"
+    },
+    {
+      "title": "ChatGPT Tutorial: How to Use Chat GPT For Beginners",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Gaf_jCnA6mc",
+      "level": 2,
+      "author": "Charlie Chang"
+    },
+    {
+      "title": "How to use ChatGPT to easily learn any skill you want",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=MnDudvCyWpc",
+      "level": 2,
+      "author": "bri does things"
+    },
+    {
+      "title": "The secrets of learning a new language | Lýdia Machová | TED",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=o_XVt5rdpFY",
+      "level": 2,
+      "author": "TED"
+    },
+    {
+      "title": "Mathematics of Machine Learning",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015",
+      "level": 2
+    },
+    {
+      "title": "learning a new language is easy, actually",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=E6588DlZW-c",
+      "level": 2,
+      "author": "easy, actually"
+    },
+    {
+      "title": "How to use ChatGPT to learn a language",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=YGGTcyxtV4g",
+      "level": 2,
+      "author": "English with Emma · engVid"
+    },
+    {
+      "title": "AI-Assisted Mathematical Discovery",
+      "type": "Course",
+      "url": "https://github.com/Nebius-Academy/ai-in-math-course",
+      "level": 2,
+      "author": "Nebius-Academy"
+    },
+    {
+      "title": "Whisper",
+      "type": "Repo",
+      "url": "https://github.com/openai/whisper",
+      "level": 2,
+      "author": "openai"
+    },
+    {
+      "title": "BibiGPT",
+      "type": "Course",
+      "url": "https://github.com/JimmyLv/BibiGPT",
+      "level": 2,
+      "author": "JimmyLv"
+    },
+    {
+      "title": "OpenMAIC",
+      "type": "Repo",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "level": 2,
+      "author": "THU-MAIC"
+    },
+    {
+      "title": "Coqui TTS",
+      "type": "Repo",
+      "url": "https://github.com/coqui-ai/TTS",
+      "level": 2,
+      "author": "coqui-ai"
+    },
+    {
+      "title": "How To Use ChatGPT To Learn ANY Skill Quickly (Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=vYvOTGk7hOA",
+      "level": 2,
+      "author": "Charlie Chang"
+    },
+    {
+      "title": "AI Fluency for students",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-students",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "How to use ChatGPT to learn a language: tips and prompts",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=QlLz4WV7xLU",
+      "level": 2,
+      "author": "Steve Kaufmann - lingosteve"
+    },
+    {
+      "title": "Artificial Intelligence: The Impact On Language Teaching (Talking ELT S1 E1)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=CPfU5XSIzmc",
+      "level": 2,
+      "author": "Teaching English with Oxford"
+    },
+    {
+      "title": "PyTorch Tutorials",
+      "type": "Docs",
+      "url": "https://docs.pytorch.org/tutorials",
+      "level": 2
+    },
+    {
+      "title": "OpenAI Academy courses",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+      "level": 2
+    },
+    {
+      "title": "How To Learn ANY Language With These ChatGPT Prompts",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=5Jwtv1rRa-A",
+      "level": 2,
+      "author": "AI Andy"
+    },
+    {
+      "title": "How to learn anything fast using ChatGPT | Full guide to studying with AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=JZ_flEGANBw",
+      "level": 2,
+      "author": "Mike and Matty"
+    },
+    {
+      "title": "How To Use AI To Study For Exams - With Demo",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=wGmsVH-vyyM",
+      "level": 2,
+      "author": "Tom Watchman"
+    },
+    {
+      "title": "how i learned 7+ languages: tips no one talks about (for some reason)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=-KCkLSRfp4Y",
+      "level": 2,
+      "author": "elysse, the spanish fairy"
+    },
+    {
+      "title": "Learn ANY language easily with these ChatGPT prompts",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=BxzKkCRBBOI",
+      "level": 2,
+      "author": "bri does things"
+    },
+    {
+      "title": "Introducing ChatGPT Study Mode",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=XDYilxy1dn8",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "The ultimate guide for studying with ChatGPT",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=R0bHMsDlTmE",
+      "level": 2,
+      "author": "Justin Sung"
+    },
+    {
+      "title": "Apply a formula as you learn it",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/apply-a-formula-as-you-learn-it-in-chat-with-claude",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Visuals that appear as you study with Claude",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/imagine-with-claude-student-guide",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Learn Anything FASTER With ChatGPT (5 ChatGPT Prompts For Studying)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=bIgg91Mqd-k",
+      "level": 2,
+      "author": "Ken's Room"
+    },
+    {
+      "title": "How to Actually Use AI for Language Learning (LLMs The Expert Way)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=xQXiSGDXknA",
+      "level": 2,
+      "author": "languagejones"
+    },
+    {
+      "title": "ChatGPT Study Mode - Explained By A Learning Expert",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=m3jNwwuvqx8",
+      "level": 2,
+      "author": "Justin Sung"
+    },
+    {
+      "title": "How To Make The ULTIMATE Self Study Plan With ChatGPT (step by step prompting guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=SDIrnL6nUkE",
+      "level": 2,
+      "author": "Tina Huang"
+    },
+    {
+      "title": "Can AI really make language learning more personalised and inclusive?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4SvoWJUy8og",
+      "level": 2,
+      "author": "Teaching English with Oxford"
+    },
+    {
+      "title": "How to Learn Any Language from Zero using a Notebook and ChatGPT",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=zCMydX0dFXE",
+      "level": 2,
+      "author": "Tony Marsh"
+    },
+    {
+      "title": "How I’d Learn a Language From Scratch With AI in 2026",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=HJHtL3tKrG0",
+      "level": 2,
+      "author": "Mikel Hyperpolyglot and Mikel vorbește Română"
+    },
+    {
+      "title": "Course Navigator",
+      "type": "Course",
+      "url": "https://github.com/Liu-Bot24/course-navigator",
+      "level": 2,
+      "author": "Liu-Bot24"
+    },
+    {
+      "title": "How to use Goodnotes & Chat GPT to study and PASS Nursing School!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=7BXSUZNRqd4",
+      "level": 2,
+      "author": "ednaoks"
+    },
+    {
+      "title": "How I Make Accurate Study Notes With ChatGPT & Claude in 2 mins",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=GLNl-NmeRJg",
+      "level": 2,
+      "author": "Educraft"
+    },
+    {
+      "title": "ChatGPT prompts to learn to speak any language fast [Step by step tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Q_N7Pqhl62c",
+      "level": 2,
+      "author": "Mikel Hyperpolyglot"
+    },
+    {
+      "title": "How to use AI in 2026 to learn a new language for free!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=1G9rSZZQzDM",
+      "level": 2,
+      "author": "Mahya polyglot"
+    },
+    {
+      "title": "GENIAL: Learn foreign languages ​​with ChatGPT – it’s easy and successful!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=NUWzy8mk8Bk",
+      "level": 2,
+      "author": "So Klappt KI"
+    },
+    {
+      "title": "How I Learn Language 10x Faster With AI (3 Methods Most People Miss)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=2NiG5hEP24U",
+      "level": 2,
+      "author": "LindseyLingo"
+    },
+    {
+      "title": "5 EASY Steps To learn ANY Language with ChatGPT!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=sv3AaMLLVY0",
+      "level": 2,
+      "author": "Speak Spanish Now"
+    },
+    {
+      "title": "How to Use ChatGPT Study Mode for Better Learning - Easy Guide 2026",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=0YzJ6OXVAyc",
+      "level": 2,
+      "author": "TechGuidePro"
+    },
+    {
+      "title": "Does it still make sense to learn a new language in the age of AI? | DW News",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=TXStQ3MFod4",
+      "level": 2,
+      "author": "DW News"
+    },
+    {
+      "title": "What Research Says About Language Learning With a Tutor",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=NPY9SfAMY8E",
+      "level": 2,
+      "author": "languagejones"
+    },
+    {
+      "title": "ChatGPT's new update is HUGE for language learners",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=czyWvwEW_g0",
+      "level": 2,
+      "author": "Corinna Languages"
+    },
+    {
+      "title": "New Directions in Reinforcement Learning and Control (Institure for Advanced Study)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLdDZb3TwJPZ61sGqd6cbWCmTc275NrKu3",
+      "level": 2
+    },
+    {
+      "title": "Workshop on Theory of Deep Learning: Where next (Institure for Advanced Study)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLdDZb3TwJPZ5dqqg_S-rgJqSFeH4DQqFQ",
+      "level": 2
+    },
+    {
+      "title": "Deep Learning: Alchemy or Science? (Institure for Advanced Study)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLdDZb3TwJPZ7aAxhIHALBoh8l6-UxmMNP",
+      "level": 2
+    },
+    {
+      "title": "Theoretical Machine Learning Lecture Series (Institure for Advanced Study)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLdDZb3TwJPZ5VLprf2VUfC0h1zOGvV_gz",
+      "level": 2
+    },
+    {
+      "title": "Studierende",
+      "type": "Article",
+      "url": "https://gemini.google/students",
+      "level": 2
+    },
+    {
+      "title": "Albania English",
+      "type": "Article",
+      "url": "https://gemini.google/al/students?hl=en",
+      "level": 2
+    },
+    {
+      "title": "Angola English",
+      "type": "Article",
+      "url": "https://gemini.google/ao/students?hl=en-GB",
+      "level": 2
+    },
+    {
+      "title": "Österreich Deutsch",
+      "type": "Article",
+      "url": "https://gemini.google/at/students?hl=de",
+      "level": 2
+    },
+    {
+      "title": "Bosnia & Herzegovina English",
+      "type": "Article",
+      "url": "https://gemini.google/ba/students?hl=en-GB",
+      "level": 2
+    },
+    {
+      "title": "België Nederlands",
+      "type": "Article",
+      "url": "https://gemini.google/be/students?hl=nl",
+      "level": 2
+    },
+    {
+      "title": "Belgique français",
+      "type": "Article",
+      "url": "https://gemini.google/be/students?hl=fr",
+      "level": 2
+    },
+    {
+      "title": "Burkina Faso English",
+      "type": "Article",
+      "url": "https://gemini.google/bf/students?hl=en-GB",
+      "level": 2
+    },
+    {
+      "title": "Benin English",
+      "type": "Article",
+      "url": "https://gemini.google/bj/students?hl=en-GB",
+      "level": 2
+    },
+    {
+      "title": "Botswana English",
+      "type": "Article",
+      "url": "https://gemini.google/bw/students?hl=en-GB",
+      "level": 2
+    },
+    {
+      "title": "Schweiz Deutsch",
+      "type": "Article",
+      "url": "https://gemini.google/ch/students?hl=de",
+      "level": 2
+    },
+    {
+      "title": "Suisse français",
+      "type": "Article",
+      "url": "https://gemini.google/ch/students?hl=fr",
+      "level": 2
+    },
+    {
+      "title": "miniF2F",
+      "type": "Repo",
+      "url": "https://github.com/facebookresearch/miniF2F",
+      "level": 2,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "How ChatGPT Voice Changed Language Learning Forever",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=YDfooJLLowM",
+      "level": 2,
+      "author": "Braunventures"
+    },
+    {
+      "title": "How to Use ChatGPT for Language Learning (Working 2026 Guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=YcgTTrzEpCU",
+      "level": 2,
+      "author": "Just Ask Leo"
+    },
+    {
+      "title": "Build a GPT-5 Study Agent in 10 Minutes (Copy My Workflow)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=dc7l3oShBWA",
+      "level": 2,
+      "author": "AI Master"
+    },
+    {
+      "title": "5 unexpected AI tools for language learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=th-OwfJswoE",
+      "level": 2,
+      "author": "wrong word, kamila"
+    },
+    {
+      "title": "ChatGPT vs Claude vs Gemini: Which AI Is Actually Best for Language Learning?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=uZl0TO8i96g",
+      "level": 2,
+      "author": "languagejones"
+    },
+    {
+      "title": "ChatGPT-5 Study Mode Explained. Is This the Future of Learning?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=mKe8oprYs6I",
+      "level": 2,
+      "author": "Learning and Technology with Frank"
+    },
+    {
+      "title": "how can chatGPT help us with language learning?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=-M67OfiJeb4",
+      "level": 2,
+      "author": "İclal"
+    },
+    {
+      "title": "Do We Still Need to Learn a Language in the AI Era?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=vMzP2VNtmxk",
+      "level": 2,
+      "author": "Zoe.languages"
+    },
+    {
+      "title": "Überraschung bei ChatGPT: neuer kostenloser Study Mode für alle. | Studieren & Lernen mit KI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=lKHOii4Vhdk",
+      "level": 2,
+      "author": "Digitale Profis"
+    },
+    {
+      "title": "ChatGPT or an AI language tutor - which is best for conversation practice?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Ivni-IYzYnc",
+      "level": 2,
+      "author": "Big Languages"
+    },
+    {
+      "title": "Can I learn a language with ChatGPT? Step by step guide",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=u8lcK_vXCb0",
+      "level": 2,
+      "author": "Russell Stannard (Teacher Training Videos)"
+    },
+    {
+      "title": "LangChain RAG Tutorials",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/oss/python/deepagents/rag",
+      "level": 2
+    },
+    {
+      "title": "Learn Any Language with NotebookLM & ChatGPT",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=yjUoNDf4FoQ",
+      "level": 2,
+      "author": "Alter Your English"
+    },
+    {
+      "title": "AI & Language Learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=SupKb2CSrlE",
+      "level": 2,
+      "author": "Steve Kaufmann - lingosteve"
+    },
+    {
+      "title": "Pass College Exams FAST! - ChatGPT, Gemini, Claude Study Hacks",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=X_L47irqoEQ",
+      "level": 2,
+      "author": "Adam Valuckas"
+    },
+    {
+      "title": "How to Use Study Mode in ChatGPT to Learn Effectively",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=T303oxlqz7o",
+      "level": 2,
+      "author": "AsapGuide"
+    },
+    {
+      "title": "The Ultimate ChatGPT Prompt to Learn a Language FAST (30 minutes & free )",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=AFRi2ce_pYk",
+      "level": 2,
+      "author": "Jo Franco"
+    },
+    {
+      "title": "Study Mode is Removed from ChatGPT (Here's How to Get it Back)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=kOMwz19-p3c",
+      "level": 2,
+      "author": "Fluent Tech Ivan"
+    },
+    {
+      "title": "This new ChatGPT mode changes learning FOREVER (ChatGPT Study Mode)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=I1jZs56f62E",
+      "level": 2,
+      "author": "Luis Newton"
+    },
+    {
+      "title": "ChatGPT Study Mode Explained – Full Tutorial with Real Examples",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=bS9SzHQtOH8",
+      "level": 2,
+      "author": "Dom the AI Tutor"
+    },
+    {
+      "title": "How I use new ChatGPT Study Mode for Learning Languages",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=daqqqP7WoNI",
+      "level": 2,
+      "author": "Fluent Tech Ivan"
+    },
+    {
+      "title": "How to Use ChatGPT Study Mode (Easy Guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=B3BzaO_Zm1k",
+      "level": 2,
+      "author": "TUTORIAL CENTRAL"
+    },
+    {
+      "title": "8 ChatGPT prompts to learn ANY language on your own",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=IPX7yCKQZwA",
+      "level": 2,
+      "author": "Mikel Hyperpolyglot"
+    },
+    {
+      "title": "How to Use AI to Study (Free): Claude vs ChatGPT vs Gemini Study Modes",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=CLzVHnlfSbY",
+      "level": 2,
+      "author": "Click Simple Tutor"
+    },
+    {
+      "title": "ChatGPT’s New “Study and Learn” Mode Is SO Cool!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=-nAtEHRwVRk",
+      "level": 2,
+      "author": "Paul J Lipsky"
+    },
+    {
+      "title": "What's Wrong With Using AI to Learn a Language?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=z6R35BtNTkE",
+      "level": 2,
+      "author": "Matt Brooks-Green"
+    },
+    {
+      "title": "ChatGPT Study Mode: 7 Ways to Supercharge Your Learning",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ydc23S4ISag",
+      "level": 2,
+      "author": "BitBiasedAI"
+    },
+    {
+      "title": "How I Use ChatGPT to Learn Languages Smarter: Best AI Prompts & Methods 🇫🇷🇯🇵",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Fc2ut5k-vzw",
+      "level": 2,
+      "author": "iam_juju"
+    },
+    {
+      "title": "ChatGPT Study Mode vs Google Learning Coach (for English Learning)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=zotqgcIQmmY",
+      "level": 2,
+      "author": "Cloud English"
+    },
+    {
+      "title": "ChatGPT Study Mode Explained: Step-by-Step Learning for Students",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=icHOY7eKioY",
+      "level": 2,
+      "author": "Raymond Cole"
+    },
+    {
+      "title": "List of Machine Learning University Courses",
+      "type": "Course",
+      "url": "https://github.com/prakhar1989/awesome-courses",
+      "level": 3,
+      "author": "prakhar1989"
+    },
+    {
+      "title": "Create custom course materials",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/create-custom-course-materials",
+      "level": 3,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Machine Learning for Software Engineers",
+      "type": "Repo",
+      "url": "https://github.com/ZuzooVn/machine-learning-for-software-engineers",
+      "level": 3,
+      "author": "ZuzooVn"
+    },
+    {
+      "title": "Map your understanding and build lessons from the gaps",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/map-your-understanding-and-build-lessons-from-the-gaps",
+      "level": 3,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "AI Fluency for educators",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-educators",
+      "level": 3,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "PracticalRL",
+      "type": "Course",
+      "url": "https://github.com/yandexdataschool/Practical_RL",
+      "level": 3,
+      "author": "yandexdataschool"
+    },
+    {
+      "title": "Complete Course (ocw.mit.edu)",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010",
+      "level": 3
+    },
+    {
+      "title": "Stanford Tensorflow for Deep Learning Research Course",
+      "type": "Course",
+      "url": "https://web.stanford.edu/class/cs20si/syllabus.html",
+      "level": 3
+    },
+    {
+      "title": "Cs224w (web.stanford.edu)",
+      "type": "Course",
+      "url": "https://web.stanford.edu/class/cs224w",
+      "level": 3
+    },
+    {
+      "title": "CS20si",
+      "type": "Course",
+      "url": "https://web.stanford.edu/class/cs20si/index.html",
+      "level": 3
+    },
+    {
+      "title": "CS246",
+      "type": "Course",
+      "url": "https://web.stanford.edu/class/cs246",
+      "level": 3
+    },
+    {
+      "title": "CS276",
+      "type": "Course",
+      "url": "https://web.stanford.edu/class/cs276/index.html",
+      "level": 3
+    },
+    {
+      "title": "6.868J",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-868j-the-society-of-mind-fall-2011/index.htm",
+      "level": 3
+    },
+    {
+      "title": "Anthropic Education Report: The AI Fluency Index",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/the-ai-fluency-index",
+      "level": 3,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Anthropic Education Report: How people check Claude's work",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/discernment-toolkit",
+      "level": 3,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Plan your syllabus",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/plan-your-syllabus-see-which-weeks-are-locked",
+      "level": 3,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Claude for Teachers in action",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/claude-for-teachers-in-action",
+      "level": 3,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "AI Fluency for pK–12 educators",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-k-12-educators",
+      "level": 3,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Mathematics of Machine Learning Summer School 2019 (University of Washington)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLTPQEx-31JXhguCush5J7OGnEORofoCW9",
+      "level": 3
+    },
+    {
+      "title": "Probabilistic and Statistical Machine Learning 2020 (University of Tübingen)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PL05umP7R6ij1tHaOFY96m5uX3J21a6yNd",
+      "level": 3
+    },
+    {
+      "title": "Mathematics of Big Data and Machine Learning (MIT)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLUl4u3cNGP62uI_DWNdWoIMsgPcLGOx-V",
+      "level": 3
+    },
+    {
+      "title": "Lab Assignments",
+      "type": "Course",
+      "url": "https://github.com/dcai-course/dcai-lab",
+      "level": 3,
+      "author": "dcai-course"
+    },
+    {
+      "title": "CS224W: ML with Graphs",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLoROMvodv4rPLKxIpqhjhPgdQy7imNkDn",
+      "level": 3
+    },
+    {
+      "title": "Cvxbook (web.stanford.edu)",
+      "type": "Article",
+      "url": "https://web.stanford.edu/~boyd/cvxbook",
+      "level": 3
+    },
+    {
+      "title": "Google DeepMind",
+      "type": "Article",
+      "url": "https://deepmind.google/discover/blog",
+      "level": 3
+    },
+    {
+      "title": "OpenAI Blog",
+      "type": "Article",
+      "url": "https://openai.com/news",
+      "level": 3
+    },
+    {
+      "title": "Generative Adversarial Networks (GANs) for Image Synthesis",
+      "type": "Article",
+      "url": "https://kaggle.com/c/generative-dog-images",
+      "level": 3
+    },
+    {
+      "title": "Machine Learning CS 229",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU",
+      "level": 3
+    },
+    {
+      "title": "Machine Learning Engineering for Production (MLOps)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLkDaE6sCZn6GMoA0wbpJLi3t34Gd8l0aK",
+      "level": 3,
+      "author": "DeepLearningAI"
+    },
+    {
+      "title": "Tutorials/Recitations",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLp-0K3kfddPz8WXg8RqH0sEN6X2L65HUZ",
+      "level": 3
+    },
+    {
+      "title": "Introduction to Artificial Intelligence (UC Berkeley CS188)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PL7k0r4t5c108AZRwfW-FhnkZ0sCKBChLH",
+      "level": 3
+    },
+    {
+      "title": "Introduction to Reinforcement learning with David Silver (DeepMind)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLqYmG7hTraZBiG_XpjnPrSNw-1XQaM_gB",
+      "level": 3
+    },
+    {
+      "title": "Frontiers of Deep Learning (Simons Institute)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLgKuh-lKre11ekU7g-Z_qsvjDD8cT-hi9",
+      "level": 3
+    },
+    {
+      "title": "New Deep Learning Techniques",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLHyI3Fbmv0SdM0zXj31HWjG9t9Q0v2xYN",
+      "level": 3
+    },
+    {
+      "title": "Geometry of Deep Learning (Microsoft Research)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLD7HFcN7LXRe30qq36It2XCljxc340O_d",
+      "level": 3
+    },
+    {
+      "title": "Data-Driven Dynamical Systems with Machine Learning",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLMrJAkhIeNNR6DzT17-MM1GHLkuYVjhyt",
+      "level": 3
+    },
+    {
+      "title": "Data-Driven Control with Machine Learning",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLMrJAkhIeNNQkv98vuPjO2X2qJO_UPeWR",
+      "level": 3
+    },
+    {
+      "title": "Deep Reinforcment Learning, Decision Making and Control (UC Berkeley CS285)",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLkFD6_40KJIwhWJpGazJ9VSj9CFMkb79A",
+      "level": 3
+    },
+    {
+      "title": "Emerging Challenges in Deep Learning",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLgKuh-lKre10BpafDrv0fg2VNUweWXWVd",
+      "level": 3
+    },
+    {
+      "title": "MIT 6.034 Artificial Intelligence Lecture Videos",
+      "type": "Video",
+      "url": "https://youtube.com/playlist?list=PLUl4u3cNGP63gFHB6xb-kVBiQHYe_4hSi",
+      "level": 3
+    },
+    {
+      "title": "ChatGPT Study Mode vs Gemini Guided Learning: A Complete Analysis for Educators",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=8nGSPDxy3T8",
+      "level": 3,
+      "author": "The AIU"
+    },
+    {
+      "title": "ClassAid: A Real-time Instructor-AI-Student Orchestration System for Classroom Programming Activities",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.06734",
+      "level": 3,
+      "author": "Gefei Zhang, Guodao Sun, Meng Xia"
+    },
+    {
+      "title": "Mastering ChatGPT Study Mode: A Game Changer for Educators & Students",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=vTBi8Sso6CE",
+      "level": 3,
+      "author": "Teaching With Intelligence"
+    },
+    {
+      "title": "The 20 ChatGPT Study Mode Prompts Teachers Are Using Right Now",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4UOKqll-9YE",
+      "level": 3,
+      "author": "Teachers Tech"
+    },
+    {
+      "title": "Research Scientist",
+      "type": "Course",
+      "url": "https://coursera.org/articles/research-scientist",
+      "level": 3
+    },
+    {
+      "title": "ALIGNAgent: Adaptive Learner Intelligence for Gap Identification and Next-step guidance",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.15551",
+      "level": 4,
+      "author": "Bismack Tokoli, Luis Jaimes, Ayesha S. Dina"
+    },
+    {
+      "title": "GuideAI: A Real-time Personalized Learning Solution with Adaptive Interventions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.20402",
+      "level": 4,
+      "author": "Ananya Shukla, Chaitanya Modi, Satvik Bajpai"
+    },
+    {
+      "title": "SocialCoach: Personalized Social Skill Learning with RL-based Agentic Tutoring and Practice",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.04155",
+      "level": 4,
+      "author": "Tianfu Wang, Max Xiong, Jianxun Lian"
+    },
+    {
+      "title": "Designing AI Tutors for Interest-Based Learning: Insights from Human Instructors",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.24036",
+      "level": 4,
+      "author": "Abhishek Kulkarni, Sharon Lynn Chu"
+    },
+    {
+      "title": "Letting Tutor Personas Speak Up for LLMs: Learning Steering Vectors from Dialogue via Preference Optimization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.07639",
+      "level": 4,
+      "author": "Jaewook Lee, Alexander Scarlatos, Simon Woodhead"
+    },
+    {
+      "title": "Multi-Agent Learning Path Planning via LLMs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.17346",
+      "level": 4,
+      "author": "Haoxin Xu, Changyong Qi, Tong Liu"
+    },
+    {
+      "title": "ConvoLearn: A Learning Sciences Grounded Dataset for Fine-Tuning Dialogic AI Tutors",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.08950",
+      "level": 4,
+      "author": "Mayank Sharma, Roy Pea, Hari Subramonyam"
+    },
+    {
+      "title": "Instructor-Aligned Knowledge Graphs for Personalized Learning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.17111",
+      "level": 4,
+      "author": "Abdulrahman AlRabah, Priyanka Kargupta, Jiawei Han"
+    },
+    {
+      "title": "Can We Predict Before Executing Machine Learning Agents?",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.05930",
+      "level": 4,
+      "author": "Jingsheng Zheng, Jintian Zhang, Yujie Luo"
+    },
+    {
+      "title": "Investigating Self-regulated Learning Sequences within a Generative AI-based Intelligent Tutoring System",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.17000",
+      "level": 4,
+      "author": "Jie Gao, Shasha Li, Jianhua Zhang"
+    },
+    {
+      "title": "Same Feedback, Different Source: How AI vs. Human Feedback Shapes Learner Engagement",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.11311",
+      "level": 4,
+      "author": "Caitlin Morris, Pattie Maes"
+    },
+    {
+      "title": "StoryLensEdu: Personalized Learning Report Generation through Narrative-Driven Multi-Agent Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.17067",
+      "level": 4,
+      "author": "Leixian Shen, Yan Luo, Rui Sheng"
+    },
+    {
+      "title": "MIT 6.036 Introduction to Machine Learning",
+      "type": "Course",
+      "url": "https://openlearninglibrary.mit.edu/courses/course-v1:MITx+6.036+1T2019/about",
+      "level": 1
+    },
+    {
+      "title": "Calculus for Optimization",
+      "type": "Course",
+      "url": "https://khanacademy.org/math/multivariable-calculus",
+      "level": 1
+    },
+    {
+      "title": "Differentiation and Integration",
+      "type": "Course",
+      "url": "https://mitxonline.mit.edu/courses/course-v1:MITxT+18.01.2x",
+      "level": 1
+    },
+    {
+      "title": "statistics",
+      "type": "Course",
+      "url": "https://khanacademy.org/math/probability",
+      "level": 1
+    },
+    {
+      "title": "OpenAI Cookbook",
+      "type": "Docs",
+      "url": "https://cookbook.openai.com",
+      "level": 1
+    },
+    {
+      "title": "Calculus 1A: Differentiation",
+      "type": "Course",
+      "url": "https://mitxonline.mit.edu/courses/course-v1:MITxT+18.01.1x",
+      "level": 1
+    },
+    {
+      "title": "Calculus 1C: Coordinate Systems & Infinite Series",
+      "type": "Course",
+      "url": "https://mitxonline.mit.edu/courses/course-v1:MITxT+18.01.3x",
+      "level": 1
+    },
+    {
+      "title": "Practical Deep Learning for Coders Part 1",
+      "type": "Course",
+      "url": "https://fast.ai",
+      "level": 1
+    },
+    {
+      "title": "Anthropic Prompt Engineering Overview",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+      "level": 1
+    },
+    {
+      "title": "Google Generative AI Learning Path",
+      "type": "Article",
+      "url": "https://cloudskillsboost.google/paths/118",
+      "level": 1
+    },
+    {
+      "title": "LangChain Academy",
+      "type": "Course",
+      "url": "https://academy.langchain.com",
+      "level": 1
+    },
+    {
+      "title": "CS50 Introduction to Programming with Python",
+      "type": "Article",
+      "url": "https://cs50.harvard.edu/python",
+      "level": 1
+    },
+    {
+      "title": "CS231n Convolutional Neural Networks for Visual Recognition",
+      "type": "Article",
+      "url": "https://cs231n.stanford.edu",
+      "level": 1
+    },
+    {
+      "title": "Browse the courses →",
+      "type": "Course",
+      "url": "https://organokov.com/openunivcourses",
+      "level": 1
+    },
+    {
+      "title": "courses.json",
+      "type": "Course",
+      "url": "https://organokov.com/openunivcourses/courses.json",
+      "level": 1
+    },
+    {
+      "title": "edX course | Klein & Abbeel",
+      "type": "Course",
+      "url": "https://courses.edx.org/courses/BerkeleyX/CS188x_1/1T2013/info",
+      "level": 1
+    },
+    {
+      "title": "Should all Machine Learning be Bayesian?",
+      "type": "Course",
+      "url": "https://videolectures.net/bark08_ghahramani_samlbb",
+      "level": 1
+    },
+    {
+      "title": "Andrej Karpathy",
+      "type": "Article",
+      "url": "https://karpathy.github.io",
+      "level": 1
+    },
+    {
+      "title": "Pattern Recognition and Machine Learning (Bishop) errata and resources",
+      "type": "Article",
+      "url": "https://microsoft.com/en-us/research/publication/pattern-recognition-machine-learning",
+      "level": 1
+    },
+    {
+      "title": "Fullstackdeeplearning",
+      "type": "Course",
+      "url": "https://fullstackdeeplearning.com/course/2022",
+      "level": 1
+    },
+    {
+      "title": "Statistical Learning with Python by Stanford University on EdX",
+      "type": "Course",
+      "url": "https://edx.org/learn/python/stanford-university-statistical-learning-with-python",
+      "level": 1
+    },
+    {
+      "title": "Statistical Learning With R by Stanford University on EdX",
+      "type": "Course",
+      "url": "https://edx.org/learn/statistics/stanford-university-statistical-learning",
+      "level": 1
+    },
+    {
+      "title": "Mathematics and AI",
+      "type": "Article",
+      "url": "https://sites.math.washington.edu/~jarod/math583E-fall25.html",
+      "level": 2
+    },
+    {
+      "title": "Khanmigo",
+      "type": "Course",
+      "url": "https://khanacademy.org/khan-labs",
+      "level": 2
+    },
+    {
+      "title": "One year of deep learning",
+      "type": "Course",
+      "url": "https://fast.ai/2019/01/02/one-year-of-deep-learning",
+      "level": 2
+    },
+    {
+      "title": "TensorFlow Tutorials",
+      "type": "Article",
+      "url": "https://tensorflow.org/tutorials",
+      "level": 2
+    },
+    {
+      "title": "Math AI Seminar",
+      "type": "Article",
+      "url": "https://math.washington.edu/events/series/math-ai-seminar",
+      "level": 2
+    },
+    {
+      "title": "AI for Mathematics and Theoretical Computer Science",
+      "type": "Article",
+      "url": "https://simons.berkeley.edu/workshops/simons-institute-theory-computing-slmath-joint-workshop-ai-mathematics-theoretical",
+      "level": 2
+    },
+    {
+      "title": "Python.org official tutorial",
+      "type": "Docs",
+      "url": "https://docs.python.org/3/tutorial",
+      "level": 2
+    },
+    {
+      "title": "Mathematics for Machine Learning (book)",
+      "type": "Article",
+      "url": "https://mml-book.github.io",
+      "level": 2
+    },
+    {
+      "title": "Deep Learning: Foundations and Concepts",
+      "type": "Article",
+      "url": "https://bishopbook.com",
+      "level": 2
+    },
+    {
+      "title": "Immersive Linear Algebra",
+      "type": "Article",
+      "url": "https://immersivemath.com/ila/index.html",
+      "level": 2
+    },
+    {
+      "title": "LeanDojo v2",
+      "type": "Article",
+      "url": "https://leandojo.org/leandojo.html",
+      "level": 2
+    },
+    {
+      "title": "First Proof Project",
+      "type": "Article",
+      "url": "https://1stproof.org",
+      "level": 2
+    },
+    {
+      "title": "aiXiv.online",
+      "type": "Article",
+      "url": "https://aixiv.online",
+      "level": 2
+    },
+    {
+      "title": "StatLearning",
+      "type": "Course",
+      "url": "https://lagunita.stanford.edu/courses/HumanitiesandScience/StatLearning/Winter2015/about",
+      "level": 3
+    },
+    {
+      "title": "Machine Learning",
+      "type": "Course",
+      "url": "https://cs.cmu.edu/~ninamf/courses/601sp15",
+      "level": 3
+    },
+    {
+      "title": "Ensemble Learning Paper",
+      "type": "Article",
+      "url": "https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/springerEBR09.pdf",
+      "level": 3
+    },
+    {
+      "title": "Probabilistic Trees Research Paper",
+      "type": "Article",
+      "url": "https://people.stern.nyu.edu/adamodar/pdfiles/papers/probabilistic.pdf",
+      "level": 3
+    },
+    {
+      "title": "Info 290",
+      "type": "Course",
+      "url": "https://ischool.berkeley.edu/courses/i290-abdt",
+      "level": 3
+    },
+    {
+      "title": "Probabilistic Graphical Models",
+      "type": "Course",
+      "url": "https://cs.cmu.edu/~epxing/Class/10708-14/index.html",
+      "level": 3
+    },
+    {
+      "title": "CS6700 Overview v2",
+      "type": "Course",
+      "url": "https://cs.cornell.edu/courses/CS6700/2013sp/lectures/CS6700-Overview_v2.pptx",
+      "level": 3
+    },
+    {
+      "title": "CAP 5415",
+      "type": "Course",
+      "url": "https://crcv.ucf.edu/courses/CAP5415",
+      "level": 3
+    },
+    {
+      "title": "CS 156",
+      "type": "Course",
+      "url": "https://work.caltech.edu/telecourse.html",
+      "level": 3
+    },
+    {
+      "title": "CS 4780",
+      "type": "Course",
+      "url": "https://cs.cornell.edu/courses/CS4780/2014fa",
+      "level": 3
+    },
+    {
+      "title": "CS 4786",
+      "type": "Course",
+      "url": "https://cs.cornell.edu/courses/CS4786/2015sp/index.htm",
+      "level": 3
+    },
+    {
+      "title": "CVX 101",
+      "type": "Course",
+      "url": "https://class.stanford.edu/courses/Engineering/CVX101/Winter2014/info",
+      "level": 3
+    },
+    {
+      "title": "EE103",
+      "type": "Course",
+      "url": "https://stanford.edu/class/ee103",
+      "level": 3
+    },
+    {
+      "title": "CS 4700",
+      "type": "Course",
+      "url": "https://cs.cornell.edu/courses/CS4700/2014fa",
+      "level": 3
+    },
+    {
+      "title": "CS 6700",
+      "type": "Course",
+      "url": "https://cs.cornell.edu/courses/CS6700/2013sp",
+      "level": 3
+    },
+    {
+      "title": "CS 4670",
+      "type": "Course",
+      "url": "https://cs.cornell.edu/courses/CS4670/2015sp",
+      "level": 3
+    },
+    {
+      "title": "Deep Learning for Natural Language Processing - Stanford",
+      "type": "Article",
+      "url": "https://cs224d.stanford.edu",
+      "level": 3
+    },
+    {
+      "title": "open an issue",
+      "type": "Docs",
+      "url": "https://help.github.com/articles/creating-an-issue",
+      "level": 3
+    },
+    {
+      "title": "Video Lectures Summer School Montreal",
+      "type": "Course",
+      "url": "https://videolectures.net/deeplearning2015_montreal",
+      "level": 3
+    },
+    {
+      "title": "Video Lecture",
+      "type": "Course",
+      "url": "https://videolectures.net/nips2010_wright_oaml",
+      "level": 3
+    },
+    {
+      "title": "Video Lectures on Optimization",
+      "type": "Course",
+      "url": "https://videolectures.net/stephen_j_wright",
+      "level": 3
+    },
+    {
+      "title": "Udacity - Intro to Machine Learning",
+      "type": "Course",
+      "url": "https://udacity.com/course/intro-to-machine-learning--ud120",
+      "level": 3
+    },
+    {
+      "title": "Google Research",
+      "type": "Article",
+      "url": "https://research.google/blog",
+      "level": 3
+    },
+    {
+      "title": "Microsoft AI",
+      "type": "Article",
+      "url": "https://microsoft.com/en-us/ai/blog",
+      "level": 3
+    },
+    {
+      "title": "Open AI Key Papers in Deep RL",
+      "type": "Article",
+      "url": "https://spinningup.openai.com/en/latest/spinningup/keypapers.html",
+      "level": 3
+    },
+    {
+      "title": "NLP from Scratch | Google Paper",
+      "type": "Article",
+      "url": "https://static.googleusercontent.com/media/research.google.com/en/us/pubs/archive/35671.pdf",
+      "level": 3
+    },
+    {
+      "title": "How To Go From B1 To B2 Level of English (What ACTUALLY Works)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ey_UJU6qvcM",
+      "author": "English with Thiago"
+    },
+    {
+      "title": "Get fluent with AI - Use ChatGPT to learn and practice English",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nGMYhO9OD9w",
+      "author": "Canguro English"
+    },
+    {
+      "title": "How To Communicate Clearly In English Using 4 Simple Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VVjrNeR6y8M",
+      "author": "Speak English With Tiffani"
+    },
+    {
+      "title": "Let's Learn English Lesson 2: Hello, I'm Anna!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1-U7o9xjWQc",
+      "author": "VOA Learning English"
+    },
+    {
+      "title": "Spoken English in 30 Days with ChatGPT | Beginner-Friendly Challenge with Live Demo!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3mxbPrtzbog",
+      "author": "ENGLISH WITH SHANTHA"
+    },
+    {
+      "title": "How To Practice English Conversation For FREE With ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WP9zn62GjgA",
+      "author": "Learn English With Jo"
+    },
+    {
+      "title": "ChatGPT for English Learners | Learn English | Chatgpt | Chat gpt | How To Learn Chatgpt | Viral",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=domNltlQCxc",
+      "author": "ENGLISH TITANS"
+    },
+    {
+      "title": "How to Learn English On Your Own (for FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tLULIzOj-Ew",
+      "author": "Brian Wiles"
+    },
+    {
+      "title": "Learn English 10x faster using ChatGPT !!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FwLYrQsObj0",
+      "author": "ENGLISH WITH SHANTHA"
+    },
+    {
+      "title": "How to Learn English Speaking with ChatGPT AI Mobile App - Sinhala Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5Fd1S9rjH40",
+      "author": "KD Jayakody"
+    },
+    {
+      "title": "How to Learn English FASTER (without studying more)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MVLrM2PA0LU",
+      "author": "English At The Ready"
+    },
+    {
+      "title": "ChatGPT Tutorial 2025 for Seniors and Beginners Learning AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zJL9K3xscRo",
+      "author": "Smart Tech For Any Age"
+    },
+    {
+      "title": "No English Partner? I Improved My English With ChatGPT | Use ChatGPT Like This🥹",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Kvek1BeX-Q4",
+      "author": "ansiyabinthaysha"
+    },
+    {
+      "title": "How ChatGPT transformed my English in 30 days - my progress story | Levikah Daila",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eHZ2HT_ItJI",
+      "author": "Levikah"
+    },
+    {
+      "title": "How to Practice Your English LIVE with ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RZ1g8NJGLME",
+      "author": "Cloud English"
+    },
+    {
+      "title": "How to Learn English With ChatGPT || Graded Reader || Improve Your English Fluency ✅️",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wzO-nIjnrIs",
+      "author": "English Avenue"
+    },
+    {
+      "title": "Master English With ChatGPT In 30 Days (Live Demo) | 30 Days Challenge",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CtxJBgik4Xs",
+      "author": "Sumer Institute"
+    },
+    {
+      "title": "ChatGPT Tutorial - How to use Chat GPT for Learning and Practicing English",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-IBxIXBaei8",
+      "author": "Accent's Way English with Hadar"
+    },
+    {
+      "title": "FULL ChatGPT Tutorial For Beginners in 2026! (Become a PRO)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1XwbIoO1RqM",
+      "author": "AI Foundations"
+    },
+    {
+      "title": "9 Science-based Life Hacks to Improve your English Learning Potential PART 1 🧠 [970]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tOqHQCp8puc",
+      "author": "Luke's English Podcast"
+    },
+    {
+      "title": "How I Practice English with ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YrYdHdBdnUc",
+      "author": "English with Priya"
+    },
+    {
+      "title": "How to go from B1 to C1 English",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RD6WUw_35bU",
+      "author": "English Speaking Success"
+    },
+    {
+      "title": "How I Used ChatGPT to Improve My English | What Actually Worked for Me!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VtpO3ukUe3w",
+      "author": "Prachi_Talks_Official"
+    },
+    {
+      "title": "How to Learn English with ChatGPT: Tips, Tricks & Ready-to-Use Templates!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8BOlPZNkdJg",
+      "author": "English with Speak_a_You"
+    },
+    {
+      "title": "Learn English Faster with AI & ChatGPT | Speak English with Confidence❤️",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lo3RL6McWoU",
+      "author": "Sunita's English Adventure"
+    },
+    {
+      "title": "How I Used ChatGPT to Learn English Faster",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qXg74EjPYYY",
+      "author": "English Podcast Show"
+    },
+    {
+      "title": "Spoken English for Kids | Learn English at Home | Speak English with Your Kids",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oAGyOXokUpQ",
+      "author": "Inventive Kids"
+    },
+    {
+      "title": "How to talk about your daily routine: Easy English Conversations 💬 Episode 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bq6GBbh3uhU",
+      "author": "BBC Learning English"
+    },
+    {
+      "title": "5 Prompts To Learn English with ChatGPT Instantly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1of806gRvhA",
+      "author": "No Mind English"
+    },
+    {
+      "title": "821. ChatGPT & Learning English PART 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Wy88GXBwTE",
+      "author": "Luke's English Podcast"
+    },
+    {
+      "title": "How I learn English on ChatGPT – Live Demo! 📕",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CkAlAc1fE_I",
+      "author": "Rupal’s little Corner"
+    },
+    {
+      "title": "How ChatGPT transformed my English in 30 days - my progress story 📈",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=laOq2PHOxvU",
+      "author": "Rupal’s little Corner"
+    },
+    {
+      "title": "How to Use ChatGPT and Gemini to Learn English ? | English With Me",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pxr6_1Nij4U",
+      "author": "English With Me"
+    },
+    {
+      "title": "How to Learn Fluent English Using ChatGPT | #askjai #career #english",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e1XzA2pI-Cs",
+      "author": "AskJai"
+    },
+    {
+      "title": "I learned English to a C2 level, so you can just copy me",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TfEhJ3sYqq0",
+      "author": "Veronika's Language Diaries"
+    },
+    {
+      "title": "Secret Way to Learn English With ChatGPT 🔥 Live Demo | Speak English at Home for Beginners l Day 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BeHs8mdX82M",
+      "author": "English Sakhi"
+    },
+    {
+      "title": "How to Actually Learn a Language with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tHHwsbnlh3Q",
+      "author": "YouParle"
+    },
+    {
+      "title": "Learn English 100% Free Using AI From Scratch | GImini's PROVEN Method to Learn English FAST!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fFTkyHJ_kjI",
+      "author": "English Hujur Academy"
+    },
+    {
+      "title": "The New Way To Learn A Language Using AI (Based on 13 years experience)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mvEj3Auak0I",
+      "author": "James Hutchinson"
+    },
+    {
+      "title": "How I'm using NotebookLM to power up my language learning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mrVczP0yigk",
+      "author": "Steve Kaufmann - lingosteve"
+    },
+    {
+      "title": "Learning English with AI is tempting. Don't do it.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X255VGkKazg",
+      "author": "English At The Ready"
+    },
+    {
+      "title": "Learn Languages with Google Gemini: 3 Game-Changing Features",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5fhK_dFdonQ",
+      "author": "Russell Stannard (Teacher Training Videos)"
+    },
+    {
+      "title": "I tried 34 (AI) language learning apps. Here are the best ones",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fkddcu144t4",
+      "author": "Jude's Ponderium"
+    },
+    {
+      "title": "AI won’t REPLACE language learning, but it WILL CHANGE it",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t3IUkVbx3vs",
+      "author": "Steve Kaufmann - lingosteve"
+    },
+    {
+      "title": "Langua app review and demo 2026 - is it still the best AI language tutor?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4NlSwUzqAcU",
+      "author": "Big Languages"
+    },
+    {
+      "title": "Learning from AI Teachers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A3fHWl6hiFE",
+      "author": "Husk IRL"
+    },
+    {
+      "title": "Which is the best AI language tutor? - A specialist in language learning tech chooses her favourite",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RC7TXdnuG8w",
+      "author": "Big Languages"
+    },
+    {
+      "title": "This 5-Minute Video Will Save You 10,000 Hours of Language Learning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6U_ABzI9J08",
+      "author": "Mikel Hyperpolyglot"
+    },
+    {
+      "title": "How to Learn AI | Effect of AI on Freelancers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j7K5FBCJFDg",
+      "author": "Irfan Malik"
+    },
+    {
+      "title": "I Tried Learning a Language With AI, Here's What Happened",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fsZFVZJ1ELY",
+      "author": "Matt Brooks-Green"
+    },
+    {
+      "title": "Why I’m Learning My 6th Language in the Age of AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nKkmopgpdmU",
+      "author": "Kumi Languages"
+    },
+    {
+      "title": "Learn Languages with AI: Free Speaking Exercises With YouTube Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ERW0m5Qxspk",
+      "author": "Russell Stannard (Teacher Training Videos)"
+    },
+    {
+      "title": "I Tried 67 AI Language Learning Apps - Here's The Top 9",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l9u7LRNOAYM",
+      "author": "Loïs Talagrand"
+    },
+    {
+      "title": "How To Learn ANY Language With ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TCjfnxmUNaI",
+      "author": "Corinna Languages"
+    },
+    {
+      "title": "Learn ANY Language with AI (Learn English, Learn Spanish, Learn Mandarin Chinese, and more)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wuVVclLcjuA",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "How to Learn ANY Language in 2027 (Steal My System)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8Zupufl484w",
+      "author": "Brian Wiles"
+    },
+    {
+      "title": "I Tried 47 AI Language Learning Tools. These Are The Top 10 Best.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qgUIa-Vbxs8",
+      "author": "Dr Alex Young"
+    },
+    {
+      "title": "Testing the Top 6 AI English Learning Apps with Free Features",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dgLzHz3gTAI",
+      "author": "Cloud English"
+    },
+    {
+      "title": "The new method to learn a language with Chat GPT5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DJjOoMXEwC4",
+      "author": "Fluency Formula"
+    },
+    {
+      "title": "The Best and Worst Language Learning Apps in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_w7sK2GYw54",
+      "author": "Brian Wiles"
+    },
+    {
+      "title": "Which language learning app has the most realistic AI chatbot avatars? I review 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hl-UnxxJ-0Q",
+      "author": "Big Languages"
+    },
+    {
+      "title": "How To Build a Language Learning App with AI (Base44 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t69nePddvIo",
+      "author": "George Vibe Codes"
+    },
+    {
+      "title": "The New Era of Language Learning Has Just Begun",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HpSIXXNOuu4",
+      "author": "Olly Richards"
+    },
+    {
+      "title": "Why Learn a Language When AI Translates Everything?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1ygIlldUMrQ",
+      "author": "Fluency Formula"
+    },
+    {
+      "title": "Should You Still Learn Languages In The AI World?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zwB77rfW77k",
+      "author": "David Pham"
+    },
+    {
+      "title": "How I Use AI to Learn Things",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kzcI5F4tGiU",
+      "author": "Eero Alvar"
+    },
+    {
+      "title": "Using Google's new AI NotebookLM to study Chinese more effectively",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=070mFn0mq8c",
+      "author": "Chinese Zero to Hero"
+    },
+    {
+      "title": "AI Recipes to Practice Language Learning - UVA Teaching Hub",
+      "type": "Course",
+      "url": "https://teaching.virginia.edu/resources/ai-recipes-to-practice-language-learning",
+      "author": "University of Virginia",
+      "level": 2
+    },
+    {
+      "title": "Build reading fluency with Reading Coach",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-reading-fluency-reading-coach/",
+      "author": "Microsoft Learn",
+      "level": 1
+    },
+    {
+      "title": "Getting started with AI in the language classroom | TeachingEnglish | British Council",
+      "type": "Article",
+      "url": "https://www.teachingenglish.org.uk/professional-development/teachers/using-digital-technologies/getting-started-ai-language-classroom",
+      "author": "British Council",
+      "level": 2
+    },
+    {
+      "title": "Sarvenaz Hatami: ChatGPT for Language Learning | California State University Long Beach",
+      "type": "Article",
+      "url": "https://www.csulb.edu/academic-technology-services/faculty-connections/page/sarvenaz-hatami-chatgpt-for-language-learning",
+      "author": "California State University Long Beach",
+      "level": 2
+    },
+    {
+      "title": "The risks and benefits of AI | TeachingEnglish | British Council",
+      "type": "Course",
+      "url": "https://www.teachingenglish.org.uk/teaching-resources/teaching-secondary/lesson-plans/upper-intermediate-b2/risks-and-benefits-ai",
+      "author": "British Council",
+      "level": 2
+    },
+    {
+      "title": "Generative AI, Language Resource Center - Wesleyan University",
+      "type": "Docs",
+      "url": "https://www.wesleyan.edu/cgs/lrc/teachingresources/gen_ai.html",
+      "author": "Wesleyan University",
+      "level": 1
+    },
+    {
+      "title": "Spring AI and Pedagogy Workshop :: Digital Humanities @ Stanford",
+      "type": "Article",
+      "url": "https://digitalhumanities.stanford.edu/ai-and-pedagogy-workshop/",
+      "author": "Stanford",
+      "level": 2
+    },
+    {
+      "title": "Learn a New Language by Speaking With ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OkWVpP-RzPs",
+      "author": "Join AI Lab",
+      "level": 2
+    },
+    {
+      "title": "Lesson plan: My AI teacher",
+      "type": "Course",
+      "url": "https://www.teachingenglish.org.uk/teaching-resources/teaching-secondary/lesson-plans/pre-intermediate-a2/my-ai-teacher",
+      "author": "British Council",
+      "level": 2
+    },
+    {
+      "title": "AI for Student Success | CITT | University of Florida",
+      "type": "Course",
+      "url": "https://citt.it.ufl.edu/resources/artificial-intelligence/ai-for-students/",
+      "author": "University of Florida",
+      "level": 2
+    },
+    {
+      "title": "Using AI to personalise learning materials and activities | British Council",
+      "type": "Article",
+      "url": "https://africa.teachingenglish.org.uk/skills/tips/ai-personalised-learning-materials",
+      "author": "British Council",
+      "level": 2
+    },
+    {
+      "title": "ACTFL | AI Interchange - AI Conversation for World Language Students",
+      "type": "Course",
+      "url": "https://www.actfl.org/educator-resources/resources/ai-interchange",
+      "author": "ACTFL",
+      "level": 2
+    },
+    {
+      "title": "Generative AI and the language classroom | TeachingEnglish | British Council",
+      "type": "Article",
+      "url": "https://www.teachingenglish.org.uk/professional-development/teachers/using-digital-technologies/generative-ai-and-language-classroom",
+      "author": "British Council",
+      "level": 2
+    },
+    {
+      "title": "Lesson plan: What is AI?",
+      "type": "Course",
+      "url": "https://www.teachingenglish.org.uk/teaching-resources/teaching-secondary/lesson-plans/intermediate-b1/what-ai",
+      "author": "British Council",
+      "level": 1
+    },
+    {
+      "title": "AI and ethics in education - B2/C1 lesson plan",
+      "type": "Course",
+      "url": "https://www.teachingenglish.org.uk/teaching-resources/teaching-secondary/lesson-plans/advanced-c1/ai-and-ethics-education",
+      "author": "British Council",
+      "level": 3
+    },
+    {
+      "title": "AI and Language Learning: Practice Conversation Skills - HumTech - UCLA",
+      "type": "Docs",
+      "url": "https://humtech.ucla.edu/instruction/ai-and-language-learning-practice-conversation-skills/",
+      "author": "UCLA",
+      "level": 2
+    },
+    {
+      "title": "AI in Language Learning  - HumTech - UCLA",
+      "type": "Article",
+      "url": "https://humtech.ucla.edu/instructional-support/ai-toolkit-for-the-humanities-classroom/ai-in-language-learning/",
+      "author": "UCLA",
+      "level": 2
+    },
+    {
+      "title": "From Prompt to Dialogue: Blackboard AI Conversation Role-plays in Languages – T&L Exchange",
+      "type": "Article",
+      "url": "https://sites.reading.ac.uk/t-and-l-exchange/2026/06/11/from-prompt-to-dialogue-blackboard-ai-conversation-role-plays-in-languages/",
+      "author": "University of Reading",
+      "level": 2
+    },
+    {
+      "title": "Assessing the Usability of ChatGPT for Formal English Language Learning",
+      "type": "Article",
+      "url": "https://www.mdpi.com/2254-9625/13/9/140",
+      "author": "European Journal of Investigation in Health, Psychology and Education",
+      "level": 3
+    },
+    {
+      "title": "ChatGPT: Initial Implications for Language Teaching and Learning | JALT Publications",
+      "type": "Article",
+      "url": "https://jalt-publications.org/articles/28349-chatgpt-initial-implications-language-teaching-and-learning",
+      "author": "JALT",
+      "level": 2
+    },
+    {
+      "title": "Incorporating AI in foreign language education: An investigation into ChatGPT’s effect on foreign language learners | Education and Information Technologies | Springer Nature Link",
+      "type": "Article",
+      "url": "https://link.springer.com/article/10.1007/s10639-024-12574-6",
+      "author": "Springer",
+      "level": 3
+    },
+    {
+      "title": "Can You Use ChatGPT to Practice Languages?",
+      "type": "Article",
+      "url": "https://blog.duolingo.com/chatbot-language-practice/",
+      "author": "Duolingo",
+      "level": 2
+    }
+  ]
+}

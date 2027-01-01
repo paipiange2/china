@@ -1,0 +1,4253 @@
+{
+  "skill": "MCP Servers & Workflow Automation",
+  "resources": [
+    {
+      "title": "Building Effective Agents (Anthropic)",
+      "type": "Docs",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "level": 1
+    },
+    {
+      "title": "MCP Reference Servers Repo",
+      "type": "Docs",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "level": 1
+    },
+    {
+      "title": "Design and build a production-ready AI agent | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-advancedC05",
+      "level": 1
+    },
+    {
+      "title": "MCP | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-advancedC01",
+      "level": 1
+    },
+    {
+      "title": "Information management and security | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-advancedC02",
+      "level": 1
+    },
+    {
+      "title": "Build & Sell n8n AI Agents (8+ Hour Course, No Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ey18PDiaAYI",
+      "level": 1
+    },
+    {
+      "title": "I Built the Ultimate Team of AI Agents in n8n With No Code (Free Template)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9FuNtfsnRNo",
+      "level": 1
+    },
+    {
+      "title": "n8n Tutorial – Zero to Hero Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UIf-SlmMays",
+      "level": 1
+    },
+    {
+      "title": "Zapier AI Tutorial for Beginners: Automation Made Simple 🟧",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JtdUgJGI_Oo",
+      "level": 1
+    },
+    {
+      "title": "Automate Your Life in 4 hours – Agent and Automation Zapier Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-leIp449qXA",
+      "level": 1
+    },
+    {
+      "title": "Zapier Actions Tool - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/tools/automation/zapieractionstool",
+      "level": 1
+    },
+    {
+      "title": "Context Engineering | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-advancedC03",
+      "level": 1
+    },
+    {
+      "title": "Tools and AI agent settings optimization | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-advancedC04",
+      "level": 1
+    },
+    {
+      "title": "Automation to AI Agents: Advanced Assessment | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-advancedC06",
+      "level": 1
+    },
+    {
+      "title": "Automation to AI Agents: Foundation | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/bundles/automation-to-ai-agents-foundation",
+      "level": 1
+    },
+    {
+      "title": "AI Fundamentals | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-foundationC01",
+      "level": 1
+    },
+    {
+      "title": "Mastering LLMs | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-foundationC02",
+      "level": 1
+    },
+    {
+      "title": "Using AI in Make | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-foundationC03",
+      "level": 1
+    },
+    {
+      "title": "AI Agents | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-foundationC04",
+      "level": 1
+    },
+    {
+      "title": "AI, AI Agents and Automation | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-foundationC05",
+      "level": 1
+    },
+    {
+      "title": "AI Agents in Make | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-foundationC06",
+      "level": 1
+    },
+    {
+      "title": "Automation to AI Agents:Foundation Assessment | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/ai-agents-foundationC07",
+      "level": 1
+    },
+    {
+      "title": "Data Stores & Data Structures | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/AdvancedC01",
+      "level": 1
+    },
+    {
+      "title": "API Calls with HTTP Modules | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/AdvancedC02",
+      "level": 1
+    },
+    {
+      "title": "Pagination - Retrieve All Data from APIs | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/AdvancedC03",
+      "level": 1
+    },
+    {
+      "title": "Work with Regular Expressions | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/AdvancedC04",
+      "level": 1
+    },
+    {
+      "title": "Advanced Webhooks | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/AdvancedC05",
+      "level": 1
+    },
+    {
+      "title": "Make Advanced Assessment | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/AdvancedC06",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Iterators & Array Aggregators | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/IntermediateC01",
+      "level": 1
+    },
+    {
+      "title": "Using get() and map() functions | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/IntermediateC02",
+      "level": 1
+    },
+    {
+      "title": "Introduction to HTTP | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/IntermediateC03",
+      "level": 1
+    },
+    {
+      "title": "What Are Webhooks? | Make Academy",
+      "type": "Course",
+      "url": "https://academy.make.com/courses/IntermediateC04",
+      "level": 1
+    },
+    {
+      "title": "N8N FULL COURSE 6 HOURS (Build & Sell AI Automations + Agents)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2GZ2SNXWK-c",
+      "level": 1
+    },
+    {
+      "title": "n8n Quick Start Tutorial: Build Your First Workflow [2025]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4cQWJViybAQ",
+      "level": 1
+    },
+    {
+      "title": "You NEED to Use n8n RIGHT NOW!! (Free, Local, Private)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ONgECvZNI3o",
+      "level": 1
+    },
+    {
+      "title": "Master n8n in 2 Hours: Complete Beginner’s Guide for 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AURnISajubk",
+      "level": 1
+    },
+    {
+      "title": "n8n Masterclass: Build AI Agents & Automate Workflows (Beginner to Pro)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZHH3sr234zY",
+      "level": 1
+    },
+    {
+      "title": "n8n Course for Beginners – Build Complex Workflows & Master AI Integration",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GIZzRGYpCbM",
+      "level": 1
+    },
+    {
+      "title": "How I'd Teach a 10 Year Old to Build AI Agents (No Code, n8n)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6DLZK7XDOGo",
+      "level": 1
+    },
+    {
+      "title": "n8n Tutorial for Beginners - Build Your First Free AI Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dpoMEcXjVH8",
+      "level": 1
+    },
+    {
+      "title": "How I Built JARVIS with No Code (Tutorial w/ Lovable, ElevenLabs, n8n)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KUvSzvFeZls",
+      "level": 1
+    },
+    {
+      "title": "I Built an AI Content Agent With N8N and Claude (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m9iaJNJE2-M",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Personal Assistant AI Agent in n8n (Step-by-Step, No Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZP4fjVWKt2w",
+      "level": 1
+    },
+    {
+      "title": "How To Connect WhatsApp to N8N (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LekI91ISf_8",
+      "level": 1
+    },
+    {
+      "title": "Step-by-Step Tutorial: Create a RAG Chatbot with n8n AI Agents in MINUTES",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UeFi5oV9UpY",
+      "level": 1
+    },
+    {
+      "title": "Locally Host n8n AI Agents for FREE (step by step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F1psr8uFwUU",
+      "level": 1
+    },
+    {
+      "title": "Build ANYTHING with Claude Code & n8n (Beginner's Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OCO3aq3G0mk",
+      "level": 1
+    },
+    {
+      "title": "Reclaim Your Time – Master Automation with Zapier",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/reclaim-your-time-master-automation-with-zapier/",
+      "level": 1
+    },
+    {
+      "title": "Customer Stories | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/erewhon-ai-automation-builder/",
+      "level": 1
+    },
+    {
+      "title": "Learn Zapier in 7 minutes: Business & Personal Automation Tutorial For Beginners (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lD8Llq2heis",
+      "level": 1
+    },
+    {
+      "title": "Create Your AI Social Media Agent in MINUTES! Zapier Agent Tutorial - Build AI Employees w/No Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2r4QNDuzOGQ",
+      "level": 1
+    },
+    {
+      "title": "Zapier Tutorial for Beginners - What is Zapier and How to Use It",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sLP86r_kqR4",
+      "level": 1
+    },
+    {
+      "title": "Automate Everything with Zapier AI Agents (Step-by-Step Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=avQMU1yJkyY",
+      "level": 1
+    },
+    {
+      "title": "Zapier Course: From Beginner To Pro In 1 Hour",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AXN0UYQEwi0",
+      "level": 1
+    },
+    {
+      "title": "How to Use Zapier Next Gen Zaps (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3D_oZSUFhzI",
+      "level": 1
+    },
+    {
+      "title": "AI Automation Full Course 2027 [21 Hours] | n8n, Zapier, Copilot & Claude AI Agents | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i6VpVo-IyGY",
+      "level": 1
+    },
+    {
+      "title": "Supercharge Your Sales: Zapier Agents Full Tutorial (AI Use Cases)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dauD92CUT18",
+      "level": 1
+    },
+    {
+      "title": "How to create a no-code app using popular tools and Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/create-no-code-app-with-zapier/",
+      "level": 1
+    },
+    {
+      "title": "How to use an API: Guide for beginners | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/how-to-use-api/",
+      "level": 1
+    },
+    {
+      "title": "How to learn a new skill: A step-by-step guide | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/learning-new-skills/",
+      "level": 1
+    },
+    {
+      "title": "No-code automation: A guide to building workflows | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/no-code-automation/",
+      "level": 1
+    },
+    {
+      "title": "6 ways to automate your no-code app builder | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/automate-no-code-app-builder/",
+      "level": 1
+    },
+    {
+      "title": "How to Use Gemini: A Detailed Beginner's Guide | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/how-to-use-google-gemini/",
+      "level": 1
+    },
+    {
+      "title": "A step-by-step guide to competitive market analysis | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/competitive-market-analysis/",
+      "level": 1
+    },
+    {
+      "title": "How to download from GitHub: 3 ways for beginners | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/how-to-download-from-github/",
+      "level": 1
+    },
+    {
+      "title": "How to use Canva: A beginner's guide | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/how-to-use-canva/",
+      "level": 1
+    },
+    {
+      "title": "Zapier Tutorial For Beginners 2027 | Learn Zapier AI Automation | Zapier AI Workflows | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1rgqDC8dbCU",
+      "level": 1
+    },
+    {
+      "title": "Zapier AI Tutorial For Beginners 2026 | What Is Zapier? | Zapier Automation | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0QNGZsYqqg0",
+      "level": 1
+    },
+    {
+      "title": "Automation to AI Agents: Advanced",
+      "type": "Course",
+      "url": "https://academy.make.com/bundles/automation-to-ai-agents-advanced-builder",
+      "level": 1
+    },
+    {
+      "title": "You’re Not Behind (Yet): How to Build Your First AI Agent (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bm84BAtOfQw",
+      "level": 1
+    },
+    {
+      "title": "here’s a short grok bot guide on how i create high quality bots and manage my team. ask @bot to read this post and help you improve your team! • add dr eggbot to your team! he’s my bot designer that i",
+      "type": "X",
+      "url": "https://x.com/poteto/status/2116576229319233596",
+      "level": 1
+    },
+    {
+      "title": "Flowise AI Tutorial #1 - Introduction & Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tD6fwQyUIJE",
+      "level": 1
+    },
+    {
+      "title": "Build a Dify Agent - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/new-agent/build",
+      "level": 1
+    },
+    {
+      "title": "Build a Custom Knowledge Base - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/knowledge/knowledge-pipeline/readme",
+      "level": 1
+    },
+    {
+      "title": "Context Engineering",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/context-engineering",
+      "level": 1
+    },
+    {
+      "title": "A2A: The Agent2Agent Protocol",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/a2a-the-agent2agent-protocol",
+      "level": 1
+    },
+    {
+      "title": "Document AI: From OCR to Agentic Doc Extraction",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/document-ai-from-ocr-to-agentic-doc-extraction",
+      "level": 1
+    },
+    {
+      "title": "DSPy: Build and Optimize Agentic Apps",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/dspy-build-optimize-agentic-apps",
+      "level": 1
+    },
+    {
+      "title": "Generative AI with LLMs (DeepLearning.AI + AWS)",
+      "type": "Course",
+      "url": "https://www.coursera.org/learn/generative-ai-with-llms",
+      "level": 1
+    },
+    {
+      "title": "How to Build an AI Agent with Microsoft 365 Copilot (No Code Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Iz3ul6hSeTs",
+      "level": 1
+    },
+    {
+      "title": "Template - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/nodes/template",
+      "level": 1
+    },
+    {
+      "title": "Lesson 9: Layout Designer (Template) - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/learn/tutorials/workflow-101/lesson-09",
+      "level": 1
+    },
+    {
+      "title": "No-code agents with LangSmith Fleet - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/fleet",
+      "level": 1
+    },
+    {
+      "title": "Make Foundation",
+      "type": "Course",
+      "url": "https://academy.make.com/bundles/foundation",
+      "level": 1
+    },
+    {
+      "title": "Make Basics",
+      "type": "Course",
+      "url": "https://academy.make.com/bundles/make-basics",
+      "level": 1
+    },
+    {
+      "title": "Make Intermediate",
+      "type": "Course",
+      "url": "https://academy.make.com/bundles/make-intermediate",
+      "level": 1
+    },
+    {
+      "title": "Make Advanced",
+      "type": "Course",
+      "url": "https://academy.make.com/bundles/make-advanced",
+      "level": 1
+    },
+    {
+      "title": "Knowledge Graphs for AI Agent API Discovery",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/knowledge-graphs-for-ai-agent-api-discovery",
+      "level": 1
+    },
+    {
+      "title": "Agentic Knowledge Graph Construction",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/agentic-knowledge-graph-construction",
+      "level": 1
+    },
+    {
+      "title": "Claude Code: A Highly Agentic Coding Assistant",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/claude-code-a-highly-agentic-coding-assistant",
+      "level": 1
+    },
+    {
+      "title": "Pydantic for LLM Workflows",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/pydantic-for-llm-workflows",
+      "level": 1
+    },
+    {
+      "title": "AI for Everyone",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/ai-for-everyone",
+      "level": 1
+    },
+    {
+      "title": "Getting Structured LLM Output",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/getting-structured-llm-output",
+      "level": 1
+    },
+    {
+      "title": "Generative AI for Everyone",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/generative-ai-for-everyone",
+      "level": 1
+    },
+    {
+      "title": "Event-Driven Agentic Document Workflows",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/event-driven-agentic-document-workflows",
+      "level": 1
+    },
+    {
+      "title": "App Toolkit - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/additional-features",
+      "level": 1
+    },
+    {
+      "title": "Agent - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/agent",
+      "level": 1
+    },
+    {
+      "title": "Chatbot - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/chatbot",
+      "level": 1
+    },
+    {
+      "title": "Go to Anything - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/goto-anything",
+      "level": 1
+    },
+    {
+      "title": "Wrap Your Agent in an A2A Endpoint - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/new-agent/a2a-endpoint-example",
+      "level": 1
+    },
+    {
+      "title": "Connect an External Agent - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/new-agent/external-agents",
+      "level": 1
+    },
+    {
+      "title": "Prepare Your Agent for Dify - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/new-agent/prepare-external-agents",
+      "level": 1
+    },
+    {
+      "title": "Orchestration Logic - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/orchestrate-node",
+      "level": 1
+    },
+    {
+      "title": "Handle Errors - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/predefined-error-handling-logic",
+      "level": 1
+    },
+    {
+      "title": "Hotkeys - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/shortcut-key",
+      "level": 1
+    },
+    {
+      "title": "Snippets - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/snippet",
+      "level": 1
+    },
+    {
+      "title": "Text Generator - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/text-generator",
+      "level": 1
+    },
+    {
+      "title": "Version Control - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/version-control",
+      "level": 1
+    },
+    {
+      "title": "Workflow & Chatflow - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/workflow-chatflow",
+      "level": 1
+    },
+    {
+      "title": "Collaborate with Teammates - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/build/workflow-collaboration",
+      "level": 1
+    },
+    {
+      "title": "Run History - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/debug/history-and-logs",
+      "level": 1
+    },
+    {
+      "title": "Single Node - Dify Docs",
+      "type": "Docs",
+      "url": "https://docs.dify.ai/en/cloud/use-dify/debug/step-run",
+      "level": 1
+    },
+    {
+      "title": "Welcome to the 🤗 Model Context Protocol (MCP) Course · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/mcp-course",
+      "level": 1
+    },
+    {
+      "title": "Build AI Apps with MCP Server: Working with Box Files",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/build-ai-apps-with-mcp-server-working-with-box-files",
+      "level": 1
+    },
+    {
+      "title": "MCP: Build Rich-Context AI Apps with Anthropic",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic",
+      "level": 1
+    },
+    {
+      "title": "MCP vs API: Simplifying AI Agent Integration with External Data",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7j1t3UZA1TY",
+      "level": 1
+    },
+    {
+      "title": "Model Context Protocol (MCP) Explained for Beginners: AI Flight Booking Demo!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E2DEHOEbzks",
+      "level": 1
+    },
+    {
+      "title": "Model Context Protocol Clearly Explained | MCP Beyond the Hype",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tzrwxLNHtRY",
+      "level": 1
+    },
+    {
+      "title": "Full Course (Lessons 1-11) MCP for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VfZlglOWWZw",
+      "level": 1
+    },
+    {
+      "title": "How to build an AI Agent and MCP Server (step-by-step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wBnnA8aIxUs",
+      "level": 1
+    },
+    {
+      "title": "Intro to MCP Servers – Model Context Protocol with Python Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DosHnyq78xY",
+      "level": 1
+    },
+    {
+      "title": "Learn Model Context Protocol (MCP) Security",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/learn-model-context-protocol-mcp-security/",
+      "level": 1
+    },
+    {
+      "title": "How to Give an AI Agent Safe Access to an Internal API with MCP",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-give-ai-agent-safe-access-internal-api-mcp/",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Scholarship Research MCP Server with Node.js, Express, and MongoDB",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-scholarship-research-mcp-server-with-node-js-express-and-mongodb/",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Privacy-First Medical Image De-Identification Agent with Claude and MCP",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/build-a-privacy-first-medical-image-de-identification-agent/",
+      "level": 1
+    },
+    {
+      "title": "How to Build Your Own MCP Server and Publish Your ChatGPT App with Supabase Auth and DigitalOcean",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-your-own-mcp-server-and-publish-your-chatgpt-app/",
+      "level": 1
+    },
+    {
+      "title": "How to Build an MCP Server with FastMCP for Your Local AI Agent",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/build-an-mcp-server-with-fastmcp-for-local-ai-agent/",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Market Research Copilot with MCP and Python [Full Handbook]",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-market-research-copilot-with-mcp-and-python-handbook/",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Multi-Agent AI System with LangGraph, MCP, and A2A [Full Book]",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-multi-agent-ai-system-with-langgraph-mcp-and-a2a-full-book/",
+      "level": 1
+    },
+    {
+      "title": "How to Build an Agentic Terminal Workflow with GitHub Copilot CLI and MCP Servers",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-agentic-terminal-workflow-with-github-copilot-cli-and-mcp-servers/",
+      "level": 1
+    },
+    {
+      "title": "How to Use the Model Context Protocol to Build a Personal Financial Assistant",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-use-mcp-to-build-a-personal-financial-assistant/",
+      "level": 1
+    },
+    {
+      "title": "How to Build an MCP Server with Python, Docker, and Claude Code",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-mcp-server-with-python-docker-and-claude-code/",
+      "level": 1
+    },
+    {
+      "title": "How to Build MCP Servers for Your Internal Data",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-mcp-servers-for-your-internal-data/",
+      "level": 1
+    },
+    {
+      "title": "Build Anything With a CUSTOM MCP Server - Python Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-8k9lGpGQ6g",
+      "level": 1
+    },
+    {
+      "title": "How to Build an MCP Server for LLM Agents: Simplify AI Integration",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EyYJI8TPIj8",
+      "level": 1
+    },
+    {
+      "title": "💥🛠️Build a web search chatbot with GPT-4o and MCP Brave Search",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/3189-build-a-web-search-chatbot-with-gpt-4o-and-mcp-brave-search/",
+      "level": 1
+    },
+    {
+      "title": "Cloudflare Agents SDK Docs",
+      "type": "Docs",
+      "url": "https://developers.cloudflare.com/agents/",
+      "level": 1
+    },
+    {
+      "title": "n8n Self-Hosted Workflow Repo",
+      "type": "Docs",
+      "url": "https://github.com/n8n-io/n8n",
+      "level": 1
+    },
+    {
+      "title": "Salesforce Full Course - Learn Salesforce in 9 Hours | Salesforce Training Videos | Edureka",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I3Dk3i4GpU8",
+      "level": 1
+    },
+    {
+      "title": "Grok Bot Memory Engineering: How One Agent Learns With a Team",
+      "type": "X",
+      "url": "https://x.com/0xwhrrari/status/2107093781807775896",
+      "level": 1
+    },
+    {
+      "title": "Regression forecasting: Step-by-step guide for sales teams",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/regression-analysis-to-forecast-sales",
+      "level": 1
+    },
+    {
+      "title": "Sales appointment setting: How to get appointments in sales (step-by-step)",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-get-an-appointment-with-anyone-in-3-steps",
+      "level": 1
+    },
+    {
+      "title": "Salesforce CRM Full Training Tutorial For Beginners | 2022",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jHzIGGU-Ph0",
+      "level": 1
+    },
+    {
+      "title": "Salesforce Training Videos For Beginners - 1 | Salesforce Administrator Training | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7K42geizQCI",
+      "level": 1
+    },
+    {
+      "title": "AI Customer Support On WhatsApp (Easy Setup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bFG9XuFY4Qs",
+      "level": 1
+    },
+    {
+      "title": "Build Your First AI Agent in 10 Minutes — No Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7ReHiROdPbE",
+      "level": 1
+    },
+    {
+      "title": "How to Get SO Many Customers with AI it feels ILLEGAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5hZCTc_mwOg",
+      "level": 1
+    },
+    {
+      "title": "Salesforce Full Course | Salesforce Tutorial | Salesforce Training | Edureka",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=22aj-5Pbev4",
+      "level": 1
+    },
+    {
+      "title": "Build a 1-Person Business with AI Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY",
+      "level": 1
+    },
+    {
+      "title": "Anthropic’s CEO: How to Build a 1 Person Business with Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QDsenEcAJIk",
+      "level": 1
+    },
+    {
+      "title": "What Is CRM? | Introduction To CRM Software| CRM Projects For Beginners | CRM 2022 | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sQD7kaZ5h0s",
+      "level": 1
+    },
+    {
+      "title": "What is Salesforce? | Salesforce in 7 Minutes | Introduction to Salesforce | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EfK0SURQ8X0",
+      "level": 1
+    },
+    {
+      "title": "Watch This To Generate 1000s of Leads (In Any Niche)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mst4hreQYl0",
+      "level": 1
+    },
+    {
+      "title": "How to Identify Gatekeepers, Decision-Makers, Influencers, & Blockers",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/identify-sales-prospects-influencers-decision-makers-ht",
+      "level": 1
+    },
+    {
+      "title": "8 effective sales prospecting email templates that people will want to open",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-prospecting-email-templates-you-can-start-using-today",
+      "level": 1
+    },
+    {
+      "title": "How to Leverage Segmentation to Boost Cold Emailing",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/segmentation-for-cold-emailing",
+      "level": 1
+    },
+    {
+      "title": "How To Convert Customers With Cold Emails | Startup School",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7Kh_fpxP1yY",
+      "level": 1
+    },
+    {
+      "title": "Outreach vs. Salesloft: Which sales platform improves team productivity?",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/outreach-vs-salesloft",
+      "level": 1
+    },
+    {
+      "title": "AI in CRMs explained: Features, use cases, and ROI",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-solves-crm-problems-hubspot",
+      "level": 1
+    },
+    {
+      "title": "CRM migration checklist: A step-by-step guide for enterprise teams",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/crm-migration-checklist-salesforce-dynamics",
+      "level": 1
+    },
+    {
+      "title": "How to migrate from Salesforce to HubSpot step by step",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/migrate-sales-pipeline-salesforce-hubspot",
+      "level": 1
+    },
+    {
+      "title": "How To Set Up HubSpot CRM For Small Business | Step-by-Step Tutorial (2024)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IFsMUH1sCrI",
+      "level": 1
+    },
+    {
+      "title": "SDR automation: How to build an inbound qualification workflow in a CRM",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sdr-automation",
+      "level": 1
+    },
+    {
+      "title": "How to build a business case for CRM",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-build-a-business-case-for-crm-infographic",
+      "level": 1
+    },
+    {
+      "title": "How to use LinkedIn automation in HubSpot sequences",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/linkedin-automation",
+      "level": 1
+    },
+    {
+      "title": "CRM migration guide: Steps, data, and team alignment",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/crm-migration-guide",
+      "level": 1
+    },
+    {
+      "title": "HubSpot’s Sales Hub pricing guide — essential features for every rep",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/hubspot-sales-hub-pricing",
+      "level": 1
+    },
+    {
+      "title": "How to create, clone, and share CRM saved views in HubSpot",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-create-and-share-crm-saved-views",
+      "level": 1
+    },
+    {
+      "title": "How to prepare your CRM data for AI agents",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/crm-data-for-ai-agents",
+      "level": 1
+    },
+    {
+      "title": "Sales automation after CRM migration: A RevOps setup guide",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-automation-after-crm-migration",
+      "level": 1
+    },
+    {
+      "title": "Sales pipeline visibility problems (and how to fix them)",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-visibility",
+      "level": 1
+    },
+    {
+      "title": "How to use HubSpot AI notetaker across your sales team",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-use-hubspot-ai-notetaker",
+      "level": 1
+    },
+    {
+      "title": "How to create email templates in HubSpot that still sound personal",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-create-sales-email-templates",
+      "level": 1
+    },
+    {
+      "title": "11 CRMs that now offer AI (and how to make the most of them)",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/crm-with-ai",
+      "level": 1
+    },
+    {
+      "title": "CRM implementation: An 8-step practical guide (+ examples and practitioner advice)",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/crm-strategy",
+      "level": 1
+    },
+    {
+      "title": "CRM buyer’s guide: How to choose the right platform",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/crm-buying-guide",
+      "level": 1
+    },
+    {
+      "title": "Sales KPIs in HubSpot: How to build a reporting stack",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/track-sales-kpis-hubspot-after-crm-migration",
+      "level": 1
+    },
+    {
+      "title": "14 Things Salespeople Must Know Before Calling a Prospect [Checklist]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/things-salespeople-must-know-before-calling-a-prospect",
+      "level": 1
+    },
+    {
+      "title": "Detecting bias in AI prospecting models: A how-to for sales leaders",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/bias-in-ai-prospecting-models",
+      "level": 1
+    },
+    {
+      "title": "How to Find Leads Online",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-salespeople-can-generate-their-own-leads",
+      "level": 1
+    },
+    {
+      "title": "Inbound sales: How to sell the way prospects buy",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/inbound-sales-transforming-the-way-you-sell",
+      "level": 1
+    },
+    {
+      "title": "How AI helps with sales prospecting [+ new data and ChatGPT prompt templates for sales pros]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-sales-prospecting",
+      "level": 1
+    },
+    {
+      "title": "Targeted prospecting: A 3-step guide beyond spray-and-pray outreach",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/targeted-sales-prospecting-guide",
+      "level": 1
+    },
+    {
+      "title": "Lead vs. prospect vs. sales opportunity: How to move from one to another?",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/criteria-to-upgrade-a-lead-to-an-opportunity-and-theyre-not-what-you-think",
+      "level": 1
+    },
+    {
+      "title": "How to Write InMail Messages to Recruiters on LinkedIn [Samples + Templates]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-craft-an-inmail-that-gets-results",
+      "level": 1
+    },
+    {
+      "title": "30 sales call tips: How to start conversations so prospects don’t hang up on you",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-start-a-sales-call",
+      "level": 1
+    },
+    {
+      "title": "Lead generation funnels: A complete guide for growing sales & marketing teams",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/lead-generation-funnels-a-complete-guide-for-growing-sales-marketing-teams",
+      "level": 1
+    },
+    {
+      "title": "Sales workflow automation: How to build sequences that convert prospects faster",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-workflow-automation",
+      "level": 1
+    },
+    {
+      "title": "Lead routing: How to precisely implement and route key prospects",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/lead-routing",
+      "level": 1
+    },
+    {
+      "title": "Prospecting: How to improve your lead management process",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/improve-lead-management-process-hubspot",
+      "level": 1
+    },
+    {
+      "title": "How to build a prospecting strategy from scratch",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/prospecting-strategy",
+      "level": 1
+    },
+    {
+      "title": "LinkedIn Sales Navigator is Powerful (When you know how to use it)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zdRNIsWNjko",
+      "level": 1
+    },
+    {
+      "title": "AI vs traditional prospecting: When AI beats manual outreach (& when it doesn",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-vs-traditional-prospecting",
+      "level": 1
+    },
+    {
+      "title": "32 sales tools to improve productivity and convert more prospects",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/b2b-sales-tools",
+      "level": 1
+    },
+    {
+      "title": "Personalization in AI prospecting: What actually works",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/personalization-in-ai-prospecting",
+      "level": 1
+    },
+    {
+      "title": "Is Cold Calling Dead? 17 New Prospecting Strategies Salespeople Should Use",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/lead-generation-alternatives-to-cold-calling",
+      "level": 1
+    },
+    {
+      "title": "I tested 6 AI cold email generators, here’s what I found",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-cold-email",
+      "level": 1
+    },
+    {
+      "title": "The New Way of Cold Emailing in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h8u840Wm-BI",
+      "level": 1
+    },
+    {
+      "title": "How to Structure a Sales Outreach Strategy That Delivers Results",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/b2b-outreach-strategy-for-startups",
+      "level": 1
+    },
+    {
+      "title": "I sent 10,000,000 cold emails and learned this",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CMndL5hNDbw",
+      "level": 1
+    },
+    {
+      "title": "Full Instantly.ai Tutorial 2025 (Best Cold Email Software)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tVhslsVNOf4",
+      "level": 1
+    },
+    {
+      "title": "SpaceX AI just published a free 2h45 course on running a company with bots instead of headcount Everything is in one link 👇 3:41 - steal her 6-bot GTM stack 7:58 - cold emails that actually book meeti",
+      "type": "X",
+      "url": "https://x.com/spectnfa/status/2099895837492953461",
+      "level": 1
+    },
+    {
+      "title": "Warm Calling: 15 Actionable Tips to Power Up Your Sales Outreach",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/warm-calling-tips",
+      "level": 1
+    },
+    {
+      "title": "The Ins & Outs of Cold Emailing That Delivers Results",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-write-a-cold-email-that-will-actually-get-a-response",
+      "level": 1
+    },
+    {
+      "title": "Her Cold Email Strategy Has a 43% OPEN RATE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ydsMxs2yeos",
+      "level": 1
+    },
+    {
+      "title": "The NEW Rules of Cold Email (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ODz88chZHsY",
+      "level": 1
+    },
+    {
+      "title": "The BEST Cold Email Tutorial For Beginners in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3zJ7Y9lpdjA",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide to Cold Email Marketing in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c9WCcD4fH6c",
+      "level": 1
+    },
+    {
+      "title": "Advanced Cold Email Masterclass in 20 minutes | Client hunting Course 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_RU4PJ1Cjgw",
+      "level": 1
+    },
+    {
+      "title": "Cold Emailing - Advanced Hacks Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nm1W-GUXA2g",
+      "level": 1
+    },
+    {
+      "title": "What Sales Reps Get Wrong When Leveraging AI for Sales Outreach",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-outreach-mistakes",
+      "level": 1
+    },
+    {
+      "title": "Make sales outreach easy with Kixie | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/sales-outreach-with-kixie/",
+      "level": 1
+    },
+    {
+      "title": "How To Use Smartlead.ai 2026 - Full Cold Email Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_iGjRSCPXuA",
+      "level": 1
+    },
+    {
+      "title": "How I Send 568,000+ Cold Emails Per Day (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M66YQuHFI6w",
+      "level": 1
+    },
+    {
+      "title": "Cold Email Masterclass for 2027 (Full 2+ Hour Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TtJ-Ss3Mezw",
+      "level": 1
+    },
+    {
+      "title": "AI for sales call prep: A step-by-step workflow",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-sales-call-prep",
+      "level": 1
+    },
+    {
+      "title": "AI context explained: From customer data to smarter AI",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-context",
+      "level": 1
+    },
+    {
+      "title": "How to close a sale: 18 techniques & why they work",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-closing-techniques-and-why-they-work",
+      "level": 1
+    },
+    {
+      "title": "Sales demo environments: How to use them to close more deals",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-demo-environments",
+      "level": 1
+    },
+    {
+      "title": "How to train your SDR team, according to sales leaders",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sdr-training",
+      "level": 1
+    },
+    {
+      "title": "How to Get Started With AI in Accounting",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-for-accounting",
+      "level": 1
+    },
+    {
+      "title": "How to start a business: A startup playbook for entrepreneurs [template]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-start-a-business",
+      "level": 1
+    },
+    {
+      "title": "How to Write a Business Proposal [Examples + Template]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-write-business-proposal",
+      "level": 1
+    },
+    {
+      "title": "Sales content management platforms: Our favorite picks for 2026",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-content-management-platform",
+      "level": 1
+    },
+    {
+      "title": "How to Create a $32,000 AI Chatbot in 18 Minutes (No-Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UfrPhJJMUWg",
+      "level": 1
+    },
+    {
+      "title": "Sales Managers Explain How to Beat the Winter Slump & Close More Deals",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/holiday-sales-closing-techniques",
+      "level": 1
+    },
+    {
+      "title": "From Inbox to Close: How I Use Video to Accelerate Sales [+ Script Templates]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/video-in-sales",
+      "level": 1
+    },
+    {
+      "title": "Objection handling: 44 common sales objections & how to respond",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/handling-common-sales-objections",
+      "level": 1
+    },
+    {
+      "title": "AI in demand forecasting: How to improve accuracy and cut costs",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-demand-forecasting",
+      "level": 1
+    },
+    {
+      "title": "How to create an AI knowledge base that actually works [expert insights]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/ai-knowledge-base",
+      "level": 1
+    },
+    {
+      "title": "Build and Deploy a RAG Chatbot with JavaScript, LangChain.js, Next.js, Vercel, OpenAI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d-VKYF4Zow0",
+      "level": 1
+    },
+    {
+      "title": "It",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/always-be-closing-is-dead-how-to-always-be-helping-in-2015",
+      "level": 1
+    },
+    {
+      "title": "The best time to make a sales call",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/best-time-to-make-a-sales-call",
+      "level": 1
+    },
+    {
+      "title": "13 of the best sales automation tools to close more deals",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-automation-tools",
+      "level": 1
+    },
+    {
+      "title": "The nature, necessity, and benefits of sales call reporting",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-call-reports",
+      "level": 1
+    },
+    {
+      "title": "How and why sales intelligence will help you close more deals",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/use-sales-intelligence",
+      "level": 1
+    },
+    {
+      "title": "The benefits of AI cold calling [+ tips and best practices]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-cold-calling",
+      "level": 1
+    },
+    {
+      "title": "Average close rate for sales in 2026",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/new-sales-close-rate-industry-benchmarks-how-does-your-close-rate-compare",
+      "level": 1
+    },
+    {
+      "title": "AI sales sequences: Best practices for B2B teams in 2027",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-sequence",
+      "level": 1
+    },
+    {
+      "title": "8 AI scheduling assistants & how they help teams level up",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-scheduling-assistant",
+      "level": 1
+    },
+    {
+      "title": "AI pricing strategies: Proven methods to drive revenue growth for artificial intelligence offerings",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-pricing-strategy",
+      "level": 1
+    },
+    {
+      "title": "AI forecasting techniques: How they work, models, and challenges",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-forecasting-techniques",
+      "level": 1
+    },
+    {
+      "title": "AI Business Strategy: A New Opportunity or a Risky Bet? Here’s My Take",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-business-strategy",
+      "level": 1
+    },
+    {
+      "title": "AI for Entrepreneurs: 5 Ways AI is Transforming Business",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-for-entrepreneurs",
+      "level": 1
+    },
+    {
+      "title": "Inside the world of AI BDRs — can AI replace human business development representatives?",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-bdr",
+      "level": 1
+    },
+    {
+      "title": "AI SDRs: What they solve and when your team needs them",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-sdr",
+      "level": 1
+    },
+    {
+      "title": "Best AI meeting assistants that actually drive ROI for B2B teams",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-meeting-assistant",
+      "level": 1
+    },
+    {
+      "title": "A deep dive into AI sales agents — here’s what the landscape looks like today​",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-sales-agents",
+      "level": 1
+    },
+    {
+      "title": "The most helpful AI agents for small businesses, according to business owners",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-agents-small-businesses",
+      "level": 1
+    },
+    {
+      "title": "AI Agents for Business – Here’s What They Mean for Professionals Today​",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-agents-for-business",
+      "level": 1
+    },
+    {
+      "title": "How AI can help forecast your budget — Tips and tricks you need to know",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-budgeting-and-forecasting",
+      "level": 1
+    },
+    {
+      "title": "AI Payments — How Brands are Already Using AI in Commerce [+Examples]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-payments",
+      "level": 1
+    },
+    {
+      "title": "AI sales assistant software: Best tools for sales teams",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-sales-assistant",
+      "level": 1
+    },
+    {
+      "title": "I tested the best AI presentation makers to sway your audience and save you time",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/best-ai-presentation-maker",
+      "level": 1
+    },
+    {
+      "title": "My ultimate Q4 sales playbook: Real-life tactics to help you win in the final quarter",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-playbook",
+      "level": 1
+    },
+    {
+      "title": "5 Crucial Things to Do in the First 10 Minutes of Every Sales Presentation",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/beginning-of-sales-presentation",
+      "level": 1
+    },
+    {
+      "title": "My playbook for crafting a customer experience strategy that actually works",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/customer-experience-strategy",
+      "level": 1
+    },
+    {
+      "title": "The best conversational AI tools for sales",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/conversational-ai-for-sales",
+      "level": 1
+    },
+    {
+      "title": "Create a LOCAL Python AI Chatbot In Minutes Using Ollama",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d0o89z134CQ",
+      "level": 1
+    },
+    {
+      "title": "How to use AI to close more sales",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-sales-closing",
+      "level": 1
+    },
+    {
+      "title": "How to End an Email: 32 Email Closing Lines For Any Situation",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/powerful-email-closing-lines",
+      "level": 1
+    },
+    {
+      "title": "How to end a sales email: Closing statements & tips from a quota-carrying salesperson",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-end-a-sales-email",
+      "level": 1
+    },
+    {
+      "title": "10 Types of Sales Calls: What to Know and How to Use Them",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/types-of-sales-calls",
+      "level": 1
+    },
+    {
+      "title": "Sales Pros Say This Tool is Key to Driving Sales: How to Close More Deals With It [Data]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/important-sales-tool",
+      "level": 1
+    },
+    {
+      "title": "Cold calling: What it is & how to do it right",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-cold-call",
+      "level": 1
+    },
+    {
+      "title": "How to Conduct Closing Calls, Why They Matter, & How to Follow Them",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-prep-for-a-closing-call",
+      "level": 1
+    },
+    {
+      "title": "How to Become an AI Entrepreneur in 2025 — My Tips From Working With an AI Offering That Went Viral",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-entrepreneur",
+      "level": 1
+    },
+    {
+      "title": "How AI Is Transforming Cash Flow Forecasting: A Guide for Business Owners",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-cash-flow-forecasting",
+      "level": 1
+    },
+    {
+      "title": "How to (Almost) Predict the Future With AI Financial Forecasting",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-financial-forecasting",
+      "level": 1
+    },
+    {
+      "title": "How to Build A Sales Enablement Framework",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-enablement-framework",
+      "level": 1
+    },
+    {
+      "title": "How to Write a Consulting Proposal [Templates & Examples]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-write-consulting-proposal",
+      "level": 1
+    },
+    {
+      "title": "What Does a Sales Enablement Professional Do? [+ Template Job Description]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/what-does-a-sales-enablement-professional-do-template-job-description",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Business Presentation in 7 Easy Steps [Free Business Presentation Templates]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-presentation-titles-excerpt",
+      "level": 1
+    },
+    {
+      "title": "How to Handle Customer Complaints Over the Phone, Live Chat, & Social Media",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/customer-complaints-on-social-media",
+      "level": 1
+    },
+    {
+      "title": "Cold Calling For Beginners: A Step-by-Step Guide To Book Sales Meetings",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4OweikRF7bg",
+      "level": 1
+    },
+    {
+      "title": "How to Add an AI Chatbot 🤖 to WordPress in Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2lD2-twSyGs",
+      "level": 1
+    },
+    {
+      "title": "Build a Free AI Chatbot in Minutes (No Coding Required)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3vWIfCpwlEA",
+      "level": 1
+    },
+    {
+      "title": "Benefits of Sales Enablement",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/benefits-of-sales-enablement",
+      "level": 1
+    },
+    {
+      "title": "Why your sales enablement content needs real-world credibility [new data]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-enablement-content-credibility",
+      "level": 1
+    },
+    {
+      "title": "8 Examples of Good and Bad Sales Content",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-content",
+      "level": 1
+    },
+    {
+      "title": "I Discovered 68 of the Best Sales Enablement Tools",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-tools-to-help-close-deals-list",
+      "level": 1
+    },
+    {
+      "title": "B2B Sales Enablement: 4 Steps to Implement a Strategy and Why You Should",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/b2b-sales-enablement",
+      "level": 1
+    },
+    {
+      "title": "Sales playbook automation for companies with 3+ product lines and vertical-specific messaging",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-playbook-automation",
+      "level": 1
+    },
+    {
+      "title": "A Look at How Live Chat Software Can Support Sales",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/live-chat-sales",
+      "level": 1
+    },
+    {
+      "title": "How to Write a Proposal: The Last Guide You",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-to-write-a-proposal",
+      "level": 1
+    },
+    {
+      "title": "Add ChatGPT To Your Website In Minutes (n8n AI Chatbot)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4VD-6dFQJsk",
+      "level": 1
+    },
+    {
+      "title": "Build an AI Chatbot with Python | Start-to-finish beginner friendly project walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9REJ66cRlCM",
+      "level": 1
+    },
+    {
+      "title": "Your customer support automation playbook | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/automation-for-customer-support-teams/",
+      "level": 1
+    },
+    {
+      "title": "5 Steps to Telling a Better Story in Your Next Sales Presentation",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/storytelling-in-sales-netflix-worthy-narrative",
+      "level": 1
+    },
+    {
+      "title": "18 Sales Presentation Mistakes to Avoid at All Costs",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-presentation-mistakes-to-avoid",
+      "level": 1
+    },
+    {
+      "title": "Customer onboarding checklist: A complete guide",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/customer-onboarding-checklist",
+      "level": 1
+    },
+    {
+      "title": "How Experts Use AI for Customer Feedback Analysis and What They’ve Learned",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/ai-customer-feedback-analysis",
+      "level": 1
+    },
+    {
+      "title": "Sales metrics: What to track, how to track, & why [expert tips]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-metrics",
+      "level": 1
+    },
+    {
+      "title": "AI call analytics software: How to choose the right tool for your team",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-call-analytics-software",
+      "level": 1
+    },
+    {
+      "title": "6 Tips to Keep Your Voice in Peak Condition For Public Speaking",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/tips-to-keep-your-voice-in-peak-condition-for-public-speaking",
+      "level": 1
+    },
+    {
+      "title": "AI Receptionist Business: $0 to $10K/mo (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UK52c72noOk",
+      "level": 1
+    },
+    {
+      "title": "How to Build an AI Receptionist (with Bookings and Calls) | Solvea AI Tutorial - 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1YuT8fLEx80",
+      "level": 1
+    },
+    {
+      "title": "How I Built an AI Agent to Automate my Emails in n8n (Step by Step, No Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KIJHRq_Tg6o",
+      "level": 1
+    },
+    {
+      "title": "Automated meeting scheduling for sales: Benefits, how-to, and top tools",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/automated-scheduling-sales-team-efficiency",
+      "level": 1
+    },
+    {
+      "title": "How to create a knowledge base that reduces support tickets",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/how-to-create-a-knowledge-base",
+      "level": 1
+    },
+    {
+      "title": "Sales automation for small business: How to get started in 2026",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-workflow-automation-small-business",
+      "level": 1
+    },
+    {
+      "title": "Sales automation: How to improve efficiency and meet your goals",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-automation",
+      "level": 1
+    },
+    {
+      "title": "Automated lead research and qualification: How to build a system your reps trust",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/automated-lead-research-and-qualification",
+      "level": 1
+    },
+    {
+      "title": "The new client onboarding questionnaire you’ll want to send to customers",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/new-client-onboarding-questionnaire",
+      "level": 1
+    },
+    {
+      "title": "AI and customer success — how technology and people skills go hand-in-hand",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/ai-and-customer-success",
+      "level": 1
+    },
+    {
+      "title": "12 tips to reduce customer churn (& lower your churn rate)",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/how-to-reduce-customer-churn",
+      "level": 1
+    },
+    {
+      "title": "AI for customer success management: 5 tools and 5 strategies to try",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/ai-customer-success-management",
+      "level": 1
+    },
+    {
+      "title": "25 Effective Ways to Get High-Quality Referrals from Customers and Business Partners",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/how-to-get-referrals",
+      "level": 1
+    },
+    {
+      "title": "The top performance metrics sales pros are tracking in 2026 [New data]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-performance-metrics",
+      "level": 1
+    },
+    {
+      "title": "Customer Insights: How to Use Feedback to Improve Experience",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/how-to-use-customer-feedback",
+      "level": 1
+    },
+    {
+      "title": "Onboarding new sales reps + manuals and templates that help you get it right",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/new-hire-training-salespeople",
+      "level": 1
+    },
+    {
+      "title": "Email onboarding examples you can use to increase customer loyalty [+ templates and tips]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/email-onboarding-sequence",
+      "level": 1
+    },
+    {
+      "title": "10 Important Sales Analysis Reports [+ 4 Sales Report Templates]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/essential-sales-reports-for-sales-leaders",
+      "level": 1
+    },
+    {
+      "title": "Lead Velocity: What It Is & How to Calculate It",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/the-sales-leaders-key-growth-metric",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Report That Displays Quarterly Sales by Territory",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/quarterly-sales-by-territory",
+      "level": 1
+    },
+    {
+      "title": "The 5 Main Sales Productivity Metrics Managers Track [& How to Improve Yours]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/sales-productivity-metrics",
+      "level": 1
+    },
+    {
+      "title": "How I calculate net promoter score [formula & examples]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/how-to-calculate-nps",
+      "level": 1
+    },
+    {
+      "title": "Customer Success vs. Sales — What’s the Difference?",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/customer-success-vs-sales",
+      "level": 1
+    },
+    {
+      "title": "Crafting Customer Retention Emails: Tips You Should Know",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/customer-retention-emails",
+      "level": 1
+    },
+    {
+      "title": "The Best Times To Get Your Business Email Opened, Based on Data From 20 Million Emails",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/best-time-send-email-report-2015",
+      "level": 1
+    },
+    {
+      "title": "11 Sales Metrics Every B2B Organization Should Be Tracking",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/b2b-sales-metrics",
+      "level": 1
+    },
+    {
+      "title": "How Gong’s Head of Enterprise Sales Uses Sales Analytics to Drive Decisions & Speed Deals",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/how-gong-uses-sales-analytics",
+      "level": 1
+    },
+    {
+      "title": "6 Reports Your Sales Reps Need to Be Successful",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/crm-sales-reports",
+      "level": 1
+    },
+    {
+      "title": "38 sales KPIs every company should measure",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/kpis-every-field-sales-leader-should-be-measuring",
+      "level": 1
+    },
+    {
+      "title": "How AI business analytics can level up your data game (+ expert tips)",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/ai-business-analytics",
+      "level": 1
+    },
+    {
+      "title": "How to Ask for & Actually Get Customer Feedback",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/strategies-to-obtain-customer-feedback",
+      "level": 1
+    },
+    {
+      "title": "How To Build An AI Receptionist For A Trades Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oNvSCvyfoY4",
+      "level": 1
+    },
+    {
+      "title": "Claude Code Builds $1,500/mo AI Receptionists in Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sF1bDqjaVgM",
+      "level": 1
+    },
+    {
+      "title": "(Mini-Course) How to Build & Sell AI Receptionist to Local Businesses in GoHighLevel",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cL26BqArCaQ",
+      "level": 1
+    },
+    {
+      "title": "I Built an AI Receptionist Business with Claude Code (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pblQ8ZwpgAo",
+      "level": 1
+    },
+    {
+      "title": "Sales metrics: 10 metrics for sales performance | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/sales-metrics/",
+      "level": 1
+    },
+    {
+      "title": "How to Respond to Negative Feedback from Customers",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/service/how-to-respond-to-negative-feedback-from-customers",
+      "level": 1
+    },
+    {
+      "title": "Incremental Sales: A Crucial KPI to Guide Your Marketing Efforts",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/sales/incremental-sales",
+      "level": 1
+    },
+    {
+      "title": "Beginner’s Guide To Building An AI Receptionist With ElevenLabs (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uLupwP1w_Rs",
+      "level": 1
+    },
+    {
+      "title": "How To Build An AI Receptionist In GoHighLevel 2027 (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1Tys9XyORow",
+      "level": 1
+    },
+    {
+      "title": "How to Set Up an AI Receptionist for Your Small Business (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=adlicTPq5Q8",
+      "level": 1
+    },
+    {
+      "title": "How to Build an AI Receptionist in GoHighLevel (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GohfqK7g6Xs",
+      "level": 1
+    },
+    {
+      "title": "What Is Sales Analytics and How Does It Benefit My Business?",
+      "type": "Article",
+      "url": "https://www.coursera.org/articles/sales-analytics",
+      "level": 1
+    },
+    {
+      "title": "I Built An AI Receptionist For A Dental Clinic",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9rD7ETJALYE",
+      "level": 1
+    },
+    {
+      "title": "How I Sell AI Receptionists to Local Businesses (COPY This!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-iLRyOghSYI",
+      "level": 1
+    },
+    {
+      "title": "How I’d Start an AI Receptionist Business in 2027 (If I Started Over)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=74EA2-1tEFk",
+      "level": 1
+    },
+    {
+      "title": "How to Build an AI Receptionist in 10 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WKA8fIW76nY",
+      "level": 1
+    },
+    {
+      "title": "Build a $10,000 AI Receptionist in 25 Minutes | Vapi x Make Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nyzSRnuPAS8",
+      "level": 1
+    },
+    {
+      "title": "Build an AI Receptionist for Local Businesses (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LcZnFR7tBgw",
+      "level": 1
+    },
+    {
+      "title": "How to Build an AI Receptionist in 5 Minutes Using GoHighLevel",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NmMndnpVRPw",
+      "level": 1
+    },
+    {
+      "title": "How to Set Up a GoHighLevel AI Receptionist (Voice AI Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X9d6KuGFFts",
+      "level": 1
+    },
+    {
+      "title": "MCP Official Specification & SDKs",
+      "type": "Docs",
+      "url": "https://modelcontextprotocol.io/introduction",
+      "level": 1
+    },
+    {
+      "title": "Choose how to use n8n | n8n Docs",
+      "type": "Docs",
+      "url": "https://docs.n8n.io/choose-how-to-use-n8n",
+      "level": 1
+    },
+    {
+      "title": "Build your first workflow | n8n Docs",
+      "type": "Docs",
+      "url": "https://docs.n8n.io/build-your-first-workflow",
+      "level": 1
+    },
+    {
+      "title": "Build your first agent | n8n Docs",
+      "type": "Docs",
+      "url": "https://docs.n8n.io/build-your-first-agent",
+      "level": 1
+    },
+    {
+      "title": "Learning paths | n8n Docs",
+      "type": "Docs",
+      "url": "https://docs.n8n.io/learning-paths",
+      "level": 1
+    },
+    {
+      "title": "Build | n8n Docs",
+      "type": "Docs",
+      "url": "https://docs.n8n.io/build",
+      "level": 1
+    },
+    {
+      "title": "Understand workflows | Build | n8n Docs",
+      "type": "Docs",
+      "url": "https://docs.n8n.io/build/understand-workflows",
+      "level": 1
+    },
+    {
+      "title": "Build an agent that thinks across tool calls",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/think-with-tools-across-turns",
+      "level": 1
+    },
+    {
+      "title": "Build in Console",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/onboarding",
+      "level": 1
+    },
+    {
+      "title": "Build a client for async tools",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/async-tools-tutorial",
+      "level": 1
+    },
+    {
+      "title": "MCP tunnel setup repairs in Claude Enterprise",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/repairs",
+      "level": 1
+    },
+    {
+      "title": "Build an MCP client - Model Context Protocol",
+      "type": "Docs",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/develop/build-client",
+      "level": 1
+    },
+    {
+      "title": "Build an MCP server - Model Context Protocol",
+      "type": "Docs",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/develop/build-server",
+      "level": 1
+    },
+    {
+      "title": "Build with Agent Skills - Model Context Protocol",
+      "type": "Docs",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/develop/build-with-agent-skills",
+      "level": 1
+    },
+    {
+      "title": "Coursera Sales Training Specialization | HubSpot Academy",
+      "type": "Course",
+      "url": "https://academy.hubspot.com/coursera/sales-training-management-high-performing-teams",
+      "level": 1
+    },
+    {
+      "title": "What Does Customer Centric Mean? Definition & Guide",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/what-does-customer-centric-mean",
+      "level": 1
+    },
+    {
+      "title": "What Is a Service Desk? Definition and Guide (2026)",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/what-is-a-service-desk",
+      "level": 1
+    },
+    {
+      "title": "10 Key Elements of Customer Service (How to Deliver)",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/elements-of-customer-service",
+      "level": 1
+    },
+    {
+      "title": "How to Choose Helpdesk Software: Criteria and Checklist",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/how-to-choose-helpdesk-software",
+      "level": 1
+    },
+    {
+      "title": "Helpdesk Migration Guide: Keep Data & Momentum",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/helpdesk-migration-guide",
+      "level": 1
+    },
+    {
+      "title": "What Is an AI Helpdesk? AI Help Desk Guide (2026)",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/what-is-ai-helpdesk",
+      "level": 1
+    },
+    {
+      "title": "How AI Reduces Handle Time & Boosts Agent Efficiency",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/improve-agent-productivity",
+      "level": 1
+    },
+    {
+      "title": "Fin AI: Cut Handle Time & Boost Agent Productivity",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/fin-ai-agent-copilot-reduce-handle-time-boost-productivity",
+      "level": 1
+    },
+    {
+      "title": "Run One QA System Across AI and Human Support Conversations",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/qa-system-ai-human-conversations",
+      "level": 1
+    },
+    {
+      "title": "AI-Human Collaboration in Support: Handoffs That Work",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ai-human-collaboration-procedures-handoffs",
+      "level": 1
+    },
+    {
+      "title": "AI Agent That Takes Action: Refunds & Cancellations",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ai-agents-that-take-action",
+      "level": 1
+    },
+    {
+      "title": "14 Customer Service Techniques (With Examples)",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-service-techniques",
+      "level": 1
+    },
+    {
+      "title": "12 Customer Service KPIs Every Support Team Should Track",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-service-kpis",
+      "level": 1
+    },
+    {
+      "title": "Customer Service Metrics: 20 Metrics to Track",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-service-metrics",
+      "level": 1
+    },
+    {
+      "title": "Free Customer Service Software: What It Covers",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/free-customer-service-software",
+      "level": 1
+    },
+    {
+      "title": "Customer Service Conversation Examples: 8 Scripts That Work",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-service-conversation-examples",
+      "level": 1
+    },
+    {
+      "title": "Ecommerce Help Desk Software: What to Look For",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ecommerce-help-desk-software",
+      "level": 1
+    },
+    {
+      "title": "Cloud-Based Help Desk Software: What to Look For",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/cloud-based-help-desk-software",
+      "level": 1
+    },
+    {
+      "title": "Ecommerce Customer Service: The AI-First Approach",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ecommerce-customer-service-ai-first-approach",
+      "level": 1
+    },
+    {
+      "title": "What is an IT Help Desk? Functions, Benefits & Tools",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/what-is-it-help-desk",
+      "level": 1
+    },
+    {
+      "title": "Self-Service Customer Support: Tips + Best Practices",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/self-service-customer-support",
+      "level": 1
+    },
+    {
+      "title": "Customer Success vs Customer Support: 7 Key Differences",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-success-vs-customer-support",
+      "level": 1
+    },
+    {
+      "title": "Best LLMs for a Customer Support Chatbot in 2026",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/best-llm-customer-support-chatbot",
+      "level": 1
+    },
+    {
+      "title": "Customer Service Automation Guides | Intercom",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/implementation",
+      "level": 1
+    },
+    {
+      "title": "Helpdesk Software Guides | Intercom",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/helpdesk",
+      "level": 1
+    },
+    {
+      "title": "Helpdesk Software Guides | Intercom - Page 2",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/helpdesk/page/2",
+      "level": 1
+    },
+    {
+      "title": "AI Agents for Customer Service: What They Are, How to Choose",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ai-agents",
+      "level": 1
+    },
+    {
+      "title": "AI Agents for Customer Service | Intercom",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/ai-agents",
+      "level": 1
+    },
+    {
+      "title": "AI Agents for Customer Service | Intercom - Page 2",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/ai-agents/page/2",
+      "level": 1
+    },
+    {
+      "title": "Customer Service Software Comparisons | Intercom",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/comparisons",
+      "level": 1
+    },
+    {
+      "title": "Customer Service for Ecommerce | Intercom",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/commerce",
+      "level": 1
+    },
+    {
+      "title": "Customer Service Metrics and KPIs | Intercom",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/performance",
+      "level": 1
+    },
+    {
+      "title": "AI Customer Service Security and Guardrails | Intercom",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/security",
+      "level": 1
+    },
+    {
+      "title": "What Is Autonomous Resolution?",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/autonomous-resolution",
+      "level": 1
+    },
+    {
+      "title": "AI Guardrails for Customer Service: Safe + On-Brand",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ai-guardrails",
+      "level": 1
+    },
+    {
+      "title": "What Is the Customer-Centric Approach? Complete Guide",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-centric-definition",
+      "level": 1
+    },
+    {
+      "title": "Customer Experience Strategy: A 12-Step Guide",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-experience-strategy",
+      "level": 1
+    },
+    {
+      "title": "Omnichannel Customer Experience: Strategy Guide",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/omnichannel-cx",
+      "level": 1
+    },
+    {
+      "title": "Machine Learning in Customer Service: Use Cases + Benefits",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/machine-learning-in-customer-service",
+      "level": 1
+    },
+    {
+      "title": "Effective Tips for Improving the Customer Experience in 2024",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/improving-the-customer-experience",
+      "level": 1
+    },
+    {
+      "title": "AI-Powered Automation for Customer Service",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ai-powered-automation",
+      "level": 1
+    },
+    {
+      "title": "Generative AI in Customer Service: 7 Practical Use Cases",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/generative-ai-in-customer-service",
+      "level": 1
+    },
+    {
+      "title": "Key Benefits of Chatbots for Customer Service in 2026",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/benefits-of-chatbots",
+      "level": 1
+    },
+    {
+      "title": "Customer Service Ticketing Systems: Key Benefits",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-service-ticketing-system",
+      "level": 1
+    },
+    {
+      "title": "Customer Service vs. Customer Experience",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-service-vs-customer-experience",
+      "level": 1
+    },
+    {
+      "title": "Customer Intimacy and How to Build It",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-intimacy",
+      "level": 1
+    },
+    {
+      "title": "Customer Service Skills: 20 Examples and How to Build Them",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-service-skills",
+      "level": 1
+    },
+    {
+      "title": "AI for Customer Support: A Complete Guide",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ai-customer-support",
+      "level": 1
+    },
+    {
+      "title": "AI Customer Service: How to Get Started in 2026",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ai-customer-service",
+      "level": 1
+    },
+    {
+      "title": "What Is Inbound Marketing? | HubSpot",
+      "type": "Course",
+      "url": "https://academy.hubspot.com/inbound-sales",
+      "level": 1
+    },
+    {
+      "title": "How to Embed a Live Chat Widget on Your Website",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/how-to-embed-live-chat-to-website",
+      "level": 1
+    },
+    {
+      "title": "Enterprise Chatbot: Requirements and Buyer Checklist",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/enterprise-chatbot",
+      "level": 1
+    },
+    {
+      "title": "AI Chatbot for Small Business: Setup, Cost and Checklist",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ai-chatbot-small-business",
+      "level": 1
+    },
+    {
+      "title": "FAQ vs Knowledge Base: Key Differences Explained",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/faq-vs-knowledge-base",
+      "level": 1
+    },
+    {
+      "title": "FAQ Page Examples: 6 Patterns to Copy and How to Write One",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/faq-page-examples",
+      "level": 1
+    },
+    {
+      "title": "Building a Knowledge Base: A 7-Step Guide",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/building-a-knowledge-base",
+      "level": 1
+    },
+    {
+      "title": "What Is Live Chat? How It Works and Who Answers",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/what-is-live-chat",
+      "level": 1
+    },
+    {
+      "title": "Chatbot Knowledge Base: How AI Agents Answer Questions",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/chatbot-knowledge-base",
+      "level": 1
+    },
+    {
+      "title": "Chatbot vs Live Chat vs AI Agent: Which Is Better?",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/chatbot-vs-live-chat",
+      "level": 1
+    },
+    {
+      "title": "Conversational Customer Experience: How to Deliver",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/conversational-customer-experience",
+      "level": 1
+    },
+    {
+      "title": "What is Knowledge Base Software? A Complete Guide",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/knowledge-base-software",
+      "level": 1
+    },
+    {
+      "title": "Customer Self-Service: How Does It Work in 2026?",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-self-service",
+      "level": 1
+    },
+    {
+      "title": "Automated Chatbots: Benefits, Use Cases + How to Choose One",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/automated-chatbot",
+      "level": 1
+    },
+    {
+      "title": "Chatbot Knowledge Base: Setup Guide (2026)",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/chatbot-with-knowledge-base",
+      "level": 1
+    },
+    {
+      "title": "What Is Conversational AI? Use Cases, Examples + Benefits",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/conversational-ai",
+      "level": 1
+    },
+    {
+      "title": "Chatbot vs Conversational AI: Key Differences",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/chatbot-vs-conversational-ai",
+      "level": 1
+    },
+    {
+      "title": "Using AI to Improve CX: Benefits + Examples",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/chatbots-and-artificial-intelligence",
+      "level": 1
+    },
+    {
+      "title": "Built For You Spring ‘25: The future of customer service is calling",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/built-for-you-spring-25-the-future-of-customer-service-is-calling",
+      "level": 1
+    },
+    {
+      "title": "Launch to sell – leverage sales enablement to maximize product launches",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/sales-enablement-product-launch",
+      "level": 1
+    },
+    {
+      "title": "Why brand consistency is key to an excellent help center experience",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/help-center-experience-customer-service-brand-consistency",
+      "level": 1
+    },
+    {
+      "title": "Must-haves for a modern help center: Connectivity and customization",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/help-center-customizable-connected-customer-service",
+      "level": 1
+    },
+    {
+      "title": "Announcing Educate: what a knowledge base should be",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/educate-scale-customer-support",
+      "level": 1
+    },
+    {
+      "title": "Building an AI-Human Phone Support Workflow That Actually Works",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ai-human-phone-support-workflow",
+      "level": 1
+    },
+    {
+      "title": "Support Ticket Response Templates: 15 Examples to Copy",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/support-ticket-response-templates",
+      "level": 1
+    },
+    {
+      "title": "Shared Inbox Software: What to Look For",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/shared-inbox-software",
+      "level": 1
+    },
+    {
+      "title": "Customer Success Operations: A Complete Guide",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-success-operations",
+      "level": 1
+    },
+    {
+      "title": "CX Score: How we built a metric support leaders can defend",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/cx-scores-how-we-built-a-metric-support-leaders-can-defend",
+      "level": 1
+    },
+    {
+      "title": "Customer Experience and Customer Success | Intercom",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/customer-experience",
+      "level": 1
+    },
+    {
+      "title": "Customer Experience and Customer Success | Intercom - Page 2",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/category/customer-experience/page/2",
+      "level": 1
+    },
+    {
+      "title": "Email Ticketing System: How It Works",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/email-ticketing-system",
+      "level": 1
+    },
+    {
+      "title": "Support Automation: Benefits & How to Implement",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/support-automation",
+      "level": 1
+    },
+    {
+      "title": "Customer Engagement Automation Guide",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-engagement-automation",
+      "level": 1
+    },
+    {
+      "title": "IT Support Automation: How to Get Started",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/it-support-automation",
+      "level": 1
+    },
+    {
+      "title": "Workflow Automation: How to Get Started",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/workflow-automation",
+      "level": 1
+    },
+    {
+      "title": "CX Automation Platform: How to Choose One in 2026",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/cx-automation-platform",
+      "level": 1
+    },
+    {
+      "title": "What Is a Support Ticket? A Complete Guide",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/support-ticket",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Customer Success Journey Map",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-success-journey",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Customer Success Strategy",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-success-strategy",
+      "level": 1
+    },
+    {
+      "title": "Knowledge Base Automation for Self-Service Support",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/knowledge-base-automation",
+      "level": 1
+    },
+    {
+      "title": "Ticket Escalation: What It Is + Best Practices to Manage It",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/ticket-escalation",
+      "level": 1
+    },
+    {
+      "title": "Automated Email Responses: Best Practices and Examples",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/automated-email-response",
+      "level": 1
+    },
+    {
+      "title": "Customer Retention Automation: Reducing Churn with AI",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-retention-automation",
+      "level": 1
+    },
+    {
+      "title": "Customer success vs. customer experience: do you know the...",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-success-vs-customer-experience",
+      "level": 1
+    },
+    {
+      "title": "Customer Retention Strategies: 11 Best Strategies to Try Out",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-retention-strategies",
+      "level": 1
+    },
+    {
+      "title": "7 Customer Success Metrics for SaaS You Need to Track",
+      "type": "Course",
+      "url": "https://www.intercom.com/learning-center/customer-success-metrics-saas",
+      "level": 1
+    },
+    {
+      "title": "Fin 2: The first AI agent that delivers human-quality service",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/announcing-fin-2-ai-agent-customer-service",
+      "level": 1
+    },
+    {
+      "title": "How to balance customer success and revenue in sales",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/how-to-balance-customer-success-and-revenue-in-sales",
+      "level": 1
+    },
+    {
+      "title": "The complete guide to onboarding customers for long-term success",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/onboarding-guide",
+      "level": 1
+    },
+    {
+      "title": "Quality and consistency: Best practices for building a strong, scalable support experience",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/best-practices-for-building-a-strong-scalable-support-experience",
+      "level": 1
+    },
+    {
+      "title": "Revenue reporting: fresh insights for your sales and marketing teams",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/revenue-reporting-fresh-insights-for-your-sales-and-marketing-teams",
+      "level": 1
+    },
+    {
+      "title": "18 sales KPIs and metrics for B2B companies to drive more revenue",
+      "type": "Article",
+      "url": "https://www.intercom.com/blog/sales-kpis-metrics",
+      "level": 1
+    },
+    {
+      "title": "Build n8n Automations by Chatting: n8n MCP + TypingMind Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uoWM7n9Km1g",
+      "author": "TypingMind"
+    },
+    {
+      "title": "How to Connect the NEW n8n MCP to Antigravity in 5 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rm0bmqdSt1A",
+      "author": "Zubair Trabzada | AI Workshop"
+    },
+    {
+      "title": "n8n MCP Server Tutorial: Connect Claude Desktop & Cursor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hs89msXJiIc",
+      "author": "Leon van Zyl"
+    },
+    {
+      "title": "Create n8n Workflows With Agents | Official MCP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qgoGuwRpndU",
+      "author": "n8n"
+    },
+    {
+      "title": "Connect ChatGPT to n8n in Minutes with MCP | How to Control n8n Directly from ChatGPT (MCP Setup) |",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=05zzYD9BIq8",
+      "author": "Tech Guy"
+    },
+    {
+      "title": "Build a Complete Stripe MCP Server with AI Agent Integration | n8n Tutorial | Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QLwJKW9Qv9c",
+      "author": "Rohit Dabra"
+    },
+    {
+      "title": "Mastering the native MCP Client Tool and Server Setup in n8n",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bDiFuweNVzI",
+      "author": "Bart Slodyczka"
+    },
+    {
+      "title": "Claude Just Became an n8n Expert: Official n8n-MCP Tutorial (self-hosted)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5CccjiLLyaY",
+      "author": "Romuald Czlonkowski | AiAdvisors"
+    },
+    {
+      "title": "Build an n8n MCP Server for AI Agents (Single-File 46-Node Template)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7kPlisqVJeI",
+      "author": "FlowForge Lab"
+    },
+    {
+      "title": "n8n on Your Own Server, Built with AI (Claude + MCP) | Free Setup with WebCarer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1ocKb8OF2oc",
+      "author": "WebCarer"
+    },
+    {
+      "title": "Let Claude Code Build Your n8n Automation (n8n MCP) — Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ovy2eOST9us",
+      "author": "Simplified Dev Code Camp"
+    },
+    {
+      "title": "Build Workflows Without Learning n8n (with Claude)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i3j3kyX5kjI",
+      "author": "Albert Olgaard"
+    },
+    {
+      "title": "n8n MCP Server + Automation Anywhere Agent Builder | Step-by-Step Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WfMlZpU9ieU",
+      "author": "Automation Feed"
+    },
+    {
+      "title": "Model Context Protocol (MCP) Explained + n8n MCP Server and Client Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KLYEjoItRGE",
+      "author": "UpSkilliT Studio"
+    },
+    {
+      "title": "How To Connect n8n MCP with Antigravity (Step-by-step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XToZT975fHw",
+      "author": "WebSensePro"
+    },
+    {
+      "title": "Connect Claude to n8n: MCP Server Trigger, Explained Simply",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AvYfmxBG7js",
+      "author": "Frontier Tech"
+    },
+    {
+      "title": "Generate n8n Workflows with Claude Code (n8n MCP)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SuSbMWGEnw0",
+      "author": "Alexzander Flores"
+    },
+    {
+      "title": "How to Build MCP Servers in n8n (Full Guide 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xQjH-2l1rf4",
+      "author": "Nid Academy"
+    },
+    {
+      "title": "What Is MCP? How to Build an MCP Server in n8n (Free, No Code, Full Setup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-70yw5C8HKA",
+      "author": "Inside the AI"
+    },
+    {
+      "title": "Claude Can Now Run and Build Your n8n Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_Xh_hl5qHds",
+      "author": "Teacher's Tech"
+    },
+    {
+      "title": "Build Your First MCP AI Agent Workflow in n8n",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U2ai6t4DlxA",
+      "author": "Paula Gutu | AI Strategy & Automation"
+    },
+    {
+      "title": "n8n MCP Server & MCP Client Tutorial | Setup, Install, and Connect AI Agents Easily",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QMvw_BxgsxQ",
+      "author": "syncbricks"
+    },
+    {
+      "title": "n8n MCP + Claude Code creates BEAUTIFUL UI for n8n workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WgcLJ21H2zE",
+      "author": "ByteGrad"
+    },
+    {
+      "title": "Building AI Agents with n8n and Databricks MCP Server",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sTrF7KE6wK0",
+      "author": "Datatram"
+    },
+    {
+      "title": "n8n will change your life as a developer...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bS9R6aCVEzw",
+      "author": "Fireship"
+    },
+    {
+      "title": "Ultimate No Code MCP Setup Guide (Self-Host, Installation, Common Issues)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OUPW4DJMAsA",
+      "author": "Nate Herk | AI Automation"
+    },
+    {
+      "title": "This n8n mcp is INSANE... Let AI Create your Entire Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xf2i6Acs1mI",
+      "author": "AI LABS"
+    },
+    {
+      "title": "Build Your First MCP Server for n8n (and the 3 Bugs I Hit)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CL4JH5jTN3A",
+      "author": "AGENT UNPACKED"
+    },
+    {
+      "title": "I Let AI Build n8n Workflows via MCP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yrZcpSs2Ltk",
+      "author": "Silism"
+    },
+    {
+      "title": "n8n AI Agent Tutorial: Create and Render Videos with MCP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DrSc34ouv_0",
+      "author": "Zvid"
+    },
+    {
+      "title": "Connect n8n to Claude Code (MCP Server): Build Workflows by Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vQ3GPhoP--8",
+      "author": "InstaPods"
+    },
+    {
+      "title": "OpenAI Codex: How To Install n8n MCP Server",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xDTddwmcBcM",
+      "author": "Mike Murphy | AI Handyman"
+    },
+    {
+      "title": "Claude Builds My n8n Automations For Me (MCP Tutorial — 100% Free & Local)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h_42wWryg44",
+      "author": "The AI Operator"
+    },
+    {
+      "title": "Stop Wiring n8n Nodes by Hand (1 MCP Setup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E9IMwNo6TzI",
+      "author": "StackFix"
+    },
+    {
+      "title": "n8n's Native MCP Integration (without the hype)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VTEg8uJ4yxo",
+      "author": "Nate Herk | AI Automation"
+    },
+    {
+      "title": "Lecture 6 - n8n Intermediate - Workflow Architecture, MCP Servers, Sub-Workflows & Error Handling",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F7iJ7lmfDSg",
+      "author": "Aemal Sayer"
+    },
+    {
+      "title": "Set up n8n locally with MCP Servers in 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NUb73ErUCsA",
+      "author": "Eric Tech"
+    },
+    {
+      "title": "A Step by Step Guide to Setting Up MCP Servers in n8n",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=77iuoJe2HC4",
+      "author": "Convert.com"
+    },
+    {
+      "title": "Build n8n Workflows with Claude Code (MCP GUIDE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CR1L8CEpt3E",
+      "author": "Brennan Wells | AI Automation"
+    },
+    {
+      "title": "What Is MCP How to Build an MCP Server & Client in N8N N8N Full Course Day 14",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9Pr5QouA8Bk",
+      "author": "Musharaf Khan"
+    },
+    {
+      "title": "How to Connect Claude to n8n via MCP (Build Workflows by Prompt)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_sirmHuFR4E",
+      "author": "StackFlow AI"
+    },
+    {
+      "title": "The Creator of n8n's MCP Shows You How to Actually Use It (3 Live Builds)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_7V-AseDCrc",
+      "author": "n8n"
+    },
+    {
+      "title": "Building an MCP Server with n8n: Complete Guide with FastAPI &LangChain Integration | n8n mcp client",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uewaS230W0g",
+      "author": "Mohamed Naji Aboo"
+    },
+    {
+      "title": "Build an MCP Server with n8n | Full MCP Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GB2RZ25HTD8",
+      "author": "Thomas Janssen"
+    },
+    {
+      "title": "Build AI Girlfriend App with N8N + Lovable (N8N MCP Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w76FS8aszaA",
+      "author": "Shri AI | AI Automation"
+    },
+    {
+      "title": "Day 5 | Build Your Own Custom MCP Server Using Workato Enterprise MCP – Jira Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ysGnh0rDJSY",
+      "author": "Narasimha Swamy"
+    },
+    {
+      "title": "Workflow Automation with Claude Code & Zapier MCP | AI Automation Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QBI5bmbgL38",
+      "author": "codebasics"
+    },
+    {
+      "title": "MCP for Oracle Cloud | AI-Powered Data Access & Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pze6qwbB4KA",
+      "author": "AI Practitioner"
+    },
+    {
+      "title": "Automate Your GitHub Workflow with the GitHub MCP Server",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WF93Z05oLX4",
+      "author": "Visual Studio Code"
+    },
+    {
+      "title": "How Complete Beginners Master Claude Code MCP in 19 minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dhsyihMpqZQ",
+      "author": "Mikey No Code"
+    },
+    {
+      "title": "Set Up MCP Servers in VSCode for GitHub Copilot (Agent Mode) in Just 5 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wPgI6kxGnHw",
+      "author": "The AI Lifestyle"
+    },
+    {
+      "title": "OpenAI MCP Tutorial - How to use MCP with ChatGPT, Agents and its API",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rhxya9GNgs8",
+      "author": "Adrian Twarog"
+    },
+    {
+      "title": "Zero-Cost n8n + MCP with Docker 🔥| Smarter Automation in Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1QR-fz-JCA4",
+      "author": "Zero2Launch | AI Automation"
+    },
+    {
+      "title": "Build MCP Servers in n8n in Less Than 60 Seconds (It’s Easy)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_PahacBRxhE",
+      "author": "Nolan Harper | Chasing AI"
+    },
+    {
+      "title": "How to use MCP and Custom Agents to automate your tool stack (full walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i0n6K5doPlI",
+      "author": "Notion"
+    },
+    {
+      "title": "NEW Power Automate Flow Agent MCP Server | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=25V_BBF4ymE",
+      "author": "Reza Dorrani"
+    },
+    {
+      "title": "MCP Tutorial: Build Your First MCP Server and Client from Scratch (Free Labs)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RhTiAOGwbYE",
+      "author": "KodeKloud"
+    },
+    {
+      "title": "MCP Tutorial 2 - Analyze Any Excel Sheet with Excel MCP Server and AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MxR6tV80PYQ",
+      "author": "Laxmi Kant | KGP Talkie"
+    },
+    {
+      "title": "Playwright MCP - Lesson 09 | Agentic AI + Multiple MCP Servers Practical Use Cases Test Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NklVrAvXB7w",
+      "author": "FicusRoot – Agentic AI, QA & Test Automation"
+    },
+    {
+      "title": "Triggering workflow automations using a local MCP Server",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7feBwKkR1bQ",
+      "author": "IBM Product Hub"
+    },
+    {
+      "title": "Claude Skills vs MCP Servers: Why This Changes EVERYTHING for AI Automation in 2026!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YdawiMUr2yM",
+      "author": "Rohit Dabra"
+    },
+    {
+      "title": "N8N MCP Simplified | 0% Hype | What, Why & How of MCP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-gtlrI1TqZE",
+      "author": "FuturMinds"
+    },
+    {
+      "title": "The BETTER way to use the new Ai MCP in DaVinci Resolve Studio 21.1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dA6DuxffnRo",
+      "author": "MrAlexTech"
+    },
+    {
+      "title": "Build an MCP Server from Scratch in 2026 | Local, Remote, OAuth & Claude Skills",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YKIUt9ytxIE",
+      "author": "Code With Antonio"
+    },
+    {
+      "title": "MCP Explained Simply — What It Is and Why It Exists",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oblaHqULUHk",
+      "author": "TechWorld with Nana"
+    },
+    {
+      "title": "What is MCP? Integrate AI Agents with Databases & APIs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eur8dUO9mvE",
+      "author": "IBM Technology"
+    },
+    {
+      "title": "Atlassian MCP Server + GitHub Copilot in VS Code| JIRA or CONFLUENCE Automation Made Easy and Secure",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j56GosRjZr0",
+      "author": "StonerStack"
+    },
+    {
+      "title": "🚀 Playwright MCP Explained | Automate Your Browser Using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QCR7WXzQRN0",
+      "author": "Java Techie"
+    },
+    {
+      "title": "Revolutionize AI Video Workflows with MCP Servers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FDVS7Mdy2yI",
+      "author": "Pictory"
+    },
+    {
+      "title": "Power Automate MCP Server: Build a Flow With AI + Full Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ociqWZzc6Po",
+      "author": "Powercademy"
+    },
+    {
+      "title": "Claude Code MCP Setup Tutorial for AI Workflow Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B-u5TGwho-U",
+      "author": "FlowRunner"
+    },
+    {
+      "title": "n8n Tutorial: Build ANYTHING with MCP Servers in n8n! (Beginner to Pro)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jRDacHChrXc",
+      "author": "Productive Dude"
+    },
+    {
+      "title": "Playwright MCP - How to use AI for Manual Testing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vHmE_xPic2Q",
+      "author": "Codemify"
+    },
+    {
+      "title": "Build an n8n MCP Server in 8 Minutes (Control Every App From Claude & ChatGPT)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QpJoDSRGuPs",
+      "author": "OpsGrid AI"
+    },
+    {
+      "title": "n8n MCP Tutorial: Build an MCP Server Under 15 Mins | ChatGPT & Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-b9jrtddUxM",
+      "author": "NextGenQA | Build & Understand AI | Stay Ahead"
+    },
+    {
+      "title": "Build an MCP Server: Agent-First Development Guide | AI Basics #42",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7QifO1bjClQ",
+      "author": "AI START academy | AI Bootcamps"
+    },
+    {
+      "title": "Use Cursor Automations platform with Miro MCP to uplevel your AI Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mVPt_9AJme8",
+      "author": "Miro"
+    },
+    {
+      "title": "MCP + AI Demo: Total Dev Workflow Automation in VS Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-R964ybxoeg",
+      "author": "John Chisowa"
+    },
+    {
+      "title": "How to Connect the NEW n8n MCP to Claude in 2 Minutes! (easiest way)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oXahetdOf4E",
+      "author": "Duncan Rogoff | Learn Claude Code"
+    },
+    {
+      "title": "Automating Jira with AI: End-to-End Agile Management using Model Context Protocol (MCP)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=axZGmwjrNhY",
+      "author": "AaiTech"
+    },
+    {
+      "title": "MCP Servers Explained in 5 Minutes (for beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tTw1z10yMCI",
+      "author": "corbin"
+    },
+    {
+      "title": "Agentic AI Workflows with MATLAB MCP Servers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aBEgciU_Dc8",
+      "author": "Jousef Murad | Deep Dive"
+    },
+    {
+      "title": "AI Browser Automation for Pentesters: Claude MCP + Kali",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yy2eiG3U21A",
+      "author": "VIEH Group"
+    },
+    {
+      "title": "n8n Just Released Native MCP Trigger and AI Agent Tool [Official Walkthrough]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=45WPU7P-1QQ",
+      "author": "n8n"
+    },
+    {
+      "title": "Every No-Code MCP Server Tested (Full Setup Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D7NQfeBDg0k",
+      "author": "9x"
+    },
+    {
+      "title": "n8n Self Hosted With Claude MCP - Let AI Build Your Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TdMeBa69Y8Y",
+      "author": "SaaS Master"
+    },
+    {
+      "title": "MCP Server Tools as No-Code Workflow Blocks: Register Once",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EA1Tefu80HI",
+      "author": "FlowRunner"
+    },
+    {
+      "title": "Build AI Agent with MCP Servers to Automate - Browser, API, SQL & File Systems",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=31nwCHtDAv8",
+      "author": "Rahul Shetty Academy"
+    },
+    {
+      "title": "n8n MCP Server Tutorial: Let Claude & Cursor Run Your Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PLhcgQ-Px9k",
+      "author": "FlowForge"
+    },
+    {
+      "title": "Give Your AI Agent a Wallet It Can't Overspend (Telegraph + MCP)",
+      "type": "Article",
+      "url": "https://dev.to/aghazie_david_4dc30f4c9a8/give-your-ai-agent-a-wallet-it-cant-overspend-telegraph-mcp-kd6",
+      "author": "Aghazie David"
+    },
+    {
+      "title": "MCP tool cost: 20 job Actors on Apify, 2.1K to 32.7K tokens each",
+      "type": "Article",
+      "url": "https://dev.to/kevinhall/mcp-tool-cost-20-job-actors-on-apify-21k-to-327k-tokens-each-1hm4",
+      "author": "Kevin Hall"
+    },
+    {
+      "title": "Under the Hood of Google Cloud Data Agent Kit: MCP Tools, SKILL.md Playbooks & Custom Guardrails",
+      "type": "Article",
+      "url": "https://dev.to/gde/under-the-hood-of-google-cloud-data-agent-kit-mcp-tools-skillmd-playbooks-custom-guardrails-4568",
+      "author": "Aryan Irani"
+    },
+    {
+      "title": "How I Use AI Agents + MCP to Fully Automate My Website’s Content",
+      "type": "Article",
+      "url": "https://dev.to/debs_obrien/how-i-use-ai-agents-mcp-to-fully-automate-my-websites-content-3ekj",
+      "author": "Debbie O'Brien"
+    },
+    {
+      "title": "When Should You Use n8n Instead of Writing the Code Yourself?",
+      "type": "Article",
+      "url": "https://dev.to/hosseinhezami/when-should-you-use-n8n-instead-of-writing-the-code-yourself-4j1f",
+      "author": "Hossein Hezami"
+    },
+    {
+      "title": "Reflective — AI journaling companion built with Notion MCP and Claude",
+      "type": "Article",
+      "url": "https://dev.to/neicore/reflective-ai-journaling-companion-built-with-notion-mcp-and-claude-4l70",
+      "author": "Neema Adam"
+    },
+    {
+      "title": "Your MCP Server Is Eating Your Context Window. There's a Simpler Way",
+      "type": "Article",
+      "url": "https://dev.to/amzani/your-mcp-server-is-eating-your-context-window-theres-a-simpler-way-3ja2",
+      "author": "samz"
+    },
+    {
+      "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+      "type": "Article",
+      "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
+      "author": "amananandrai"
+    },
+    {
+      "title": "The Uncomfortable Truth: Why CLIs Are Still Beating MCP Servers in the Age of AI Agents",
+      "type": "Article",
+      "url": "https://dev.to/mechcloud_academy/the-uncomfortable-truth-why-clis-are-still-beating-mcp-servers-in-the-age-of-ai-agents-4n9f",
+      "author": "Torque"
+    },
+    {
+      "title": "Google AI Edge Gallery Now Runs MCP On-Device. The Privacy Architecture",
+      "type": "Article",
+      "url": "https://dev.to/om_shree_0709/google-ai-edge-gallery-now-runs-mcp-on-device-the-privacy-architecture-5075",
+      "author": "Om Shree"
+    },
+    {
+      "title": "Automate Social Media Image Generation with n8n + RenderPix",
+      "type": "Article",
+      "url": "https://dev.to/ozgurs/-automate-social-media-image-generation-with-n8n-renderpix-28e5",
+      "author": "Özgür S."
+    },
+    {
+      "title": "Your MCP tool is an API for an unreliable caller",
+      "type": "Article",
+      "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
+      "author": "Shubham"
+    },
+    {
+      "title": "My Predictions for MCP and AI-Assisted Coding in 2026",
+      "type": "Article",
+      "url": "https://dev.to/blackgirlbytes/my-predictions-for-mcp-and-ai-assisted-coding-in-2026-16bm",
+      "author": "Rizèl Scarlett"
+    },
+    {
+      "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
+      "type": "Article",
+      "url": "https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "Securely Exposing a Stateful MCP Server on Cloud Run (n8n Playwright MCP Example)",
+      "type": "Article",
+      "url": "https://dev.to/newbee1939/securely-exposing-a-stateful-mcp-server-on-cloud-run-n8n-x-playwright-mcp-example-1n5k",
+      "author": "h6o"
+    },
+    {
+      "title": "Why Build a Local MCP Server (And How to Do It in 15 Minutes)",
+      "type": "Article",
+      "url": "https://dev.to/evanlausier/why-build-a-local-mcp-server-and-how-to-do-it-in-15-minutes-1423",
+      "author": "Evan Lausier"
+    },
+    {
+      "title": "n8n to Show Microsoft Foundry-Powered Agent Workflows at Ignite 2026",
+      "type": "Article",
+      "url": "https://dev.to/alifar/n8n-to-show-microsoft-foundry-powered-agent-workflows-at-ignite-2026-4902",
+      "author": "Ali Farhat"
+    },
+    {
+      "title": "Your GitHub MCP server costs 55,000 tokens before your agent reads a single word.",
+      "type": "Article",
+      "url": "https://dev.to/rudratosh/your-github-mcp-server-costs-55000-tokens-before-your-agent-reads-a-single-word-4eah",
+      "author": "Rudratosh Shastri"
+    },
+    {
+      "title": "n8n, Zapier or a Python script? How to choose for a small automation",
+      "type": "Article",
+      "url": "https://dev.to/synzen/n8n-zapier-or-a-python-script-how-to-choose-for-a-small-automation-1geh",
+      "author": "Synzen"
+    },
+    {
+      "title": "[Workshop][Gemini CLI] Building with AI 2026: Hands-on with Gemini CLI and Official MCP to Launch a Google Drive LINE Bot from Scratch",
+      "type": "Article",
+      "url": "https://dev.to/gde/workshopgemini-cli-building-with-ai-2026-hands-on-with-gemini-cli-and-official-mcp-to-launch-a-296d",
+      "author": "Evan Lin"
+    },
+    {
+      "title": "Logtide 1.8.0: Our p95 Was Wrong (Metrics Rebuilt, Plus MCP for AI Agents)",
+      "type": "Article",
+      "url": "https://dev.to/polliog/logtide-180-our-p95-was-wrong-metrics-rebuilt-plus-mcp-for-ai-agents-2fib",
+      "author": "Polliog"
+    },
+    {
+      "title": "Teaching Codex to Paint: A Stateful Image-Editing Skill Built on Gemini's Interactions API and MCP",
+      "type": "Article",
+      "url": "https://dev.to/gde/teaching-codex-to-paint-a-stateful-image-editing-skill-built-on-geminis-interactions-api-and-mcp-26lc",
+      "author": "xbill"
+    },
+    {
+      "title": "I Connected Hermes Agent to a Live MCP Server with 59 Tools and Here's What It Actually Built",
+      "type": "Article",
+      "url": "https://dev.to/megberts/i-connected-hermes-agent-to-a-live-mcp-server-with-59-tools-and-heres-what-it-actually-built-42m",
+      "author": "Michael Egberts"
+    },
+    {
+      "title": "Building an AI News Curator with n8n, Claude, and RSS Feeds",
+      "type": "Article",
+      "url": "https://dev.to/hackceleration/building-an-ai-news-curator-with-n8n-claude-and-rss-feeds-fmm",
+      "author": "Hackceleration"
+    },
+    {
+      "title": "MCP, A2A, UCP, AP2... Confused? A Simple Map of AI Agent Protocols (November 2026)",
+      "type": "Article",
+      "url": "https://dev.to/gde/mcp-a2a-ucp-ap2-confused-a-simple-map-of-ai-agent-protocols-november-2026-3ph",
+      "author": "Karthigayan Devan"
+    },
+    {
+      "title": "Securing a TypeScript MCP Server with Keycloak and OAuth 2.0",
+      "type": "Article",
+      "url": "https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka",
+      "author": "Hadil Ben Abdallah"
+    },
+    {
+      "title": "MCP Token Cost: I Cut My MCP Server From 15 Tools to 4",
+      "type": "Article",
+      "url": "https://dev.to/aws-builders/mcp-token-cost-i-cut-my-mcp-server-from-15-tools-to-4-cek",
+      "author": "Sarvar Nadaf"
+    },
+    {
+      "title": "Steal this n8n workflow: check every supplier invoice against ANAF automatically (JSON included)",
+      "type": "Article",
+      "url": "https://dev.to/nocturntools/steal-this-n8n-workflow-check-every-supplier-invoice-against-anaf-automatically-json-included-550c",
+      "author": "Nocturn Tools"
+    },
+    {
+      "title": "Building 99.7% Reliable n8n Workflows: The Validation Guide",
+      "type": "Article",
+      "url": "https://dev.to/amansuryavanshi-ai/building-997-reliable-n8n-workflows-the-validation-guide-59cn",
+      "author": "Aman Suryavanshi"
+    },
+    {
+      "title": "Best Enterprise MCP Gateway for Your AI Agents in 2026",
+      "type": "Article",
+      "url": "https://dev.to/vivek_shetye/best-enterprise-mcp-gateway-for-your-ai-agents-in-2026-43hl",
+      "author": "Vivek Shetye"
+    },
+    {
+      "title": "Congrats to the Notion MCP Challenge Winners!",
+      "type": "Article",
+      "url": "https://dev.to/devteam/congrats-to-the-notion-mcp-challenge-winners-28ab",
+      "author": "Jess Lee"
+    },
+    {
+      "title": "Can n8n Replace Your Backend for AI Workflows?",
+      "type": "Article",
+      "url": "https://dev.to/hosseinhezami/can-n8n-replace-your-backend-for-ai-workflows-3h64",
+      "author": "Hossein Hezami"
+    },
+    {
+      "title": "Running Docker MCP Gateway on Linux (Without Docker Desktop)",
+      "type": "Article",
+      "url": "https://dev.to/udondan/running-docker-mcp-gateway-on-linux-without-docker-desktop-4da2",
+      "author": "Daniel Schroeder"
+    },
+    {
+      "title": "How Accessibility Tree Formatting Affects Token Cost in Browser MCPs",
+      "type": "Article",
+      "url": "https://dev.to/kuroko1t/how-accessibility-tree-formatting-affects-token-cost-in-browser-mcps-n2a",
+      "author": "kuroko"
+    },
+    {
+      "title": "Teaching Claude Code to Paint: A Stateful Image-Editing Skill Built on Gemini's Interactions API and MCP",
+      "type": "Article",
+      "url": "https://dev.to/gde/teaching-claude-code-to-paint-a-stateful-image-editing-skill-built-on-geminis-interactions-api-17g",
+      "author": "xbill"
+    },
+    {
+      "title": "I Built an MCP That Publishes Your Blog to Every Platform With One Sentence to Claude",
+      "type": "Article",
+      "url": "https://dev.to/thecodedaniel/i-built-an-mcp-that-publishes-your-blog-to-every-platform-with-one-sentence-to-claude-26li",
+      "author": "Daniel Ainoko"
+    },
+    {
+      "title": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust",
+      "type": "Article",
+      "url": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "A Workflow Is a Graph. An Execution Is a State Problem: The Hidden Complexity of n8n.",
+      "type": "Article",
+      "url": "https://dev.to/kaashviw3spaces/a-workflow-is-a-graph-an-execution-is-a-state-problem-the-hidden-complexity-of-n8n-327b",
+      "author": "Kaashvi"
+    },
+    {
+      "title": "Building Collaborative AI Agent Ecosystems: A Deep Dive into ADK, MCP & A2A with Pokemon",
+      "type": "Article",
+      "url": "https://dev.to/gde/building-collaborative-ai-agent-ecosystems-a-deep-dive-into-adk-mcp-a2a-with-pokemon-4ceh",
+      "author": "Falcon"
+    },
+    {
+      "title": "n8n’s AI Security Monitoring Guide Explains How to Detect Risks in AI Workflows",
+      "type": "Article",
+      "url": "https://dev.to/alifar/n8ns-ai-security-monitoring-guide-explains-how-to-detect-risks-in-ai-workflows-1ab",
+      "author": "Ali Farhat"
+    },
+    {
+      "title": "Building a MCP Client in Google Apps Script",
+      "type": "Article",
+      "url": "https://dev.to/googleworkspace/building-a-mcp-client-in-google-apps-script-53co",
+      "author": "Justin Poehnelt"
+    },
+    {
+      "title": "DEV Track Spotlight: Building Scalable, Self-Orchestrating AI Workflows with A2A and MCP (DEV415)",
+      "type": "Article",
+      "url": "https://dev.to/aws/dev-track-spotlight-building-scalable-self-orchestrating-ai-workflows-with-a2a-and-mcp-dev415-5bkn",
+      "author": "Gunnar Grosch"
+    },
+    {
+      "title": "Post-Mortem: Building a Local MCP Server for Codebase Memory using Ollama and ChromaDB",
+      "type": "Article",
+      "url": "https://dev.to/kike/post-mortem-building-a-local-mcp-server-for-codebase-memory-using-ollama-and-chromadb-3ilg",
+      "author": "Enrique Bruzual"
+    },
+    {
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "type": "Article",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "author": "Sylwia Laskowska"
+    },
+    {
+      "title": "One Tool Call Instead of Four Pages: Adding WebMCP to My Site",
+      "type": "Article",
+      "url": "https://dev.to/debs_obrien/one-tool-call-instead-of-four-pages-adding-webmcp-to-my-site-29g7",
+      "author": "Debbie O'Brien"
+    },
+    {
+      "title": "\"I built a lying MCP server on purpose — here's how you catch it\"",
+      "type": "Article",
+      "url": "https://dev.to/wolfejam/i-built-a-lying-mcp-server-on-purpose-heres-how-you-catch-it-102g",
+      "author": "wolfejam.dev"
+    },
+    {
+      "title": "We Scanned 8 Popular MCP Servers — Here's What We Found",
+      "type": "Article",
+      "url": "https://dev.to/ecap0/we-scanned-8-popular-mcp-servers-heres-what-we-found-3g65",
+      "author": "ecap0"
+    },
+    {
+      "title": "MCP Is Dead Simple. And That's Exactly the Problem",
+      "type": "Article",
+      "url": "https://dev.to/sylwia-lask/mcp-is-dead-simple-and-thats-exactly-the-problem-5811",
+      "author": "Sylwia Laskowska"
+    },
+    {
+      "title": "Why Remote MCP Servers Break When Tools Touch Files",
+      "type": "Article",
+      "url": "https://dev.to/deathsaber/why-remote-mcp-servers-break-when-tools-touch-files-2em",
+      "author": "Aakash"
+    },
+    {
+      "title": "We attacked our own MCP firewall with its source code open. 14 of 17 attacks got through; now 2 of 23 do",
+      "type": "Article",
+      "url": "https://dev.to/alexar76/we-attacked-our-own-mcp-firewall-with-its-source-code-open-14-of-17-attacks-got-through-now-2-of-2m7l",
+      "author": "Alex"
+    },
+    {
+      "title": "Race Conditions in n8n AI Agent Workflows (and the Fix)",
+      "type": "Article",
+      "url": "https://dev.to/entechsolutions/race-conditions-in-n8n-ai-agent-workflows-and-the-fix-549d",
+      "author": "Andrey Tverdomed"
+    },
+    {
+      "title": "Zapier to n8n Migration Cost: 2026 Self-Hosted Setup Guide",
+      "type": "Article",
+      "url": "https://dev.to/deshu/zapier-to-n8n-migration-cost-2026-self-hosted-setup-guide-3c02",
+      "author": "Deshu"
+    },
+    {
+      "title": "Nobody installs your MCP server. The ones who do don't use it.",
+      "type": "Article",
+      "url": "https://dev.to/remoet/nobody-installs-your-mcp-server-the-ones-who-do-dont-use-it-18ka",
+      "author": "Carl-W"
+    },
+    {
+      "title": "Stop re-reading the whole sheet: a push-sync design for Google Sheets and n8n",
+      "type": "Article",
+      "url": "https://dev.to/vlotstroom/stop-re-reading-the-whole-sheet-a-push-sync-design-for-google-sheets-and-n8n-4jod",
+      "author": "vlotstroom"
+    },
+    {
+      "title": "Claude Code, Beyond the Prompt — Part 4: Your First MCP Server (Give Claude Safe Hands on Your Own Tools)",
+      "type": "Article",
+      "url": "https://dev.to/gde03/claude-code-beyond-the-prompt-part-4-your-first-mcp-server-give-claude-safe-hands-on-your-own-b8p",
+      "author": "Giulio D'Erme"
+    },
+    {
+      "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely (PART1)",
+      "type": "Article",
+      "url": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+      "author": "QuantumTechCoder"
+    },
+    {
+      "title": "I shipped 14 MCP servers this week. Gemma 4 changes which ones matter.",
+      "type": "Article",
+      "url": "https://dev.to/mukundakatta/i-shipped-14-mcp-servers-this-week-gemma-4-changes-which-ones-matter-1klk",
+      "author": "Mukunda Rao Katta"
+    },
+    {
+      "title": "Why Your MCP Setup Keeps Timing Out in 60 Seconds (And How I Fixed It on Windows)",
+      "type": "Article",
+      "url": "https://dev.to/jonathanmeltonfusional/why-your-mcp-setup-keeps-timing-out-in-60-seconds-and-how-i-fixed-it-on-windows-367a",
+      "author": "Jonathan Melton"
+    },
+    {
+      "title": "My MCP Server Holds Two API Keys. Every Tool Call Runs in the Same Process as Both.",
+      "type": "Article",
+      "url": "https://dev.to/enjoy_kumawat/my-mcp-server-holds-two-api-keys-every-tool-call-runs-in-the-same-process-as-both-58a9",
+      "author": "Enjoy Kumawat"
+    },
+    {
+      "title": "Building an ISO/IEC 27001-Ready MCP Security Scanner System on Notion MCP",
+      "type": "Article",
+      "url": "https://dev.to/terungwa-mzer/whos-auditing-your-ais-tools-building-an-iso-27001-ready-mcp-security-system-on-notion-mcp-338g",
+      "author": "Mzer Michael Terungwa"
+    },
+    {
+      "title": "Graph RAG Isn't a One-Shot Anymore — The Case for Agentic Graph RAG MCPs",
+      "type": "Article",
+      "url": "https://dev.to/ryantsuji/graph-rag-isnt-a-one-shot-anymore-the-case-for-agentic-graph-rag-mcps-1dj5",
+      "author": "Ryosuke Tsuji"
+    },
+    {
+      "title": "Building an MCP Server on AWS Lambda: Complete Serverless Architecture Guide",
+      "type": "Article",
+      "url": "https://dev.to/lucasbrogni1/building-an-mcp-server-on-aws-lambda-complete-serverless-architecture-guide-56jm",
+      "author": "Lucas Geovani Castro Brogni"
+    },
+    {
+      "title": "n8n + RAG + MCP: Designing an AI Workflow That Knows Where Its Knowledge Comes From",
+      "type": "Article",
+      "url": "https://dev.to/hosseinhezami/n8n-rag-mcp-designing-an-ai-workflow-that-knows-where-its-knowledge-comes-from-3nk3",
+      "author": "Hossein Hezami"
+    },
+    {
+      "title": "Rediscovering Domain-Driven Design, one MCP server at a time",
+      "type": "Article",
+      "url": "https://dev.to/aws/rediscovering-domain-driven-design-one-mcp-server-at-a-time-1i79",
+      "author": "Dennis Traub"
+    },
+    {
+      "title": "Your MCP server's tool descriptions are an attack surface",
+      "type": "Article",
+      "url": "https://dev.to/luckypipewrench/your-mcp-servers-tool-descriptions-are-an-attack-surface-37pj",
+      "author": "Josh Waldrep"
+    },
+    {
+      "title": "MCP C# Per-Request Client Capabilities: Read the Request, Not the Server",
+      "type": "Article",
+      "url": "https://dev.to/ssukhpinder/mcp-c-per-request-client-capabilities-read-the-request-not-the-server-566m",
+      "author": "Sukhpinder Singh"
+    },
+    {
+      "title": "MCP Won! Now What? Designing MCP Servers in 2026 (Part 2)",
+      "type": "Article",
+      "url": "https://dev.to/infoxicator/just-give-them-the-tools-designing-mcp-servers-in-2026-part-2-1i03",
+      "author": "Ruben Casas"
+    },
+    {
+      "title": "I open-sourced a 4-agent blood-panel triage workflow on heym, with a deterministic Python safety gate that runs BEFORE any LLM token",
+      "type": "Article",
+      "url": "https://dev.to/frank_brsrk/i-open-sourced-a-4-agent-blood-panel-triage-workflow-on-heym-with-a-deterministic-python-safety-1bhn",
+      "author": "Frank Brsrk"
+    },
+    {
+      "title": "MCP vs. API Explained: Do We Still Need APIs After MCP?",
+      "type": "Article",
+      "url": "https://dev.to/thesnehamk/mcp-vs-api-explained-do-we-still-need-apis-after-mcp-2kkk",
+      "author": "Sneha M K"
+    },
+    {
+      "title": "Bring MCP Apps into your OWN app with CopilotKit & AG-UI",
+      "type": "Article",
+      "url": "https://dev.to/copilotkit/bring-mcp-apps-into-your-own-app-with-copilotkit-ag-ui-258h",
+      "author": "Anmol Baranwal"
+    },
+    {
+      "title": "The MCP Transparency Problem: When Your Agent Can't Show Its Work",
+      "type": "Article",
+      "url": "https://dev.to/arkforge-ceo/the-mcp-transparency-problem-when-your-agent-cant-show-its-work-3mg0",
+      "author": "ArkForge"
+    },
+    {
+      "title": "I Built 7 MCP Servers for Security Tools. The Protocol Was the Easy Part.",
+      "type": "Article",
+      "url": "https://dev.to/solomonneas/i-built-7-mcp-servers-for-security-tools-the-protocol-was-the-easy-part-4137",
+      "author": "Solomon Neas"
+    },
+    {
+      "title": "I fault-injected 60 live MCP tool failures: LLMs lied, my verifier hit a 38% false-positive wall, and here is what fixed both",
+      "type": "Article",
+      "url": "https://dev.to/rollsolo/i-fault-injected-60-live-mcp-tool-failures-llms-lied-my-verifier-hit-a-38-false-positive-wall-4iac",
+      "author": "Sean Maxwell"
+    },
+    {
+      "title": "Build an MCP server in Rust with rmcp: a walk-through 🦀",
+      "type": "Article",
+      "url": "https://dev.to/aws-builders/build-an-mcp-server-in-rust-with-rmcp-a-walk-through-41o3",
+      "author": "xbill"
+    },
+    {
+      "title": "Is This How We'll Build Websites Soon? (webMCP Live Demo 🚀)",
+      "type": "Article",
+      "url": "https://dev.to/sylwia-lask/is-this-how-well-build-websites-soon-webmcp-live-demo--2e33",
+      "author": "Sylwia Laskowska"
+    },
+    {
+      "title": "Nano Banana 2 Lite, Revisited: MCP 2.0, the New Interactions API, and Three Agent CLIs",
+      "type": "Article",
+      "url": "https://dev.to/gde/nano-banana-2-lite-revisited-mcp-20-the-new-interactions-api-and-three-agent-clis-37g5",
+      "author": "xbill"
+    },
+    {
+      "title": "Designing MCP Tools for a 7B Model, Not a 70B One",
+      "type": "Article",
+      "url": "https://dev.to/binushefieldshifani/designing-mcp-tools-for-a-7b-model-not-a-70b-one-4ffg",
+      "author": "Binu Shefield Shifani"
+    },
+    {
+      "title": "How to Build a Secure MCP Server for AI Agents",
+      "type": "Article",
+      "url": "https://dev.to/sholajegede/how-to-build-a-secure-mcp-server-for-ai-agents-551g",
+      "author": "Shola Jegede"
+    },
+    {
+      "title": "My MCP integration got rejected. Almost nothing in the server had to change.",
+      "type": "Article",
+      "url": "https://dev.to/eugeniya_ivanova_4a58eadc/my-mcp-integration-got-rejected-almost-nothing-in-the-server-had-to-change-npb",
+      "author": "Eugeniya Ivanova"
+    },
+    {
+      "title": "MCP server for C# development with real NuGet reflection",
+      "type": "Article",
+      "url": "https://dev.to/prashant_patil_9e62d3fa8a/i-just-wanted-claude-to-stop-hallucinating-my-nuget-apis-somehow-i-ended-up-building-a-full-c-dev-12om",
+      "author": "Prashant Patil"
+    },
+    {
+      "title": "Harnessing Google Workspace MCP Servers with Google Apps Script",
+      "type": "Article",
+      "url": "https://dev.to/gde/harnessing-google-workspace-mcp-servers-with-google-apps-script-4ikl",
+      "author": "Tanaike"
+    },
+    {
+      "title": "Common n8n AI Workflow Errors and How to Fix Them",
+      "type": "Article",
+      "url": "https://dev.to/bcncodeschool/common-n8n-ai-workflow-errors-and-how-to-fix-them-2mg4",
+      "author": "George K."
+    },
+    {
+      "title": "Once Upon Agentic AI (Part 2): Develop your own MCP server and cast its tools from Strands Agents",
+      "type": "Article",
+      "url": "https://dev.to/aws/once-upon-agentic-ai-part-2-develop-your-own-mcp-server-and-cast-its-tools-from-strands-agents-9ob",
+      "author": "TheWitcherish"
+    },
+    {
+      "title": "How I added experimental MCP Apps support to Apollo MCP Server with Goose",
+      "type": "Article",
+      "url": "https://dev.to/amandamartindev/how-i-added-experimental-mcp-apps-support-to-apollo-mcp-server-with-goose-2hjl",
+      "author": "Amanda"
+    },
+    {
+      "title": "CLI vs MCP: guía para agentes en producción",
+      "type": "Article",
+      "url": "https://dev.to/aws-espanol/cli-vs-mcp-guia-para-agentes-en-produccion-2dkc",
+      "author": "ricardoceci"
+    },
+    {
+      "title": "I Built a Tool That Grades MCP Servers. Notion's Got an F.",
+      "type": "Article",
+      "url": "https://dev.to/0coceo/i-built-a-tool-that-grades-mcp-servers-notions-got-an-f-96p",
+      "author": "0coCeo"
+    },
+    {
+      "title": "Blocking an AI agent's shortcuts with tools: what verifying code comments taught me about steering and MCP",
+      "type": "Article",
+      "url": "https://dev.to/aws-builders/blocking-an-ai-agents-shortcuts-with-tools-what-verifying-code-comments-taught-me-about-steering-i90",
+      "author": "Kento IKEDA"
+    },
+    {
+      "title": "My clients explain automations in rambling WhatsApp voice notes. Now my laptop answers with an n8n workflow",
+      "type": "Article",
+      "url": "https://dev.to/gartox/my-clients-explain-automations-in-rambling-whatsapp-voice-notes-now-my-laptop-answers-with-an-n8n-4dj0",
+      "author": "Jesus Manuel Garcia Torres"
+    },
+    {
+      "title": "I Didn’t Get MCP Until I Built One",
+      "type": "Article",
+      "url": "https://dev.to/dvddpl/i-didnt-get-mcp-until-i-built-one-20c5",
+      "author": "Davide de Paolis"
+    },
+    {
+      "title": "Your n8n Workflow Has 40 Nodes. Should Any of Them Be an AI Agent?",
+      "type": "Article",
+      "url": "https://dev.to/hosseinhezami/your-n8n-workflow-has-40-nodes-should-any-of-them-be-an-ai-agent-14bk",
+      "author": "Hossein Hezami"
+    },
+    {
+      "title": "Architecting a Human-in-the-Loop AI Support Agent with n8n and Laravel",
+      "type": "Article",
+      "url": "https://dev.to/hosseinhezami/architecting-a-human-in-the-loop-ai-support-agent-with-n8n-and-laravel-40nc",
+      "author": "Hossein Hezami"
+    },
+    {
+      "title": "How I Would Design an n8n AI System That Can Recover From Its Own Failures",
+      "type": "Article",
+      "url": "https://dev.to/hosseinhezami/how-i-would-design-an-n8n-ai-system-that-can-recover-from-its-own-failures-2b3g",
+      "author": "Hossein Hezami"
+    },
+    {
+      "title": "FastMCP Is Now MCPServer: Migrating a Python MCP Server to the MCP SDK 2.x",
+      "type": "Article",
+      "url": "https://dev.to/gde/fastmcp-is-now-mcpserver-migrating-a-python-mcp-server-to-the-mcp-sdk-2x-2nhj",
+      "author": "xbill"
+    },
+    {
+      "title": "Nano Banana 2 Lite in Kiro CLI 3: MCP 2.0, the New Interactions API, and Headless Permissions",
+      "type": "Article",
+      "url": "https://dev.to/gde/nano-banana-2-lite-in-kiro-cli-3-mcp-20-the-new-interactions-api-and-headless-permissions-3faj",
+      "author": "xbill"
+    },
+    {
+      "title": "How I reply to IndiaMART leads in under a minute with n8n, WhatsApp and a Google Sheet",
+      "type": "Article",
+      "url": "https://dev.to/chandan_kumar_04fbeac3907/how-i-reply-to-indiamart-leads-in-under-a-minute-with-n8n-whatsapp-and-a-google-sheet-1b9l",
+      "author": "Chandan Kumar"
+    },
+    {
+      "title": "Workspace MCP at General Availability: Deploying and Configuring It With Claude Code",
+      "type": "Article",
+      "url": "https://dev.to/gde/workspace-mcp-at-general-availability-deploying-and-configuring-it-with-claude-code-12cl",
+      "author": "xbill"
+    },
+    {
+      "title": "Your Agent Has a Side Door: Testing MCP Policy Beyond the Tool List",
+      "type": "Article",
+      "url": "https://dev.to/bengreenberg/your-agent-has-a-side-door-testing-mcp-policy-beyond-the-tool-list-1699",
+      "author": "Ben Greenberg"
+    },
+    {
+      "title": "Fix Duplicate Orders and Charges from Webhook Retries in n8n (Idempotency Gate Pattern)",
+      "type": "Article",
+      "url": "https://dev.to/cortexflow_tech/fix-duplicate-orders-and-charges-from-webhook-retries-in-n8n-idempotency-gate-pattern-2af5",
+      "author": "CortexFlow"
+    },
+    {
+      "title": "MCP Just Went Stateless and \"Broke\" Half the Ecosystem: Here Is My Fix",
+      "type": "Article",
+      "url": "https://dev.to/kike/mcp-just-went-stateless-and-broke-half-the-ecosystem-here-is-my-fix-46j1",
+      "author": "Enrique Bruzual"
+    },
+    {
+      "title": "How to Replace an n8n Workflow with Claude Code (Step by Step)",
+      "type": "Article",
+      "url": "https://dev.to/tariq_osmani/how-to-replace-an-n8n-workflow-with-claude-code-step-by-step-3a9h",
+      "author": "Tariq Osmani"
+    },
+    {
+      "title": "MCP Just Landed on Your Phone: What Google AI Edge Gallery Actually Does",
+      "type": "Article",
+      "url": "https://dev.to/dannwaneri/mcp-just-landed-on-your-phone-what-google-ai-edge-gallery-actually-does-1567",
+      "author": "Daniel Nwaneri"
+    },
+    {
+      "title": "Looker's Native MCP Server with Claude Code",
+      "type": "Article",
+      "url": "https://dev.to/gde/lookers-native-mcp-server-with-claude-code-11j8",
+      "author": "xbill"
+    },
+    {
+      "title": "MCP Development with Rust and Gemini CLI",
+      "type": "Article",
+      "url": "https://dev.to/gde/mcp-development-with-rust-and-gemini-cli-5emd",
+      "author": "xbill"
+    },
+    {
+      "title": "The Connected Agent: Scaling Antigravity 2.0 with Google Cloud Data Services and Model Context Protocol",
+      "type": "Article",
+      "url": "https://dev.to/gde/the-connected-agent-scaling-antigravity-20-with-google-cloud-data-services-and-model-context-bk0",
+      "author": "Saurabh Mishra"
+    },
+    {
+      "title": "I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+      "type": "Article",
+      "url": "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45",
+      "author": "QuantumTechCoder"
+    },
+    {
+      "title": "Gemma 4 in Rust on TorchTPU: A Native TPU Rig With PyO3 and MCP",
+      "type": "Article",
+      "url": "https://dev.to/gde/gemma-4-in-rust-on-torchtpu-a-native-tpu-rig-with-pyo3-and-mcp-47j1",
+      "author": "xbill"
+    },
+    {
+      "title": "Closed-Won to Kickoff in One Workflow: A Client Onboarding Handoff Automation in n8n (2026)",
+      "type": "Article",
+      "url": "https://dev.to/vietautomation/closed-won-to-kickoff-in-one-workflow-a-client-onboarding-handoff-automation-in-n8n-2026-4aic",
+      "author": "Viet Automation"
+    },
+    {
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "type": "Article",
+      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "From Local MCP Server to AWS Deployment in Two Commands",
+      "type": "Article",
+      "url": "https://dev.to/aws/from-local-mcp-server-to-aws-deployment-in-two-commands-ag4",
+      "author": "Dennis Traub"
+    },
+    {
+      "title": "The Seven Deadly Sins of MCP: Operational Sins",
+      "type": "Article",
+      "url": "https://dev.to/riferrei/the-seven-deadly-sins-of-mcp-operational-sins-1892",
+      "author": "Ricardo Ferreira"
+    },
+    {
+      "title": "An n8n lead-form HubSpot Slack workflow that doesn't create duplicates (free template)",
+      "type": "Article",
+      "url": "https://dev.to/devxtools/an-n8n-lead-form-hubspot-slack-workflow-that-doesnt-create-duplicates-free-template-4p4n",
+      "author": "DevX"
+    },
+    {
+      "title": "MCP Spine v0.2.5: I Built a Full Middleware Stack for MCP Tool Calls",
+      "type": "Article",
+      "url": "https://dev.to/donnyb369422e67b98e4b668da/mcp-spine-v025-i-built-a-full-middleware-stack-for-mcp-tool-calls-49h7",
+      "author": "Donnyb369"
+    },
+    {
+      "title": "An MCP Tool Call Can Resolve and Still Fail",
+      "type": "Article",
+      "url": "https://dev.to/gde/an-mcp-tool-call-can-resolve-and-still-fail-52kc",
+      "author": "Raju Dandigam"
+    },
+    {
+      "title": "Wiring the Reasoning Loop: Gemini + Neo4j + MCP for Multi-Hop AI Agents",
+      "type": "Article",
+      "url": "https://dev.to/gde/wiring-the-reasoning-loop-gemini-neo4j-mcp-for-multi-hop-ai-agents-51p9",
+      "author": "Saurabh Mishra"
+    },
+    {
+      "title": "An MI300X Over MCP: What the Matrix Cores Execute, and What They Don't",
+      "type": "Article",
+      "url": "https://dev.to/gde/an-mi300x-over-mcp-what-the-matrix-cores-execute-and-what-they-dont-1me9",
+      "author": "xbill"
+    },
+    {
+      "title": "drueber/mcp-workshop",
+      "type": "Repo",
+      "url": "https://github.com/drueber/mcp-workshop",
+      "author": "drueber",
+      "level": 2
+    },
+    {
+      "title": "First steps",
+      "type": "Docs",
+      "url": "https://py.sdk.modelcontextprotocol.io/get-started/first-steps/",
+      "author": "MCP Python SDK",
+      "level": 2
+    },
+    {
+      "title": "Get started with MCP in Python · MCP Python SDK",
+      "type": "Course",
+      "url": "https://py.sdk.modelcontextprotocol.io/get-started/",
+      "author": "Model Context Protocol",
+      "level": 2
+    },
+    {
+      "title": "openai-agents-python/docs/mcp.md at main · openai/openai-agents-python",
+      "type": "Repo",
+      "url": "https://github.com/openai/openai-agents-python/blob/main/docs/mcp.md",
+      "author": "OpenAI",
+      "level": 3
+    },
+    {
+      "title": "typescript-sdk/docs/get-started/first-server.md at main · modelcontextprotocol/typescript-sdk",
+      "type": "Course",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/blob/main/docs/get-started/first-server.md",
+      "author": "Model Context Protocol",
+      "level": 2
+    },
+    {
+      "title": "Using and building MCP servers",
+      "type": "Course",
+      "url": "https://pamelafox.github.io/github-copilot-mcp-tutorial/",
+      "author": "Pamela Fox",
+      "level": 2
+    },
+    {
+      "title": "Webhook-triggered AI agent - Help Center",
+      "type": "Course",
+      "url": "https://help.make.com/webhook-triggered-ai-agent",
+      "author": "Make",
+      "level": 2
+    },
+    {
+      "title": "temporal-community/durable-ai-agents-workshop: Building Durable AI Agents with Python and Temporal for Instruqt",
+      "type": "Repo",
+      "url": "https://github.com/temporal-community/durable-ai-agents-workshop",
+      "author": "Temporal Community",
+      "level": 3
+    },
+    {
+      "title": "modelcontextprotocol/example-remote-server",
+      "type": "Repo",
+      "url": "https://github.com/modelcontextprotocol/example-remote-server",
+      "author": "MCP",
+      "level": 3
+    },
+    {
+      "title": "Build your first MCP server in Python",
+      "type": "Course",
+      "url": "https://pamelafox.github.io/pycon2026-mcp-tutorial/",
+      "author": "Pamela Fox",
+      "level": 3
+    },
+    {
+      "title": "Build a semantic search engine with LangChain - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/knowledge-base",
+      "author": "LangChain",
+      "level": 3
+    },
+    {
+      "title": "cory-nava/sample-n8n-workflows: A place to put my sample n8n workflows",
+      "type": "Repo",
+      "url": "https://github.com/cory-nava/sample-n8n-workflows",
+      "author": "Cory Nava",
+      "level": 3
+    },
+    {
+      "title": "GlobalAICommunity/mcp-workshop",
+      "type": "Repo",
+      "url": "https://github.com/GlobalAICommunity/mcp-workshop",
+      "author": "Global AI Community",
+      "level": 3
+    },
+    {
+      "title": "i-ayush-7/n8n-Full-Course",
+      "type": "Repo",
+      "url": "https://github.com/i-ayush-7/n8n-Full-Course",
+      "author": "i-ayush-7",
+      "level": 2
+    },
+    {
+      "title": "Build a SQL agent - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/sql-agent",
+      "author": "LangChain",
+      "level": 3
+    },
+    {
+      "title": "The observability agent | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/claude-agent-sdk-02-the-observability-agent",
+      "author": "Anthropic",
+      "level": 2
+    },
+    {
+      "title": "Build custom MCP servers | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/build-custom-mcp-servers",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "GitHub - tylerprogramming/n8n-full-beginner-course · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/tylerprogramming/n8n-full-beginner-course",
+      "author": "Tyler Programming",
+      "level": 2
+    },
+    {
+      "title": "Connect to local MCP servers - Model Context Protocol",
+      "type": "Course",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers",
+      "author": "Model Context Protocol",
+      "level": 2
+    },
+    {
+      "title": "Model Context Protocol (MCP) - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/mcp",
+      "author": "LangChain",
+      "level": 2
+    },
+    {
+      "title": "GitHub - LinkedInLearning/build-ai-agents-and-automate-workflows-with-n8n-5437042: This is a code repository for the LinkedIn Learning course Build AI Agents and Automate Workflows with n8n [ASI] · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/LinkedInLearning/build-ai-agents-and-automate-workflows-with-n8n-5437042",
+      "author": "LinkedIn Learning",
+      "level": 2
+    },
+    {
+      "title": "Build a personal assistant with subagents - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents-personal-assistant",
+      "author": "LangChain",
+      "level": 3
+    },
+    {
+      "title": "Build customer support with handoffs - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs-customer-support",
+      "author": "LangChain",
+      "level": 3
+    },
+    {
+      "title": "quickstart-resources/weather-server-python/README.md at main · modelcontextprotocol/quickstart-resources · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/modelcontextprotocol/quickstart-resources/blob/main/weather-server-python/README.md",
+      "author": "MCP",
+      "level": 3
+    },
+    {
+      "title": "samples-python/langgraph_plugin/README.md at main · temporalio/samples-python · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/temporalio/samples-python/blob/main/langgraph_plugin/README.md",
+      "author": "Temporal",
+      "level": 3
+    },
+    {
+      "title": "Creating a JavaScript action - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/create-actions/create-a-javascript-action",
+      "author": "GitHub",
+      "level": 3
+    },
+    {
+      "title": "Call APIs | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/call-apis",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Human-in-the-loop for tools | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Set a human fallback for AI workflows | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/set-a-human-fallback-for-ai-workflows",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Use AI for parameters | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/use-ai-for-parameters",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Build a Slack bot with the Agents API",
+      "type": "Course",
+      "url": "https://developers.openai.com/cookbook/examples/agents_api/apps/slack_bot/readme/",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "MCP client connection examples | Connect | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-client-examples",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Loop | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/flow-logic/loop",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Convert to sub-workflows | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/flow-logic/convert-to-sub-workflows",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Handle errors gracefully | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Run quick evaluations | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/run-quick-evaluations",
+      "author": "n8n",
+      "level": 3
+    }
+  ]
+}

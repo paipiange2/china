@@ -1,0 +1,2264 @@
+{
+  "skill": "Quant Foundations & Market Data",
+  "resources": [
+    {
+      "title": "MIT Open Courseware - Analytics of Finance",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/sloan-school-of-management/15-450-analytics-of-finance-fall-2010/",
+      "level": 1
+    },
+    {
+      "title": "MIT Open Courseware - Investments",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/sloan-school-of-management/15-433-investments-spring-2003/",
+      "level": 1
+    },
+    {
+      "title": "MIT Open Courseware - Topics in Mathematics with Applications in Finance",
+      "type": "Course",
+      "url": "https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/",
+      "level": 1
+    },
+    {
+      "title": "Excel Personal Finance Tracker 101 | Build & Automate Yours in Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZdqNZizZ6N0",
+      "level": 1
+    },
+    {
+      "title": "the student guide to personal finance 💸 adulting 101",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MXCvtC0HqLE",
+      "level": 1
+    },
+    {
+      "title": "Personal Finance 101: Budgeting, Debt, Saving & Investing (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SuVhejQeHrI",
+      "level": 1
+    },
+    {
+      "title": "Financial Literacy In 63 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ouvbeb2wSGA",
+      "level": 1
+    },
+    {
+      "title": "Stock Market for Beginners in 2027 – The Ultimate Investing Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bb6_M_srMBk",
+      "level": 1
+    },
+    {
+      "title": "How to Invest for Beginners (Full Guide + Live Example)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iCzBVWdNOeE",
+      "level": 1
+    },
+    {
+      "title": "How To Start Trading As A Beginner In 2026 (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HN6frMMfjzE",
+      "level": 1
+    },
+    {
+      "title": "How to Detect Financial Fraud Patterns with Knowledge Graphs: A Production Guide",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-detect-financial-fraud-patterns-with-knowledge-graphs-a-production-guide/",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Local-First CLI Financial Tracker with Rust [Full Handbook]",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-local-first-cli-financial-tracker-with-rust/",
+      "level": 1
+    },
+    {
+      "title": "How to Use Trading 212 in 2027 (Full Investing Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kg8EKQd0NWQ",
+      "level": 1
+    },
+    {
+      "title": "Trading Strategies in Emerging Markets Specialization",
+      "type": "Course",
+      "url": "https://www.coursera.org/specializations/trading-strategy",
+      "level": 1
+    },
+    {
+      "title": "What Is Corporate Finance? Key Concepts, Types, and Career Paths Explained",
+      "type": "Article",
+      "url": "https://www.coursera.org/articles/corporate-finance",
+      "level": 1
+    },
+    {
+      "title": "Regime-Switching Pairs Trading in the S&P 500",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/21678/regime-switching-pairs-trading-in-the-s-amp-p-500/",
+      "level": 1
+    },
+    {
+      "title": "Shorting Unprofitable International Stocks Against the S&P 500",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/21634/shorting-unprofitable-international-stocks-against-the-s-amp-p-500/",
+      "level": 1
+    },
+    {
+      "title": "Following the Stock Purchases of Senators",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/21469/following-the-stock-purchases-of-senators/",
+      "level": 1
+    },
+    {
+      "title": "Sizing Market Exposure With Aggregate Sales Growth",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/21132/sizing-market-exposure-with-aggregate-sales-growth/",
+      "level": 1
+    },
+    {
+      "title": "Intraday Volume Periodicity",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/21066/intraday-volume-periodicity/",
+      "level": 1
+    },
+    {
+      "title": "Cross-Asset ETF Momentum with a Correlation-Based Short Hedge",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/21050/cross-asset-etf-momentum-with-a-correlation-based-short-hedge/",
+      "level": 1
+    },
+    {
+      "title": "Filing Language Stability as a Selection Signal",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/20966/filing-language-stability-as-a-selection-signal/",
+      "level": 1
+    },
+    {
+      "title": "The MAX Effect with VIX-Based Leverage Scaling",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/20886/the-max-effect-with-vix-based-leverage-scaling/",
+      "level": 1
+    },
+    {
+      "title": "The Only Investing Video You’ll Ever Need (Start With $0)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bfENsVP77VQ",
+      "level": 1
+    },
+    {
+      "title": "Make an Investment Portfolio Tracker in Excel (Stocks, ETFs, Crypto etc.)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zkx6b2NF-CU",
+      "level": 1
+    },
+    {
+      "title": "Build Your Own Personal Budget Dashboard | Budget Spreadsheet | Personal Finance",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mfPIx1whoAc",
+      "level": 1
+    },
+    {
+      "title": "These Are The Steps To Manage Your Money | Personal Finance Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UcAY6qRHlw0",
+      "level": 1
+    },
+    {
+      "title": "6 principles of personal finance and budgeting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XYkwa1D1AC4",
+      "level": 1
+    },
+    {
+      "title": "💰 Personal Finance Dashboard in Excel | Budget, Expense & Savings Tracker | Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1lYB6FopbaQ",
+      "level": 1
+    },
+    {
+      "title": "NOTION TUTORIAL | How to Create Aesthetic Personal Finance & Budget Tracker in Notion *from scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3aOmGr4a1Qg",
+      "level": 1
+    },
+    {
+      "title": "Actual Budget Tutorial (2025) - How to Use Actual Budget for Personal Finance & Budget Tracking",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LMVqJ10GXII",
+      "level": 1
+    },
+    {
+      "title": "Show HN: Fungible – A local personal finance app in the terminal",
+      "type": "Repo",
+      "url": "https://github.com/tomfunk/fungible",
+      "level": 1
+    },
+    {
+      "title": "Excel for Finance & FP&A Professionals – Training on Forecasting, Budgeting, Variance Analysis",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=apc92cJroOg",
+      "level": 1
+    },
+    {
+      "title": "Personal Finance Tracker Notion Walkthrough — Budgets, 12-Month Bills & Savings",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ULr07gki900",
+      "level": 1
+    },
+    {
+      "title": "Firefly III: An open-source personal finance manager",
+      "type": "Repo",
+      "url": "https://github.com/firefly-iii/firefly-iii",
+      "level": 1
+    },
+    {
+      "title": "$1M personal finance and wealth management software now free and open-source",
+      "type": "Repo",
+      "url": "https://github.com/maybe-finance/maybe",
+      "level": 1
+    },
+    {
+      "title": "Algorithmic Trading Using Python - Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xfzGZB4HhEE",
+      "level": 1
+    },
+    {
+      "title": "Algorithmic Trading – Machine Learning & Quant Strategies Course with Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9Y3yaoi9rUQ",
+      "level": 1
+    },
+    {
+      "title": "Build a Dynamic 3 Statement Financial Model From Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=66WChsYJ8C4",
+      "level": 1
+    },
+    {
+      "title": "How to Write Your First Quantum Circuit in Python: A Beginner's Step-by-Step Guide",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-write-your-first-quantum-circuit-in-python-a-beginner-s-step-by-step-guide/",
+      "level": 1
+    },
+    {
+      "title": "Learn Financial Modelling - Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QhBLvRu2XSI",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate Technical Analysis Trading Course (For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ttPGkFAROWk",
+      "level": 1
+    },
+    {
+      "title": "Basics of Technical Analysis || Learn Trading || Booming Bulls || Anish Singh Thakur",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CF-3gUqJ0Vs",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Financial Model in Excel - Full Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-ivpFNCU4CY",
+      "level": 1
+    },
+    {
+      "title": "MASTER AI Trading in 70 Minutes (Full Claude + TradingView Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=54i7wfbuCQA",
+      "level": 1
+    },
+    {
+      "title": "What is Quantitative Finance? 📈 Intro for Aspiring Quants",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JVtUcM1sWQw",
+      "level": 1
+    },
+    {
+      "title": "Momentum in Capital-Gain Stocks",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/21160/momentum-in-capital-gain-stocks/",
+      "level": 1
+    },
+    {
+      "title": "Statistical Outlier Selection for Momentum Stocks",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/21382/statistical-outlier-selection-for-momentum-stocks/",
+      "level": 1
+    },
+    {
+      "title": "MIT Professor on How AI & LLMs are Shaping Financial Advice, Analysis, & Risk Management: Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ui7kRlJMqjM",
+      "level": 1
+    },
+    {
+      "title": "QuantConnect Options API | Introduction To Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/introduction-to-options/quantconnect-options-api",
+      "level": 1
+    },
+    {
+      "title": "Learn Financial Modelling - Step by Step - Session 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9vAqWaRnfsU",
+      "level": 1
+    },
+    {
+      "title": "Build a Market Time Machine: Replay Trading Sessions with Python and WebSockets",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/build-a-market-time-machine-replay-trading-sessions-with-python-and-websockets/",
+      "level": 1
+    },
+    {
+      "title": "How to Find Stock-Specific Moves in the S&P 500 with Python",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-find-stock-specific-moves-in-the-s-p-500-with-python/",
+      "level": 1
+    },
+    {
+      "title": "Excel for Finance and Accounting Full Course Tutorial (3+ Hours)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hkybRW7Z3Yk",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Local AI Agent With Python (Ollama, LangChain & RAG)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E4l91XKQSgw",
+      "level": 1
+    },
+    {
+      "title": "Build a Dynamic Financial Model in Just 15 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Iiq4Sem9GPM",
+      "level": 1
+    },
+    {
+      "title": "Live Stock Data in Excel: Build a Pro Portfolio Tracker in 15 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7CqWwbcOxk4",
+      "level": 1
+    },
+    {
+      "title": "Build a 3 Statement Financial Model (FULL Tutorial + Free Template)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1KvrQOQPCDI",
+      "level": 1
+    },
+    {
+      "title": "Python Algorithmic Trading Course – Massive, SnapTrade & Alpaca Integrations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zH2Mg782XhA",
+      "level": 1
+    },
+    {
+      "title": "How To Automate Your Finances with Python - Full Tutorial (Pandas, Streamlit, Plotly & More)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wqBlmAWqa6A",
+      "level": 1
+    },
+    {
+      "title": "Learn Financial Modeling Essentials in Excel (FREE Crash Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=64A6HJDEbKA",
+      "level": 1
+    },
+    {
+      "title": "Volatility-Targeted QQQ–TLT Rotation with a Multi-Scale CNN-LSTM Forecast",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/20371/volatility-targeted-qqq-tlt-rotation-with-a-multi-scale-cnn-lstm-forecast/",
+      "level": 1
+    },
+    {
+      "title": "Python Algorithmic Trading with SnapTrade, Massive, Alpaca",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/python-algorithmic-trading-with-snaptrade-massive-alpaca/",
+      "level": 1
+    },
+    {
+      "title": "Dynamic Conversion Arbitrage on the Magnificent 7",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/20937/dynamic-conversion-arbitrage-on-the-magnificent-7/",
+      "level": 1
+    },
+    {
+      "title": "Why Your Quantum Circuit Works in a Simulator but Fails on Real Hardware [Full Handbook]",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/why-your-quantum-circuit-works-in-a-simulator-but-fails-on-real-hardware-full-handbook/",
+      "level": 1
+    },
+    {
+      "title": "What do Wall Street quants actually do?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DuBrreMiZlA",
+      "level": 1
+    },
+    {
+      "title": "I Built an AI Trading System With Claude + TradingView",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IqvnryFzZD4",
+      "level": 1
+    },
+    {
+      "title": "Excel Financial Modeling | Sensitivity & Scenario Analysis",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oBs4GoubFcY",
+      "level": 1
+    },
+    {
+      "title": "Excel Stock Portfolio Dashboard - FREE File Download",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D44EDant0rs",
+      "level": 1
+    },
+    {
+      "title": "wtf is a “Quant”... (finance bro + autism)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7k2B6OTzmRQ",
+      "level": 1
+    },
+    {
+      "title": "Create a Stock Portfolio Tracker on Excel Using Live Data",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GVBd5wauY7A",
+      "level": 1
+    },
+    {
+      "title": "Why Independent Quants Don't Exist",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9g-JrmyGJvU",
+      "level": 1
+    },
+    {
+      "title": "Algorithmic Trading with Python and Backtrader (Part 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UNkH1TQl7qo",
+      "level": 1
+    },
+    {
+      "title": "How to Do Technical Analysis for Beginners in 2025 | Forex Trading Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lNPRb2GPOwI",
+      "level": 1
+    },
+    {
+      "title": "How To Read Stock Charts For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J-ntsk7Dsd0",
+      "level": 1
+    },
+    {
+      "title": "Algorithmic Trading Python for Beginners - FULL TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GDMkkmkJigw",
+      "level": 1
+    },
+    {
+      "title": "Technical Analysis For Beginners: Candlestick Trading Guide!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=evAJW38orgM",
+      "level": 1
+    },
+    {
+      "title": "Nepse Technical Analysis for Beginners | Nepal Share Market | Full Course by CA Supriya Sharma",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T5-R_hXUiH4",
+      "level": 1
+    },
+    {
+      "title": "Intro to Python for Finance: A Beginner's Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uOqPElBsBmM",
+      "level": 1
+    },
+    {
+      "title": "Quant Trading: Explained by a Jane Street Intern",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l-CTe4IHWdw",
+      "level": 1
+    },
+    {
+      "title": "Financial Modeling Explained in 10 Minutes (Even a Beginner Can Do This)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=No8o6f0V1aA",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Algorithmic Trading Using Python - How to Create & Test Trading Algorithm",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fqltiq5EahU",
+      "level": 1
+    },
+    {
+      "title": "Step-by-step guide to start Options Trading using Python | Aseem Singhal | Algo Trading",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5VbIvYuNbRY",
+      "level": 1
+    },
+    {
+      "title": "What is Financial Modeling? (Full Beginner’s Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AYyzkfkeE-8",
+      "level": 1
+    },
+    {
+      "title": "How To Code A Trading Bot With Interactive Brokers and Python (For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XKbk8SY9LD0",
+      "level": 1
+    },
+    {
+      "title": "Start Learning Financial Modelling | Beginner’s Guide | Session 1 | Kuldeep Sir",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H9mi3Jo9YAk",
+      "level": 1
+    },
+    {
+      "title": "Financial Modeling Full Course for Beginners [With Practical Case Study]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Rf2QhfF9LgA",
+      "level": 1
+    },
+    {
+      "title": "Portfolio Optimization in Excel: Step by Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XQS17YrZvEs",
+      "level": 1
+    },
+    {
+      "title": "Part 1/9 - Learn Financial Modeling in Excel - Step by Step (By Ex-JP Morgan Analyst)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8hG6FKCJUYQ",
+      "level": 1
+    },
+    {
+      "title": "Predict The Stock Market With Machine Learning And Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1O_BenficgE",
+      "level": 1
+    },
+    {
+      "title": "FULL Technical Analysis Day Trading Guide 2025 (ALL Levels To Pro)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=17dYvqJNtGA",
+      "level": 1
+    },
+    {
+      "title": "Build a 3-Statement Financial Model [Free Course]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Rmi9fwkJjHw",
+      "level": 1
+    },
+    {
+      "title": "Technical Analysis & Trading Strategy Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LEsBoUG8_Jk",
+      "level": 1
+    },
+    {
+      "title": "How to get into quant finance",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RjNTdLEECN4",
+      "level": 1
+    },
+    {
+      "title": "How to Build a 3-Statement Financial Model From Scratch (Expert Guide + Free Template)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1AUBZbbk53g",
+      "level": 1
+    },
+    {
+      "title": "I Trained a Reinforcement Learning Bot to Trade EURUSD in Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oW4hgB1vIoY",
+      "level": 1
+    },
+    {
+      "title": "The ULTIMATE Quant Finance Masterclass (8+ Hour Free Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rp-ErKtYoa0",
+      "level": 1
+    },
+    {
+      "title": "Financial Modeling Tutorial | Build a Three-Statement Model in 30 Minutes with CFI CEO Tim Vipond",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UMYDxmiVin4",
+      "level": 1
+    },
+    {
+      "title": "I Built an INSANE AI Trading Bot With Grok Bot + TradingView (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2WRl3_yFlEs",
+      "level": 1
+    },
+    {
+      "title": "How to break into quant trading (as a trader)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B1kCm9RAra0",
+      "level": 1
+    },
+    {
+      "title": "CFA Level I Crash Course | Session 4: Quantitative Methods - Day 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VDEoxwHSIMk",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Trading Bot in Python | Full Algorithmic Trading Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B0OPP-OVZhw",
+      "level": 1
+    },
+    {
+      "title": "Build a Python Trading Bot for Algorithmic Trading Using AI | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J3VEniAKg5A",
+      "level": 1
+    },
+    {
+      "title": "Undergrad Courses and Books to Prepare for Quant Masters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MrVahidTAUc",
+      "level": 1
+    },
+    {
+      "title": "[See Description] Pipeline Tutorial - Python for Finance with Quantopian and Zipline 20",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cXDpuigSsjg",
+      "level": 1
+    },
+    {
+      "title": "Python: Data Types and Data Structures | Introduction To Financial Python on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/introduction-to-financial-python/data-types-and-data-structures",
+      "level": 1
+    },
+    {
+      "title": "Python: Functions and Object-Oriented Programming | Introduction To Financial Python on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/introduction-to-financial-python/functions-and-objective-oriented-programming",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Quantitative Trading",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mkzcntzznMc",
+      "level": 1
+    },
+    {
+      "title": "Everything You Need to Become a Quant in 31 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M23f8jouwWU",
+      "level": 1
+    },
+    {
+      "title": "I Backtested 21 Years of Market Data in 6 Seconds with ChatGPT: This Changes Everything",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sYRCzSbvOpQ",
+      "level": 1
+    },
+    {
+      "title": "How quant trading strategies are developed and tested w/ Ernie Chan",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DW9zQ8Hz6gQ",
+      "level": 1
+    },
+    {
+      "title": "How Quant Finance Made Me $1.6M Trading Prop Firms",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PMGhHCjYG5c",
+      "level": 1
+    },
+    {
+      "title": "Math for Quantatative Finance",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8U0ksSGEHtc",
+      "level": 1
+    },
+    {
+      "title": "How I Made $48,000 Last Month Trading Options Using Support and Resistance",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FVW_i-rSyNM",
+      "level": 1
+    },
+    {
+      "title": "Learn Technical Analysis FAST & EASY | Step-By-Step Guide | Nepal Share Market | CA Supriya Sharma",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mud3aNn_l_k",
+      "level": 1
+    },
+    {
+      "title": "kaggle/Huge Stock Market Dataset",
+      "type": "Article",
+      "url": "https://www.kaggle.com/borismarjanovic/price-volume-data-for-all-us-stocks-etfs",
+      "level": 1
+    },
+    {
+      "title": "Bitcoin as a Leading Indicator",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/17902/bitcoin-as-a-leading-indicator/",
+      "level": 1
+    },
+    {
+      "title": "US Congress Trading API",
+      "type": "Repo",
+      "url": "https://github.com/johnisanerd/Apify-Congressional-Trading-Data-Scraper",
+      "level": 1
+    },
+    {
+      "title": "Earnings Call Transcript API",
+      "type": "Repo",
+      "url": "https://github.com/johnisanerd/Apify-Earnings-Call-Transcript-API",
+      "level": 1
+    },
+    {
+      "title": "Crunchbase Company API",
+      "type": "Repo",
+      "url": "https://github.com/johnisanerd/Apify-Crunchbase-Company-API",
+      "level": 1
+    },
+    {
+      "title": "Awesome Crypto API Node.js Examples",
+      "type": "Repo",
+      "url": "https://github.com/tiagosiebler/awesome-crypto-examples",
+      "level": 1
+    },
+    {
+      "title": "financial-dataset-generator",
+      "type": "Repo",
+      "url": "https://github.com/Erfaniaa/financial-dataset-generator",
+      "level": 1
+    },
+    {
+      "title": "S&P 500 Buybacks vs. SBC Open Dataset",
+      "type": "Repo",
+      "url": "https://github.com/weightedshares/sp500-buybacks-sbc-open-dataset",
+      "level": 1
+    },
+    {
+      "title": "tda-api",
+      "type": "Repo",
+      "url": "https://github.com/alexgolec/tda-api",
+      "level": 1
+    },
+    {
+      "title": "Technical Analysis and Feature Engineering",
+      "type": "Repo",
+      "url": "https://github.com/jo-cho/Technical_Analysis_and_Feature_Engineering",
+      "level": 1
+    },
+    {
+      "title": "Small Capitalization Stocks Premium Anomaly",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/investment-strategy-library/small-capitalization-stocks-premium-anomaly",
+      "level": 1
+    },
+    {
+      "title": "Harnessing the Twitter API for Sentiment Strategies",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/15926/harnessing-the-twitter-api-for-sentiment-strategies/",
+      "level": 1
+    },
+    {
+      "title": "RSI Indicator with Martingale Position Sizing",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/15924/rsi-indicator-with-martingale-position-sizing/",
+      "level": 1
+    },
+    {
+      "title": "I Gave ChatGPT Access to Stock Market Data. The Results Are Insane!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EPYIwWBXo-M",
+      "level": 1
+    },
+    {
+      "title": "Better System Trader EP028 - David Aronson shares research into indicators that identify Bull and Bear markets.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q4rV0Y9NokI",
+      "level": 1
+    },
+    {
+      "title": "FranchisorMap US Franchise FDD & SBA Dataset",
+      "type": "Repo",
+      "url": "https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset",
+      "level": 1
+    },
+    {
+      "title": "Crypto Indicators MCP",
+      "type": "Repo",
+      "url": "https://github.com/kukapay/crypto-indicators-mcp",
+      "level": 1
+    },
+    {
+      "title": "TradingView MCP",
+      "type": "Repo",
+      "url": "https://github.com/atilaahmettaner/tradingview-mcp",
+      "level": 1
+    },
+    {
+      "title": "Chart Library MCP",
+      "type": "Repo",
+      "url": "https://github.com/grahammccain/chart-library-mcp",
+      "level": 1
+    },
+    {
+      "title": "tulipindicators",
+      "type": "Repo",
+      "url": "https://github.com/TulipCharts/tulipindicators",
+      "level": 1
+    },
+    {
+      "title": "technicalindicators",
+      "type": "Repo",
+      "url": "https://github.com/anandanand84/technicalindicators",
+      "level": 1
+    },
+    {
+      "title": "Bitcoin Regime Signal for Growth Equities",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/21195/bitcoin-regime-signal-for-growth-equities/",
+      "level": 1
+    },
+    {
+      "title": "How to Trade Cryptocurrency: A Practical Guide for Beginners",
+      "type": "Article",
+      "url": "https://www.coursera.org/articles/cryptocurrency-trading",
+      "level": 1
+    },
+    {
+      "title": "lefnire/tforcebtctrader",
+      "type": "Repo",
+      "url": "https://github.com/lefnire/tforce_btc_trader",
+      "level": 1
+    },
+    {
+      "title": "CryptoInscriber",
+      "type": "Repo",
+      "url": "https://github.com/Optixal/CryptoInscriber",
+      "level": 1
+    },
+    {
+      "title": "Crypto Lake",
+      "type": "Repo",
+      "url": "https://github.com/crypto-lake/lake-api",
+      "level": 1
+    },
+    {
+      "title": "Idea Streams #10 - Buying Bitcoin",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/15937/idea-streams-10-buying-bitcoin/",
+      "level": 1
+    },
+    {
+      "title": "Binance",
+      "type": "Repo",
+      "url": "https://github.com/binance/binance-connector-python",
+      "level": 1
+    },
+    {
+      "title": "Crypto Exchange Fees",
+      "type": "Repo",
+      "url": "https://github.com/BestBerlin/crypto-exchange-fees",
+      "level": 1
+    },
+    {
+      "title": "Binance MCP",
+      "type": "Repo",
+      "url": "https://github.com/TermiX-official/binance-mcp",
+      "level": 1
+    },
+    {
+      "title": "Armor Crypto MCP",
+      "type": "Repo",
+      "url": "https://github.com/armorwallet/armor-crypto-mcp",
+      "level": 1
+    },
+    {
+      "title": "Crypto Liquidations MCP",
+      "type": "Repo",
+      "url": "https://github.com/kukapay/crypto-liquidations-mcp",
+      "level": 1
+    },
+    {
+      "title": "Bitcoin Lightning MCP",
+      "type": "Repo",
+      "url": "https://github.com/AbdelStark/bitcoin-mcp",
+      "level": 1
+    },
+    {
+      "title": "Surf Crypto Intelligence",
+      "type": "Repo",
+      "url": "https://github.com/BlockRunAI/blockrun-mcp/tree/main/skills/surf",
+      "level": 1
+    },
+    {
+      "title": "ryan-yuuu/crypto-trading-arena",
+      "type": "Repo",
+      "url": "https://github.com/ryan-yuuu/crypto-trading-arena",
+      "level": 1
+    },
+    {
+      "title": "binance/binance-skills-hub",
+      "type": "Repo",
+      "url": "https://github.com/binance/binance-skills-hub",
+      "level": 1
+    },
+    {
+      "title": "crypto-trading-bot",
+      "type": "Repo",
+      "url": "https://github.com/Haehnchen/crypto-trading-bot",
+      "level": 1
+    },
+    {
+      "title": "CryptoSignal",
+      "type": "Repo",
+      "url": "https://github.com/CryptoSignal/Crypto-Signal",
+      "level": 1
+    },
+    {
+      "title": "QtBitcoinTrader",
+      "type": "Repo",
+      "url": "https://github.com/JulyIghor/QtBitcoinTrader",
+      "level": 1
+    },
+    {
+      "title": "crypto-exchanges-gateway",
+      "type": "Repo",
+      "url": "https://github.com/aloysius-pgast/crypto-exchanges-gateway",
+      "level": 1
+    },
+    {
+      "title": "undervalued-crypto-finder",
+      "type": "Repo",
+      "url": "https://github.com/Erfaniaa/undervalued-crypto-finder",
+      "level": 1
+    },
+    {
+      "title": "HFTBitcoin",
+      "type": "Repo",
+      "url": "https://github.com/ghgr/HFT_Bitcoin",
+      "level": 1
+    },
+    {
+      "title": "Options Trading for Beginners (The ULTIMATE In-Depth Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7PM4rNDr4oI",
+      "level": 1
+    },
+    {
+      "title": "Option Trading For Beginners | CA Rachana Ranade",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M86YwBWxygI",
+      "level": 1
+    },
+    {
+      "title": "Machine Learning and Reinforcement Learning in Finance Specialization by NYU at Coursera",
+      "type": "Course",
+      "url": "https://www.coursera.org/specializations/machine-learning-reinforcement-finance",
+      "level": 1
+    },
+    {
+      "title": "Options Trading for Beginners: Total Guide with Examples!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hcalZ_sRtRY",
+      "level": 1
+    },
+    {
+      "title": "A machine learning approach to stock trading | Richard Craib and Lex Fridman",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NCNXbAFbWn8",
+      "level": 1
+    },
+    {
+      "title": "Options Trading Explained - COMPLETE BEGINNERS GUIDE (Part 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4HMm6mBvGKE",
+      "level": 1
+    },
+    {
+      "title": "Bill Poulos Presents: Call Options & Put Options Explained In 8 Minutes (Options For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EfmTWu2yn5Q",
+      "level": 1
+    },
+    {
+      "title": "Options Trading For Beginners: Complete Guide with Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NW1ziUDjB7w",
+      "level": 1
+    },
+    {
+      "title": "Options Trading For Beginners | Step By Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eCEHzyCTDd8",
+      "level": 1
+    },
+    {
+      "title": "Options Trading For Beginners - The Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XV9avMhNL2Y",
+      "level": 1
+    },
+    {
+      "title": "Unemployed Guy Explains Option Trading in 5 Levels of Complexity",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lUv27513cfU",
+      "level": 1
+    },
+    {
+      "title": "The Only Options Trading Course a Beginner Will Ever Need (The Basics from A to Z)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w_BjFmbwbYA",
+      "level": 1
+    },
+    {
+      "title": "Options Trading For Beginners (Complete 4 Hour Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u847cbKEWu0",
+      "level": 1
+    },
+    {
+      "title": "Options Trading for Beginners: Super Simple - 2 Hour FREE Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Bdv-_YUQ0s",
+      "level": 1
+    },
+    {
+      "title": "Options Trading for Beginners: Calls, Puts, and Smart Strategies | Wallstreet Trapper",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C3A3aQdlh1I",
+      "level": 1
+    },
+    {
+      "title": "Options Trading for Beginners 2026 FULL FREE COURSE (6+ Hours)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sCzdZCb0LlI",
+      "level": 1
+    },
+    {
+      "title": "How Options Really Work (Full Beginner's Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=osnZVQ5MbiE",
+      "level": 1
+    },
+    {
+      "title": "Options Trading Masterclass for Beginners - Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j1rK8xs9MNU",
+      "level": 1
+    },
+    {
+      "title": "Options Trading Course Day 1: How to Trade Options As A Beginner!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gclpY1CVSuM",
+      "level": 1
+    },
+    {
+      "title": "The ONLY Options Trading Course You Need [3.5 Hour Masterclass]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D_FZCL8A32U",
+      "level": 1
+    },
+    {
+      "title": "why ai neural networks will change trading forever and how to build yours in minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Kqs8TR2HJEk",
+      "level": 1
+    },
+    {
+      "title": "Trading Volatility with Options",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/17882/trading-volatility-with-options/",
+      "level": 1
+    },
+    {
+      "title": "Adjusted Trend on Futures",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/15959/adjusted-trend-on-futures/",
+      "level": 1
+    },
+    {
+      "title": "NYU: Overview of Advanced Methods of Reinforcement Learning in Finance",
+      "type": "Course",
+      "url": "https://www.coursera.org/learn/advanced-methods-reinforcement-learning-finance/home/welcome",
+      "level": 1
+    },
+    {
+      "title": "Coursera, NYU - Guided Tour of Machine Learning in Finance",
+      "type": "Course",
+      "url": "https://www.coursera.org/learn/guided-tour-machine-learning-finance",
+      "level": 1
+    },
+    {
+      "title": "Coursera, NYU - Fundamentals of Machine Learning in Finance",
+      "type": "Course",
+      "url": "https://www.coursera.org/learn/fundamentals-machine-learning-in-finance",
+      "level": 1
+    },
+    {
+      "title": "Coursera, NYU - Reinforcement Learning in Finance",
+      "type": "Course",
+      "url": "https://www.coursera.org/learn/reinforcement-learning-in-finance",
+      "level": 1
+    },
+    {
+      "title": "Coursera, NYU - Overview of Advanced Methods for Reinforcement Learning in Finance",
+      "type": "Course",
+      "url": "https://www.coursera.org/learn/advanced-methods-reinforcement-learning-finance",
+      "level": 1
+    },
+    {
+      "title": "25 Years Of Brutal Options Trading Advice In 17 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PM1JE3QbsjA",
+      "level": 1
+    },
+    {
+      "title": "Options Trading Isn't Hard, It's Just Basic Math",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WR-p4oZi1Ys",
+      "level": 1
+    },
+    {
+      "title": "AI Trading Using Machine Learning (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=49_OWoBsRI8",
+      "level": 1
+    },
+    {
+      "title": "ThirstyScholar/trading-bitcoin-with-reinforcement-learning",
+      "type": "Repo",
+      "url": "https://github.com/ThirstyScholar/trading-bitcoin-with-reinforcement-learning",
+      "level": 1
+    },
+    {
+      "title": "stockmarketreinforcementlearning",
+      "type": "Repo",
+      "url": "https://github.com/kh-kim/stock_market_reinforcement_learning",
+      "level": 1
+    },
+    {
+      "title": "Machine Learning Asset Management",
+      "type": "Repo",
+      "url": "https://github.com/firmai/machine-learning-asset-management",
+      "level": 1
+    },
+    {
+      "title": "Deep Learning Machine Learning Stock",
+      "type": "Repo",
+      "url": "https://github.com/LastAncientOne/Deep_Learning_Machine_Learning_Stock",
+      "level": 1
+    },
+    {
+      "title": "Differential Machine Learning and Axes that matter by Brian Huge and Antoine Savine",
+      "type": "Repo",
+      "url": "https://github.com/differential-machine-learning/notebooks",
+      "level": 1
+    },
+    {
+      "title": "QuantInsti Youtube - webinars about Machine Learning for trading",
+      "type": "Video",
+      "url": "https://www.youtube.com/user/quantinsti/search?query=machine+learning",
+      "level": 1
+    },
+    {
+      "title": "Siraj Raval - Videos about stock market prediction using Deep Learning",
+      "type": "Video",
+      "url": "https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A/search?query=trading",
+      "level": 1
+    },
+    {
+      "title": "Quantopian - Webinars about Machine Learning for trading",
+      "type": "Video",
+      "url": "https://www.youtube.com/channel/UC606MUq45P3zFLa4VGKbxsg/search?query=machine+learning",
+      "level": 1
+    },
+    {
+      "title": "Hitoshi Harada, CTO at Alpaca - Deep Learning in Finance Talk",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FoQKCeDuPiY",
+      "level": 1
+    },
+    {
+      "title": "QuantConnect Open Research Docs",
+      "type": "Docs",
+      "url": "https://www.quantconnect.com/docs/",
+      "level": 1
+    },
+    {
+      "title": "Project: Out-of-sample backtest report",
+      "type": "Docs",
+      "url": "https://github.com/QuantConnect/Lean",
+      "level": 1
+    },
+    {
+      "title": "MIT OpenCourseWare — Topics in Math with Finance",
+      "type": "Docs",
+      "url": "https://ocw.mit.edu/",
+      "level": 1
+    },
+    {
+      "title": "Claude Just Changed the Stock Market Forever! (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lH5wrfNwL3k",
+      "level": 1
+    },
+    {
+      "title": "I Turned GPT-6 Astra Into a 24/7 Stock Trader (tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TLQLfa7yH4I",
+      "level": 1
+    },
+    {
+      "title": "How To Connect Claude to Trading View (Insanely Cool)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vIX6ztULs4U",
+      "level": 1
+    },
+    {
+      "title": "I Gave an Ai Bot $30,000 to Trade Stocks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P9iWPk7IW-M",
+      "level": 1
+    },
+    {
+      "title": "How to Learn AI for Accounting and Finance",
+      "type": "Article",
+      "url": "https://www.coursera.org/articles/how-to-learn-ai-for-accounting-and-finance",
+      "level": 1
+    },
+    {
+      "title": "How to Use AI for Trading in 2027 (Beginner’s Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4jT35JA0FCY",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate Beginner Guide To AI Trading With Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6wGEtNgocBY",
+      "level": 1
+    },
+    {
+      "title": "How To Build A Self-Improving AI Trading Agent (Insanely Cool)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6njREUQAFdg",
+      "level": 1
+    },
+    {
+      "title": "I made an AI learn Stock Market Patterns",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0yNfaixWyf4",
+      "level": 1
+    },
+    {
+      "title": "Claude’s New Trading Agent Is Insane! (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x2pY9kI0zBY",
+      "level": 1
+    },
+    {
+      "title": "How to use ChatGPT for Stock Analysis: FULL Tutorial 2025 | NotebookLM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b72YHbnPMHQ",
+      "level": 1
+    },
+    {
+      "title": "Everything I've Learned Trading With Claude In 18 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CPkrCoIbBIA",
+      "level": 1
+    },
+    {
+      "title": "I Replaced My Financial Advisor With Claude (Full Build)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VvuHr46wF-4",
+      "level": 1
+    },
+    {
+      "title": "ನಾನು ಹೇಗೆ ChatGPT ಯಿಂದ Stock Analysis ಮಾಡ್ತೀನಿ...? | How to USE AI for Stock Analysis",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uW4px2C9hrM",
+      "level": 1
+    },
+    {
+      "title": "Claude’s New Feature Changes AI Trading Forever.. (full guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7Ha_xNbEljk",
+      "level": 1
+    },
+    {
+      "title": "The Rise Of AI-Powered Trading Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1zW6Uu21Q40",
+      "level": 1
+    },
+    {
+      "title": "I Tested Letting Claude Trade For A Month and Made $102k",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RetsRS5u-8Q",
+      "level": 1
+    },
+    {
+      "title": "I Built an AI Agent That Trades Stocks and made me Money!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GVHxa11wUxY",
+      "level": 1
+    },
+    {
+      "title": "I'm a Verified 7 Figure Trader, Here’s how I use AI for Trading",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zU0i9rBbEkI",
+      "level": 1
+    },
+    {
+      "title": "I Gave ChatGPT Complete Control Of My Stock Trades For 4 Months (RESULTS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ot_FSP6JTOI",
+      "level": 1
+    },
+    {
+      "title": "Every Trading Strategy Explained in 12 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZX-Tp4zgJYc",
+      "level": 1
+    },
+    {
+      "title": "I Tried Day Trading w/ a Trading Bot Algorithm",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lQlWlrdGaz0",
+      "level": 1
+    },
+    {
+      "title": "Algo Trading Live Demo | Algorooms software India | Trading For Beginners | Share Market Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HiYn_-f4EP4",
+      "level": 1
+    },
+    {
+      "title": "Risk Management Trading Strategy | Trading for Beginners | Trading Strategies",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0amgP4XU2_k",
+      "level": 1
+    },
+    {
+      "title": "How to Start Algo Trading in 2 Minutes 📈 (Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4Fu_OagzQc4",
+      "level": 1
+    },
+    {
+      "title": "Don’t Lose Money! Risk Management Strategy for Beginners 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w_QHQQ1iZFk",
+      "level": 1
+    },
+    {
+      "title": "How I Use ChatGPT AI to Make a $1000 Per Trade Trading Strategy (STEP BY STEP)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yCSQ76Cbi3g",
+      "level": 1
+    },
+    {
+      "title": "Complete Guide to building an AI Trading Bot with Claude for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oQdkFPhqaGk",
+      "level": 1
+    },
+    {
+      "title": "Build a Trading Algo with AI | No Coding Required",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V9Ra8klDzrM",
+      "level": 1
+    },
+    {
+      "title": "What is Algorithmic Trading & How to Get Started",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f911dDCELX4",
+      "level": 1
+    },
+    {
+      "title": "How To Actually Build a Trading Bot With Claude Code (Fully Automated)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y_bsjZThP0o",
+      "level": 1
+    },
+    {
+      "title": "How To Actually Build an AI Trading Bot With Claude (3 Hour Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gJLKVsIqiTE",
+      "level": 1
+    },
+    {
+      "title": "How to buy Stocks with JavaScript // Algo Trading Tutorial for Dummies",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BrcugNqRwUs",
+      "level": 1
+    },
+    {
+      "title": "Peak Algo Trading Full Course | Commodity Market Futures",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rrbahhoePN4",
+      "level": 1
+    },
+    {
+      "title": "\"Build Your Own Trading Strategy\" — Ivy League Quant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fIEwVmJJ06s",
+      "level": 1
+    },
+    {
+      "title": "QuantConnect Full Tutorial 2024 - Worlds Best AlgoTrading Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ets0xGCjQ14",
+      "level": 1
+    },
+    {
+      "title": "I Built an INSANE AI Trading Bot to Trade My $1,000 (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KCvSmtKngyQ",
+      "level": 1
+    },
+    {
+      "title": "Stochastic Processes and Monte Carlo Method | Introduction To Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/introduction-to-options/stochastic-processes-and-monte-carlo-method",
+      "level": 1
+    },
+    {
+      "title": "Historical Volatility and Implied Volatility | Introduction To Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/introduction-to-options/historical-volatility-and-implied-volatility",
+      "level": 1
+    },
+    {
+      "title": "Local Volatility and Stochastic Volatility | Introduction To Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/introduction-to-options/local-volatility-and-stochastic-volatility",
+      "level": 1
+    },
+    {
+      "title": "General Features of Options | Introduction To Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/introduction-to-options/general-features-of-options",
+      "level": 1
+    },
+    {
+      "title": "Options Pricing: Black Scholes Merton Model | Introduction To Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/introduction-to-options/options-pricing-black-scholes-merton-model",
+      "level": 1
+    },
+    {
+      "title": "The Greek Letters | Introduction To Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/introduction-to-options/the-greek-letters",
+      "level": 1
+    },
+    {
+      "title": "Put-Call Parity and Arbitrage Strategies | Introduction To Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/introduction-to-options/put-call-parity-and-arbitrage-strategies",
+      "level": 1
+    },
+    {
+      "title": "Sorry Page Not Found - QuantConnect.com",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/investment-strategy-library/the-momentum-strategy-based-on-the-low-frequency-component-of-forex-market",
+      "level": 1
+    },
+    {
+      "title": "Iron Condor | Applied Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/applied-options/iron-condor",
+      "level": 1
+    },
+    {
+      "title": "Long Strangle | Applied Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/applied-options/long-strangle",
+      "level": 1
+    },
+    {
+      "title": "Long Straddle | Applied Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/applied-options/long-straddle",
+      "level": 1
+    },
+    {
+      "title": "Butterfly Spread | Applied Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/applied-options/butterfly-spread",
+      "level": 1
+    },
+    {
+      "title": "Bull Call Spread | Applied Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/applied-options/bull-call-spread",
+      "level": 1
+    },
+    {
+      "title": "Iron Butterfly | Applied Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/applied-options/iron-butterfly",
+      "level": 1
+    },
+    {
+      "title": "Covered Call | Applied Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/applied-options/covered-call",
+      "level": 1
+    },
+    {
+      "title": "Protective Collar | Applied Options on QuantConnect",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/learning/articles/applied-options/protective-collar",
+      "level": 1
+    },
+    {
+      "title": "QuantConnect LEAN Algorithmic Trading Engine - Getting Started",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=joXDV5eqOoY",
+      "level": 1
+    },
+    {
+      "title": "I Re-Created A Quant Trading Strategy With Claude Code (Insanely Cool)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZVMTeDBmSrI",
+      "level": 1
+    },
+    {
+      "title": "Master ALGO Trading In Less Than 90 Minutes (NO Coding) | $1M+ Profits",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TyHTEtArsS4",
+      "level": 1
+    },
+    {
+      "title": "How Do Stock Trading Algorithms Work?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OPm_EDTrz7Y",
+      "level": 1
+    },
+    {
+      "title": "What is ALGO TRADING?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w3BGQNsNFdk",
+      "level": 1
+    },
+    {
+      "title": "I Gave My AI Trading Bot $100 for 22 Hours… Here’s What Happened",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QZcA8eyOQwg",
+      "level": 1
+    },
+    {
+      "title": "Stock Trading Bot using Deep Q-Learning",
+      "type": "Repo",
+      "url": "https://github.com/pskrunner14/trading-bot",
+      "level": 1
+    },
+    {
+      "title": "Hands-On Machine Learning for Algorithmic Trading",
+      "type": "Repo",
+      "url": "https://github.com/packtpublishing/hands-on-machine-learning-for-algorithmic-trading",
+      "level": 1
+    },
+    {
+      "title": "AI Trading for Beginners: How I'd Start Algo Trading in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QXy3n5JxbEE",
+      "level": 1
+    },
+    {
+      "title": "Algorithmic Trading Explained in 5 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5vpDdIAvAGQ",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Algo Trading for Beginners! (Complete Algo Series Part 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JEDAHxnFMak",
+      "level": 1
+    },
+    {
+      "title": "Algo Trading for Beginners | How to Setup Fully Automated Trading",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H8dwmj4DonI",
+      "level": 1
+    },
+    {
+      "title": "Harvesting the Volatility Risk Premium With a Dual VIX Signal",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/21143/harvesting-the-volatility-risk-premium-with-a-dual-vix-signal/",
+      "level": 1
+    },
+    {
+      "title": "Futures Trend Following and Carry in Different Risk Regimes",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/15989/futures-trend-following-and-carry-in-different-risk-regimes/",
+      "level": 1
+    },
+    {
+      "title": "I risk $107 to make $7,500 in Trading… This is how",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H98T8KASxT4",
+      "level": 1
+    },
+    {
+      "title": "Master Risk Management: The Secret to Long-Term Trading Success|| EP-2 | The Trade Room - Mayank Raj",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VmOVGTeIrdI",
+      "level": 1
+    },
+    {
+      "title": "How To Calculate Position Size in Trading | Trading For Beginners | Risk Management Trading",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zsTICw6R-fY",
+      "level": 1
+    },
+    {
+      "title": "Efficient Frontier and Portfolio Optimization Explained | The Ultimate Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pwyR9uAM0iU",
+      "level": 1
+    },
+    {
+      "title": "ULTIMATE Risk Management & Position Sizing in Forex Trading Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7f2bpEwiJCY",
+      "level": 1
+    },
+    {
+      "title": "MASTER Risk Management in 75 Minutes (Full Trading Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KjCE5IR1hsc",
+      "level": 1
+    },
+    {
+      "title": "Bogleheads 3 Fund Portfolio - The Ultimate Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w36sJdbsBhA",
+      "level": 1
+    },
+    {
+      "title": "The ULTIMATE Guide to Risk Management",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qN0-ltRAcV4",
+      "level": 1
+    },
+    {
+      "title": "Digital Asset Stockpile Portfolio Construction Techniques",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/18784/digital-asset-stockpile-portfolio-construction-techniques/",
+      "level": 1
+    },
+    {
+      "title": "Reducing Option-Writing Risk with IV Rank and Strike Clusters",
+      "type": "Article",
+      "url": "https://www.quantconnect.com/research/18766/reducing-option-writing-risk-with-iv-rank-and-strike-clusters/",
+      "level": 1
+    },
+    {
+      "title": "Risk Management In Forex Was Hard.. Till I Discovered This Easy 3-Step Secret (Beginner To Advanced)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s8wC6U7QJmQ",
+      "level": 1
+    },
+    {
+      "title": "Risk Management || Secrets No One Wants Retail Traders To Know || Anish Singh Thakur",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v3lfIdpKSiU",
+      "level": 1
+    },
+    {
+      "title": "Pro Level Risk Management For Trader #riskmanagement",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OVs1Tj2y4Eg",
+      "level": 1
+    },
+    {
+      "title": "15 Years of Trading Risk Management in 20 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gb7nNveNBjg",
+      "level": 1
+    },
+    {
+      "title": "RISK REWARD RATIO - Trade like a professional.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5G1g0w6eW5I",
+      "level": 1
+    },
+    {
+      "title": "best risk management for any trader",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z5a0oknwbr8",
+      "level": 1
+    },
+    {
+      "title": "Mastering Risk Management in Trading: Forex, Crypto, and Binance Futures Strategies with P4 Provider",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-zrFkI1cm4o",
+      "level": 1
+    },
+    {
+      "title": "52 Minute Risk Management Masterclass from a $100,000,000 Trader",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hC4g7qY6UcQ",
+      "level": 1
+    },
+    {
+      "title": "Path to Profitability: Risk Management & Psychology",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hBnD6T1M4w8",
+      "level": 1
+    },
+    {
+      "title": "The Last Risk Management Video You'll Ever Need to Become Profitable..",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=94GFz7tPKVE",
+      "level": 1
+    },
+    {
+      "title": "DuckDB Analytical SQL Docs",
+      "type": "Docs",
+      "url": "https://duckdb.org/docs/",
+      "level": 1
+    },
+    {
+      "title": "Machin Learning for Trading",
+      "type": "Course",
+      "url": "https://www.udacity.com/course/machine-learning-for-trading--ud501",
+      "level": 1
+    },
+    {
+      "title": "Artificial Intelligence for Trading (ND880) nanodegree at Udacity",
+      "type": "Course",
+      "url": "https://www.udacity.com/course/ai-for-trading--nd880",
+      "level": 1
+    },
+    {
+      "title": "10 years of personal finances in plain text files",
+      "type": "Article",
+      "url": "https://sgoel.dev/posts/10-years-of-personal-finances-in-plain-text-files/",
+      "level": 1
+    },
+    {
+      "title": "Personal Finance in Claude",
+      "type": "Article",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "level": 1
+    },
+    {
+      "title": "White House website mysteriously streams personal finance YouTube creator",
+      "type": "Article",
+      "url": "https://www.pbs.org/newshour/politics/white-house-website-mysteriously-streams-personal-finance-youtube-creator",
+      "level": 1
+    },
+    {
+      "title": "Reddit has become a guide to personal finance",
+      "type": "Article",
+      "url": "https://qz.com/1707479/reddit-has-become-a-guide-to-personal-finance/",
+      "level": 1
+    },
+    {
+      "title": "Spreadsheet formulas for personal finance",
+      "type": "Article",
+      "url": "https://bou.ke/blog/formulas/",
+      "level": 1
+    },
+    {
+      "title": "Simple Personal Finance Tracking with GnuCash",
+      "type": "Article",
+      "url": "https://www.csun.io/2020/05/17/gnucash-finance.html",
+      "level": 1
+    },
+    {
+      "title": "Personal finance experts don’t get wealthy by following their own advice",
+      "type": "Article",
+      "url": "https://larryludwig.com/all-personal-finance-experts-are-liars/",
+      "level": 1
+    },
+    {
+      "title": "Georgia to mandate personal finance education",
+      "type": "Article",
+      "url": "https://www.cnbc.com/2022/04/28/georgia-is-now-the-latest-state-to-mandate-personal-finance-education.html",
+      "level": 1
+    },
+    {
+      "title": "QuantNet",
+      "type": "Course",
+      "url": "https://quantnet.com/courses/",
+      "level": 1
+    },
+    {
+      "title": "DexScreener API",
+      "type": "Docs",
+      "url": "https://docs.dexscreener.com/api/reference",
+      "level": 1
+    },
+    {
+      "title": "Adanos Market Sentiment API",
+      "type": "Docs",
+      "url": "https://api.adanos.org/docs/",
+      "level": 1
+    },
+    {
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "type": "Article",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "level": 1
+    },
+    {
+      "title": "Staff Report on Algorithmic Trading in U.S. Capital Markets [pdf]",
+      "type": "Article",
+      "url": "https://www.sec.gov/files/Algo_Trading_Report_2020.pdf",
+      "level": 1
+    },
+    {
+      "title": "Neural Networks in Trading course by Dr. Ernest P. Chan at Quantra",
+      "type": "Course",
+      "url": "https://quantra.quantinsti.com/course/neural-networks-deep-learning-trading-ernest-chan",
+      "level": 1
+    },
+    {
+      "title": "Application of Machine Learning in High Frequency Trading of Stocks",
+      "type": "Article",
+      "url": "https://www.ijser.org/researchpaper/Application-of-Machine-Learning-in-High-Frequency-Trading-of-Stocks.pdf",
+      "level": 1
+    },
+    {
+      "title": "Project: Automated SEC filing diff monitor",
+      "type": "Docs",
+      "url": "https://www.sec.gov/edgar/sec-api-documentation",
+      "level": 1
+    },
+    {
+      "title": "AI & Systematic Trading",
+      "type": "Course",
+      "url": "https://paperswithbacktest.com/course",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Algorithmic Trading | How Quantitative Trading Actually Works",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rqW8ElzouOY",
+      "author": "MatheLinux"
+    },
+    {
+      "title": "Kronos GitHub Walkthrough for Quantitative Trading AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ym2494IJ3V0",
+      "author": "Alex Hitt"
+    },
+    {
+      "title": "Crypto Quant Trading Explained – The Beginner’s Guide to Probability & Risk",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kNMqaA-VwXw",
+      "author": "Free learning crypto"
+    },
+    {
+      "title": "Quantitative vs. Qualitative Research: The Differences Explained | Scribbr 🎓",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a-XtVF7Bofg",
+      "author": "Scribbr"
+    },
+    {
+      "title": "How I’d Become a Quant From Zero (The Real Roadmap)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dkjekn72978",
+      "author": "Finfik"
+    },
+    {
+      "title": "Qualitative vs Quantitative vs Mixed Methods Research: How To Choose Research Methodology",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hECPeKv5tPM",
+      "author": "Grad Coach"
+    },
+    {
+      "title": "AHQ Going from ZERO to Quant trading: My 12 month learning structure",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wsNMrrG8Pyo",
+      "author": "After Hours Quant"
+    },
+    {
+      "title": "Top 10 Elite TradingView Strategies for 2026: The Quantitative Performance Review",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gHY_rbcqtrs",
+      "author": "CryptoGyaniOfficial"
+    },
+    {
+      "title": "QUANTITATIVE Research Design: Everything You Need To Know (With Examples)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VQbkw-SI8c4",
+      "author": "Grad Coach"
+    },
+    {
+      "title": "Fundamentals of Finance & Economics for Businesses – Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EJHPltmAULA",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Quantitative Finance Explained: From Factor to Real Money | Quantitative Trading",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y32m0pjCVDI",
+      "author": "Portfolio123"
+    },
+    {
+      "title": "Quant Foundations Day 1 Quant basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mzTYDNJ_sA4",
+      "author": "Quant Club IIT Kharagpur"
+    },
+    {
+      "title": "Reza quant E 1- build crypto trading bot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mvla3zBsKUI",
+      "author": "Drd Labs"
+    },
+    {
+      "title": "Foundations and Strategies of Quantitative Finance | MoneyBags",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nmmFKIoWw2o",
+      "author": "MoneyBags"
+    },
+    {
+      "title": "Ep08: Quantitative Analysis - The First Principles | From Market Noise to Conviction",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bDh5ihZra0g",
+      "author": "DeepStratAI"
+    },
+    {
+      "title": "Why Your Quant Model Is \"Precisely Wrong\" (Standard Error vs Bias Explained)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cJRealZHMt0",
+      "author": "The Fintech Builder"
+    },
+    {
+      "title": "Why Most Quant Projects Fail at Data and How Quantmod Fixes It",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bGF592HEJkw",
+      "author": "Kannan Singaravelu"
+    },
+    {
+      "title": "4.4 Estimating Revenue - Customer Insights: Quantitative Techniques",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JDxxaGI0pzw",
+      "author": "Nguyen Huu Hoang"
+    },
+    {
+      "title": "Correlation vs Cointegration Explained | The Mathematics of Pairs Trading | Quant Trading Episode 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eqiNEaAcdyM",
+      "author": "om_ bit"
+    },
+    {
+      "title": "BAYES' THEOREM EXPLAINED! 🔥 | How Quant Traders Use Probability to Read the Market",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yy7veDaXfnU",
+      "author": "Neuro Frequency Labs"
+    },
+    {
+      "title": "A beginner's guide to quantum computing | Shohini Ghose",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QuR969uMICM",
+      "author": "TED"
+    },
+    {
+      "title": "Pricing Quant vs Signal Quant: The Complete Guide to Quant Careers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2hgZk3DBCDY",
+      "author": "MatheLinux"
+    },
+    {
+      "title": "How to Start a Quant Finance Career in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OjjykYC5SIA",
+      "author": "James Blue"
+    },
+    {
+      "title": "Building a Quant Trading System from Scratch: Real-world Demo & AI Strategy Readiness",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8V8BfF0dJzo",
+      "author": "Jian Ouyang"
+    },
+    {
+      "title": "10. LLN and CLT - Intermediate Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/lln_clt.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "2 Time series graphics - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/graphics.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "2. Long-Run Growth - A First Course in Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/long_run_growth.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "Pandas for Panel Data",
+      "type": "Course",
+      "url": "https://python.quantecon.org/pandas_panel.html",
+      "author": "Thomas J. Sargent and John Stachurski, QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "Price Level Histories",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/inflation_history.html",
+      "author": "Thomas J. Sargent and John Stachurski, QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "52. Finite Markov Chains - Intermediate Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/finite_markov.html",
+      "author": "QuantEcon",
+      "level": 3
+    },
+    {
+      "title": "6. Probability Distributions - A First Course in Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/prob_dist.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "4 Time series features - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/features.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "59. A First Look at the Kalman Filter - Intermediate Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/kalman.html",
+      "author": "QuantEcon",
+      "level": 3
+    },
+    {
+      "title": "3 Time series decomposition - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/decomposition.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "29. Likelihood Ratio Processes and Bayesian Learning — Intermediate Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/likelihood_bayes.html",
+      "author": "QuantEcon",
+      "level": 3
+    },
+    {
+      "title": "6 Judgmental forecasts",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/judgmental.html",
+      "author": "Hyndman and Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "10 Dynamic regression models",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/dynamic-regression.html",
+      "author": "Hyndman and Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "11 Forecasting hierarchical and grouped time series",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/hierarchical-forecasting.html",
+      "author": "Hyndman and Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "13 Some practical forecasting issues",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/practical.html",
+      "author": "Hyndman and Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "5. Singular Value Decomposition (SVD) #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/svd_intro.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "12. Multivariate Hypergeometric Distribution #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/multi_hyper.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "13. Multivariate Normal Distribution #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/multivariate_normal.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "19. Posterior Distributions for AR(1) Parameters #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/ar1_bayes.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "20. Forecasting an AR(1) Process #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/ar1_turningpts.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "41. Approximation Errors in Time Series Models #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/approximation_errors.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "50. Von Neumann Growth Model (and a Generalization) #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/von_neumann_model.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "51. Pareto Distributions and Aggregate Production Functions #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/houthakker_aggregation.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "58. Wealth Distribution Dynamics #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/wealth_dynamics.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "60. Another Look at the Kalman Filter #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/kalman_2.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "61. The Kalman Filter and Vector Autoregressions #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/kalman_filter_var.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "62. Vector Autoregressions for Subsets of Variables #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/var_subsets.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "67. Job Search III: Search with Separation and Markov Wages #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/mccall_model_with_sep_markov.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "130. Optimal Growth Under Uncertainty and Tobin’s q #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/optimal_growth_uncertainty.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "132. Markov Perfect Equilibrium #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/markov_perf.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "7. Observed Distributions #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/observed_distributions.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "8. Fitting Distributions to Data #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/fitting_distributions.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "9. Bivariate Distributions #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/bivariate_dist.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "11. Heavy-Tailed Distributions #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/heavy_tails.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "12. Simple Linear Regression Model #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/simple_linear_regression.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "27. The Solow-Swan Growth Model #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/solow.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "40. Markov Chains: Basic Concepts #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/markov_chains_I.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "41. Markov Chains: Irreducibility and Ergodicity #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/markov_chains_II.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "42. Univariate Time Series with Matrix Algebra #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/time_series_with_matrices.html",
+      "author": "QuantEcon",
+      "level": 2
+    }
+  ]
+}

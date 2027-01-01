@@ -1,0 +1,28 @@
+name: Suggest a resource
+description: Share a tutorial, paper, tool or other learning material.
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Original URL
+    validations:
+      required: true
+  - type: input
+    id: skill
+    attributes:
+      label: Skill page or topic
+      placeholder: AG-201, MCP Servers & Workflow Automation
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did you use it for?
+      description: Include prerequisites, difficulty, cost and sign-in requirements.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Your relationship to the publisher
+      placeholder: None, author, employee or sponsor
+    validations:
+      required: true

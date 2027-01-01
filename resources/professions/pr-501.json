@@ -1,0 +1,4549 @@
+{
+  "skill": "Teachers & Classroom AI",
+  "resources": [
+    {
+      "title": "Implement Microsoft Copilot in your school (Partner Success Series)",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/implement-microsoft-copilot-school-partner-success-series/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Extend Microsoft 365 Copilot in TypeScript",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/copilot-m365-extensibility-typescript/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Extend Microsoft 365 Copilot in .NET",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/copilot-m365-extensibility/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Create effective prompts for generative AI training tools - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-prompts-for-generative-ai-training-tools/",
+      "level": 1
+    },
+    {
+      "title": "Embark on Your AI Journey with Free AI Tools from Microsoft Education - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/embark-ai-journey-free-ai-tools-microsoft-education/",
+      "level": 1
+    },
+    {
+      "title": "Activate AI with the Microsoft Education AI Toolkit - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/activate-ai-microsoft-education-ai-toolkit/",
+      "level": 1
+    },
+    {
+      "title": "Introduction to artificial intelligence for trainers",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/introduction-to-artificial-intelligence-for-trainers/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Govern AI-ready infrastructure",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/govern-ai-ready-infrastructure/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Secure AI-ready infrastructure",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/secure-ai-ready-infrastructure/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Prepare to teach AI-900 Microsoft Azure AI fundamentals in academic programs",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/prepare-teach-ai-900-fundamentals-academic-programs/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Build foundational generative AI skills",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-copilot-business-chat/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Enhance business workflows with AI - Training",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/training/paths/transform-business-workflows-with-ai/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Minecraft Education on Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/training/educator-center/product-guides/minecraft",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Introduce AI and Data Science in STEM Education with FarmBeats for Students - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduce-ai-data-science-stem-farmbeats-students/",
+      "level": 1
+    },
+    {
+      "title": "Unlock the power of Microsoft agents - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/unlock-power-microsoft-agents/",
+      "level": 1
+    },
+    {
+      "title": "Streamline Administrative Tasks With AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/streamline-administrative-tasks-ai/",
+      "level": 1
+    },
+    {
+      "title": "Windows At Work: Transforming Finance Teams With Windows 11 Pro - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/windows-at-work-finance/",
+      "level": 1
+    },
+    {
+      "title": "Tailoring Trainings with AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/tailoring-trainings-with-ai/",
+      "level": 1
+    },
+    {
+      "title": "Support Multilingual and Accessible Family Communication - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/support-multilingual-accessible-family-communication/",
+      "level": 1
+    },
+    {
+      "title": "Analyze and debug your generative AI app with tracing - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/tracing-generative-ai-app/",
+      "level": 1
+    },
+    {
+      "title": "Microsoft Security Copilot In Education - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/security-copilot-edu/",
+      "level": 1
+    },
+    {
+      "title": "Secure AI in schools with Microsoft Security - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/secure-ai-schools-microsoft-security/",
+      "level": 1
+    },
+    {
+      "title": "Implement AI tools into a training environment - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/implement-ai-tools-into-training-environment/",
+      "level": 1
+    },
+    {
+      "title": "Empowering Higher Education With Copilot+ PCs, Windows 11 Pro, And Microsoft 365 - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/microsoft-higher-education/",
+      "level": 1
+    },
+    {
+      "title": "Claw-ED",
+      "type": "Repo",
+      "url": "https://github.com/SirhanMacx/Claw-ED",
+      "level": 1,
+      "author": "SirhanMacx"
+    },
+    {
+      "title": "university-teacher-skills",
+      "type": "Repo",
+      "url": "https://github.com/EtherealMingo/university-teacher-skills",
+      "level": 1,
+      "author": "EtherealMingo"
+    },
+    {
+      "title": "rumi-platform",
+      "type": "Repo",
+      "url": "https://github.com/Orenda-Project/rumi-platform",
+      "level": 1,
+      "author": "Orenda-Project"
+    },
+    {
+      "title": "claude-teacher-plugin",
+      "type": "Repo",
+      "url": "https://github.com/yarikleto/claude-teacher-plugin",
+      "level": 1,
+      "author": "yarikleto"
+    },
+    {
+      "title": "Exploring potential of large language models for automated essay scoring in education",
+      "type": "Paper",
+      "url": "https://link.springer.com/10.1007/s44163-026-01002-y",
+      "level": 1,
+      "author": "Nimra Mughal"
+    },
+    {
+      "title": "An NLP-enhanced large-scale review of AI trends and research gaps in English language education",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10791-026-10475-5.pdf",
+      "level": 1,
+      "author": "Cihat Atar"
+    },
+    {
+      "title": "Assetizing academic content and the emergence of the ‘assetizen’: education platforms, publisher databases, and AI model training",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10734-025-01622-w.pdf",
+      "level": 1,
+      "author": "Janja Komljenovič"
+    },
+    {
+      "title": "AI-based medical ethics education: examining the potential of large language models as a tool for virtue cultivation",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s12909-025-06801-y.pdf",
+      "level": 1,
+      "author": "Shimpei Okamoto"
+    },
+    {
+      "title": "Modern artificial intelligence and large language models in graduate medical education: a scoping review of attitudes, applications & practice",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s12909-025-07321-5.pdf",
+      "level": 1,
+      "author": "Basil George Verghese"
+    },
+    {
+      "title": "Evaluating and challenging the reasoning capabilities of generative artificial intelligence for technology-assisted chemistry education",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10639-024-13295-6.pdf",
+      "level": 1,
+      "author": "Suna-Şeyma Uçar"
+    },
+    {
+      "title": "dcmp",
+      "type": "Repo",
+      "url": "https://github.com/bermufine/dcmp",
+      "level": 1,
+      "author": "bermufine"
+    },
+    {
+      "title": "An AI toolbox for trainers",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/ai-toolbox-for-trainers/",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "AI in special education",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/ai-in-special-education/",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Responsible use of artificial intelligence in education",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/responsible-use-of-artificial-intelligence-in-education/",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Prepare to teach AI-102 Designing and Implementing a Microsoft Azure AI Solution in the classroom",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/prepare-teach-ai-102-microsoft-design-implement-azure/",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "AI-powered teaching with Microsoft Education",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/ai-powered-teaching-microsoft-education/",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Enhance Teaching and Learning with Copilot Chat - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/",
+      "level": 2
+    },
+    {
+      "title": "Know Where to Leverage AI in your Classroom - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/know-where-leverage-ai-classroom/",
+      "level": 2
+    },
+    {
+      "title": "Get ready for AI in education with Microsoft - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-ready-ai-education-microsoft/",
+      "level": 2
+    },
+    {
+      "title": "Get tips and tricks for teaching AI-900 Microsoft Azure AI Fundamentals - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-tips-tricks-teach-ai-900-microsoft-azure-ai-fundamentals/",
+      "level": 2
+    },
+    {
+      "title": "Create Instructional Materials with Teach in Microsoft 365 Copilot - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/",
+      "level": 2
+    },
+    {
+      "title": "Learn AI in Special Education - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-ai-special-education/",
+      "level": 2
+    },
+    {
+      "title": "Apply Responsible AI Creation Principles in the Classroom, Developed in Partnership with ISTE+ASCD - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/apply-responsible-ai-creation-principles-classroom/",
+      "level": 2
+    },
+    {
+      "title": "Get tips and tricks for teaching AI-102 Designing and Implementing a Microsoft Azure AI Solution - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/teach-ai-102-design-implement-microsoft-azure-ai-solution/",
+      "level": 2
+    },
+    {
+      "title": "Create machine learning models - Training",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/training/paths/create-machine-learn-models/",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Microsoft Copilot Academy",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/viva/learning/academy-copilot",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Implement identity-based security for Azure Machine Learning workspaces - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/implement-identity-based-security-azure-machine-learning/",
+      "level": 2
+    },
+    {
+      "title": "Microsoft Education Technology And AI Learning Concepts - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/microsoft-education-ai-learning/",
+      "level": 2
+    },
+    {
+      "title": "MeadowPy",
+      "type": "Repo",
+      "url": "https://github.com/AlexHettle/MeadowPy",
+      "level": 2,
+      "author": "AlexHettle"
+    },
+    {
+      "title": "game-ai-kit",
+      "type": "Repo",
+      "url": "https://github.com/boscocp/game-ai-kit",
+      "level": 2,
+      "author": "boscocp"
+    },
+    {
+      "title": "mini-openclaw",
+      "type": "Repo",
+      "url": "https://github.com/hfhfn/mini-openclaw",
+      "level": 2,
+      "author": "hfhfn"
+    },
+    {
+      "title": "Aisland-teach",
+      "type": "Repo",
+      "url": "https://github.com/Aisland-SJL/Aisland-teach",
+      "level": 2,
+      "author": "Aisland-SJL"
+    },
+    {
+      "title": "edumcp",
+      "type": "Repo",
+      "url": "https://github.com/aieducations/edumcp",
+      "level": 2,
+      "author": "aieducations"
+    },
+    {
+      "title": "AIELTS-WRITING",
+      "type": "Repo",
+      "url": "https://github.com/maruf009sultan/AIELTS-WRITING",
+      "level": 2,
+      "author": "maruf009sultan"
+    },
+    {
+      "title": "Large language models for education: An open-source paradigm for automated Q&A in the graduate classroom",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.00016",
+      "level": 2,
+      "author": "Ryann M. Perez"
+    },
+    {
+      "title": "A systematic comparison of Large Language Models for automated assignment assessment in programming education: Exploring the importance of architecture and vendor",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.26483",
+      "level": 2,
+      "author": "Marcin Jukiewicz"
+    },
+    {
+      "title": "Faculty orientations shape adoption of AI in research and teaching",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.18140",
+      "level": 2,
+      "author": "Timothy J. Atherton"
+    },
+    {
+      "title": "Generative AI for Interactive Learning in Education",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s13222-025-00507-7.pdf",
+      "level": 2,
+      "author": "Sylvia Melzer"
+    },
+    {
+      "title": "RPi-Pico-projects-for-schools",
+      "type": "Repo",
+      "url": "https://github.com/arm-education/RPi-Pico-projects-for-schools",
+      "level": 2,
+      "author": "arm-education"
+    },
+    {
+      "title": "Facilitate a Minecraft Hour of AI experience - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/facilitate-minecraft-hour-ai-experience/",
+      "level": 3
+    },
+    {
+      "title": "Advanced lessons in psychological safety",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/viva-glint-advanced-psychological-safety/",
+      "level": 4,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Learn the basics of psychological safety - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/viva-glint-basics-psychological-safety/",
+      "level": 4
+    },
+    {
+      "title": "FoundationalASSIST: An Educational Dataset for Foundational Knowledge Tracing and Pedagogical Grounding of LLMs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.00070",
+      "level": 4,
+      "author": "Eamon Worden"
+    },
+    {
+      "title": "LectūraAgents: A Multi-Agent Framework for Adaptive Personalized AI-Assisted Learning and Embodied Teaching",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.16428",
+      "level": 4,
+      "author": "Jaward Sesay"
+    },
+    {
+      "title": "GeoDial: A Multimodal Conversational Tutoring Dataset for Geometry Problem-Solving with Visual Tutor Turns",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2606.12419",
+      "level": 4,
+      "author": "Sankalan Pal Chowdhury"
+    },
+    {
+      "title": "MMTutorBench: The First Multimodal Benchmark for AI Math Tutoring",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2510.23477",
+      "level": 4,
+      "author": "Tengchao Yang"
+    },
+    {
+      "title": "Teachy Mini: Development and Preliminary Evaluation of a Knowledge-Based Generative Social Robot for Higher Education",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.22345",
+      "level": 4,
+      "author": "Stephan Vonschallen"
+    },
+    {
+      "title": "AI-Assisted Competency Assessment from Egocentric Video in Simulation-Based Nursing Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2605.20233",
+      "level": 4,
+      "author": "Hanchen David Wang"
+    },
+    {
+      "title": "MedTutor: A Retrieval-Augmented LLM System for Case-Based Medical Education",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.06979",
+      "level": 4,
+      "author": "Dongsuk Jang"
+    },
+    {
+      "title": "MAGMA-Edu: Multi-Agent Generative Multimodal Framework for Text-Diagram Educational Question Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.18714",
+      "level": 4,
+      "author": "Zhenyu Wu"
+    },
+    {
+      "title": "Evaluating Multimodal Large Language Models on Educational Textbook Question Answering",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.21596",
+      "level": 4,
+      "author": "Hessa A. Alawwad"
+    },
+    {
+      "title": "ELBench: A Multi-Dimensional Benchmark for Education-Facing Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.09548",
+      "level": 4,
+      "author": "Yilin Jiang"
+    },
+    {
+      "title": "Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.08852",
+      "level": 4,
+      "author": "Yi-Cheng Lin"
+    },
+    {
+      "title": "Are Agents Ready to Teach? A Multi-Stage Benchmark for Real-World Teaching Workflows",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2605.14322",
+      "level": 4,
+      "author": "Zixin Chen"
+    },
+    {
+      "title": "L2-Bench: An Evaluation Benchmark for Measuring LLM Capabilities in Second Language Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2607.08842",
+      "level": 4,
+      "author": "James Edgell"
+    },
+    {
+      "title": "AI literacy over tool design: a mixed-methods study of scaffolded versus unrestricted generative AI in programming education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2609.16784",
+      "level": 4,
+      "author": "Sepinoud Azimi"
+    },
+    {
+      "title": "Teaching Language Models to Forecast Research Success Through Comparative Idea Evaluation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2605.21491",
+      "level": 4,
+      "author": "Srujan P Mule"
+    },
+    {
+      "title": "Access Timing as Scaffolding: A Reinforcement Learning Approach to GenAI in Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2605.15850",
+      "level": 4,
+      "author": "Janne Rotter"
+    },
+    {
+      "title": "EDU-Jev Training System-One Decision Models for Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2610.41079",
+      "level": 4,
+      "author": "Jiazheng Li"
+    },
+    {
+      "title": "LLM Prompt Evaluation for Educational Applications",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2601.16134",
+      "level": 4,
+      "author": "Langdon Holmes"
+    },
+    {
+      "title": "StudentBench: AI and human tutoring yield equivalent GRE learning gains",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.28470",
+      "level": 4,
+      "author": "Curtis Northcutt"
+    },
+    {
+      "title": "AI Meets Mathematics Education: A Case Study on Supporting an Instructor in a Large Mathematics Class with Context-Aware AI",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.26679",
+      "level": 4,
+      "author": "Jérémy Barghorn"
+    },
+    {
+      "title": "Sherpa: Teaching LLMs to Teach Adaptively",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.08778",
+      "level": 4,
+      "author": "Weixian Xu"
+    },
+    {
+      "title": "Agentic Education: Using Claude Code to Teach Claude Code",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.17460",
+      "level": 4,
+      "author": "Zain Naboulsi"
+    },
+    {
+      "title": "Instructional Agents: Reducing Teaching Faculty Workload through Multi-Agent Instructional Design",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.19611",
+      "level": 4,
+      "author": "Huaiyuan Yao"
+    },
+    {
+      "title": "Knowledge-Based Design Requirements for Generative Social Robots in Higher Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2602.12873",
+      "level": 4,
+      "author": "Stephan Vonschallen"
+    },
+    {
+      "title": "DICE: Decoupling Capability from Intervention Necessity in LLM Tutoring",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2610.04825",
+      "level": 4,
+      "author": "Sayantan Pal"
+    },
+    {
+      "title": "Turning Errors into Successes: Designing LLM Tutoring Around Scaffolded Error Correction",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2611.20061",
+      "level": 4,
+      "author": "Michael W. Asher"
+    },
+    {
+      "title": "Universal Textual Teaching for LLMs",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2610.12114",
+      "level": 4,
+      "author": "Zhanyi Lu"
+    },
+    {
+      "title": "ChatGPT vs Teachers vs Students: Large-Scale Analysis of Generative AI Discourse in Education Communities on Reddit",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2605.17712",
+      "level": 4,
+      "author": "Pelin Yüce"
+    },
+    {
+      "title": "Trust and Reliance on AI in Education: AI Literacy and Need for Cognition as Moderators",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2604.01114",
+      "level": 4,
+      "author": "Griffin Pitts"
+    },
+    {
+      "title": "Edu-QuRating: Multi-Dimensional Educational Data Curation with Distilled Pairwise Judgements",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2609.09425",
+      "level": 4,
+      "author": "Oliver G. B. Garrod"
+    },
+    {
+      "title": "EduPanel: A Three-Agent LLM Judge for Teaching Videos -- Reliability, Complementarity, and Human Trust Calibration",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2607.18529",
+      "level": 4,
+      "author": "Jia-Kai Dong"
+    },
+    {
+      "title": "GradingAttack: Exposing Security Vulnerabilities in LLM Based Educational Grading Agents",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2602.00979",
+      "level": 4,
+      "author": "Xueyi Li"
+    },
+    {
+      "title": "Beyond End-to-End Video Models: An LLM-Based Multi-Agent System for Educational Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.11790",
+      "level": 4,
+      "author": "Lingyong Yan"
+    },
+    {
+      "title": "Enhancing Retrieval-Augmented Generation with Entity Linking for Educational Platforms",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.05967",
+      "level": 4,
+      "author": "Francesco Granata"
+    },
+    {
+      "title": "DeepTutor: Towards Agentic Personalized Tutoring",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.26962",
+      "level": 4,
+      "author": "Bingxi Zhao"
+    },
+    {
+      "title": "Large Language Models Approach Expert Pedagogical Quality in Math Tutoring but Differ in Instructional and Linguistic Profiles",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.20780",
+      "level": 4,
+      "author": "Ramatu Oiza Abdulsalam"
+    },
+    {
+      "title": "Training Turn-by-Turn Verifiers for Dialogue Tutoring Agents: The Curious Case of LLMs as Your Coding Tutors",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.13311",
+      "level": 4,
+      "author": "Jian Wang"
+    },
+    {
+      "title": "TutorBench: A Benchmark To Assess Tutoring Capabilities Of Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.02663",
+      "level": 4,
+      "author": "Rakshith S Srinivasa"
+    },
+    {
+      "title": "TeachLM: Post-Training LLMs for Education Using Authentic Learning Data",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.05087",
+      "level": 4,
+      "author": "Janos Perczel"
+    },
+    {
+      "title": "EduBench: A Comprehensive Benchmarking Dataset for Evaluating Large Language Models in Diverse Educational Scenarios",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.16160",
+      "level": 4,
+      "author": "Bin Xu"
+    },
+    {
+      "title": "COGENT: A Curriculum-oriented Framework for Generating Grade-appropriate Educational Content",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2506.09367",
+      "level": 4,
+      "author": "Zhengyuan Liu"
+    },
+    {
+      "title": "Unveiling User Perceptions in the Generative AI Era: A Sentiment-Driven Evaluation of AI Educational Apps' Role in Digital Transformation of e-Teaching",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2512.11934",
+      "level": 4,
+      "author": "Adeleh Mazaherian"
+    },
+    {
+      "title": "ELMES: An Automated Framework for Evaluating Large Language Models in Educational Scenarios",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2507.22947",
+      "level": 4,
+      "author": "Shou'ang Wei"
+    },
+    {
+      "title": "Build AI Assistants using Large Language Models and Agents to Enhance the Engineering Education of Biomechanics",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.15752",
+      "level": 4,
+      "author": "Hanzhi Yan"
+    },
+    {
+      "title": "From Problem-Solving to Teaching Problem-Solving: Aligning LLMs with Pedagogy using Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.15607",
+      "level": 4,
+      "author": "David Dinucu-Jianu"
+    },
+    {
+      "title": "Plan More, Debug Less: Applying Metacognitive Theory to AI-Assisted Programming Education",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.03171",
+      "level": 4,
+      "author": "Tung Phung"
+    },
+    {
+      "title": "AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.23633",
+      "level": 4,
+      "author": "LearnLM Team"
+    },
+    {
+      "title": "Teaching LLMs to Plan: Logical Chain-of-Thought Instruction Tuning for Symbolic Planning",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2509.13351",
+      "level": 4,
+      "author": "Pulkit Verma"
+    },
+    {
+      "title": "Representational Alignment Supports Effective Machine Teaching",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2406.04302",
+      "level": 4,
+      "author": "Ilia Sucholutsky"
+    },
+    {
+      "title": "EDUMATH: Generating Standards-aligned Educational Math Word Problems",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2510.06965",
+      "level": 4,
+      "author": "Bryan R. Christ"
+    },
+    {
+      "title": "VQ-Insight: Teaching VLMs for AI-Generated Video Quality Understanding via Progressive Visual Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2506.18564",
+      "level": 4,
+      "author": "Xuanyu Zhang"
+    },
+    {
+      "title": "Scaffolding Metacognition in Programming Education: Understanding Student-AI Interactions and Design Implications",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2511.04144",
+      "level": 4,
+      "author": "Boxuan Ma"
+    },
+    {
+      "title": "Evaluating Multimodal Generative AI with Korean Educational Standards",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2502.15422",
+      "level": 4,
+      "author": "Sanghee Park"
+    },
+    {
+      "title": "Assessing LLM Text Detection in Educational Contexts: Does Human Contribution Affect Detection?",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2508.08096",
+      "level": 4,
+      "author": "Lukas Gehring"
+    },
+    {
+      "title": "Human Empathy as Encoder: AI-Assisted Depression Assessment in Special Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2505.23631",
+      "level": 4,
+      "author": "Boning Zhao"
+    },
+    {
+      "title": "SEFL: Harnessing Large Language Model Agents to Improve Educational Feedback Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.12927",
+      "level": 4,
+      "author": "Mike Zhang"
+    },
+    {
+      "title": "ExpertAgent: Enhancing Personalized Education through Dynamic Planning and Retrieval-Augmented Long-Chain Reasoning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.07456",
+      "level": 4,
+      "author": "Binrong Zhu"
+    },
+    {
+      "title": "CIKMar: A Dual-Encoder Approach to Prompt-Based Reranking in Educational Dialogue Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.08805",
+      "level": 4,
+      "author": "Joanito Agili Lopo"
+    },
+    {
+      "title": "The AI Assessment Scale Revisited: A Framework for Educational Assessment",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2412.09029",
+      "level": 4,
+      "author": "Mike Perkins"
+    },
+    {
+      "title": "RECIPE4U: Student-ChatGPT Interaction Dataset in EFL Writing Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2403.08272",
+      "level": 4,
+      "author": "Jieun Han"
+    },
+    {
+      "title": "Automated Educational Question Generation at Different Bloom's Skill Levels using Large Language Models: Strategies and Evaluation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2408.04394",
+      "level": 4,
+      "author": "Nicy Scaria"
+    },
+    {
+      "title": "LLMs in Education: Novel Perspectives, Challenges, and Opportunities",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.11917",
+      "level": 4,
+      "author": "Bashar Alhafni"
+    },
+    {
+      "title": "BIPED: Pedagogically Informed Tutoring System for ESL Education",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.03486",
+      "level": 4,
+      "author": "Soonwoo Kwon"
+    },
+    {
+      "title": "AI-Driven Virtual Teacher for Enhanced Educational Efficiency: Leveraging Large Pretrain Models for Autonomous Error Analysis and Correction",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2409.09403",
+      "level": 4,
+      "author": "Tianlong Xu"
+    },
+    {
+      "title": "From MOOC to MAIC: Reshaping Online Teaching and Learning through LLM-driven Agents",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2409.03512",
+      "level": 4,
+      "author": "Jifan Yu"
+    },
+    {
+      "title": "Book2Dial: Generating Teacher-Student Interactions from Textbooks for Cost-Effective Development of Educational Chatbots",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2403.03307",
+      "level": 4,
+      "author": "Junling Wang"
+    },
+    {
+      "title": "Simulating Classroom Education with LLM-Empowered Agents",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2406.19226",
+      "level": 4,
+      "author": "Zheyuan Zhang"
+    },
+    {
+      "title": "Advancing Transformative Education: Generative AI as a Catalyst for Equity and Innovation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2411.15971",
+      "level": 4,
+      "author": "Chiranjeevi Bura"
+    },
+    {
+      "title": "GenAI Detection Tools, Adversarial Techniques and Implications for Inclusivity in Higher Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2403.19148",
+      "level": 4,
+      "author": "Mike Perkins"
+    },
+    {
+      "title": "AgentInstruct: Toward Generative Teaching with Agentic Flows",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2407.03502",
+      "level": 4,
+      "author": "Arindam Mitra"
+    },
+    {
+      "title": "The Rise of Artificial Intelligence in Educational Measurement: Opportunities and Ethical Challenges",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2406.18900",
+      "level": 4,
+      "author": "Okan Bulut"
+    },
+    {
+      "title": "Evaluating Large Language Models on the GMAT: Implications for the Future of Business Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2401.02985",
+      "level": 4,
+      "author": "Vahid Ashrafimoghari"
+    },
+    {
+      "title": "Can Language Models Evaluate Human Written Text? Case Study on Korean Student Writing for Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2407.17022",
+      "level": 4,
+      "author": "Seungyoon Kim"
+    },
+    {
+      "title": "R2GQA: Retriever-Reader-Generator Question Answering System to Support Students Understanding Legal Regulations in Higher Education",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2409.02840",
+      "level": 4,
+      "author": "Phuc-Tinh Pham Do"
+    },
+    {
+      "title": "Can LLMs Learn by Teaching? A Preliminary Study",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.14629",
+      "level": 4,
+      "author": "Xuefei Ning"
+    },
+    {
+      "title": "Automated Feedback in Math Education: A Comparative Analysis of LLMs for Open-Ended Responses",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.08910",
+      "level": 4,
+      "author": "Sami Baral"
+    },
+    {
+      "title": "FairytaleQA Translated: Enabling Educational Question and Answer Generation in Less-Resourced Languages",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.04233",
+      "level": 4,
+      "author": "Bernardo Leite"
+    },
+    {
+      "title": "Cross-Data Knowledge Graph Construction for LLM-enabled Educational Question-Answering System: A Case Study at HCMUT",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.09296",
+      "level": 4,
+      "author": "Tuan Bui"
+    },
+    {
+      "title": "Automating Turkish Educational Quiz Generation Using Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.03397",
+      "level": 4,
+      "author": "Kamyar Zeinalipour"
+    },
+    {
+      "title": "Clue-Instruct: Text-Based Clue Generation for Educational Crossword Puzzles",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.06186",
+      "level": 4,
+      "author": "Andrea Zugarini"
+    },
+    {
+      "title": "The AI Companion in Education: Analyzing the Pedagogical Potential of ChatGPT in Computer Science and Engineering",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.05205",
+      "level": 4,
+      "author": "Zhangying He"
+    },
+    {
+      "title": "Teach LLMs to Personalize -- An Approach inspired by Writing Education",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.07968",
+      "level": 4,
+      "author": "Cheng Li"
+    },
+    {
+      "title": "MathDial: A Dialogue Tutoring Dataset with Rich Pedagogical Properties Grounded in Math Reasoning Problems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.14536",
+      "level": 4,
+      "author": "Jakub Macina"
+    },
+    {
+      "title": "Multimodal Lecture Presentations Dataset: Understanding Multimodality in Educational Slides",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2208.08080",
+      "level": 4,
+      "author": "Dong Won Lee"
+    },
+    {
+      "title": "Generative AI for Programming Education: Benchmarking ChatGPT, GPT-4, and Human Tutors",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2306.17156",
+      "level": 4,
+      "author": "Tung Phung"
+    },
+    {
+      "title": "Generative Teaching Networks: Accelerating Neural Architecture Search by Learning to Generate Synthetic Training Data",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/1912.07768",
+      "level": 4,
+      "author": "Felipe Petroski Such"
+    },
+    {
+      "title": "EduQG: A Multi-format Multiple Choice Dataset for the Educational Domain",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2210.06104",
+      "level": 4,
+      "author": "Amir Hadifar"
+    },
+    {
+      "title": "Alloprof: a new French question-answer education dataset and its use in an information retrieval case study",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2302.07738",
+      "level": 4,
+      "author": "Antoine Lefebvre-Brossard"
+    },
+    {
+      "title": "SIGHT: A Large Annotated Dataset on Student Insights Gathered from Higher Education Transcripts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2306.09343",
+      "level": 4,
+      "author": "Rose E. Wang"
+    },
+    {
+      "title": "Opportunities and Challenges in Neural Dialog Tutoring",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2301.09919",
+      "level": 4,
+      "author": "Jakub Macina"
+    },
+    {
+      "title": "\"Teach AI How to Code\": Using Large Language Models as Teachable Agents for Programming Education",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.14534",
+      "level": 4,
+      "author": "Hyoungwook Jin"
+    },
+    {
+      "title": "Adapting Large Language Models for Education: Foundational Capabilities, Potentials, and Challenges",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.08664",
+      "level": 4,
+      "author": "Qingyao Li"
+    },
+    {
+      "title": "Let GPT be a Math Tutor: Teaching Math Word Problem Solvers with Customized Exercise Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.14386",
+      "level": 4,
+      "author": "Zhenwen Liang"
+    },
+    {
+      "title": "On the application of Large Language Models for language teaching and assessment technology",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.08393",
+      "level": 4,
+      "author": "Andrew Caines"
+    },
+    {
+      "title": "Ruffle&Riley: Towards the Automated Induction of Conversational Tutoring Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.01420",
+      "level": 4,
+      "author": "Robin Schmucker"
+    },
+    {
+      "title": "Automatic Generation of Socratic Subquestions for Teaching Math Word Problems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2211.12835",
+      "level": 4,
+      "author": "Kumar Shridhar"
+    },
+    {
+      "title": "K-12BERT: BERT for K-12 education",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2205.12335",
+      "level": 4,
+      "author": "Vasu Goel"
+    },
+    {
+      "title": "Scalable and Equitable Math Problem Solving Strategy Prediction in Big Educational Data",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2308.03892",
+      "level": 4,
+      "author": "Anup Shakya"
+    },
+    {
+      "title": "Generating Language Corrections for Teaching Physical Control Tasks",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2306.07012",
+      "level": 4,
+      "author": "Megha Srivastava"
+    },
+    {
+      "title": "TUTORING: Instruction-Grounded Conversational Agent for Language Learners",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2302.12623",
+      "level": 4,
+      "author": "Hyungjoo Chae"
+    },
+    {
+      "title": "Automatic assessment of text-based responses in post-secondary education: A systematic review",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2308.16151",
+      "level": 4,
+      "author": "Rujun Gao"
+    },
+    {
+      "title": "Instructions and Guide for Diagnostic Questions: The NeurIPS 2020 Education Challenge",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2007.12061",
+      "level": 4,
+      "author": "Zichao Wang"
+    },
+    {
+      "title": "Cross Encoding as Augmentation: Towards Effective Educational Text Classification",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2305.18977",
+      "level": 4,
+      "author": "Hyun Seung Lee"
+    },
+    {
+      "title": "Teaching Language Models to Self-Improve through Interactive Demonstrations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.13522",
+      "level": 4,
+      "author": "Xiao Yu"
+    },
+    {
+      "title": "A Feasibility Study of Answer-Agnostic Question Generation for Education",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2203.08685",
+      "level": 4,
+      "author": "Liam Dugan"
+    },
+    {
+      "title": "Lesson Plans from Teachers’ ‘Soul Mates’",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2014-01-15-lesson-plans-from-teachers-soul-mates",
+      "level": 1
+    },
+    {
+      "title": "4 Steps to Create a Tech-Rich Lesson Plan | Common Sense Education",
+      "type": "Article",
+      "url": "https://www.commonsense.org/education/videos/4-steps-to-create-a-tech-rich-lesson-plan",
+      "level": 1
+    },
+    {
+      "title": "29 Great Lesson Plans for Internet Safety | Common Sense Education",
+      "type": "Article",
+      "url": "https://www.commonsense.org/education/articles/29-great-lesson-plans-for-internet-safety",
+      "level": 1
+    },
+    {
+      "title": "Toy Story 5: A Digital Well-Being Movie Guide & Lesson Plan | Common Sense Education",
+      "type": "Article",
+      "url": "https://www.commonsense.org/education/articles/toy-story-5-a-digital-well-being-movie-guide-lesson-plan",
+      "level": 1
+    },
+    {
+      "title": "​Teachers Can Now Use IBM’s Watson to Search for Free Lesson Plans",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2017-09-13-teachers-can-now-use-ibm-s-watson-to-search-for-free-lesson-plans",
+      "level": 1
+    },
+    {
+      "title": "A Step-by-Step Guide to Communicating Your Blended Learning Goals",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2015-07-18-a-step-by-step-guide-to-communicating-your-blended-learning-goals",
+      "level": 1
+    },
+    {
+      "title": "The Impact of Generative Artificial Intelligence on the Education System",
+      "type": "Paper",
+      "url": "https://usajournals.org/index.php/2/article/download/2446/2533",
+      "level": 1,
+      "author": "Nurmatov Boburbek Mirxojiddinovich"
+    },
+    {
+      "title": "Automated Rubric-Based Grading with Large Language Models in Engineering Education",
+      "type": "Paper",
+      "url": "https://online-journals.org/index.php/i-jep/article/download/62265/17588",
+      "level": 1,
+      "author": "Viet-Tien Nguyen"
+    },
+    {
+      "title": "Artificial Intelligence and User Experience in Online Education",
+      "type": "Paper",
+      "url": "https://eia.feaa.ugal.ro/images/eia/2026_2/Enache.pdf",
+      "level": 1,
+      "author": "Maria Cristina Enache"
+    },
+    {
+      "title": "Ethical Challenges of Generative AI in Education",
+      "type": "Paper",
+      "url": "https://ijmsrt.com/storages/download-paper/IJMSRT26SEP118",
+      "level": 1,
+      "author": "Amey Pangarkar"
+    },
+    {
+      "title": "Developing the “Principles of Steam Turbines” Course in the Context of “AI + Engineering Education + Ideological and Political Education”",
+      "type": "Paper",
+      "url": "https://pdf.hanspub.org/ae_1884125.pdf",
+      "level": 1,
+      "author": "旭慧 王"
+    },
+    {
+      "title": "Navigating the AI Turn: Teacher Agency, Role Transformation, and Pedagogical Strategies in Technology-Enhanced Foreign Language Education",
+      "type": "Paper",
+      "url": "https://pdf.erytis.com/esw/ESW.9163.pdf",
+      "level": 1,
+      "author": "Run He"
+    },
+    {
+      "title": "Integrating Artificial Intelligence in Arabic Language Pedagogy: Toward a Human - AI Collaborative Framework for Indonesian Higher Education",
+      "type": "Paper",
+      "url": "https://journal.mutiarahatimoeslem.id/index.php/fununarabiyyah/article/download/144/97",
+      "level": 1,
+      "author": "Arif Widodo"
+    },
+    {
+      "title": "From CALL to AI: The Digital Transformation of Language Education (1980–2025)",
+      "type": "Paper",
+      "url": "https://ejournals.lib.auth.gr/syn-theses/article/view/11343",
+      "level": 1,
+      "author": "Panagiotis Arvanitis"
+    },
+    {
+      "title": "Research on the Development of a Large Language Model-Based Artificial Intelligence Teaching Assistant and Discipline-Based Knowledge Engine for Urban Planning: A Case Study of the New Science of Cities",
+      "type": "Paper",
+      "url": "https://journal.hep.com.cn/laf/EN/10.15302/J-LAF-2026-0031",
+      "level": 1,
+      "author": "Tian ZHENG"
+    },
+    {
+      "title": "AI Adoption in K–12 Education: A Model of Skills Transformation, Productivity, and Institutional Readiness",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/education/education-16-00337/article_deploy/education-16-00337-v2.pdf?version=1771919884",
+      "level": 1,
+      "author": "Tarek Elmourad"
+    },
+    {
+      "title": "Artificial Intelligence and the Humanities: Innovations and Prospects in Medical Language Education",
+      "type": "Paper",
+      "url": "https://mail.universalpublishings.com/index.php/jusr/article/download/19401/36091",
+      "level": 1,
+      "author": "Ermatova Ra'no"
+    },
+    {
+      "title": "Generative AI, Large Language Models, and ChatGPT in Construction Education, Training, and Practice",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/buildings/buildings-15-00933/article_deploy/buildings-15-00933-v2.pdf?version=1742124450",
+      "level": 1,
+      "author": "Mostafa Babaeian Jelodar"
+    },
+    {
+      "title": "Revolutionizing medical education The role of generative artificial intelligence in medical education",
+      "type": "Paper",
+      "url": "https://oss.zentimepublishing.com/upload/asset/20251220/3176afb1c9b8c4a087e3db4f68a9284029798960.pdf",
+      "level": 1,
+      "author": "Wenhui Guo"
+    },
+    {
+      "title": "SP-TeachLLM: An LLM-Driven Framework for Personalized and Adaptive Programming Education",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/information/information-16-01045/article_deploy/information-16-01045.pdf?version=1764576337",
+      "level": 1,
+      "author": "Sarah Huang"
+    },
+    {
+      "title": "Artificial Intelligence-Based Large Language Models Can Facilitate Patient Education",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2768276525000409",
+      "level": 1,
+      "author": "Xochitl M. Bryson"
+    },
+    {
+      "title": "Generative AI in Education: Perspectives Through an Academic Lens",
+      "type": "Paper",
+      "url": "https://www.mdpi.com/2079-9292/14/5/1053",
+      "level": 1,
+      "author": "Iulian Întorsureanu"
+    },
+    {
+      "title": "Generative AI governance in higher education: a case study from Africa",
+      "type": "Paper",
+      "url": "https://public-pages-files-2025.frontiersin.org/journals/political-science/articles/10.3389/fpos.2025.1666661/pdf",
+      "level": 1,
+      "author": "Donrich Willem Thaldar"
+    },
+    {
+      "title": "DiaGuide-LLM—Using large language models for patient-specific education and health guidance in diabetes",
+      "type": "Paper",
+      "url": "https://public-pages-files-2025.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1652556/pdf",
+      "level": 1,
+      "author": "Kristin Skjervold"
+    },
+    {
+      "title": "Exploring the use of retrieval-augmented generation models in higher education: A pilot study on artificial intelligence-based tutoring",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2590291125004796",
+      "level": 1,
+      "author": "Renáta Németh"
+    },
+    {
+      "title": "Artificial intelligence in dental education: applications, evidence and curricular challenges",
+      "type": "Paper",
+      "url": "https://southam.pub/journals/article/aid202532.pdf",
+      "level": 1,
+      "author": "Maylon Felix Guerra Reyes"
+    },
+    {
+      "title": "The Pedagogical Potential of Artificial Intelligence in Professional-Oriented Foreign Language Education",
+      "type": "Paper",
+      "url": "https://cyberleninka.ru/article/n/pedagogicheskiy-resurs-iskusstvennogo-intellekta-v-professionalno-orientirovannom-obuchenii-inostrannomu-yazyku/pdf",
+      "level": 1,
+      "author": "Александр Александрович Пискун"
+    },
+    {
+      "title": "PEDAGOGICAL AND DIGITAL ASPECTS OF THE USE OF GENERATIVE AI TECHNOLOGIES IN KAZAKH LANGUAGE EDUCATION",
+      "type": "Paper",
+      "url": "https://bulletin-pedagogy.kaznpu.kz/index.php/ped/article/download/4351/1093/11000",
+      "level": 1,
+      "author": "Zh. Serzhankyzy"
+    },
+    {
+      "title": "Artificial Intelligence in Arabic language education: current applications, challenges, and future perspectives",
+      "type": "Paper",
+      "url": "https://ojs.studiespublicacoes.com.br/ojs/index.php/ses/article/download/21277/11739",
+      "level": 1,
+      "author": "Rahem Samiya"
+    },
+    {
+      "title": "Surveying the Impact of Generative Artificial Intelligence on Political Science Education",
+      "type": "Paper",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D87FE814975D2C1CFA3F9E9E7DEBDB6C/S1049096524000167a.pdf/div-class-title-surveying-the-impact-of-generative-artificial-intelligence-on-political-science-education-div.pdf",
+      "level": 1,
+      "author": "Nicole Wu"
+    },
+    {
+      "title": "A critical review of AI in accounting education: Threat and opportunity",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1045235424000108",
+      "level": 1,
+      "author": "Joan Ballantine"
+    },
+    {
+      "title": "Generative AI in Education: Pedagogical, Theoretical, and Methodological Perspectives",
+      "type": "Paper",
+      "url": "https://ijte.net/index.php/ijte/article/view/1484",
+      "level": 1,
+      "author": "Omid Noroozi"
+    },
+    {
+      "title": "Practical Application of AI and Large Language Models in Software Engineering Education",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume15No1/Paper_68-Practical_Application_of_AI_and_Large_Language_Models.pdf",
+      "level": 1,
+      "author": "Vasil Kozov"
+    },
+    {
+      "title": "Enhancing Generic Skills Development in Higher Education in the Era of Large Language Model Artificial Intelligence",
+      "type": "Paper",
+      "url": "https://articlegateway.com/journals/index.php/JHETP/article/download/6832/6457/11757",
+      "level": 1,
+      "author": "Graeme G. Wilkinson"
+    },
+    {
+      "title": "Challenges and Opportunities for Foreign Language Teachers in the Era of Artificial Intelligence",
+      "type": "Paper",
+      "url": "https://internationalpolicybrief.org/wp-content/uploads/2024/04/ARTICLE-7-3.pdf",
+      "level": 1,
+      "author": "Aijun Yang"
+    },
+    {
+      "title": "The Utility of Chat GPT in Venous Education",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2213333X24000568",
+      "level": 1,
+      "author": "Georges Nassif"
+    },
+    {
+      "title": "Artificial intelligence-based large language models and integrity of exams and assignments in higher education: the case of tourism courses",
+      "type": "Paper",
+      "url": "https://www.tmstudies.net/index.php/ectms/article/download/2242/pdf_414",
+      "level": 1,
+      "author": "Abdullah Ülkü"
+    },
+    {
+      "title": "Considerations for adapting higher education technology courses for AI large language models: A critical review of the impact of ChatGPT",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S266682702300066X",
+      "level": 1,
+      "author": "Omar Tayan"
+    },
+    {
+      "title": "“Knock, Knock … Who’s There?” ChatGPT and Artificial Intelligence-Powered Large Language Models: Reflections on Potential Impacts Within Health and Physical Education Teacher Education",
+      "type": "Paper",
+      "url": "https://journals.humankinetics.com/downloadpdf/journals/jtpe/aop/article-10.1123-jtpe.2023-0058/article-10.1123-jtpe.2023-0058.pdf",
+      "level": 1,
+      "author": "Chad M. Killian"
+    },
+    {
+      "title": "Generative artificial intelligence (AI) powered conversational educational agents: The inevitable paradigm shift",
+      "type": "Paper",
+      "url": "https://zenodo.org/records/7716416",
+      "level": 1,
+      "author": "Aras Bozkurt"
+    },
+    {
+      "title": "Outcomes of Large Language Models and Artificial Intelligence in Education",
+      "type": "Paper",
+      "url": "https://dj.univ-danubius.ro/index.php/DD/article/download/2473/2647",
+      "level": 1,
+      "author": "Andrada-Iulia State"
+    },
+    {
+      "title": "Top 5 Best AI Detection for Teachers | TeachThought",
+      "type": "Article",
+      "url": "https://www.teachthought.com/technology/ai-detection-for-teachers/",
+      "level": 2
+    },
+    {
+      "title": "Teachers' Essential Guide to Formative Assessment | Common Sense Education",
+      "type": "Article",
+      "url": "https://www.commonsense.org/education/articles/teachers-essential-guide-to-formative-assessment",
+      "level": 2
+    },
+    {
+      "title": "Gathering student feedback - Teaching@UW",
+      "type": "Article",
+      "url": "https://teaching.washington.edu/reflect-and-iterate/gathering-student-feedback/",
+      "level": 2
+    },
+    {
+      "title": "The Classroom Management Strategy That Works Every Time | TeachThought",
+      "type": "Article",
+      "url": "https://www.teachthought.com/pedagogy-posts/classroom-management-strategy/",
+      "level": 2
+    },
+    {
+      "title": "AI in Education and the Workforce",
+      "type": "Article",
+      "url": "https://www.teachai.org/media/ai-in-education-and-the-workforce",
+      "level": 2
+    },
+    {
+      "title": "Countries with AI in Education Guidance",
+      "type": "Article",
+      "url": "https://www.teachai.org/media/countries-with-ai-in-education-guidance",
+      "level": 2
+    },
+    {
+      "title": "US States with AI in Education Guidance",
+      "type": "Article",
+      "url": "https://www.teachai.org/media/us-states-with-ai-in-education-guidance",
+      "level": 2
+    },
+    {
+      "title": "Foundational Policy Ideas for AI in Education",
+      "type": "Article",
+      "url": "https://www.teachai.org/media/foundational-policy-ideas-for-ai-in-education",
+      "level": 2
+    },
+    {
+      "title": "3 Tips for Great Formative Assessment | Common Sense Education",
+      "type": "Article",
+      "url": "https://www.commonsense.org/education/videos/3-tips-for-great-formative-assessment",
+      "level": 2
+    },
+    {
+      "title": "Edtech Tools Get Creative With Formative Assessments",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2015-01-12-edtech-tools-to-get-creative-with-formative-assessments",
+      "level": 2
+    },
+    {
+      "title": "When Summative and Formative Assessment Markets Combine, Will Expectations Collide?",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2019-09-26-when-summative-and-formative-assessment-markets-combine-will-expectations-collide",
+      "level": 2
+    },
+    {
+      "title": "Learning outcomes - Teaching@UW",
+      "type": "Article",
+      "url": "https://teaching.washington.edu/course-design/align/learning-outcomes/",
+      "level": 2
+    },
+    {
+      "title": "What ChatGPT Zero Is And Why People Use It For AI Detection | TeachThought",
+      "type": "Article",
+      "url": "https://www.teachthought.com/bulletin-board/what-chatgpt-zero-is/",
+      "level": 2
+    },
+    {
+      "title": "What is the Best AI Detector for Teachers? 5 Features to Prioritize | TeachThought",
+      "type": "Article",
+      "url": "https://www.teachthought.com/bulletin-board/features-for-ai-detectors-for-teacher/",
+      "level": 2
+    },
+    {
+      "title": "Mandating The Posting Of Learning Targets & Other Mindless Policies | TeachThought",
+      "type": "Article",
+      "url": "https://www.teachthought.com/pedagogy-posts/policies-learning-targets/",
+      "level": 2
+    },
+    {
+      "title": "OPINION: The Cost Of Insisting What A Student Will Understand | TeachThought",
+      "type": "Article",
+      "url": "https://www.teachthought.com/learning-posts/pros-cons-predicting-learning-outcomes/",
+      "level": 2
+    },
+    {
+      "title": "10 Student Learning Objectives For The Teacher Not So Sure About This Hour Of Code Thing | TeachThought",
+      "type": "Article",
+      "url": "https://www.teachthought.com/pedagogy-posts/sample-learning-objectives-hour-of-code/",
+      "level": 2
+    },
+    {
+      "title": "3 Tips For Giving Better Student Feedback In Large Courses | TeachThought",
+      "type": "Article",
+      "url": "https://www.teachthought.com/pedagogy-posts/giving-better-student-feedback/",
+      "level": 2
+    },
+    {
+      "title": "The 40 Best Classroom Management Apps & Tools | TeachThought",
+      "type": "Article",
+      "url": "https://www.teachthought.com/technology/classroom-management-apps/",
+      "level": 2
+    },
+    {
+      "title": "20 Tips For Effective Online Classroom Management | TeachThought",
+      "type": "Article",
+      "url": "https://www.teachthought.com/pedagogy-posts/online-classroom-management/",
+      "level": 2
+    },
+    {
+      "title": "Generative Artificial Intelligence in English Language Teaching: Pedagogical Innovations, Ethical Concerns, and Future Prospects",
+      "type": "Paper",
+      "url": "https://slijms.com/index.php/journal/article/download/28/34",
+      "level": 2,
+      "author": "V. V. Malinee"
+    },
+    {
+      "title": "Autonomous AI Teaching Assistants for Digital Education: Architecture, Applications, Challenges, and Future Directions",
+      "type": "Paper",
+      "url": "https://www.ijfmr.com/papers/2026/4/83959.pdf",
+      "level": 2,
+      "author": "Sanikommu Srinivasu"
+    },
+    {
+      "title": "Assessing the usefulness of large language models in geotechnical education: EduHackathon at the third workshop on the future of machine learning in geotechnics (3FOMLIG)",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S3050483X26000675",
+      "level": 2,
+      "author": "Michele Calvello"
+    },
+    {
+      "title": "Artificial Intelligence-Empowered Zoology Teaching in Higher Education: Pathways and Practical Strategies",
+      "type": "Paper",
+      "url": "https://esmed.org/MRA/mra/article/download/7412/99193550106",
+      "level": 2,
+      "author": "Maoxian Wang"
+    },
+    {
+      "title": "METHODOLOGY OF USING ARTIFICIAL INTELLIGENCE TOOLS (CHATBOTS, ADAPTIVE SYSTEMS, GENERATIVE MODELS) IN TEACHING PEDAGOGICAL DISCIPLINES",
+      "type": "Paper",
+      "url": "https://lajoe.org/index.php/LAJoE/article/download/1631/2016",
+      "level": 2,
+      "author": "I.D.Qodirov"
+    },
+    {
+      "title": "A Framework for Applying Generative AI in Outcome Based Teaching Learning Systems",
+      "type": "Paper",
+      "url": "https://everant.org/index.php/etj/article/download/2605/1904",
+      "level": 2,
+      "author": "Snigdharani Panda"
+    },
+    {
+      "title": "AI-Empowered Reconstruction of Higher Education Ecosystems Teaching Innovation, Management Transformation, and Implementation Pathways",
+      "type": "Paper",
+      "url": "https://pdf.erytis.com/ijsseh/IJSSEH.9025.pdf",
+      "level": 2,
+      "author": "Xing Zhong"
+    },
+    {
+      "title": "Exploration and Practice of Teaching the Engineering Drawing Course Empowered by Artificial Intelligence",
+      "type": "Paper",
+      "url": "https://pdf.hanspub.org/ae_1884078.pdf",
+      "level": 2,
+      "author": "峙 刘"
+    },
+    {
+      "title": "PROMPT ENGINEERING FOR AI-INTEGRATED ENGLISH LANGUAGE LEARNING AND TEACHING IN UNIVERSITIES",
+      "type": "Paper",
+      "url": "https://perspectives.pp.ua/index.php/vno/article/download/36599/36594",
+      "level": 2,
+      "author": "Olga Bratanych"
+    },
+    {
+      "title": "Retrieval-Augmented Generation (RAG) Based AI Teaching Assistant for Personalized Learning",
+      "type": "Paper",
+      "url": "https://www.ijarsct.co.in/Paper36418.pdf",
+      "level": 2,
+      "author": "Sachin, Abhishek, Ms. Vandana Swami"
+    },
+    {
+      "title": "From Automated Feedback to Human-AI Collaboration: Mechanisms and Pathways of AI Integration in Foreign Language Education",
+      "type": "Paper",
+      "url": "https://article.artdesignp.com/uploads/file/files/journals/7/articles/15626/submission/proof/15626-61-48208-1-10-20260721.pdf",
+      "level": 2,
+      "author": "苗苗 蔡"
+    },
+    {
+      "title": "ETHICAL AND PEDAGOGICAL IMPLICATIONS OF USING GENERATIVE AI IN ENGLISH LANGUAGE TEACHING",
+      "type": "Paper",
+      "url": "https://rjwave.org/jaafr/papers/JAAFR2607591.pdf",
+      "level": 2,
+      "author": "K.RUPA K.RUPA"
+    },
+    {
+      "title": "Artificial Intelligence in Pharmacy Education: Reshaping Teaching, Learning and Assessment in the Generative AI Era",
+      "type": "Paper",
+      "url": "https://amcmpub.com/index.php/ccme/article/view/134",
+      "level": 2,
+      "author": "Kratika Daniel"
+    },
+    {
+      "title": "Pathways and Practices for Reforming English Language Teaching in Higher Vocational Colleges through Artificial Intelligence",
+      "type": "Paper",
+      "url": "https://soapubs.com/index.php/EI/article/download/3188/2881",
+      "level": 2,
+      "author": "包琳娜"
+    },
+    {
+      "title": "AI-Enabled Teaching Design and Implementation of Junior High School English Reading Teaching",
+      "type": "Paper",
+      "url": "https://www.scirp.net/pdf/jss_6501792.pdf",
+      "level": 2,
+      "author": "Yusha Chen"
+    },
+    {
+      "title": "Constructing a Generative AI Assistant for the Reform of University Experimental Teaching: A Case Study of the Advanced Language Programming (C Language) Course",
+      "type": "Paper",
+      "url": "https://www.dawnclarity.press/index.php/ijaaa/article/download/155/72",
+      "level": 2,
+      "author": "Song Xinyu"
+    },
+    {
+      "title": "AI-Driven Case Teaching in College Political Education",
+      "type": "Paper",
+      "url": "https://www.mospbs.com/journal/joerai/3387.html",
+      "level": 2,
+      "author": "博洋 魏"
+    },
+    {
+      "title": "Are AI tutors ready for the TCM classroom? A multimodal evaluation of large language models across cognitive levels in Chinese medicine education",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1893231/pdf",
+      "level": 2,
+      "author": "Jie Yang"
+    },
+    {
+      "title": "A Review of Generative AI-integrated Teaching and Learning Studies in Korea through the PICRAT Model",
+      "type": "Paper",
+      "url": "https://journal.kace.re.kr/_common/do.php?a=full&b=12&bidx=4335&aidx=48173",
+      "level": 2,
+      "author": "Dagyeom Lee"
+    },
+    {
+      "title": "STEM Education and AI Applications in Chemistry Teaching: From Pedagogical Ecosystems to the Self-Efficacy of Secondary School Teachers",
+      "type": "Paper",
+      "url": "https://pubs.sciepub.com/wjce/14/3/3/wjce-14-3-3.pdf",
+      "level": 2,
+      "author": "Cao Thi Van Giang"
+    },
+    {
+      "title": "Research on the Reform Path of Accounting Education and Teaching in the Context of Artificial Intelligence Development",
+      "type": "Paper",
+      "url": "https://francis-press.com/uploads/papers/GKoIJEI97tiGW9eInvP14tAqXN2s3bceDAl5BKbW.pdf",
+      "level": 2,
+      "author": "<p>Yanqiu Zhang, Yinyin Zhao, Jie Qi</p>"
+    },
+    {
+      "title": "Dissociable cognitive mechanisms of generative AI in education: evidence from CC-Eval, a standards-anchored benchmark for teaching Chinese to speakers of other languages",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.2016555/pdf",
+      "level": 2,
+      "author": "Dongxing Yu"
+    },
+    {
+      "title": "Artificial Intelligence in Teaching and Learning",
+      "type": "Paper",
+      "url": "https://sjaibt.org/index.php/j/article/download/175/403",
+      "level": 2,
+      "author": "Prashant Vitthalrao Nandanvare"
+    },
+    {
+      "title": "Teaching Innovation in Engineering Geology Courses Enabled by Artificial Intelligence—A Case Study of the “Stone Record” Learning System",
+      "type": "Paper",
+      "url": "https://pdf.hanspub.org/ass_2401800.pdf",
+      "level": 2,
+      "author": "慧文 周"
+    },
+    {
+      "title": "Artificial Intelligence in English Language Teaching and Learning: A Scoping Review of Intelligent Computer-Assisted Language Learning (2015–2025)",
+      "type": "Paper",
+      "url": "https://awej.org/wp-content/uploads/2026/07/2.pdf.pdf",
+      "level": 2,
+      "author": "Ese Emmanuel Uwosomah"
+    },
+    {
+      "title": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN ONLINE LEARNING: TEACHING ENGLISH AS A FOREIGN LANGUAGE AT A UNIVERSITY LEVEL",
+      "type": "Paper",
+      "url": "https://phoenixpublication.net/index.php/TTVAL/article/download/13703/13673",
+      "level": 2,
+      "author": "Arslonova Madinabonu Oybek qizi"
+    },
+    {
+      "title": "GENERATIVE-AI AND SCIENCE EDUCATION: REDEFINING TEACHING AND LEARNING PARADIGMS",
+      "type": "Paper",
+      "url": "https://gsujournals.com.ng/gomje/index.php/gomje/article/download/365/199",
+      "level": 2,
+      "author": "Nazifi Yau"
+    },
+    {
+      "title": "An AI-Driven Framework for Language Teaching, Learning, and Automated Assessment in Higher Education",
+      "type": "Paper",
+      "url": "https://jowua.com/wp-content/uploads/2026/11/2026.I4.130.pdf",
+      "level": 2,
+      "author": "Z. Djalilova"
+    },
+    {
+      "title": "“Remodeling Education in Pathology and Biomedical Sciences: Prompting Effective Learning and Teaching with AI LLMs”",
+      "type": "Paper",
+      "url": "https://osf.io/a7xvy",
+      "level": 2,
+      "author": "Deílson Elgui de Oliveira"
+    },
+    {
+      "title": "Construction and Practice of an AI-Empowered Chain-Based Inquiry Teaching Model for C Programming",
+      "type": "Paper",
+      "url": "https://www.wsp-publishing.com/rc-pub/front/front-article/download/170339958/lowqualitypdf/Construction%20and%20Practice%20of%20an%20AI-Empowered%20Chain-Based%20Inquiry%20Teaching%20Model%20for%20C%20Programming.pdf",
+      "level": 2,
+      "author": "Wang Huaizhao"
+    },
+    {
+      "title": "AI-Empowered English Language Teaching Current Manifestations and Practical Pathways",
+      "type": "Paper",
+      "url": "https://pdf.erytis.com/jcsft/JCSFT.9116.pdf",
+      "level": 2,
+      "author": "Xing Zhong"
+    },
+    {
+      "title": "Transformations and Challenges Brought by Generative AI to the Teaching of \"Electrotechnics and Electronics\"",
+      "type": "Paper",
+      "url": "https://www.clausiuspress.com/assets/default/article/2026/02/25/article_1772013562.pdf",
+      "level": 2,
+      "author": "Yinjun Zhao"
+    },
+    {
+      "title": "Navigating the AI Revolution: Evaluating the Impact of Large Language Models on Legal Translation Teaching and Learning",
+      "type": "Paper",
+      "url": "https://www.revistaiberica.org/index.php/iberica/article/download/1251/686",
+      "level": 2,
+      "author": "Jie Guo"
+    },
+    {
+      "title": "Teaching Practice and Exploration of AI-Driven Virtual Simulation Experiments in Quantitative Trading",
+      "type": "Paper",
+      "url": "https://pdf.hanspub.org/ces_3096793.pdf",
+      "level": 2,
+      "author": "晓立 孔"
+    },
+    {
+      "title": "Construction of Teaching Reform Strategies and Paths for Bioinformatics in the Context of Artificial Intelligence",
+      "type": "Paper",
+      "url": "https://pdf.hanspub.org/ae_1884476.pdf",
+      "level": 2,
+      "author": "亮 谢"
+    },
+    {
+      "title": "The AI Classroom: How Generative Tools Are Reshaping Teaching and Assessment",
+      "type": "Paper",
+      "url": "https://ajbss.au/articles/260511/260511.pdf",
+      "level": 2,
+      "author": "W. C. Tang"
+    },
+    {
+      "title": "Teaching citation in the age of generative AI: Rethinking research literacy, academic integrity, and epistemic responsibility",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0099133326000698",
+      "level": 2,
+      "author": "Dag Øivind Madsen"
+    },
+    {
+      "title": "Integrating Large Language Models into Accessible and Inclusive Education: Access Democratization and Individualized Learning Enhancement Supported by Generative Artificial Intelligence",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/information/information-16-00473/article_deploy/information-16-00473-v2.pdf?version=1749098660",
+      "level": 2,
+      "author": "Iñigo López-Gazpio"
+    },
+    {
+      "title": "The “Three Boards” Empower the Teaching Design of General Artificial Intelligence Education",
+      "type": "Paper",
+      "url": "https://jeti.thewsu.org/index.php/cieti/article/download/234/141",
+      "level": 2,
+      "author": "Xian Liang Zeng"
+    },
+    {
+      "title": "Psychological Experiment Teaching under the Influence of Generative Artificial Intelligence: Current Status, Improvement, and Prospects",
+      "type": "Paper",
+      "url": "https://pdf.hanspub.org/ae2025155_231169311.pdf",
+      "level": 2,
+      "author": "柠希 李"
+    },
+    {
+      "title": "Research on Teaching Reform of Natural Language Processing Courses in Application-Oriented Undergraduate Institutions",
+      "type": "Paper",
+      "url": "https://www.dawnclarity.press/index.php/ijaaa/article/download/1/1",
+      "level": 2,
+      "author": "Zhengjie Gao"
+    },
+    {
+      "title": "Theoretical Foundations Of Improving English Language Teaching Methodology Through The Use Of Ai Tools",
+      "type": "Paper",
+      "url": "https://theusajournals.com/index.php/ijp/article/download/7190/6650/9773",
+      "level": 2,
+      "author": "Ollaberganova Madinabonu"
+    },
+    {
+      "title": "A Deep Learning-Based Blended Teaching Model for Enhancing English Proficiency in English Education",
+      "type": "Paper",
+      "url": "https://rsisinternational.org/journals/ijriss/Digital-Library/volume-8-issue-3s/6247-6266.pdf",
+      "level": 2,
+      "author": "Feng Hong-li"
+    },
+    {
+      "title": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN TEACHING ENGLISH AS A FOREIGN LANGUAGE TO UNIVERSITY STUDENTS: OPPORTUNITIES, CHALLENGES, AND FUTURE DIRECTIONS",
+      "type": "Paper",
+      "url": "https://muhandislik-iqtisodiyot.uz/index.php/journal/article/view/2431",
+      "level": 2,
+      "author": "Zhainash Nurzhanova"
+    },
+    {
+      "title": "Generative AI in Foreign Language Learning and Teaching: A Summary and Insights from Our Empirical Investigations",
+      "type": "Paper",
+      "url": "https://www.jstage.jst.go.jp/article/itel/5/1/5_5.1.Inv.p001/_pdf",
+      "level": 2,
+      "author": "Atsushi Mizumoto"
+    },
+    {
+      "title": "The Construction and Practice of AI-Supported Contextualized Teaching in Chinese Language Education",
+      "type": "Paper",
+      "url": "https://sub.fhssjournal.com/index.php/ojs/article/download/373/350",
+      "level": 2,
+      "author": "Honglian Deng"
+    },
+    {
+      "title": "Teaching Exploration of the \"AI+ Signals and Linear Systems Analysis\" Course",
+      "type": "Paper",
+      "url": "https://www.clausiuspress.com/assets/default/article/2025/12/10/article_1765354894.pdf",
+      "level": 2,
+      "author": "Liwen Chen"
+    },
+    {
+      "title": "Construction of an AI-Powered Interactive Digital Tutor and Its Application in Materials Science Laboratory Teaching",
+      "type": "Paper",
+      "url": "https://pdf.hanspub.org/ae_1169616.pdf",
+      "level": 2,
+      "author": "子奇 王"
+    },
+    {
+      "title": "Research on AI-Assisted Task-based Teaching Method in the Design of International Chinese Digital Teaching Centered on Verbal Communication",
+      "type": "Paper",
+      "url": "https://journals.zeuspress.org/index.php/JLCE/article/download/307/273",
+      "level": 2,
+      "author": "Ziman Su"
+    },
+    {
+      "title": "Large Language Model (LLM-ChatGPT) and Learner Autonomy: Teaching Present Simple Tense as a Model",
+      "type": "Paper",
+      "url": "https://content.scirp.org/pdf/ojapps2025152_62312990.pdf",
+      "level": 2,
+      "author": "Hasan Mohammed Saleh Jaashan"
+    },
+    {
+      "title": "A Blended Teaching Model of College English Based on Deep Learning",
+      "type": "Paper",
+      "url": "https://journal.esrgroups.org/jes/article/download/3070/2405",
+      "level": 2,
+      "author": "Hongli Feng"
+    },
+    {
+      "title": "AI TOOLS IN FOREIGN LANGUAGE TEACHING: PROS AND CONS OF UKRAINIAN AND FOREIGN PRACTICES",
+      "type": "Paper",
+      "url": "https://cpp.khmnu.edu.ua/index.php/cpp/article/download/102/91",
+      "level": 2,
+      "author": "Olena Martynyuk"
+    },
+    {
+      "title": "Unveiling Insights: A Bibliometric Analysis of Artificial Intelligence in Teaching",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/informatics/informatics-11-00010/article_deploy/informatics-11-00010.pdf?version=1708868690",
+      "level": 2,
+      "author": "Malinka Ivanova"
+    },
+    {
+      "title": "Potentiality of generative AI tools in higher education: Evaluating ChatGPT's viability as a teaching assistant for introductory programming courses",
+      "type": "Paper",
+      "url": "https://www.aimspress.com/aimspress-data/steme/2024/3/PDF/steme-04-03-011.pdf",
+      "level": 2,
+      "author": "Zishan Ahmed"
+    },
+    {
+      "title": "Revolutionizing Moroccan Education with AI: A Path to Customized Learning",
+      "type": "Paper",
+      "url": "https://www.ijfmr.com/papers/2024/3/19462.pdf",
+      "level": 2,
+      "author": "Rachid Ejjami"
+    },
+    {
+      "title": "HIGHER EDUCATION STUDENTS' VIEWS ON THE USE OF ARTIFICIAL INTELLIGENCE FOR TEACHING STUDENTS WITH SPECIFIC LEARNING DISABILITIES",
+      "type": "Paper",
+      "url": "https://oapub.org/edu/index.php/ejoe/article/download/5518/8149",
+      "level": 2,
+      "author": "Maria Drossinou Korea"
+    },
+    {
+      "title": "A Holistic Approach to ChatGPT, Gemini, and Copilot in English Learning and Teaching",
+      "type": "Paper",
+      "url": "https://api.eurokd.com/Uploads/Article/1316/ltrq.2024.43.09.pdf",
+      "level": 2,
+      "author": "Abdu M. Talib Al-kadi"
+    },
+    {
+      "title": "Artificial Intelligence in Foreign Language Learning and Teaching",
+      "type": "Paper",
+      "url": "https://angl.winter-verlag.de/data/article/92201014",
+      "level": 2,
+      "author": "Torben Dall Schmidt"
+    },
+    {
+      "title": "Integrating Artificial Intelligence into English Language Teaching for Graduate Students: Pedagogical Frameworks, Efficacy, and Ethical Imperatives",
+      "type": "Paper",
+      "url": "https://www.questjournals.org/jrhss/papers/vol10-issue6/Ser-6/10068587.pdf",
+      "level": 2,
+      "author": "CH.ARUNA CH.ARUNA"
+    },
+    {
+      "title": "ARTIFICIAL INTELLIGENCE TOOLS IN FOREIGN LANGUAGE TEACHING IN HIGHER EDUCATION INSTITUTIONS",
+      "type": "Paper",
+      "url": "https://edreview.kubg.edu.ua/index.php/edreview/article/download/154/187",
+      "level": 2,
+      "author": "Olha Yunina"
+    },
+    {
+      "title": "Google EDU Announces Differentiation, Data and API Updates to Classroom",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2017-01-11-google-edu-announces-differentiation-data-and-api-updates-to-classroom",
+      "level": 3
+    },
+    {
+      "title": "Three Ways Technology Can Help Teachers Differentiate Student Learning",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2018-10-22-three-ways-differentiation-can-move-the-needle-on-your-students-learning",
+      "level": 3
+    },
+    {
+      "title": "From Futile Reviews to Meaningful Student Feedback",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2016-04-22-from-futile-reviews-to-meaningful-student-feedback",
+      "level": 3
+    },
+    {
+      "title": "How Improving Student Feedback and Teaching Data Science Restored Our Classroom Culture",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2019-03-13-how-improving-student-feedback-and-teaching-data-science-restored-our-classroom-culture",
+      "level": 3
+    },
+    {
+      "title": "AI Guidance for Teachers: Course & Assignment Design",
+      "type": "Docs",
+      "url": "https://poorvucenter.yale.edu/teaching/teaching-resource-library/ai-guidance-for-teachers/ai-course-assignment-design",
+      "level": 3
+    },
+    {
+      "title": "AI Course & Assignment Design: AI-Resilient Assessment",
+      "type": "Docs",
+      "url": "https://poorvucenter.yale.edu/teaching/teaching-resource-library/ai-guidance-for-teachers/ai-course-assignment-design/resilient",
+      "level": 3
+    },
+    {
+      "title": "AI-Aware Assessment Strategies - Centre for Teaching and Learning - Western University",
+      "type": "Docs",
+      "url": "https://teaching.uwo.ca/resources/generative-ai/ai-aware-assessment-strategies.html",
+      "level": 3
+    },
+    {
+      "title": "How can AI help me assess what 300 students find confusing before class?",
+      "type": "Docs",
+      "url": "https://teaching.resources.osu.edu/examples/how-can-ai-help-me-assess-what-300",
+      "level": 3
+    },
+    {
+      "title": "AI Teaching Strategies: Designing Your Carmen AI Assistant",
+      "type": "Docs",
+      "url": "https://teaching.resources.osu.edu/teaching-topics/ai-teaching-strategies-designing",
+      "level": 3
+    },
+    {
+      "title": "Advancing Education Using Google AI - Google for Education",
+      "type": "Article",
+      "url": "https://edu.google.com/ai/education/",
+      "level": 3
+    },
+    {
+      "title": "Using AI Tools in the Classroom - Google for Education",
+      "type": "Article",
+      "url": "https://edu.google.com/ai-resources-in-education/",
+      "level": 3
+    },
+    {
+      "title": "AI Teaching Strategies: Developing Your Course Policy",
+      "type": "Docs",
+      "url": "https://teaching.resources.osu.edu/teaching-topics/ai-teaching-strategies-developing",
+      "level": 3
+    },
+    {
+      "title": "Instructure’s Approach to an Ethical AI Strategy",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/instructures-approach-ethical-ai-strategy",
+      "level": 3
+    },
+    {
+      "title": "Using Generative AI Reflectively and Responsibly in Teaching and Learning - UCLA Teaching & Learning Center",
+      "type": "Docs",
+      "url": "https://teaching.ucla.edu/resources/teaching-guides/using-generative-ai-reflectively-and-responsibly-in-teaching-and-learning/",
+      "level": 3
+    },
+    {
+      "title": "A Curriculum Supervisor’s Guide to AI-Assisted Lesson Planning",
+      "type": "Docs",
+      "url": "https://www.edutopia.org/article/ai-generated-lesson-plans",
+      "level": 3
+    },
+    {
+      "title": "Using AI to Help Organize Lesson Plans",
+      "type": "Docs",
+      "url": "https://www.edutopia.org/article/ai-lesson-plans",
+      "level": 3
+    },
+    {
+      "title": "[CIIT College of Innovation and Integrated Technology] AI Policy to Canvas Practice: Early Lessons from Institutional Implementation",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/videos/ciit-college-innovation-and-integrated-technology-ai-policy-canvas-practice-early",
+      "level": 3
+    },
+    {
+      "title": "AI Guidance for Teachers",
+      "type": "Docs",
+      "url": "https://poorvucenter.yale.edu/teaching/teaching-resource-library/ai-guidance-for-teachers",
+      "level": 3
+    },
+    {
+      "title": "AI Guidance for Teachers: AI Literacy",
+      "type": "Docs",
+      "url": "https://poorvucenter.yale.edu/teaching/teaching-resource-library/ai-guidance-for-teachers/ai-literacy",
+      "level": 3
+    },
+    {
+      "title": "Here's How Differentiation Helps Learning Stick",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2019-06-14-how-differentiation-helps-learning-stick",
+      "level": 3
+    },
+    {
+      "title": "The Unexpected Benefit of Differentiation? Student Happiness",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2019-09-16-the-unexpected-benefit-of-differentiation-student-happiness",
+      "level": 3
+    },
+    {
+      "title": "Differentiation Is Hard But Necessary. (Don’t Worry, There’s Help.)",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2019-09-03-differentiation-is-hard-but-necessary-don-t-worry-there-s-help",
+      "level": 3
+    },
+    {
+      "title": "How A Simple Student Feedback Tool Helps Personalize Learning and Safeguard Student Well-Being",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2020-01-10-how-a-simple-student-feedback-tool-helps-personalize-learning-and-safeguard-student-well-being",
+      "level": 3
+    },
+    {
+      "title": "Empowering Educators: The Impact of AI-Driven Rubric Generation on Efficiency and Instructional Quality",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/research-reports/ai-rubric-generation-for-educators",
+      "level": 3
+    },
+    {
+      "title": "How Assessment Practices are Changing in the Age of Generative AI Tools",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/how-assessment-practices-are-changing-age-generative-ai-tools",
+      "level": 3
+    },
+    {
+      "title": "Proving mastery in the age of AI: designing assessment for what comes next",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinar/proving-mastery-age-ai-designing-assessment-what-comes-next",
+      "level": 3
+    },
+    {
+      "title": "Strategies for Addressing AI in Common Assessment Types",
+      "type": "Docs",
+      "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/strategies-addressing-ai-common-assessment-types",
+      "level": 3
+    },
+    {
+      "title": "The Assessment Trust Crisis: How to Measure Learning in the Age of AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinar/assessment-trust-crisis-how-measure-learning-age-ai",
+      "level": 3
+    },
+    {
+      "title": "5 Tips for Understanding AI for Today’s Classroom",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/blog/5-tips-understanding-ai-todays-classroom",
+      "level": 3
+    },
+    {
+      "title": "5 Tips to Understanding AI for Today’s Classroom",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/5-tips-understanding-ai-todays-classroom",
+      "level": 3
+    },
+    {
+      "title": "AI Council Strategic Recommendations for GenAI in Teaching and Learning",
+      "type": "Docs",
+      "url": "https://teaching.uoregon.edu/AI-council-recommendations",
+      "level": 3
+    },
+    {
+      "title": "AI Foundational Guide for Higher Education",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/ebooks/ai-foundational-guide-higher-education",
+      "level": 3
+    },
+    {
+      "title": "AI Foundational Guide for K-12 Leaders and Educators",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/ebooks/ai-foundational-guide-k-12-leaders-and-educators",
+      "level": 3
+    },
+    {
+      "title": "AI Teaching Strategies: Having Conversations with Students",
+      "type": "Docs",
+      "url": "https://teaching.resources.osu.edu/teaching-topics/ai-teaching-strategies-having",
+      "level": 3
+    },
+    {
+      "title": "AI Teaching Strategies: Transparent Assignment Design",
+      "type": "Docs",
+      "url": "https://teaching.resources.osu.edu/teaching-topics/ai-teaching-strategies-transparent",
+      "level": 3
+    },
+    {
+      "title": "Artificial Intelligence Teaching Guide",
+      "type": "Docs",
+      "url": "https://teachingcommons.stanford.edu/teaching-guides/artificial-intelligence-teaching-guide",
+      "level": 3
+    },
+    {
+      "title": "Course Sharing and the Canvas Trust: Using Cross-Enrollment for Student Success",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/course-sharing-and-canvas-trust-using-cross-enrollment-student-success",
+      "level": 3
+    },
+    {
+      "title": "Designing AI That Coaches Students Instead of Doing Their Work",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/designing-ai-coaches-students-instead-doing-their-work",
+      "level": 3
+    },
+    {
+      "title": "Every Enrollment Matters: How to Support Students Through Their Academic Journey",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/every-enrollment-matters-how-support-students-through-their-academic-journey",
+      "level": 3
+    },
+    {
+      "title": "Generative AI Additional Resources - Centre for Teaching and Learning - Western University",
+      "type": "Docs",
+      "url": "https://teaching.uwo.ca/resources/generative-ai/generative-ai-additional-resources.html",
+      "level": 3
+    },
+    {
+      "title": "Generative AI Community of Practice - Centre for Teaching and Learning - Western University",
+      "type": "Docs",
+      "url": "https://teaching.uwo.ca/programming/faculty/programs/gen-ai-community-of-practice.html",
+      "level": 3
+    },
+    {
+      "title": "Generative AI Teaching Resources",
+      "type": "Docs",
+      "url": "https://www.kent.edu/ctl/generative-ai-teaching-resources",
+      "level": 3
+    },
+    {
+      "title": "How to Think About Open Standards for AI in the Classroom",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/how-think-about-open-standards-ai-classroom",
+      "level": 3
+    },
+    {
+      "title": "How today's schools are leveraging AI to enhance the teaching experience",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/blog/leveraging-ai-enhance-teaching-experience",
+      "level": 3
+    },
+    {
+      "title": "Innovation, Meet Intention: Using AI in Canvas to Elevate Teaching, Learning, and Administration",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/innovation-meet-intention-using-ai-canvas",
+      "level": 3
+    },
+    {
+      "title": "Resources on Teaching and Learning with AI - UCLA Teaching & Learning Center",
+      "type": "Docs",
+      "url": "https://teaching.ucla.edu/ai-resources/",
+      "level": 3
+    },
+    {
+      "title": "Teaching and Artificial Intelligence (AI) Resource Guide",
+      "type": "Docs",
+      "url": "https://teaching.uoregon.edu/ai",
+      "level": 3
+    },
+    {
+      "title": "Using AI to Streamline Course Management in Higher Education",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/using-ai-streamline-course-management-higher-education",
+      "level": 3
+    },
+    {
+      "title": "Using AI to proactively support staff and students",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/ebooks/using-ai-proactively-support-staff-and-students-bifrost-university",
+      "level": 3
+    },
+    {
+      "title": "Instructure’s Generative AI Innovations Aligned with US Department of Education, UNESCO & Other Global Policy Guideline",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/instructures-generative-ai-innovations-aligned-us-department-education-unesco-other",
+      "level": 3
+    },
+    {
+      "title": "Safety, Responsibility, and Curiosity: How to Put AI in Front of Half a Million Students",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/safety-responsibility-and-curiosity-how-put-ai-front-half-million-students",
+      "level": 3
+    },
+    {
+      "title": "AI Literacy Student Module - UCLA Teaching & Learning Center",
+      "type": "Docs",
+      "url": "https://teaching.ucla.edu/ai-literacy-student-module/",
+      "level": 3
+    },
+    {
+      "title": "AI competency framework for teachers",
+      "type": "Docs",
+      "url": "https://www.unesco.org/en/articles/ai-competency-framework-teachers?hub=83294",
+      "level": 3
+    },
+    {
+      "title": "Finding the Sensible Middle: AI Literacy, Cognitive Offloading, and Student Voice in the Classroom",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/finding-sensible-middle-ai-literacy-cognitive-offloading-and-student-voice-classroom",
+      "level": 3
+    },
+    {
+      "title": "Guidance for generative AI in education and research",
+      "type": "Docs",
+      "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research?hub=66973",
+      "level": 3
+    },
+    {
+      "title": "Our Product Approach When it Comes to AI: Adopting an Educator-First Mindset",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/our-product-approach-when-it-comes-ai-adopting-educator-first-mindset",
+      "level": 3
+    },
+    {
+      "title": "AI & Assessing Student Learning - UCLA Teaching & Learning Center",
+      "type": "Docs",
+      "url": "https://teaching.ucla.edu/resources/teaching-guides/ai-assessing-student-learning/",
+      "level": 3
+    },
+    {
+      "title": "AI & Assessment",
+      "type": "Docs",
+      "url": "https://teaching.uoregon.edu/ai-assignmentsactivities",
+      "level": 3
+    },
+    {
+      "title": "AI Teaching Examples from UC Berkeley",
+      "type": "Docs",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/ai-teaching-learning/ai-teaching-examples-uc-berkeley",
+      "level": 3
+    },
+    {
+      "title": "Artificial intelligence in Math assessment",
+      "type": "Docs",
+      "url": "https://uwaterloo.ca/math/teaching/assessment/artificial-intelligence",
+      "level": 3
+    },
+    {
+      "title": "Higher Education Assessment and AI: Making Sense of Change",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/other/higher-education-assessment-and-ai-making-sense-change",
+      "level": 3
+    },
+    {
+      "title": "Integrating Generative Artificial Intelligence (GenAI) in Assessments",
+      "type": "Docs",
+      "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/integrating-generative-artificial-intelligence-genai",
+      "level": 3
+    },
+    {
+      "title": "Mastery Item Bank IgniteAI of AI-Generated Assessment Content",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/research-reports/mastery-item-bank-igniteai-ai-generated-assessment-content",
+      "level": 3
+    },
+    {
+      "title": "Rethinking Higher Ed Assessment in the Age of AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/rethinking-higher-ed-assessment-age-ai",
+      "level": 3
+    },
+    {
+      "title": "Three pathways to assessment reform: what TEQSA’s AI guidance means for universities",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/blog/three-pathways-assessment-reform-what-teqsas-ai-guidance-means-universities",
+      "level": 3
+    },
+    {
+      "title": "3 Ways to Scale Learning with AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinars/3-ways-scale-learning-ai",
+      "level": 3
+    },
+    {
+      "title": "A Focus on Lifelong Learning: Shifts in Higher Ed Enrollment Patterns",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/focus-lifelong-learning-shifts-higher-ed-enrollment-patterns",
+      "level": 3
+    },
+    {
+      "title": "AI & Gamification: Unpacking the Student Perspective",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/blog/ai-gamification-unpacking-student-perspective",
+      "level": 3
+    },
+    {
+      "title": "AI Changed the Math for Education, Including Security",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/ai-changed-math-education-including-security",
+      "level": 3
+    },
+    {
+      "title": "AI Considerations for Teaching and Learning",
+      "type": "Docs",
+      "url": "https://teaching.resources.osu.edu/teaching-topics/ai-considerations-teaching-learning",
+      "level": 3
+    },
+    {
+      "title": "AI Through the Student Lens: Learning, Trust and the Future of Work",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/videos/ai-through-student-lens-learning-trust-and-future-work",
+      "level": 3
+    },
+    {
+      "title": "AI and Education: A View from Instructure Leadership",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/webinars/ai-and-education-view-instructure-leadership",
+      "level": 3
+    },
+    {
+      "title": "AI and Learning",
+      "type": "Docs",
+      "url": "https://teaching.uoregon.edu/ai-and-learning",
+      "level": 3
+    },
+    {
+      "title": "AI and Teaching Pathway Program - UCLA Teaching & Learning Center",
+      "type": "Docs",
+      "url": "https://teaching.ucla.edu/pedagogical-pathways/ai-and-teaching-pathway-program/",
+      "level": 3
+    },
+    {
+      "title": "AI for Educators: How Khanmigo Lightens Your Load and Supercharges your teaching in Canvas",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinar/ai-educators-how-khanmigo-lightens-your-load-and-supercharges-your-teaching",
+      "level": 3
+    },
+    {
+      "title": "AI in Education Requires More Than Innovation. It Requires Trust.",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/ai-education-requires-more-innovation-it-requires-trust",
+      "level": 3
+    },
+    {
+      "title": "AI in Teaching and Learning",
+      "type": "Docs",
+      "url": "https://teaching.cornell.edu/generative-artificial-intelligence",
+      "level": 3
+    },
+    {
+      "title": "AI in education research: what the data shows",
+      "type": "Article",
+      "url": "https://www.instructure.com/research/ai-2.0",
+      "level": 3
+    },
+    {
+      "title": "AI in the Classroom: Empowering teachers for the future of learning",
+      "type": "Docs",
+      "url": "https://www.unesco.org/en/articles/ai-classroom-empowering-teachers-future-learning?disableGlobalInfoCollect=false",
+      "level": 3
+    },
+    {
+      "title": "AI is Nearing Escape Velocity. UNESCO is a Digital Learning Week Closer to Catching Up.",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/ai-nearing-escape-velocity-unesco-digital-learning-week-closer-catching",
+      "level": 3
+    },
+    {
+      "title": "AI with Boundaries: Empowering Education in K-12 and Higher Ed Classrooms",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/ai-boundaries-empowering-education-k-12-and-higher-ed-classrooms",
+      "level": 3
+    },
+    {
+      "title": "AI with Boundaries: Empowering Education in Secondary and Higher Ed Classrooms",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/blog/ai-boundaries-empowering-education-secondary-and-higher-ed-classrooms",
+      "level": 3
+    },
+    {
+      "title": "AI+Teaching - Teaching@UW",
+      "type": "Docs",
+      "url": "https://teaching.washington.edu/course-design/ai/",
+      "level": 3
+    },
+    {
+      "title": "AI+Teaching Course - Teaching@UW",
+      "type": "Docs",
+      "url": "https://teaching.washington.edu/learn/ai-to-advance-learning/",
+      "level": 3
+    },
+    {
+      "title": "AI, Equity, and Agency: The 3 Big Areas Education Leaders Are Focused on Right Now",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/ai-equity-and-agency-3-big-areas-education-leaders-are-focused-right-now",
+      "level": 3
+    },
+    {
+      "title": "AI-Powered Active Learning: How Indiana University Improved Outcomes with Canvas + Top Hat",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinar/ai-powered-active-learning-how-indiana-university-improved-outcomes-canvas-top",
+      "level": 3
+    },
+    {
+      "title": "AI-Powered Teaching Prompts for Educators",
+      "type": "Article",
+      "url": "https://edu.google.com/resources/ai-for-k-12-educators/",
+      "level": 3
+    },
+    {
+      "title": "AI-Ready Learning Pathways",
+      "type": "Docs",
+      "url": "https://digitalpromise.org/programs/ai-ready-learning-pathways/",
+      "level": 3
+    },
+    {
+      "title": "Accelerating the Learning Process with AI Tools For Teachers",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/accelerating-learning-process-ai-tools-teachers",
+      "level": 3
+    },
+    {
+      "title": "Artificial Intelligence 101: Covering the Basics for Educators - Digital Promise",
+      "type": "Docs",
+      "url": "https://digitalpromise.org/articles/artificial-intelligence-101-covering-the-basics-for-educators/",
+      "level": 3
+    },
+    {
+      "title": "Artificial Intelligence Will Help Us Revolutionize Education!",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/artificial-intelligence-will-help-us-revolutionize-education",
+      "level": 3
+    },
+    {
+      "title": "Artificial intelligence in education",
+      "type": "Docs",
+      "url": "https://www.unesco.org/en/digital-education/artificial-intelligence?hub=67832",
+      "level": 3
+    },
+    {
+      "title": "Beyond Detection: Tackling Plagiarism at its source with Instructional AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinar/beyond-detection-tackling-plagiarism-its-source-instructional-ai",
+      "level": 3
+    },
+    {
+      "title": "CU Committee Report: Generative Artificial Intelligence for Education and Pedagogy",
+      "type": "Docs",
+      "url": "https://teaching.cornell.edu/generative-artificial-intelligence/cu-committee-report-generative-artificial-intelligence-education",
+      "level": 3
+    },
+    {
+      "title": "ChatGPT in Education: Today, Tomorrow, & Looking Ahead",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/chatgpt-education-today-tomorrow-looking-ahead",
+      "level": 3
+    },
+    {
+      "title": "Coding in the Age of AI: Rethinking Computer Science Education",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/coding-age-ai-rethinking-computer-science-education",
+      "level": 3
+    },
+    {
+      "title": "Conversations with Students about Generative Artificial Intelligence (GenAI) Tools",
+      "type": "Docs",
+      "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/conversations-students-about-generative-artificial",
+      "level": 3
+    },
+    {
+      "title": "Creating AI Policies for Teaching and Learning",
+      "type": "Docs",
+      "url": "https://teaching.uic.edu/cate-teaching-guides/digital-learning/creating-ai-policies-for-teaching-and-learning/",
+      "level": 3
+    },
+    {
+      "title": "Developing AI-related course policies - Teaching@UW",
+      "type": "Docs",
+      "url": "https://teaching.washington.edu/course-design/ai/ai-course-policies/",
+      "level": 3
+    },
+    {
+      "title": "Discussing AI With Your Students",
+      "type": "Docs",
+      "url": "https://teaching.cornell.edu/generative-artificial-intelligence/discussing-ai-your-students",
+      "level": 3
+    },
+    {
+      "title": "Driving Efficiency and Enabling Deeper Insights with AI in Instructure Products",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/driving-efficiency-and-enabling-deeper-insights-ai-canvas-lms",
+      "level": 3
+    },
+    {
+      "title": "EMEA AI Series: Two Webinars on the Future of Education",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/webinar/emea-ai-afternoon-june",
+      "level": 3
+    },
+    {
+      "title": "Educators Need an AI Skills Map, Not Another Tool",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/educators-need-ai-skills-map-not-another-tool",
+      "level": 3
+    },
+    {
+      "title": "Empower Learning with Gemini for Education - Google for Education",
+      "type": "Article",
+      "url": "https://edu.google.com/ai/gemini-for-education/",
+      "level": 3
+    },
+    {
+      "title": "Enrich Learning in Canvas with New Gemini LTI™ Enhancements: Adding NotebookLM and Gems",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/enrich-learning-canvas-new-gemini-ltitm-enhancements-adding-notebooklm-and-gems",
+      "level": 3
+    },
+    {
+      "title": "Explorations in Data and Machine Learning",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/videos/explorations-data-and-machine-learning",
+      "level": 3
+    },
+    {
+      "title": "Exploring the Potential of Generative AI in Education",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/exploring-potential-generative-ai-education",
+      "level": 3
+    },
+    {
+      "title": "Foundations of Generative AI and Transformers - Centre for Teaching and Learning - Western University",
+      "type": "Docs",
+      "url": "https://teaching.uwo.ca/resources/generative-ai/generative-ai-challenge/2025/foundations-of-generative-ai-and-transformers.html",
+      "level": 3
+    },
+    {
+      "title": "From experimentation to execution: What AI is revealing about higher education",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/blog/experimentation-execution-what-ai-revealing-about-higher-education",
+      "level": 3
+    },
+    {
+      "title": "Gemini built for education - Google for Education",
+      "type": "Article",
+      "url": "https://edu.google.com/gemini-built-for-education-higher-ed/",
+      "level": 3
+    },
+    {
+      "title": "Generative AI Challenge - Centre for Teaching and Learning - Western University",
+      "type": "Docs",
+      "url": "https://teaching.uwo.ca/resources/generative-ai/generative-ai-challenge/index.html",
+      "level": 3
+    },
+    {
+      "title": "Generative AI in Education",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/generative-ai-education",
+      "level": 3
+    },
+    {
+      "title": "Generative AI in teaching & learning",
+      "type": "Docs",
+      "url": "https://ctlm.wisc.edu/generativeai/",
+      "level": 3
+    },
+    {
+      "title": "Google Educator Series on Teaching with AI - Google for Education",
+      "type": "Article",
+      "url": "https://edu.google.com/learning-center/google-ai-educator-series/",
+      "level": 3
+    },
+    {
+      "title": "Google Higher Ed Faculty AI Fellowship - Google for Education",
+      "type": "Article",
+      "url": "https://edu.google.com/for-educators/communities/higher-ed-faculty-ai-fellowship/",
+      "level": 3
+    },
+    {
+      "title": "Guiding Pedagogical Principles in an Age of AI",
+      "type": "Docs",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/ai-teaching-learning/guiding-pedagogical-principles-age-ai",
+      "level": 3
+    },
+    {
+      "title": "Hands-on AI Learning with Vocareum AI Notebook",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/hands-ai-learning-vocareum-ai-notebook",
+      "level": 3
+    },
+    {
+      "title": "How Colleges Are Reaching Students With Personalized Learning Paths (and AI Simulations)",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/how-colleges-are-reaching-students-personalized-learning-paths-and-ai-simulations",
+      "level": 3
+    },
+    {
+      "title": "How generative AI is reshaping education in Asia-Pacific",
+      "type": "Docs",
+      "url": "https://www.unesco.org/en/articles/how-generative-ai-reshaping-education-asia-pacific?hub=66925",
+      "level": 3
+    },
+    {
+      "title": "IgniteAI in action: solving today’s teaching challenges with secure, in-context AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/blog/igniteai-action-solving-todays-teaching-challenges-secure-context-ai",
+      "level": 3
+    },
+    {
+      "title": "Instructure is Aligned with the White House’s Executive Order on AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/instructure-aligned-white-houses-executive-order-ai",
+      "level": 3
+    },
+    {
+      "title": "Introducing IgniteAI: Instructure’s integrated, education-first approach to AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/blog/introducing-igniteai-instructures-integrated-education-first-approach-ai",
+      "level": 3
+    },
+    {
+      "title": "Is Generative Artificial Intelligence Intelligent? - Centre for Teaching and Learning - Western University",
+      "type": "Docs",
+      "url": "https://teaching.uwo.ca/resources/generative-ai/generative-ai-challenge/2025/is-generative-artificial-intelligence-intelligent.html",
+      "level": 3
+    },
+    {
+      "title": "Key points about AI to share with students - Teaching@UW",
+      "type": "Docs",
+      "url": "https://teaching.washington.edu/course-design/ai/key-ai-points/",
+      "level": 3
+    },
+    {
+      "title": "Learn More About Google Workspace with Gemini - Google for Education",
+      "type": "Article",
+      "url": "https://edu.google.com/workspace-for-education/add-ons/google-workspace-with-gemini/",
+      "level": 3
+    },
+    {
+      "title": "Learning to think in the AI era",
+      "type": "Docs",
+      "url": "https://www.unesco.org/en/articles/learning-think-ai-era",
+      "level": 3
+    },
+    {
+      "title": "Managing AI-Detection at Scale: South Piedmont Community College Leverages GPTZero and K16 Solutions To Obtain a Full View of AI-Usage in Student Submissions",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/managing-ai-detection-scale-south-piedmont-community-college-leverages-gptzero-and",
+      "level": 3
+    },
+    {
+      "title": "Navigating Generative AI: Key Insights for This School Year",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/navigating-generative-ai-key-insights-school-year",
+      "level": 3
+    },
+    {
+      "title": "Opening Keynote: Future of Higher Education in the Era of AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/videos/opening-keynote-future-higher-education-era-ai",
+      "level": 3
+    },
+    {
+      "title": "Opening Keynote: The Great Divide of AI in Lifelong Learning",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/videos/opening-keynote-great-divide-ai-lifelong-learning",
+      "level": 3
+    },
+    {
+      "title": "Peerceptiv + Canvas: The Peer Learning Plug-in for Human-centered learning in the AI age",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinar/peerceptiv-canvas-peer-learning-plug-human-centered-learning-ai-age",
+      "level": 3
+    },
+    {
+      "title": "Pinstripes, Socks, and Systems: How America’s Oldest Rivals Are Writing the AI Playbook for Schools",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/pinstripes-socks-and-systems-how-americas-oldest-rivals-are-writing-ai-playbook",
+      "level": 3
+    },
+    {
+      "title": "Reflecting on ASU+GSV Summit 2024: Navigating the AI Landscape in Education",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/reflecting-asugsv-summit-2024-navigating-ai-landscape-education",
+      "level": 3
+    },
+    {
+      "title": "Screen Time and AI: An Evidence Playbook for School Leaders",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinars/screen-time-and-ai-evidence-playbook-school-leaders",
+      "level": 3
+    },
+    {
+      "title": "Show and tell: How educators are putting agentic AI to work in the classroom",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/blog/show-and-tell-how-educators-are-putting-agentic-ai-work-classroom",
+      "level": 3
+    },
+    {
+      "title": "Teaching Students about AI",
+      "type": "Docs",
+      "url": "https://uwaterloo.ca/ai-teaching/teaching-students-about-ai",
+      "level": 3
+    },
+    {
+      "title": "Teaching With AI",
+      "type": "Docs",
+      "url": "https://ai.uiowa.edu/teaching-ai",
+      "level": 3
+    },
+    {
+      "title": "Teaching and Learning with AI",
+      "type": "Docs",
+      "url": "https://teaching.uic.edu/news-stories/teaching-and-learning-with-ai/",
+      "level": 3
+    },
+    {
+      "title": "Teaching and Learning with Gen AI",
+      "type": "Docs",
+      "url": "https://www.ohio.edu/center-teaching-learning/teaching-learning-genai",
+      "level": 3
+    },
+    {
+      "title": "Teaching and Learning with Generative AI",
+      "type": "Docs",
+      "url": "https://www.mtu.edu/cfe/teaching/resources/generative-ai/index.html",
+      "level": 3
+    },
+    {
+      "title": "Teaching in the Age of AI - Canvas as Your Co-Pilot",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/ebooks/teaching-age-ai-canvas-your-co-pilot-essca-school-management",
+      "level": 3
+    },
+    {
+      "title": "The AI conundrum in education: balancing optimism and apprehension with IgniteAI",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/blog/ai-conundrum-education-balancing-optimism-and-apprehension-igniteai",
+      "level": 3
+    },
+    {
+      "title": "The Future of Edtech: Building Better AI for Education",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/ebooks/future-edtech-building-better-ai-education",
+      "level": 3
+    },
+    {
+      "title": "The Future of Edtech: Building Better AI for Schools",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/ebooks/future-edtech-building-better-ai-schools",
+      "level": 3
+    },
+    {
+      "title": "The Future of Video Search in Canvas: How AI Is Changing The Way Students Learn",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinar/future-video-search-canvas-how-ai-changing-way-students-learn",
+      "level": 3
+    },
+    {
+      "title": "The Future-Ready Campus: Unlocking the AI Advantage in Higher Education",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinar/future-ready-campus-unlocking-ai-advantage-higher-education",
+      "level": 3
+    },
+    {
+      "title": "The Human Advantage: Why Liberal Education Matters More in the Age of AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinars/human-advantage-why-liberal-education-matters-more-age-ai",
+      "level": 3
+    },
+    {
+      "title": "The Role of GPT-3 in Education: Developing an AI Teaching Assistant",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/role-gpt-3-education-developing-ai-teaching-assistant",
+      "level": 3
+    },
+    {
+      "title": "The Top Five Ways AI Will Impact Teacher-Student Relationships",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/top-five-ways-ai-will-impact-teacher-student-relationships",
+      "level": 3
+    },
+    {
+      "title": "The Virtue of Not Knowing: Judgment, Uncertainty, and Thinking with AI - Centre for Teaching and Learning - Western University",
+      "type": "Docs",
+      "url": "https://teaching.uwo.ca/resources/generative-ai/generative-ai-challenge/2026/virtue-not-knowing.html",
+      "level": 3
+    },
+    {
+      "title": "The best way to start with AI in education? Ignore AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/blog/best-way-start-ai-education-ignore-ai",
+      "level": 3
+    },
+    {
+      "title": "Top 10 AI Learnings from ISTE",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/top-10-ai-learnings-iste",
+      "level": 3
+    },
+    {
+      "title": "Top Ways AI Will Impact Teacher-Student Relationships",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/webinars/top-ways-ai-will-impact-teacher-student-relationships",
+      "level": 3
+    },
+    {
+      "title": "UNESCO IITE online courses on Generative AI for educators",
+      "type": "Docs",
+      "url": "https://iite.unesco.org/highlights/unesco-iite-online-courses-on-generative-ai-for-educators/",
+      "level": 3
+    },
+    {
+      "title": "UW-Madison Guiding Principles for Generative AI in Teaching",
+      "type": "Docs",
+      "url": "https://ctlm.wisc.edu/generativeai/uw-madison-guiding-principles-for-generative-ai-in-teaching/",
+      "level": 3
+    },
+    {
+      "title": "Use of AI in education: Deciding on the future we want",
+      "type": "Docs",
+      "url": "https://www.unesco.org/en/articles/use-ai-education-deciding-future-we-want?hub=66680",
+      "level": 3
+    },
+    {
+      "title": "What UNESCO and the Castlereagh Statement Offer Educators on AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/what-unesco-and-castlereagh-statement-offer-educators-ai",
+      "level": 3
+    },
+    {
+      "title": "When AI Enters the Classroom - Sustainable innovation, regulatory expectations, and the student experience",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/webinars/when-ai-enters-classroom-sustainable-innovation-regulatory-expectations-and",
+      "level": 3
+    },
+    {
+      "title": "Who’s being left behind? The emerging AI divide in Philippine education",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/blog/whos-being-left-behind-emerging-ai-divide-philippine-education",
+      "level": 3
+    },
+    {
+      "title": "Who’s doing the learning? What students want educators to understand about AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/videos/whos-doing-learning-what-students-want-educators-understand-about-ai",
+      "level": 3
+    },
+    {
+      "title": "Why Content-led AI Matters in Higher Education",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/why-content-led-ai-matters-higher-education",
+      "level": 3
+    },
+    {
+      "title": "Why Transfer and Dual-Enrollment Students Lose Credits",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/why-transfer-and-dual-enrollment-students-lose-credits",
+      "level": 3
+    },
+    {
+      "title": "Workshops on AI in Teaching and Learning - UCLA Teaching & Learning Center",
+      "type": "Docs",
+      "url": "https://teaching.ucla.edu/ai-workshops/",
+      "level": 3
+    },
+    {
+      "title": "[Student Panel] What You Should Know About AI & the Learning Experience",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/videos/student-panel-what-you-should-know-about-ai-learning-experience",
+      "level": 3
+    },
+    {
+      "title": "[University of Sydney] AI with Intention: A Practical Approach to AI in Educational",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-au/resources/videos/university-sydney-ai-intention-practical-approach-ai-educational",
+      "level": 3
+    },
+    {
+      "title": "Bridging the Gap Between Course Sharing Policy and Student Enrollment",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/bridging-gap-between-course-sharing-policy-and-student-enrollment",
+      "level": 3
+    },
+    {
+      "title": "Building AI Responsibly: What the EU AI Act Means for Teaching and Learning",
+      "type": "Article",
+      "url": "https://www.instructure.com/en-gb/resources/webinars/building-ai-responsibly-what-eu-ai-act-means-teaching-and-learning",
+      "level": 3
+    },
+    {
+      "title": "Intentional, Safe, and Equitable: A Look at Instructure's Developing AI Features and Emerging AI Marketplace",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/videos/intentional-safe-and-equitable-look-instructures-developing-ai-features-and",
+      "level": 3
+    },
+    {
+      "title": "TeacherMatic and Canvas: Supporting Educators with Responsible AI",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/teachermatic-and-canvas-supporting-educators-responsible-ai",
+      "level": 3
+    },
+    {
+      "title": "From AI Adoption to Evidence of Learning: Lessons from the DEC Global Summit 2026",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/ai-adoption-evidence-learning-lessons-dec-global-summit-2026",
+      "level": 3
+    },
+    {
+      "title": "Thinking about adding AI to your curriculum? Guess what? Your students already are",
+      "type": "Article",
+      "url": "https://www.instructure.com/resources/blog/thinking-about-adding-ai-to-curriculum",
+      "level": 3
+    },
+    {
+      "title": "With AI Lessons, Students Sense Your Absence",
+      "type": "Docs",
+      "url": "https://www.edutopia.org/article/using-ai-lesson-planning-proceed-caution/",
+      "level": 3
+    },
+    {
+      "title": "Let It Go: A New Set of Classroom Management Strategies for the 21st Century",
+      "type": "Article",
+      "url": "https://www.edsurge.com/news/2016-08-28-let-it-go-a-new-set-of-classroom-management-strategies-for-the-21st-century",
+      "level": 4
+    },
+    {
+      "title": "Classroom Management with Devices for K-8: A Digital Citizenship Refresh | Common Sense Education",
+      "type": "Article",
+      "url": "https://www.commonsense.org/education/events/classroom-management-with-devices-for-k-8-a-digital-citizenship-refresh",
+      "level": 4
+    },
+    {
+      "title": "AI Ethics, Data Privacy, and Security",
+      "type": "Article",
+      "url": "https://www.aihr.com/courses/ai-ethics-in-hr/",
+      "level": 4
+    },
+    {
+      "title": "Production-Ready Automated Item Generation in Educational Assessment: Integration with Operational Workflows",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2026.aimecon-wip.17/",
+      "level": 4,
+      "author": "Hotaka Maeda"
+    },
+    {
+      "title": "Assessing Small Language Models as Decimal-Arithmetic Tutors: A Measurement Framework",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2026.aimecon-wip.51/",
+      "level": 4,
+      "author": "Mai Que Vuong"
+    },
+    {
+      "title": "A Tutorial on Measurement Science for Language Model Evaluation",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2026.aacl-tutorials.3/",
+      "level": 4,
+      "author": "Sang T. Truong"
+    },
+    {
+      "title": "Comparative analysis of AI on human nutrition knowledge: Evaluating large language model-based conversational agents against dietetics students and the general population",
+      "type": "Paper",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0336577",
+      "level": 4,
+      "author": "Bragazzi NL"
+    },
+    {
+      "title": "Comparison of predicting cardiovascular disease hospitalization using individual, ZIP code-derived, and machine learning model-predicted educational attainment in New York City",
+      "type": "Paper",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0297919",
+      "level": 4,
+      "author": "Takkavatakarn K"
+    },
+    {
+      "title": "An experimental machine learning study investigating the decision-making process of students and qualified radiographers when interpreting radiographic images",
+      "type": "Paper",
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000229",
+      "level": 4,
+      "author": "Rainey C"
+    },
+    {
+      "title": "AI Literacy",
+      "type": "Article",
+      "url": "https://www.teachai.org/ai-literacy",
+      "level": 4
+    },
+    {
+      "title": "TeachAI | AI Literacy",
+      "type": "Article",
+      "url": "https://www.teachai.org/teachai-ai-literacy",
+      "level": 4
+    },
+    {
+      "title": "Pop Quiz! Comparing Educational Assessment Methods for Evaluating Context Utilization vs. Pre-Trained Knowledge in Large Language Models",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2026.inlg-long.55/",
+      "level": 4,
+      "author": "Anura Deshpande"
+    },
+    {
+      "title": "Interpretability from the Ground Up: Stakeholder-Centric Design of Automated Scoring in Educational Assessments",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2026.findings-acl.1859/",
+      "level": 4,
+      "author": "Yunsung Kim"
+    },
+    {
+      "title": "Integrating Large Language Models for Comprehensive Study and Sentiment Analysis of Student Feedback",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2025.ranlp-1.71/",
+      "level": 4,
+      "author": "Jana Kuzmanova"
+    },
+    {
+      "title": "Towards the Pedagogical Steering of Large Language Models for Tutoring: A Case Study with Modeling Productive Failure",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2025.findings-acl.1348/",
+      "level": 4,
+      "author": "Romain Puech"
+    },
+    {
+      "title": "Tutorial Proposal: Hallucination in Large Language Models",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2024.lrec-tutorials.11/",
+      "level": 4,
+      "author": "Vipula Rawte"
+    },
+    {
+      "title": "Stepwise Verification and Remediation of Student Reasoning Errors with Large Language Model Tutors",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2024.emnlp-main.478/",
+      "level": 4,
+      "author": "Nico Daheim"
+    },
+    {
+      "title": "More Insightful Feedback for Tutoring: Enhancing Generation Mechanisms and Automatic Evaluation",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2024.emnlp-main.605/",
+      "level": 4,
+      "author": "Wencke Liermann"
+    },
+    {
+      "title": "Large Language Model-based Pipeline for Item Difficulty and Response Time Estimation for Educational Assessments",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2024.bea-1.49/",
+      "level": 4,
+      "author": "Hariram Veeramani"
+    },
+    {
+      "title": "When to generate hedges in peer-tutoring interactions",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2023.sigdial-1.53/",
+      "level": 4,
+      "author": "Alafate Abulimiti"
+    },
+    {
+      "title": "Dataset and Baseline for Automatic Student Feedback Analysis",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2022.lrec-1.219/",
+      "level": 4,
+      "author": "Missaka Herath"
+    },
+    {
+      "title": "Let's Meet Claude for Teachers . . . Take a Walkthrough with Me",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sYEeQyLBZGg",
+      "author": "Claude in the Classroom"
+    },
+    {
+      "title": "Three Best free AI tools for teachers | ai for teachers | Lesson plan & resources",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F0bt3yxcy_M",
+      "author": "Gurru Tech Solutions"
+    },
+    {
+      "title": "AI for Teachers: Create Lessons & Slides FAST with Chalkie",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EjZPU_bTDD4",
+      "author": "iTeach With Ms. Bee"
+    },
+    {
+      "title": "Chalkie AI Review for Teachers | Save Hours on Lesson Planning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OjILQyD7RXM",
+      "author": "Newbie Online Teacher"
+    },
+    {
+      "title": "Best AI Tools for Teachers & Creators | NotebookLM + ChatGPT Complete Guide 2026 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zt5iyDbXKO0",
+      "author": "Edusquadz"
+    },
+    {
+      "title": "Why Most Teachers Get AI Lesson Plans Wrong (I Tried this!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NQYURnhFkcA",
+      "author": "Teachers Tech"
+    },
+    {
+      "title": "ChatGPT for teachers | how to make Lesson plans and activities in seconds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1p0LzReuAUA",
+      "author": "Kroo Scott English Lessons"
+    },
+    {
+      "title": "Chalkie AI Tutorial for Teachers (2026) | Create, Edit & Present Lessons",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xfb-bjmv5QY",
+      "author": "Ai Business Edge"
+    },
+    {
+      "title": "Make Lessons In Minutes With Chalkie.AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JMtUr6IoiYc",
+      "author": "Thomas Blakemore"
+    },
+    {
+      "title": "AI for Teachers: Turn One Topic into a Lesson Plan and Quiz",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jVtvs3nibjI",
+      "author": "Uwem Martins | Practical AI for Work & Small Biz"
+    },
+    {
+      "title": "NotebookLM Tutorial for Teachers | AI Lesson Planning, Quizzes & Study Notes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IL20AMXa3Os",
+      "author": "Blossom Infotech"
+    },
+    {
+      "title": "How to Build a Complete Lesson Plan in ChatGPT from Scratch (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=akykzhYEBWU",
+      "author": "Designed for Learning"
+    },
+    {
+      "title": "Claude Artifacts Explained: 4 Ways Teachers Can Use Interactive AI Tools in the Classroom",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hd4tMNfbOPQ",
+      "author": "Teaching With Intelligence"
+    },
+    {
+      "title": "Create Lesson Presentations in Minutes with Chalkie AI (For Teachers)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X99v3ftBfpw",
+      "author": "RoarTech Education"
+    },
+    {
+      "title": "How to Use Gemini for Teaching | Create Lesson Plans, Worksheets & Classroom Activities with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JrPKDPxNYSs",
+      "author": "EdTech With Nehla"
+    },
+    {
+      "title": "MagicSchool AI Tutorial | Create Lessons, Quizzes & Teaching Materials in Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y233maTmRjs",
+      "author": "WeTeach.U"
+    },
+    {
+      "title": "NEW AI-powered Teach Module in Microsoft 365 Copilot – Full Tutorial for Teachers 💡",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WkXVukl62KU",
+      "author": "Mike Tholfsen"
+    },
+    {
+      "title": "Teachy AI Tutorial | Create Lesson Plans, Quizzes & Teaching Materials in Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MZQVorY4RUA",
+      "author": "WeTeach.U"
+    },
+    {
+      "title": "Claude for Teachers: Free Setup + First Lesson Plan (2026) | AI for Teachers #1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CdImj0mrth4",
+      "author": "Classroom Tools Academy"
+    },
+    {
+      "title": "Top 5 ChatGPT Prompts Every Teacher Needs for Lesson Planning!!!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iFreHGfbQqw",
+      "author": "HarbEdu"
+    },
+    {
+      "title": "NotebookLM (Gemini Notebook) : Full Tutorial for Teachers. Save Hours on Lesson Prep",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q_JBe6VY284",
+      "author": "Tech Fix: Technology and Teaching"
+    },
+    {
+      "title": "15 AI Time-Saving Tips for Teachers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pDk90s_ifCo",
+      "author": "ClassPoint"
+    },
+    {
+      "title": "5 AI Tools Every Teacher MUST Use in 2026!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bhfsv-67o3o",
+      "author": "James Morell"
+    },
+    {
+      "title": "Easy Lesson Plan Making By Using Artificial intelligence ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KJowAxyMgCQ",
+      "author": "Teaching Toolbox"
+    },
+    {
+      "title": "Top AI Lesson Plan Generators for Teachers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yb0C1BWxLvk",
+      "author": "Educators Technology"
+    },
+    {
+      "title": "AI Lesson Planning for Teachers: How to Improve, Differentiate, and Align Lessons",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y-CtcCOvYhE",
+      "author": "Common Planner"
+    },
+    {
+      "title": "AI agents for teachers - Session 1: How to use them",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M3cQpTgoakU",
+      "author": "Harness AI"
+    },
+    {
+      "title": "AI tips every math teacher should know",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hJz58Xv7_j0",
+      "author": "Tutero"
+    },
+    {
+      "title": "Create Lesson Plans with Diffit | AI Tool for Teachers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7fiFmYrub2Y",
+      "author": "Think Forge Labs"
+    },
+    {
+      "title": "How to Create Lesson Plans with AI tool Edcafe AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FJc3O6oEqWI",
+      "author": "ClassPoint"
+    },
+    {
+      "title": "Top 5 AI Tools for Teachers: Save 200+ Hours on Lesson Planning in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JKyDj4xswrI",
+      "author": "iSpring"
+    },
+    {
+      "title": "I Tested 7 AI Lesson Planners- Here's What Teachers Need to Know.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L0omtevVwuU",
+      "author": "Teachers Tech"
+    },
+    {
+      "title": "Tom's Takes: A Teacher's Guide to AI Lesson Plan Generators",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UPfXNsnznsw",
+      "author": "Tom Daccord International AI Speaker"
+    },
+    {
+      "title": "Claude for Teachers 2026: The Complete Beginner’s Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nuLrHwS_ny4",
+      "author": "Josh Teaches AI"
+    },
+    {
+      "title": "AI for Lesson Planning: Tools for ESL Teachers | Bridge Expert Series Webinar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MpejFonapqg",
+      "author": "Bridge Education Group TEFL TESOL Certifications"
+    },
+    {
+      "title": "Creating Effective Lesson Plans with Educational Copilot:A Guide for Teachers #ai#automation#teacher",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T16rwT1zFjE",
+      "author": "AllUniverseYTV"
+    },
+    {
+      "title": "AI Tools for Teachers: Create Lesson Plans in Seconds Using ChatGPT | Smart Teaching",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0YtTRJGeB54",
+      "author": "TechMentors"
+    },
+    {
+      "title": "Google Opal for Teachers Build Your First AI Lesson Plan Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nczDvDaucLA",
+      "author": "Mona Sawan - Founder-Empowering Educators Academy"
+    },
+    {
+      "title": "Claude AI for Teachers: Create a Full Lesson Plan in 10 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Esg_XAn8Y9g",
+      "author": "skillbuildersacademy"
+    },
+    {
+      "title": "Using generative AI to support lesson planning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iwEK8bMJqqM",
+      "author": "English with Cambridge"
+    },
+    {
+      "title": "CANVA AI FOR TEACHERS | Create Lesson Plans & PowerPoint Slides Easily!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ywvQrxEKlls",
+      "author": "Menorah Learning Hub"
+    },
+    {
+      "title": "How to Differentiate Classroom Materials with Canva AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3zYU1k5U_Bs",
+      "author": "Designed for Learning"
+    },
+    {
+      "title": "NotebookLM for Teachers | Full Guide, Tutorial & Classroom Use Cases in Education | Lesson Planning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HJjBp6ZoQQI",
+      "author": "Monsha AI"
+    },
+    {
+      "title": "Google Gemini for Teachers: The Complete Classroom Guide (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hVfh5ZQspRo",
+      "author": "RoarTech Education"
+    },
+    {
+      "title": "AI in the Classroom: Is Artificial Intelligence Rewiring How We Learn? | Full Documentary",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zDYGKsQE2JU",
+      "author": "Retro Os Lab"
+    },
+    {
+      "title": "How AI is impacting teachers and students in the classroom",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lhztjC99R6k",
+      "author": "CBS Mornings"
+    },
+    {
+      "title": "Moventa for Schools: The Responsible Way to Use AI in the Classroom",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zBG_TLnvllQ",
+      "author": "JIE Mastery AI"
+    },
+    {
+      "title": "13 Best AI Tools for Teachers & Students in 2026 – Save Time & Boost Learning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5ydlk2Ivu0E",
+      "author": "SaaS & Software Reviews"
+    },
+    {
+      "title": "I Tested the AI Classroom That Turns Any PDF Into a Lesson",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9q0vBpHJEn4",
+      "author": "Rubeena"
+    },
+    {
+      "title": "Tell AI This Before You Start | Using AI Well, Part 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wIygpjvijP0",
+      "author": "Think First Tech with Dr. Craig"
+    },
+    {
+      "title": "What is Artificial Intelligence? | ChatGPT | The Dr Binocs Show | Peekaboo Kidz",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ttIOdAdQaUE",
+      "author": "Peekaboo Kidz"
+    },
+    {
+      "title": "5 Free Claude Tools for Teachers: Fix a Lesson Plan (Copy My Prompts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I70a-K88ec0",
+      "author": "The Educator Hub"
+    },
+    {
+      "title": "Using AI Intelligently: AI in the Classroom",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1X72nZ6lkV4",
+      "author": "American Center Moscow"
+    },
+    {
+      "title": "How Do Teachers Use AI? AI in the Classroom Explained Simply",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NHsvIILzIao",
+      "author": "Cosmea Labs"
+    },
+    {
+      "title": "How Pitt Physical Therapy Is Using AI Technology in Anatomy Classroom Learning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QKOfDyFMQIk",
+      "author": "Pitt SHRS"
+    },
+    {
+      "title": "How AI is impacting learning in the classroom",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rUxE_wXpiFY",
+      "author": "ABC News"
+    },
+    {
+      "title": "How to build an AI agent for lesson planning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1E2qreczHoc",
+      "author": "AI Educator Hub NG"
+    },
+    {
+      "title": "How teachers are balancing AI in the classroom as students return to school",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nzOmlGIFu0U",
+      "author": "FOX 32 Chicago"
+    },
+    {
+      "title": "How AI Could Save (Not Destroy) Education | Sal Khan | TED",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hJP5GqnTrNo",
+      "author": "TED"
+    },
+    {
+      "title": "ChatGPT for Teachers 🚀 |Transforming Classroom Learning with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9dAdI5hDPzs",
+      "author": "AI Wala Bhaiya"
+    },
+    {
+      "title": "How to Use AI Ethically in the Classroom: A Teacher’s Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yjC2YAEE5nU",
+      "author": "Challenge Innovate Grow: Teacher & Learner Centre"
+    },
+    {
+      "title": "Why ChatGPT Lesson Plans Are So Boring (And How to Fix Them)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zKLocgChgJU",
+      "author": "One More Prompt For Teachers"
+    },
+    {
+      "title": "10 Minutes Building Interactive Narrative Writing Activities with ChatGPT | Teach Guy About AI EP 11",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZewG6QjVz2w",
+      "author": "Tech EDGE"
+    },
+    {
+      "title": "How to Use Google Gemini in Google Classroom - Free & Safe for Schools",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vePQJsZ0pyE",
+      "author": "Teacher's Tech"
+    },
+    {
+      "title": "Add Gemini Guided Learning to Google Classroom Assignments",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uO-Xj5TF_QU",
+      "author": "SWWC Technology Integration"
+    },
+    {
+      "title": "Google Gemini for Teachers: Essential Classroom Guide (2025 Edition)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y3pkFaL7t_o",
+      "author": "John R. Sowash"
+    },
+    {
+      "title": "11 AI Games That Actually Teach Kids How AI Works (Classroom &amp; Home Tested)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IPPXnJVleeQ",
+      "author": "AI Education For All"
+    },
+    {
+      "title": "3 Class Dojo AI Tools That Can Save Teachers Time!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-yk7CmeHBh8",
+      "author": "James Morell"
+    },
+    {
+      "title": "How Teachers Can Create Interactive Classroom Activities with AI (Claude Artefacts Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LHSt4lhpxf4",
+      "author": "RoarTech Education"
+    },
+    {
+      "title": "Here's how Cedar Hill ISD is utilizing AI in the classroom",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j8sfXdrTqh4",
+      "author": "CBS TEXAS"
+    },
+    {
+      "title": "How to Use AI in the Classroom (Time-Saving Tips for Teachers)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vnXoIDw6tXU",
+      "author": "Challenge Innovate Grow: Teacher & Learner Centre"
+    },
+    {
+      "title": "1.14 In-Class Activity: AI Tool Autopsy - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/1-14-in-class-activity-ai-tool-autopsy/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "10.14 In-Class Activity: Read the Fine Print - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/10-14-in-class-activity-read-the-fine-print/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "11.14 In-Class Activity: AI Governance Committee - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/11-14-in-class-activity-ai-governance-committee/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "2.14 In-Class Activity: Inside the Machine: A Human Language Model - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/2-14-in-class-activity-inside-the-machine-a-human-language-model/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "4.14 In-Class Activity: Design the Study - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/4-14-in-class-activity-design-the-study/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "5.14 In-Class Activity: The Use-Case Pitch - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/5-14-in-class-activity-the-use-case-pitch/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "6.14 In-Class Activity: Prompt, Check, Improve - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/6-14-in-class-activity-prompt-check-improve/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "7.14 In-Class Activity: Verify Before You Share - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/7-14-in-class-activity-verify-before-you-share/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "8.14 In-Class Activity: Redesign the Assignment - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/8-14-in-class-activity-redesign-the-assignment/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "9.14 In-Class Activity: Equity Audit Walkthrough - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/9-14-in-class-activity-equity-audit-walkthrough/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "chinasatokolo/BeyondAIHype",
+      "type": "Repo",
+      "url": "https://github.com/chinasatokolo/BeyondAIHype",
+      "author": "Chinasa T. Okolo",
+      "level": 2
+    },
+    {
+      "title": "How can AI help a community prepare for a flood? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-ai-help-a-community-prepare-for-a-flood/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How can I audit the algorithms behind everyday social media filters? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-i-audit-the-algorithms-behind-everyday-social-media-filters/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How can I build my own chatbot? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-i-build-my-own-chatbot/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How do algorithms reflect bias in everyday search results? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-do-algorithms-reflect-bias-in-everyday-search-results/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Lateral Reading Relay | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/lateral-reading-relay.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "Seminar on a Machine's Answer | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/seminar-on-a-machines-answer.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "TeachAI | Featured User Guides | AI Guidance for Schools Toolkit",
+      "type": "Docs",
+      "url": "https://www.teachai.org/teachai-featured-user-guides-ai-guidance-for-schools-toolkit",
+      "author": "TeachAI",
+      "level": 1
+    },
+    {
+      "title": "The AI Critic Tank | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/ai-critic-tank.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "The Prompt Ladder | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/the-prompt-ladder.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "Thinking AI Can't Fake | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/thinking-ai-cant-fake.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "Tool Tryout Lab | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/tool-tryout-lab.html",
+      "author": "ELE Activity Bank",
+      "level": 3
+    },
+    {
+      "title": "Verify the Bot | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/verify-the-bot-workshop.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "1.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/1-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "12.14 In-Class Activity: Futures Studio - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/12-14-in-class-activity-futures-studio/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "3.14 In-Class Activity: The AI Hype Timeline - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/3-14-in-class-activity-the-ai-hype-timeline/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "Can AI help save indigenous languages? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/can-ai-help-save-indigenous-languages/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Can AI help us communicate with whales? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/can-ai-help-us-communicate-with-whales/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Can AI help with recovery after a natural disaster? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/can-ai-help-with-recovery-after-a-natural-disaster/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Can AI help with storytelling? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/can-ai-help-with-storytelling/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Composing System Prompts - CUNY AI Lab",
+      "type": "Course",
+      "url": "https://cuny-ai-lab.github.io/system-prompting/",
+      "author": "CUNY AI Lab",
+      "level": 3
+    },
+    {
+      "title": "How can AI help combat climate change? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-ai-help-combat-climate-change/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How can AI help in detecting natural disasters? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-ai-help-in-detecting-natural-disasters/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How can we mitigate bias in AI design? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-we-mitigate-bias-in-ai-design/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How efficient is the human brain compared to AI? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/is-ai-more-efficient-than-the-human-brain/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How is AI advancing renewable energy innovation and deployment? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-is-ai-advancing-renewable-energy-innovation-and-deployment/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Manage AI thoughtfully, developed in partnership with ISTE+ASCD",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-ai-thoughtfully/",
+      "author": "Microsoft Learn, ISTE+ASCD",
+      "level": 1
+    },
+    {
+      "title": "Teach@CUNY Summer Institute 2026 | AI Literacy Basics",
+      "type": "Course",
+      "url": "https://cuny-ai-lab.github.io/ai-literacy-basics/",
+      "author": "CUNY AI Lab",
+      "level": 2
+    },
+    {
+      "title": "Two Drafts of Feedback | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/two-drafts-of-feedback.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "What are the environmental costs of AI chatbots? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/what-are-the-environmental-costs-of-ai-chatbots/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "What are the ethics of AI in music? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/what-are-the-ethics-of-ai-in-music/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "What is AI-generated misinformation? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/what-is-ai-generated-misinformation/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Will AI do more harm or good for the planet? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/will-ai-do-more-harm-or-good-for-the-planet/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Signed GenAI Contract for Lab Learning - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/thavarajah-signed-genai-contract/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "AI-Resistant Lab Report Activity - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/thavarajah-lab-report/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "\"Beat the Machines\": Using AI to Develop Case Assignments and Simulate Work Experience - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/seward-beat-the-machines/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "0.4 Decision Trees Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/04-decision-trees-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "Multimodal Literacy Autobiography with AI Reflection | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/multimodal-literacy-autobiography-ai-reflection",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "1.1 Introduction to Supervised Machine Learning Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/11-introduction-to-supervised-machine-learning-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "2.3 AI Generated Art Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/23-ai-generated-art-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "2.4 Generate a Story Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/24-generate-story-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "How can AI help us become better writers? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-ai-help-us-become-better-writers/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "2.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/2-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "Tracing AI’s Journey - From Turing to Today",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/tracing-ais-journey-from-turing-to-today/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "3.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/3-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "Prompting for Ideas: Using AI to Brainstorm and Outline",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/prompting-for-ideas-using-ai-to-brainstorm-and-outline/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Creating an Essay Outline with a Chatbot | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/creating-essay-outline-chatbot",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "4.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/4-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "Exploring Star Data with AI",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/exploring-star-data-with-ai/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "5.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/5-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "6.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/6-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "0.5 Investigating Bias Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/05-investigating-bias-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "7.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/7-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "1.2 Neural Networks Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/12-neural-networks-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "8.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/8-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "1.3 Classifying AI vs. Generating AI Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/13-classifying-ai-vs-generating-ai-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "9.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/9-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "3.3 Spread of Misinformation Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/33-spread-of-misinformation-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "10.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/10-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "11.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/11-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "12.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/12-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "What is the global significance of foundation models? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/foundation-models-and-global-development/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How does bias in AI affect the Global South? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-does-bias-in-ai-affect-the-global-south/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "AI Around Us - Exploring Everyday Examples",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/ai-around-us-exploring-everyday-examples/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "AI in Daily Life - Helpful or Risky?",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/ai-in-daily-life-helpful-or-risky/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Behind the Numbers: How Data Shapes AI Decisions",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/behind-the-numbers-how-data-shapes-ai-decisions/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Beyond the Numbers: The Ethics of AI Decisions",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/beyond-the-numbers-the-ethics-of-ai-decisions/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Social Media, You and A.I.",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/social-media-you-and-ai/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "0.2 Algorithms as Opinions Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/02-algorithms-as-opinions-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "Revising with AI: Strengthening Your Narrative",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/revising-with-ai-strengthening-your-narrative/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "You Be the AI - Sorting Emails and Analyzing Patterns",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/you-be-the-ai-sorting-emails-and-analyzing-patterns/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Designing AI Personas to Communicate Toxicant Exposure in Indigenous Communities - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/kaur-cogniti-ai-personas/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "A Personal Framework for Sensible & Ethical AI Use - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/mackay-personal-framework/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "GenAI Lecture Summary Evaluation | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/genai-lecture-summary-evaluation",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Baseline and Endline AI Reflection | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/baseline-and-endline-ai-reflection",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Examining AI Use in Reading and Writing | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/examining-ai-use-reading-and-writing",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Modify Existing Content in Teach - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/modify-existing-content-teach",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Can AI Be Fair? Ethics, Bias, and Building Trust",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/can-ai-be-fair-ethics-bias-and-building-trust/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Work Efficiently with Copilot Chat - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/embark-ai-journey-free-ai-tools-microsoft-education/work-efficiently-microsoft-copilot",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Earth Under Observation: Exploring AI, Satellites, and Land Cover",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/earth-under-observation-exploring-ai-satellites-and-land-cover/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Work with Images - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/work-with-images",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Deforestation and Machine Learning",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/deforestation-and-machine-learning/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Create unit plans in Teach - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/create-unit-plan-teach",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Understanding AI in Renewable Energy Systems",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/understanding-ai-in-renewable-energy-systems/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Set Student AI Guidelines for Learners in Teams Assignments - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guide-assessment-copilot-microsoft-teams/set-ai-guidelines-learners-teams-assignments",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Launching Into Stars & AI Prompting",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/launching-into-stars-ai-prompting/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "AI-Integrated Concept Map Activity - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/thavarajah-genai-concept-map/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "Using AI to Explain Course Concepts | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/using-ai-explain-course-concepts",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Create Rubrics with AI in Microsoft Teams Assignments - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guide-assessment-copilot-microsoft-teams/create-rubrics-ai-microsoft-teams-assignments",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Critical Reading and GenAI \"Ticket Out the Door\" - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/styles-ticket-out-the-door/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "Using AI to Design and Verify Structural Components | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/using-ai-design-and-verify-structural-components",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Build an AI Prompt Blueprint - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-with-purpose/build-ai-prompt-blueprint",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Spot the Error: Using AI for Critical Reading & Reasoning - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/moghaddam-spot-error-critical-reading/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "Using AI to Design a Bridge Monitoring System | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/using-ai-design-bridge-monitoring-system",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Use the AI Literacy Framework to Clarify Decisions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/understand-ai-literacy-framework/use-ai-literacy-framework-clarify-decisions",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "The Politics of AI Knowledge | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/politics-ai-knowledge",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Build a Reflective AI Practice Over Time - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-reflective-ai-practice-over-time/build-reflective-ai-practice-over-time",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "AI Tools for Educators and Accessibility - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-educators-explore-potential-artificial-intelligence/ai-tools-educators-accessibility",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Unlock Learners' Full Potential with Learning Accelerators - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/embark-ai-journey-free-ai-tools-microsoft-education/unlock-learners-full-potential-learning-accelerators",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Build AI Literacy and Digital Citizenship with Minecraft Education's AI Foundations - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/embark-ai-journey-free-ai-tools-microsoft-education/build-ai-literacy-digital-citizenship-minecraft-educations-ai-foundations",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Get Started with AI tools in School - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/embark-ai-journey-free-ai-tools-microsoft-education/get-started-ai-tools-school",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Build an Accurate Mental Model of AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/know-where-leverage-ai-classroom/build-accurate-mental-model-ai",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Keep Responsibility Visible in AI-supported Decisions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/know-where-leverage-ai-classroom/keep-responsibility-visible-ai-supported-decisions",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Apply Judgment to AI Use - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/know-where-leverage-ai-classroom/apply-judgment-ai-use",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Explore Copilot Chat - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/explore-copilot-chat",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Use Styles and Features - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/use-styles-features",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Design Prompts for Learning - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/design-prompts-learning",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Evaluate Responses - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/evaluate-responses",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Create Lesson Plans in Teach - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/create-lesson-plans-teach",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Create a Lesson Plan for Minecraft Education - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/create-lesson-plan-minecraft-education",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Create Flashcards in Teach - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/create-flashcards-teach",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Why Educator-guided AI Use Matters - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guide-assessment-copilot-microsoft-teams/why-educator-guided-ai-use-matters",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Summarize Assignments Rubric Feedback with Copilot - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guide-assessment-copilot-microsoft-teams/summarize-teams-assignments-rubric-feedback-copilot",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Best Practices for Responsible AI Use - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guide-assessment-copilot-microsoft-teams/best-practices-responsible-ai-use",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Prompt Blueprint - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-with-purpose/prompt-blueprint",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Teach Prompt Literacy - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-with-purpose/teach-prompt-literacy",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Use Shared Language to Support Better AI Decisions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-with-purpose/use-shared-language-support-better-ai-decisions",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Understand the AI Literacy Framework - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/understand-ai-literacy-framework/understand-ai-literacy-framework",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Use Reflection to Learn from AI Decisions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-reflective-ai-practice-over-time/use-reflection-learn-from-ai-decisions",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Share Reflection-Based Decisions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-reflective-ai-practice-over-time/share-reflection-based-decisions",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Use AI-Powered Image Generation Capabilities Effectively - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-educators-explore-potential-artificial-intelligence/use-ai-powered-image-generation-capabilities-effectively",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Learners as Users of AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/equip-support-learners-ai-tools-microsoft/learners-users-ai",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Considerations when Working with AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/equip-support-learners-ai-tools-microsoft/considerations-working-ai",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Create with AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/equip-support-learners-ai-tools-microsoft/create-ai",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Coding and AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/equip-support-learners-ai-tools-microsoft/coding-ai",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Learners as Changemakers - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/equip-support-learners-ai-tools-microsoft/learners-changemakers",
+      "author": "Microsoft Learn",
+      "level": 2
+    }
+  ]
+}

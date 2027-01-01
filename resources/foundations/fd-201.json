@@ -1,0 +1,1841 @@
+{
+  "skill": "Prompting & Context Design",
+  "resources": [
+    {
+      "title": "Prompt Engineering 2026 Full course | Prompt engineering course | ChatGPT Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5i2Hn8OG94o",
+      "level": 1,
+      "author": "Great Learning"
+    },
+    {
+      "title": "Prompt Engineering Tutorial – Master ChatGPT and LLM Responses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_ZvnD73m40o",
+      "level": 1,
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Prompt Engineering Full Course 2026 | Generative AI | Prompt Engineering Tutorial| Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DvhFcIRRXyI",
+      "level": 1,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "The ADVANCED 2026 Guide to Prompt Engineering - Master the Perfect Prompt...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qBlX6FhDm2E",
+      "level": 1,
+      "author": "AI Master"
+    },
+    {
+      "title": "Our Prompting Guide is live.",
+      "type": "X",
+      "url": "https://x.com/imagine/status/2115214583983935517",
+      "level": 1,
+      "author": "@imagine"
+    },
+    {
+      "title": "Prompt Engineering Full Course 2026 | Prompt Engineering Tutorial For Beginners | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BUdwDOLQVWc",
+      "level": 1,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Google's 9 Hour AI Prompt Engineering Course In 20 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p09yRj47kNM",
+      "level": 1,
+      "author": "Tina Huang"
+    },
+    {
+      "title": "Harvard just made its AI course free.",
+      "type": "X",
+      "url": "https://x.com/sripathiteja4/status/2126654403155538294",
+      "level": 1,
+      "author": "@sripathiteja4"
+    },
+    {
+      "title": "Prompt Engineering FULL COURSE 2026 | Master ChatGPT, Gemini, Claude & Meta AI | Tab 47",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TkPUVPNvVbQ",
+      "level": 1,
+      "author": "Tab 47 by upGrad and upGrad"
+    },
+    {
+      "title": "Learn Better Prompt Engineering in 7 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-Hjw0_PMyfQ",
+      "level": 1,
+      "author": "AWS Developers"
+    },
+    {
+      "title": "Gemini Omni prompt guide",
+      "type": "Docs",
+      "url": "https://deepmind.google/models/gemini-omni/prompt-guide/",
+      "level": 1
+    },
+    {
+      "title": "General Tips for Designing Prompts",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/introduction/tips",
+      "level": 1
+    },
+    {
+      "title": "Prompt Engineering Guide",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/",
+      "level": 1
+    },
+    {
+      "title": "Playground quickstart",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/ai-studio-quickstart",
+      "level": 1
+    },
+    {
+      "title": "Model Prompting Guides",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/models",
+      "level": 1
+    },
+    {
+      "title": "Prompt Engineering Notebooks",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/notebooks",
+      "level": 1
+    },
+    {
+      "title": "Context Caching with Gemini 1.5 Flash",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/applications/context-caching",
+      "level": 1
+    },
+    {
+      "title": "Generating Code",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/applications/coding",
+      "level": 1
+    },
+    {
+      "title": "Tackling Generated Datasets Diversity",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/applications/generating_textbooks",
+      "level": 1
+    },
+    {
+      "title": "Context Engineering Deep Dive: Building a Deep Research Agent",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/agents/context-engineering-deep-dive",
+      "level": 1
+    },
+    {
+      "title": "Agent Components",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/agents/components",
+      "level": 1
+    },
+    {
+      "title": "Why Context Engineering?",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/agents/context-engineering",
+      "level": 1
+    },
+    {
+      "title": "LLMs for Code Generation",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/prompts/coding",
+      "level": 1
+    },
+    {
+      "title": "Proof of Infinite Primes in Shakespeare Style",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/prompts/creativity/infinite-primes",
+      "level": 1
+    },
+    {
+      "title": "Closed Domain Question Answering with LLMs",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/prompts/question-answering/closed-domain",
+      "level": 1
+    },
+    {
+      "title": "03 prompt engineering",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/real_world_prompting/03_prompt_engineering.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "00 Tutorial How-To",
+      "type": "Course",
+      "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/Anthropic%201P/00_Tutorial_How-To.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "10.2 Appendix Tool Use",
+      "type": "Course",
+      "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/Anthropic%201P/10.2_Appendix_Tool%20Use.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "06 Precognition Thinking Step by Step",
+      "type": "Course",
+      "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/Anthropic%201P/06_Precognition_Thinking_Step_by_Step.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "01 Basic Prompt Structure",
+      "type": "Course",
+      "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/Anthropic%201P/01_Basic_Prompt_Structure.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "What I'd Learn Instead of Prompt Engineering in 2027?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cSdTCIKrUiE",
+      "level": 1,
+      "author": "Nick Saraev"
+    },
+    {
+      "title": "Prompt Engineering Full Course 2027 [FREE] | Prompt Engineering Tutorial For Beginners | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SpazTFm-e_8",
+      "level": 1,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Prompt Engineering Full Course 2027 | Master ChatGPT, AI Prompts & Generative AI | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=05S7zkKC6v4",
+      "level": 1,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Master NotebookLM in 11 Minutes (Full 2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6vzB41UQjLo",
+      "level": 2,
+      "author": "Aishwarya Srinivasan"
+    },
+    {
+      "title": "Lesson 7: Effective prompting techniques (Deep Dive) | AI Fluency: Framework & Foundations Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2YCaBqP8muw",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Learn 80% of Perplexity in under 10 minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YoWdogtZRw8",
+      "level": 2,
+      "author": "Jeff Su"
+    },
+    {
+      "title": "Building Effective Agents",
+      "type": "Docs",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "level": 2
+    },
+    {
+      "title": "Building workspace agents in ChatGPT to complete repeatable, end-to-end work",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/articles/chatgpt-agents-sales-meeting-prep/readme",
+      "level": 2
+    },
+    {
+      "title": "Learn 80% of NotebookLM in Under 13 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EOmgC3-hznM",
+      "level": 2,
+      "author": "Jeff Su"
+    },
+    {
+      "title": "NotebookLM Tutorial / Guide 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ct1TOVa3mHA",
+      "level": 2,
+      "author": "Robert Leitinger"
+    },
+    {
+      "title": "NotebookLM Guide 2026: How to learn & work 10x faster",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IqHY6sZ-TfE",
+      "level": 2,
+      "author": "Akademie für KI"
+    },
+    {
+      "title": "Anthropic",
+      "type": "Docs",
+      "url": "https://www.anthropic.com",
+      "level": 2
+    },
+    {
+      "title": "How to handle the raw chain of thought in gpt-oss",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/articles/gpt-oss/handle-raw-cot/readme",
+      "level": 2
+    },
+    {
+      "title": "Prompting Techniques",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques",
+      "level": 2
+    },
+    {
+      "title": "Automatic Prompt Engineer (APE)",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/ape",
+      "level": 2
+    },
+    {
+      "title": "ReAct Prompting",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/react",
+      "level": 2
+    },
+    {
+      "title": "Active-Prompt",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/activeprompt",
+      "level": 2
+    },
+    {
+      "title": "Reflexion",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/reflexion",
+      "level": 2
+    },
+    {
+      "title": "Chain-of-Thought Prompting",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/cot",
+      "level": 2
+    },
+    {
+      "title": "Generated Knowledge Prompting",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/knowledge",
+      "level": 2
+    },
+    {
+      "title": "GraphPrompts",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/graph",
+      "level": 2
+    },
+    {
+      "title": "Automatic Reasoning and Tool-use (ART)",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/art",
+      "level": 2
+    },
+    {
+      "title": "Few-Shot Prompting",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/fewshot",
+      "level": 2
+    },
+    {
+      "title": "Zero-Shot Prompting",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/zeroshot",
+      "level": 2
+    },
+    {
+      "title": "Directional Stimulus Prompting",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/dsp",
+      "level": 2
+    },
+    {
+      "title": "Meta Prompting",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/meta-prompting",
+      "level": 2
+    },
+    {
+      "title": "Prompt Chaining",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/prompt_chaining",
+      "level": 2
+    },
+    {
+      "title": "User guide for gpt-oss-safeguard",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/articles/gpt-oss-safeguard-guide/readme",
+      "level": 2
+    },
+    {
+      "title": "Verifying gpt-oss implementations",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/articles/gpt-oss/verifying-implementations/readme",
+      "level": 2
+    },
+    {
+      "title": "Build an SRE agent for incident response",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/agents_api/apps/sev_bot/readme",
+      "level": 2
+    },
+    {
+      "title": "Build Live Translation Apps with gpt-realtime-translate",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/voice_solutions/realtime_translation_guide/readme",
+      "level": 2
+    },
+    {
+      "title": "Measure cost and quality on the same support tickets",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/agent_optimization/readme",
+      "level": 2
+    },
+    {
+      "title": "OpenAI Harmony Response Format",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/harmony_response_format/readme",
+      "level": 2
+    },
+    {
+      "title": "Prompt Personalities",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/prompting/personalities/readme",
+      "level": 2
+    },
+    {
+      "title": "Release ChatGPT usage budgets hourly, daily, or weekly",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/chatgpt/daily_usage_limits/readme",
+      "level": 2
+    },
+    {
+      "title": "Run OpenAI agents on a Databricks Sandbox",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/agents_api/sandboxes/databricks/readme",
+      "level": 2
+    },
+    {
+      "title": "Trace meeting notes back to the speaker",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/audio/speaker_aware_meeting_intelligence/readme",
+      "level": 2
+    },
+    {
+      "title": "Deep Research agent",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/deep-research",
+      "level": 2
+    },
+    {
+      "title": "Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/gpt-oss/fact_checker/readme",
+      "level": 2
+    },
+    {
+      "title": "Identify Hallucination in LLM Responses",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/prompts/truthfulness/identify-hallucination",
+      "level": 2
+    },
+    {
+      "title": "Reducing Hallucination in Structured Outputs via RAG",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/research/rag_hallucinations",
+      "level": 2
+    },
+    {
+      "title": "How to Use Perplexity AI: The UNDERRATED Search AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bOHfJZ4DVqE",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "03 Assigning Roles Role Prompting",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/03_Assigning_Roles_Role_Prompting.ipynb",
+      "level": 2,
+      "author": "anthropics"
+    },
+    {
+      "title": "07 Using Examples Few-Shot Prompting",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/07_Using_Examples_Few-Shot_Prompting.ipynb",
+      "level": 2,
+      "author": "anthropics"
+    },
+    {
+      "title": "08 Avoiding Hallucinations",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/08_Avoiding_Hallucinations.ipynb",
+      "level": 2,
+      "author": "anthropics"
+    },
+    {
+      "title": "How to Study Anything with NotebookLM (Full System)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TBKjg9ObgY4",
+      "level": 2,
+      "author": "James Blue"
+    },
+    {
+      "title": "how to use perplexity ai 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VUo3PfoCLU8",
+      "level": 2,
+      "author": "Infinity Guides"
+    },
+    {
+      "title": "NotebookLM is Now Gemini Notebook! The Ultimate Guide for Teachers & Lesson Planning (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oqN_1lk83fA",
+      "level": 2,
+      "author": "Gemini NotebookLM"
+    },
+    {
+      "title": "Perplexity AI Tutorial: Become a Business Super User [2026]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VBf0HVcJ9tE",
+      "level": 2,
+      "author": "The Humans In The Loop"
+    },
+    {
+      "title": "NotebookLM Tools: The Full Guide (2026) | Every Feature in One Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NnTNGe4_j28",
+      "level": 2,
+      "author": "pnhoanganh"
+    },
+    {
+      "title": "How to Learn FASTER With AI - Google NotebookLM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LBQz1KmFOUc",
+      "level": 2,
+      "author": "Justin Sung"
+    },
+    {
+      "title": "How to Use Perplexity AI in 2026 (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vjB03pMbjiI",
+      "level": 2,
+      "author": "Daily Jesus Quotes"
+    },
+    {
+      "title": "How To Master ChatGPT Deep Research In 2026: The Ultimate AI Data Analysis Workflow Masterclass!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oC3uQYmiuR4",
+      "level": 2,
+      "author": "ProgrammingKnowledge2"
+    },
+    {
+      "title": "What is Perplexity AI | Tutorial Guide 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hQdhnfmVZQs",
+      "level": 2,
+      "author": "Next Gen AI"
+    },
+    {
+      "title": "How To Use Perplexity AI (Best AI Research Tool)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nzgrB56LMbI",
+      "level": 2,
+      "author": "Paul J Lipsky"
+    },
+    {
+      "title": "Every Perplexity AI Feature Explained in One Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LnURCxwsB34",
+      "level": 2,
+      "author": "Skill Leap AI"
+    },
+    {
+      "title": "How to Fact-Check Information with AI in 2026 (Avoid Getting Misled)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RXzEvOqVjtI",
+      "level": 2,
+      "author": "AIToolHub"
+    },
+    {
+      "title": "Master NotebookLM 2.0 (2026 Edition)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W_wW6AFrqQo",
+      "level": 2,
+      "author": "Tina Huang"
+    },
+    {
+      "title": "Master 95% of Perplexity In 16 Minutes (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hHfbBEuE6Rs",
+      "level": 2,
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "How to Use Perplexity's Deep Research & Save HOURS on research",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UobQwGTli5w",
+      "level": 2,
+      "author": "Andy Stapleton"
+    },
+    {
+      "title": "How to Fact-Check AI Responses (Avoid Hallucinations) 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ordZRzDHO0E",
+      "level": 2,
+      "author": "AI Tool Lab"
+    },
+    {
+      "title": "AI Hallucinations at Work: How to Fact-Check AI Before It Goes Out (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zi-Xz-qvIX4",
+      "level": 2,
+      "author": "VIS Mountain Marketing & Advertising"
+    },
+    {
+      "title": "How to Fact-Check AI: Verify Claims, Citations, and Sources | AI Essentials 7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cUUei_rH5Os",
+      "level": 2,
+      "author": "Prof. Ghassemi"
+    },
+    {
+      "title": "Story Writing with Prompt Chaining",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Story_Writing_with_Prompt_Chaining.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Few shot prompting",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/prompting/Few_shot_prompting.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Zero shot prompting",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/prompting/Zero_shot_prompting.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Chain of thought prompting",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/prompting/Chain_of_thought_prompting.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Role prompting",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/prompting/Role_prompting.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Analyze a Video Classification",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Analyze_a_Video_Classification.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Book illustration",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Book_illustration.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Spatial understanding 3d",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Spatial_understanding_3d.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Agents Function Calling Barista Bot",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Agents_Function_Calling_Barista_Bot.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Anomaly detection with embeddings",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Anomaly_detection_with_embeddings.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Pramagent trust layer for gemini",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Pramagent_trust_layer_for_gemini.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "hybrid file search and google search",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/hybrid_file_search_and_google_search.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "avian magnetoreception",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/avian_magnetoreception.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Zero Cloud Hybrid RAG SQLite FTS5 Gemini",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Zero_Cloud_Hybrid_RAG_SQLite_FTS5_Gemini.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Guess the shape",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Guess_the_shape.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Entity Extraction",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Entity_Extraction.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Classify text with embeddings",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Classify_text_with_embeddings.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "clustering with embeddings",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/clustering_with_embeddings.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Opossum search",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Opossum_search.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Analyze a Video Historic Event Recognition",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Analyze_a_Video_Historic_Event_Recognition.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Apollo 11",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Apollo_11.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Cost Estimation And Health Monitoring",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Cost_Estimation_And_Health_Monitoring.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Market a Jet Backpack",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Market_a_Jet_Backpack.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Google IO2025 Live Coding",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Google_IO2025_Live_Coding.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Search grounding for research report",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Search_grounding_for_research_report.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Browser as a tool",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Browser_as_a_tool.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Search reranking using embeddings",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Search_reranking_using_embeddings.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Virtual Try On",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Virtual_Try_On.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Datasets",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Datasets.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Analyze a Video Summarization",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Analyze_a_Video_Summarization.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "anomaly detection",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/anomaly_detection.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Sketch2Paint",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Sketch2Paint.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Citation Faithfulness Check",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Citation_Faithfulness_Check.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Get started Deep Research",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_started_Deep_Research.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "How to Use Perplexity AI? 10-MIN TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pzpwKiguRmU",
+      "level": 2,
+      "author": "Louis Graffeuil"
+    },
+    {
+      "title": "This Gemini/NotebookLM System Will Make You SO Smart It Feels Illegal",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oXmofS-sjwI",
+      "level": 2,
+      "author": "Sandeep Swadia"
+    },
+    {
+      "title": "How to use NotebookLM with Google Gemini - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qpj54IKl7nE",
+      "level": 2,
+      "author": "Simpletivity with Scott Friesen"
+    },
+    {
+      "title": "The Only NotebookLM Guide You'll Ever Need",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_bXcjHQNKR4",
+      "level": 2,
+      "author": "James Blue"
+    },
+    {
+      "title": "The BEST AI Search? 3 Pro Tips & Tricks for Perplexity!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KIRGskNOCes",
+      "level": 2,
+      "author": "Christoph Magnussen"
+    },
+    {
+      "title": "Master AI Prompting: Zero-Shot, Few-Shot & Chain of Thought Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sZIV7em3JA8",
+      "level": 2,
+      "author": "Prof. Ryan Ahmed"
+    },
+    {
+      "title": "Chain-of-thought prompting - Explained!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AFE6x81AP4k",
+      "level": 2,
+      "author": "CodeEmporium"
+    },
+    {
+      "title": "ChatGPT Chain-of-Thought Prompt Explained - LLM Chain of Thoughts for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b210W3JWOxw",
+      "level": 2,
+      "author": "1littlecoder"
+    },
+    {
+      "title": "Chain of Thought Prompting | Self Consistency Prompting Explained | Prompt Engineering 101",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5-Fv_ZoAwrE",
+      "level": 2,
+      "author": "Analytics Vidhya"
+    },
+    {
+      "title": "How To Use PERPLEXITY AI | Perplexity AI For Beginners | Perplexity AI Tutorial | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZTbBDP7ujRU",
+      "level": 2,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Chain-of-Thought Prompting Explained | Boost AI Reasoning with Step-by-Step Thinking",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JDtBwOXx6Kg",
+      "level": 2,
+      "author": "Software Testing Mentor"
+    },
+    {
+      "title": "How AI “Thinks” Step by Step | AI's Chain-of-Thought Reasoning Explained in 2 Minutes | CoT Meaning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pz-gJWgoAm8",
+      "level": 2,
+      "author": "Learn with Whiteboard"
+    },
+    {
+      "title": "Chain of Thought Prompting Explained with Example | COT Prompting Techniques | #chainofthought",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J0SN7hQBPUk",
+      "level": 2,
+      "author": "Marketing Fundas"
+    },
+    {
+      "title": "What is Chain of Thought Prompting? (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qe7DxM5PxPs",
+      "level": 2,
+      "author": "Intellezy Learning"
+    },
+    {
+      "title": "This NEW Prompting Technique Will Make You Better Than 99% of Claude Users",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bs5dZr_g2NU",
+      "level": 2,
+      "author": "Chase AI"
+    },
+    {
+      "title": "What Is Chain-of-Thought Prompting in Generative AI?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fp-ue4UCE3s",
+      "level": 2,
+      "author": "Eye on Tech"
+    },
+    {
+      "title": "9 Best NotebookLM Use Cases in 2027 (Use These NOW!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iwGG_rCuVTU",
+      "level": 2,
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models (Full Paper Review)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ut5kp56wW_4",
+      "level": 2,
+      "author": "Yannic Kilcher"
+    },
+    {
+      "title": "Lecture 2 - Chain of Thought Reasoning | Reasoning LLMs from Scratch Series",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fZNNqcN_UQM",
+      "level": 2,
+      "author": "Vizuara"
+    },
+    {
+      "title": "Prompt Engineering for Developers | OpenAI",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+      "level": 1
+    },
+    {
+      "title": "Realtime prompting guide",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/guides/realtime-models-prompting",
+      "level": 1
+    },
+    {
+      "title": "Citations",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+      "level": 2
+    },
+    {
+      "title": "How to Use Claude Like a PRO (Better Than 99% People)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZB8psiQ_ar4",
+      "author": "Ali Hossain"
+    },
+    {
+      "title": "How I'd Learn Claude AI in 2026 (If I Started Over)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TIdGgaC6g74",
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "Stop Prompting Claude. Use Karpathy's Method Instead.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7zZy1QTvokM",
+      "author": "Austin Marchese"
+    },
+    {
+      "title": "Anthropic’s Study Just Revealed How The Top 1% Uses AI differently",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=81Jg17dQz1A",
+      "author": "Ben AI"
+    },
+    {
+      "title": "How Anthropic Engineers ACTUALLY Use Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MBTS_jC9rlA",
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "How Anthropic Engineers ACTUALLY Prompt Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qOvc9IUKEIc",
+      "author": "Austin Marchese"
+    },
+    {
+      "title": "Claude AI Tutorial: The ULTIMATE Guide to Prompt Engineering & Artifacts (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dG2iFVKdyhs",
+      "author": "Digyet"
+    },
+    {
+      "title": "Master Claude in 20 Minutes🔥 | Claude AI Tutorial for Beginners (2026 Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2BXpDnXPbOs",
+      "author": "Vishnu Suthar"
+    },
+    {
+      "title": "Getting started with Claude.ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0vZ_UVLhSQQ",
+      "author": "Anthropic"
+    },
+    {
+      "title": "How to ACTUALLY Use Claude Projects (Do This)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lAUvDCQEFMk",
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "How to Prompt Claude Fable 5.2 [Anthropic's Own Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ha1Iu9YWMtw",
+      "author": "Rob Shocks - Switch Dimension"
+    },
+    {
+      "title": "Claude Just Revealed How They ACTUALLY Use Opus 5.6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4dgCIiKzS8Q",
+      "author": "Nate Herk | AI Automation"
+    },
+    {
+      "title": "The Only Claude AI Crash Course You Need to Watch Before 2027!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MNqz1dAj2IE",
+      "author": "Mayank Aggarwal"
+    },
+    {
+      "title": "Ultimate Claude Guide 2026: How to Use Claude AI for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QANSKer6t3I",
+      "author": "AI Master"
+    },
+    {
+      "title": "Learn 97% of Claude in Under 16 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wZeOwqmSw84",
+      "author": "Dan Martell"
+    },
+    {
+      "title": "The Only Claude 3D Builds Guide You’ll Ever Need",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MgzTsngrZMM",
+      "author": "Samin Yasar"
+    },
+    {
+      "title": "Learn To Prompt Like A PRO With Claude Ai In 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yj_ZI8E_wDw",
+      "author": "Darrel Wilson"
+    },
+    {
+      "title": "Claude Just Released the New Rules of How to Prompt it",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QvQciQvf9Zo",
+      "author": "Nate Herk | AI Automation"
+    },
+    {
+      "title": "Getting started with projects in Claude.ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GJ5jTgcbRHA",
+      "author": "Anthropic"
+    },
+    {
+      "title": "Full Claude Tutorial for Beginners - Become A Pro In Just 30 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iLyDaoqO784",
+      "author": "Ayushman Pandita"
+    },
+    {
+      "title": "Andrej Karpathy just changed how he prompts claude... (INSANE RESULTS!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eMPWBunaOic",
+      "author": "Dream Labs AI"
+    },
+    {
+      "title": "Claude AI Full Course 2026: 20+ Powerful Features You NEED to Know",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nKlEx3MnZtk",
+      "author": "Saumya Singh"
+    },
+    {
+      "title": "How To Use Claude Better Than 99% Of People",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=28TGfTZweqw",
+      "author": "Sandeep Swadia"
+    },
+    {
+      "title": "Master Claude in Under 16 Minutes (Beginner to Pro)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=358Tt17Z0I4",
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "How the Top 1% ACTUALLY Prompt Claude (Karpathy’s Breakdown)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_cSM8Xe0sd8",
+      "author": "Austin Marchese"
+    },
+    {
+      "title": "You're prompting Claude Code wrong. Here's how to do it correctly...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7WuKgc3-_-s",
+      "author": "Alex Finn"
+    },
+    {
+      "title": "How Model Context Protocol (MCP) actually works",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cGuyrANVi4A",
+      "author": "Google Cloud Tech"
+    },
+    {
+      "title": "The Rise of Context Engineering: Why Managing Context Beats Prompt Engineering | Lesson 61",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9erXnDnDJuU",
+      "author": "Data for AI"
+    },
+    {
+      "title": "Prompt Engineering Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2BpCk4d2Cc0",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "Context Engineering: The Skill That Replaced Prompt Engineering (2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=57_ggRTt7Bo",
+      "author": "QuantumTechSage"
+    },
+    {
+      "title": "Designing Context aware prompt Templates",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_64u_2gORhA",
+      "author": "AltGAN"
+    },
+    {
+      "title": "Context engineering explained: What every AI developer should know",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BBPQYtR7oUk",
+      "author": "Google Cloud Tech"
+    },
+    {
+      "title": "Google’s NEW Prompting Guide is Incredible!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o64Mv-ArFDI",
+      "author": "Jeff Su"
+    },
+    {
+      "title": "Loop Engineering ? Harness Engineering ? Context Engineering? Prompt Engineering ? | All Explained!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pE7O0gAMRaE",
+      "author": "Code Bear"
+    },
+    {
+      "title": "Context Engineering Explained: Why Better Prompts Aren’t Enough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IZhZzy_JgK8",
+      "author": "Manning Publications"
+    },
+    {
+      "title": "ChatGPT Prompt Engineering Secret Formula! 🚀 Role + Task + Context (2026 Guide) #ai #shortvideo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3jx65COkOOs",
+      "author": "Afolks Digital"
+    },
+    {
+      "title": "Context Engineering: Why prompt engineering became systems design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=weEMovByl2I",
+      "author": "Grow with Naman"
+    },
+    {
+      "title": "RAG Prompt Design: Package Context for Better LLM Answers | Module 2.3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6rN9S92AAHs",
+      "author": "KryptoMindz Technologies"
+    },
+    {
+      "title": "Prompt Engineering vs. Context Engineering Explained Visually (Context Rot, Caching & 4 Pillars)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=suq619MKhu4",
+      "author": "DebugDuck"
+    },
+    {
+      "title": "Day 10: Professional Prompt Engineering Masterclass | Master ChatGPT & Generative AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z6QcVwPjvVo",
+      "author": "Nexiform technologies"
+    },
+    {
+      "title": "AI Engineering in 2026: Prompt, Context, Harness, Loop, Graph Explained!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CoIxe4aGCpg",
+      "author": "Aish Reganti"
+    },
+    {
+      "title": "The Future of AI Isn't Prompting, It's Context Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ntEyvKbUiZo",
+      "author": "Know The Trend"
+    },
+    {
+      "title": "Prompt vs Context vs Harness vs Loop Engineering | Build Production-Ready AI Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XBYwB7oj_us",
+      "author": "Naveen Tech Hub"
+    },
+    {
+      "title": "Why Prompts Work: Context, Examples, Steps and the Magic Word Myths",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xgoh-zSr0ig",
+      "author": "Sneaky Science"
+    },
+    {
+      "title": "Building Your Super Context Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t8nG7AvdC_U",
+      "author": "Michael Boll"
+    },
+    {
+      "title": "The Step-by-Step master class on writing better prompts than 99% of people",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FxP1O6Q07Go",
+      "author": "Enovair"
+    },
+    {
+      "title": "Loop Engineering explained in 8min..",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4biXYSNkn9Y",
+      "author": "Caleb Writes Code"
+    },
+    {
+      "title": "Prompt Caching for AI Agents: Design Context for Cost",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eVxta8H_DZg",
+      "author": "Coding with Preet"
+    },
+    {
+      "title": "Context Engineering Explained: Beyond Prompts & RAG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iu3CD_E-kUY",
+      "author": "Tim TEN"
+    },
+    {
+      "title": "99% Of People STILL Don't Know The Basics Of Prompting (ChatGPT, Gemini, Claude)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T6iMHtEL9FU",
+      "author": "AI Founders"
+    },
+    {
+      "title": "Behind the prompt: Prompting tips for Claude.ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OfUn6HjwXhI",
+      "author": "Anthropic"
+    },
+    {
+      "title": "What Is Loop Engineering? Building Better AI Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DQBqh6gcx7U",
+      "author": "IBM Technology"
+    },
+    {
+      "title": "What Is Context Engineering and How Is It Different from Prompt Engineering? | GenAI Interview Prep",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QgyzF5UyT7k",
+      "author": "Chirag Patil"
+    },
+    {
+      "title": "Anthropic Just Revealed How to Prompt Fable 5.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C45VVcCV9OY",
+      "author": "Ben AI"
+    },
+    {
+      "title": "Full Claude Tutorial: Beginner to Advanced in 19 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WSPChlfxJyA",
+      "author": "Futurepedia"
+    },
+    {
+      "title": "Context Engineering for Beginners: Why Context Matters More Than the Perfect Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kM-aHwU7JgI",
+      "author": "AI Accademy"
+    },
+    {
+      "title": "Ep 10 | RAG Explained for Developers | Prompt Design & Context Layer | Prompt Engineering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HKZI9pyF9rE",
+      "author": "My Digital Diaries (fka My Sitecore Diaries)"
+    },
+    {
+      "title": "How AI Agents Work: Prompt, Context, Harness & Loop Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=skut_4jdvzc",
+      "author": "JetBrains"
+    },
+    {
+      "title": "Prompt Engineering & Context Engineering for Developers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CLmuJClHWoo",
+      "author": "Sarvin Style Coding"
+    },
+    {
+      "title": "Replace RAG with Direct Context and Prompt Caching | Trail 3 · Lesson 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dj6D3zaKIQ0",
+      "author": "ai-guru-academy"
+    },
+    {
+      "title": "Prompting Is Not Magic. It Is Control.",
+      "type": "Article",
+      "url": "https://dev.to/gnomeman4201/a-prompt-is-a-control-surface-not-a-magic-spell-239i",
+      "author": "GnomeMan4201"
+    },
+    {
+      "title": "5 AI Prompting Mistakes Developers Make",
+      "type": "Article",
+      "url": "https://dev.to/manukumar07/5-ai-prompting-mistakes-developers-make-25fa",
+      "author": "Manu Kumar Pal"
+    },
+    {
+      "title": "The Art of the Negative Prompt (and its Textual Equivalent): Defining What You Don't Want as Critically as What You Do",
+      "type": "Article",
+      "url": "https://dev.to/velocityai/the-art-of-the-negative-prompt-and-its-textual-equivalent-defining-what-you-dont-want-as-1m2h",
+      "author": "VelocityAI"
+    },
+    {
+      "title": "Making Sure Your Prompt Will Be There For You When You Need It",
+      "type": "Article",
+      "url": "https://dev.to/googlecloud/making-sure-your-prompt-will-be-there-for-you-when-you-need-it-lk7",
+      "author": "Shawn Jones"
+    },
+    {
+      "title": "Vibe-coding in Google AI Studio: my tips to prompt better and create amazing apps",
+      "type": "Article",
+      "url": "https://dev.to/googleai/vibe-coding-in-google-ai-studio-my-tips-to-prompt-better-and-create-amazing-apps-3kcp",
+      "author": "Guillaume Vernade"
+    },
+    {
+      "title": "Prompt Engineering for Beginners: The Mindset Shift & How LLMs Actually Think",
+      "type": "Article",
+      "url": "https://dev.to/darshan_kunwar/prompt-engineering-for-beginners-the-mindset-shift-how-llms-actually-think-43l0",
+      "author": "Darshan kunwar"
+    },
+    {
+      "title": "Small Prompt Tweaks That Saved Me Hours",
+      "type": "Article",
+      "url": "https://dev.to/konark_13/small-prompt-tweaks-that-saved-me-hours-1l94",
+      "author": "Konark Sharma"
+    },
+    {
+      "title": "I Curated 1,500+ AI Product Photography Prompts. Here's What Actually Works",
+      "type": "Article",
+      "url": "https://dev.to/gedianming_jeremy_3cb00c8/i-curated-1500-ai-product-photography-prompts-heres-what-actually-works-3eh1",
+      "author": "Gedianming Jeremy"
+    },
+    {
+      "title": "How to prompt Gemini 3.1's new text to speech model",
+      "type": "Article",
+      "url": "https://dev.to/googleai/how-to-prompt-gemini-31s-new-text-to-speech-model-24bb",
+      "author": "fofr"
+    },
+    {
+      "title": "From prompt engineering to agent experience",
+      "type": "Article",
+      "url": "https://dev.to/danilop/from-prompt-engineering-to-agent-experience-2f3k",
+      "author": "Danilo Poccia"
+    },
+    {
+      "title": "Harness engineering vs prompt engineering vs context engineering",
+      "type": "Article",
+      "url": "https://dev.to/exemplar/harness-engineering-vs-prompt-engineering-vs-context-engineering-38a",
+      "author": "Divyansh"
+    },
+    {
+      "title": "My AI Development Prompts",
+      "type": "Article",
+      "url": "https://dev.to/wyattdave/my-ai-development-prompts-2ec6",
+      "author": "david wyatt"
+    },
+    {
+      "title": "I Tried Making an Idle Browser Game With AI. The Prompt Was the Easy Part.",
+      "type": "Article",
+      "url": "https://dev.to/nolanpiercework/i-tried-making-an-idle-browser-game-with-ai-the-prompt-was-the-easy-part-4df9",
+      "author": "Nolan Pierce"
+    },
+    {
+      "title": "The Hard Part of AI Isn’t the Model. It’s Everything Else.",
+      "type": "Article",
+      "url": "https://dev.to/itsugo/the-hard-part-of-ai-isnt-the-model-its-everything-else-4ckk",
+      "author": "Aryan Choudhary"
+    },
+    {
+      "title": "What Prime Day Taught Me About Prompt Engineering",
+      "type": "Article",
+      "url": "https://dev.to/cseeman/what-prime-day-taught-me-about-prompt-engineering-3gek",
+      "author": "christine"
+    },
+    {
+      "title": "Your AI Agent Has a Security Hole You Haven't Found Yet : Here's How to Find It First",
+      "type": "Article",
+      "url": "https://dev.to/humanbound_ai/your-ai-agent-has-a-security-hole-you-havent-found-yet-heres-how-to-find-it-first-idb",
+      "author": "Ayan Pahwa"
+    },
+    {
+      "title": "How to change an LLM prompt in production without a code deploy",
+      "type": "Article",
+      "url": "https://dev.to/whydeepanshux/how-to-change-an-llm-prompt-in-production-without-a-code-deploy-1684",
+      "author": "Deepanshu Sharma"
+    },
+    {
+      "title": "Writing AI procedures that don't depend on the model: machine-checkable checks and conditions for stopping work",
+      "type": "Article",
+      "url": "https://dev.to/aws-builders/writing-ai-procedures-that-dont-depend-on-the-model-machine-checkable-checks-and-conditions-for-48a0",
+      "author": "Kento IKEDA"
+    },
+    {
+      "title": "Advanced Prompt Engineering: From Zero-Shot to Self-Consistency",
+      "type": "Article",
+      "url": "https://dev.to/brayanarrieta/advanced-prompt-engineering-from-zero-shot-to-self-consistency-431b",
+      "author": "Brayan Arrieta"
+    },
+    {
+      "title": "Stop Using ChatGPT Like a Search Box: Build Better Prompts, Projects, and Custom GPTs",
+      "type": "Article",
+      "url": "https://dev.to/mike_anderson_d01f52129fb/stop-using-chatgpt-like-a-search-box-build-better-prompts-projects-and-custom-gpts-5e9",
+      "author": "Mike Anderson"
+    },
+    {
+      "title": "We kept breaking production workflows with prompt changes — so we started treating prompts as code",
+      "type": "Article",
+      "url": "https://dev.to/yefymdmukh/we-kept-breaking-production-workflows-with-prompt-changes-so-we-started-treating-prompts-as-code-4eel",
+      "author": "Yefym Dmukh"
+    },
+    {
+      "title": "Prompt Engineering as Cognitive Behavioral Therapy: Restructuring Thoughts by Restructuring Queries to Self",
+      "type": "Article",
+      "url": "https://dev.to/velocityai/prompt-engineering-as-cognitive-behavioral-therapy-restructuring-thoughts-by-restructuring-queries-2hdp",
+      "author": "VelocityAI"
+    },
+    {
+      "title": "When Better Models Make Old Agent Workflows Worse",
+      "type": "Article",
+      "url": "https://dev.to/shinpr/when-better-models-make-old-agent-workflows-worse-1o7m",
+      "author": "Shinsuke KAGAWA"
+    },
+    {
+      "title": "10 Prompt Engineering Tools I Think Every Developer Should Know",
+      "type": "Article",
+      "url": "https://dev.to/devstackhub/10-prompt-engineering-tools-i-think-every-developer-should-know-1lia",
+      "author": "Dev Stack Hub"
+    },
+    {
+      "title": "Getting the most out of Nano-Banana 2: tips & prompt guide",
+      "type": "Article",
+      "url": "https://dev.to/googleai/getting-the-most-out-of-nano-banana-2-502k",
+      "author": "Guillaume Vernade"
+    },
+    {
+      "title": "ContextCraft: A Visual Workbench for Building and Managing LLM Context Windows",
+      "type": "Article",
+      "url": "https://dev.to/nilofer_tweets/contextcraft-a-visual-workbench-for-building-and-managing-llm-context-windows-3f8e",
+      "author": "Nilofer 🚀"
+    },
+    {
+      "title": "I Stopped Vibe Coding and Started Using Prompt Contracts, Here's What the Data",
+      "type": "Article",
+      "url": "https://dev.to/mashraf_aiman/i-stopped-vibe-coding-and-started-using-prompt-contracts-heres-what-the-data-279l",
+      "author": "Mashraf Aiman"
+    },
+    {
+      "title": "Prompt Engineering for Beginners (Part 2): The Anatomy of a Good Prompt",
+      "type": "Article",
+      "url": "https://dev.to/darshan_kunwar/prompt-engineering-for-beginners-part-2-the-anatomy-of-a-good-prompt-4gmi",
+      "author": "Darshan kunwar"
+    },
+    {
+      "title": "I Built an AI That Rewrites Its Own Prompts — Its Safety Gate Rejected Every Single Edit",
+      "type": "Article",
+      "url": "https://dev.to/debashish_ghosal/i-built-an-ai-that-rewrites-its-own-prompts-its-safety-gate-rejected-every-single-edit-220h",
+      "author": "Debashish Ghosal"
+    },
+    {
+      "title": "The Art of Reverse Prompting",
+      "type": "Article",
+      "url": "https://dev.to/taarimalta/the-art-of-reverse-prompting-174c",
+      "author": "taarimalta"
+    },
+    {
+      "title": "AI Research Engineer Open-Sources His Entire Workflow and Prompts",
+      "type": "Article",
+      "url": "https://dev.to/mixture-of-experts/ai-research-engineer-open-sources-his-entire-workflow-and-prompts-20jm",
+      "author": "Mixture of Experts"
+    },
+    {
+      "title": "Prompt Engineering Is a Symptom (And That’s Okay)",
+      "type": "Article",
+      "url": "https://dev.to/aavelabs/prompt-engineering-is-a-symptom-and-thats-okay-3d4l",
+      "author": "Art light"
+    },
+    {
+      "title": "3 Prompt Injection Attacks You Can Test Right Now",
+      "type": "Article",
+      "url": "https://dev.to/jgracie52/3-prompt-injection-attacks-you-can-test-right-now-3lfj",
+      "author": "Joshua Gracie"
+    },
+    {
+      "title": "Choosing an LLM in 2026: The Practical Comparison Table (Specs, Cost, Latency, Compatibility)",
+      "type": "Article",
+      "url": "https://dev.to/superorange0707/choosing-an-llm-in-2026-the-practical-comparison-table-specs-cost-latency-compatibility-354g",
+      "author": "Dechun Wang"
+    },
+    {
+      "title": "Every Rule I Added Made It Worse: How Prompt Bloat Killed My Voice",
+      "type": "Article",
+      "url": "https://dev.to/aws-builders/every-rule-i-added-made-it-worse-how-prompt-bloat-killed-my-voice-3ekd",
+      "author": "Chidozie Uzoegwu"
+    },
+    {
+      "title": "How We Use Gherkin, Envelopes, and Schemas to Shape Agent Behavior",
+      "type": "Article",
+      "url": "https://dev.to/lihsuanlung/how-we-use-gherkin-envelopes-and-schemas-to-shape-agent-behavior-3obe",
+      "author": "Li-Hsuan Lung"
+    },
+    {
+      "title": "How to Activate Claude Skills Automatically: 2 Fixes for 95% Activation",
+      "type": "Article",
+      "url": "https://dev.to/oluwawunmiadesewa/claude-code-skills-not-triggering-2-fixes-for-100-activation-3b57",
+      "author": "Oluwawunmi Adesewa"
+    },
+    {
+      "title": "5 Prompt Engineering Patterns That Actually Work in Production",
+      "type": "Article",
+      "url": "https://dev.to/klement_gunndu/5-prompt-engineering-patterns-that-actually-work-in-production-4mcj",
+      "author": "klement Gunndu"
+    },
+    {
+      "title": "How to Make AI Summaries Stop Dropping the Important Parts: A Copy-Paste Prompt (Tested)",
+      "type": "Article",
+      "url": "https://dev.to/yvoolab/how-to-make-ai-summaries-stop-dropping-the-important-parts-a-copy-paste-prompt-tested-3bcn",
+      "author": "Yvoo"
+    },
+    {
+      "title": "How I Built a Multi-Page AI Website Generator for Nigerian SMBs — Architecture, LLM Prompting, and Lessons Learned",
+      "type": "Article",
+      "url": "https://dev.to/innocodes/how-i-built-a-multi-page-ai-website-generator-for-nigerian-smbs-architecture-llm-prompting-and-4pb5",
+      "author": "Innocent Oyebode"
+    },
+    {
+      "title": "The \"Prompt Doom Loop\": Why your AI output gets worse the more you try to fix it",
+      "type": "Article",
+      "url": "https://dev.to/tejas1233/the-prompt-doom-loop-why-your-ai-output-gets-worse-the-more-you-try-to-fix-it-1j38",
+      "author": "Tejas"
+    },
+    {
+      "title": "How to Write Prompts When You’re Vibe Coding",
+      "type": "Article",
+      "url": "https://dev.to/aichannode/how-to-write-prompts-when-youre-vibe-coding-32gb",
+      "author": "aichannode"
+    },
+    {
+      "title": "ArulaAI/copilot-prompt-engineering-lab-java: Arula.AI Prompt engineering lab for GitHub Copilot - Java version",
+      "type": "Repo",
+      "url": "https://github.com/ArulaAI/copilot-prompt-engineering-lab-java",
+      "author": "ArulaAI",
+      "level": 2
+    },
+    {
+      "title": "prompt-engineering-quest-workshop/README.md at main · aws-samples/prompt-engineering-quest-workshop",
+      "type": "Course",
+      "url": "https://github.com/aws-samples/prompt-engineering-quest-workshop/blob/main/README.md",
+      "author": "AWS Samples",
+      "level": 2
+    },
+    {
+      "title": "Vibe Code with Gemini in Google AI Studio | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/vibe-code-with-gemini-in-aistudio",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "chatgpt-unleashed/labs/lab-01-prompt-engineering-foundations.md at main · Innovation-In-Software/chatgpt-unleashed",
+      "type": "Course",
+      "url": "https://github.com/Innovation-In-Software/chatgpt-unleashed/blob/main/labs/lab-01-prompt-engineering-foundations.md",
+      "author": "Innovation In Software",
+      "level": 2
+    },
+    {
+      "title": "Cohere Text Generation Tutorial | Cohere",
+      "type": "Docs",
+      "url": "https://docs.cohere.com/docs/text-generation-tutorial",
+      "author": "Cohere",
+      "level": 2
+    },
+    {
+      "title": "generative-ai-for-beginners/04-prompt-engineering-fundamentals/README.md at main · microsoft/generative-ai-for-beginners",
+      "type": "Course",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners/blob/main/04-prompt-engineering-fundamentals/README.md",
+      "author": "Microsoft",
+      "level": 1
+    },
+    {
+      "title": "nuitrcs/CoDEx-LLM-Workshop: Materials for the workshop \"How to code with LLMs\" - CoDEx 2024",
+      "type": "Repo",
+      "url": "https://github.com/nuitrcs/CoDEx-LLM-Workshop",
+      "author": "CoDEx",
+      "level": 2
+    },
+    {
+      "title": "rabidvermin/Prompt_Engineering_Workshop: CYBR.HAK.CON Prompt Engineering Workshop",
+      "type": "Repo",
+      "url": "https://github.com/rabidvermin/Prompt_Engineering_Workshop",
+      "author": "CYBR.HAK.CON",
+      "level": 2
+    },
+    {
+      "title": "WPLUS-Azure-AI-Platform-and-Services/Lab 06 - Prompt Engineering/README.md at main · Azure/WPLUS-Azure-AI-Platform-and-Services",
+      "type": "Course",
+      "url": "https://github.com/Azure/WPLUS-Azure-AI-Platform-and-Services/blob/main/Lab%2006%20-%20Prompt%20Engineering/README.md",
+      "author": "Microsoft Azure",
+      "level": 2
+    },
+    {
+      "title": "generative-ai-for-beginners/05-advanced-prompts/README.md at main · microsoft/generative-ai-for-beginners",
+      "type": "Course",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners/blob/main/05-advanced-prompts/README.md",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Few-Shot Prompting with LangChain | IBM",
+      "type": "Course",
+      "url": "https://www.ibm.com/think/tutorials/few-shot-prompting-langchain",
+      "author": "IBM",
+      "level": 3
+    },
+    {
+      "title": "Use role prompting with Watsonx and Granite | IBM",
+      "type": "Course",
+      "url": "https://www.ibm.com/think/tutorials/using-role-prompting-with-watsonx-and-granite",
+      "author": "IBM",
+      "level": 2
+    },
+    {
+      "title": "Construct and store reusable prompts with Prompt management in Amazon Bedrock - Amazon Bedrock",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-management.html",
+      "author": "AWS",
+      "level": 2
+    },
+    {
+      "title": "Prompt engineering techniques - Microsoft Foundry | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Prompting best practices - Claude Platform Docs",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "author": "Anthropic",
+      "level": 2
+    },
+    {
+      "title": "Prompt engineering techniques and best practices: Learn by doing with Anthropic’s Claude 3 on Amazon Bedrock | Artificial Intelligence",
+      "type": "Article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/prompt-engineering-techniques-and-best-practices-learn-by-doing-with-anthropics-claude-3-on-amazon-bedrock/",
+      "author": "AWS",
+      "level": 2
+    },
+    {
+      "title": "A Guide to Crafting Effective Prompts | Cohere",
+      "type": "Docs",
+      "url": "https://docs.cohere.com/docs/crafting-effective-prompts",
+      "author": "Cohere",
+      "level": 1
+    },
+    {
+      "title": "Overview of prompting strategies | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Summarizing Text with the Chat Endpoint",
+      "type": "Docs",
+      "url": "https://docs.cohere.com/docs/summarizing-text",
+      "author": "Cohere",
+      "level": 2
+    },
+    {
+      "title": "GitHub - DeltaCorvi/PromptEng-101: Lab instructions and assets for an introductory workshop on prompt engineering. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/DeltaCorvi/PromptEng-101",
+      "author": "DeltaCorvi",
+      "level": 2
+    },
+    {
+      "title": "Improve the performance of your Generative AI applications with Prompt Optimization on Amazon Bedrock | Artificial Intelligence",
+      "type": "Article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/improve-the-performance-of-your-generative-ai-applications-with-prompt-optimization-on-amazon-bedrock/",
+      "author": "AWS",
+      "level": 2
+    },
+    {
+      "title": "What Is Context Engineering? | IBM",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/context-engineering",
+      "author": "IBM",
+      "level": 2
+    },
+    {
+      "title": "How to work with large language models",
+      "type": "Article",
+      "url": "https://developers.openai.com/cookbook/articles/how_to_work_with_large_language_models",
+      "author": "OpenAI",
+      "level": 1
+    },
+    {
+      "title": "Prompt engineering for foundation models - Amazon SageMaker AI",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/jumpstart-foundation-models-customize-prompt-engineering.html",
+      "author": "AWS",
+      "level": 2
+    },
+    {
+      "title": "Basics of Prompting | Prompt Engineering Guide",
+      "type": "Article",
+      "url": "https://www.promptingguide.ai/introduction/basics",
+      "author": "Prompt Engineering Guide",
+      "level": 1
+    },
+    {
+      "title": "Self-Consistency | Prompt Engineering Guide",
+      "type": "Article",
+      "url": "https://www.promptingguide.ai/techniques/consistency",
+      "author": "Prompt Engineering Guide",
+      "level": 3
+    },
+    {
+      "title": "Introduction to prompting  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/introduction-prompt-design",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Evaluate and improve performance of Amazon Bedrock Knowledge Bases | Artificial Intelligence",
+      "type": "Article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/evaluate-and-improve-performance-of-amazon-bedrock-knowledge-bases/",
+      "author": "AWS",
+      "level": 3
+    },
+    {
+      "title": "Adding prompts | IBM watsonx as a Service SaaS | IBM Documentation",
+      "type": "Docs",
+      "url": "https://www.ibm.com/docs/en/watsonx/saas?topic=lab-adding-prompts",
+      "author": "IBM",
+      "level": 2
+    },
+    {
+      "title": "LLM Settings",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/introduction/settings",
+      "author": "Prompt Engineering Guide",
+      "level": 2
+    },
+    {
+      "title": "Elements of a Prompt",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/introduction/elements",
+      "author": "Prompt Engineering Guide",
+      "level": 2
+    },
+    {
+      "title": "Examples of Prompts",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/introduction/examples",
+      "author": "Prompt Engineering Guide",
+      "level": 2
+    },
+    {
+      "title": "Tree of Thoughts (ToT)",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/tot",
+      "author": "Prompt Engineering Guide",
+      "level": 2
+    }
+  ]
+}

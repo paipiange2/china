@@ -1,0 +1,3172 @@
+{
+  "skill": "DaVinci Resolve & Finishing",
+  "resources": [
+    {
+      "title": "Licensed under the Apache License, Version 2.0 (the \"License\");",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/cogvideox.md",
+      "level": 1
+    },
+    {
+      "title": "Moonshine",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/moonshine.md",
+      "level": 1
+    },
+    {
+      "title": "Parakeet",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/parakeet.md",
+      "level": 1
+    },
+    {
+      "title": "Speech2Text",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/speech_to_text.md",
+      "level": 1
+    },
+    {
+      "title": "Whisper",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/whisper.md",
+      "level": 1
+    },
+    {
+      "title": "Wav2Vec2",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wav2vec2.md",
+      "level": 1
+    },
+    {
+      "title": "h3-ncnn-vulkan",
+      "type": "Repo",
+      "url": "https://github.com/nihui/h3-ncnn-vulkan",
+      "level": 1
+    },
+    {
+      "title": "h3lite",
+      "type": "Repo",
+      "url": "https://github.com/Rimagination/h3lite",
+      "level": 1
+    },
+    {
+      "title": "ltx-2-mlx",
+      "type": "Repo",
+      "url": "https://github.com/dgrauet/ltx-2-mlx",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI-H3-AudioRefine",
+      "type": "Repo",
+      "url": "https://github.com/Adudeguyman/ComfyUI-H3-AudioRefine",
+      "level": 1
+    },
+    {
+      "title": "AVGen-Bench",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/AVGen-Bench",
+      "level": 1
+    },
+    {
+      "title": "one-node-gemma-4",
+      "type": "Repo",
+      "url": "https://github.com/yanokusnir-ai/one-node-gemma-4",
+      "level": 1
+    },
+    {
+      "title": "diffusers",
+      "type": "Repo",
+      "url": "https://github.com/huggingface/diffusers",
+      "level": 1
+    },
+    {
+      "title": "Qwen2.5-Omni",
+      "type": "Repo",
+      "url": "https://github.com/QwenLM/Qwen2.5-Omni",
+      "level": 1
+    },
+    {
+      "title": "openjourney",
+      "type": "Repo",
+      "url": "https://github.com/ammaarreshi/openjourney",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI-StableAudioX",
+      "type": "Repo",
+      "url": "https://github.com/lum3on/ComfyUI-StableAudioX",
+      "level": 1
+    },
+    {
+      "title": "DreamAudio: Customized Text-to-Audio Generation With Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.06027",
+      "level": 1
+    },
+    {
+      "title": "EAR: Enhancing Uni-Modal Representations for Weakly Supervised Audio-Visual Video Parsing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.08723",
+      "level": 1
+    },
+    {
+      "title": "Text-to-video generation with multi-loss sequential generative adversarial network",
+      "type": "Paper",
+      "url": "https://www.nature.com/articles/s41598-026-45313-7",
+      "level": 1
+    },
+    {
+      "title": "GroupVideo: Multi-Identity Customized Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.21027",
+      "level": 1
+    },
+    {
+      "title": "Intelligent editing and text-driven video generation for film production",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s44163-026-02744-5.pdf",
+      "level": 1
+    },
+    {
+      "title": "Adversarial Video Promotion Against Text-to-Video Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.06964",
+      "level": 1
+    },
+    {
+      "title": "BentoText2Video",
+      "type": "Repo",
+      "url": "https://github.com/CharlesCreativeContent/BentoText2Video",
+      "level": 1
+    },
+    {
+      "title": "video-to-audio-through-text",
+      "type": "Repo",
+      "url": "https://github.com/DragonLiu1995/video-to-audio-through-text",
+      "level": 1
+    },
+    {
+      "title": "Text-to-video generators: a comprehensive survey",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s40537-025-01314-3.pdf",
+      "level": 1
+    },
+    {
+      "title": "UniAV: Unified Audio-Visual Perception for Multi-Task Video Event Localization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.03179",
+      "level": 1
+    },
+    {
+      "title": "Audio-Guided Video Scene Editing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.16581",
+      "level": 1
+    },
+    {
+      "title": "Exploring Audio Cues for Enhanced Test-Time Video Model Adaptation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.12481",
+      "level": 1
+    },
+    {
+      "title": "Text-Queried Audio Source Separation via Hierarchical Modeling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.21025",
+      "level": 1
+    },
+    {
+      "title": "wunjo.wladradchenko.ru",
+      "type": "Repo",
+      "url": "https://github.com/wladradchenko/wunjo.wladradchenko.ru",
+      "level": 1
+    },
+    {
+      "title": "TempoTokens",
+      "type": "Repo",
+      "url": "https://github.com/guyyariv/TempoTokens",
+      "level": 1
+    },
+    {
+      "title": "Advancing Weakly-Supervised Audio-Visual Video Parsing via Segment-Wise Pseudo Labeling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.00919",
+      "level": 1
+    },
+    {
+      "title": "Enhancing Automatic Speech Recognition: Effects of Semantic Audio Filtering on Models Performance",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx8/6287639/10380310/10720758.pdf?arnumber=10720758",
+      "level": 1
+    },
+    {
+      "title": "CineMaster: A 3D-Aware and Controllable Framework for Cinematic Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.08639",
+      "level": 1
+    },
+    {
+      "title": "STIV: Scalable Text and Image Conditioned Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.07730",
+      "level": 1
+    },
+    {
+      "title": "VideoTetris: Towards Compositional Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.04277",
+      "level": 1
+    },
+    {
+      "title": "Show-1: Marrying Pixel and Latent Diffusion Models for Text-to-Video",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.15818",
+      "level": 1
+    },
+    {
+      "title": "Sounding Video Generator: A Unified Framework for Text-Guided Sounding Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2303.16541",
+      "level": 1
+    },
+    {
+      "title": "VideoGen: A Reference-Guided Latent Diffusion Approach for High Definition Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.00398",
+      "level": 1
+    },
+    {
+      "title": "CogVideo: Large-scale Pretraining for Text-to-Video Generation via Transformers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2205.15868",
+      "level": 1
+    },
+    {
+      "title": "Cogvideox:Text-to-video diffusion models with an expert transformer",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.06072",
+      "level": 1
+    },
+    {
+      "title": "Control-A-Video: Controllable Text-to-Video Diffusion Models with Motion Prior and Reward Feedback Learning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.13840",
+      "level": 1
+    },
+    {
+      "title": "Hierarchical Spatio-temporal Decoupling for Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.04483",
+      "level": 1
+    },
+    {
+      "title": "Long-Context Autoregressive Video Modeling with Next-Frame Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.19325",
+      "level": 1
+    },
+    {
+      "title": "Make-A-Video: Text-to-Video Generation without Text-Video Data",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2209.14792",
+      "level": 1
+    },
+    {
+      "title": "VidGen-1M: A Large-Scale Dataset for Text-to-video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.02629",
+      "level": 1
+    },
+    {
+      "title": "A Comprehensive Survey on Video Saliency Detection With Auditory Information: The Audio-Visual Consistency Perceptual is the Key!",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2206.13390",
+      "level": 1
+    },
+    {
+      "title": "Improving Dynamic Object Interactions in Text-to-Video Generation with AI Feedback",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.02617",
+      "level": 1
+    },
+    {
+      "title": "Dysen-VDM: Empowering Dynamics-aware Text-to-Video Diffusion with LLMs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.13812",
+      "level": 1
+    },
+    {
+      "title": "Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.16163",
+      "level": 1
+    },
+    {
+      "title": "Adding colour-realistic video images to audio playbacks increases stimulus engagement but does not enhance vocal learning in zebra finches",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10071-021-01547-8.pdf",
+      "level": 1
+    },
+    {
+      "title": "ModelScope Text-to-Video Technical Report",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.06571",
+      "level": 1
+    },
+    {
+      "title": "ConditionVideo: Training-Free Condition-Guided Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.07697",
+      "level": 1
+    },
+    {
+      "title": "Vidu: a Highly Consistent, Dynamic and Skilled Text-to-Video Generator with Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2405.04233",
+      "level": 1
+    },
+    {
+      "title": "Snap Video: Scaled Spatiotemporal Transformers for Text-to-Video Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.14797",
+      "level": 1
+    },
+    {
+      "title": "PhyT2V: LLM-Guided Iterative Self-Refinement for Physics-Grounded Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.00596",
+      "level": 1
+    },
+    {
+      "title": "UnIVAL: Unified Model for Image, Video, Audio and Language Tasks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.16184",
+      "level": 1
+    },
+    {
+      "title": "Goal Force: Teaching Video Models To Accomplish Physics-Conditioned Goals",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.05848",
+      "level": 1
+    },
+    {
+      "title": "Sora as an AGI World Model? A Complete Survey on Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.05131",
+      "level": 1
+    },
+    {
+      "title": "IPO: Iterative Preference Optimization for Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.02088",
+      "level": 1
+    },
+    {
+      "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.09985",
+      "level": 1
+    },
+    {
+      "title": "Gen-L-Video: Multi-Text to Long Video Generation via Temporal Co-Denoising",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.18264",
+      "level": 1
+    },
+    {
+      "title": "Emu Video: Factorizing Text-to-Video Generation by Explicit Image Conditioning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.10709",
+      "level": 1
+    },
+    {
+      "title": "Kandinsky 5.0 Video",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/kandinsky5_video.md",
+      "level": 1
+    },
+    {
+      "title": "SeamlessM4T",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/seamless_m4t.md",
+      "level": 1
+    },
+    {
+      "title": "SeamlessM4T-v2",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/seamless_m4t_v2.md",
+      "level": 1
+    },
+    {
+      "title": "MMS",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/mms.md",
+      "level": 1
+    },
+    {
+      "title": "Bark",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/bark.md",
+      "level": 1
+    },
+    {
+      "title": "FastSpeech2Conformer",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/fastspeech2_conformer.md",
+      "level": 1
+    },
+    {
+      "title": "Higgs Audio V2",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/higgs_audio_v2.md",
+      "level": 1
+    },
+    {
+      "title": "Motif-Video",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/motif_video.md",
+      "level": 1
+    },
+    {
+      "title": "Wav2Vec2-BERT",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wav2vec2-bert.md",
+      "level": 1
+    },
+    {
+      "title": "XLSR-Wav2Vec2",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/xlsr_wav2vec2.md",
+      "level": 1
+    },
+    {
+      "title": "SpeechT5",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/speecht5.md",
+      "level": 1
+    },
+    {
+      "title": "Qwen2Audio",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/qwen2_audio.md",
+      "level": 1
+    },
+    {
+      "title": "Prism",
+      "type": "Repo",
+      "url": "https://github.com/Tencent-Hunyuan/Prism",
+      "level": 1
+    },
+    {
+      "title": "Pika-H3-Flex",
+      "type": "Repo",
+      "url": "https://github.com/Pika-Labs/Pika-H3-Flex",
+      "level": 1
+    },
+    {
+      "title": "MAGI-2",
+      "type": "Repo",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "level": 1
+    },
+    {
+      "title": "SenseNova-Realita",
+      "type": "Repo",
+      "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "level": 1
+    },
+    {
+      "title": "SparkDiffusion",
+      "type": "Repo",
+      "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+      "level": 1
+    },
+    {
+      "title": "TaoMate",
+      "type": "Repo",
+      "url": "https://github.com/TaoLiveAIGC/TaoMate",
+      "level": 1
+    },
+    {
+      "title": "Alive",
+      "type": "Repo",
+      "url": "https://github.com/FoundationVision/Alive",
+      "level": 1
+    },
+    {
+      "title": "OmniCustom",
+      "type": "Repo",
+      "url": "https://github.com/OmniCustom-project/OmniCustom",
+      "level": 1
+    },
+    {
+      "title": "kandinsky-6",
+      "type": "Repo",
+      "url": "https://github.com/kandinskylab/kandinsky-6",
+      "level": 1
+    },
+    {
+      "title": "Hallo-Live",
+      "type": "Repo",
+      "url": "https://github.com/fudan-generative-vision/Hallo-Live",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI-MiniMax-H3-LongMedia",
+      "type": "Repo",
+      "url": "https://github.com/vizart-vj/ComfyUI-MiniMax-H3-LongMedia",
+      "level": 1
+    },
+    {
+      "title": "DreamID-Omni",
+      "type": "Repo",
+      "url": "https://github.com/Guoxu1233/DreamID-Omni",
+      "level": 1
+    },
+    {
+      "title": "hyperflow-h3-flash",
+      "type": "Repo",
+      "url": "https://github.com/Video-Rebirth/hyperflow-h3-flash",
+      "level": 1
+    },
+    {
+      "title": "DreamX-Creator",
+      "type": "Repo",
+      "url": "https://github.com/AMAP-ML/DreamX-Creator",
+      "level": 1
+    },
+    {
+      "title": "AptAvatar",
+      "type": "Repo",
+      "url": "https://github.com/TaoLiveAIGC/AptAvatar",
+      "level": 1
+    },
+    {
+      "title": "MiniMax-H3-Tiny",
+      "type": "Repo",
+      "url": "https://github.com/fuyi25/MiniMax-H3-Tiny",
+      "level": 1
+    },
+    {
+      "title": "OmniForcing",
+      "type": "Repo",
+      "url": "https://github.com/OmniForcing/OmniForcing",
+      "level": 1
+    },
+    {
+      "title": "OmniNFT",
+      "type": "Repo",
+      "url": "https://github.com/zghhui/OmniNFT",
+      "level": 1
+    },
+    {
+      "title": "frameweaver",
+      "type": "Repo",
+      "url": "https://github.com/phucnguyentvp1/frameweaver",
+      "level": 1
+    },
+    {
+      "title": "ReFlow-Studio",
+      "type": "Repo",
+      "url": "https://github.com/ananta-sj/ReFlow-Studio",
+      "level": 1
+    },
+    {
+      "title": "OmniVAE",
+      "type": "Repo",
+      "url": "https://github.com/OpenMOSS/OmniVAE",
+      "level": 1
+    },
+    {
+      "title": "Talker-T2AV",
+      "type": "Repo",
+      "url": "https://github.com/zhenye234/Talker-T2AV",
+      "level": 1
+    },
+    {
+      "title": "UnityShots",
+      "type": "Repo",
+      "url": "https://github.com/JIA-Lab-research/UnityShots",
+      "level": 1
+    },
+    {
+      "title": "Generative-Media-Skills",
+      "type": "Repo",
+      "url": "https://github.com/SamurAIGPT/Generative-Media-Skills",
+      "level": 1
+    },
+    {
+      "title": "starai",
+      "type": "Repo",
+      "url": "https://github.com/starai-platform/starai",
+      "level": 1
+    },
+    {
+      "title": "VA-Judger",
+      "type": "Repo",
+      "url": "https://github.com/ShareLab-SII/VA-Judger",
+      "level": 1
+    },
+    {
+      "title": "WorldSonus",
+      "type": "Repo",
+      "url": "https://github.com/NoizAI/WorldSonus",
+      "level": 1
+    },
+    {
+      "title": "Synesthesia-AI-Video-Director",
+      "type": "Repo",
+      "url": "https://github.com/RowanUnderwood/Synesthesia-AI-Video-Director",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI_JoyAI_Echo",
+      "type": "Repo",
+      "url": "https://github.com/smthemex/ComfyUI_JoyAI_Echo",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI-LongCat-Avatar",
+      "type": "Repo",
+      "url": "https://github.com/rookiestar28/ComfyUI-LongCat-Avatar",
+      "level": 1
+    },
+    {
+      "title": "z-ai-playground-v2",
+      "type": "Repo",
+      "url": "https://github.com/CloudAI-X/z-ai-playground-v2",
+      "level": 1
+    },
+    {
+      "title": "cut-craft-bench",
+      "type": "Repo",
+      "url": "https://github.com/AlibabaResearch/cut-craft-bench",
+      "level": 1
+    },
+    {
+      "title": "drama-song-ad",
+      "type": "Repo",
+      "url": "https://github.com/holy-templar/drama-song-ad",
+      "level": 1
+    },
+    {
+      "title": "Claude-Skill-for-Multimodal-Report-Generation",
+      "type": "Repo",
+      "url": "https://github.com/umairalipathan1980/Claude-Skill-for-Multimodal-Report-Generation",
+      "level": 1
+    },
+    {
+      "title": "buqi-minimax-h3-multigpu",
+      "type": "Repo",
+      "url": "https://github.com/buqi-code/buqi-minimax-h3-multigpu",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI-MiniMaxH3DualClockSampler",
+      "type": "Repo",
+      "url": "https://github.com/shuaixn/ComfyUI-MiniMaxH3DualClockSampler",
+      "level": 1
+    },
+    {
+      "title": "EverWorld-Omni",
+      "type": "Repo",
+      "url": "https://github.com/everworld-games/EverWorld-Omni",
+      "level": 1
+    },
+    {
+      "title": "TaoMate-HD",
+      "type": "Repo",
+      "url": "https://github.com/TaoLiveAIGC/TaoMate-HD",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI-DWD-UltraFrame",
+      "type": "Repo",
+      "url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
+      "level": 1
+    },
+    {
+      "title": "livefoley",
+      "type": "Repo",
+      "url": "https://github.com/dalision/livefoley",
+      "level": 1
+    },
+    {
+      "title": "MultiTalk",
+      "type": "Repo",
+      "url": "https://github.com/MeiGen-AI/MultiTalk",
+      "level": 1
+    },
+    {
+      "title": "VideoHighlighter",
+      "type": "Repo",
+      "url": "https://github.com/Aseiel/VideoHighlighter",
+      "level": 1
+    },
+    {
+      "title": "production-ai-agents-for-media-generation",
+      "type": "Repo",
+      "url": "https://github.com/DataTalksClub/production-ai-agents-for-media-generation",
+      "level": 1
+    },
+    {
+      "title": "mlx-video",
+      "type": "Repo",
+      "url": "https://github.com/Blaizzy/mlx-video",
+      "level": 1
+    },
+    {
+      "title": "llia",
+      "type": "Repo",
+      "url": "https://github.com/MeiGen-AI/llia",
+      "level": 1
+    },
+    {
+      "title": "ViSAudio",
+      "type": "Repo",
+      "url": "https://github.com/kszpxxzmc/ViSAudio",
+      "level": 1
+    },
+    {
+      "title": "HeyCyanSmartGlassesSDK",
+      "type": "Repo",
+      "url": "https://github.com/ebowwa/HeyCyanSmartGlassesSDK",
+      "level": 1
+    },
+    {
+      "title": "MTVCraft",
+      "type": "Repo",
+      "url": "https://github.com/baaivision/MTVCraft",
+      "level": 1
+    },
+    {
+      "title": "muapi-comfyui",
+      "type": "Repo",
+      "url": "https://github.com/SamurAIGPT/muapi-comfyui",
+      "level": 1
+    },
+    {
+      "title": "Kling-Foley",
+      "type": "Repo",
+      "url": "https://github.com/klingfoley/Kling-Foley",
+      "level": 1
+    },
+    {
+      "title": "Sora2-mini",
+      "type": "Repo",
+      "url": "https://github.com/MCG-NJU/Sora2-mini",
+      "level": 1
+    },
+    {
+      "title": "Harmony",
+      "type": "Repo",
+      "url": "https://github.com/sjtuplayer/Harmony",
+      "level": 1
+    },
+    {
+      "title": "AnyCap",
+      "type": "Repo",
+      "url": "https://github.com/qishisuren123/AnyCap",
+      "level": 1
+    },
+    {
+      "title": "visage",
+      "type": "Repo",
+      "url": "https://github.com/jaeyeonkim99/visage",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI_RH_Ovi",
+      "type": "Repo",
+      "url": "https://github.com/HM-RunningHub/ComfyUI_RH_Ovi",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI_StableAvatar",
+      "type": "Repo",
+      "url": "https://github.com/smthemex/ComfyUI_StableAvatar",
+      "level": 1
+    },
+    {
+      "title": "jova",
+      "type": "Repo",
+      "url": "https://github.com/Visual-AI/jova",
+      "level": 1
+    },
+    {
+      "title": "Efficient Video-to-Audio Generation via Multiple Foundation Models Mapper",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.04957",
+      "level": 1
+    },
+    {
+      "title": "Inference-Time Scaling for Joint Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.03183",
+      "level": 1
+    },
+    {
+      "title": "DegDiT: Controllable Audio Generation With Dynamic Event Graph Guided Diffusion Transformer",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.13786",
+      "level": 1
+    },
+    {
+      "title": "Cosh-DiT: Co-Speech Gesture Video Synthesis via Hybrid Audio-Visual Diffusion Transformers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.09942",
+      "level": 1
+    },
+    {
+      "title": "Video Generation Models: A Survey of Post-Training and Alignment",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.00812",
+      "level": 1
+    },
+    {
+      "title": "Taming Data and Transformers for Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.19388",
+      "level": 1
+    },
+    {
+      "title": "Video Object Segmentation-Aware Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.26604",
+      "level": 1
+    },
+    {
+      "title": "Audio generation through score-based generative modeling: design principles and implementation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.08457",
+      "level": 1
+    },
+    {
+      "title": "FoleySpace: Vision-Aligned Binaural Spatial Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.12918",
+      "level": 1
+    },
+    {
+      "title": "Any2Caption: Interpreting Any Condition to Dense Caption for Enhancing Controllable Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.24379",
+      "level": 1
+    },
+    {
+      "title": "An audio-visual fusion emotion generation model based on neuroanatomical alignment",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.16454",
+      "level": 1
+    },
+    {
+      "title": "Aliasing-Free Neural Audio Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.20211",
+      "level": 1
+    },
+    {
+      "title": "From Image Processing to Knowledge-based Video Generation at the University of Bremen 1993–2013",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s13218-026-00916-0.pdf",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI_FoleyCrafter",
+      "type": "Repo",
+      "url": "https://github.com/smthemex/ComfyUI_FoleyCrafter",
+      "level": 1
+    },
+    {
+      "title": "Frieren-V2A",
+      "type": "Repo",
+      "url": "https://github.com/cyanbx/Frieren-V2A",
+      "level": 1
+    },
+    {
+      "title": "sonique",
+      "type": "Repo",
+      "url": "https://github.com/zxxwxyyy/sonique",
+      "level": 1
+    },
+    {
+      "title": "MV-Crafter: An Intelligent System for Music-Guided Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.17267",
+      "level": 1
+    },
+    {
+      "title": "Video is Worth a Thousand Images: Exploring the Latest Trends in Long Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.18688",
+      "level": 1
+    },
+    {
+      "title": "Bibliometric analysis and review of AI-based video generation: research dynamics and application trends (2020–2025)",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10791-025-09628-9.pdf",
+      "level": 1
+    },
+    {
+      "title": "AudioSetCaps: An Enriched Audio-Caption Dataset Using Automated Generation Pipeline With Large Audio and Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.18953",
+      "level": 1
+    },
+    {
+      "title": "Audio-driven-TalkingFace-HeadPose",
+      "type": "Repo",
+      "url": "https://github.com/yiranran/Audio-driven-TalkingFace-HeadPose",
+      "level": 1
+    },
+    {
+      "title": "MM-Diffusion",
+      "type": "Repo",
+      "url": "https://github.com/researchmm/MM-Diffusion",
+      "level": 1
+    },
+    {
+      "title": "SSP-NeRF",
+      "type": "Repo",
+      "url": "https://github.com/alvinliu0/SSP-NeRF",
+      "level": 1
+    },
+    {
+      "title": "CondFoleyGen",
+      "type": "Repo",
+      "url": "https://github.com/XYPB/CondFoleyGen",
+      "level": 1
+    },
+    {
+      "title": "NWT-pytorch",
+      "type": "Repo",
+      "url": "https://github.com/lucidrains/NWT-pytorch",
+      "level": 1
+    },
+    {
+      "title": "ANGIE",
+      "type": "Repo",
+      "url": "https://github.com/alvinliu0/ANGIE",
+      "level": 1
+    },
+    {
+      "title": "Dataset_Generator_For_VITS",
+      "type": "Repo",
+      "url": "https://github.com/Fatfish588/Dataset_Generator_For_VITS",
+      "level": 1
+    },
+    {
+      "title": "DialogueNeRF: towards realistic avatar face-to-face conversation video generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2203.07931",
+      "level": 1
+    },
+    {
+      "title": "Large-Scale Unsupervised Audio Pre-Training for Video-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2306.15464",
+      "level": 1
+    },
+    {
+      "title": "Video generation models as world simulators | OpenAI",
+      "type": "Article",
+      "url": "https://openai.com/index/video-generation-models-as-world-simulators/",
+      "level": 1
+    },
+    {
+      "title": "PEEKABOO: Interactive Video Generation via Masked-Diffusion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.07509",
+      "level": 1
+    },
+    {
+      "title": "Helios: Real Real-Time Long Video Generation Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.04379",
+      "level": 1
+    },
+    {
+      "title": "CoGen: 3D Consistent Video Generation via Adaptive Conditioning for Autonomous Driving",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.22231",
+      "level": 1
+    },
+    {
+      "title": "Playable Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2101.12195",
+      "level": 1
+    },
+    {
+      "title": "Photorealistic Video Generation with Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.06662",
+      "level": 1
+    },
+    {
+      "title": "DriveScape: Towards High-Resolution Controllable Multi-View Driving Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.05463",
+      "level": 1
+    },
+    {
+      "title": "Adversarial Video Generation on Complex Datasets",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1907.06571",
+      "level": 1
+    },
+    {
+      "title": "Seedance 1.0: Exploring the Boundaries of Video Generation Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.09113",
+      "level": 1
+    },
+    {
+      "title": "VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.06800",
+      "level": 1
+    },
+    {
+      "title": "Context as Memory: Scene-Consistent Interactive Long Video Generation with Memory Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.03141",
+      "level": 1
+    },
+    {
+      "title": "CamCo: Camera-Controllable 3D-Consistent Image-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.02509",
+      "level": 1
+    },
+    {
+      "title": "BridgeV2W: Bridging Video Generation Models to Embodied World Models via Embodiment Masks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.03793",
+      "level": 1
+    },
+    {
+      "title": "MagicVideo: Efficient Video Generation With Latent Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2211.11018",
+      "level": 1
+    },
+    {
+      "title": "Exploring the Evolution of Physics Cognition in Video Generation: A Survey",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.21765",
+      "level": 1
+    },
+    {
+      "title": "Moonshot: Towards Controllable Video Generation and Editing with Multimodal Conditions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.01827",
+      "level": 1
+    },
+    {
+      "title": "MyGo: Consistent and Controllable Multi-View Driving Video Generation with Camera Control",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.06189",
+      "level": 1
+    },
+    {
+      "title": "Open-Sora Plan: Open-Source Large Video Generation Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.00131",
+      "level": 1
+    },
+    {
+      "title": "Training-free Camera Control for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.10126",
+      "level": 1
+    },
+    {
+      "title": "DiVE: DiT-based Video Generation with Enhanced Control",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.01595",
+      "level": 1
+    },
+    {
+      "title": "DrivingDiffusion: Layout-Guided multi-view driving scene video generation with latent diffusion model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.07771",
+      "level": 1
+    },
+    {
+      "title": "EvalCrafter: Benchmarking and Evaluating Large Video Generation Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.11440",
+      "level": 1
+    },
+    {
+      "title": "MoStGAN-V: Video Generation with Temporal Motion Styles",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2304.02777",
+      "level": 1
+    },
+    {
+      "title": "Owl-1: Omni World Model for Consistent Long Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.09600",
+      "level": 1
+    },
+    {
+      "title": "WorldModelBench: Judging Video Generation Models As World Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.20694",
+      "level": 1
+    },
+    {
+      "title": "GameGen-X: Interactive Open-world Game Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.00769",
+      "level": 1
+    },
+    {
+      "title": "VideoPhy: Evaluating Physical Commonsense for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.03520",
+      "level": 1
+    },
+    {
+      "title": "TC-IDM: Grounding Video Generation for Executable Zero-shot Robot Motion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.18323",
+      "level": 1
+    },
+    {
+      "title": "InteractiveVideo: User-Centric Controllable Video Generation with Synergistic Multimodal Instructions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.03040",
+      "level": 1
+    },
+    {
+      "title": "SketchVideo: Sketch-based Video Generation and Editing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.23284",
+      "level": 1
+    },
+    {
+      "title": "Audio-Driven Talking Face Video Generation With Dynamic Convolution Kernels",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2201.05986",
+      "level": 1
+    },
+    {
+      "title": "Audio Signal Processing in the 21st Century: The important outcomes of the past 25 years",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx7/79/10188464/10188482.pdf",
+      "level": 1
+    },
+    {
+      "title": "MultiShotMaster: A Controllable Multi-Shot Video Generation Framework",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.03041",
+      "level": 1
+    },
+    {
+      "title": "VideoJAM: Joint Appearance-Motion Representations for Enhanced Motion Generation in Video Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.02492",
+      "level": 1
+    },
+    {
+      "title": "Direct-a-Video: Customized Video Generation with User-Directed Camera Movement and Object Motion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.03162",
+      "level": 1
+    },
+    {
+      "title": "Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.01943",
+      "level": 1
+    },
+    {
+      "title": "Unleashing Generalization of End-to-End Autonomous Driving with Controllable Long Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.01349",
+      "level": 1
+    },
+    {
+      "title": "Latte: Latent Diffusion Transformer for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.03048",
+      "level": 1
+    },
+    {
+      "title": "Lumiere: A Space-Time Diffusion Model for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.12945",
+      "level": 1
+    },
+    {
+      "title": "SlowFast-VGen: Slow-Fast Learning for Action-driven Long Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.23277",
+      "level": 1
+    },
+    {
+      "title": "PhysGen: Rigid-Body Physics-Grounded Image-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.18964",
+      "level": 1
+    },
+    {
+      "title": "Make Pixels Dance: High-Dynamic Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.10982",
+      "level": 1
+    },
+    {
+      "title": "TokenMotion: Decoupled Motion Control via Token Disentanglement for Human-centric Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.08181",
+      "level": 1
+    },
+    {
+      "title": "How Far is Video Generation from World Model: A Physical Law Perspective",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.02385",
+      "level": 1
+    },
+    {
+      "title": "A Mechanistic View on Video Generation as World Models: State and Dynamics",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.17067",
+      "level": 1
+    },
+    {
+      "title": "T2V-Turbo-v2: Enhancing Video Generation Model Post-Training through Data, Reward, and Conditional Guidance Design",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.05677",
+      "level": 1
+    },
+    {
+      "title": "MagicVideo-V2: Multi-Stage High-Aesthetic Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.04468",
+      "level": 1
+    },
+    {
+      "title": "MoCoGAN: Decomposing Motion and Content for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1707.04993",
+      "level": 1
+    },
+    {
+      "title": "GS-DiT: Advancing Video Generation with Pseudo 4D Gaussian Fields through Efficient Dense 3D Point Tracking",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.02690",
+      "level": 1
+    },
+    {
+      "title": "Easyanimate: A high-performance long video generation method based on transformer architecture",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2405.18991",
+      "level": 1
+    },
+    {
+      "title": "RepVideo: Rethinking Cross-Layer Representation for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.08994",
+      "level": 1
+    },
+    {
+      "title": "Open-Sora 2.0: Training a Commercial-Level Video Generation Model in $200k",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.09642",
+      "level": 1
+    },
+    {
+      "title": "Allegro: Open the black box of commercial-level video generation model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.15458",
+      "level": 1
+    },
+    {
+      "title": "WorldDreamer: Towards General World Models for Video Generation via Predicting Masked Tokens",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.09985",
+      "level": 1
+    },
+    {
+      "title": "VideoPoet: A Large Language Model for Zero-Shot Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.14125",
+      "level": 1
+    },
+    {
+      "title": "Fine-grained Controllable Video Generation via Object Appearance and Context",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.02919",
+      "level": 1
+    },
+    {
+      "title": "Causal Forcing: Autoregressive Diffusion Distillation Done Right for High-Quality Real-Time Interactive Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.02214",
+      "level": 1
+    },
+    {
+      "title": "InstaDrive: Instance-Aware Driving World Models for Realistic and Consistent Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.03242",
+      "level": 1
+    },
+    {
+      "title": "Temporal Shift GAN for Large Scale Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2004.01823",
+      "level": 1
+    },
+    {
+      "title": "Hunyuan-GameCraft: High-dynamic Interactive Game Video Generation with Hybrid History Condition",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.17201",
+      "level": 1
+    },
+    {
+      "title": "Videocrafter1: Open diffusion models for high-quality video generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.19512",
+      "level": 1
+    },
+    {
+      "title": "3DTrajMaster: Mastering 3D Trajectory for Multi-Entity Motion in Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.07759",
+      "level": 1
+    },
+    {
+      "title": "ConsisDrive: Identity-Preserving Driving World Models for Video Generation by Instance Mask",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.03213",
+      "level": 1
+    },
+    {
+      "title": "VideoAgent: Self-Improving Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.10076",
+      "level": 1
+    },
+    {
+      "title": "TrailBlazer: Trajectory Control for Diffusion-Based Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.00896",
+      "level": 1
+    },
+    {
+      "title": "InfiniteTalk: Audio-driven Video Generation for Sparse-Frame Video Dubbing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.14033",
+      "level": 1
+    },
+    {
+      "title": "Imagen Video: High Definition Video Generation with Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2210.02303",
+      "level": 1
+    },
+    {
+      "title": "SynCamMaster: Synchronizing Multi-Camera Video Generation from Diverse Viewpoints",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.07760",
+      "level": 1
+    },
+    {
+      "title": "CamCloneMaster: Enabling Reference-based Camera Control for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.03140",
+      "level": 1
+    },
+    {
+      "title": "DreamForge: Motion-Aware Autoregressive Video Generation for Multi-View Driving Scenes",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.04003",
+      "level": 1
+    },
+    {
+      "title": "Video Generation Models in Robotics - Applications, Research Challenges, Future Directions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.07823",
+      "level": 1
+    },
+    {
+      "title": "GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.03751",
+      "level": 1
+    },
+    {
+      "title": "Seeing Beyond Views: Multi-View Driving Scene Video Generation with Holistic Attention",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.03520",
+      "level": 1
+    },
+    {
+      "title": "SG-I2V: Self-Guided Trajectory Control in Image-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.04989",
+      "level": 1
+    },
+    {
+      "title": "AKiRa: Augmentation Kit on Rays for optical video generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.14158",
+      "level": 1
+    },
+    {
+      "title": "Motion Prompting: Controlling Video Generation with Motion Trajectories",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.02700",
+      "level": 1
+    },
+    {
+      "title": "VAST 1.0: A Unified Framework for Controllable and Consistent Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.16677",
+      "level": 1
+    },
+    {
+      "title": "MagicDrive-V2: High-Resolution Long Video Generation for Autonomous Driving with Adaptive Control",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.13807v1",
+      "level": 1
+    },
+    {
+      "title": "CLAP",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/clap.md",
+      "level": 1
+    },
+    {
+      "title": "EnCodec",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/encodec.md",
+      "level": 1
+    },
+    {
+      "title": "DAC",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/dac.md",
+      "level": 1
+    },
+    {
+      "title": "Music Flamingo",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/musicflamingo.md",
+      "level": 1
+    },
+    {
+      "title": "Audio Flamingo 3",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/audioflamingo3.md",
+      "level": 1
+    },
+    {
+      "title": "Audio Spectrogram Transformer",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/audio-spectrogram-transformer.md",
+      "level": 1
+    },
+    {
+      "title": "AudioLDM 2",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/audioldm2.md",
+      "level": 1
+    },
+    {
+      "title": "LongCat-AudioDiT",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/longcat_audio_dit.md",
+      "level": 1
+    },
+    {
+      "title": "MiniMax Music 3",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_music3.md",
+      "level": 1
+    },
+    {
+      "title": "LTX-Video",
+      "type": "Repo",
+      "url": "https://github.com/Lightricks/LTX-Video/blob/main/README.md",
+      "level": 1
+    },
+    {
+      "title": "CogVideo",
+      "type": "Repo",
+      "url": "https://github.com/THUDM/CogVideo/blob/main/README.md",
+      "level": 1
+    },
+    {
+      "title": "HunyuanVideo",
+      "type": "Repo",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo/blob/main/README.md",
+      "level": 1
+    },
+    {
+      "title": "F5-TTS",
+      "type": "Repo",
+      "url": "https://github.com/SWivid/F5-TTS/blob/main/README.md",
+      "level": 1
+    },
+    {
+      "title": "TTS",
+      "type": "Repo",
+      "url": "https://github.com/coqui-ai/TTS/blob/main/README.md",
+      "level": 1
+    },
+    {
+      "title": "Retrieval-based-Voice-Conversion-WebUI",
+      "type": "Repo",
+      "url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/main/README.md",
+      "level": 1
+    },
+    {
+      "title": "HuBERT",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/hubert.md",
+      "level": 1
+    },
+    {
+      "title": "WavLM",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wavlm.md",
+      "level": 1
+    },
+    {
+      "title": "WavTokenizer",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wavtokenizer.md",
+      "level": 1
+    },
+    {
+      "title": "MusicGen",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/musicgen.md",
+      "level": 1
+    },
+    {
+      "title": "MusicGen Melody",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/musicgen_melody.md",
+      "level": 1
+    },
+    {
+      "title": "Stable Audio",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/stable_audio.md",
+      "level": 1
+    },
+    {
+      "title": "Wan2.1",
+      "type": "Repo",
+      "url": "https://github.com/Wan-Video/Wan2.1/blob/main/README.md",
+      "level": 1
+    },
+    {
+      "title": "audiocraft",
+      "type": "Repo",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/main/README.md",
+      "level": 1
+    },
+    {
+      "title": "OpenVoice",
+      "type": "Repo",
+      "url": "https://github.com/myshell-ai/OpenVoice/blob/main/README.md",
+      "level": 1
+    },
+    {
+      "title": "VBench",
+      "type": "Repo",
+      "url": "https://github.com/Vchitect/VBench/blob/master/README.md",
+      "level": 1
+    },
+    {
+      "title": "Genjustsu-Open-Source-Workflow",
+      "type": "Repo",
+      "url": "https://github.com/sirioberati/Genjustsu-Open-Source-Workflow",
+      "level": 1
+    },
+    {
+      "title": "VividGAC: Visually Informed and Grounded Audio Captioning for Audio–Visual Question Answering",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx8/6287639/6514899/11793097.pdf?arnumber=11793097",
+      "level": 1
+    },
+    {
+      "title": "Efficient Audio Enhancement With a Differentiable Psychoacoustic Loss",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.02918",
+      "level": 1
+    },
+    {
+      "title": "eMotions: A large-scale dataset and audio–visual network for emotion analysis in short-form videos",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.06902",
+      "level": 1
+    },
+    {
+      "title": "Audio-Language Models for Audio-Centric Tasks: A Systematic Survey",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.15177",
+      "level": 1
+    },
+    {
+      "title": "From Audio Deepfake Detection to AI-Generated Music Detection–A Pathway and Overview",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.00571",
+      "level": 1
+    },
+    {
+      "title": "SLAM-LLM: A Modular, Open-Source Multimodal Large Language Model Framework and Best Practice for Speech, Language, Audio and Music Processing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.09385",
+      "level": 1
+    },
+    {
+      "title": "Design and implementation of an end to end music audio generation system based on diffusion probabilistic model",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s44163-026-02280-2.pdf",
+      "level": 1
+    },
+    {
+      "title": "Audio-Visual Segmentation via Depth-Guided Collaborative Modeling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.16285",
+      "level": 1
+    },
+    {
+      "title": "Discrete Audio Tokens: More Than a Survey!",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.10274",
+      "level": 1
+    },
+    {
+      "title": "“Shockjockery”: How Transgression Builds Virtual Partisan Audio Communities",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s12115-025-01130-8.pdf",
+      "level": 1
+    },
+    {
+      "title": "The Codecfake Dataset and Countermeasures for the Universally Detection of Deepfake Audio",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2405.04880",
+      "level": 1
+    },
+    {
+      "title": "Audio-visual localization based on spatial relative sound order",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00138-025-01700-0.pdf",
+      "level": 1
+    },
+    {
+      "title": "How Does Audio Influence Visual Attention in Omnidirectional Videos? Database and Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.05411",
+      "level": 1
+    },
+    {
+      "title": "Phosphene",
+      "type": "Repo",
+      "url": "https://github.com/mrbizarro/Phosphene",
+      "level": 1
+    },
+    {
+      "title": "Video2Music: Suitable music generation from videos using an Affective Multimodal Transformer model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.00968",
+      "level": 1
+    },
+    {
+      "title": "Adaptive unified defense framework for tackling adversarial audio attacks",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10462-024-10863-7.pdf",
+      "level": 1
+    },
+    {
+      "title": "Enhancing Gun Detection With Transfer Learning and YAMNet Audio Classification",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10506933.pdf",
+      "level": 1
+    },
+    {
+      "title": "Comparative analysis of audio classification with MFCC and STFT features using machine learning techniques",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s43926-023-00049-y.pdf",
+      "level": 1
+    },
+    {
+      "title": "CFAD: A Chinese dataset for fake audio detection",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2207.12308",
+      "level": 1
+    },
+    {
+      "title": "Audio-based event detection in the operating room",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11548-024-03211-1.pdf",
+      "level": 1
+    },
+    {
+      "title": "Human detection of political speech deepfakes across transcripts, audio, and video",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2202.12883",
+      "level": 1
+    },
+    {
+      "title": "VALOR: Vision-Audio-Language Omni-Perception Pretraining Model and Dataset",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2304.08345",
+      "level": 1
+    },
+    {
+      "title": "A Cantonese Audio-Visual Emotional Speech (CAVES) dataset",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.3758/s13428-023-02270-7.pdf",
+      "level": 1
+    },
+    {
+      "title": "Image and audio caps: automated captioning of background sounds and images using deep learning",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00530-022-00902-0.pdf",
+      "level": 1
+    },
+    {
+      "title": "AAM: a dataset of Artificial Audio Multitracks for diverse music information retrieval tasks",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s13636-023-00278-7.pdf",
+      "level": 1
+    },
+    {
+      "title": "BYOL for Audio: Exploring Pre-Trained General-Purpose Audio Representations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2204.07402",
+      "level": 1
+    },
+    {
+      "title": "A comparative study on the audio-visual evaluation of the grand Song of the Dong soundscape",
+      "type": "Paper",
+      "url": "https://www.nature.com/npjheritagesci/",
+      "level": 1
+    },
+    {
+      "title": "UniSpeech",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/unispeech.md",
+      "level": 1
+    },
+    {
+      "title": "UniSpeech-SAT",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/unispeech-sat.md",
+      "level": 1
+    },
+    {
+      "title": "Speech Encoder Decoder Models",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/speech-encoder-decoder.md",
+      "level": 1
+    },
+    {
+      "title": "Moonshine Streaming",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/moonshine_streaming.md",
+      "level": 1
+    },
+    {
+      "title": "Kyutai Speech-To-Text",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/kyutai_speech_to_text.md",
+      "level": 1
+    },
+    {
+      "title": "Granite Speech",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/granite_speech.md",
+      "level": 1
+    },
+    {
+      "title": "Wav2Vec2-Conformer",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wav2vec2-conformer.md",
+      "level": 1
+    },
+    {
+      "title": "Wav2Vec2Phoneme",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/wav2vec2_phoneme.md",
+      "level": 1
+    },
+    {
+      "title": "Qwen3 ASR",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/qwen3_asr.md",
+      "level": 1
+    },
+    {
+      "title": "Qwen2.5-Omni",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/qwen2_5_omni.md",
+      "level": 1
+    },
+    {
+      "title": "Qwen3-Omni-MOE",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/qwen3_omni_moe.md",
+      "level": 1
+    },
+    {
+      "title": "HunyuanVideo-Foley",
+      "type": "Repo",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley",
+      "level": 1
+    },
+    {
+      "title": "pasllm",
+      "type": "Repo",
+      "url": "https://github.com/BeRo1985/pasllm",
+      "level": 1
+    },
+    {
+      "title": "guidance-for-multimodal-data-processing-using-amazon-bedrock-data-automation",
+      "type": "Repo",
+      "url": "https://github.com/aws-solutions-library-samples/guidance-for-multimodal-data-processing-using-amazon-bedrock-data-automation",
+      "level": 1
+    },
+    {
+      "title": "MUGEN_baseline",
+      "type": "Repo",
+      "url": "https://github.com/mugen-org/MUGEN_baseline",
+      "level": 1
+    },
+    {
+      "title": "WavCaps: A ChatGPT-Assisted Weakly-Labelled Audio Captioning Dataset for Audio-Language Multimodal Research",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2303.17395",
+      "level": 1
+    },
+    {
+      "title": "How to Make Your First AI Movie (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dV7Wo0tVJzs",
+      "level": 2,
+      "author": "Roboverse"
+    },
+    {
+      "title": "Music Visualization Design Method Based on Multi Audio Features of Video Image Processing Technology",
+      "type": "Paper",
+      "url": "https://ingegneriasismica.com/articles/2026/IS-E009.pdf",
+      "level": 1
+    },
+    {
+      "title": "Delivered Audio-Visual Synchronisation of AI-Generated Talking-Head Video: A Photodiode and Line-Output Measurement Compared with SyncNet Lip-Sync Metrics",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-26-08074/article_deploy/sensors-26-08074.pdf?version=1797844016",
+      "level": 1
+    },
+    {
+      "title": "Automatic Detection of Toxic Content in Short Videos Using Deep Learning-Based Text and Audio Feature Integration",
+      "type": "Paper",
+      "url": "https://journal.diginus.id/DECODING/article/download/1540/655",
+      "level": 1
+    },
+    {
+      "title": "Automated Acoustic Side-Channel Attack on Keyboard Inputs via Combined Video–Audio Analysis",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-15-03509/article_deploy/electronics-15-03509.pdf?version=1786107312",
+      "level": 1
+    },
+    {
+      "title": "Enhanced CNN and SVM with Adaptive Modality Switching and Audio-Based Video Summarization for Real-Time Agricultural Intrusion Detection",
+      "type": "Paper",
+      "url": "https://jisem-journal.com/index.php/journal/article/download/5668/2643",
+      "level": 1
+    },
+    {
+      "title": "Applying Video Game Satisfaction Elements to Cinematic Audio-Visuals: A Cross-Disciplinary Analysis through Ludomusicology, Diegesis and Flow Theory",
+      "type": "Paper",
+      "url": "https://dergipark.org.tr/en/download/article-file/4741667",
+      "level": 1
+    },
+    {
+      "title": "Multidimensional Text-to-Video Generation: Integrating Sentiment, Pragmatics, and Semantics",
+      "type": "Paper",
+      "url": "https://jisem-journal.com/index.php/journal/article/download/3073/1331",
+      "level": 1
+    },
+    {
+      "title": "A Novel Multi-Modal Deep Learning Approach for Real-Time Live Event Detection Using Video and Audio Signals",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume16No6/Paper_23-A_Novel_Multi_Modal_Deep_Learning_Approach.pdf",
+      "level": 1
+    },
+    {
+      "title": "Song Recognition Based on Audio Finger printing",
+      "type": "Paper",
+      "url": "https://www.ijsreat.com/archiver/archives/song_recognition_based_on_audio_finger_printing.pdf",
+      "level": 1
+    },
+    {
+      "title": "Development of SOLO-Based HOTS Assessment in Audio-Video Learning for 3T Vocational Schools: Integrating Religious Moderation in Mentawai",
+      "type": "Paper",
+      "url": "https://journal.ia-education.com/index.php/ijorer/article/download/953/794",
+      "level": 1
+    },
+    {
+      "title": "Audio-Visual Action Recognition Using Transformer Fusion Network",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-14-01190/article_deploy/applsci-14-01190-v2.pdf?version=1706769848",
+      "level": 1
+    },
+    {
+      "title": "Context-Aware Video Recommendation via Transcript Embeddings and LLM-Based Hashtag Generation",
+      "type": "Paper",
+      "url": "https://www.ijcesen.com/index.php/ijcesen/article/download/5153/1983",
+      "level": 1
+    },
+    {
+      "title": "MSadTalker: Modified Stylized Audio-Driven Single Image Talking Face Animation Based on Head Motion Generation and Visual Silence Detection",
+      "type": "Paper",
+      "url": "https://hume.iscas-test.com/index.php/zk/article/download/176/114",
+      "level": 1
+    },
+    {
+      "title": "Listening to Your Heart: An AI-Empowered and Bioadaptive ASMR Audio Generation Device",
+      "type": "Paper",
+      "url": "https://datahset.net/index.php/ojs/article/download/24/17",
+      "level": 1
+    },
+    {
+      "title": "Improving the efficiency of Whisper-based audio stream processing with CTranslate2 and FFMpeg tools",
+      "type": "Paper",
+      "url": "https://itce.vn.ua/web/uploads/pdf/Information%20Technologies%20and%20Computer%20Engineering_23_1_2026_110-124.pdf",
+      "level": 1
+    },
+    {
+      "title": "NBO-SAGAN: Namib Beetle Optimized Self-Attention GAN for Cross-Modal Short Video Generation with Semantic Decoupling",
+      "type": "Paper",
+      "url": "https://www.informatica.si/index.php/informatica/article/download/11435/6544",
+      "level": 1
+    },
+    {
+      "title": "GenNarrate: AI-Powered Story Synthesis with Visual and Audio Outputs",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/gennarrate-ai-powered-story-synthesis-with-visual-and-audio-outputs",
+      "level": 1
+    },
+    {
+      "title": "A Review of Deepfake Video Generation Techniques: Architectures, Applications, and Limitations",
+      "type": "Paper",
+      "url": "https://www.ijsr.net/archive/v14i7/SR25709023231.pdf",
+      "level": 1
+    },
+    {
+      "title": "Intelligent Sign Language Video Generation Using Seq2Seq and NLP Techniques",
+      "type": "Paper",
+      "url": "https://ijarcce.com/wp-content/uploads/2025/04/IJARCCE.2025.14388.pdf",
+      "level": 1
+    },
+    {
+      "title": "Design of AIGC Commercial Digital Human Video Generation Link",
+      "type": "Paper",
+      "url": "https://chr.ewapub.com/article/view/18507.pdf",
+      "level": 1
+    },
+    {
+      "title": "Persons facial image synthesis from audio with Generative Adversarial Networks",
+      "type": "Paper",
+      "url": "https://ph01.tci-thaijo.org/index.php/ecticit/article/download/246995/168544",
+      "level": 1
+    },
+    {
+      "title": "Innovative Technologies for Creating Multilingual Audio content in the Publishing Industry",
+      "type": "Paper",
+      "url": "https://lbsherald.org/index.php/journal/article/download/70/63",
+      "level": 1
+    },
+    {
+      "title": "CAG-LDM: Coherence-Aware Gated Multi-Source Latent Diffusion Model for Music Generation and Source Extraction",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-15-05714/article_deploy/electronics-15-05714-v2.pdf?version=1796798381",
+      "level": 1
+    },
+    {
+      "title": "Introducing Audio-Elicitation: Audio-Based Methodological Approach to Podcasting Research.",
+      "type": "Paper",
+      "url": "https://institucional.us.es/revistas/Ambitos/70/Art_09.pdf",
+      "level": 1
+    },
+    {
+      "title": "Turkish Audio-Visual Archives: Heritage and Memory of the Nation",
+      "type": "Paper",
+      "url": "https://doi.fil.bg.ac.rs/pdf/journals/fdu_zr/2026-50/fdu_zr-2026-50-5.pdf",
+      "level": 1
+    },
+    {
+      "title": "Monetization of Podcasts and Students’ Media Behavior in the Digital Audio Environment",
+      "type": "Paper",
+      "url": "https://textualvisualmedia.com/index.php/txtvmedia/article/download/403/378",
+      "level": 1
+    },
+    {
+      "title": "Technology Acceptance towards the Integration of Audio-Visual Conversational Videos in Teaching Filipino Drama and Language",
+      "type": "Paper",
+      "url": "https://jidmis.org/index.php/jidmis/article/download/1221/408",
+      "level": 1
+    },
+    {
+      "title": "Wireless Audio Transfer Using Laser",
+      "type": "Paper",
+      "url": "https://www.irjmets.com/upload_newfiles/irjmets80400317761/paper_file/irjmets80400317761.pdf",
+      "level": 1
+    },
+    {
+      "title": "Audio-Based Approach for Enhancing Reading Comprehension",
+      "type": "Paper",
+      "url": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss4-pg576-612-202604_pdf.pdf",
+      "level": 1
+    },
+    {
+      "title": "MOMent: Intelligent Audio Summarization & Audio Tracking System",
+      "type": "Paper",
+      "url": "https://www.ijsat.org/papers/2026/4/11682.pdf",
+      "level": 1
+    },
+    {
+      "title": "From Anti-Spoofing to Trustworthy Audio Forensics: A Bibliometric and Science-Mapping Review of Audio Deepfake Detection",
+      "type": "Paper",
+      "url": "https://www.nepjol.info/index.php/mjirs/article/download/101306/76655",
+      "level": 1
+    },
+    {
+      "title": "Forensic Linguistic Research of Actor-Based AI-Generated Speech in Audio-Video Games Post-Release",
+      "type": "Paper",
+      "url": "https://cyberleninka.ru/article/n/forensic-linguistic-research-of-actor-based-ai-generated-speech-in-audio-video-games-post-release/pdf",
+      "level": 1
+    },
+    {
+      "title": "IDAD: Iraqi Dialect Audio Dataset",
+      "type": "Paper",
+      "url": "https://www.oajaiml.com/uploads/archivepdf/376864321.pdf",
+      "level": 1
+    },
+    {
+      "title": "AudioFakeNet: A Model for Reliable Speaker Verification in Deepfake Audio",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/algorithms/algorithms-18-00716/article_deploy/algorithms-18-00716.pdf?version=1763030023",
+      "level": 1
+    },
+    {
+      "title": "Toward Linguistic Inclusivity in Audio Deepfake Research",
+      "type": "Paper",
+      "url": "https://ur.umbc.edu/wp-content/uploads/sites/354/2025/04/umbcREVIEW_2025_Sm.pdf#page=212",
+      "level": 1
+    },
+    {
+      "title": "LowDDAWP-Net: Low-Resolution Double Deep Audio Waveform Prior Network for Audio Systems Reliability Defence",
+      "type": "Paper",
+      "url": "https://hal.science/hal-05317880v1/document",
+      "level": 1
+    },
+    {
+      "title": "SATRN: Spiking Audio Tagging Robust Network",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-14-00761/article_deploy/electronics-14-00761-v2.pdf?version=1739859590",
+      "level": 1
+    },
+    {
+      "title": "Empowering Musicians: Innovating Virtual Ensemble Concert Music with Networked Audio Technology",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/virtualworlds/virtualworlds-04-00009/article_deploy/virtualworlds-04-00009.pdf?version=1741931993",
+      "level": 1
+    },
+    {
+      "title": "Audio deep fake detection using LSTM-RNN",
+      "type": "Paper",
+      "url": "https://rjpn.org/ijcspub/papers/IJCSP25B1205.pdf",
+      "level": 1
+    },
+    {
+      "title": "Integration of Road Data Collected Using LSB Audio Steganography",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/technologies/technologies-13-00597/article_deploy/technologies-13-00597-v2.pdf?version=1766406652",
+      "level": 1
+    },
+    {
+      "title": "Partial Fake Speech Attacks in the Real World Using Deepfake Audio",
+      "type": "Paper",
+      "url": "https://www.mdpi.com/2624-800X/5/1/6",
+      "level": 1
+    },
+    {
+      "title": "Deepfake Audio Detection in Voice Authentication: A Spectral and CNN-Based Comprehensive Review",
+      "type": "Paper",
+      "url": "https://etasr.com/index.php/ETASR/article/download/13400/5932",
+      "level": 1
+    },
+    {
+      "title": "Detection of Electric Network Frequency in Audio Using Multi-HCNet",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-25-03697/article_deploy/sensors-25-03697.pdf?version=1749795796",
+      "level": 1
+    },
+    {
+      "title": "CAT+: Investigating and Enhancing Audio-Visual Understanding in Large Language Models",
+      "type": "Paper",
+      "url": "https://ora.ox.ac.uk/objects/uuid:67d0a928-3683-43ac-bcb1-3d59d7c0ed80/files/ss7526f71r",
+      "level": 1
+    },
+    {
+      "title": "Critical Assessment of the Disparity Between Quantitative and Qualitative Performance of U-Net Based Audio Source Separation",
+      "type": "Paper",
+      "url": "https://ijetms.in/Vol-9-issue-4/Vol-9-Issue-4-4.pdf",
+      "level": 1
+    },
+    {
+      "title": "EGENEFACE: HIGH QUALITY GENERALIZED TALKING FACE SYNTHESIZING ENABLED BY AUDIO",
+      "type": "Paper",
+      "url": "https://pesjournal.net/journal/v7-n3/50.pdf",
+      "level": 1
+    },
+    {
+      "title": "EmoStyle: Emotion-Aware Semantic Image Manipulation with Audio Guidance",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-14-03193/article_deploy/applsci-14-03193.pdf?version=1712758266",
+      "level": 1
+    },
+    {
+      "title": "Audio Stream Analysis for Deep Fake Threat Identification",
+      "type": "Paper",
+      "url": "https://czasopisma.uwm.edu.pl/index.php/cel/article/download/9684/7395",
+      "level": 1
+    },
+    {
+      "title": "Audio Features and Crowdfunding Success: An Empirical Study Using Audio Mining",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/jtaer/jtaer-19-00154/article_deploy/jtaer-19-00154.pdf?version=1731926132",
+      "level": 1
+    },
+    {
+      "title": "The Use of Audio Visual Media on Learning Outcomes in the Merdeka Curriculum",
+      "type": "Paper",
+      "url": "https://jurnal.umsu.ac.id/index.php/IJEMS/article/download/21314/pdf",
+      "level": 1
+    },
+    {
+      "title": "MODERN METHODS AND PROBLEMS OF DIGITAL WATERMARKING OF AUDIO CONTENT",
+      "type": "Paper",
+      "url": "https://journal.ldubgd.edu.ua/index.php/Visnuk/article/download/2773/2659",
+      "level": 1
+    },
+    {
+      "title": "Acquisition of Digital Audio Knowledge in the Studios of Senegalese Beatmakers.",
+      "type": "Paper",
+      "url": "https://iaspmjournal.net/index.php/IASPM_Journal/article/download/1465/2007",
+      "level": 1
+    },
+    {
+      "title": "Akson, an Audio-Visual Environment for Networked Interaction and Performance",
+      "type": "Paper",
+      "url": "https://revistas.ucp.pt/index.php/jsta/article/download/9448/9836",
+      "level": 1
+    },
+    {
+      "title": "SUST Bangla Emotional Speech Corpus (SUBESCO): An audio-only emotional speech corpus for Bangla",
+      "type": "Paper",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0250173&type=printable",
+      "level": 1
+    },
+    {
+      "title": "Immersive audio, capture, transport, and rendering: a review",
+      "type": "Paper",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A39094D58238A0F66750D48362D5FF17/S2048770321000123a.pdf/div-class-title-immersive-audio-capture-transport-and-rendering-a-review-div.pdf",
+      "level": 1
+    },
+    {
+      "title": "Interactive Audio Augmented Reality in Participatory Performance",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2020.610320/pdf",
+      "level": 1
+    },
+    {
+      "title": "An Overview of Audio Technologies, Immersion and Personalization Features envisaged for the TV3.0",
+      "type": "Paper",
+      "url": "https://set.org.br/ijbe/ed9/artigo2.pdf",
+      "level": 1
+    },
+    {
+      "title": "Audio-visual industry and digital platforms in India: A contribution from political economy of communication",
+      "type": "Paper",
+      "url": "https://hal.science/hal-03885296v1/file/GMC_FINAL%20BOUQUILLION%20ITHURBIDE%20%28Version%20auteur%29.pdf",
+      "level": 1
+    },
+    {
+      "title": "Creating Audio Object-Focused Acoustic Environments for Room-Scale Virtual Reality",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-12-07306/article_deploy/applsci-12-07306-v3.pdf?version=1658888881",
+      "level": 1
+    },
+    {
+      "title": "The Use of the Hypercontent Module in Audio Media Development Courses",
+      "type": "Paper",
+      "url": "https://jurnal.uns.ac.id/Teknodika/article/download/70688/pdf",
+      "level": 1
+    },
+    {
+      "title": "Double Linear Transformer for Background Music Generation from Videos",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-12-05050/article_deploy/applsci-12-05050.pdf?version=1652786352",
+      "level": 1
+    },
+    {
+      "title": "Mechanisms of Generating Emotions in Audio-Based Media",
+      "type": "Paper",
+      "url": "https://ojs.tnkul.pl/index.php/rkult/search",
+      "level": 1
+    },
+    {
+      "title": "Geographical Imaginations [Audio podcast episode]",
+      "type": "Paper",
+      "url": "https://thesociologicalreview.org/documents/55/Ep07_Spatial_Delight.pdf",
+      "level": 1
+    },
+    {
+      "title": "Novel Implementation of Audio Encryption Using Pseudorandom Byte Generator",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-11-10190/article_deploy/applsci-11-10190-v2.pdf?version=1635825000",
+      "level": 1
+    },
+    {
+      "title": "Off-Screen Sound Separation Based on Audio-visual Pre-training Using Binaural Audio",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-23-04540/article_deploy/sensors-23-04540-v2.pdf?version=1683529443",
+      "level": 1
+    },
+    {
+      "title": "Steganography in Audio Files – COTS Software Analysis",
+      "type": "Paper",
+      "url": "https://journals.pan.pl/Content/126548/PDF-MASTER/17.pdf",
+      "level": 1
+    },
+    {
+      "title": "Audio beacon technologies, surveillance and social order",
+      "type": "Paper",
+      "url": "https://summit.sfu.ca/_flysystem/fedora/2025-07/etd21500.pdf",
+      "level": 1
+    },
+    {
+      "title": "Comparison of Pre-Trained CNNs for Audio Classification Using Transfer Learning",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/jsan/jsan-10-00072/article_deploy/jsan-10-00072-v2.pdf?version=1639476303",
+      "level": 1
+    },
+    {
+      "title": "Source Acquisition Device Identification from Recorded Audio Based on Spatiotemporal Representation Learning with Multi-Attention Mechanisms",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/entropy/entropy-25-00626/article_deploy/entropy-25-00626.pdf?version=1680775826",
+      "level": 1
+    },
+    {
+      "title": "Audio Assistance for Visually Impaired Using Image Captioning",
+      "type": "Paper",
+      "url": "https://zenodo.org/records/21687821",
+      "level": 1
+    },
+    {
+      "title": "Audio misinformation on WhatsApp: A case study from Lebanon",
+      "type": "Paper",
+      "url": "https://misinforeview.hks.harvard.edu/wp-content/uploads/2022/07/el-masri_audio_misinformation_whatsapp_20220728.pdf",
+      "level": 1
+    },
+    {
+      "title": "Digital Consumer Engagement: Examining the Impact of Audio and Visual Stimuli Exposure in Social Media",
+      "type": "Paper",
+      "url": "https://ojs.amhinternational.com/index.php/imbr/article/download/3580/2308",
+      "level": 1
+    },
+    {
+      "title": "A Study of Encryption for Multimedia Digital Audio Security",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume14No2/Paper_69-A_Study_of_Encryption_for_Multimedia_Digital_Audio_Security.pdf",
+      "level": 1
+    },
+    {
+      "title": "Classification of Emotion with Audio Analysis",
+      "type": "Paper",
+      "url": "https://dergipark.org.tr/en/download/article-file/2835257",
+      "level": 1
+    },
+    {
+      "title": "Unified Multimodal Architecture for Accessible Video Understanding: Integrating Vision, Captions, Sign Language, and Audio Descriptions with Robustness to Modality Degradation",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/unified-multimodal-architecture-for-accessible-video-understanding-integrating-vision-captions-sign-language-and-audio-descriptions-with-robustness-to-modality-degradation",
+      "level": 1
+    },
+    {
+      "title": "Multimodal Immediate Feedback (Audio/Video + LLM-based Code Reviewers) in Practice-Oriented Disciplines: Causal Analysis of Effects on the Pace of Skill Formation, Metacognitive Monitoring, and Sustained Engagement",
+      "type": "Paper",
+      "url": "https://www.ijsr.net/archive/v14i9/SR25919135656.pdf",
+      "level": 1
+    },
+    {
+      "title": "Multimodal Generative Models for Text-Image-Audio Integration",
+      "type": "Paper",
+      "url": "https://galaxiauniverse.com/index.php/JGI/article/download/288/244",
+      "level": 1
+    },
+    {
+      "title": "MHAiR: A Dataset of Audio-Image Representations for Multimodal Human Actions",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/data/data-09-00021/article_deploy/data-09-00021.pdf?version=1706178039",
+      "level": 1
+    },
+    {
+      "title": "The First 10 Nodes YOU Need To Know | DaVinci Resolve Fusion Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7gywbE0u5vk",
+      "author": "Resolve Tutorials"
+    },
+    {
+      "title": "Fusion Expressions Explained Animations You Can't Keyframe | DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hwtk-TnoLj4",
+      "author": "Resolve Cut"
+    },
+    {
+      "title": "How to use Fusion in DaVinci Resolve 21 (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NJ4jZM9ieIk",
+      "author": "Kevin Vandermarliere"
+    },
+    {
+      "title": "Frustrated With Fusion? 50+ Tips That Actually Fix It (Resolve 21)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ewV3sQE78-4",
+      "author": "Resolve Cut"
+    },
+    {
+      "title": "How to Edit HIGH Quality Short Form Animations | DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CEvYIsTyrqI",
+      "author": "Zane Hoyer"
+    },
+    {
+      "title": "Stunning 3D Camera Effect (No Plugins, Free Version!) / DaVinci Resolve Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1M3WxnHJq5c",
+      "author": "Aless Mignone"
+    },
+    {
+      "title": "DaVinci Resolve 17 Fusion Training - Basic Compositing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uhPnAdZNkIA",
+      "author": "Blackmagic Design"
+    },
+    {
+      "title": "Motion Tracking in DaVinci Resolve | Beginner Fusion Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hUM88jlUTgo",
+      "author": "Envato"
+    },
+    {
+      "title": "Texturing of Complex Surfaces (Track Anything) - Davinci Resolve Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mmxPiKJtsjw",
+      "author": "Jamie Fenn"
+    },
+    {
+      "title": "Animate Maps in DaVinci Resolve Fusion | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JZbR-UGi-Yw",
+      "author": "Kai Engels"
+    },
+    {
+      "title": "100 Tips for Fusion | DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_Mm-ND2KGGE",
+      "author": "PeeJ ENT"
+    },
+    {
+      "title": "DaVinci Resolve Fusion Interface Explained : Beginner Guide | EP02",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z975u6DSzRA",
+      "author": "Fusion By Deepti"
+    },
+    {
+      "title": "7 BEST FUNCTIONS in Davinci Resolve Studio | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DYU3YvK56mo",
+      "author": "Sergio Mota | Academy"
+    },
+    {
+      "title": "10 MORE Nodes You Need To Know | DaVinci Resolve Fusion Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DPxuJsolmbU",
+      "author": "Resolve Tutorials"
+    },
+    {
+      "title": "Fusion Explained in PLAIN LANGUAGE - DaVinci Resolve Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nWv9Wn9KAvY",
+      "author": "Casey Faris"
+    },
+    {
+      "title": "Learn Fusion from SCRATCH in DaVinci Resolve (Complete Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fd8M7wo8Dnc",
+      "author": "It's Just Davinci"
+    },
+    {
+      "title": "Create a Cinematic 3D Documentary Style Animation in DaVinci Resolve Fusion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1c_oEGLT-m0",
+      "author": "Visual Nova"
+    },
+    {
+      "title": "How to Edit Premium Documentaries | DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qFEKkJPMi64",
+      "author": "Zane Hoyer"
+    },
+    {
+      "title": "The Ultimate Beginner's Guide to Understanding Nodes in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DF9nuAZ629g",
+      "author": "Isaiah Grade"
+    },
+    {
+      "title": "Better than After Effects? Incredible FUSION VFX Compositing Masterclass - DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DXeuH3UsFnk",
+      "author": "Team 2 Films"
+    },
+    {
+      "title": "LOGO Animation - Turn your Logo into Particles - Davinci Resolve Fusion Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RAVugUlpeu4",
+      "author": "Salman Nafees"
+    },
+    {
+      "title": "How I Animate Math with DaVinci Resolve.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=60CkvVopyW4",
+      "author": "PólyaMath"
+    },
+    {
+      "title": "Fusion für Anfänger | Davinci Resolve (Tutorial Deutsch)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bVqsss4U0ic",
+      "author": "Andreas Abb"
+    },
+    {
+      "title": "DaVinci Resolve 17 Fusion Training - Introduction to Fusion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mJf1-Ilgis8",
+      "author": "Blackmagic Design"
+    },
+    {
+      "title": "Beginners, MASTER the FUSION Page! - DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V_hm-kCWWwY",
+      "author": "Daniel Batal"
+    },
+    {
+      "title": "DaVinci Resolve 17 Fusion Training - 3D Compositing in Fusion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mK1xRwKxvzI",
+      "author": "Blackmagic Design"
+    },
+    {
+      "title": "Fusion Is MUCH Easier Than You Think... Let Me Show You",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-AsomIhccRM",
+      "author": "Daniel Batal"
+    },
+    {
+      "title": "fusion isn't hard, you were just taught wrong. (beginner tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DAEqeA8n0zE",
+      "author": "rystal"
+    },
+    {
+      "title": "DaVinci Resolve - The Fusion Crash Course [Perfect for Beginners!]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IxPaoQsjO50",
+      "author": "Casey Faris"
+    },
+    {
+      "title": "Full FUSION Page Interface Tour for DaVinci Resolve Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7o5O-GqY3EE",
+      "author": "Casey Faris"
+    },
+    {
+      "title": "I Wish I Learned Fusion Expressions Like This",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bZhRu7zWJEM",
+      "author": "Clipizo"
+    },
+    {
+      "title": "Fusion Title Templates Masterclass - Create Your Own Reusable BRANDED Assets in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DQBq6JUC0tE",
+      "author": "Team 2 Films"
+    },
+    {
+      "title": "The 5 Levels of Animation That Every Editor Must Master (DaVinci Resolve)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=by1qj0Bwavk",
+      "author": "Wampus"
+    },
+    {
+      "title": "Turn a boring png into moving motion || Davinci Resolve fusion Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jRmeMgea1g0",
+      "author": "Reveace"
+    },
+    {
+      "title": "Fusion in DaVinci Resolve 20 Made Easy Part 1 (Beginner Guide) New for 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TM3P0bpAGLc",
+      "author": "Byte Size Guide"
+    },
+    {
+      "title": "How to Animate Like a PRO in Davinci Resolve 21 😎",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gv3mWZoAOD0",
+      "author": "DanVinci"
+    },
+    {
+      "title": "Fusion Nodes Explained – DaVinci Resolve Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M35p_7OCOSI",
+      "author": "Joel Van Beek"
+    },
+    {
+      "title": "MOTION GRAPHICS FOR BEGINNERS IN FUSION - DaVinci Resolve 18.6 Fusion Basics Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pXU8iIQ3ahs",
+      "author": "Casey Faris"
+    },
+    {
+      "title": "10 Simple Things I Wish I Knew Earlier as a Beginner... | DaVinci Resolve 21 Fusion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h2YJKxM59Eo",
+      "author": "Joris Hermans"
+    },
+    {
+      "title": "This Is How You Animate Like a VIRAL Creator (Fusion Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q9RKopEH07w",
+      "author": "The Resolve Effect"
+    },
+    {
+      "title": "Make 3D Layers in Fusion! - DaVinci Resolve Motion Graphics Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VSUC2zOFPh0",
+      "author": "Casey Faris"
+    },
+    {
+      "title": "7 BEST Text EFFECTS in Davinci Resolve Free | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rXA7JBzmlWI",
+      "author": "Sergio Mota | Academy"
+    },
+    {
+      "title": "Fusion For Absolute Beginners 👶 | Davinci Resolve Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a6MT0TzybRQ",
+      "author": "DanVinci"
+    },
+    {
+      "title": "Davinci Resolve Fusion Tutorial | Crashkurs für Anfänger",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M3vEVp8pZjg",
+      "author": "Schulung Für Dich"
+    },
+    {
+      "title": "Make Your Own Motion Graphics in Resolve! - HUGE FREE Workshop for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zqq97wWc89w",
+      "author": "Casey Faris"
+    },
+    {
+      "title": "5 CREATIVE Editing Tricks Using MASKS in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1o3eAxZLN30",
+      "author": "Deny King"
+    },
+    {
+      "title": "Everything You Need to Start Using Fusion [in 56 Mins] - DaVinci Resolve 19 Beginner Fusion Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fOKKZKSISQk",
+      "author": "Casey Faris"
+    },
+    {
+      "title": "Fusion Motion Graphics Masterclass - DaVinci Resolve 19 (Intellitrack Tracker Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w6GT14QGXvo",
+      "author": "Team 2 Films"
+    },
+    {
+      "title": "How to Edit High-End Motion Graphics | DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HrJjO48E_Kg",
+      "author": "Zane Hoyer"
+    },
+    {
+      "title": "DaVinci Resolve 17 Fusion Training - Motion Graphics in Fusion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KmK4TwwdhcY",
+      "author": "Blackmagic Design"
+    },
+    {
+      "title": "The Basics of 3D in Fusion | DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HhjK2q1jHwA",
+      "author": "Resolve Tutorials"
+    },
+    {
+      "title": "2.5D Graphics in Davinci Resolve Fusion - Introduction to 3D Masterclass",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DucJrL-G5aE",
+      "author": "Team 2 Films"
+    },
+    {
+      "title": "Finish & Deliver Your Fairlight Mix | DaVinci Resolve 21 (Lesson 10)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E1AIqtL6n5k",
+      "author": "Jason Yadlovski"
+    },
+    {
+      "title": "DaVinci Resolve 19 Starter Guide for Beginner Colorists in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MNv4VtspAO0",
+      "author": "Waqas Qazi"
+    },
+    {
+      "title": "Editing In DaVinci Resolve For iPad Start To Finish",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LDqeMrZHOWA",
+      "author": "The Edit Place"
+    },
+    {
+      "title": "Create Your Film Grade in DaVinci Resolve – The Ultimate Cinematic Color Grading Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1-5mXPEsm3k",
+      "author": "KC ian"
+    },
+    {
+      "title": "Contrast & Balance: The Core of Cinematic Color Grading | Davinci Resolve Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=62CmsM-ClAw",
+      "author": "Mediabee Color Lab"
+    },
+    {
+      "title": "DaVinci Resolve 20 - Tutorial for Beginners in 13 MINS ! [ FULL GUIDE ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SzttF-qnqsM",
+      "author": "Skills Factory"
+    },
+    {
+      "title": "End Your Song The Right Way // DaVinci Resolve 17 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O8sQ3xx9G3c",
+      "author": "Sebastian Friedrich"
+    },
+    {
+      "title": "DaVinci Resolve 20 for Beginners: CRASH COURSE – Edit Your First Video Step-by-Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fDe7G8Tz6cA",
+      "author": "Jason Yadlovski"
+    },
+    {
+      "title": "3D Cinematic Animation Breakdown from Start to Finish | DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xbhu8l_tH6U",
+      "author": "Zane Hoyer"
+    },
+    {
+      "title": "6 FREE Davinci Resolve Effects I Use On EVERY PROJECT!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B3ya3MNMgLs",
+      "author": "Dunna Did It"
+    },
+    {
+      "title": "Commercial vs. Film Color Grading | Davinci Resolve Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OsKRyMGaY28",
+      "author": "Artlist"
+    },
+    {
+      "title": "NEW to DaVinci Resolve? Color Grading - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YbDRl_xugJo",
+      "author": "Darren Mostyn"
+    },
+    {
+      "title": "How to edit in Davinci Resolve Start to Finish Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XeMbZxgTVps",
+      "author": "That Modern Dude"
+    },
+    {
+      "title": "How I Grade this Ad - MASTERCLASS (UK Broadcast PRO Colorist)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dxL7tclBlnY",
+      "author": "Darren Mostyn"
+    },
+    {
+      "title": "Editing A Documentary - Workflow Organisation & Project Setup in Davinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zA1qaQib4G0",
+      "author": "Joshua Kirk"
+    },
+    {
+      "title": "From Raw Footage to Finished Promo: Full DaVinci Resolve Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yNUnh80TTe8",
+      "author": "Suchin Karanth"
+    },
+    {
+      "title": "How to EDIT GOPRO FOOTAGE in DaVinci Resolve | A START to FINISH GUIDE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8uViY4Aplio",
+      "author": "Great Day For A Hike"
+    },
+    {
+      "title": "How I Edit a Podcast in Davinci Resolve (Start to Finish)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r08M_j39klg",
+      "author": "Joshua McCarty"
+    },
+    {
+      "title": "How to Color Grade like a Pro but I don’t waste your time",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RNwucCAbc-Q",
+      "author": "Andrew"
+    },
+    {
+      "title": "How to Color Grade in DaVinci Resolve for BEGINNERS! (FREE Practice Footage + My Personal Tips!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ROhAr8y1p9Y",
+      "author": "Tushar Chauhan"
+    },
+    {
+      "title": "How To Color Grade Any Videos in DaVinci Resolve ( Start To Finish )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NPHetyaaM5I",
+      "author": "Luca Epifani"
+    },
+    {
+      "title": "DaVinci Resolve 17 Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UguJiz9AYM8",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Learn DaVinci Resolve in JUST 10 MINUTES!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3mo_vgKfYCU",
+      "author": "Casey Faris"
+    },
+    {
+      "title": "Color Grading Made EASY | Davinci Resolve 20 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5y-1u7bd6Rs",
+      "author": "Marc Taraz Steiner"
+    },
+    {
+      "title": "Editing a Gaming Montage From Start to Finish | DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-pc1K3PAoIY",
+      "author": "Fuzzy Tutorials"
+    },
+    {
+      "title": "Emulating 16mm or 35mm Film // Color Grading Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=45z60vnPOBw",
+      "author": "serr"
+    },
+    {
+      "title": "How to Color Grade in DaVinci Resolve for Beginners!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jK_nYq4ZpgY",
+      "author": "Think Media"
+    },
+    {
+      "title": "5 Color Grading Secrets That Make Pro Filmmakers Stand Out",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-k87m157X4I",
+      "author": "Dante Pascarella"
+    },
+    {
+      "title": "DaVinci Resolve 17 New Features Overview - Tutorial | Start to Finish",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uWIwXH8DfdU",
+      "author": "Waqas Qazi"
+    },
+    {
+      "title": "How to Grade S-Log3 in DaVinci Resolve | Sony FX3 Tutorial for CINEMATIC Color! (DOWNLOAD Footage)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=udVtG5jD2H0",
+      "author": "Kyle White"
+    },
+    {
+      "title": "FAST, EASY & FREE! How to Edit a CINEMATIC Video in DaVinci Resolve 19 [Beginners Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sh5MEb5cX1M",
+      "author": "Joris Hermans"
+    },
+    {
+      "title": "DaVinci Resolve for iPad Editing Tutorial (Beginners Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dZPeB0ztjn4",
+      "author": "Collin Michael"
+    },
+    {
+      "title": "The Only Color Grading Guide You Need | DaVinci Resolve for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QK6pAiaiXO4",
+      "author": "Graham Hunt"
+    },
+    {
+      "title": "DaVinci Resolve Music Video Editing | Full Masterclass START TO FINISH",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wVU73cdK4yM",
+      "author": "God_Send MixedMedia"
+    },
+    {
+      "title": "Davinci Resolve 12 Basics Part 5 of 6 Finishing, Aspect Ratios, Sharpening, & Vignettes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MTEKhLBxBtY",
+      "author": "chinfat"
+    },
+    {
+      "title": "Save Hard Drive Space! - DaVinci Resolve 17 Media Management Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eSoNI8bTpFA",
+      "author": "Creative Video Tips"
+    },
+    {
+      "title": "DaVinci Resolve Colour Grading Tutorial (Start to Finish for Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QB_GKc6LqIM",
+      "author": "Ben Claremont"
+    },
+    {
+      "title": "DaVinci Resolve: Beginner's Guide to Video Editing (Start to Finish)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cpN9HFk3ps4",
+      "author": "Jared Mallon"
+    },
+    {
+      "title": "Color Correction in DaVinci Resolve: A Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HbdESEtlKfI",
+      "author": "B&H Photo Video Pro Audio"
+    },
+    {
+      "title": "How to Edit Shorts & Reels in DaVinci Resolve (Start to Finish)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ReYsGTwHHcw",
+      "author": "Think Media"
+    },
+    {
+      "title": "How to edit in Davinci Resolve 16 - Start to Finish Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pzIhX5AoVgU",
+      "author": "That Modern Dude"
+    },
+    {
+      "title": "My Start-to-Finish DaVinci Resolve Quick-Start Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s5P8gKCXRFo",
+      "author": "Joris Hermans"
+    },
+    {
+      "title": "DaVinci Resolve Color Grading for Beginners | FREE COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jvQhY8F30uw",
+      "author": "Envato",
+      "level": 3
+    },
+    {
+      "title": "DaVinci Resolve 17 Color Training - Advanced Color",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zvwmgOeXd28",
+      "author": "Blackmagic Design",
+      "level": 3
+    },
+    {
+      "title": "DaVinci Resolve 17 Color Training - Color Management",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CTAzjAReZvs",
+      "author": "Blackmagic Design",
+      "level": 3
+    },
+    {
+      "title": "DaVinci Resolve 17 Color Training - Delivering Content",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hoAIWys0mCI",
+      "author": "Blackmagic Design",
+      "level": 3
+    },
+    {
+      "title": "DaVinci Resolve 17 Color Training - Introduction to Color",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OrEcXbET1Y4",
+      "author": "Blackmagic Design",
+      "level": 2
+    },
+    {
+      "title": "Lesson 01: Exploring the Interface",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_hmywcneSK4",
+      "author": "Ripple Training",
+      "level": 1
+    },
+    {
+      "title": "Lesson 02: Organizing Your Media",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zfbtdy6Rh5U",
+      "author": "Ripple Training",
+      "level": 1
+    },
+    {
+      "title": "Lesson 04: Primary Color Correction",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bzw9AQSMnH8",
+      "author": "Ripple Training",
+      "level": 2
+    },
+    {
+      "title": "From Start to Finish: Mastering Color Grading in DaVinci Resolve for a Full Scene",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=joJ5_o278PU",
+      "author": "Dunna Did It",
+      "level": 3
+    },
+    {
+      "title": "Cinematic Color Grading Tutorial for Beginners in Davinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WWPzENHUGXk",
+      "author": "Peter Sarellas",
+      "level": 3
+    },
+    {
+      "title": "DaVinci Resolve 17 | A-Z Cinematic Color Grading Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YHuoRohnFWg",
+      "author": "Sidney Baker-Green",
+      "level": 2
+    },
+    {
+      "title": "Master Color Toning in DaVinci Resolve - No LUTs, No Plugins (Color Grading Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6cP_d3vsz1U",
+      "author": "KC ian",
+      "level": 3
+    },
+    {
+      "title": "Beginner's Guide to Colour Grading (DaVinci Resolve Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rPE1AXKGjgM",
+      "author": "Bill Blakely",
+      "level": 3
+    },
+    {
+      "title": "How to Create a Cinematic Film Look in Davinci Resolve | Color Grading #tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t2t0I2FoJAA",
+      "author": "Mediabee Color Lab",
+      "level": 2
+    },
+    {
+      "title": "DaVinci Resolve 17 Edit Training - Introduction to Editing Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fYlwId_z_yU",
+      "author": "Blackmagic Design",
+      "level": 2
+    },
+    {
+      "title": "Lesson 03: Assembling a Movie in Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_QD0Qg-4B9Y",
+      "author": "Ripple Training",
+      "level": 1
+    },
+    {
+      "title": "How to Color Manage using Nodes in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/01/08/color-management-nodes-davinci-resolve/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "DaVinci Resolve 17 Edit Training - Multicam Editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LUqZQAUDtVY",
+      "author": "Blackmagic Design",
+      "level": 2
+    },
+    {
+      "title": "How to Color Grade a Documentary in DaVinci Resolve (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2aEmzuJB-JY",
+      "author": "Dunna Did It",
+      "level": 3
+    },
+    {
+      "title": "Color Grading in DaVinci Resolve: A Workflow Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jkr-CquFbb8",
+      "author": "B&H Photo Video Pro Audio",
+      "level": 3
+    },
+    {
+      "title": "Colour Grading Basics in Davinci Resolve - The one tool you need to master in 2023",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MJ6-CHHFIwg",
+      "author": "Joshua Kirk",
+      "level": 3
+    },
+    {
+      "title": "A New Approach to Grading Color in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/04/01/new-resolve-template-node-graphs-color-grading/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "Should You Use Resolve Color Management or CSTs?",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/10/07/should-you-use-resolve-color-management-or-color-space-transforms-csts/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "When Should You Color Grade in Log vs. Linear?",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/08/05/when-should-you-color-grade-in-log-linear/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "How a Professional Colorist Grades RED Camera Footage in Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/09/04/how-to-color-grade-red-camera-footage/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "How to Fix the Dreaded “Video Look” Using DaVinci Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/05/01/remove-video-look-using-davinci-resolve/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "How to Manage RAW Footage Using Nodes in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/06/03/how-to-manage-raw-footage-using-nodes-in-davinci-resolve/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "Resolve Color Management vs ACES—Which Should You Choose?",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/02/12/davinci-resolve-color-management-vs-aces-which-should-you-choose/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "Grading by Numbers. When to Use Color Scopes (and When Not To)",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/09/18/when-to-use-color-scopes-and-when-not-to/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "ACES 1.3—Fixing Those Color Management Issues",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/06/26/aces-1-3-color-gamut-compression/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "Mixing Frame Rates in DaVinci Resolve – Part 5: Rendering",
+      "type": "Article",
+      "url": "https://blog.frame.io/2019/10/31/mixed-rates-resolve-part-5/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "The Beginner’s Guide to Conforming with DaVinci Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2019/03/29/conforming-with-resolve/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "Why DaVinci Resolve is the Ultimate (Free) Tool to Sync Clips",
+      "type": "Article",
+      "url": "https://blog.frame.io/2017/05/15/sync-clips-in-davinci-resolve/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "The Simple Technique for “Cinematic” Color Saturation in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/04/03/cinematic-color-saturation-resolve-hsv/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "The 5 Most Powerful AI Tools in DaVinci Resolve (and When to Use Them)",
+      "type": "Article",
+      "url": "https://blog.frame.io/2021/09/27/davinci-resolve-ai-tools/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "5 Tips for Getting Perfect Skin Tones in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2020/10/05/skin-tones-in-davinci-resolve/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "The 5 Most Underrated DaVinci Resolve Tools",
+      "type": "Article",
+      "url": "https://blog.frame.io/2019/12/02/5-most-underrated-resolve-tools/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "Insider Tips: Getting Better Results with Resolve’s Qualifier",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/05/15/davinci-resolve-qualifier-color-spaces/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "Insider Tips: Export with Alpha Transparency from Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/09/25/insider-tips-export-with-alpha-davinci-resolve/",
+      "author": "Frame.io",
+      "level": 3
+    },
+    {
+      "title": "Insider Tips: How to Use Resolve’s Object Removal Tool",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/08/28/insider-tips-resolve-object-removal-tool/",
+      "author": "Frame.io",
+      "level": 3
+    }
+  ]
+}

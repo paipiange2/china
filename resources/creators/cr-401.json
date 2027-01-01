@@ -1,0 +1,3790 @@
+{
+  "skill": "AI Influencers & Virtual Avatars",
+  "resources": [
+    {
+      "title": "How to Get Started with Photo Avatars",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/10034438-how-to-get-started-with-photo-avatars",
+      "level": 1
+    },
+    {
+      "title": "Animate Your Avatar from a Photo Using the Single Scene Tool",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/12623520-animate-your-avatar-from-a-photo-using-the-single-scene-tool",
+      "level": 1
+    },
+    {
+      "title": "Digital Twin (Video Avatar): Filming Tips",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/8389138-digital-twin-video-avatar-filming-tips",
+      "level": 1
+    },
+    {
+      "title": "Digital Twin FAQ",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/9380615-digital-twin-faq",
+      "level": 1
+    },
+    {
+      "title": "Create an avatar using photos in HeyGen guide",
+      "type": "Docs",
+      "url": "https://www.heygen.com/academy/avatars/how-to-create-an-avatar-using-image",
+      "level": 1
+    },
+    {
+      "title": "Create a digital twin avatar in HeyGen guide",
+      "type": "Docs",
+      "url": "https://www.heygen.com/academy/avatars/how-to-create-a-digital-twin",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Digital Twin Avatar in HeyGen",
+      "type": "Docs",
+      "url": "https://www.heygen.com/en-ca/academy/avatars/how-to-create-a-digital-twin",
+      "level": 1
+    },
+    {
+      "title": "Create Avatar Looks - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-avatar-looks",
+      "level": 1
+    },
+    {
+      "title": "heygen-avatar - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/skills/heygen-avatar",
+      "level": 1
+    },
+    {
+      "title": "Get Avatar Group - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-avatar-group",
+      "level": 1
+    },
+    {
+      "title": "Photo to Avatar - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/avatar-from-photo",
+      "level": 1
+    },
+    {
+      "title": "Avatar Looks - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/avatar-looks",
+      "level": 1
+    },
+    {
+      "title": "Delete Avatar Group - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/delete-avatar-group",
+      "level": 1
+    },
+    {
+      "title": "Prompt to Avatar - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/avatar-from-prompt",
+      "level": 1
+    },
+    {
+      "title": "Look Packs and Templates - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/avatar-look-packs",
+      "level": 1
+    },
+    {
+      "title": "Digital Twin - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/generate-avatar-video",
+      "level": 1
+    },
+    {
+      "title": "Create Avatar - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/create-avatar",
+      "level": 1
+    },
+    {
+      "title": "Avatar III - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/avatar-iii",
+      "level": 1
+    },
+    {
+      "title": "Avatar Groups - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/avatars",
+      "level": 1
+    },
+    {
+      "title": "List Avatar Looks - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-avatar-looks",
+      "level": 1
+    },
+    {
+      "title": "Photo Avatar - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/photo-avatar",
+      "level": 1
+    },
+    {
+      "title": "Update Avatar Look - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/update-avatar-look",
+      "level": 1
+    },
+    {
+      "title": "Avatar IV - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/avatar-iv",
+      "level": 1
+    },
+    {
+      "title": "Get Avatar Look - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-avatar-look",
+      "level": 1
+    },
+    {
+      "title": "Cinematic Avatar - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/cinematic-avatar",
+      "level": 1
+    },
+    {
+      "title": "List Avatar Groups - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-avatar-groups",
+      "level": 1
+    },
+    {
+      "title": "Create Avatar Consent - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-avatar-consent",
+      "level": 1
+    },
+    {
+      "title": "LiveAvatar - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/live-avatar",
+      "level": 1
+    },
+    {
+      "title": "Avatar V - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/avatar-v",
+      "level": 1
+    },
+    {
+      "title": "Delete Avatar Look - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/delete-avatar-look",
+      "level": 1
+    },
+    {
+      "title": "Avatar Consent - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/avatar-consent",
+      "level": 1
+    },
+    {
+      "title": "Update Avatar Group - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/update-avatar-group",
+      "level": 1
+    },
+    {
+      "title": "mynah",
+      "type": "Repo",
+      "url": "https://github.com/honwee/mynah",
+      "level": 1,
+      "author": "honwee"
+    },
+    {
+      "title": "12GB-Realtime-Live-Avatar",
+      "type": "Repo",
+      "url": "https://github.com/lanjuanAI/12GB-Realtime-Live-Avatar",
+      "level": 1,
+      "author": "lanjuanAI"
+    },
+    {
+      "title": "A Complete Guide to Create an AI Avatar from a Photo",
+      "type": "Article",
+      "url": "https://www.heygen.com/blog/create-ai-avatar-from-photo",
+      "level": 1
+    },
+    {
+      "title": "AI Avatar: Creating Photos, Selecting Locations, and Outfits. Neural Networks Mini-Course for Beg...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AlbclX132hw",
+      "level": 1
+    },
+    {
+      "title": "Create a High Quality Digital Twin Avatar",
+      "type": "Article",
+      "url": "https://www.heygen.com/blog/how-to-create-high-quality-digital-twins",
+      "level": 1
+    },
+    {
+      "title": "Create Cinematic Digital Twin Videos in HeyGen with Seedance 2.0 (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AXNLRW8JnCk",
+      "level": 1
+    },
+    {
+      "title": "How to Create REALISTIC AI Digital Twins with HeyGen Avatar IV (2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PenobO2oP3U",
+      "level": 1
+    },
+    {
+      "title": "Deepbrain AI Avatar Tutorial – Turn Yourself into a Video Avatar (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uI3KvOQeZ94",
+      "level": 1
+    },
+    {
+      "title": "Create your digital twin avatar with HeyGen AI video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qEkcIYJ7VTk",
+      "level": 1
+    },
+    {
+      "title": "ai-avatar-system",
+      "type": "Repo",
+      "url": "https://github.com/PunithVT/ai-avatar-system",
+      "level": 1,
+      "author": "PunithVT"
+    },
+    {
+      "title": "general_digital_human_system",
+      "type": "Repo",
+      "url": "https://github.com/HansonJames/general_digital_human_system",
+      "level": 1,
+      "author": "HansonJames"
+    },
+    {
+      "title": "DHQA-4D: A large-scale dataset and LMM-based metric for dynamic 4D digital human quality assessment",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.03874",
+      "level": 1,
+      "author": "Yunhao Li"
+    },
+    {
+      "title": "How to Build Digital Humans? From Priors to Photorealistic Avatars",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.04341",
+      "level": 1,
+      "author": "Wojciech Zielonka"
+    },
+    {
+      "title": "Leveraging avatar fingerprinting: A multi-generator photorealistic talking-head public database and benchmark",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.26934",
+      "level": 1,
+      "author": "Laura Pedrouzo-Rodriguez"
+    },
+    {
+      "title": "The Impact of Point-Cloud Rendering on User Perceptions of Human- and AI-Controlled Avatar Embodiment",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx8/2945/4359476/11755483.pdf?arnumber=11755483",
+      "level": 1,
+      "author": "Tianyu Song"
+    },
+    {
+      "title": "PanoLAM: Large Avatar Model for Gaussian Full-Head Synthesis from One-shot Unposed Image",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.07552",
+      "level": 1,
+      "author": "Peng Li"
+    },
+    {
+      "title": "HHAvatar: Gaussian Head Avatar With Dynamic Hairs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.03029",
+      "level": 1,
+      "author": "Zhanfeng Liao"
+    },
+    {
+      "title": "GPHM: Gaussian Parametric Head Model for Monocular Head Avatar Reconstruction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.15070",
+      "level": 1,
+      "author": "Yuelang Xu"
+    },
+    {
+      "title": "Linly-Talker",
+      "type": "Repo",
+      "url": "https://github.com/Kedreamix/Linly-Talker",
+      "level": 1,
+      "author": "Kedreamix"
+    },
+    {
+      "title": "AnimatableGaussians",
+      "type": "Repo",
+      "url": "https://github.com/lizhe00/AnimatableGaussians?tab=readme-ov-file",
+      "level": 1
+    },
+    {
+      "title": "audio2photoreal",
+      "type": "Repo",
+      "url": "https://github.com/facebookresearch/audio2photoreal/",
+      "level": 1
+    },
+    {
+      "title": "style_avatar",
+      "type": "Repo",
+      "url": "https://github.com/wuhaozhe/style_avatar",
+      "level": 1
+    },
+    {
+      "title": "ZeroAvatar: Zero-shot 3D Avatar Generation from a Single Image.",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.16411",
+      "level": 1
+    },
+    {
+      "title": "AvatarVerse: High-quality & Stable 3D Avatar Creation from Text and Pose",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.03610",
+      "level": 1
+    },
+    {
+      "title": "AvatarBooth: High-Quality and Customizable 3D Human Avatar Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2306.09864",
+      "level": 1
+    },
+    {
+      "title": "arXiv",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.11461",
+      "level": 1
+    },
+    {
+      "title": "TADA! Text to Animatable Digital Avatars",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.10899",
+      "level": 1
+    },
+    {
+      "title": "Vid2Avatar: 3D Avatar Reconstruction From Videos in the Wild via Self-Supervised Scene Decomposition",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2302.11566",
+      "level": 1
+    },
+    {
+      "title": "DreamAvatar: Text-and-Shape Guided 3D Human Avatar Generation via Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2304.00916",
+      "level": 1
+    },
+    {
+      "title": "Dancing Avatar: Pose and Text-Guided Human Motion Videos Synthesis with Image Diffusion Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.07749",
+      "level": 1
+    },
+    {
+      "title": "Avatar & Voice FAQ: Troubleshooting, Best Practices, and Credits",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/15544929-avatar-voice-faq-troubleshooting-best-practices-and-credits",
+      "level": 2
+    },
+    {
+      "title": "How to Use Mirror Voice and Direct Voice",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/11408956-how-to-use-mirror-voice-and-direct-voice",
+      "level": 2
+    },
+    {
+      "title": "HeyGen Avatar IV Complete Guide!",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/11269603-heygen-avatar-iv-complete-guide",
+      "level": 2
+    },
+    {
+      "title": "Avatar IV - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://www.heygen.com/docs/avatar-iv",
+      "level": 2
+    },
+    {
+      "title": "Get AI Clipping",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-ai-clipping",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "AI clipping",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/ai-clipping",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Assets Overview",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/assets",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "HeyGen Studio",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/studio-videos",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create AI Clipping",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-ai-clipping",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Batch Asset Uploads",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/batch-assets",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Abort Asset Upload Parts",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/abort-asset-upload-parts",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "GitHub - CloudEngineHub/EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
+      "type": "Repo",
+      "url": "https://github.com/CloudEngineHub/EchoMimic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - Guohanzhong/EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
+      "type": "Repo",
+      "url": "https://github.com/Guohanzhong/EchoMimic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - ironminddr/ai-influencer-generator: Create and customize your AI influencer open-source",
+      "type": "Repo",
+      "url": "https://github.com/ironminddr/ai-influencer-generator",
+      "level": 2
+    },
+    {
+      "title": "GitHub - louistaii/AI-Influencer: Creating lifelike influencers using AI image generation",
+      "type": "Repo",
+      "url": "https://github.com/louistaii/AI-Influencer",
+      "level": 2
+    },
+    {
+      "title": "GitHub - kavyabarnadhya/ai-influencer",
+      "type": "Repo",
+      "url": "https://github.com/kavyabarnadhya/ai-influencer",
+      "level": 2
+    },
+    {
+      "title": "Video to Avatar - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/avatar-from-video",
+      "level": 2
+    },
+    {
+      "title": "How to Get Started with Voices",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/9834925-how-to-get-started-with-voices",
+      "level": 2
+    },
+    {
+      "title": "Advance Voice Settings",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/16139180-advance-voice-settings",
+      "level": 2
+    },
+    {
+      "title": "Upload Asset",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/upload-asset",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Asset",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-asset",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Complete Asset Upload Batch",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/complete-asset-upload-batch",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "List Uploaded Asset Parts",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-uploaded-asset-parts",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Delete Asset",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/delete-asset",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Asset Upload Part URLs",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-asset-upload-part-urls",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "List AI Clipping",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-ai-clipping",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Simple Upload",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/upload-assets",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create Asset Upload Batch",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-asset-upload-batch",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Asset Batch",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-asset-batch",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Complete Asset Upload",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/complete-asset-upload",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Bulk Asset Statuses",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/bulk-asset-statuses",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create Asset Upload",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-asset-upload",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "GitHub - TheLocalLab/LivePortrait-GradioColab: A Colab for the Live Portrait repository that runs the gradio app.",
+      "type": "Repo",
+      "url": "https://github.com/TheLocalLab/LivePortrait-GradioColab",
+      "level": 2
+    },
+    {
+      "title": "GitHub - jingconan/EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
+      "type": "Repo",
+      "url": "https://github.com/jingconan/EchoMimic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - skytodmoon/EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
+      "type": "Repo",
+      "url": "https://github.com/skytodmoon/EchoMimic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - dht-hedaihua/EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
+      "type": "Repo",
+      "url": "https://github.com/dht-hedaihua/EchoMimic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - vltmedia/EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
+      "type": "Repo",
+      "url": "https://github.com/vltmedia/EchoMimic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - antgroup/echomimic: [AAAI 2025] EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
+      "type": "Repo",
+      "url": "https://github.com/antgroup/echomimic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - river3966/EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
+      "type": "Repo",
+      "url": "https://github.com/river3966/EchoMimic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - brandonforster-dell/EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
+      "type": "Repo",
+      "url": "https://github.com/brandonforster-dell/EchoMimic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - sitexa/EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning",
+      "type": "Repo",
+      "url": "https://github.com/sitexa/EchoMimic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - VirajParab/hallo-3d-face-talk: Hallo: Hierarchical Audio-Driven Visual Synthesis for Portrait Image Animation",
+      "type": "Repo",
+      "url": "https://github.com/VirajParab/hallo-3d-face-talk",
+      "level": 2
+    },
+    {
+      "title": "GitHub - SamurAIGPT/AI-Influencer-Generator: Create and customize your AI influencer open-source",
+      "type": "Repo",
+      "url": "https://github.com/samuraigpt/ai-influencer-generator",
+      "level": 2
+    },
+    {
+      "title": "Voice in avatar videos - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voice-in-avatar-videos",
+      "level": 2
+    },
+    {
+      "title": "Create Avatar 6 Video - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-avatar-6-video",
+      "level": 2
+    },
+    {
+      "title": "ai-avatar-skill",
+      "type": "Repo",
+      "url": "https://github.com/feicaiclub/ai-avatar-skill",
+      "level": 2,
+      "author": "feicaiclub"
+    },
+    {
+      "title": "ai-avatar-video",
+      "type": "Repo",
+      "url": "https://github.com/creatify-ai/ai-avatar-video",
+      "level": 2,
+      "author": "creatify-ai"
+    },
+    {
+      "title": "ltx2-greenscreen-avatar-ic-lora-vertical-v1",
+      "type": "Tool",
+      "url": "https://huggingface.co/OmerHagage/ltx2-greenscreen-avatar-ic-lora-vertical-v1",
+      "level": 2,
+      "author": "OmerHagage"
+    },
+    {
+      "title": "Chanjing-Avatar",
+      "type": "Repo",
+      "url": "https://github.com/chanjing-ai/Chanjing-Avatar",
+      "level": 2,
+      "author": "chanjing-ai"
+    },
+    {
+      "title": "ai-avatar-video-generation-system",
+      "type": "Repo",
+      "url": "https://github.com/Awaisali36/ai-avatar-video-generation-system",
+      "level": 2,
+      "author": "Awaisali36"
+    },
+    {
+      "title": "avatarChat",
+      "type": "Repo",
+      "url": "https://github.com/adimpactcode/avatarChat",
+      "level": 2,
+      "author": "adimpactcode"
+    },
+    {
+      "title": "avatar-renderer-mcp",
+      "type": "Repo",
+      "url": "https://github.com/ruslanmv/avatar-renderer-mcp",
+      "level": 2,
+      "author": "ruslanmv"
+    },
+    {
+      "title": "How to Create An AI Influencer: A Complete Guide",
+      "type": "Article",
+      "url": "https://www.heygen.com/blog/how-to-create-an-ai-influencer",
+      "level": 2
+    },
+    {
+      "title": "FREE Course: Create Your AI Virtual Influencer (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5MlDpHM5MrI",
+      "level": 2
+    },
+    {
+      "title": "I created a virtual influencer and it already has content.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UiJBY8R7Y9M",
+      "level": 2
+    },
+    {
+      "title": "How to Create an AI Influencer with 🍌 Nano Banana 🍌",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=957AZ0TN7n8",
+      "level": 2
+    },
+    {
+      "title": "How to Make an AI Influencer in 5 Minutes | FULL TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hSF89UKBbY8",
+      "level": 2
+    },
+    {
+      "title": "Create a Unique AI Influencer & Bring It to Life",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4Ah5OkXZo9A",
+      "level": 2
+    },
+    {
+      "title": "Duix-Avatar",
+      "type": "Repo",
+      "url": "https://github.com/duixcom/Duix-Avatar",
+      "level": 2,
+      "author": "duixcom"
+    },
+    {
+      "title": "ComfyUI-IF_MemoAvatar",
+      "type": "Repo",
+      "url": "https://github.com/if-ai/ComfyUI-IF_MemoAvatar",
+      "level": 2,
+      "author": "if-ai"
+    },
+    {
+      "title": "awesome-avatar-plaza",
+      "type": "Repo",
+      "url": "https://github.com/metame-ai/awesome-avatar-plaza",
+      "level": 2,
+      "author": "metame-ai"
+    },
+    {
+      "title": "AI-Agent-Digital-Human",
+      "type": "Repo",
+      "url": "https://github.com/Haohao-end/AI-Agent-Digital-Human",
+      "level": 2,
+      "author": "Haohao-end"
+    },
+    {
+      "title": "talking-avatar-with-ai",
+      "type": "Repo",
+      "url": "https://github.com/asanchezyali/talking-avatar-with-ai",
+      "level": 2,
+      "author": "asanchezyali"
+    },
+    {
+      "title": "GaussianAvatar: Towards Realistic Human Avatar Modeling from a Single Video via Animatable 3D Gaussians",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.02134",
+      "level": 2
+    },
+    {
+      "title": "Relightable and Animatable Neural Avatar from Sparse-View Video",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.07903",
+      "level": 2
+    },
+    {
+      "title": "GitHub - TMElyralab/MuseTalk: MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting",
+      "type": "Repo",
+      "url": "https://github.com/TMElyralab/MuseTalk",
+      "level": 3
+    },
+    {
+      "title": "GitHub - Rudrabha/Wav2Lip: This repository contains the codes of \"A Lip Sync Expert Is All You Need for Speech to Lip Generation In the Wild\", published at ACM Multimedia 2020. For HD commercial model, please try out Sync Labs",
+      "type": "Repo",
+      "url": "https://github.com/Rudrabha/Wav2Lip",
+      "level": 3
+    },
+    {
+      "title": "GitHub - KlingAIResearch/LivePortrait: Bring portraits to life!",
+      "type": "Repo",
+      "url": "https://github.com/KlingAIResearch/LivePortrait",
+      "level": 3
+    },
+    {
+      "title": "Audio to Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/audio-to-video",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Video Translations",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/batch-video-translations",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Videos",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/batch-videos",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create or Retrain an Audio Voice",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-or-retrain-an-audio-voice",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create Video Translation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-video-translation",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Decision from audio",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/models/decision/audio",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "ai-talking-head-edit",
+      "type": "Repo",
+      "url": "https://github.com/moluyao/ai-talking-head-edit",
+      "level": 3,
+      "author": "moluyao"
+    },
+    {
+      "title": "talking-head-script-skill",
+      "type": "Repo",
+      "url": "https://github.com/anvilreason/talking-head-script-skill",
+      "level": 3,
+      "author": "anvilreason"
+    },
+    {
+      "title": "aigent-talking-head",
+      "type": "Repo",
+      "url": "https://github.com/wrg32786/aigent-talking-head",
+      "level": 3,
+      "author": "wrg32786"
+    },
+    {
+      "title": "AI Influencer Generator : Create a Consistent Persona",
+      "type": "Article",
+      "url": "https://www.heygen.com/avatars/ai-influencer-generator",
+      "level": 3
+    },
+    {
+      "title": "how I create a consistent AI influencer like Aitana Lopez from scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RF73VTAJhl0",
+      "level": 3
+    },
+    {
+      "title": "How to Create an AI Influencer (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hcg9cEzNDGE",
+      "level": 3
+    },
+    {
+      "title": "video-retalking",
+      "type": "Repo",
+      "url": "https://github.com/OpenTalker/video-retalking",
+      "level": 3
+    },
+    {
+      "title": "Edit Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/edit-video",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Image to Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/image-to-video",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Decision from video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/models/decision/video",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "HeyGen Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/models/heygen-video",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "HeyGen Voice",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/models/heygen-voice",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Bulk Video Statuses",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/bulk-video-statuses",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Bulk Video Translation Statuses",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/bulk-video-translation-statuses",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create Avatar",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-avatar",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create HeyGen Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-heygen-video",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create Template from Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-template-from-video",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-video",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create Video Batch",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-video-batch",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create Video Translation Batch",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-video-translation-batch",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Generate Video from Proofread",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/generate-video-from-proofread",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get an Audio Voice",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-an-audio-voice",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get HeyGen Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-heygen-video",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-video",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Video Batch",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-video-batch",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Video Scenes",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-video-scenes",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Video Translation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-video-translation",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Video Translation Batch",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-video-translation-batch",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Video Voice Capabilities",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-video-voice-capabilities",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "List Audio Voice Languages",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-audio-voice-languages",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "List Audio Voices",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-audio-voices",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "List Session Videos",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-session-videos",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "List Video Translations",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-video-translations",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "List Videos",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-videos",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Update Video Translation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/update-video-translation",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Transparent Background Videos",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/transparent-background-videos",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Prompt to Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/video-agent",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Video Details",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/video-details",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Video Translation - Speed",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/video-translate",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Video Translation - Precision",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/video-translation-precision",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Instant Voice Clone",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voices/heygen-voice-instant-clone",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Voices",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voices/overview",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Professional Voice Clone",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voices/professional-voice-clone",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Delete Video Translation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/delete-video-translation",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Text to Speech",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voices/heygen-voice-speech",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Text to Speech Audio Tags",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voices/heygen-voice-audio-tags",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Speech to Speech",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voices/speech-to-speech",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Pronunciation",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voices/heygen-voice-pronunciation",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Similarity",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voices/heygen-voice-similarity",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Download Speech Audio Again",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/download-speech-audio-again",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Delete an Audio Voice",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/delete-an-audio-voice",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Expressiveness Boost",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voices/heygen-voice-expressiveness-boost",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Search audio (music or sound effects)",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/search-audio-music-or-sound-effects",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Adaptive Image",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/voices/heygen-voice-adaptive-image",
+      "level": 3,
+      "author": "HeyGen"
+    },
+    {
+      "title": "AI Influencer Workflow: Consistent Characters, Video Demos (Prism + Fanvue Walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wl4BVYjLgFs",
+      "level": 3
+    },
+    {
+      "title": "A Survey of Talking Head Synthesis Techniques: Portrait Generation, Driving Mechanisms, and Editing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.10553",
+      "level": 3,
+      "author": "Ming Meng"
+    },
+    {
+      "title": "EDTalk++: Full Disentanglement for Controllable Talking Head Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.13442",
+      "level": 3,
+      "author": "Shuai Tan"
+    },
+    {
+      "title": "LES-Talker: Fine-Grained Emotion Editing for Talking Head Generation in Linear Emotion Space",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.09268",
+      "level": 3,
+      "author": "Guanwen Feng"
+    },
+    {
+      "title": "RSATalker: Realistic Socially-Aware Talking Head Generation for Multi-Turn Conversation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.10606",
+      "level": 3,
+      "author": "Peng Chen"
+    },
+    {
+      "title": "EMOdiffhead: Continuously Emotional Control in Talking Head Generation via Diffusion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.07255",
+      "level": 3,
+      "author": "Jian Zhang"
+    },
+    {
+      "title": "Exploring Talking Head Models with Adjacent Frame Prior for Speech-Preserving Facial Expression Manipulation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.12876",
+      "level": 3,
+      "author": "Zhenxuan Lu"
+    },
+    {
+      "title": "AI killed the Video Star. Audio-Driven Diffusion Model for Expressive Talking Head Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.22488",
+      "level": 3,
+      "author": "Baptiste Chopin"
+    },
+    {
+      "title": "Talking slide avatars: Open-source multimodal communication approach for teaching",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.23703",
+      "level": 3,
+      "author": "Xinxing Wu"
+    },
+    {
+      "title": "awesome-ai-talking-heads",
+      "type": "Repo",
+      "url": "https://github.com/Curated-Awesome-Lists/awesome-ai-talking-heads",
+      "level": 3,
+      "author": "Curated-Awesome-Lists"
+    },
+    {
+      "title": "SyncTalk++: High-Fidelity and Efficient Synchronized Talking Heads Synthesis Using Gaussian Splatting",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.14742",
+      "level": 3,
+      "author": "Ziqiao Peng"
+    },
+    {
+      "title": "hallo",
+      "type": "Repo",
+      "url": "https://github.com/fudan-generative-vision/hallo",
+      "level": 3
+    },
+    {
+      "title": "unsupervised-volumetric-animation",
+      "type": "Repo",
+      "url": "https://github.com/snap-research/unsupervised-volumetric-animation",
+      "level": 3
+    },
+    {
+      "title": "OSM-Net: One-to-Many One-Shot Talking Head Generation With Spontaneous Head Motions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.16148",
+      "level": 3,
+      "author": "Jin Liu"
+    },
+    {
+      "title": "LPIPS-AttnWav2Lip: Generic audio-driven lip synchronization for talking head generation in the wild",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.00189",
+      "level": 3,
+      "author": "Z.H. Chen"
+    },
+    {
+      "title": "Articulated-Animation CVPR'21",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2104.11280",
+      "level": 3
+    },
+    {
+      "title": "EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.08136",
+      "level": 3
+    },
+    {
+      "title": "3D-SGAN ECCV'22",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2112.01422",
+      "level": 3
+    },
+    {
+      "title": "Monkey-Net CVPR'19",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1812.08861",
+      "level": 3
+    },
+    {
+      "title": "DaGAN++: Depth-Aware Generative Adversarial Network for Talking Head Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.06225",
+      "level": 3,
+      "author": "Fa-Ting Hong"
+    },
+    {
+      "title": "LiveAvatar FAQ",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/12758866-liveavatar-faq",
+      "level": 4
+    },
+    {
+      "title": "How to Get Started with LiveAvatar",
+      "type": "Docs",
+      "url": "https://help.heygen.com/en/articles/10035615-how-to-get-started-with-liveavatar",
+      "level": 4
+    },
+    {
+      "title": "Delete Proofread Session",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/delete-proofread-session",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Delete Video",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/delete-video",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Interactive Sessions",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/interactive-sessions",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Create Proofread Session",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/create-proofread-session",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "For AI Agents",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/for-ai-agents",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "GitHub - Maximus1220/consistent_ai_character: Creating a Consistent AI Character (LoRa)",
+      "type": "Repo",
+      "url": "https://github.com/Maximus1220/consistent_ai_character",
+      "level": 4
+    },
+    {
+      "title": "GitHub - SongwuJob/simple-SD-trainer: Record some basic training on the stable diffusion series, including Lora, Controlnet, IP-adapter, and a bit of fun AIGC play!",
+      "type": "Repo",
+      "url": "https://github.com/SongwuJob/simple-SD-trainer",
+      "level": 4
+    },
+    {
+      "title": "GitHub - aufome/art-lora: A custom LoRA model on Stable Diffusion v1.5. It enables high-fidelity generation of personalized AI avatars from a small set of custom images.",
+      "type": "Repo",
+      "url": "https://github.com/aufome/art-lora",
+      "level": 4
+    },
+    {
+      "title": "THEval. Evaluation Framework for Talking Head Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.04520",
+      "level": 4,
+      "author": "Nabyl Quignon"
+    },
+    {
+      "title": "Avatar Forcing: Real-Time Interactive Head Avatar Generation for Natural Conversation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.00664",
+      "level": 4,
+      "author": "Taekyung Ki"
+    },
+    {
+      "title": "Splat-Portrait: Generalizing Talking Heads with Gaussian Splatting",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.18633",
+      "level": 4,
+      "author": "Tong Shi"
+    },
+    {
+      "title": "DyStream: Streaming Dyadic Talking Heads Generation via Flow Matching-based Autoregressive Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.24408",
+      "level": 4,
+      "author": "Bohong Chen"
+    },
+    {
+      "title": "SentiAvatar: Towards Expressive and Interactive Digital Humans",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.02908",
+      "level": 4,
+      "author": "Chuhao Jin"
+    },
+    {
+      "title": "Hallo-Live: Real-Time Streaming Joint Audio-Video Avatar Generation with Asynchronous Dual-Stream and Human-Centric Preference Distillation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.23632",
+      "level": 4,
+      "author": "Chunyu Li"
+    },
+    {
+      "title": "Monitor Webhook Deliveries",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/webhook-deliveries",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Proofread Session",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-proofread-session",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "List Webhook Deliveries",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-webhook-deliveries",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Stream Speech",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/stream-speech",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "List Proofread Sessions",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/list-proofread-sessions",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Get Session Resource",
+      "type": "Docs",
+      "url": "https://developers.heygen.com/docs/reference/get-session-resource",
+      "level": 4,
+      "author": "HeyGen"
+    },
+    {
+      "title": "GitHub - locraftapp/locavatar: Real-time local AI avatars, powered by Vidu S3/ SenseNova-Realita (H3)/Pi H3. Runs on your device. Supports Linux, Windows, and macOS.",
+      "type": "Repo",
+      "url": "https://github.com/locraftapp/locavatar",
+      "level": 4
+    },
+    {
+      "title": "GitHub - metrosir/consistent-ai-character-prompts: Free prompt library for consistent AI virtual influencers & AI models — same character across scenes. Live demo: picovix.app/showcase",
+      "type": "Repo",
+      "url": "https://github.com/metrosir/consistent-ai-character-prompts",
+      "level": 4
+    },
+    {
+      "title": "LiveAvatar",
+      "type": "Repo",
+      "url": "https://github.com/TigerHH6866/LiveAvatar",
+      "level": 4,
+      "author": "TigerHH6866"
+    },
+    {
+      "title": "Build a Real-Time AI Avatar That Guides Users Through Your App (Synthesia Interactive API Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cvTHpjLwPdM",
+      "level": 4
+    },
+    {
+      "title": "Real time AI avatar use cases inside HeyGen",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HwPyAA2sGtk",
+      "level": 4
+    },
+    {
+      "title": "Real-time AI avatars are finally here (and they're easy to build)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=07nyP8nYzg0",
+      "level": 4
+    },
+    {
+      "title": "Build a Real-Time AI Avatar with Gemini 4 + LiveKit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-bL153t2U1M",
+      "level": 4
+    },
+    {
+      "title": "How the HeyGen real time AI avatar works",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QdxSZMbiT1o",
+      "level": 4
+    },
+    {
+      "title": "Build a Real-Time AI Avatar That Guides Users Through Your App (Synthesia Interactive API Tutorial) — Views, Growth & Performance Stats | ReYouTube",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?",
+      "level": 4
+    },
+    {
+      "title": "CONSISTENT CHARACTER: AI Social Media Influencer / NO LORA / Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H6HuE9RHuNs",
+      "level": 4
+    },
+    {
+      "title": "Make Consistent Character LoRAs for WAN 2.1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HqAKGIr4Uv4",
+      "level": 4
+    },
+    {
+      "title": "Duix-Mobile",
+      "type": "Repo",
+      "url": "https://github.com/duixcom/Duix-Mobile",
+      "level": 4,
+      "author": "duixcom"
+    },
+    {
+      "title": "AsymTalker: Identity-Consistent Long-Term Talking Head Generation via Asymmetric Distillation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.02948",
+      "level": 4,
+      "author": "Yuxin Lu"
+    },
+    {
+      "title": "LeapTalk: Breaking the Latency-Quality Trade-off in Talking Head Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.00079",
+      "level": 4,
+      "author": "Rongxiang Zhang"
+    },
+    {
+      "title": "EditYourself: Audio-Driven Generation and Manipulation of Talking Head Videos with Diffusion Transformers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.22127",
+      "level": 4,
+      "author": "John Flynn"
+    },
+    {
+      "title": "EmoTaG: Emotion-Aware Talking Head Synthesis on Gaussian Splatting with Few-Shot Personalization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.21332",
+      "level": 4,
+      "author": "Haolan Xu"
+    },
+    {
+      "title": "MegaAvatar: Controllable Talking Avatar Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.39273",
+      "level": 4,
+      "author": "Junyao Gao"
+    },
+    {
+      "title": "From Blurry to Believable: Enhancing Low-quality Talking Heads with 3D Generative Priors",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.06122",
+      "level": 4,
+      "author": "Ding-Jiun Huang"
+    },
+    {
+      "title": "Super Star: Towards Streaming Real-time Interactive Agents for Digital Humans",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2608.24909",
+      "level": 4,
+      "author": "Wentao Jiang"
+    },
+    {
+      "title": "Perceptually Accurate 3D Talking Head Generation: New Definitions, Speech-Mesh Representation, and Evaluation Metrics",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.20308",
+      "level": 4,
+      "author": "Lee Chae-Yeon"
+    },
+    {
+      "title": "TalkVid: A Large-Scale Diversified Dataset for Audio-Driven Talking Head Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.13618",
+      "level": 4,
+      "author": "Shunian Chen"
+    },
+    {
+      "title": "PSAvatar: A Point-Based Shape Model for Real-Time Head Avatar Animation With 3D Gaussian Splatting",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.12900",
+      "level": 4,
+      "author": "Zhongyuan Zhao"
+    },
+    {
+      "title": "One-shot Compositional 3D Head Avatars with Deformable Hair",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.14782",
+      "level": 4,
+      "author": "Yuan Sun"
+    },
+    {
+      "title": "MoDA: Multi-modal Diffusion Architecture for Talking Head Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.03256",
+      "level": 4,
+      "author": "Xinyang Li"
+    },
+    {
+      "title": "Think-Before-Draw: Decomposing Emotion Semantics & Fine-Grained Controllable Expressive Talking Head Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.12761",
+      "level": 4,
+      "author": "Hanlei Shi"
+    },
+    {
+      "title": "Audio-visual Controlled Video Diffusion with Masked Selective State Spaces Modeling for Natural Talking Head Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.02542",
+      "level": 4,
+      "author": "Fa-Ting Hong"
+    },
+    {
+      "title": "MoDiT: Learning Highly Consistent 3D Motion Coefficients with Diffusion Transformer for Talking Head Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.05092",
+      "level": 4,
+      "author": "Yucheng Wang"
+    },
+    {
+      "title": "EAI-Avatar: Emotion-Aware Interactive Talking Head Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.18337",
+      "level": 4,
+      "author": "Haijie Yang"
+    },
+    {
+      "title": "Lightning Fast Caching-based Parallel Denoising Prediction for Accelerating Talking Head Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.00052",
+      "level": 4,
+      "author": "Jianzhi Long"
+    },
+    {
+      "title": "OmniTalker: Real-Time Text-Driven Talking Head Generation with In-Context Audio-Visual Style Replication",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.02433",
+      "level": 4,
+      "author": "Zhongjian Wang"
+    },
+    {
+      "title": "EGSTalker: Real-Time Audio-Driven Talking Head Generation with Efficient Gaussian Deformation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.08587",
+      "level": 4,
+      "author": "Tianheng Zhu"
+    },
+    {
+      "title": "ConsistTalk: Intensity Controllable Temporally Consistent Talking Head Generation with Diffusion Noise Search",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.06833",
+      "level": 4,
+      "author": "Zhenjie Liu"
+    },
+    {
+      "title": "DualTalk: Dual-Speaker Interaction for 3D Talking Head Conversations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.18096",
+      "level": 4,
+      "author": "Ziqiao Peng"
+    },
+    {
+      "title": "EmoDiffTalk:Emotion-aware Diffusion for Editable 3D Gaussian Talking Head",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.05991",
+      "level": 4,
+      "author": "Chang Liu"
+    },
+    {
+      "title": "IM-Portrait: Learning 3D-aware Video Diffusion for Photorealistic Talking Heads from Monocular Videos",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.19165",
+      "level": 4,
+      "author": "Yuan Li"
+    },
+    {
+      "title": "Soul: Breathe Life into Digital Human for High-fidelity Long-term Multimodal Animation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.13495",
+      "level": 4,
+      "author": "Jiangning Zhang"
+    },
+    {
+      "title": "Hi-Reco: High-Fidelity Real-Time Conversational Digital Humans",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.12662",
+      "level": 4,
+      "author": "Hongbin Huang"
+    },
+    {
+      "title": "Live Avatar: Streaming Real-time Audio-Driven Avatar Generation with Infinite Length",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.04677",
+      "level": 4,
+      "author": "Yubo Huang"
+    },
+    {
+      "title": "SmartAvatar: Text- and Image-Guided Human Avatar Generation with VLM AI Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.04606",
+      "level": 4,
+      "author": "Alexander Huang-Menders"
+    },
+    {
+      "title": "FaceCraft4D: Animated 3D Facial Avatar Generation from a Single Image",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.15179",
+      "level": 4,
+      "author": "Fei Yin"
+    },
+    {
+      "title": "Disentangled Clothed Avatar Generation with Layered Representation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.04631",
+      "level": 4,
+      "author": "Weitian Zhang"
+    },
+    {
+      "title": "MultiTalk: Enhancing 3D Talking Head Generation Across Languages with Multilingual Video Dataset",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.14272",
+      "level": 4,
+      "author": "Kim Sung-Bin"
+    },
+    {
+      "title": "DAWN: Dynamic Frame Avatar with Non-autoregressive Diffusion Framework for Talking Head Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.13726",
+      "level": 4,
+      "author": "Hanbo Cheng"
+    },
+    {
+      "title": "GaussianHead: High-Fidelity Head Avatars With Learnable Gaussian Derivation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.01632",
+      "level": 4,
+      "author": "Jie Wang"
+    },
+    {
+      "title": "FD2Talk: Towards Generalized Talking Head Generation with Facial Decoupled Diffusion Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.09384",
+      "level": 4,
+      "author": "Ziyu Yao"
+    },
+    {
+      "title": "PoseTalk: Text-and-Audio-based Pose Control and Motion Refinement for One-Shot Talking Head Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.02657",
+      "level": 4,
+      "author": "Jun Ling"
+    },
+    {
+      "title": "StyleTalker: One-shot Style-based Audio-driven Talking Head Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2208.10922",
+      "level": 4,
+      "author": "Dongchan Min"
+    },
+    {
+      "title": "SVP: Style-Enhanced Vivid Portrait Talking Head Diffusion Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.03270",
+      "level": 4,
+      "author": "Weipeng Tan"
+    },
+    {
+      "title": "EDTalk: Efficient Disentanglement for Emotional Talking Head Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.01647",
+      "level": 4,
+      "author": "Shuai Tan"
+    },
+    {
+      "title": "ConsistentAvatar: Learning to Diffuse Fully Consistent Talking Head Avatar with Temporal Guidance",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.15436",
+      "level": 4,
+      "author": "Haijie Yang"
+    },
+    {
+      "title": "EmoVOCA: Speech-Driven Emotional 3D Talking Heads",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.12886",
+      "level": 4,
+      "author": "Federico Nocentini"
+    },
+    {
+      "title": "Ditto: Motion-Space Diffusion for Controllable Realtime Talking Head Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.19509",
+      "level": 4,
+      "author": "Tianqi Li"
+    },
+    {
+      "title": "ScanTalk: 3D Talking Heads from Unregistered Scans",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.10942",
+      "level": 4,
+      "author": "Federico Nocentini"
+    },
+    {
+      "title": "THQA: A Perceptual Quality Assessment Database for Talking Heads",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.09003",
+      "level": 4,
+      "author": "Yingjie Zhou"
+    },
+    {
+      "title": "Instant 3D Human Avatar Generation using Image Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.07516",
+      "level": 4,
+      "author": "Nikos Kolotouros"
+    },
+    {
+      "title": "MagicMirror: Fast and High-Quality Avatar Generation with a Constrained Search Space",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.01296",
+      "level": 4,
+      "author": "Armand Comas-Massagué"
+    },
+    {
+      "title": "Text2Avatar: Text to 3D Human Avatar Generation with Codebook-Driven Body Controllable Attribute",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.00711",
+      "level": 4,
+      "author": "Chaoqun Gong"
+    },
+    {
+      "title": "Audio-driven High-resolution Seamless Talking Head Video Editing via StyleGAN",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.05577",
+      "level": 4,
+      "author": "Jiacheng Su"
+    },
+    {
+      "title": "Jump Cut Smoothing for Talking Heads",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.04718",
+      "level": 4,
+      "author": "Xiaojuan Wang"
+    },
+    {
+      "title": "TalkingGaussian: Structure-Persistent 3D Talking Head Synthesis via Gaussian Splatting",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2404.15264",
+      "level": 4,
+      "author": "Jiahe Li"
+    },
+    {
+      "title": "Talking Head Generation with Probabilistic Audio-to-Visual Diffusion Priors",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2212.04248",
+      "level": 4,
+      "author": "Zhentao Yu"
+    },
+    {
+      "title": "StyleTalk: One-shot Talking Head Generation with Controllable Speaking Styles",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2301.01081",
+      "level": 4,
+      "author": "Yifeng Ma"
+    },
+    {
+      "title": "DreamTalk: When Expressive Talking Head Generation Meets Diffusion Probabilistic Models",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2312.09767",
+      "level": 4,
+      "author": "Yifeng Ma"
+    },
+    {
+      "title": "LaughTalk: Expressive 3D Talking Head Generation with Laughter",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.00994",
+      "level": 4,
+      "author": "Kim Sung-Bin"
+    },
+    {
+      "title": "VividTalk: One-Shot Audio-Driven Talking Head Generation Based on 3D Hybrid Prior",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.01841",
+      "level": 4,
+      "author": "Xusen Sun"
+    },
+    {
+      "title": "Depth-Aware Generative Adversarial Network for Talking Head Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2203.06605",
+      "level": 4,
+      "author": "Fa-Ting Hong"
+    },
+    {
+      "title": "Implicit Identity Representation Conditioned Memory Compensation Network for Talking Head video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.09906",
+      "level": 4,
+      "author": "Fa-Ting Hong"
+    },
+    {
+      "title": "VideoReTalking: Audio-based Lip Synchronization for Talking Head Video Editing In the Wild",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2211.14758",
+      "level": 4,
+      "author": "Kun Cheng"
+    },
+    {
+      "title": "Expressive Talking Head Video Encoding in StyleGAN2 Latent-Space",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2203.14512",
+      "level": 4,
+      "author": "Trevine Oorloff"
+    },
+    {
+      "title": "SyncTalk: The Devil is in the Synchronization for Talking Head Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.17590",
+      "level": 4,
+      "author": "Ziqiao Peng"
+    },
+    {
+      "title": "Few-Shot Adversarial Learning of Realistic Neural Talking Head Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1905.08233",
+      "level": 4,
+      "author": "Egor Zakharov"
+    },
+    {
+      "title": "SEEAvatar: Photorealistic Text-to-3D Avatar Generation with Constrained Geometry and Appearance",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.08889",
+      "level": 4,
+      "author": "Yuanyou Xu"
+    },
+    {
+      "title": "Text2Control3D: Controllable 3D Avatar Generation in Neural Radiance Fields using Geometry-Guided Text-to-Image Diffusion Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.03550",
+      "level": 4,
+      "author": "Sungwon Hwang"
+    },
+    {
+      "title": "Progressive Disentangled Representation Learning for Fine-Grained Controllable Talking Head Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2211.14506",
+      "level": 4,
+      "author": "Duomin Wang"
+    },
+    {
+      "title": "GestSync: Determining who is speaking without a talking head",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2310.05304",
+      "level": 4,
+      "author": "Sindhu B Hegde"
+    },
+    {
+      "title": "Disentangled Clothed Avatar Generation from Text Descriptions",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2312.05295",
+      "level": 4,
+      "author": "Jionghao Wang"
+    },
+    {
+      "title": "AvatarGen: a 3D Generative Model for Animatable Human Avatars",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2208.00561",
+      "level": 4
+    },
+    {
+      "title": "DreamHuman: Animatable 3D Avatars from Text",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2306.09329",
+      "level": 4
+    },
+    {
+      "title": "Structured 3D Features for Reconstructing Relightable and Animatable Avatars",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2212.06820",
+      "level": 4
+    },
+    {
+      "title": "AvatarStudio: Text-Driven Editing of 3D Dynamic Human Head Avatars",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2306.00547",
+      "level": 4,
+      "author": "Mohit Mendiratta"
+    },
+    {
+      "title": "How do I create a Personal Avatar from a photo?",
+      "type": "Docs",
+      "url": "https://help.synthesia.io/en/articles/13603121-how-do-i-create-a-personal-avatar-from-a-photo",
+      "level": 1
+    },
+    {
+      "title": "How do I create my personal avatar from a video?",
+      "type": "Docs",
+      "url": "https://help.synthesia.io/en/articles/9453224-how-do-i-create-my-personal-avatar-from-a-video",
+      "level": 1
+    },
+    {
+      "title": "Create a talk",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/createtalk",
+      "level": 1
+    },
+    {
+      "title": "Get avatar by id",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/getv4avatarbyid",
+      "level": 1
+    },
+    {
+      "title": "Agents",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/agent-quickstart",
+      "level": 1
+    },
+    {
+      "title": "Delete an avatar by id",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/delete-express-avatar",
+      "level": 1
+    },
+    {
+      "title": "Create an Express Avatar",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/create-express-avatar",
+      "level": 1
+    },
+    {
+      "title": "Create a clip",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/createclip",
+      "level": 1
+    },
+    {
+      "title": "Create a Premium+ Avatar",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/trainclip",
+      "level": 1
+    },
+    {
+      "title": "Create a Scene",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/create-scene",
+      "level": 1
+    },
+    {
+      "title": "Get an avatar by id",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/get-express-by-id",
+      "level": 1
+    },
+    {
+      "title": "How to create Photo Avatars in HeyGen to personalize your videos - Guide",
+      "type": "Article",
+      "url": "https://community.heygen.com/public/resources/how-to-create-photo-avatars-in-heygen-to-personalize-your-videos",
+      "level": 1
+    },
+    {
+      "title": "MAVAGEN: Multimodal Avatar Generation Framework for Personalized Human–Computer Interaction",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/mti/mti-10-00055/article_deploy/mti-10-00055.pdf?version=1779090922",
+      "level": 1,
+      "author": "Alexandr Axyonov"
+    },
+    {
+      "title": "Robust Multimodal Deepfake Forensics for Digital Human Identity Protection in Mobile Multimedia Security",
+      "type": "Paper",
+      "url": "https://journals.riverpublishers.com/index.php/JCSANDM/article/download/33176/24272",
+      "level": 1,
+      "author": "Xiao Han"
+    },
+    {
+      "title": "Intelligent Deepfake Avatars for Interactive Digital Heritage Applications",
+      "type": "Paper",
+      "url": "https://www.itajournal.com/index.php/ita/article/download/274/274",
+      "level": 1,
+      "author": "Selma Rizvić"
+    },
+    {
+      "title": "At the crossroads of digital humanities and education: The documentary “Amato Lusitano: Science and Humanism”",
+      "type": "Paper",
+      "url": "https://convergencias.ipcb.pt/index.php/convergences/article/download/390/266",
+      "level": 1,
+      "author": "Carlos Reis"
+    },
+    {
+      "title": "Have it your way: a human-in-the-loop framework for generating personalized avatar facial expressions from text",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/pdf",
+      "level": 1,
+      "author": "Atsuya Matsumoto"
+    },
+    {
+      "title": "Social talk in virtual spaces: an observational study of pragmatic communication in children with autism spectrum disorder during avatar-mediated interaction",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1859148/pdf",
+      "level": 1,
+      "author": "R. Asmetha Jeyarani"
+    },
+    {
+      "title": "NeRF-LipSync: A Diffusion Model for Speech-Driven and View-Consistent Lip Synchronization in Digital Avatars",
+      "type": "Paper",
+      "url": "https://isprs-archives.copernicus.org/articles/XLVIII-2-W9-2025/25/2025/isprs-archives-XLVIII-2-W9-2025-25-2025.pdf",
+      "level": 1,
+      "author": "Alexandr Axyonov"
+    },
+    {
+      "title": "Exploring the Influence of Virtual Avatar Heads in Mixed Reality on Social Presence, Performance and User Experience in Collaborative Tasks",
+      "type": "Paper",
+      "url": "https://hal.science/hal-04588894v1/file/main.pdf",
+      "level": 1,
+      "author": "Théo Combe"
+    },
+    {
+      "title": "A Cybernetic Avatar System to Embody Human Telepresence for Connectivity, Exploration, and Skill Transfer",
+      "type": "Paper",
+      "url": "https://hal.science/hal-04425539v1/document",
+      "level": 1,
+      "author": "Rafael Cisneros"
+    },
+    {
+      "title": "Avatar’s Expression of Drowsiness using Blink and Head Sway",
+      "type": "Paper",
+      "url": "https://www.jstage.jst.go.jp/article/ijae/22/3/22_IJAE-D-22-00018/_pdf",
+      "level": 1,
+      "author": "Yudai KOSHI"
+    },
+    {
+      "title": "An Exploratory Study of the Potential of Online Counseling for University Students by a Human-Operated Avatar Counselor",
+      "type": "Paper",
+      "url": "https://www.mdpi.com/2227-9032/12/13/1287",
+      "level": 1,
+      "author": "Keita Kiuchi"
+    },
+    {
+      "title": "DIGITAL HUMANITIES AND COGNITIVE PSYCHOLOGY",
+      "type": "Paper",
+      "url": "https://digitalchildhood.org/archive/pdf/abstracts_digitalchildhood_2024.pdf",
+      "level": 1,
+      "author": "Oleg Backsanskiy"
+    },
+    {
+      "title": "Avatar Fingerprinting for Authorized Use of Synthetic Talking-Head Videos",
+      "type": "Article",
+      "url": "https://research.nvidia.com/labs/nxp/avatar-fingerprinting/",
+      "level": 1
+    },
+    {
+      "title": "Synthesizing a Talking Child Avatar to Train Interviewers Working with Maltreated Children",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/BDCC/BDCC-06-00062/article_deploy/BDCC-06-00062-v3.pdf?version=1655272162",
+      "level": 1,
+      "author": "Pegah Salehi"
+    },
+    {
+      "title": "Incompatible Versions of Digital Humanity in Mike Lancaster's \"0.4\" and \"1.4\"",
+      "type": "Paper",
+      "url": "https://esnbu.org/data/files/2023/esnbu.23.1.3.pdf",
+      "level": 1,
+      "author": "Emine Şentürk"
+    },
+    {
+      "title": "Voices for Image-Based Faces - Tavus",
+      "type": "Docs",
+      "url": "https://docs.tavus.io/sections/faces/voices-for-image-based-faces",
+      "level": 2
+    },
+    {
+      "title": "Quickstart",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/embed-quickstart",
+      "level": 2,
+      "author": "D-ID"
+    },
+    {
+      "title": "Chat Exports",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/chat-exports-quickstart",
+      "level": 2,
+      "author": "D-ID"
+    },
+    {
+      "title": "How do I use my voice clone in a video?",
+      "type": "Docs",
+      "url": "https://help.synthesia.io/en/articles/9899391-how-do-i-use-my-voice-clone-in-a-video",
+      "level": 2
+    },
+    {
+      "title": "How do I preview voices and download audio clips?",
+      "type": "Docs",
+      "url": "https://help.synthesia.io/en/articles/15891063-how-do-i-preview-voices-and-download-audio-clips",
+      "level": 2
+    },
+    {
+      "title": "How do I create a voiceover-only video?",
+      "type": "Docs",
+      "url": "https://help.synthesia.io/en/articles/9490301-how-do-i-create-a-voiceover-only-video",
+      "level": 2
+    },
+    {
+      "title": "How do I clone my voice in Synthesia?",
+      "type": "Docs",
+      "url": "https://help.synthesia.io/en/articles/8612891-how-do-i-clone-my-voice-in-synthesia",
+      "level": 2
+    },
+    {
+      "title": "How do I change an Avatar's voice?",
+      "type": "Docs",
+      "url": "https://help.synthesia.io/en/articles/13770160-how-do-i-change-an-avatar-s-voice",
+      "level": 2
+    },
+    {
+      "title": "Knowledge",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/knowledge-quickstart",
+      "level": 2,
+      "author": "D-ID"
+    },
+    {
+      "title": "Avatar Builder",
+      "type": "Docs",
+      "url": "https://docs.synthesia.io/docs/avatar-builder",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "Create Realistic AI Avatars with Synthesia for Engaging Videos",
+      "type": "Docs",
+      "url": "https://docs.synthesia.io/docs/synthesia-avatars",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "Studio Avatars: Step-by-Step Guide to Create Professional AI Avatars",
+      "type": "Docs",
+      "url": "https://docs.synthesia.io/docs/studio-avatars",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "Virtual Influencers: What They Are and How to Create One",
+      "type": "Article",
+      "url": "https://kling.ai/blog/virtual-influencers-examples-creation-guide",
+      "level": 2
+    },
+    {
+      "title": "API reference — Realtime Avatar docs",
+      "type": "Article",
+      "url": "https://realtimeavatar.ai/docs/api-reference",
+      "level": 2
+    },
+    {
+      "title": "FastTalk: Speech-Driven Lip Synchronization Video Generation for Chinese-Language Scenarios",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-16-04438/article_deploy/applsci-16-04438.pdf?version=1777628252",
+      "level": 2,
+      "author": "Yizhang Liu"
+    },
+    {
+      "title": "Avatar Video Generator with Lip-Sync",
+      "type": "Paper",
+      "url": "https://ijirt.org/publishedpaper/IJIRT187428_PAPER.pdf",
+      "level": 2,
+      "author": "Kartarsingh Sajjansingh Gothwal"
+    },
+    {
+      "title": "Video Translate",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/video-translate-quickstart",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Clone Voice",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/clonevoice",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Create a talk stream",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/createtalkstream",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Create a video stream",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/createvideoagentstream",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Create a Video Translate",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/createvideotranslate",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Get a specific talk",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/gettalk",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Get talks",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/gettalks",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Get Video by ID",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/getv4video",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Get a specific Video Translate",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/getvideotranslate",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Get Video Translates",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/getvideotranslates",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "List Videos",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/listv4videos",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Talks Streams Overview",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/talks-streams-overview",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Upload video for consent",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/uploadvideo",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Get Voices",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/voices",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Delete an audio file",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/deleteaudio",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Upload audio file",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/upload-an-audio",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Delete a specific Video Translate",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/deletevideotranslate",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Delete Voice",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/deletevoice",
+      "level": 3,
+      "author": "D-ID"
+    },
+    {
+      "title": "Custom Voice Creation and Cloning with Synthesia: A Complete Guide",
+      "type": "Docs",
+      "url": "https://docs.synthesia.io/docs/custom-voices",
+      "level": 3,
+      "author": "Synthesia"
+    },
+    {
+      "title": "What Is an AI Influencer? How Virtual Influencers Work",
+      "type": "Article",
+      "url": "https://kling.ai/blog/what-is-an-ai-influencer",
+      "level": 3
+    },
+    {
+      "title": "First Order Motion Model for Image Animation",
+      "type": "Article",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/31c0b36aef265d9221af80872ceb62f9-Abstract.html",
+      "level": 3
+    },
+    {
+      "title": "Interactive Avatars",
+      "type": "Docs",
+      "url": "https://docs.synthesia.io/docs/interactive-avatars",
+      "level": 4
+    },
+    {
+      "title": "D-ID's upcoming SDK 🚀",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/page/sdk",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Data Attributes",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/agentic-videos-attributes",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Delete a specific clip",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/deleteclip",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Programmatic Init",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/agentic-videos-init",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "List Agents",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/agent-list",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Get clips",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/getclips",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Listen for Agent Events",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/livekit-events",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Vision",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/elevenlabs-agent-vision",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Delete a video stream",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/deleteagentstream",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Subscribe to Media Tracks",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/livekit-media-tracks",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Delete session",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/deletesession",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Create an Agent",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/agent-create",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Overview",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/elevenlabs-agent-overview",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Delete an Agent",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/agent-delete",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Agent Sessions",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/agent-session-quickstart",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Create ElevenLabs agent",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/createelevenlabsagent",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Update an Agent",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/agent-update",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Create a new stream",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/createagentstream",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Echo Sessions",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/echo-sessions-quickstart",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Get an Agent",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/agent-get",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Create a new session",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/createsession",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Client Tools",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/elevenlabs-agent-client-tools",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Start a WebRTC connection",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/startagentconnection",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Get a specific clip",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/getclip",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Submit network information",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/addicecandidateagent",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Delete a specific talk",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/deletetalk",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Delete Video by ID",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/deletev4video",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Get session detail",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/getsession",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Control the Agent",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/livekit-commands",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "List sessions",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/listsessions",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Update ElevenLabs agent",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/updateelevenlabsagent",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Send a message to a Chat",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/agentchat",
+      "level": 4,
+      "author": "D-ID"
+    },
+    {
+      "title": "Create a Video",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/createv4video",
+      "level": 4
+    },
+    {
+      "title": "Get a list of the avatars",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/getavatars",
+      "level": 4
+    },
+    {
+      "title": "List all of the expressive avatars",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/reference/listv4avatars",
+      "level": 4
+    },
+    {
+      "title": "AI Avatar Agent for Real-Time Conversations | D-ID",
+      "type": "Article",
+      "url": "https://www.d-id.com/ai-agents",
+      "level": 4
+    },
+    {
+      "title": "AI Avatars for Video and Real-Time Conversation | D-ID",
+      "type": "Article",
+      "url": "https://www.d-id.com/ai-avatars",
+      "level": 4
+    },
+    {
+      "title": "AI Influencer Tutorial: I Built One In 11 Minutes (Here's How)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4aAknu50nNs",
+      "author": "Chris Luck"
+    },
+    {
+      "title": "How to Use Google Flow to Create Consistent AI Characters & AI Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3w7YW5HiKA8",
+      "author": "Creating with Conor"
+    },
+    {
+      "title": "How to Make an AI Model for Instagram (Ultra Realistic)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=01EuuWYA_NE",
+      "author": "Roboverse"
+    },
+    {
+      "title": "Create an Ultra realistic AI influencer dataset from scratch in ComfyUI (FREE WORKFLOW)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rnkKdIStZM0",
+      "author": "Zenkai"
+    },
+    {
+      "title": "AI Character Generator: Create Consistent AI Influencers with Prism AI (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H-HfzxybFr0",
+      "author": "AI Captain"
+    },
+    {
+      "title": "How to Create AI Influencer For FREE ! Hyper Realistic AI Influencer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3xtOCJ91wZc",
+      "author": "Endatah2"
+    },
+    {
+      "title": "How to Create a FREE Realistic AI Influencer | Step-by-Step Tutorial 2026.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q6XP-QtE-Jw",
+      "author": "Ritik Chaudhary"
+    },
+    {
+      "title": "How to Create REALISTIC AI Influencers That Look Human | AI Character Consistency & Customization",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YhGPr_CO898",
+      "author": "AI Travelers University"
+    },
+    {
+      "title": "She Isn't Real (The ULTIMATE Al Influencer Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PD7LRblgDv8",
+      "author": "Sirio"
+    },
+    {
+      "title": "How to Keep AI Character Voices Consistent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ocs-hwpHpzM",
+      "author": "Cinematic Brew"
+    },
+    {
+      "title": "How to Make Animated AI Influencers in 2027 (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kES6id8EIVM",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "How to Build a CONSISTENT AI INFLUENCER (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o1UmlnW5OlI",
+      "author": "Wündernode"
+    },
+    {
+      "title": "Higgsfield AI Consistent Character Tutorial for Beginners (Fast & Easy)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oFwfvQpcoBM",
+      "author": "Leo Explains AI"
+    },
+    {
+      "title": "How to Create an AI Influencer for FREE | Consistent AI Characters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V8KupSOigSA",
+      "author": "AI Demos"
+    },
+    {
+      "title": "Build a Consistent AI Influencer Brand: Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KyhrlE9r_DU",
+      "author": "Aiko"
+    },
+    {
+      "title": "How to Create a Consistent Realistic AI Influencer for FREE! (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vciPHcMukMg",
+      "author": "ArisLab"
+    },
+    {
+      "title": "The Only AI Influencer Guide You'll Ever Need in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bp3p4btteo0",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "Create a Realistic AI Influencer With AI! (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qi7tx_Ugrog",
+      "author": "AI Blueprint"
+    },
+    {
+      "title": "How to Create an AI Influencer (Same Face + Animation)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zYMzX8pZ2pc",
+      "author": "AI Tribute"
+    },
+    {
+      "title": "How to Actually Make 100% Consistent AI Characters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h5kjDJrHw_g",
+      "author": "Youri van Hofwegen"
+    },
+    {
+      "title": "Create Your Own AI Influencer with INSANE Character Consistency!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kE75ulpfI6o",
+      "author": "MSXSTUDIO"
+    },
+    {
+      "title": "How to Build a Consistent AI Influencer That Looks 100% Real (Openart AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pT-hk3_DJfE",
+      "author": "The AI Hustle"
+    },
+    {
+      "title": "How to Create an AI Influencer in 2026: Complete Beginner's Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sx07LV3472Y",
+      "author": "The InkQueen Studio"
+    },
+    {
+      "title": "How to Make Consistent AI Characters with Seedance 2.5 (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YgDJDdFQZFY",
+      "author": "Creating with Conor"
+    },
+    {
+      "title": "BEST Local AI Influencer Workflow | Generate Consistent Character at Scale | Nano Banana Alternative",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YTXI4Vf3wYE",
+      "author": "Silent Snow"
+    },
+    {
+      "title": "I Made My Own VIRAL AI Influencer like Jean Phil (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-aqhu2nxttk",
+      "author": "Matteo AI"
+    },
+    {
+      "title": "She Isn't Real (The DEFINITIVE Al Influencer Pipeline)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mCavxK7UJ84",
+      "author": "Sirio"
+    },
+    {
+      "title": "How I Create Hyper-realistic AI Characters with NanoBanana2 (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t9N7rwU1jQM",
+      "author": "Lea Kai"
+    },
+    {
+      "title": "How to Make a Consistent AI Influencer with Higgsfield in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AisKaE2LEUY",
+      "author": "SimplyStep"
+    },
+    {
+      "title": "How to Create a Consistent AI Influencer for Instagram | OpenArt Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2ZH0d_E98bM",
+      "author": "Leon Creates AI"
+    },
+    {
+      "title": "How to Create a Consistent Realistic AI Influencer (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CB3ZWxMWDpo",
+      "author": "ALEX AI ZONE"
+    },
+    {
+      "title": "How to Create an AI Influencer (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dZaS5Uxzkdk",
+      "author": "Snackable AI"
+    },
+    {
+      "title": "Make a Consistent AI Influencer in 1 Minute (Free ComfyUI Character Sheet)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XGAEyoa68NY",
+      "author": "Bonnie AI Lab"
+    },
+    {
+      "title": "This Character Board Makes Your AI Influencer 100% Consistent (FREE WORKFLOW)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x9ETAqkAysg",
+      "author": "Json"
+    },
+    {
+      "title": "How to Create a CONSISTENT AI Influencer Character | Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qqcQgc676Is",
+      "author": "AI by Somm"
+    },
+    {
+      "title": "Make LifeLike Ai Influencer Videos That Looks 100% Real",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kRCtWzc3B9w",
+      "author": "Planet Ai"
+    },
+    {
+      "title": "Higgsfield AI Tutorial: Build Your AI Influencer (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Kyb3baGT6jk",
+      "author": "Filedesign Tutorials and HowTo Videos"
+    },
+    {
+      "title": "How to Sell Digital Products Using AI Avatars?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VnNxQqfvtp8",
+      "author": "10X INCOME"
+    },
+    {
+      "title": "How To Make Realistic Talking AI AVATARS (NEW Method)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XdyWbwlDl8U",
+      "author": "Dan Kieft"
+    },
+    {
+      "title": "EXACTLY How to Make a Realistic AI Influencer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7MBj65glXCA",
+      "author": "Roboverse"
+    },
+    {
+      "title": "Create AI Influencer for FREE | Hyper Realistic AI Influencer (FULL Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QJUJtudFiXE",
+      "author": "Maamria AI"
+    },
+    {
+      "title": "How to Create Lifelike AI Influencers Using OpenArt (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q3uYMSS2Pdc",
+      "author": "Smart Webpreneur"
+    },
+    {
+      "title": "How I Built an AI Influencer in 10 Minutes | Live Stream Without Showing Your Face | Akool",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y_jxaAxzUKg",
+      "author": "AITwin Ninja"
+    },
+    {
+      "title": "How to Create AI Influencer For FREE ! Hyper Realistic AI Influencer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9b6qXrRkWxo",
+      "author": "Fayyaz Ahmed"
+    },
+    {
+      "title": "How to Create Realistic AI Influencer Video!(Full Guide 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JgbEyypu2aE",
+      "author": "Mariana Montoya"
+    },
+    {
+      "title": "How to Create Viral AI Influencers With Higgsfield AI (Step-By-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q2vLbqB_mww",
+      "author": "AI Master"
+    },
+    {
+      "title": "How to Create VIRAL AI Influencers for FREE (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2Sn8KBkw7hM",
+      "author": "Kemi Frank | AI Creator"
+    },
+    {
+      "title": "AI Influencers Are Going Viral — Here’s How to Create One",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8TV_KSWb850",
+      "author": "Julian Weber"
+    },
+    {
+      "title": "How I Make a Realistic AI Talking Avatar for Free (No Payment Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RINBOFUeDvc",
+      "author": "Alex Best Digital"
+    },
+    {
+      "title": "How I Create 100% Realistic AI Influencers with Seedance 2.5!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bLVlxxLun4s",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "How to Create a Consistent AI Influencer Like Aitana Lopez from Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kifmKZJA-KE",
+      "author": "Dan Kieft"
+    },
+    {
+      "title": "I Created a Viral AI influencer on instagram that got Monetized (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rF5OzmFlxq0",
+      "author": "DIGITAL INCOME PROJECT"
+    },
+    {
+      "title": "ACTUALLY Create an AI Influencer That Looks 100% REAL (with OpenArt)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gbSyHQSfTzI",
+      "author": "Dan Ko"
+    },
+    {
+      "title": "How to Create AI Influencer For FREE ! Hyper Realistic AI For Ecom Ads !",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_NA0OZXxb9E",
+      "author": "Ali Akbar | White-Label Ecommerce"
+    },
+    {
+      "title": "NEW Way To Build Profitable AI Influencers (FULL COURSE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vRPO57Qhg4U",
+      "author": "One Person Business"
+    },
+    {
+      "title": "The Easiest Way To Make AI Influencers That Stay Consistent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jZJjop9VsxQ",
+      "author": "Dan Kieft"
+    },
+    {
+      "title": "Create & MONETIZE AI Influencers and AI Avatars on YouTube & Instagram | Faceforward AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=flEJNrwFeNs",
+      "author": "Elevate with Tate"
+    },
+    {
+      "title": "I Created My Own AI Influencer Using Higgsfield AI for FREE (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v9jAFkahPfM",
+      "author": "Creatix Studio"
+    },
+    {
+      "title": "How to Use HeyGen AI in 2026 (Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-Yqib0wWtdI",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "How To Create VIRAL AI Influencer Videos For FREE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6CTDjZAnNGw",
+      "author": "WealthWise"
+    },
+    {
+      "title": "Make the Most Realistic AI Influencers Possible (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nMx9sBldNe0",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "How I Make Realistic AI Avatars with Heygen’s Avatar V!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZI_cIAqKcKs",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "How to Make Better AI Influencers than 99% of People | Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Tvnopj8nvEk",
+      "author": "Roboverse"
+    },
+    {
+      "title": "How to Make an AI Influencer For FREE That Actually Makes Money",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wsszCSX0EtE",
+      "author": "Filip Franzen"
+    },
+    {
+      "title": "Build a FACELESS AI Influencer From Scratch — No Camera Needed (Full Guide 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6g_f2XxwSRA",
+      "author": "HeyGen"
+    },
+    {
+      "title": "How I Use Claude To Build AI Influencers That Sell Products 24/7 (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TGRXjOyNsSE",
+      "author": "Kash"
+    },
+    {
+      "title": "How to Make Your First AI Influencer in 2026 (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1gwLhlPE2WQ",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "How I Built an AI Alien Influencer on Fanvue (And You Can Too)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BN0aFFYika4",
+      "author": "Shark Numbers"
+    },
+    {
+      "title": "How To Go Live As Your 100% AI Influencer | Akool Live Camera Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pIAEdiEy1xI",
+      "author": "Licbe AI Media"
+    },
+    {
+      "title": "AI Video Kaise Banaye: FREE Realistic AI Influencer with JoggAI | Talking AI Avatar Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EdM0Ge1d5UM",
+      "author": "Everything For All"
+    },
+    {
+      "title": "how to make realistic talking AI AVATARS (faceless instagram)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WVvHNA4FrrE",
+      "author": "Richard Yu"
+    },
+    {
+      "title": "How to Run an AI Influencer on TikTok Shop (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a-INhZE9aII",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "How I Create ULTRA REALISTIC AI Influencers for Free",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OtcSVjLLJ_I",
+      "author": "AI With Lotti"
+    },
+    {
+      "title": "Create an AI Influencer that looks real: Fast and Easy Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SY-c-D0JUQM",
+      "author": "Grow With Bre"
+    },
+    {
+      "title": "These AI Influencers Are Getting Paid Thousands -- Here's How To Copy Them",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qtgidSadjlo",
+      "author": "Journey With The Hintons"
+    },
+    {
+      "title": "How To Build an AI Influencer in ANY Niche That Actually Makes Money",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z6FZGXKCF50",
+      "author": "Licbe AI Media"
+    },
+    {
+      "title": "How an AI Avatar Built a 2.5 Million Follower Account",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9Q4yxEygG84",
+      "author": "Richard Yu"
+    },
+    {
+      "title": "How to Create Consistent Character AI Influencers(Step by Step 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nr2vf8O6_5k",
+      "author": "Mariana Montoya"
+    },
+    {
+      "title": "How to Make Better AI Influencers than 99% of People",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4Y8_WnHq_xs",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "Stop Making Weak AI Avatars — Build a Viral AI Influencer With Higgsfield AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d6t_MkL4Ir0",
+      "author": "AITwin Ninja"
+    },
+    {
+      "title": "How to Make AI Influencers For FREE And Start Monetizing Today!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qT3PO5M6Vbw",
+      "author": "Licbe AI Media"
+    },
+    {
+      "title": "How to Make Animated AI Influencers (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qlxfsepdSx8",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "How to Create AI Influencers for Free with APOB AI | Complete Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hhZK4wLMnpM",
+      "author": "Shahzad AI"
+    },
+    {
+      "title": "How to Make Your AI Clone With Higgsfield (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qwr7RbFWRU4",
+      "author": "Thomas Creates"
+    },
+    {
+      "title": "How to Make Consistent AI Influencers for Instagram",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zV8EPHM1d4c",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "I Created an AI influencer that broke the internet (full tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qdmeVr6hp8c",
+      "author": "DIGITAL INCOME PROJECT"
+    },
+    {
+      "title": "How I Make Realistic AI Avatars That Actually Look Human",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Egkvi6DdR40",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "I Created an AI Clone to Make as Much Money as Possible While I Sleep",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SRjR9k7UElc",
+      "author": "Journey With The Hintons"
+    },
+    {
+      "title": "She Isn’t Real (The DEFINITIVE AI Influencer Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NpfEKTXBxrY",
+      "author": "Sirio"
+    },
+    {
+      "title": "Body Tracking (Adobe Character Animator)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gWBLAcTWH5Q",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "Complete Animation Workflow (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MUtRnMMOTmo",
+      "author": "Okay Samurai",
+      "level": 3
+    },
+    {
+      "title": "Complete Cartoon Workflow (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VhCKD5vl848",
+      "author": "Okay Samurai",
+      "level": 3
+    },
+    {
+      "title": "Creating a Photoshop Puppet (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o0qYSvxyCQ8",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "Easy Modeling with Template Function | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/template/",
+      "author": "Live2D",
+      "level": 3
+    },
+    {
+      "title": "Head Turns & Parallax (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g1wbw6-7zM4",
+      "author": "Okay Samurai",
+      "level": 3
+    },
+    {
+      "title": "Intro to Rigging (Adobe Character Animator)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hK-DjtiPzRs",
+      "author": "Okay Samurai",
+      "level": 3
+    },
+    {
+      "title": "Learn about “a, e, i, o, u” in 20 minutes | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/mouth-aiueo/",
+      "author": "Live2D",
+      "level": 2
+    },
+    {
+      "title": "Learn about “Eye Blinking” in 10 minutes | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/eye-blink/",
+      "author": "Live2D",
+      "level": 2
+    },
+    {
+      "title": "Limb IK (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e85HGSAS80g",
+      "author": "Okay Samurai",
+      "level": 3
+    },
+    {
+      "title": "Walking (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gv_2Upvtm-M",
+      "author": "Okay Samurai",
+      "level": 3
+    },
+    {
+      "title": "Adobe Fresco + Character Animator Workflow (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eOUkhY7vhc4",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "Creating An Animated Livestream (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Va3_e-4bKE",
+      "author": "Okay Samurai",
+      "level": 3
+    },
+    {
+      "title": "Creating Lip Sync Mouths (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sc9S65Zn9XQ",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "How a Fashion Micro-Drama Reached 850K Views | LookSky",
+      "type": "Article",
+      "url": "https://www.looksky.ai/blog/cinematic-fashion-ads-virtual-influencer-case-study",
+      "author": "LookSky",
+      "level": 2
+    },
+    {
+      "title": "Mixing Animation and Reality (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1mTSNfMSFck",
+      "author": "Okay Samurai",
+      "level": 3
+    },
+    {
+      "title": "Motion Library (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZTevkEadskk",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "Recording & Editing (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XolxHNixBpA",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "Replays (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mZioGOAt8RE",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "smart x SXSW Activation - Brenn Goes Electric | Real-Time Virtual Influencer Campaign",
+      "type": "Article",
+      "url": "https://www.thediigitals.com/smart",
+      "author": "The Diigitals",
+      "level": 2
+    },
+    {
+      "title": "Triggers - Adobe Character Animator CC Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WzYJbZYhxmk",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "VIrtual Human & AI-Powered Film Case | BMW | Monks",
+      "type": "Article",
+      "url": "https://www.monks.com/case-studies/bmw-lil-miquela-make-it-real-ai-influencers",
+      "author": "Monks",
+      "level": 2
+    },
+    {
+      "title": "Cameras (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8ZdnGazWtq4",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "Beginner Intro to Live2D Rigging (FREE ver tutorial) - GeekCon DX 2025 Segment",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yeUOnzb7Y4Y",
+      "author": "Kira Omori Live2D",
+      "level": 3
+    },
+    {
+      "title": "hair physics ・ live2d tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QtvzIUHGEOo",
+      "author": "sanvo",
+      "level": 3
+    },
+    {
+      "title": "【HOW TO: Live2d】Eyes Tutorial #1 - Layer division + Blinking - YoshinoArt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uc5h-fXCTmQ",
+      "author": "YoshinoArt",
+      "level": 2
+    },
+    {
+      "title": "Live2D Tutorial: Mouth Rigging! Full Process",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-9Vj6efM9BU",
+      "author": "Inkugaki VT",
+      "level": 2
+    },
+    {
+      "title": "【Live2D Tutorial】Head Angles & Prep #1 (FREE materials provided)【waomeoVT 】",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qcHjeyjk70Y",
+      "author": "waomeo Ch. ワオメオ 🍊",
+      "level": 3
+    },
+    {
+      "title": "From Blender to VRM: Prepare your own Vtuber Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i2pOourRdFU",
+      "author": "Priichu",
+      "level": 3
+    },
+    {
+      "title": "【 head angles xyz rig + easy aug physics 】live2d step by step guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1pFJuldwlOQ",
+      "author": "chupuko",
+      "level": 3
+    },
+    {
+      "title": "A Complete Beginners Guide to Animating in Live2D Cubism",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ebg2eJCi3a4",
+      "author": "Cutie Dragon",
+      "level": 2
+    },
+    {
+      "title": "VRoid Studio | Getting Started with VTubing FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KQOF2mlEOt4",
+      "author": "Luna.VTuber",
+      "level": 2
+    },
+    {
+      "title": "Vroid Studio Hair Bone Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=04b1T8F15j4",
+      "author": "HollowBlossoms",
+      "level": 3
+    },
+    {
+      "title": "How to Convert 3D Models to VRM in Blender (Without Unity) for VRChat & VTubing (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UdQVYmEMJoc",
+      "author": "CODE27",
+      "level": 3
+    },
+    {
+      "title": "Make a custom Vtubing model with VRoid Studio for FREE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aD5yAAPA4fU",
+      "author": "The Virtual Reality Show",
+      "level": 2
+    },
+    {
+      "title": "Keyframes (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=isL-NZ00QaM",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "Live2D tutorial: Physics Basics - How to Rig Hair!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OjRobmtED8s",
+      "author": "Inkugaki VT",
+      "level": 3
+    },
+    {
+      "title": "【Live2D Tutorial】Expressive Eyes, Physics, Augmentation + FREE Tutorial Asset",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ShAkEdQ6mHE",
+      "author": "Cutie Dragon",
+      "level": 3
+    },
+    {
+      "title": "Basic Eye Rigging (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5SxNChhm0jo",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "Magnets (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ivt3zQ0zni0",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "Triggerable Audio (Adobe Character Animator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ahOjHPK3HCE",
+      "author": "Okay Samurai",
+      "level": 2
+    },
+    {
+      "title": "How to Make a 3D VTuber Avatar From Scratch, Part 5: Finalization",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZtJMY3ltO8g",
+      "author": "Mako Ray",
+      "level": 3
+    },
+    {
+      "title": "Coach pairs virtual influencer with real celebs Lil Nas X, Camila Mendes | Marketing Dive",
+      "type": "Article",
+      "url": "https://www.marketingdive.com/news/coach-virtual-influencer-lil-nas-x-imma-gen-z-campaign/707623/",
+      "author": "Marketing Dive",
+      "level": 2
+    },
+    {
+      "title": "UM Studios x Ensemble Worldwide bring to life Southeast Asia’s first virtual influencer for PUMA - Campaign Brief Asia",
+      "type": "Article",
+      "url": "https://campaignbriefasia.com/2020/03/17/um-studios-x-ensemble-worldwide-bring-to-life-southeast-asias-first-virtual-influencer-for-puma/",
+      "author": "Campaign Brief Asia",
+      "level": 2
+    },
+    {
+      "title": "how to rig a simple model ! 【live2d tutorial】",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UMq-i1sNYAI",
+      "author": "chupuko",
+      "level": 3
+    },
+    {
+      "title": "Skirt Rigging for Beginners | Live2D Depth & Mask Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UBqltAHNNgc",
+      "author": "YoonaBoonaVT",
+      "level": 2
+    },
+    {
+      "title": "Looping Animation in Live2D – Quick & Easy Tutorial!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ImuMKLqOFJw",
+      "author": "Vyris2D",
+      "level": 2
+    },
+    {
+      "title": "How to import textures in Vroid 1.0+  (Avatars, Hair Presets, Clothes)- tutorial 【Moe Bun】#vroid",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hWcfdcw8K28",
+      "author": "Moe Bun ch.",
+      "level": 1
+    },
+    {
+      "title": "【 easy mouth rigging + multiple forms ! 】live2d step by step guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2H3xgBoypqA",
+      "author": "chupuko",
+      "level": 2
+    },
+    {
+      "title": "Parameter controller utilization techniques | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/parameter-controller-tips/",
+      "author": "Live2D",
+      "level": 3
+    },
+    {
+      "title": "Let’s make a model introduction video | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/model-introduction/",
+      "author": "Live2D",
+      "level": 3
+    },
+    {
+      "title": "Lu from Magalu | Case study | Influencer Strategists",
+      "type": "Article",
+      "url": "https://www.influencerstrategists.com/case-studies/magazine-luizas-lu-became-worlds-biggest-ai-influencer",
+      "author": "Influencer Strategists",
+      "level": 2
+    },
+    {
+      "title": "Motion Quality Improvement Tips | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/motion-hint/",
+      "author": "Live2D",
+      "level": 2
+    },
+    {
+      "title": "Meet Pedro Alvim, Manager of the Most-Followed Virtual Influencer in the World — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/meet-pedro-alvim-manager-of-the-most-followed-virtual-influencer-in-the-world",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "Creating a “Realistic” Virtual Campaign with Tommy Hilfiger",
+      "type": "Article",
+      "url": "https://wm.wppmedia.com/case-studies/tommy-hilfiger-noah-x",
+      "author": "WPP Media",
+      "level": 2
+    },
+    {
+      "title": "Our virtual influencer, Malive",
+      "type": "Article",
+      "url": "https://anyland.de/en/avatars/virtual-influencer-malive/",
+      "author": "Anyland",
+      "level": 1
+    },
+    {
+      "title": "Virtual Influencers: How Puma Is Revolutionizing Marketing with Laila",
+      "type": "Article",
+      "url": "https://www.heyiastudio.com/en/tendances/influenceurs-virtuels-comment-puma-maroc-revolutionne-le-marketing-avec-laila",
+      "author": "Hey IA Studio",
+      "level": 1
+    },
+    {
+      "title": "Michelob Ultra Organic Seltzer Campaign | Virtual Influencers by The Diigitals",
+      "type": "Article",
+      "url": "https://www.thediigitals.com/michelob",
+      "author": "The Diigitals",
+      "level": 2
+    },
+    {
+      "title": "Have you seen this cat? — Brave New Agency",
+      "type": "Article",
+      "url": "https://www.bravenewagency.com/nushi",
+      "author": "Brave New Agency",
+      "level": 2
+    },
+    {
+      "title": "The Clueless Accelerating virtual influencer growth",
+      "type": "Article",
+      "url": "https://www.midiaresearch.com/case-studies/the-clueless-agency-accelerating-virtual-influencer-growth",
+      "author": "MIDiA Research",
+      "level": 2
+    },
+    {
+      "title": "Alibaba Creates Virtual Influencer ‘Dong Dong’ for the Beijing Olympics — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/alibaba-creates-virtual-influencer-dong-dong-for-the-beijing-olympics",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "Hugo Boss Hires Virtual Influencers to Promote Their Rebrand — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/hugo-boss-hires-virtual-influencers-to-promote-their-rebrand",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "Why PUMA Chose Virtual Influencers to Advertise Their New Kosmo Rider Shoe — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/why-puma-chose-virtual-influencers-to-advertise-their-new-kosmo-rider-shoe",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "Prada Creates Virtual Muse Named Candy — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/prada-creates-first-virtual-muse-candy",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "Amazon Hires Virtual Influencers To Promote New Show: Upload — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/amazon-hires-virtual-influencers-to-promote-new-show-upload",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "“Belle” Film Builds Hype Using a Virtual Influencer Double — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/belle-film-builds-hype-using-a-virtual-influencer-double",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "Six Olympians Were Reimagined as Virtual Humans for Massive SK-II Activation — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/six-olympians-now-reimagined-as-virtual-humans-for-massive-sk-ii-activation",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "2020 Paralympics Partner With Virtual Influencer Imma Gram — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/2020-paralympics-partner-with-virtual-influencer-imma-gram",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "Imma Gram's Creator, \"M\", On Her IKEA Partnership — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/imma-grams-creator-m-on-her-ikea-partnership",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "Amazon Music Sponsors Justin Bieber To Go Virtual For a Day — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/amazon-music-turns-justin-bieber-into-a-virtual-influencer-for-a-day",
+      "author": "VirtualHumans.org",
+      "level": 2
+    },
+    {
+      "title": "Virtual Transhuman Ruby 9100M Talks About Her New Adidas Collaboration — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/virtual-transhuman-ruby-9100m-speaks-about-her-new-adidas-collaboration",
+      "author": "VirtualHumans.org",
+      "level": 2
+    }
+  ]
+}

@@ -1,0 +1,2402 @@
+{
+  "skill": "Materials, Lighting & Rendering",
+  "resources": [
+    {
+      "title": "How to Texture in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uHCJoNEWjXo",
+      "level": 1
+    },
+    {
+      "title": "claude fable 5.2 is f*cking insane it can turn 2d blueprints into full 3d walkthroughs that you can tour these go for $5k to $10k per plan a",
+      "type": "X",
+      "url": "https://x.com/everestchris6/status/2120175941616128277",
+      "level": 1
+    },
+    {
+      "title": "How to Make Studio Lighting in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5UCc3Z_-ibs",
+      "level": 1
+    },
+    {
+      "title": "Tripo AI Tutorial - 2026 | How to Make Game-Ready 3D Models (4K Textures)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YuH455-CyrM",
+      "level": 1
+    },
+    {
+      "title": "Photogrammetry Survival Guide | Free & Easy | For 3D Printing | Art & Game Assets | Phone or Camera",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TiSGfKm5cFQ",
+      "level": 1
+    },
+    {
+      "title": "How to Make 3D Models with AI (No 3D Skills)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7Ker2Vxs2yM",
+      "level": 1
+    },
+    {
+      "title": "i can't f*cking believe this, it's insane.",
+      "type": "X",
+      "url": "https://x.com/0xKense1/status/2134300535754805653",
+      "level": 1
+    },
+    {
+      "title": "Texture Painting - Quick Start Guide - Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WjS_zNQNVlw",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Introduction",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/introduction.html",
+      "level": 1
+    },
+    {
+      "title": "Blender 2.8 Beginner Textures and Materials Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fZSD7pVIUkY",
+      "level": 1
+    },
+    {
+      "title": "Magic UV",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/magic-uv/",
+      "level": 1
+    },
+    {
+      "title": "PseudoRenderingFarm",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/pseudo-rendering-farm/",
+      "level": 1
+    },
+    {
+      "title": "Shader Nodes List.",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/index.html",
+      "level": 1
+    },
+    {
+      "title": "UV Editor Manual.",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/editors/uv/index.html",
+      "level": 1
+    },
+    {
+      "title": "Texture Paint Manual.",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/index.html",
+      "level": 1
+    },
+    {
+      "title": "TextureLoader",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/TextureLoader.html",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Materials",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/grease_pencil/materials/index.html",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Properties",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/grease_pencil/materials/properties.html",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Rendering",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/index.html",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Render Engines",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/render_engines.html",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Cameras",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cameras.html",
+      "level": 1
+    },
+    {
+      "title": "Blender 4.0 - Texture Painting quick start guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iwWoXMWzC_c",
+      "level": 1
+    },
+    {
+      "title": "Beginner Blender Intraduction Tutorial (Your first render!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iXOgG0m7fn8",
+      "level": 1
+    },
+    {
+      "title": "How to texture REALISTIC buildings in Blender #b3d",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ilaD-V8R1gI",
+      "level": 1
+    },
+    {
+      "title": "these 20 free GitHub repos turn Fable 5.2 into a full Motion Design studio.",
+      "type": "X",
+      "url": "https://x.com/anstapnever/status/2124135969884454975",
+      "level": 1
+    },
+    {
+      "title": "Claude drives Blender for you: models, materials, scenes, all from a prompt",
+      "type": "X",
+      "url": "https://x.com/thegreatest_sv/status/2122353750912483747",
+      "level": 1
+    },
+    {
+      "title": "Blender Texturing tutorial - Blender Texture Mapping tutorial (Blender UV mapping simplified)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EK6-tWUGljY",
+      "level": 1
+    },
+    {
+      "title": "How to get good lighting in blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c3FnWQTMo9s",
+      "level": 1
+    },
+    {
+      "title": "Three.js Shaders (GLSL) Crash Course For Absolute Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oKbCaj1J6EI",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: Cinematic Lighting in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=si7UAgvBd4Y",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate Guide to Portrait Lighting in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kKXTU1EImF4",
+      "level": 1
+    },
+    {
+      "title": "Add A Texture to An Object - Blender 4.5 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dauEEPUyIV0",
+      "level": 1
+    },
+    {
+      "title": "Three Point Lighting Tutorial | Blender Product Rendering Series",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4Uy2SzB-Kuk",
+      "level": 1
+    },
+    {
+      "title": "How To Use Lighting In Your Renders | Blender Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qxNzfllPSJc",
+      "level": 1
+    },
+    {
+      "title": "The Only Three.js Tutorial You'll Ever Need (Shaders, R3F, Real Project) | 11 Hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NGFhiCJEbdY",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide To Texturing In Blender | How To Procedural Texture ANYTHING!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nQaUsgf9ZUg",
+      "level": 1
+    },
+    {
+      "title": "Fundamentals of Lighting in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ENnEYoUpFfU",
+      "level": 1
+    },
+    {
+      "title": "8 Lighting Tricks I Wish I Knew Earlier (Blender Product Lighting Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZYk3OOf-gBk",
+      "level": 1
+    },
+    {
+      "title": "Blender Lighting Tutorial (from Cinematic Lighting course) | (1/5)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1lsuB-teZ0E",
+      "level": 1
+    },
+    {
+      "title": "How To Master Lighting in Blender Fast | 1 Hour Full Course [FREE]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oS254f9aEkE",
+      "level": 1
+    },
+    {
+      "title": "The Basics of Lighting and Rendering in Blender (Donut Finale)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WobATxh3i-g",
+      "level": 1
+    },
+    {
+      "title": "Learn EVERTYHING about Lighting in Blender 3D",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G4GKLFfVaQc",
+      "level": 1
+    },
+    {
+      "title": "Is This ChatGPT for 3D Printing? | Create Printable 3D Models in SECONDS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=thfXHrAZVJI",
+      "level": 1
+    },
+    {
+      "title": "The Power of LIGHTING in Blender!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ElMM3u2MO5k",
+      "level": 1
+    },
+    {
+      "title": "Turn ANY Photo in 3D Models with Meta's Sam 3D - 100% FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V2YOYRGAeh4",
+      "level": 1
+    },
+    {
+      "title": "My Complete FREE AI 3D Workflow — Characters & Props Pipeline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MjsQhbaonDc",
+      "level": 1
+    },
+    {
+      "title": "3D Resources",
+      "type": "Repo",
+      "url": "https://github.com/devanshutak25/3d-resources",
+      "level": 1
+    },
+    {
+      "title": "Complete Free AI Workflow for Game-Ready 3D Characters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TkP-_LyacMI",
+      "level": 1
+    },
+    {
+      "title": "FLIP Fluids",
+      "type": "Repo",
+      "url": "https://github.com/rlguy/Blender-FLIP-Fluids",
+      "level": 1
+    },
+    {
+      "title": "Sketchfab Blender Addon",
+      "type": "Repo",
+      "url": "https://github.com/sketchfab/blender-plugin",
+      "level": 1
+    },
+    {
+      "title": "MicMac",
+      "type": "Repo",
+      "url": "https://github.com/micmacIGN/micmac",
+      "level": 1
+    },
+    {
+      "title": "How I use AI to make 3d models for my game",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Kqrdi6mi2w",
+      "level": 1
+    },
+    {
+      "title": "NVIDIA Texture Tools Exporter",
+      "type": "Docs",
+      "url": "https://developer.nvidia.com/texture-tools-exporter",
+      "level": 1
+    },
+    {
+      "title": "Blender Material/Shader Design Patterns by Dev Null Productions.",
+      "type": "Docs",
+      "url": "https://docs.google.com/document/d/1hSVjUuQOEvJCHDx8JDGbgf_4Buv7kzVuT6wKdEY7U_g",
+      "level": 1
+    },
+    {
+      "title": "FaceBuilder",
+      "type": "Article",
+      "url": "https://keentools.io/download/facebuilder-for-blender",
+      "level": 1
+    },
+    {
+      "title": "First Animals by Oxford University",
+      "type": "Article",
+      "url": "https://sketchfab.com/morethanadodo/collections/first-animals-f7736e90b06a49669e34356b65fb2659",
+      "level": 1
+    },
+    {
+      "title": "tips for RENDERING Digital Art (coloring & shading tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OvSgbLVTmZI",
+      "author": "Kryjovnik"
+    },
+    {
+      "title": "Twinmotion NIGHT RENDER Tutorial - Setting Up LIGHTING! Prairie House Render Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BmamzZ7zD0c",
+      "author": "The Rendering Essentials"
+    },
+    {
+      "title": "Rendering Characters in Unreal Engine 5 | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yqGlyhPXy5A",
+      "author": "J Hill"
+    },
+    {
+      "title": "3ds Max: Materials and Render Settings CRASH COURSE + Scene Files",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YHKN6SEnRXw",
+      "author": "Simulation Lab"
+    },
+    {
+      "title": "Change Your Lighting Without Re-Rendering | Blender Light Groups Tutorial #b3d",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IjFXi2axl-8",
+      "author": "CG Boost"
+    },
+    {
+      "title": "Getting Started RENDERING in Rhino - Beginners Start Here!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ga-rYS23BsQ",
+      "author": "The Rhino Essentials"
+    },
+    {
+      "title": "VRay Interior Lighting & Rendering Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o--tFch23nY",
+      "author": "3DAS"
+    },
+    {
+      "title": "How I Render My 3D Character In Marmoset | Full Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Tl4IHkQ8i_E",
+      "author": "Art of Haf"
+    },
+    {
+      "title": "How to Make Eevee More Realistic (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jxQEPjPTJyw",
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Realistic Product Rendering in Blender under 10min. Modeling | Texturing | Lighting.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2wV3Hwd9QIo",
+      "author": "Blender To Browser"
+    },
+    {
+      "title": "Maya Tutorial | Improve your Renders and Portfolio!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xPgAolYL_qQ",
+      "author": "Abe Leal 3D"
+    },
+    {
+      "title": "Intro to Octane for Blender - Lighting, Materials, Rendering Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OdK7uVmjijU",
+      "author": "Octane Universe"
+    },
+    {
+      "title": "Learn the BASICS of Material Shading in BLENDER (Part 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wg244y2f9Fw",
+      "author": "Brandon 3D"
+    },
+    {
+      "title": "Realistic Kids Room Interior in D5 Render | Lighting & Materials Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z7CeTsLm9Ig",
+      "author": "Design Cave"
+    },
+    {
+      "title": "100 Tips in 8 MINUTES to IMPROVE Your Enscape Renders!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Maolj1L386E",
+      "author": "Melos Azemi"
+    },
+    {
+      "title": "Create a Living Room Visualization in D5 Render | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=STHCuTK4qiE",
+      "author": "Educk"
+    },
+    {
+      "title": "Getting Started Rendering in Vray (EP 4) - Interior Lighting in Vray Using Artificial Lighting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IljGIeCXdWg",
+      "author": "The Rendering Essentials"
+    },
+    {
+      "title": "V-Ray Exterior Lighting / Rendering Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tDLAhCoa344",
+      "author": "3DAS"
+    },
+    {
+      "title": "Tutorial 09 - 3D Rendering in Coohom: Camera Placement, Lighting Setup, and Final Settings.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qi3IDz6RbKw",
+      "author": "ZKAcademy"
+    },
+    {
+      "title": "Create a Perfect Studio Lighting FAST in 3ds Max | Corona or V-Ray Render Engines",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hPZvijDCV-M",
+      "author": "Arch Viz Artist"
+    },
+    {
+      "title": "How to use Eevee - Full Blender Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-gW6vk_OuNQ",
+      "author": "Blender Guru"
+    },
+    {
+      "title": "A Beginner’s Guide to Lighting and Rendering a Realistic Scene in Redshift for Cinema 4d",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aj_EmH-K8uA",
+      "author": "MographPlus"
+    },
+    {
+      "title": "Corona Renderer Basics for Beginners | Learn Rendering in 3ds Max (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YoM8VzU4S5o",
+      "author": "Apademy Company"
+    },
+    {
+      "title": "KeyShot Rendering: Hyper Realistic Plastic Material Tutorial | KeyShot Product Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jLKoCXKGi6k",
+      "author": "Will Gibbons | 3D Rendering"
+    },
+    {
+      "title": "How to add Lights to your Design: Lumion 9 - 3D Render Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oTeQ9uaV3GM",
+      "author": "Lumion"
+    },
+    {
+      "title": "D5 Render Tutorial: Step by Step Interior Render Setting + Lighting + Materials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NimiqQAzRU4",
+      "author": "DeArt24"
+    },
+    {
+      "title": "How to Render in Marmoset",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZMxFdV9iEOw",
+      "author": "Dolinskyi"
+    },
+    {
+      "title": "Using Material Preview Lighting for Your Renders in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6HIqF_MSnvU",
+      "author": "CG Figures"
+    },
+    {
+      "title": "Interior Lighting & Materials in D5 Render | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=usDvvquCcIE",
+      "author": "Atelier 1209"
+    },
+    {
+      "title": "The Only Product Lighting Video You'll Ever Need (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yPekIQMoKYM",
+      "author": "The Blenderender"
+    },
+    {
+      "title": "Houdini Basics 4 - Lights, Materials and Rendering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HVFcjxk71Yo",
+      "author": "UnreaLab"
+    },
+    {
+      "title": "Corona Render Lighting | HDRI + CORONA SKY for Realistic Renders I Material Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l3YbmBT6Xto",
+      "author": "AFSHIN HONARPISHEH"
+    },
+    {
+      "title": "Blender - Bedroom Tutorial [Modeling, Lighting, Materials, Rendering]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1kYlMKXfryg",
+      "author": "CG Arch"
+    },
+    {
+      "title": "Vray 5 Sketchup Tutorial | REALISTIC INTERIOR LIGHTING | Rendering Tips You should Know",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t2fmTkuO7Ws",
+      "author": "TN3D Studio"
+    },
+    {
+      "title": "How to Create a Translucent Curtain | Sunset Atmospheric Lighting | D5 Render",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jvC3zR0vFEI",
+      "author": "D5 Official"
+    },
+    {
+      "title": "Interior Design Tutorial in D5 Render | Lighting, Materials & Realistic Rendering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JIMWEHawqZg",
+      "author": "Vizora Studio"
+    },
+    {
+      "title": "Maya Three Point Lighting Tutorial for Rendering 3D Models",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1nYSVw6-GxA",
+      "author": "What Make Art"
+    },
+    {
+      "title": "Enscape Lighting Tips and Tricks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GTCZBMUG_KA",
+      "author": "Architecture Inspirations"
+    },
+    {
+      "title": "Blender Wireframe and Clay Render Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JjuMoGOze1s",
+      "author": "Juliestrator"
+    },
+    {
+      "title": "Jewelry KeyShot Rendering Tutorial - Diamond Ring Lighting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qvZfa8xSd-A",
+      "author": "Will Gibbons | 3D Rendering"
+    },
+    {
+      "title": "D5 Render Interior Design Tutorial | Lighting, Materials & Camera",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=meLE19qoqaw",
+      "author": "Design Cave"
+    },
+    {
+      "title": "D5 Render Materials Tips and Tricks | Beginner's Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-F8uqz0W8qg",
+      "author": "Architecture Inspirations"
+    },
+    {
+      "title": "MASTER EXTERIOR LIGHTING — 3ds Max + Corona Render Exterior Render tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6F7dS075fRU",
+      "author": "Simple or Difficult"
+    },
+    {
+      "title": "3ds Max Lighting Tutorial With Arnold Render For Beginner",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hu2MWg55Qcc",
+      "author": "Mufasu CAD"
+    },
+    {
+      "title": "How I render ☁ sketch to render process in Procreate",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E422ZDnk7oo",
+      "author": "Hidari Mimi Art"
+    },
+    {
+      "title": "How to Light Dark Interiors in D5 Render | Realistic Daylight Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2c6YWw9j9Xo",
+      "author": "D5 Official"
+    },
+    {
+      "title": "How to Render in Blender for beginners step by step | Blender 3D Rendering Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Njj2yYH_XSU",
+      "author": "blenderian"
+    },
+    {
+      "title": "Photorealistic Interior Rendering Tutorial | 3ds Max + Corona Renderer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rScYcFBn9hs",
+      "author": "AFSHIN HONARPISHEH"
+    },
+    {
+      "title": "Blender 4.0: Create Stunning Renders for Your Portfolio Like a Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a_IE40R4xsw",
+      "author": "On Mars 3D"
+    },
+    {
+      "title": "How to Paint & Light a Realistic Sphere | Light & Shadow Rendering Basics Digital Painting Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oa8lkr5_nM8",
+      "author": "The Geek Artist"
+    },
+    {
+      "title": "Must-known night city rendering & lighting tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vk7_GxgVu1w",
+      "author": "D5 Official"
+    },
+    {
+      "title": "Mastering Camera & Lighting for Small Interiors | Modeling + Rendering Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pqcphEe4xQk",
+      "author": "VizAcademy UK"
+    },
+    {
+      "title": "D5 Render Interior Design Tutorial | Realistic Lighting, Materials & Camera",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y5nE2gjL5Uo",
+      "author": "Design Cave"
+    },
+    {
+      "title": "Keyshot Rendering tutorial: Realistic Lamp | KeyShot 2025.1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qaRhMf00RQ8",
+      "author": "Will Gibbons | 3D Rendering"
+    },
+    {
+      "title": "BEGINNERS Guide to Rendering in Blender (it's really simple)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=APmw2Q8kBOM",
+      "author": "Josh - Blender Bros"
+    },
+    {
+      "title": "How to render ANYTHING in 5 minutes (Beginner friendly!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7oGKtvsoKxY",
+      "author": "Finalwish"
+    },
+    {
+      "title": "Blender Render · Wavelength Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/wavelength.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Texture",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/texture.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Displacement",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/components/displacement.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Filter",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/layers/filter.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Material",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/material.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Menu Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/menu.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Glossy BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/glossy.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Separate Color Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/separate_color.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Wood",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/wood.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Spatial Noise",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/spatial_noise.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Line Set",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_set.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Volumes",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/components/volume.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Noise",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/noise.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Camera Data Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/camera_data.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Integer Math Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/integer_math.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Along Stroke",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/along_stroke.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Fresnel Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/fresnel.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Background",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/background.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Output",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/output/properties/output.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Gradient Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/gradient.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Info Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/light_info.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Boolean Math Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/boolean_math.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Image or Movie",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/image_movie.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Calligraphy",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/calligraphy.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Combine XYZ Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/combine_xyz.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Color Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/color.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Marble",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/marble.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Shadow Raycast Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/shadow_raycast.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Brightness/Contrast Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/bright_contrast.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Mix Color Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/mix.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Emission",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/emission.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Raytracing",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/raytracing.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Output Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/output/light.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Gabor Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/gabor.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Material Output Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/output/material.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Combine Spherical Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/combine_spherical.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Film",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/film.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Crease Angle",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/crease_angle.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Volumes",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/volumes.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Object Color",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/workbench/color.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Material",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/material.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Passes",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/layers/passes.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Image Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/image.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Film",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/film.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Curvature 3D",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/curvature_3d.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Path Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/light_path.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Vector Curves Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/curves.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Translucent BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/translucent.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Warning Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/output/warning.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Curves",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/hair.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Assignment",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/assignment.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Transparent BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/transparent.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Falloff Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/light_falloff.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · String Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/string.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · UV Map Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/uv_map.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Sinus Displacement",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/sinus_displacement.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Linking",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/lights/light_linking.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · AOV Output Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/output/aov.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Curves",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/curves.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Curves Info Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/hair_info.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Gamma Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/gamma.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Render Baking",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/baking.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Hue/Saturation/Value Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/hue_saturation.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Checker Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/checker.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Value Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/value.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Holdout",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/holdout.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Volumes",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/volumes.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Attribute Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/attribute.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Guiding Lines",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/guiding_lines.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Point Info",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/point_info.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · View Layer",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/layers/view_layer.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Performance",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/performance.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Clouds",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/clouds.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Tip Remover",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/tip_remover.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Raycast Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/raycast.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Displacement Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/displacement.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Format",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/output/properties/format.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Vector Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/vector.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Noise",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/noise.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Integer Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/integer.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Combine Color Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/combine_color.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Grease Pencil",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/grease_pencil.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Menu Switch Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/menu_switch.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Tangent",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/tangent.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Distance from Camera",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/distance_from_camera.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Join Bundle Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/bundle/join_bundle.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Bevel Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/bevel.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Grease Pencil",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/workbench/grease_pencil.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Repeat Zone",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/repeat.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Find in String Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/find_in_string.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Materials",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/material_settings.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Curvature 3D",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/curvature_3d.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Get Vector Component Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/get_vector_component.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Blueprint",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/blueprint.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Tangent",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/tangent.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Sampling",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/sampling.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Motion Blur",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/motion_blur.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Scene Time Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/scene_time.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Subdivision",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/subdivision.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Sampling",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/sampling.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Object Properties",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/object_settings/object_data.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Separate Spherical Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/separate_spherical.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · OpenColorIO",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/color_management/opencolorio.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Distance from Object",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/distance_from_object.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Implicit Conversion",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/implicit_conversion.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · World Output Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/output/world.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Depth of Field",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/depth_of_field.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Thickness",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/thickness.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Add Shader",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/add.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Brick Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/brick.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Material",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/material.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Closure",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/closure.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Vector Math Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/vector_math.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Float Curve",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/float_curve.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Perlin Noise 2D",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/perlin_noise_2d.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Polygonization",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/polygonization.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Separate XYZ Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/separate_xyz.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Backbone Stretcher",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/backbone_stretcher.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Musgrave",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/musgrave.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Principled Hair BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/hair_principled.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · 2D Offset",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/2d_offset.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Index Switch Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/index_switch.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · GPU Rendering",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Volume Scatter",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/volume_scatter.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · RGB to BW Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/rgb_to_bw.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Script Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/script.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Wireframe Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/wireframe.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Distance from Object",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/distance_from_object.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Bézier Curve",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/bezier_curve.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Switch Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/switch.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Sampling",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/workbench/sampling.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Supported Nodes",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/limitations/nodes_support.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Distorted Noise",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/distorted_noise.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · IES Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/ies.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Settings (Cycles)",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/light_settings.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Performance",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/performance.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Paths",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/light_paths.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Probe Volume",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/light_probes/volume.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Reverse String Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/reverse_string.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Replace String Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/replace_string.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Geometry",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/geometry.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Special Characters Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/special_characters.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · String to Value Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/string_to_value.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Crease Angle",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/crease_angle.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Vector Rotate Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/vector_rotate.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Distance from Object",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/distance_from_object.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Geometry Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/geometry.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Sheen BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/sheen.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Custom Camera",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/osl/camera.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Speaker Objects",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/output/audio/speaker.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Combine Bundle Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/bundle/combine_bundle.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Ambient Occlusion Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/ao.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Magic Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/magic.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Preview",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/preview.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Mix Vector Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/mix_vector.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Line Art",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/line_art.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Radial Tiling Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/radial_tiling.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Scene Settings",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/scene_settings.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Principled Volume",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/volume_principled.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Performance",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/workbench/performance.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · World Settings",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/world_settings.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Volume Absorption",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/volume_absorption.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Blend",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/blend.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Environment Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/environment.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Color Attribute Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/vertex_color.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Enable Output Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/output/enable_output.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Voronoi Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/voronoi.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Paths",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/light_paths.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Clamp Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/clamp.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Layer Weight Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/layer_weight.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Simplification",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/simplification.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Principled BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Distance from Camera",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/distance_from_camera.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Toon BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/toon.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · System Configuration",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/color_management/system_configuration.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Noise",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/noise.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Stucci",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/stucci.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Frame Range",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/output/properties/frame_range.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Simplify",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/simplify.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Volume Info Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/volume_info.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Combine Cylindrical Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/combine_cylindrical.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Mix Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/mix.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Alpha",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/alpha.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · World Environment",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/lights/world.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Evaluate Closure",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/evaluate_closure.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Freestyle",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/freestyle.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Crease Angle",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/crease_angle.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Volume Coefficients",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/volume_coefficients.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Slice String Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/slice_string.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Shader To RGB Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/shader_to_rgb.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Noise Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/noise.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Color",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/color.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Group",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/groups.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Material Settings",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/material_settings.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Python Scripting",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/python.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Strokes",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/strokes.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Motion Blur",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/motion_blur.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Settings (EEVEE)",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/light_settings.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Noise",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/noise.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Magic",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/magic.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Boolean Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/boolean.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Vector Transform Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/transform.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Probe Plane",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/light_probes/plane.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Mix Shader",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/mix.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Mapping Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/mapping.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Separate Cylindrical Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/separate_cylindrical.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Map Range Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/map_range.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Along Stroke",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/along_stroke.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Object",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/object_settings/object_data.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Curvature 3D",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/curvature_3d.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Shader Nodes",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/optimizations/nodes.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Specular BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/specular_bsdf.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Refraction BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/refraction.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Bump Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/bump.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Set String Case Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/set_string_case.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Surfaces",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/components/surface.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Sky Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/sky.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Cameras",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/object_settings/cameras.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Render Properties",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/render.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · World Settings",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/world_settings.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Color Spaces",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/color_management/color_spaces.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Vector Displacement Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/vector_displacement.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Subsurface Scattering",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/sss.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Match String Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/match_string.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Ray Portal BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/ray_portal.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Normal Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/vector/normal.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · White Noise Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/white_noise.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Color Ramp Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/color_ramp.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Post Processing",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/output/properties/post_processing.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Particle Info Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/particle_info.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Animation Player",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/output/animation_player.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Reducing Noise",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/optimizations/reducing_noise.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Math Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/math/math.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Viewport Display",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/workbench/display_settings.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Sampling",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/sampling.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Hair BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/hair.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Evaluation Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/light_evaluation.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · 2D Transform",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/2d_transform.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Along Stroke",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/along_stroke.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Object Info Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/object_info.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Metadata",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/output/properties/metadata.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · View Layer Override",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/layers/override.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Perlin Noise 1D",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/geometry/perlin_noise_1d.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Probe Sphere",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/light_probes/sphere.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Glass BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/glass.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Metallic BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/metallic.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Rendering Animations",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/output/animation.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Normal Map Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/normal_map.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · String Length Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/string_length.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Texture Coordinate Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/texture_coordinate.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Format String Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/format_string.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Wave Texture Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/wave.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Grease Pencil",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/grease_pencil.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Tangent",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/tangent.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Invert Color Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/invert_color.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Tangent Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/tangent.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · RGB Curves Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/rgb_curves.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Material Properties",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/material.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Colors",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/colors.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Trim String Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/trim_string.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Displays and Views",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/color_management/displays_views.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Objects",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/lights/light_object.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Blackbody Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/blackbody.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Separate Bundle Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/bundle/separate_bundle.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Lighting",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/workbench/lighting.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Voronoi",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/materials/legacy_textures/types/voronoi.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Light Accumulation",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/light_accumulation.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Value to String Node",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/utilities/text/value_to_string.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Diffuse BSDF",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/diffuse.html",
+      "author": "Blender"
+    },
+    {
+      "title": "Blender Render · Distance from Camera",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/distance_from_camera.html",
+      "author": "Blender"
+    },
+    {
+      "title": "LearnOpenGL - Basic Lighting",
+      "type": "Course",
+      "url": "https://learnopengl.com/index.php?p=Lighting/Basic-Lighting",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "Lighting",
+      "type": "Docs",
+      "url": "https://learnopengl.com/PBR/Lighting",
+      "author": "Joey de Vries",
+      "level": 3
+    },
+    {
+      "title": "Sprite Fright Master Class: Lighting & Rendering",
+      "type": "Article",
+      "url": "https://studio.blender.org/blog/Sprite-Fright-Master-Class-Lighting-Rendering/",
+      "author": "Andy Goralczyk",
+      "level": 3
+    },
+    {
+      "title": "How to Create Photorealistic Interior Lighting in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kxKUnQLn8cQ",
+      "author": "coral lab",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Lighting maps",
+      "type": "Course",
+      "url": "https://learnopengl.com/Lighting/Lighting-maps",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "Understanding Products Lighting in Blender like a photographer (Blender Lighting 101 Series )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7nlJAQe15c8",
+      "author": "Wenbo Zhao",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Light casters",
+      "type": "Course",
+      "url": "https://learnopengl.com/Lighting/Light-casters",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Multiple lights",
+      "type": "Course",
+      "url": "https://learnopengl.com/Lighting/Multiple-lights",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Shadow Mapping",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Point Shadows",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Point-Shadows",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Normal Mapping",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Normal-Mapping",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Parallax Mapping",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Parallax-Mapping",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Bloom",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Bloom",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Diffuse irradiance",
+      "type": "Course",
+      "url": "https://learnopengl.com/PBR/IBL/Diffuse-irradiance",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Specular IBL",
+      "type": "Course",
+      "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
+      "author": "Joey de Vries",
+      "level": 2
+    }
+  ]
+}

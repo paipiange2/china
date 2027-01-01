@@ -1,0 +1,607 @@
+{
+  "skill": "AI E-commerce & Shopify Automation",
+  "resources": [
+    {
+      "title": "How to Automate Shopify Product Uploads using Make.com & Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ye8YmT50uxw",
+      "author": "Connex Digital - AI Automation and Integrations"
+    },
+    {
+      "title": "How to Hide Out-of-Stock Products Using Shopify Flow in 2026 (Quick Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lj1NpL4r1pM",
+      "author": "That One Button"
+    },
+    {
+      "title": "Shopify Flow Tutorial For Beginners - Turn Your Tasks Into Automated Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S6KxU2GwgLc",
+      "author": "Foysal Ahmed"
+    },
+    {
+      "title": "How To Automate Shopify Store Using Flow [Free Shopify APP]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FOIRnxWALFQ",
+      "author": "WebSensePro"
+    },
+    {
+      "title": "How to Create a Welcome Email Flow in Klaviyo for Shopify (2026 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WXQ-pvoWqmw",
+      "author": "Tutorial Made Easy"
+    },
+    {
+      "title": "Automation as a Service: Leverage Shopify Flow to Grow Your Agency (Shopify Unite Track 2019)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oglkzIGZNdU",
+      "author": "ShopifyDevs"
+    },
+    {
+      "title": "Shopify Flow Tutorial: 5 Automations for Small Stores",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LMRs1yMrVGg",
+      "author": "MEGHBALIKA TECH"
+    },
+    {
+      "title": "How to Automate Your Shopify Store with Shopify Flow (No Coding Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AfwtPT2FAm8",
+      "author": "Ecom Mastery"
+    },
+    {
+      "title": "Shopify Flow Tutorial: Auto-Tag Orders (Tested on a Real Store)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NJcxMhdGTYg",
+      "author": "Fayyaz Ahmed | Shopify Developer"
+    },
+    {
+      "title": "Shopify Flow Tutorial for Beginners - How to use the Shopify Flow App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=edym2_mCj2I",
+      "author": "Coding with Jan - Shopify Developer"
+    },
+    {
+      "title": "How to Create a Shopify Workflow for New Orders and Customer Follow-Ups (2027 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TrFYNFM0Obg",
+      "author": "Tutorial Made Easy"
+    },
+    {
+      "title": "How to Run Flow App Automation Shopify : Add Care Instructions with Shopify Flow App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=50kSHCFBI3s",
+      "author": "Genius Maker"
+    },
+    {
+      "title": "Shopify Flow x Timesact: Completely Automating the Removal of Preorders on Full Restock",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nPoSHsOhW-g",
+      "author": "Timesact"
+    },
+    {
+      "title": "Shopify Flow Tutorial - How to make Automations with no code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UjRNhp33RX8",
+      "author": "SOLO MEDIA GROUP"
+    },
+    {
+      "title": "Shopify Flow - Tutorial für Anfänger (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YknzjfH1bDU",
+      "author": "Shopify mit Tjark und Ole"
+    },
+    {
+      "title": "Shopify Flow Triggers and Actions Explained (2026): Build Flow Extensions for Your App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zybmmkesTnQ",
+      "author": "Fayyaz Ahmed | Shopify Developer"
+    },
+    {
+      "title": "How To Use Shopify Flow AI To Create Workflows (Step-by-step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TyeRcqkTIn0",
+      "author": "Shopify Developer"
+    },
+    {
+      "title": "How to Build a Shopify Email Automation System With Klaviyo (2026 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5Y0QBDeF1Xw",
+      "author": "Tutorial Made Easy"
+    },
+    {
+      "title": "Building a custom workflow in Shopify Flow || Shopify Academy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=klWLZq7bivE",
+      "author": "Shopify Academy"
+    },
+    {
+      "title": "Shopify Flow Explained - What is Shopify Flow And How To Use it?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FrwiScrcJeI",
+      "author": "Andrew from EcomExperts"
+    },
+    {
+      "title": "How to automate customer segmentation emails in Shopify | Shopify Flow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aKSL-tsvSkg",
+      "author": "The Ecommerce Bestie"
+    },
+    {
+      "title": "Create Back-in-Stock Alerts Using Shopify Flow—Free Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fF7AkH7_2H4",
+      "author": "Cartmonk"
+    },
+    {
+      "title": "How to Automate Tasks with Shopify Flow (Workflow Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yU_49fls2BM",
+      "author": "Qubbit com"
+    },
+    {
+      "title": "Klaviyo Flows Tutorial for Shopify (2026): 7 Email Marketing Flows You NEED Live",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=epyVSp4Ncg0",
+      "author": "George Beecroft"
+    },
+    {
+      "title": "Shopify Flow Tutorial: 10 Automations to Save You 10+ Hours a Week",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WZUxJcCb0cE",
+      "author": "Rihab Seb - eCommerce Coach"
+    },
+    {
+      "title": "How to Set Up Shopify Flow in 3 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4dGet8FYKS4",
+      "author": "DiscoverMyBusiness"
+    },
+    {
+      "title": "How to Auto-Send PDF Invoices on Every Shopify Order?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rlcdolr2WA8",
+      "author": "Shopify Flow"
+    },
+    {
+      "title": "How to use Shopify Flow app for Shopify Plus Users",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g6GNY2RpZvE",
+      "author": "Insightin Digital"
+    },
+    {
+      "title": "Shopify Flow Automation with Sidekick (2026 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DQDBTQt2I6s",
+      "author": "Ruben"
+    },
+    {
+      "title": "Shopify Automations: 4 Shopify Flow Workflows That Save Hours Every Week",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K6fj-4QolQI",
+      "author": "Virtually Cathy"
+    },
+    {
+      "title": "How to Use Claude Cowork to Build and Run a Shopify Store",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IQDtl0Dacjo",
+      "author": "Learn With Shopify"
+    },
+    {
+      "title": "AI Product Photography for Ecommerce | Kreton Tutorial (Shopify, WooCommerce)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uK8cvbHfonM",
+      "author": "Kreton"
+    },
+    {
+      "title": "How to Start Dropshipping With AI in 2026 (AutoDS + Shopify)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aRCgyeyitdc",
+      "author": "James Blue"
+    },
+    {
+      "title": "How to Build a Shopify Store Using AI: COMPLETE Tutorial for Beginners 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H5Ef2uzsSvE",
+      "author": "Charlie Chang"
+    },
+    {
+      "title": "How To Build a Shopify Store Using AI (Claude Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z1cPuPKQf_c",
+      "author": "Jordan Welch"
+    },
+    {
+      "title": "How to Start an Ecommerce Business in 2025 (FREE COURSE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S8p31Sg69RY",
+      "author": "Andy Stauring"
+    },
+    {
+      "title": "AI for E-commerce in 2027: Shopify Automation That Saves Hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dNjJPqrrOC8",
+      "author": "AI Studio Codes"
+    },
+    {
+      "title": "Let AI Build Your Shopify Cancel Flow in 1 Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z9LIZEiogRA",
+      "author": "Kaching Ecom"
+    },
+    {
+      "title": "How to Set Up Shopify Flow for Automation (Step-by-Step No Code Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DAoxfhgaFOU",
+      "author": "Ecom Mastery"
+    },
+    {
+      "title": "The ONLY Shopify Dropshipping Tutorial You Need: Ultimate Step-by-Step for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XMLjZB1ASUM",
+      "author": "Charlie Chang"
+    },
+    {
+      "title": "Build a Shopify Store with AI (Claude + ChatGPT) - Step-by-Step for Beginners 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HNitvF3F278",
+      "author": "Duaa Batool | Ecommerce & Online Business"
+    },
+    {
+      "title": "How to Build a Full Shopify Store using AI (Claude Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HsMGvW2TE64",
+      "author": "Metics Media"
+    },
+    {
+      "title": "Shopify AI Email Secrets | Boost Sales with AI | Complete Beginner's Guide in 2026!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=65bA87nh7os",
+      "author": "Day with Me"
+    },
+    {
+      "title": "How to Build an AI Agent for Your Shopify Store",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jgsHsabx4Nc",
+      "author": "Learn With Shopify"
+    },
+    {
+      "title": "Build an Ecommerce Website using Claude in 2026 (FULL GUIDE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ns0oMskPuxg",
+      "author": "Metics Media"
+    },
+    {
+      "title": "How to Automate Shopify Flow AI Text Generation (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PnBwPxhsiKk",
+      "author": "GlobalAutomationSolutions"
+    },
+    {
+      "title": "How to Actually Start Shopify Dropshipping in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wDBcYlt_DZU",
+      "author": "Ac Hampton"
+    },
+    {
+      "title": "Build & Automate Your Global Shopify Store Using AI (Live Demo)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6cT3t7tOgbw",
+      "author": "Learn With Shopify"
+    },
+    {
+      "title": "How to Connect AI to Your Shopify Store to Save Hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wtUAo7CsdWo",
+      "author": "Learn With Shopify"
+    },
+    {
+      "title": "AI Workflow Automation - Shopify to Gorgias",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gjPSOdZlkUU",
+      "author": "Ship Products With AI"
+    },
+    {
+      "title": "How to Start an Ecommerce Business using AI (FOR BEGINNERS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mcrWAHmyr4c",
+      "author": "Andy Stauring"
+    },
+    {
+      "title": "How to Build a Shopify Product Page with AI in Minutes (Kopy Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eaEfAPbSMNw",
+      "author": "Ava’s AI Tutorials"
+    },
+    {
+      "title": "Shopify Agentic Storefront: Full Setup Guide (AI-Powered Commerce)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Esb2cDfFU54",
+      "author": "ZoCo Marketing"
+    },
+    {
+      "title": "Build a Shopify Store With AI (Claude Code Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YpMaB2S2xcs",
+      "author": "Davie Fogarty Mentors"
+    },
+    {
+      "title": "How to Connect Shopify to Claude AI (Step by Step) 2027 | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CYJLClnoR24",
+      "author": "ecomerce solutions"
+    },
+    {
+      "title": "How I Automated My Dropshipping Store with Claude AI (INSANE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8ODDs5c1wNk",
+      "author": "Carl Ecom"
+    },
+    {
+      "title": "Shopify Automation with YASHRAA AI 🤖 | English |",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LCcn38DcN9w",
+      "author": "Yashraa AI"
+    },
+    {
+      "title": "I Let Claude AI Build My Entire Shopify Store — Products, Design & Marketing!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ugU3HQy016g",
+      "author": "Shahid Anwar"
+    },
+    {
+      "title": "How to Build a Shopify Store in 2027 (using Claude AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jZ5t_xYm_nQ",
+      "author": "Metics Media"
+    },
+    {
+      "title": "ChatGPT Built My Mom's Shopify Store in 1 Day: Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fOw1t788oxQ",
+      "author": "Casaccio Media"
+    },
+    {
+      "title": "How to Start Shopify Dropshipping in 2027 (FOR BEGINNERS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XCYAtRXQc3w",
+      "author": "Ac Hampton"
+    },
+    {
+      "title": "I Tried AI Dropshipping and Built My Store in Minutes (Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yG5G9nt-gxI",
+      "author": "Hello, I’m Marie!"
+    },
+    {
+      "title": "How to Use ChatGPT to Build and Run a Shopify Store",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8nQAKphXADU",
+      "author": "Learn With Shopify"
+    },
+    {
+      "title": "Build a discounts UI with admin UI extensions",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/discounts/build-ui-extension",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Build a Shopify app using React Router",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/build?framework=reactRouter",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create an admin UI extension for a cart and checkout validation function",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/checkout/cart-checkout-validation/create-admin-ui-validation?extension=polaris",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create an Events subscription",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/events/get-started",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create checkout validation",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/checkout/cart-checkout-validation/create-checkout-validation?extension=react",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Automate Shopify inventory reordering with predictive analytics and Google Sheets | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/11799-automate-shopify-inventory-reordering-with-predictive-analytics-and-google-sheets/",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Build a Discount Function",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/discounts/build-discount-function?extension=javascript",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Managing high-risk orders with Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/shopify-flow",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Send low-stock Shopify reorder alerts with Google Sheets, Slack and Gmail | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/23540-send-low-stock-shopify-reorder-alerts-with-google-sheets-slack-and-gmail/",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Manage webhook subscriptions",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/webhooks/subscribe",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create a post-purchase subscription",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/checkout/product-offers/create-a-post-purchase-subscription",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Create a marketing automation action",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/marketing/automations/create-marketing-automation-actions",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Verify webhook deliveries",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/webhooks/verify-deliveries",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create a Flow action",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/flow/actions/create",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Build for order action menus",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/customer-accounts/order-action-extensions/build-for-order-action-menus",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create a Flow trigger",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/flow/triggers/create",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Shopify Help Center | Creating workflows in Shopify Flow manually or from a template",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/create/create-workflow",
+      "author": "Shopify",
+      "level": 1
+    },
+    {
+      "title": "Shopify Help Center | Retrying workflow runs in Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/manage/manual-retry",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Build a post-purchase product offer checkout extension",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/checkout/product-offers/build-a-post-purchase-offer",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Build a fulfillment constraints function",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-routing-apps/build-fulfillment-constraints-function",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Recover abandoned Shopify carts with OpenAI and SMTP data tables | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Build the configuration UI",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/flow/actions/build-config-ui",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create a customer-facing purchase option portal",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/purchase-options/customer-portal/create-customer-portal",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Webhooks delivery structure",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/webhooks/delivery-structure",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Build a discount UI extension",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/pos/tutorials/build-discount-extension",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Run Shopify purchasing end to end with Gmail, Google Sheets and Claude | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/25413-run-shopify-purchasing-end-to-end-with-gmail-google-sheets-and-claude/",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Automatically transfer Shopify order data to structured Airtable records | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/6494-automatically-transfer-shopify-order-data-to-structured-airtable-records/",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Bulk import data with the GraphQL Admin API",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/apis/graphql-admin/bulk-operations/imports",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Build web pixels",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/marketing/build-web-pixels",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Discounts with network access in custom storefronts",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/discounts/network-access-in-cart",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Import B2B orders",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/b2b/import-orders",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Create a webhook subscription",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/webhooks/get-started?deliveryMethod=https",
+      "author": "Shopify",
+      "level": 2
+    }
+  ]
+}

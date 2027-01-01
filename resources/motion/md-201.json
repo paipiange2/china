@@ -1,0 +1,1149 @@
+{
+  "skill": "CSS, Web & GSAP Animation",
+  "resources": [
+    {
+      "title": "Figma Official Design Systems Guide",
+      "type": "Docs",
+      "url": "https://www.figma.com/resource-library/design-systems/",
+      "level": 1
+    },
+    {
+      "title": "Framer Complete Course 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1w6HIurOqjw",
+      "level": 1
+    },
+    {
+      "title": "Learn CSS Animation In 15 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YszONjKpgg4",
+      "level": 1
+    },
+    {
+      "title": "Springy Animated Modals // Framer Motion & React Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SuqU904ZHA4",
+      "level": 1
+    },
+    {
+      "title": "Learn GSAP In 23 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m6PDUIF24v4",
+      "level": 1
+    },
+    {
+      "title": "@remotion/gsap",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/gsap",
+      "level": 1
+    },
+    {
+      "title": "Animate with GSAP",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/guides/gsap-animation",
+      "level": 1
+    },
+    {
+      "title": "Framer Tutorial: Build a Site That Actually Looks \"Pro\" (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mGyOz4tkJKw",
+      "level": 1
+    },
+    {
+      "title": "Free Framer Crash Course for Beginners 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9e-qcpgKPpA",
+      "level": 1
+    },
+    {
+      "title": "Learn CSS Animations In 20 Minutes - For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SgmNxE9lWcY",
+      "level": 1
+    },
+    {
+      "title": "Transitions",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transitions",
+      "level": 1
+    },
+    {
+      "title": "Transitioning with audio",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transitions/audio-transitions",
+      "level": 1
+    },
+    {
+      "title": "Custom HTML-in-canvas presentations",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transitions/presentations/custom-html-in-canvas",
+      "level": 1
+    },
+    {
+      "title": "Presentations",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transitions/presentations",
+      "level": 1
+    },
+    {
+      "title": "Custom presentations",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transitions/presentations/custom",
+      "level": 1
+    },
+    {
+      "title": "Ask for smooth motion and transitions",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/prompting/motion",
+      "level": 1
+    },
+    {
+      "title": "Transitions",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/state-machine/transitions",
+      "level": 1
+    },
+    {
+      "title": "Learn Framer in 20 Minutes (Crash Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P5H7zs0RsUM",
+      "level": 1
+    },
+    {
+      "title": "How To Create Performant CSS Animations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4PStxeSIL9I",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate GSAP Crash Course for Absolute Beginners (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aJmP2II5R4U",
+      "level": 1
+    },
+    {
+      "title": "CSS Animations | Sigma Web Development Course - Tutorial #46",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cDLVIoXW-OQ",
+      "level": 1
+    },
+    {
+      "title": "Learn All CSS Transition Property for Smooth Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xdap5e3-DwM",
+      "level": 1
+    },
+    {
+      "title": "Best use of morph transition #presentationdesign #powerpointpresentationtutorial #infographic",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=81oDCTtIUXU",
+      "level": 1
+    },
+    {
+      "title": "Learn CSS Animations in 9 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z2LQYsZhsFw",
+      "level": 1
+    },
+    {
+      "title": "Master ScrollTrigger with GSAP | Complete GSAP Course - Part 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aezzM70lWDo",
+      "level": 1
+    },
+    {
+      "title": "The only video you need to learn Framer scroll animations...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ocrFvoNTg18",
+      "level": 1
+    },
+    {
+      "title": "Framer: All Design, No Code, Real Websites",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6xJWQRVl9nw",
+      "level": 1
+    },
+    {
+      "title": "Framer Motion Tutorial – Master React Animations (Beginner to Advanced)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JALCoY9MQg8",
+      "level": 1
+    },
+    {
+      "title": "Master CSS Animation Property in 11 Minutes [Full Tutorial] 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bhj4miRkSOc",
+      "level": 1
+    },
+    {
+      "title": "GSAP ScrollTrigger Masterclass: Product Parallax & Pinned Animations (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sND4EO6L4vA",
+      "level": 1
+    },
+    {
+      "title": "Creating Website with Scroll Animation using GSAP & Scroll Trigger | HTML, CSS, JS Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jsre8UOqNKA",
+      "level": 1
+    },
+    {
+      "title": "Learn CSS Animations Practically in 50 Minutes - For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EM8GdSR9w58",
+      "level": 1
+    },
+    {
+      "title": "Build and Deploy an Awwwards Winning Website | React.js, Tailwind CSS, GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zA9r5zTllx4",
+      "level": 1
+    },
+    {
+      "title": "Learn CSS animations in 15 minutes! 🎬",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u_GIT5MJAtc",
+      "level": 1
+    },
+    {
+      "title": "Framer Motion course from scratch - 🍃 Animations for your project with React",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4HnLIAX0EoM",
+      "level": 1
+    },
+    {
+      "title": "Learn Framer Scroll Animations in 13 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OEOwQRwX2h8",
+      "level": 1
+    },
+    {
+      "title": "Learn CSS Animations Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LCEgHntqBps",
+      "level": 1
+    },
+    {
+      "title": "Master JavaScript Animations With GSAP | Learn GSAP From Scratch |",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aMTRukxrjuE",
+      "level": 1
+    },
+    {
+      "title": "CSS Animation in 100 Seconds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HZHHBwzmJLk",
+      "level": 1
+    },
+    {
+      "title": "Learn GSAP for Webflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7qRek2GLbB8",
+      "level": 1
+    },
+    {
+      "title": "CapCut Music Video Tutorial [Add Lyrics, AI Visuals, Effects, Transitions, ...]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=42SQ_BCosug",
+      "level": 1
+    },
+    {
+      "title": "Framer Tutorial: Image Sequence Scroll Animation (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1NxUO3AOImc",
+      "level": 1
+    },
+    {
+      "title": "Mastering Scroll Animations with GSAP ScrollTrigger",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PrQeeUt49f4",
+      "level": 1
+    },
+    {
+      "title": "The Framer Motion Scroll Animation Masterclass",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PczQ0qSwe1E",
+      "level": 1
+    },
+    {
+      "title": "The only video you need to learn Framer micro-interactions...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vX686jF715U",
+      "level": 1
+    },
+    {
+      "title": "GSAP & ScrollTrigger Crash Course for Webflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m4YKslkob9Q",
+      "level": 1
+    },
+    {
+      "title": "Advanced Animations in Webflow: GSAP Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fgPf1zgz_Uo",
+      "level": 1
+    },
+    {
+      "title": "The Framer Motion Crash Course || React Animation Library 2023",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=znbCa4Rr054",
+      "level": 1
+    },
+    {
+      "title": "PLAY VIDEO ON SCROLL - GSAP Scrolltrigger Elementor (No plugin)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s7n9vRFvmM0",
+      "level": 1
+    },
+    {
+      "title": "Next JS Scroll Animation That Wows (A GSAP & ScrollTrigger Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Tyt2Sq1UMAY",
+      "level": 1
+    },
+    {
+      "title": "GSAP Complete Crash Course - Trending Web Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L4tUG7Jk6g0",
+      "level": 1
+    },
+    {
+      "title": "Master Web Animations With GSAP | Full Course | From Beginner to Advanced",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tbnrx74iCl0",
+      "level": 1
+    },
+    {
+      "title": "Learn Framer Interactions (19 Minute Crash Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cHyxtyjij80",
+      "level": 1
+    },
+    {
+      "title": "Easy Smooth Scroll in Webflow with Lenis + GSAP ScrollTrigger Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gRKuzQTXq74",
+      "level": 1
+    },
+    {
+      "title": "GSAP ScrollTrigger Website Animation Tutorial | Smooth Scroll #gsap #scrolltrigger",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uTZYizYPsjo",
+      "level": 1
+    },
+    {
+      "title": "Introducing ScrollTrigger for GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X7IBa7vZjmo",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate Guide to Scroll Animation (GSAP ScrollTrigger Techniques)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I4WLvJLaMFE",
+      "level": 1
+    },
+    {
+      "title": "Creating CSS Animations & Effects - Beginner Tutorial (German)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yckafdqKd_k",
+      "level": 1
+    },
+    {
+      "title": "GSAP Full Course | Beginner to Advanced + Animated Website Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w5M638OxVhE",
+      "level": 1
+    },
+    {
+      "title": "CSS Animations & Transitions Course - 20 Examples (transform, keyframes, transition, animation)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MuWYQ_RM-2Q",
+      "level": 1
+    },
+    {
+      "title": "SNAP ON SCROLL - GSAP Elementor Scrolltrigger (No plugin slider)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zl-MS9TY8_w",
+      "level": 1
+    },
+    {
+      "title": "Scroll-Controlled Horizontal Hero – Elementor GSAP Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G0i-8MewcrU",
+      "level": 1
+    },
+    {
+      "title": "GSAP Course for Beginners | Build Your First Awwwards-Style Website",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S-8eL-TDI6c",
+      "level": 1
+    },
+    {
+      "title": "Awwwards-Winning 3D Reveal Animation | GSAP ScrollTrigger Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UTiCHu55ECg",
+      "level": 1
+    },
+    {
+      "title": "Framer Motion Tutorial – Master React Animations (Beginner to Advanced) 2 Hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ITsJO1f7VI8",
+      "level": 1
+    },
+    {
+      "title": "Play Video on Scroll Using HTML, CSS & JavaScript | GSAP ScrollTrigger Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mciULR6y4ts",
+      "level": 1
+    },
+    {
+      "title": "My Top 5 Techniques for Web Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9eHEOAn2FOA",
+      "level": 1
+    },
+    {
+      "title": "Build an INSANE Mask Cursor Animation with GSAP | HTML CSS JavaScript | GSAP Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MgcZPw5dyrk",
+      "level": 1
+    },
+    {
+      "title": "REVEAL CONTENT ON SCROLL - GSAP Elementor Scrolltrigger",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yezd-afdvjc",
+      "level": 1
+    },
+    {
+      "title": "Build an Awwwards-winning Website on your First Try using React, TailwindCss, and GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pqYxZ8jd768",
+      "level": 1
+    },
+    {
+      "title": "Awwwards-Worthy Scroll Animation | GSAP ScrollTrigger Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p10Xr_vdsAk",
+      "level": 1
+    },
+    {
+      "title": "Watch GSAP Effortlessly Draw This SVG Path on Scroll Without Breaking a Sweat",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PAf8gN7p2eg",
+      "level": 1
+    },
+    {
+      "title": "ScrollTrigger Hijacked My Video Playback (Now It Plays on Scroll)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DTTNSjyEtes",
+      "level": 1
+    },
+    {
+      "title": "I finally used GSAP... and I get the hype now",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AiZsEIhIves",
+      "level": 1
+    },
+    {
+      "title": "ScrollTrigger: Responsive Pin with Horizontal Scroll (GSAP)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_LWinkSulwU",
+      "level": 1
+    },
+    {
+      "title": "GSAP ScrollTrigger Responsive Split Screen Pinning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CQHvWqYXI5s",
+      "level": 1
+    },
+    {
+      "title": "Play Video on Scroll - GSAP Scrolltrigger Elementor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4m0WNKxmUOU",
+      "level": 1
+    },
+    {
+      "title": "Animate Anything in WordPress with Claude Code + GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JLbCpUn6HAg",
+      "level": 1
+    },
+    {
+      "title": "GSAP Timeline Mastery: Create Professional Animations with Nesting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6r-mUIPO4e0",
+      "level": 1
+    },
+    {
+      "title": "Create a 3d scrolling animation like Apple with GSAP and Veo 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mZmzQuaNRxs",
+      "level": 1
+    },
+    {
+      "title": "FULL PAGE SCROLL - GSAP Elementor ScrollTrigger",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YuX4IMSWdbE",
+      "level": 1
+    },
+    {
+      "title": "Master GSAP Animation 02 | Gravity Coding is Live 🔴",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7mvcTPOmvbg",
+      "level": 1
+    },
+    {
+      "title": "Choreographing a Scroll Animation That Hides Four Phases Inside One ScrollTrigger Pin (GSAP)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qq8ht-fUY64",
+      "level": 1
+    },
+    {
+      "title": "ScrollTrigger Taught This SVG Path to Snake Down the Page Without Ever Losing Your Place (GSAP)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PTD7t7IUE0Q",
+      "level": 1
+    },
+    {
+      "title": "The ABSOLUTE BEST Way to Make GSAP ScrollTrigger Animations Fully Responsive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kNTAJJhX-kY",
+      "level": 1
+    },
+    {
+      "title": "Refactoring UI Principles",
+      "type": "Docs",
+      "url": "https://www.refactoringui.com/",
+      "level": 1
+    },
+    {
+      "title": "Advanced SaaS Scroll Animation with GSAP ScrollTrigger & SVG from Scratch!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OA1Mu8wMKjM",
+      "author": "ITMaster"
+    },
+    {
+      "title": "The Award-Winning Sticky Section Scroll Animation with GSAP & ScrollTrigger",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZE14A5u-Huc",
+      "author": "Codegrid"
+    },
+    {
+      "title": "GSAP ScrollTrigger Tutorial: Auto Theme Switching & Timeline UI (Studio Ghibli Style) | Part - 06",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d1iKBakSDKs",
+      "author": "Pixel Grid UI"
+    },
+    {
+      "title": "Scroll Animation Showdown: GSAP & ScrollTrigger vs One Innocent Hero Section",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t38bIJQqoB8",
+      "author": "Codegrid"
+    },
+    {
+      "title": "A GSAP Scroll Animation That Drops a Pebble at the Bottom and Lets It Carry You to the Next Section",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RzzpTJ8j6IM",
+      "author": "Codegrid"
+    },
+    {
+      "title": "Animate Blog Posts on Scroll Tutorial - GSAP ScrollTrigger and Batch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qehmR4GUneY",
+      "author": "DPlugins"
+    },
+    {
+      "title": "GSAP Scroll Trigger Slider Animation - Awwwards Rebuild - HTML, CSS, Javascript",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bFPBefcp-DY",
+      "author": "We Are Digital Makers"
+    },
+    {
+      "title": "Create Stunning Zoom Effects with GSAP ScrollTrigger | Web Design Masterpiece Revealed",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aKRK9HXFTTQ",
+      "author": "Pixel Grid UI"
+    },
+    {
+      "title": "Apple-Style SVG Scroll Animation | GSAP ScrollTrigger Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0cd8_iUf5k0",
+      "author": "ITMaster"
+    },
+    {
+      "title": "GSAP ScrollTrigger - ToggleActions - Tutorial # 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h_ceOqPozGk",
+      "author": "The Developer Dude"
+    },
+    {
+      "title": "Introducing ScrollSmoother for GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_-_JCocqNbw",
+      "author": "GSAP Learning"
+    },
+    {
+      "title": "Trigger CSS Animation on scroll using gsap scrollTrigger | Animation on Page Scroll",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8oPrdZxpmr8",
+      "author": "Online Tutorials"
+    },
+    {
+      "title": "GSAP Scroll Effects: Card Stacking Animation Tutorial (2026) 🚀✨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LC-3dUwzdC8",
+      "author": "Pixel Grid UI"
+    },
+    {
+      "title": "ANIMAÇÕES? Conheça o GSAP c/ ScrollTrigger! Uma lib JAVASCRIPT para animações no FRONT-END!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V2BNypdl7r0",
+      "author": "Codeboost"
+    },
+    {
+      "title": "One ScrollTrigger Showcasing Curated Projects One by One (GSAP Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iS_7wJcYIqY",
+      "author": "CodeCrest_Studio"
+    },
+    {
+      "title": "Image Parallax Effect with GSAP ScrollTrigger | Next.js Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NYnsV_US7gY",
+      "author": "Webdevwithabhi"
+    },
+    {
+      "title": "Layered Image Reveal Animation using GSAP ScrollTrigger #gsap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4zpindWksCk",
+      "author": "Ecem Gokdogan"
+    },
+    {
+      "title": "This Text Effect Takes 3 Minutes to Build | GSAP ScrollTrigger Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hxBYfne5150",
+      "author": "Valentin Descombes"
+    },
+    {
+      "title": "GSAP SCROLL TRIGGER CONTENT WITH PINNED IMAGES - Elementor Wordpress Tutorial Flex Container",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2zn4w6HwY-0",
+      "author": "andrea egli"
+    },
+    {
+      "title": "GSAP ScrollTrigger Stacked Cards Animation with Drop and Shift Effects #gsap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sWj43BS5zdg",
+      "author": "Ecem Gokdogan"
+    },
+    {
+      "title": "Awwwards-Level List Reveal Animation with GSAP ScrollTrigger | Cinematic View",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nlm37S3PKG4",
+      "author": "HankTheTank"
+    },
+    {
+      "title": "Maîtriser les animations au SCROLL avec SCROLLTRIGGER de GSAP #js #scroll #gsap #scrolltrigger",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IiAGaBQUBxM",
+      "author": "front-end"
+    },
+    {
+      "title": "GSAP Pin & ScrollTrigger Tutorial | Horizontal Scroll Animation Step-by-Step. UMP Ep.3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lle3IobX60g",
+      "author": "Web artist"
+    },
+    {
+      "title": "Is GSAP ScrollTrigger the EASIEST Way to Create Scroll Animations?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y_q1NoiUpWU",
+      "author": "Pixel Grid UI"
+    },
+    {
+      "title": "Build Scroll-Controlled Text Animations with GSAP ScrollTrigger in React",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iXL5ENS7vL4",
+      "author": "CodeRef"
+    },
+    {
+      "title": "Building a Premium GSAP ScrollTrigger Parallax",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PIYwI_4SybM",
+      "author": "Abderraouf Aouni"
+    },
+    {
+      "title": "Next-Level Scrolling Effects with GSAP & ScrollTrigger | Full Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PtMmMI8bk3Q",
+      "author": "Code Lab"
+    },
+    {
+      "title": "Build Full website with gsap scrolltrigger",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c4wfl7hGYwk",
+      "author": "Grey Tech"
+    },
+    {
+      "title": "Scroll triggered animation using gsap - scrollTrigger.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Eol5WWfur4w",
+      "author": "Pawsitive Code with Bruno"
+    },
+    {
+      "title": "ReCreate ep01 | Page-loader and scrollTrigger animation with GSAP and Webflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wGlHUN8A6xU",
+      "author": "Soma Szoboszlai"
+    },
+    {
+      "title": "This Scroll Animation Turns One Image Into Three Perfectly Flipping Cards (ScrollTrigger)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_F1t2Ux-znk",
+      "author": "Codegrid"
+    },
+    {
+      "title": "How To Create Animated Responsive Website Using HTML CSS and GSAP|| Responsive Website Animation ||",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mEslDllW2AM",
+      "author": "coderell"
+    },
+    {
+      "title": "This 3D Scroll Animation Makes Your Product Page Feel Alive (GSAP & Three.js)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gIPk9j4byQs",
+      "author": "Codegrid"
+    },
+    {
+      "title": "Luxury Website Animation with GSAP ScrollTrigger ✨ | Scroll Animation with No Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K-LEuZiqmto",
+      "author": "Rupz Web"
+    },
+    {
+      "title": "Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YRv15yHRKv8",
+      "author": "The Bigtank"
+    },
+    {
+      "title": "Landing Page Animations Using GSAP | HTML, CSS & JAVASCRIPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=63oo2RdFQZ8",
+      "author": "Mr Coder"
+    },
+    {
+      "title": "Animated Responsive Portfolio Website Design using HTML, CSS and GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tAvnnN8LQ5c",
+      "author": "Taimoor Shahzada"
+    },
+    {
+      "title": "Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UywbTyHHnwc",
+      "author": "The Bigtank"
+    },
+    {
+      "title": "Simple web animation with HTML , CSS & Javascript (GSAP)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P-NdgryxNs4",
+      "author": "Grey Tech"
+    },
+    {
+      "title": "Animated Page Transition Tutorial - using Barba.js and GSAP - Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=84-XZSC5Gvc",
+      "author": "MilkIsNice"
+    },
+    {
+      "title": "How To Create Cards Reveal Animation With GSAP | HTML, CSS & GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6nVJvSVceCM",
+      "author": "Approvecode"
+    },
+    {
+      "title": "CREATE STUNNING GSAP Animations with Cursor AI on Webflow!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-7xBUCVtB0E",
+      "author": "Yar"
+    },
+    {
+      "title": "GSAP ScrollTrigger + MotionPath Animation Product Website Animation Tutorial HTML CSS JS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LYE_U36IlWw",
+      "author": "Design Synth"
+    },
+    {
+      "title": "Animated Page Transitions Tutorial: SERIES 2 - Barba JS and GSAP - PART 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fvHHD7LucSs",
+      "author": "MilkIsNice"
+    },
+    {
+      "title": "Mastering Website Animation with GSAP | Animated Web Design Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SuJ3Dtgy7tk",
+      "author": "Technical Mickey"
+    },
+    {
+      "title": "Make Awesome SVG Animations with CSS // 7 Useful Techniques",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UTHgr6NLeEw",
+      "author": "Fireship"
+    },
+    {
+      "title": "Master Web Animations in 2 Hours | Build an Awwwards-Level Website",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AW1yfBKRMKc",
+      "author": "JS Mastery"
+    },
+    {
+      "title": "Create a SVG GSAP Animation HTML CSS & JS | Animation In html | Mouse Hover Animation | SVG GSAP CSS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QRoQoVWaGag",
+      "author": "Animation Coding"
+    },
+    {
+      "title": "Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aPKkYSMxSZ4",
+      "author": "The Bigtank"
+    },
+    {
+      "title": "05 Kenya HTML CSS Javascript GSAP Animation tutorial finale",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zlOCqYMPDEo",
+      "author": "The Bigtank"
+    },
+    {
+      "title": "Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JUB52h7EJJU",
+      "author": "The Bigtank"
+    },
+    {
+      "title": "How To Make Animated Website Design Using HTML, CSS And GSAP || Animated Website Landing Page ||",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hNQU2PzWFX8",
+      "author": "coderell"
+    },
+    {
+      "title": "Modern Salon Website Landing Page Design With GSAP Animation | HTML CSS And GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2qm76aISy40",
+      "author": "Rustcode"
+    },
+    {
+      "title": "Harley UI HTML / SCSS / GSAP Animation Tutorial - Part 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JUhEPNqucQo",
+      "author": "The Bigtank"
+    },
+    {
+      "title": "Scroll Animation With GSAP | Creating Website with Scroll Animation Using HTML CSS JS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-iDet4p7484",
+      "author": "Mahmoud Reda (Reda Tech)"
+    },
+    {
+      "title": "Scroll Animation With GSAP ScrollTrigger | Lottie Scroll Animation | HTML, CSS & JavaScript",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=noXW6EG_Fe8",
+      "author": "Codegrid"
+    },
+    {
+      "title": "03 Kenya HTML CSS Javascript GSAP Animation tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WW0-cohXhbs",
+      "author": "The Bigtank"
+    },
+    {
+      "title": "Creative Landing Page Design With Animation In GSAP | CSS Shape Animation | HTML, CSS, Greensock js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BiPXMT28fy0",
+      "author": "LearnDesign"
+    },
+    {
+      "title": "Creative Web Animation with GSAP 3 [ JavaScript SVG CSS ]. Introductory lesson",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=resp22FiQZU",
+      "author": "Web Animation [Javascript, SVG,CSS, Canvas, GSAP]"
+    },
+    {
+      "title": "gsap animation tutorial - Responsive Sidebar Navigation Menu",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mXfnuyUU-a0",
+      "author": "FrontEndFunn"
+    },
+    {
+      "title": "SVG animation tutorial #1, quick overview (html, css, js, GSAP)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ddo2YLauRSA",
+      "author": "Spela Hvala"
+    },
+    {
+      "title": "Morph SVG Shapes with GSAP | Advanced Web Animation Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uaPCoG5bmzY",
+      "author": "ITMaster"
+    },
+    {
+      "title": "Animated Page Transition Tutorial - using Barba.js and GSAP - Part 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SEFIIg9QnSw",
+      "author": "MilkIsNice"
+    },
+    {
+      "title": "Build a Responsive Travel Website Using HTML CSS JavaScript | GSAP Animations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VXdbAde_tJw",
+      "author": "Bedimcode"
+    },
+    {
+      "title": "Complete Responsive GSAP Website Using HTML/CSS/JavaScript",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S8-_dIxoQYw",
+      "author": "Daily Tuition"
+    },
+    {
+      "title": "Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pap0LjAJ2hI",
+      "author": "The Bigtank"
+    },
+    {
+      "title": "SVG Animations Could Look Like This — No Library, No GIF, Just Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Obm184kGQX0",
+      "author": "Pixel Grid UI"
+    },
+    {
+      "title": "Basic Animation Landing Page | HTML, CSS & JAVASCRIPT (GSAP)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mpg7UF5qt-I",
+      "author": "WebsCode Media"
+    },
+    {
+      "title": "gsap 3 animation - gsap menu animation tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O_CyVgMauvM",
+      "author": "FrontEndFunn"
+    },
+    {
+      "title": "E-commerce Product Landing Page With GSAP Animations | HTML and CSS Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GYw2X1Sp-HY",
+      "author": "Amit Jha"
+    },
+    {
+      "title": "GSAP Slider Tutorial – Part 5: Smooth Slide Animations & Autoplay",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f4EmABLHyfI",
+      "author": "Live Blogger"
+    },
+    {
+      "title": "WordPress + GSAP ScrollTrigger Animation Tutorial | Elementor Website Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p4tO3FfVawU",
+      "author": "Design Synth"
+    },
+    {
+      "title": "Full Screen Music Landing Page Design | HTML, CSS, and GSAP Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o0123QclL7I",
+      "author": "Online Mentor"
+    },
+    {
+      "title": "Got Miracles UI HTML / CSS / GSAP Animation Tutorial - Part 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lzeDapzQ-I8",
+      "author": "The Bigtank"
+    },
+    {
+      "title": "This GSAP Site of the Week Scroll Animation Was TOO Good Not to Rebuild",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W6LiANv2Gao",
+      "author": "Codegrid"
+    },
+    {
+      "title": "Multilayer Parallax Scroll Animation with HTML and GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tk3ivPgOwpc",
+      "author": "Lun Dev"
+    },
+    {
+      "title": "Website PreLoader Animation | Page Reveal Animation GSAP | HTML, CSS, JavaScript x Greensock",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4UixscgNGPM",
+      "author": "Codegrid"
+    },
+    {
+      "title": "Fashion Website Landing Page Design using HTML CSS and GSAP Animation | Website UI Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x5-yb7St3-Q",
+      "author": "Amit Jha"
+    },
+    {
+      "title": "GSAP Animation | Create Awesome Animations Using Javascript",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_LV8QLPKF0U",
+      "author": "Coding Gyan"
+    },
+    {
+      "title": "01 Kenya HTML CSS Javascript GSAP Animation tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uDAgfh16rTU",
+      "author": "The Bigtank"
+    },
+    {
+      "title": "How to Choose Between CSS, GSAP, Motion and Three.js for Website Animation",
+      "type": "Article",
+      "url": "https://dev.to/jyotipathak__/how-to-choose-between-css-gsap-motion-and-threejs-for-website-animation-43na",
+      "author": "Jyoti Pathak"
+    },
+    {
+      "title": "Drawing light: animating Islamic patterns and calligraphy with Skia",
+      "type": "Article",
+      "url": "https://dev.to/fajar_khan_ceb4b3de576580/drawing-light-animating-islamic-patterns-and-calligraphy-with-skia-22n7",
+      "author": "Fajar Khan"
+    },
+    {
+      "title": "How to Keep Client-Side Animation From Taking Over Your Next.js Architecture",
+      "type": "Article",
+      "url": "https://dev.to/jyotipathak__/how-to-keep-client-side-animation-from-taking-over-your-nextjs-architecture-26bj",
+      "author": "Jyoti Pathak"
+    },
+    {
+      "title": "Declarative vs Imperative Animation in React: Where Each Model Wins",
+      "type": "Article",
+      "url": "https://dev.to/hyperiux-immersion-labs/declarative-vs-imperative-animation-in-react-where-each-model-wins-368",
+      "author": "Hyperiux"
+    },
+    {
+      "title": "Manim: Turning Mathematics into Animation with Python",
+      "type": "Article",
+      "url": "https://dev.to/pjdeveloper896/manim-turning-mathematics-into-animation-with-python-5ae5",
+      "author": "Prasoon Jadon"
+    },
+    {
+      "title": "Framer Motion and the \"Magic\" of CSS Fundamentals",
+      "type": "Article",
+      "url": "https://dev.to/amandamayfield/framer-motion-and-the-magic-of-css-fundamentals-20ec",
+      "author": "Amanda Mayfield"
+    },
+    {
+      "title": "CSS Transitions Skip display: none. transition-behavior Fixes That.",
+      "type": "Article",
+      "url": "https://dev.to/parsajiravand/css-transitions-skip-display-none-transition-behavior-fixes-that-14h5",
+      "author": "Parsa J"
+    },
+    {
+      "title": "How we make 25-second blocky 3D shorts with three.js and Remotion (no 3D software)",
+      "type": "Article",
+      "url": "https://dev.to/infoinlet1/how-we-make-25-second-blocky-3d-shorts-with-threejs-and-remotion-no-3d-software-3mhl",
+      "author": "Info Inlet"
+    },
+    {
+      "title": "Your CSS Animations Are Doing Too Much Manual Labor — Fix It With FSCSS",
+      "type": "Article",
+      "url": "https://dev.to/sheraz046/your-css-animations-are-doing-too-much-manual-labor-fix-it-with-fscss-52pf",
+      "author": "Muhammad Sheraz"
+    },
+    {
+      "title": "CSS, Motion, or GSAP? I Choose by Who Owns the Animation",
+      "type": "Article",
+      "url": "https://dev.to/jyotipathak__/css-motion-or-gsap-i-choose-by-who-owns-the-animation-1nma",
+      "author": "Jyoti Pathak"
+    },
+    {
+      "title": "Clean Edges: Using a PNG Alpha Mask on AI-Generated Animations",
+      "type": "Article",
+      "url": "https://dev.to/raphink/clean-edges-using-a-png-alpha-mask-on-ai-generated-animations-ifb",
+      "author": "Raphaël Pinson"
+    },
+    {
+      "title": "How I make motion videos with Claude Opus 5.5 (the full setup, prompts and numbers)",
+      "type": "Article",
+      "url": "https://dev.to/arqamwd/how-i-make-motion-videos-with-claude-opus-55-the-full-setup-prompts-and-numbers-2g09",
+      "author": "Arqam Waheed"
+    },
+    {
+      "title": "How I built a \"Magic Move\" animation engine for Excalidraw from scratch published",
+      "type": "Article",
+      "url": "https://dev.to/behruamm/how-i-built-a-magic-move-animation-engine-for-excalidraw-from-scratch-published-4lmp",
+      "author": "Behram"
+    },
+    {
+      "title": "Animations | web.dev",
+      "type": "Course",
+      "url": "https://web.dev/learn/css/animations",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "ScrollTrigger",
+      "type": "Docs",
+      "url": "https://gsap.com/docs/v3/Plugins/ScrollTrigger/",
+      "author": "GSAP",
+      "level": 2
+    },
+    {
+      "title": "Timeline | GSAP | Docs & Learning",
+      "type": "Docs",
+      "url": "https://gsap.com/docs/v3/GSAP/Timeline/",
+      "author": "GreenSock",
+      "level": 2
+    },
+    {
+      "title": "Using the Web Animations API",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API",
+      "author": "MDN contributors",
+      "level": 2
+    },
+    {
+      "title": "Building a Scrollable and Draggable Timeline with GSAP | Codrops",
+      "type": "Course",
+      "url": "https://tympanus.net/codrops/2022/01/03/building-a-scrollable-and-draggable-timeline-with-gsap/",
+      "author": "Codrops",
+      "level": 3
+    },
+    {
+      "title": "How to Animate WebGL Shaders with GSAP: Ripples, Reveals, and Dynamic Blur Effects | Codrops",
+      "type": "Course",
+      "url": "https://tympanus.net/codrops/2025/10/08/how-to-animate-webgl-shaders-with-gsap-ripples-reveals-and-dynamic-blur-effects/",
+      "author": "Codrops",
+      "level": 3
+    },
+    {
+      "title": "Creating Scroll-Driven SVG Map Animations with GSAP | Codrops",
+      "type": "Course",
+      "url": "https://tympanus.net/codrops/2026/05/21/creating-scroll-driven-svg-map-animations-with-gsap/",
+      "author": "Codrops",
+      "level": 3
+    },
+    {
+      "title": "Made With Gsap: Building a Fun Gravity-Based Mouse Trail | Codrops",
+      "type": "Course",
+      "url": "https://tympanus.net/codrops/2026/05/20/made-with-gsap-building-a-fun-gravity-based-mouse-trail/",
+      "author": "Codrops",
+      "level": 3
+    },
+    {
+      "title": "Transitions  |  web.dev",
+      "type": "Course",
+      "url": "https://web.dev/learn/css/transitions",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "View transitions for single page applications  |  web.dev",
+      "type": "Course",
+      "url": "https://web.dev/learn/css/view-transitions-spas",
+      "author": "Google",
+      "level": 2
+    }
+  ]
+}

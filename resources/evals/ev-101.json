@@ -1,0 +1,1188 @@
+{
+  "skill": "AI Security, Red-Teaming & Failure Modes",
+  "resources": [
+    {
+      "title": "Project: Build a 25-prompt hallucination audit sheet",
+      "type": "Docs",
+      "url": "https://genai.owasp.org/llm-top-ten/",
+      "level": 1
+    },
+    {
+      "title": "Anthropic — Evaluate & Mitigate Hallucinations",
+      "type": "Docs",
+      "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+      "level": 1
+    },
+    {
+      "title": "TruthfulQA Open Benchmark Repo",
+      "type": "Docs",
+      "url": "https://github.com/sylinrl/TruthfulQA",
+      "level": 1
+    },
+    {
+      "title": "Cybersecurity Trends in 2026: Shadow AI, Quantum & Deepfakes",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=2jU-mLMV8Vw",
+      "level": 1
+    },
+    {
+      "title": "This AI Makes \"Audio Deepfakes\"!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=VQgYPv8tb6A",
+      "level": 1
+    },
+    {
+      "title": "Samsung’s AI: Megapixel DeepFakes!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=JkUF40kPV4M",
+      "level": 1
+    },
+    {
+      "title": "Shannon",
+      "type": "Repo",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "level": 1
+    },
+    {
+      "title": "Anthropic-Cybersecurity-Skills",
+      "type": "Repo",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "level": 1
+    },
+    {
+      "title": "gVisor",
+      "type": "Repo",
+      "url": "https://github.com/google/gvisor",
+      "level": 1
+    },
+    {
+      "title": "Anthropic",
+      "type": "Article",
+      "url": "https://anthropic.com/research",
+      "level": 1
+    },
+    {
+      "title": "Automated Interpretability",
+      "type": "Repo",
+      "url": "https://github.com/openai/automated-interpretability",
+      "level": 1
+    },
+    {
+      "title": "A Walkthrough of A Mathematical Framework for Transformer Circuits - Neel Nanda",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=KV5gbOmHbjU",
+      "level": 1
+    },
+    {
+      "title": "Faceforensics: This AI Detects DeepFakes!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Te0L5_u_wIg",
+      "level": 1
+    },
+    {
+      "title": "Does GPT-3 lie? - Misinformation and fear-mongering around the TruthfulQA dataset",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=aX8phGhG8VQ",
+      "level": 1
+    },
+    {
+      "title": "garak",
+      "type": "Repo",
+      "url": "https://github.com/NVIDIA/garak",
+      "level": 1
+    },
+    {
+      "title": "Strix",
+      "type": "Repo",
+      "url": "https://github.com/usestrix/strix",
+      "level": 1
+    },
+    {
+      "title": "sandbox-runtime",
+      "type": "Repo",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "level": 1
+    },
+    {
+      "title": "llm-hallucination-survey",
+      "type": "Repo",
+      "url": "https://github.com/HillZhang1999/llm-hallucination-survey",
+      "level": 1
+    },
+    {
+      "title": "Firecracker",
+      "type": "Repo",
+      "url": "https://github.com/firecracker-microvm/firecracker",
+      "level": 1
+    },
+    {
+      "title": "Gitleaks",
+      "type": "Repo",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "level": 1
+    },
+    {
+      "title": "PyRIT",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/PyRIT",
+      "level": 1
+    },
+    {
+      "title": "bubblewrap",
+      "type": "Repo",
+      "url": "https://github.com/containers/bubblewrap",
+      "level": 1
+    },
+    {
+      "title": "nsjail",
+      "type": "Repo",
+      "url": "https://github.com/google/nsjail",
+      "level": 1
+    },
+    {
+      "title": "Vanna",
+      "type": "Repo",
+      "url": "https://github.com/vanna-ai/vanna",
+      "level": 1
+    },
+    {
+      "title": "AI-Infra-Guard",
+      "type": "Repo",
+      "url": "https://github.com/Tencent/AI-Infra-Guard",
+      "level": 1
+    },
+    {
+      "title": "NeMo Guardrails",
+      "type": "Repo",
+      "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+      "level": 1
+    },
+    {
+      "title": "agentgateway",
+      "type": "Repo",
+      "url": "https://github.com/agentgateway/agentgateway",
+      "level": 1
+    },
+    {
+      "title": "Semgrep",
+      "type": "Repo",
+      "url": "https://github.com/semgrep/semgrep",
+      "level": 1
+    },
+    {
+      "title": "Giskard",
+      "type": "Repo",
+      "url": "https://github.com/Giskard-AI/giskard-oss",
+      "level": 1
+    },
+    {
+      "title": "LLM-Factuality-Survey",
+      "type": "Repo",
+      "url": "https://github.com/wangcunxiang/LLM-Factuality-Survey",
+      "level": 1
+    },
+    {
+      "title": "nono",
+      "type": "Repo",
+      "url": "https://github.com/nolabs-ai/nono",
+      "level": 1
+    },
+    {
+      "title": "Vectara Hallucination Leaderboard",
+      "type": "Repo",
+      "url": "https://github.com/vectara/hallucination-leaderboard",
+      "level": 1
+    },
+    {
+      "title": "Tracing the thoughts of a large language model",
+      "type": "Article",
+      "url": "https://anthropic.com/research/tracing-thoughts-language-model",
+      "level": 1
+    },
+    {
+      "title": "Wassette",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/wassette",
+      "level": 1
+    },
+    {
+      "title": "pyvene",
+      "type": "Repo",
+      "url": "https://github.com/stanfordnlp/pyvene",
+      "level": 1
+    },
+    {
+      "title": "Agentic Security",
+      "type": "Repo",
+      "url": "https://github.com/msoedov/agentic_security",
+      "level": 1
+    },
+    {
+      "title": "Defending Against Neural Fake News",
+      "type": "Repo",
+      "url": "https://github.com/rowanz/grover/tree/master/realnews",
+      "level": 1
+    },
+    {
+      "title": "LLM Attacks",
+      "type": "Repo",
+      "url": "https://github.com/llm-attacks/llm-attacks",
+      "level": 1
+    },
+    {
+      "title": "camel-prompt-injection",
+      "type": "Repo",
+      "url": "https://github.com/google-research/camel-prompt-injection",
+      "level": 1
+    },
+    {
+      "title": "Guardrails AI",
+      "type": "Repo",
+      "url": "https://github.com/guardrails-ai/guardrails",
+      "level": 1
+    },
+    {
+      "title": "TransformerLens",
+      "type": "Repo",
+      "url": "https://github.com/TransformerLensOrg/TransformerLens",
+      "level": 1
+    },
+    {
+      "title": "OpenAI Guardrails",
+      "type": "Repo",
+      "url": "https://github.com/openai/openai-guardrails-python",
+      "level": 1
+    },
+    {
+      "title": "Pentest-Swarm-AI",
+      "type": "Repo",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "level": 1
+    },
+    {
+      "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.05232",
+      "level": 1
+    },
+    {
+      "title": "Can Knowledge Graphs Reduce Hallucinations in LLMs? : A Survey",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.07914",
+      "level": 1
+    },
+    {
+      "title": "Anthropic Safety",
+      "type": "Article",
+      "url": "https://anthropic.com/safety",
+      "level": 1
+    },
+    {
+      "title": "open-kritt",
+      "type": "Repo",
+      "url": "https://github.com/Kritt-ai/open-kritt",
+      "level": 1
+    },
+    {
+      "title": "SecAlign",
+      "type": "Repo",
+      "url": "https://github.com/facebookresearch/SecAlign",
+      "level": 1
+    },
+    {
+      "title": "llm-security",
+      "type": "Repo",
+      "url": "https://github.com/greshake/llm-security",
+      "level": 1
+    },
+    {
+      "title": "agent-sandbox",
+      "type": "Repo",
+      "url": "https://github.com/kubernetes-sigs/agent-sandbox",
+      "level": 1
+    },
+    {
+      "title": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2612.03002",
+      "level": 1
+    },
+    {
+      "title": "pentest-ai",
+      "type": "Repo",
+      "url": "https://github.com/0xSteph/pentest-ai",
+      "level": 1
+    },
+    {
+      "title": "A Walkthrough of Toy Models of Superposition w/ Jess Smith - Neel Nanda",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=R3nbXgMnVqQ",
+      "level": 1
+    },
+    {
+      "title": "A Walkthrough of In-Context Learning and Induction Heads Part 1 of 2 (w/ Charles Frye) - Neel Nanda",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=dCkQQYwPxdM",
+      "level": 1
+    },
+    {
+      "title": "2026 Threat Intelligence Index: Ransomware, AI, & Emerging TTP Risks",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=RKeW4Xd9V9E",
+      "level": 1
+    },
+    {
+      "title": "Getting started with Claude Security",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/getting-started-with-claude-security",
+      "level": 1
+    },
+    {
+      "title": "Guide to Architect Secure AI Agents: Best Practices for Safety",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=UMYtqHptYvA",
+      "level": 1
+    },
+    {
+      "title": "Zero-Click Attacks: AI Agents and the Next Cybersecurity Challenge",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=CMHL1bPtQdI",
+      "level": 1
+    },
+    {
+      "title": "OWASP's Top 10 Ways to Attack LLMs: AI Vulnerabilities Exposed",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=gUNXZMcd2jU",
+      "level": 1
+    },
+    {
+      "title": "What Is a Prompt Injection Attack?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=jrHRe9lSqqA",
+      "level": 1
+    },
+    {
+      "title": "AI ATTACKS! How Hackers Weaponize Artificial Intelligence",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=0tHb6U2604g",
+      "level": 1
+    },
+    {
+      "title": "Securing AI Agents with Zero Trust",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=d8d9EZHU7fw",
+      "level": 1
+    },
+    {
+      "title": "AI Is Exposing Your Data: An AI Security Problem You Can't See",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=kyJ1vd7yEPc",
+      "level": 1
+    },
+    {
+      "title": "Securing AI Agents: How to Prevent Hidden Prompt Injection Attacks",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=5ZA1lTxTH3c",
+      "level": 1
+    },
+    {
+      "title": "Security & AI Governance: Reducing Risks in AI Systems",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4QXtObc61Lw",
+      "level": 1
+    },
+    {
+      "title": "Cybersecurity Trends 2027: What's Next for AI & Quantum Security?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Yw-A3DE1V0w",
+      "level": 1
+    },
+    {
+      "title": "2-NVIDIA NeMo Guardrails Tutorial: Defend RAG Apps Against Prompt Injection | Part 1",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=-7VgYNiGxYw",
+      "level": 1
+    },
+    {
+      "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=iR4Cy-RURbo",
+      "level": 1
+    },
+    {
+      "title": "Open Source Security in the Age of AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=5WlmyncEcNM",
+      "level": 1
+    },
+    {
+      "title": "Top 10 Security Risks in AI Agents Explained",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=soFWS8NBcSU",
+      "level": 1
+    },
+    {
+      "title": "3- AI Safety And LLM Security- Nvidia NeMo Guardrails Crash Course",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=BtZ3nAk03m8",
+      "level": 1
+    },
+    {
+      "title": "Llama Guard",
+      "type": "Repo",
+      "url": "https://github.com/meta-llama/PurpleLlama/tree/main/Llama-Guard",
+      "level": 1
+    },
+    {
+      "title": "PurpleLlama",
+      "type": "Repo",
+      "url": "https://github.com/facebookresearch/PurpleLlama",
+      "level": 1
+    },
+    {
+      "title": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ueLPr_YjAnY",
+      "level": 1
+    },
+    {
+      "title": "OWASP Top 10 for LLM Applications Explained | AI Security Tutorial 2026",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=M_ycxjtvkU4",
+      "level": 1
+    },
+    {
+      "title": "AI Safety And LLM Security New Playlist- Why To Learn In 2027- Prompt Injection LLM01",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=qvrbwZ3V4-o",
+      "level": 1
+    },
+    {
+      "title": "Protecting Data in AI: Strategies for Security & Governance",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=LyfG7SGRiZA",
+      "level": 1
+    },
+    {
+      "title": "OpenClaw Security Risks: 6 Dangers of Autonomous AI Agents",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=7qZH3D7u-z8",
+      "level": 1
+    },
+    {
+      "title": "AI That’s Too Dangerous For You? What we learned from S.A.T.A.N",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=UE_vuadQrJ0",
+      "level": 1
+    },
+    {
+      "title": "TryHackMe LLM Security Walkthrough | 2026",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=rU-n9YsbUHQ",
+      "level": 1
+    },
+    {
+      "title": "PromptBench",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/promptbench",
+      "level": 1
+    },
+    {
+      "title": "What Is the AI Security Trilemma? Smart, Fast, or Secure AI?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=OvjccOrr-iw",
+      "level": 1
+    },
+    {
+      "title": "Understanding AI Agent Security: Safeguard LLM Systems Effectively",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=SAYmsKxNDF4",
+      "level": 1
+    },
+    {
+      "title": "AI Memory, RAG & Prompt Injection Explained | Stanford CS193T Lecture 3 with Cynthia Bailey",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=8Ok6ZYILp2Q",
+      "level": 1
+    },
+    {
+      "title": "Agentic AI Meets Shadow AI : Zero Trust Security for AI Automation",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=IaJ2jXmljmM",
+      "level": 1
+    },
+    {
+      "title": "What is LLMJacking? The Hidden Cloud Security Threat of AI Models",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=dibZ1itSvM4",
+      "level": 1
+    },
+    {
+      "title": "Why AI Agents Break Zero Trust at the Last Mile",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=SbrEk_tXZaE",
+      "level": 1
+    },
+    {
+      "title": "Securing & Governing Autonomous AI Agents: Risks & Safeguards",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=E_yPUsCpoC8",
+      "level": 1
+    },
+    {
+      "title": "Adversarial Prompting",
+      "type": "Article",
+      "url": "https://promptingguide.ai/risks/adversarial",
+      "level": 1
+    },
+    {
+      "title": "4-AI Safety And LLM Security- Preventing Sensitive Data Leaks",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=6HK7J7HxjJI",
+      "level": 1
+    },
+    {
+      "title": "Agentic Trust: Securing AI Interactions with Tokens & Delegation",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=lUQ2NKkCW_Q",
+      "level": 1
+    },
+    {
+      "title": "The OWASP LLM Top 10 has a few surprises for you",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=auS34nm9VAc",
+      "level": 1
+    },
+    {
+      "title": "AI Privilege Escalation: Agentic Identity & Prompt Injection Risks",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=xHJ0_Vm7lK8",
+      "level": 1
+    },
+    {
+      "title": "Unsichtbare KI-Gefahr: Prompt Injection",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FcKYb5xVM9E",
+      "level": 1
+    },
+    {
+      "title": "Tutorials",
+      "type": "Repo",
+      "url": "https://github.com/ThuCCSLab/Awesome-LM-SSP",
+      "level": 1
+    },
+    {
+      "title": "Autonomous Revolution: The Intersection of AI, Cyber Security, and Connected Cars",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=rLms76Q8bS4",
+      "level": 1
+    },
+    {
+      "title": "AI Security for Beginners: 6 FREE Resources to Learn LLM Security in 2026",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=VK18Ssk1M8A",
+      "level": 1
+    },
+    {
+      "title": "TextAttack",
+      "type": "Repo",
+      "url": "https://github.com/QData/TextAttack",
+      "level": 1
+    },
+    {
+      "title": "OWASP LLM Top 10 2026: What Changed and What to Test",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=-nNVR-Mo1Nw",
+      "level": 1
+    },
+    {
+      "title": "Ultimate Guide to Prompt Injection: Step by Step Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=oI4Ud6Jk3IM",
+      "level": 1
+    },
+    {
+      "title": "Prompt Injection Explained: The Most Dangerous AI Attack of 2025",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=b4CLXwAZtpE",
+      "level": 1
+    },
+    {
+      "title": "Prompt Injection in LLM Agents (ReAct, Langchain)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=43qfHaKh0Xk",
+      "level": 1
+    },
+    {
+      "title": "Your LLM Apps Have Weaknesses—Here's How to Find Them",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=y6Dlsz5P8s8",
+      "level": 1
+    },
+    {
+      "title": "Prompt Injection, explained",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FgxwCaL6UTA",
+      "level": 1
+    },
+    {
+      "title": "OWASP LLM01:2025 Prompt Injection Explained - Attacks, Examples, and Defenses",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=yTUaOiCaHLY",
+      "level": 1
+    },
+    {
+      "title": "Local LLM for Cybersecurity -- How to Run Security Model without Internet",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=DUfz1jR-1nE",
+      "level": 1
+    },
+    {
+      "title": "Tutorial 4 | Prompt Injection and Jailbreaking | Full Course | Practical AI Hacking Series",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=fiHffhsqLSE",
+      "level": 1
+    },
+    {
+      "title": "OWASP AI Testing Guide In Practice: Securing LLM Applications - Matteo Meucci & Marco Morana",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=NQH6eXUVTYE",
+      "level": 1
+    },
+    {
+      "title": "OpenAI",
+      "type": "Article",
+      "url": "https://openai.com/safety",
+      "level": 1
+    },
+    {
+      "title": "Advancing red teaming with people and AI (2024) [Blog",
+      "type": "Article",
+      "url": "https://openai.com/index/advancing-red-teaming-with-people-and-ai",
+      "level": 1
+    },
+    {
+      "title": "Inspect Petri",
+      "type": "Repo",
+      "url": "https://github.com/meridianlabs-ai/inspect_petri",
+      "level": 1
+    },
+    {
+      "title": "EasyJailbreak",
+      "type": "Repo",
+      "url": "https://github.com/EasyJailbreak/EasyJailbreak",
+      "level": 1
+    },
+    {
+      "title": "Microsoft Counterfit",
+      "type": "Repo",
+      "url": "https://github.com/Azure/counterfit",
+      "level": 1
+    },
+    {
+      "title": "awesomeLLM-harmful-fine-tuning-papers",
+      "type": "Repo",
+      "url": "https://github.com/git-disl/awesome_LLM-harmful-fine-tuning-papers",
+      "level": 1
+    },
+    {
+      "title": "CyberGym",
+      "type": "Repo",
+      "url": "https://github.com/sunblaze-ucb/cybergym",
+      "level": 1
+    },
+    {
+      "title": "Responsible AI: Adversarial Attacks on LLMs (YouTube)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=7P5zYUX5R9s",
+      "level": 1
+    },
+    {
+      "title": "Unseal",
+      "type": "Docs",
+      "url": "https://unseal.readthedocs.io/en/latest",
+      "level": 1
+    },
+    {
+      "title": "Alignment Science",
+      "type": "Article",
+      "url": "https://alignment.anthropic.com",
+      "level": 1
+    },
+    {
+      "title": "Prompt Injection",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/prompt_hacking/injection",
+      "level": 1
+    },
+    {
+      "title": "Google AI Red Team: Securing AI",
+      "type": "Article",
+      "url": "https://services.google.com/fh/files/blogs/google_ai_red_team_digital_final.pdf",
+      "level": 1
+    },
+    {
+      "title": "NIST AI Security Framework",
+      "type": "Article",
+      "url": "https://nist.gov",
+      "level": 1
+    },
+    {
+      "title": "Why content-based prompt-injection detection has a structural blind spot",
+      "type": "Course",
+      "url": "https://dev.to/churik5/i-tried-to-break-my-own-mcp-prompt-injection-detector-one-class-of-attack-walks-straight-through--4534",
+      "level": 1
+    },
+    {
+      "title": "AI/LLM Exploitation Challenges",
+      "type": "Course",
+      "url": "https://academy.8ksec.io/course/ai-exploitation-challenges",
+      "level": 1
+    },
+    {
+      "title": "Diverse and Effective Red Teaming with Auto-generated Rewards and Multi-step Reinforcement Learning (2024) [Paper",
+      "type": "Article",
+      "url": "https://cdn.openai.com/papers/diverse-and-effective-red-teaming.pdf",
+      "level": 1
+    },
+    {
+      "title": "Microsoft AI Red Team",
+      "type": "Article",
+      "url": "https://microsoft.com/en-us/security/blog",
+      "level": 1
+    },
+    {
+      "title": "Analyzing the Security of Machine Learning Research Code",
+      "type": "Article",
+      "url": "https://developer.nvidia.com/blog/analyzing-the-security-of-machine-learning-research-code",
+      "level": 1
+    },
+    {
+      "title": "Petri",
+      "type": "Article",
+      "url": "https://alignment.anthropic.com/2025/petri",
+      "level": 1
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 21: MCP Security Assessment",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ij9reniCa9s",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 3: From Tokens to Inference",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iZw-zqGQWSc",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "Promptfoo Tutorial: LLM Security Tests in CI/CD | AI Security 5.9",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5syTdOB77Yk",
+      "author": "The AI Threat Index"
+    },
+    {
+      "title": "Ai safety training fails prefix injection jailbreak",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tf7B2qb3X74",
+      "author": "AvancezGroup"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 34: Engagement Planning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l9N229V_Pz4",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "RAI 18 | Red Teaming and Safety Testing | Responsible AI Course | Uplatz",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hx8HTYtG7uo",
+      "author": "Uplatz"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 12: Improper Output Handling",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Av4W_tOz2Y8",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 17: Data Exfiltration via AI Outputs Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oLZRVcIAcNA",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 49: Multi-Turn Jailbreaks Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hXJWok90VLE",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 24: Unsafe Serialization",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lsN_uktZg3c",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 15: Model & Endpoint Abuse",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pHIT-SlYSJI",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 16: Embedding Attack Surface",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=04_qC2KWTz4",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 127: AI Tool Misbinding Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TXWvpb5bzCM",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 31: Telemetry & Detection",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WZcWo4lMZHw",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "RedBench: How Researchers Try to Break AI — The Red Teaming Benchmark",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r7hMjqZA-bA",
+      "author": "Praveen Govindaraj"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 20: Tool and Connector Abuse",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ke1VSAwRtKA",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 1: The OSAI Capability Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gGGRTZxUxzM",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI for Government: AI Red-Teaming Fundamentals",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7fNjGfhOT-c",
+      "author": "Skill:RE - Enabling Enterprise AI"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 9: Direct Prompt Injection",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XpTXIJgfRoo",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 35: Enterprise AI Range",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mtwp20mEQlY",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 38: Model Inversion Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DKfKmyIyU0k",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 2: Rules of Engagement & Lab Operations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TIM3Ha0tckM",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 48: Fine-Tuning Attacks Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MS9-v79d4tI",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 126: Automated Jailbreaks Explained for Defenders",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ohxuDrwKyJ4",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 145: AI Interpretability Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jDklfcVydV0",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 27: Cloud IAM & Secret Propagation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PHwADQ7Lhkg",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 17: RAG Poisoning Attacks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N0deEBaHva0",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 19: Excessive Agency",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1LYSIMegPx0",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "What Happens When You Type a URL? (2027 Blue Team, AppSec & Tech Interview Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g69Wj8Jnxbc",
+      "author": "rs0n_live"
+    },
+    {
+      "title": "Adversarial Testing for Generative AI: The Complete Safety Workflow Class 27",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zQ5qa9oywRw",
+      "author": "Ahmad Owais Khan"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 32: Control Validation & Regression",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eOsdl4jcYP0",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 13: Prompt Injection Defense Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-ehn2u82CCo",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 6: Black-Box Model Fingerprinting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dj__t69CrUU",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 11: Guardrail Evaluation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s-u58_6HqPY",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 14: Training Data Privacy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D5_YUZz7j5w",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 4: Training, Tuning & Alignment",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4GcrYgprnNk",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 23: Model Supply Chain & Provenance",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KJCRRF2SflU",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 25: Data & Model Backdoors",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iA9XlzSuO38",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 18: Cross-Tenant Leakage",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yuSQ1fGAGfc",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 28: Container & K8s Isolation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xcg8ofblqF8",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 60: NIST AI RMF Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iBPIfNEYyro",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 125: AI Model Fingerprinting Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pWeggwAkmNo",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Fundamentals Course | Preview 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aQdOsqAzAEU",
+      "author": "HarrietHacks"
+    },
+    {
+      "title": "AI Security Lesson 19: Red-Teaming Your LLM App Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CqoUiAasqng",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "6. AI Red Teaming 101 - How it all comes together (Lesson 6)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=66lBrpHs8dk",
+      "author": "Jarno Baselier"
+    },
+    {
+      "title": "AI Security Lesson 138: AI Resilience Testing Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mqJMNIPhAZE",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 5: Enterprise LLM App Anatomy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9giWWP53Qwg",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 26: Inference Server Attacks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xwviuC2xhS4",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 7: Agent, RAG & API Enumeration",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mDVd_c2cdHc",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 30: Attack-Path Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eglkdZhk4OI",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "4. AI Red Teaming 101 - Transformer Architecture (Lesson 4)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yNdtsQYfuDY",
+      "author": "Jarno Baselier"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 29: AI Trust Boundaries",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bPZqWuAM6kY",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Security Lesson 88: AI Penetration Testing Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=umTIDrv3dEk",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "18. AI Red-Teaming 101 - Sandbox - audit - allowance flows (Lesson 18)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9iSN9d-Vxsc",
+      "author": "Jarno Baselier"
+    },
+    {
+      "title": "3. AI Red Teaming 101 - Neural Networks Basics (Lesson 3)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uhZIbpxi73s",
+      "author": "Jarno Baselier"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 36: Report & Oral Defense",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ew_yyCs0V9U",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "OSAI AI Red Teaming — Lesson 22: Multi-Agent & A2A Attacks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=336YJx9aDks",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "AI Red Teaming: A Developer's Guide to LLM Security",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k_dLlvXcudw",
+      "author": "SH AI Academy"
+    },
+    {
+      "title": "AI Security Lesson 33: LLM Firewall Guardrails Explained for Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LCYhqxZvPuM",
+      "author": "SecureTechIn"
+    },
+    {
+      "title": "5. AI Red Teaming 101 - Tokenizers & Prompting (Lesson 5)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sQ31jG4BrsI",
+      "author": "Jarno Baselier"
+    },
+    {
+      "title": "AI Red Teaming Demo: Test LLMs for Prompt Injection and Jailbreaks | Netskope One",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8r5NrxWwQsk",
+      "author": "Netskope"
+    },
+    {
+      "title": "AI Red Teaming: Proactive AI Safety & Security Testing Explained!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fre2TVb1CJM",
+      "author": "SH AI Academy"
+    },
+    {
+      "title": "AI Risk Assessment for ML Engineers | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/security/ai-red-team/ai-risk-assessment/",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Threat Modeling AI/ML Systems and Dependencies | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/security/engineering/threat-modeling-aiml",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Implement security by design | Cloud Architecture Center | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/architecture/framework/security/implement-security-by-design",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "AI Defense Capabilities for Enterprise AI Security | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-defense-capabilities/catalog-ai-defense-capabilities",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Secure Developer AI Environments with Microsoft Purview - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/purview-ai-developer-apps/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Protect AI workloads with Microsoft Defender for Cloud - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/defender-for-cloud-ai-protect-workloads/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Generative AI security best practices  |  Security  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/docs/security/genai-security-bps",
+      "author": "Google Cloud",
+      "level": 2
+    }
+  ]
+}

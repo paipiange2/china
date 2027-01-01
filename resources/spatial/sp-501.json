@@ -1,0 +1,977 @@
+{
+  "skill": "Blender Python Scripting & Pipelines",
+  "resources": [
+    {
+      "title": "PolyQuilt",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/polyquilt-fork/",
+      "level": 1
+    },
+    {
+      "title": "LoopTools",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/looptools/",
+      "level": 1
+    },
+    {
+      "title": "F2",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/f2/",
+      "level": 1
+    },
+    {
+      "title": "Auto Mirror",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/auto-mirror/",
+      "level": 1
+    },
+    {
+      "title": "Tissue",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/tissue/",
+      "level": 1
+    },
+    {
+      "title": "CAD Sketcher",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/cad-sketcher/",
+      "level": 1
+    },
+    {
+      "title": "3D Print Toolbox",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/print3d-toolbox/",
+      "level": 1
+    },
+    {
+      "title": "Snapsplit",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/snapsplit/",
+      "level": 1
+    },
+    {
+      "title": "Click Joints",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/click-joints/",
+      "level": 1
+    },
+    {
+      "title": "Bool Tool",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/bool-tool/",
+      "level": 1
+    },
+    {
+      "title": "ND",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/nd/",
+      "level": 1
+    },
+    {
+      "title": "EdgeFlow",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/edgeflow/",
+      "level": 1
+    },
+    {
+      "title": "MPFB",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/mpfb/",
+      "level": 1
+    },
+    {
+      "title": "Modular Tree",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/modular-tree/",
+      "level": 1
+    },
+    {
+      "title": "Creating Extensions (Blender 4.2+)",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/advanced/extensions/getting_started.html",
+      "level": 1
+    },
+    {
+      "title": "CLI Arguments",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/advanced/command_line/extension_arguments.html",
+      "level": 1
+    },
+    {
+      "title": "GLTFLoader",
+      "type": "Docs",
+      "url": "https://threejs.org/docs/pages/GLTFLoader.html",
+      "level": 1
+    },
+    {
+      "title": "Blender Python Tutorial : An Introduction to Scripting [how to learn python for beginners]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cyt0O7saU4Q",
+      "level": 1
+    },
+    {
+      "title": "[HD] Blender 2.6 Game Engine Python Scripting Tutorial - The Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wnN2GskMtoE",
+      "level": 1
+    },
+    {
+      "title": "Blender 2.67 Tutorial - Basic Python Script",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F-cgCXg7Z3o",
+      "level": 1
+    },
+    {
+      "title": "Blender Python Scripting Tutorial : 5 Scripting Tips for Beginners [learn python for beginners]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pfhht_67x3k",
+      "level": 1
+    },
+    {
+      "title": "Blender Scripting Guide: Mastering Mesh Editing with Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TFQMNcTj5Jw",
+      "level": 1
+    },
+    {
+      "title": "Blender Python Tutorial 1 - Interface",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZGU9VEst7hw",
+      "level": 1
+    },
+    {
+      "title": "Blender 4.2 Extensions vs Add-ons Explained by CG Python.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QrDt1_Bn670",
+      "level": 1
+    },
+    {
+      "title": "How to learn Blender Python with ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o_ifOAcnKvo",
+      "level": 1
+    },
+    {
+      "title": "My 14 Most Useful Python Scripts for Blender (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gNOUqo7cLvs",
+      "level": 1
+    },
+    {
+      "title": "Blender Python Tutorial - 4 Operators",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jQFR0oPS-XI",
+      "level": 1
+    },
+    {
+      "title": "MifBlender",
+      "type": "Repo",
+      "url": "https://github.com/mifsopo1/MifBlender",
+      "level": 1
+    },
+    {
+      "title": "Building Tools",
+      "type": "Repo",
+      "url": "https://github.com/ranjian0/building_tools",
+      "level": 1
+    },
+    {
+      "title": "Spring Bones",
+      "type": "Repo",
+      "url": "https://github.com/artellblender/springbones",
+      "level": 1
+    },
+    {
+      "title": "Molecular+",
+      "type": "Repo",
+      "url": "https://github.com/u3dreal/molecular-plus",
+      "level": 1
+    },
+    {
+      "title": "Molecular Script",
+      "type": "Repo",
+      "url": "https://github.com/scorpion81/Blender-Molecular-Script",
+      "level": 1
+    },
+    {
+      "title": "AnyMachine",
+      "type": "Repo",
+      "url": "https://github.com/apekshik/anymachine",
+      "level": 1
+    },
+    {
+      "title": "BlenderSynth",
+      "type": "Repo",
+      "url": "https://github.com/OllieBoyne/BlenderSynth",
+      "level": 1
+    },
+    {
+      "title": "Kubric",
+      "type": "Repo",
+      "url": "https://github.com/google-research/kubric",
+      "level": 1
+    },
+    {
+      "title": "Blender add-on",
+      "type": "Repo",
+      "url": "https://github.com/mintdotgg/mint-blender-addon",
+      "level": 1
+    },
+    {
+      "title": "Goxel",
+      "type": "Repo",
+      "url": "https://github.com/guillaumechereau/goxel",
+      "level": 1
+    },
+    {
+      "title": "blender-addon-tester",
+      "type": "Repo",
+      "url": "https://github.com/nangtani/blender-addon-tester",
+      "level": 1
+    },
+    {
+      "title": "5 Steps to setup VSCode for Blender Python (on Windows)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YUytEtaVrrc",
+      "level": 1
+    },
+    {
+      "title": "Master the Basics of Blender Python for Geo Nodes in Just One Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Is8Qu7onvzM",
+      "level": 1
+    },
+    {
+      "title": "Art with a Blender Python Script",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W1cZXEs8EIo",
+      "level": 1
+    },
+    {
+      "title": "Create a Custom Blender Panel with less than 50 lines of Python code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qyy_6N3JV3k",
+      "level": 1
+    },
+    {
+      "title": "How to Animate 3D Characters in 1 Minute",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TjJLIuFKA20",
+      "level": 1
+    },
+    {
+      "title": "I can't live without AI making my animations now, these 13 GitHub repos are insane a f*cking goldmine for Fable 5.2 and Opus 5.5 animators D",
+      "type": "X",
+      "url": "https://x.com/flxrnc/status/2129319997876961320",
+      "level": 1
+    },
+    {
+      "title": "Your AI videos look boring? Give Opus 5.5 these 14 repos",
+      "type": "X",
+      "url": "https://x.com/0xnicc0/status/2117592218663784631",
+      "level": 1
+    },
+    {
+      "title": "BEGINNER Blender Rigging Course (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ldki5txSn5U",
+      "level": 1
+    },
+    {
+      "title": "one click to create this crazy 3D Pixar animation workflow + prompt below:",
+      "type": "X",
+      "url": "https://x.com/EHuanglu/status/2052453945583526349",
+      "level": 1
+    },
+    {
+      "title": "React 3D Animation Website Tutorial with ThreeJS (WebGi) & GSAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IyBhFma4H1A",
+      "level": 1
+    },
+    {
+      "title": "Blender 2D Animation Tutorial for Beginners (Grease Pencil Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5epzCprCdGc",
+      "level": 1
+    },
+    {
+      "title": "Blender 2D Animation Basics for Beginners - Grease pencil guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yaOEsAOnq7s",
+      "level": 1
+    },
+    {
+      "title": "NO WAY! finally a decent competitor in the 3D Stickman niche 4.6M views in the past 8 days how?",
+      "type": "X",
+      "url": "https://x.com/seergioo_gil/status/2124661708295897316",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Introduction",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/grease_pencil/animation/introduction.html",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: My New Rigging Workflow in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BiPoPMnU2VI",
+      "level": 1
+    },
+    {
+      "title": "CloudRig",
+      "type": "Docs",
+      "url": "https://extensions.blender.org/add-ons/cloudrig/",
+      "level": 1
+    },
+    {
+      "title": "Animation & Rigging Manual.",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/animation/index.html",
+      "level": 1
+    },
+    {
+      "title": "Grease Pencil Manual.",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/grease_pencil/index.html",
+      "level": 1
+    },
+    {
+      "title": "Agents in AI Studio",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/aistudio-agents",
+      "level": 1
+    },
+    {
+      "title": "Trigger workspace agent runs",
+      "type": "Docs",
+      "url": "https://developers.openai.com/workspace-agents/trigger-runs",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Animation",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/grease_pencil/animation/index.html",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Interpolation",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/grease_pencil/animation/interpolation.html",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Animation Tools",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/grease_pencil/animation/tools.html",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Selecting Grease Pencil Strokes",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/grease_pencil/modes/selection.html",
+      "level": 1
+    },
+    {
+      "title": "Blender Manual: Grease Pencil Editing",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/grease_pencil/modes/stroke_editing.html",
+      "level": 1
+    },
+    {
+      "title": "How to Rig and Animate in BLENDER!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1khSuB6sER0",
+      "level": 1
+    },
+    {
+      "title": "How to Create Unlimited 3D AI Documentary Videos for FREE (Complete Guide) In this video you will learn how to create high quality 3D docume",
+      "type": "X",
+      "url": "https://x.com/chrisdadiva/status/2074403045639852330",
+      "level": 1
+    },
+    {
+      "title": "crazy.. AI made 3D Pixar animation with just one prompt",
+      "type": "X",
+      "url": "https://x.com/EHuanglu/status/2054399965729091629",
+      "level": 1
+    },
+    {
+      "title": "Animation For Beginners! Learn to Animate like a PRO in blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AEAc_lLjOMc",
+      "level": 1
+    },
+    {
+      "title": "How to Animate ANYTHING in Blender!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JQT9sT1YuAI",
+      "level": 1
+    },
+    {
+      "title": "this is f*cking unreal - 22 GitHub repos just lowered the barrier to professional 3D modeling and animation",
+      "type": "X",
+      "url": "https://x.com/everyonebpup/status/2136856763416584324",
+      "level": 1
+    },
+    {
+      "title": "The COMPLETE BLENDER MASTERCOURSE (Part-1) #blender #b3d #animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mHnoznNqlis",
+      "level": 1
+    },
+    {
+      "title": "Full 3.5 Hour Product Animation Masterclass [Blender 4.3]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z4PKYW6DnKw",
+      "level": 1
+    },
+    {
+      "title": "How to Rig ANYTHING in Blender!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y2SWwZmwrwM",
+      "level": 1
+    },
+    {
+      "title": "I gave AI my animation job and it does it better, these 14 GitHub repos are my secret this is f*cking gold for every Claude user Loops.",
+      "type": "X",
+      "url": "https://x.com/flxrnc/status/2129687941824053366",
+      "level": 1
+    },
+    {
+      "title": "First Steps in Blender Animation – A Comprehensive Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PGvyBlgXHi8",
+      "level": 1
+    },
+    {
+      "title": "Blender Studio Official Rigs",
+      "type": "Docs",
+      "url": "https://studio.blender.org/characters/",
+      "level": 1
+    },
+    {
+      "title": "Blender Python : Why YOU should LEARN PYTHON",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fQIKEz8-Urs",
+      "author": "Darkfall"
+    },
+    {
+      "title": "AI-Driven Blender Scripting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OZY5Ck0IfQw",
+      "author": "CG Python"
+    },
+    {
+      "title": "Stop Setting Up Blender by Hand — Let AI Write the Python Script",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YKjjSsnB21c",
+      "author": "3d animation SH"
+    },
+    {
+      "title": "Blender Snippet Vault – The Fastest Way to Reuse Your Best bpy Code (Showcase & Tips)ult",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UJU20gOGAjo",
+      "author": "Sam Miller"
+    },
+    {
+      "title": "Blender Python scripting: Creating custom operators from scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0_QskeU8CPo",
+      "author": "CG Python"
+    },
+    {
+      "title": "Blender Python Script: Procedural Onshore to Offshore Wind Farm Scene (bpy)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oh6S1PiWrC0",
+      "author": "Build With AI"
+    },
+    {
+      "title": "Python Scripting Tutorial Creating a Panel That allows the User to Add and Place Bricks in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ViEiik4MV7A",
+      "author": "Ian Scott 3D Games and Movies"
+    },
+    {
+      "title": "3D Fireworks Over a Lake Created 100% with Python in Blender 5.3.1 (EEVEE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V342iPGOALo",
+      "author": "Build With AI"
+    },
+    {
+      "title": "Blender Addon #1 - Python Programming Introduction [Bpy Module, Data, Context and Types]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zVtoEGQ7EA0",
+      "author": "cordata"
+    },
+    {
+      "title": "Hands-on scripting in Blender and using the bpy module (Part 3/6)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dObIxpVbZ7k",
+      "author": "SURF Visualisation"
+    },
+    {
+      "title": "Adding a plane in blender, using python (bpy)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Er51wzwZWzY",
+      "author": "Python Blender"
+    },
+    {
+      "title": "bpy - blender python - generating geometry, shading and animation for a copper coil",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ajayBfTBi2Q",
+      "author": "Nadeem Elahi"
+    },
+    {
+      "title": "Python Tutorial for Beginners - Unlocking the Animation Power of Python in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QnvN1dieIAU",
+      "author": "CG Cookie – Learn Blender"
+    },
+    {
+      "title": "Let's Show #228 - Blender Python Tutorial - Custom Property Slider UI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gn0MpUvYtIk",
+      "author": "Event Handler"
+    },
+    {
+      "title": "Blender Python Scripting Auto Model & Animate a 3D Wooden Stool",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8k28FvTMPZw",
+      "author": "Build With AI"
+    },
+    {
+      "title": "Blender Python Tutorial: Application Timers [learn python for beginners]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RZUExdcP1q0",
+      "author": "Darkfall"
+    },
+    {
+      "title": "Visual BPY Introduction",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7DKxgw24u0o",
+      "author": "DragonFire360Media"
+    },
+    {
+      "title": "Blender+Python: Color Slices Tutorial Series, Part 2: Deforming a curve with noise",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R4CEZgw7nJU",
+      "author": "CG Python"
+    },
+    {
+      "title": "Materials + bpy scripting in blender IEE1164",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=arfXrUV3cYw",
+      "author": "Mark Santolucito"
+    },
+    {
+      "title": "Blender Python Tutorial: Auto-Generate 400+ Rigid Body Spheres Instantly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0ahvLTZ0ScA",
+      "author": "Build With AI"
+    },
+    {
+      "title": "Make a Cube and a UV Sphere in Blender Python | Beginner 3D Modeling",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jYXVkG54N5g",
+      "author": "Marble Notes"
+    },
+    {
+      "title": "Blender Python Tutorial : Creating the Text Tool Add-on [learn python for beginners]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4KwPhQX63SQ",
+      "author": "Darkfall"
+    },
+    {
+      "title": "Blender Python Tutorial - Basic Python Programming - Part 21",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oT8tIwV5e4g",
+      "author": "Sci Fi Animator"
+    },
+    {
+      "title": "Blender Python for Beginners: Code a Gingerbread Man, Rig It and Make It Walk",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4gWqQ-BwQDw",
+      "author": "GreyFrogGames"
+    },
+    {
+      "title": "Blender Python Tutorial : Finishing the Object Adder Add-on [learn python for beginners]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hF-cyH8Z7WQ",
+      "author": "Darkfall"
+    },
+    {
+      "title": "Python In Blender | Creating Awesome 3D Animations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yY3M06BCdA8",
+      "author": "Farfalla Designer"
+    },
+    {
+      "title": "Blender Python Tutorial — Lesson 1: Code a Cube Wave Animation with Python | Blender for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pftmoO1pK9I",
+      "author": "PySprint"
+    },
+    {
+      "title": "Keyframes + bpy scripting in Blender for IEE1164",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N15q6oAgxuE",
+      "author": "Mark Santolucito"
+    },
+    {
+      "title": "Blender scripting and using the context and ops in bpy (Part 4/6)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w9t_675NV_8",
+      "author": "SURF Visualisation"
+    },
+    {
+      "title": "Merlind 3D: Using Blender Python to Change Object Materials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m1JQscSCO2c",
+      "author": "John Capobianco"
+    },
+    {
+      "title": "Blender Tutorial: Python Programming With Math, Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pdN1-B69HVk",
+      "author": "Olav3D Tutorials"
+    },
+    {
+      "title": "Blender Python Tutorial : Add a keyframe & Modifier with Python [learn python for beginners]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zYi5JPmMG3w",
+      "author": "Darkfall"
+    },
+    {
+      "title": "Beginner's Introduction to Python and Blender 3d Bpy.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RUto4gkKwGM",
+      "author": "Blender Game Master"
+    },
+    {
+      "title": "Blender+Python: Color Slices Tutorial Series, Part 6: Creating a material",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K2iwBjQjgRQ",
+      "author": "CG Python"
+    },
+    {
+      "title": "Blender Python Script Study - Material Assign",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JRAhVamqzn8",
+      "author": "도미노플롯"
+    },
+    {
+      "title": "005 Blender 2.91 Python for Artists Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bswG28yysx8",
+      "author": "Shawn Irwin"
+    },
+    {
+      "title": "3D ATM Animation in Blender using Python (bpy) | Auto Camera Switching",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R4nS_0M_APw",
+      "author": "Build With AI"
+    },
+    {
+      "title": "GCAP 2018: Procedural Generation by Automating Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GWD-s24YKCE",
+      "author": "GCAP"
+    },
+    {
+      "title": "GPT-6 Astra + Blender Tutorial: How the Viral 3D Demo Was Made",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XNiGuCZvtSA",
+      "author": "reAPI"
+    },
+    {
+      "title": "Generating 3D Assets in Blender Using Python and Gemini AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4ya9QPL3gLI",
+      "author": "Sparckman"
+    },
+    {
+      "title": "Automate Blender with Anthropic Claude - Sync Python in your 3D Production Pipeline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Un6fUop901I",
+      "author": "Creatives Next"
+    },
+    {
+      "title": "Send To Blender || Houdini and Python Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dc4g1l4rxOU",
+      "author": "Simon Houdini"
+    },
+    {
+      "title": "Blender 2.5 Scripting -Part #1: Writing Python Script for Bird Leg IK",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TpH9AWze0zk",
+      "author": "Tech With Subbu Addanki"
+    },
+    {
+      "title": "\"Blender Python Scripting for Beginners | Installation, Basics & Physics\" Num 01",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ynxw5Z-HnZU",
+      "author": "Parsa"
+    },
+    {
+      "title": "Blender Development 01 - Build and Compile Blender from Source codes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=opl4Y7DfxR4",
+      "author": "VFX Pipeline"
+    },
+    {
+      "title": "Custom Rig UI Tutorial for Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CS2QGmB6fDc",
+      "author": "BlueEvilGFX"
+    },
+    {
+      "title": "AI agents built this Blender drift film: the full pipeline, hardware and how to run it",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xS9H8GSM6_Y",
+      "author": "mazadias_tech"
+    },
+    {
+      "title": "Here's Everything You Need To Get Started With Blender Scripting!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aGsbOGK9Ia8",
+      "author": "Mina Pêcheux"
+    },
+    {
+      "title": "BSLIVE 0008 / Basic Pipeline Automation Blender to Pixar USDZ",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qGBx7DM8ABY",
+      "author": "Jimmy “Blender Sushi Guy” Gunawan"
+    },
+    {
+      "title": "Daz to 3DX to iClone (by way of Blender) -- My workflow with Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WxzJ0gq_FTY",
+      "author": "Kelleytoons"
+    },
+    {
+      "title": "Blender rigging - IK FK auto snapping without scripting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6vdHwHSMeRQ",
+      "author": "Pierrick Picaut"
+    },
+    {
+      "title": "Rendering on Blender with YellowDog",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LEDqNN6RB2A",
+      "author": "YellowDog"
+    },
+    {
+      "title": "When Python Agents Meet 3D: Automating Blender from Natural Language - David Rousset",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sg6XOnJ5n1c",
+      "author": "EuroPython Conference"
+    },
+    {
+      "title": "Exploring Python in Blender (first time) | Python for Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d61zE32O89Y",
+      "author": "TD Academy"
+    },
+    {
+      "title": "Dev Wednesday: Using Python in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LHbSZ0egIUI",
+      "author": "Blockchain Center"
+    },
+    {
+      "title": "Build a Twisted Tower with Python in Blender | Step-by-Step bpy Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BXaL2TnzmJE",
+      "author": "One Small Task"
+    },
+    {
+      "title": "import bpy: modern add-on development — Blender Conference 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GP53gDHGiIQ",
+      "author": "Blender"
+    },
+    {
+      "title": "How to use LM STUDIO for BLENDER scripting - FREE local solution @AtalantaLive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TT7ahueXAn4",
+      "author": "AtalantaLive"
+    },
+    {
+      "title": "Blender Python scripting for lazy 3D artists, or how I stopped worrying and started automating...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hj3FtJsQFbA",
+      "author": "globglob"
+    },
+    {
+      "title": "Creating a Real Sea | Blender 3.3Tutorial .",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rNTQ0HfwkL8",
+      "author": "Ghazians"
+    },
+    {
+      "title": "Blender Collections | Scripting for Artists [6]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=opZy2OJp8co",
+      "author": "Blender"
+    },
+    {
+      "title": "Continue exploring Python in Blender (first time) | Python Blender #2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Iv9o2PAXV8E",
+      "author": "TD Academy"
+    },
+    {
+      "title": "Antik USD – Export Blender Scenes to Maya Arnold (Full Workflow Demo)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YRA40kj20Gk",
+      "author": "Antik Studio"
+    },
+    {
+      "title": "How To Make A simple Animation In Blender In 10 Minutes | 3D Animate Zone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IeedFHrqrDE",
+      "author": "3D AnimateZone"
+    },
+    {
+      "title": "create-blender-story-video tutorial: an AI 3D film pipeline in Blender that survives a crash",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pYMdW3umcKo",
+      "author": "VietHung Art"
+    },
+    {
+      "title": "Chris Want: Python & Blender - Designing for 3D Printing (January 13, 2014)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fic3mQgZ04Y",
+      "author": "Edmonton Py"
+    },
+    {
+      "title": "Create a Simple Rig UI with Blender Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=quXn5VoVyAI",
+      "author": "CG Python"
+    },
+    {
+      "title": "Blender Automated Rendering with Python Scripting Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mE9VeonE5rs",
+      "author": "CodeJos"
+    },
+    {
+      "title": "Create Faceless 3D Animated Storytime Videos with Claude + Blender (FREE) 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LV5W7FAobV0",
+      "author": "Too Fast To See: How Things Work"
+    },
+    {
+      "title": "AI-Generated 3D: Three.js vs Blender vs Unreal Engine 5 — One Plan, Three Pipelines | EP01",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7JiqF74-ZxQ",
+      "author": "Genesis ONE AI"
+    },
+    {
+      "title": "AnyScene GitHub Explained: Parametric Blender Scenes from a Text Brief",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YE8iQm3-Z1Q",
+      "author": "Alex Hitt"
+    },
+    {
+      "title": "Blender Pipeline Series - Creating Your First Tool in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J_2xfn0Xsi8",
+      "author": "VFX Kitchen."
+    },
+    {
+      "title": "Blender 5 3 Teacup Set Gemini AI Python Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sfncXdkdwtw",
+      "author": "Build With AI"
+    },
+    {
+      "title": "Beginner Blender Python Tutorial: for loop practice (part 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tC_Bu-VO8p0",
+      "author": "CG Python"
+    },
+    {
+      "title": "Blender Make Video Game Production Pipeline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9vaYAu0lwQM",
+      "author": "Farfalla Designer"
+    },
+    {
+      "title": "Blender Python Scripting Example",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Q5L1DZqBQw",
+      "author": "Degolegodyl"
+    },
+    {
+      "title": "Master Blender Python API – Automate & Create with Code in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fv41b-ttg7w",
+      "author": "ojamboshop"
+    },
+    {
+      "title": "Blender Pipeline Series - Installing Python Modules",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LbPJt9upyXs",
+      "author": "VFX Kitchen."
+    },
+    {
+      "title": "STOP Rendering Slow: Pro 3D Logos with Blender Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0rprazf2hRE",
+      "author": "ojamboshop"
+    },
+    {
+      "title": "Blender Pipeline Series - Pipeline Building Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pPRJnD9UVSo",
+      "author": "VFX Kitchen."
+    },
+    {
+      "title": "Add-on Tutorial",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/advanced/scripting/addon_tutorial.html",
+      "author": "Blender Foundation",
+      "level": 2
+    },
+    {
+      "title": "Quickstart - Blender Python API",
+      "type": "Course",
+      "url": "https://docs.blender.org/api/current/info_quickstart.html",
+      "author": "Blender Foundation",
+      "level": 2
+    },
+    {
+      "title": "Getting Started with Scripting in Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wWTAQP7-ZUQ",
+      "author": "Blender",
+      "level": 2
+    },
+    {
+      "title": "lorenzo-stacchio/Blender-Python-Tutorial",
+      "type": "Repo",
+      "url": "https://github.com/lorenzo-stacchio/Blender-Python-Tutorial",
+      "author": "Lorenzo Stacchio",
+      "level": 2
+    },
+    {
+      "title": "Automate Scene Creation with Python in Blender 3D | Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=flP4csFnIOc",
+      "author": "Tom mc donald",
+      "level": 1
+    },
+    {
+      "title": "Python + Blender = EASY Auto-Image/Video (Intro to Blender Scripting)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=suvTObn0Roc",
+      "author": "PageKey",
+      "level": 2
+    }
+  ]
+}

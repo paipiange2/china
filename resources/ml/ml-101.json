@@ -1,0 +1,992 @@
+{
+  "skill": "Data Analytics, Excel, SQL & BI",
+  "resources": [
+    {
+      "title": "Microsoft Excel Tutorial for Beginners - Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vl0H-qTclOg",
+      "level": 1,
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Excel Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LgXzzu68j7M",
+      "level": 1,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "SQL Tutorial - Full Database Course for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+      "level": 2,
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "SQL Course for Beginners [Full Course]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7S_tz1z_5bA",
+      "level": 2,
+      "author": "Programming with Mosh"
+    },
+    {
+      "title": "How to ACTUALLY become a Data Analyst in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RKWNRQ0OI2Q",
+      "author": "Ando Productions"
+    },
+    {
+      "title": "Data Analyst Full Project Tutorial | SQL + Excel + Power BI + Tableau | End to End | Edition 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9QB8trNV0Mg",
+      "author": "Data Tutorials"
+    },
+    {
+      "title": "How to use Power Query in Power BI | Microsoft Power BI for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gP-AxNi6uxo",
+      "author": "Alex The Analyst"
+    },
+    {
+      "title": "Learn Data Analytics Full Course 2026 | Data Analytics Complete Course | Intellipaat",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_V8BGjhBbf8",
+      "author": "Intellipaat"
+    },
+    {
+      "title": "Use Excel Like a PRO | Learn Power Query, Power Pivot & DAX in 15 MINUTES (project files included!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GsjCixoyOnE",
+      "author": "Maven Analytics"
+    },
+    {
+      "title": "End to End Data Analytics Project | Excel + Python + SQL + Power BI (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rBw-aLS7MR8",
+      "author": "GUIDE OF MAD"
+    },
+    {
+      "title": "Learn 12 Advanced SQL Concepts in 20 Minutes (project files included!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-u-kCJmJHCk",
+      "author": "Maven Analytics"
+    },
+    {
+      "title": "📊 How to use Power BI DAX - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=waG_JhBgUpM",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "👉 SQL Basics with Healthcare Data | 1 Hour",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ef4CAu-OwvM",
+      "author": "Data Wizardry"
+    },
+    {
+      "title": "Learn 12 Basic SQL Concepts in 15 Minutes (project files included!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_vxobA36UN4",
+      "author": "Maven Analytics"
+    },
+    {
+      "title": "How Much SQL, Python, Power BI You ACTUALLY Need in 2026 (AI changed the answer)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2q7nQnfl_y0",
+      "author": "Matt Mike"
+    },
+    {
+      "title": "From Excel to Power BI in 12 Minutes (Beginner Essentials)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gOs7EC-FebE",
+      "author": "MyOnlineTrainingHub"
+    },
+    {
+      "title": "How Much SQL, Python, Excel & Tableau Is Enough? | Realistic Expectations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pMQSgriJqR8",
+      "author": "Lore So What"
+    },
+    {
+      "title": "Data Analyst Mega Project 2027 | Excel, SQL, Power BI, Python & Tableau From Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LIpkhT2z1cA",
+      "author": "Data Tutorials"
+    },
+    {
+      "title": "How I use SQL as a Data Analyst",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GEBzsz8ZSXs",
+      "author": "Luke Barousse"
+    },
+    {
+      "title": "SQL+Power BI+Excel Data Analysis Portfolio Project| For Beginners| Health Analytics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4OxuHa8POQU",
+      "author": "Stacey Samoe | Data, Strategy & Life"
+    },
+    {
+      "title": "You Can Now Use SQL in Excel! (This Changes Everything)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5KYtAN2XAaw",
+      "author": "Sven Bosau"
+    },
+    {
+      "title": "Data Analyst Full Guide 2026 (FREE) | Skills, SQL, Power BI, Portfolio & AI #dataanalyst #analytics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aUTfF62Pdlw",
+      "author": "Sarven N"
+    },
+    {
+      "title": "Learn Data Modelling & Star Schema for Power BI in 20 minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4ePNrdxWtY0",
+      "author": "Chandoo"
+    },
+    {
+      "title": "How to become a Data Analyst with no experience | Data Analyst Roadmap 2026 | SQL, Python & AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-4-GbWuAFms",
+      "author": "Nishant Chahar"
+    },
+    {
+      "title": "Learn Data Analytics Full Course 2026 | Data Analytics Complete Course | Intellipaat",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ORW-kkD4Z9g",
+      "author": "Intellipaat"
+    },
+    {
+      "title": "Data Analyst Portfolio Project - SQL | Step-by-Step Guide From SQL Database to Interactive Dashboard",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0rB_memC-dA",
+      "author": "Adam Finer - Learn BI"
+    },
+    {
+      "title": "Excel Data Analysis Full Course Tutorial (7+ Hours)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qrbf9DtR3_c",
+      "author": "Learn Skills Daily"
+    },
+    {
+      "title": "Learn 80% of Data Analysis in Excel in Just 12 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O1QfG5SXRkM",
+      "author": "Kenji Explains"
+    },
+    {
+      "title": "How to connect SQL Server in Power BI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DGYbWBRxGGQ",
+      "author": "BI Tricks"
+    },
+    {
+      "title": "Complete Data Analyst Project — SQL, Python & Power BI (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LQa0SiuZfhA",
+      "author": "Mansi G."
+    },
+    {
+      "title": "Excel, SQL & Power BI | The Ultimate Data Analytics Portfolio Project | Beginner to Pro 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y_GT2GHHQUc",
+      "author": "Data Professionals"
+    },
+    {
+      "title": "Excel Tutorial for Beginners 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8O_ws3SWjHs",
+      "author": "Data With Ezekiel"
+    },
+    {
+      "title": "Learn Power BI | Go from Data to Dashboard in 15 Minutes (full tutorial + project files included)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aLV4Qe60VK4",
+      "author": "Maven Analytics"
+    },
+    {
+      "title": "How to Start a Data Analyst Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l_T_O5Rri04",
+      "author": "Data Bench"
+    },
+    {
+      "title": "End-to-End Data Analysis Project 2024 | SQL & Power BI | Beginner Friendly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jdGJWloo-OU",
+      "author": "Absent Data"
+    },
+    {
+      "title": "I started my data analyst career taking these beginner courses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SfE3aO3LWi0",
+      "author": "Wale Gbads"
+    },
+    {
+      "title": "Data Analyst Interview | 30 Must-Know Concepts Explained #powerbi #python #sql #excel #dataanalytics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hxUiyfTW--4",
+      "author": "Data Tutorials"
+    },
+    {
+      "title": "🚀 Complete Power BI Tutorial in Just 15 Minutes (Full Crash Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RZBAaIsnUbU",
+      "author": "Accounts Expert"
+    },
+    {
+      "title": "Data Analyst Portfolio Project: Build an Excel Dashboard (with Solutions)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OMFlZ6PI6Sk",
+      "author": "Maven Analytics"
+    },
+    {
+      "title": "Give me 5 minutes, and I'll teach you how to become a Top Data Analyst",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BIv4PHA_rek",
+      "author": "Abhay Bhagat"
+    },
+    {
+      "title": "SQL + Excel Data Analyst Project | Complete Step-by-Step Tutorial #sql #excel #dataanalytics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QFlwFLmgR84",
+      "author": "Data Tutorials"
+    },
+    {
+      "title": "dbt for Beginners | What the SQL code actually looks like",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WwL0EJCnb3c",
+      "author": "Maven Analytics"
+    },
+    {
+      "title": "Data Analyst Portfolio Project | Excel, SQL & Power BI | End-to-End Tutorial + Free Dataset",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f-bGNM1BHag",
+      "author": "Data Analysis"
+    },
+    {
+      "title": "How I’d Become a Data Analyst in 2026 (the full roadmap)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hGCKdMsfU7g",
+      "author": "Christine Jiang"
+    },
+    {
+      "title": "Learning Databases Beyond SQL: My First Day with Oracle Tables",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/learning-databases-beyond-sql-my-first-day-with-oracle-tables-33ig",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "Translating Messy Data, DAX, and Dashboards into Actions Using Power BI",
+      "type": "Article",
+      "url": "https://dev.to/lilian_gathoni/translating-messy-data-dax-and-dashboards-into-actions-using-power-bi-1lc8",
+      "author": "LILIAN GATHONI"
+    },
+    {
+      "title": "AI-Written SQL: A Compilable Spec Breaks the Hallucination",
+      "type": "Article",
+      "url": "https://dev.to/esproc_spl/ai-written-sql-a-compilable-spec-breaks-the-hallucination-h73",
+      "author": "Judy"
+    },
+    {
+      "title": "Advanced SQL for Data Analytics: Advanced Techniques Every Data Analyst Should Know",
+      "type": "Article",
+      "url": "https://dev.to/mburu_champ/advanced-sql-for-data-analytics-advanced-techniques-every-data-analyst-should-know-3hjm",
+      "author": "Mburu"
+    },
+    {
+      "title": "Why I, as Someone Who Likes MySQL, Now Want to Recommend PostgreSQL",
+      "type": "Article",
+      "url": "https://dev.to/catatsuy/why-i-as-someone-who-likes-mysql-now-want-to-recommend-postgresql-2a8i",
+      "author": "catatsuy"
+    },
+    {
+      "title": "SQL Pattern Matching As A Beginner (LIKE, ILIKE, IN, BETWEEN)",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/sql-pattern-matching-finally-makes-sense-like-ilike-in-between-3o9n",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "Day 19 of 60: From Raw SQL to a Full Stack FastAPI App.",
+      "type": "Article",
+      "url": "https://dev.to/mbugua_cessy/day-19-of-60-from-raw-sql-to-a-full-stack-fastapi-app-4jp4",
+      "author": "Cess Mbugua"
+    },
+    {
+      "title": "Oracle SQL/JSON: The Developer's Guide to Querying JSON Like a Pro",
+      "type": "Article",
+      "url": "https://dev.to/rick_houlihan_cf110dba340/oracle-sqljson-the-developers-guide-to-querying-json-like-a-pro-3hmf",
+      "author": "Rick Houlihan"
+    },
+    {
+      "title": "Why a read-only database user is not enough when connecting AI tools to SQL",
+      "type": "Article",
+      "url": "https://dev.to/datahashi/why-a-read-only-database-user-is-not-enough-when-connecting-ai-tools-to-sql-3p1j",
+      "author": "Tuan Vo"
+    },
+    {
+      "title": "Stop Indexing Boolean Columns in PostgreSQL. Do This Instead.",
+      "type": "Article",
+      "url": "https://dev.to/ihssmaheel/stop-indexing-boolean-columns-in-postgresql-do-this-instead-1k98",
+      "author": "Mohamed Ismail"
+    },
+    {
+      "title": "Stop Writing Fragile Prompts: Extract Structured Data from PDFs with DSPy + CocoIndex",
+      "type": "Article",
+      "url": "https://dev.to/badmonster0/stop-writing-fragile-prompts-extract-structured-data-from-pdfs-with-dspy-cocoindex-10ln",
+      "author": "Linghua Jin"
+    },
+    {
+      "title": "I Built an Interactive SQL Quiz App for devs and analysts",
+      "type": "Article",
+      "url": "https://dev.to/hyggedev/i-built-an-interactive-sql-quiz-app-for-devs-and-analysts-337b",
+      "author": "Chris Hansen"
+    },
+    {
+      "title": "AI Agents Can Run SQL Now. Where Should Database Teams Draw the Line?",
+      "type": "Article",
+      "url": "https://dev.to/davidmurray/ai-agents-can-run-sql-now-where-shoulddatabase-teams-draw-the-line-2e14",
+      "author": "David Murray"
+    },
+    {
+      "title": "🚨 3 PostgreSQL Anti-Patterns That Are Silently Killing Your App's Performance",
+      "type": "Article",
+      "url": "https://dev.to/mindinu/3-postgresql-anti-patterns-that-are-silently-killing-your-apps-performance-1e5k",
+      "author": "Mindinu Ariyawansha"
+    },
+    {
+      "title": "ROLLUP vs CUBE: How I Finally Understood SQL Subtotals",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/rollup-vs-cube-how-i-finally-understood-sql-subtotals-4a49",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "Mastering Intermediate & Advanced SQL: A Practical Healthcare Analytics Guide",
+      "type": "Article",
+      "url": "https://dev.to/prudence_korir_/mastering-intermediate-advanced-sql-a-practical-healthcare-analytics-guide-4iag",
+      "author": "PRUDENCE KORIR"
+    },
+    {
+      "title": "Joins in PostgreSQL Using DBeaver",
+      "type": "Article",
+      "url": "https://dev.to/sharon_m/joins-in-postgresql-using-dbeaver-4oip",
+      "author": "Sharon M."
+    },
+    {
+      "title": "I Built a PostgreSQL User Analytics System — Here’s What I Learned About Real SQL",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/i-built-a-postgresql-user-analytics-system-heres-what-i-learned-about-real-sql-11mm",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "SQL Joins and Window Functions",
+      "type": "Article",
+      "url": "https://dev.to/kinyywa-data-analyst/sql-joins-and-window-functions-13ia",
+      "author": "Analyst Kinywa"
+    },
+    {
+      "title": "TailwindSQL: The Weirdest, and Maybe Nicest, Developer Trend You’ll See Today",
+      "type": "Article",
+      "url": "https://dev.to/web_dev-usman/tailwindsql-the-weirdest-and-maybe-nicest-developer-trend-youll-see-today-3ee0",
+      "author": "Muhammad Usman"
+    },
+    {
+      "title": "Build a small job-market tracker with Google Jobs, Python and SQLite",
+      "type": "Article",
+      "url": "https://dev.to/atlasdata/build-a-small-job-market-tracker-with-google-jobs-python-and-sqlite-380k",
+      "author": "Atlas Data"
+    },
+    {
+      "title": "My Data Lake Runs on MongoDB and PostgreSQL and I’m Not Sorry",
+      "type": "Article",
+      "url": "https://dev.to/srsandrade/my-data-lake-runs-on-mongodb-and-postgresql-and-im-not-sorry-1g2j",
+      "author": "Sara A."
+    },
+    {
+      "title": "Hello World, Literally: Mapping Real-World Data using Geospatial Python",
+      "type": "Article",
+      "url": "https://dev.to/up_min_sparcs/hello-world-literally-mapping-real-world-data-using-geospatial-python-4995",
+      "author": "Ryan Maquiling"
+    },
+    {
+      "title": "How to capture gap-free L2 order book data from Binance",
+      "type": "Article",
+      "url": "https://dev.to/baldquant/how-to-capture-gap-free-l2-order-book-data-from-binance-3a70",
+      "author": "BaldQuant"
+    },
+    {
+      "title": "How Analysts Translate Messy Data, DAX, and Dashboards into Action Using Power BI",
+      "type": "Article",
+      "url": "https://dev.to/s_ndungu_ebc94c8db8906f72/translating-data-chaos-into-business-actions-with-power-bi-keh",
+      "author": "Kinyanjui"
+    },
+    {
+      "title": "The Day I Chose VARCHAR(255) and Regretted It: A PostgreSQL String Story",
+      "type": "Article",
+      "url": "https://dev.to/igornosatov_15/the-day-i-chose-varchar255-and-regretted-it-a-postgresql-string-story-29l5",
+      "author": "Igor Nosatov"
+    },
+    {
+      "title": "JSONB performance: declare access patterns to PostgreSQL query planner",
+      "type": "Article",
+      "url": "https://dev.to/franckpachot/jsonb-performance-declare-access-patterns-to-postgresql-query-planner-2cip",
+      "author": "Franck Pachot"
+    },
+    {
+      "title": "How to Use Databricks SQL With the VisuaLeaf Database Client",
+      "type": "Article",
+      "url": "https://dev.to/visualeaf/how-to-use-databricks-sql-with-the-visualeaf-database-client-3adm",
+      "author": "VisuaLeaf"
+    },
+    {
+      "title": "Best Database Design Tools for 2027: Windows, macOS & Linux",
+      "type": "Article",
+      "url": "https://dev.to/visualeaf/best-database-design-tools-for-2027-windows-macos-linux-2m6j",
+      "author": "VisuaLeaf"
+    },
+    {
+      "title": "PostgreSQL Said No to Query Hints for 20 Years. Postgres 19 Ships Them.",
+      "type": "Article",
+      "url": "https://dev.to/polliog/postgresql-said-no-to-query-hints-for-20-years-postgres-19-ships-them-3f0i",
+      "author": "Polliog"
+    },
+    {
+      "title": "Turn Anything Into a Queryable SQLite Database",
+      "type": "Article",
+      "url": "https://dev.to/mukhtar_onif/turn-anything-into-a-queryable-sqlite-database-3991",
+      "author": "Mukhtar"
+    },
+    {
+      "title": "Learning SQL in Practice: LeetCode Challenges and Setting Up PostgreSQL",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/learning-sql-in-practice-leetcode-challenges-and-setting-up-postgresql-5a51",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "SQL database architecture, use cases, and monitoring: a practitioner's guide",
+      "type": "Article",
+      "url": "https://dev.to/damasosanoja/sql-database-architecture-use-cases-and-monitoring-a-practitioners-guide-16mk",
+      "author": "Damaso Sanoja"
+    },
+    {
+      "title": "Joins in SQL",
+      "type": "Article",
+      "url": "https://dev.to/aj_arul/joins-in-sql-1afh",
+      "author": "Arul .A"
+    },
+    {
+      "title": "Learning SQL Subqueries as a Beginner: What Made Sense and What Didn’t",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/learning-sql-subqueries-as-a-beginner-what-made-sense-and-what-didnt-5a0p",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "QUICK SQL REVISION",
+      "type": "Article",
+      "url": "https://dev.to/blackwatch021/quick-sql-revision-2cj9",
+      "author": "Blackwatch"
+    },
+    {
+      "title": "SQL Dates Finally Made Sense: NOW, AGE, EXTRACT, and Why Time Is Weird",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/sql-dates-finally-made-sense-now-age-extract-and-why-time-is-weird-39on",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "SQL Stored Procedures: From Hard‑Coded Logic to Reusable SQL",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/sql-stored-procedures-from-hard-coded-logic-to-reusable-sql-mn5",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "SQLite as an MCP context saver: stop cramming raw API data into your LLM",
+      "type": "Article",
+      "url": "https://dev.to/richardbaxter/sqlite-as-an-mcp-context-saver-stop-cramming-raw-api-data-into-your-llm-2oj4",
+      "author": "Richard Baxter"
+    },
+    {
+      "title": "SQL WHERE Clause: I Thought I Knew It… Until It Asked Me About LIKE 😭",
+      "type": "Article",
+      "url": "https://dev.to/yuktisays/sql-where-clause-i-thought-i-knew-it-until-it-asked-me-about-like-1jha",
+      "author": "Yukti Sahu"
+    },
+    {
+      "title": "Databases & SQL Basics As A Beginner: A Practical Introduction",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/databases-sql-basics-what-i-learned-on-day-one-2gk7",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "Understanding `GROUP BY` in SQL",
+      "type": "Article",
+      "url": "https://dev.to/andrewlegacci/understanding-group-by-in-sql-1e3c",
+      "author": "andrewlegacci"
+    },
+    {
+      "title": "Stop Wiring Up Database Drivers Manually — A Simpler Python Database API",
+      "type": "Article",
+      "url": "https://dev.to/adebayopeter/stop-wiring-up-database-drivers-manually-a-simpler-python-database-api-3fj6",
+      "author": "Adebayo Olaonipekun"
+    },
+    {
+      "title": "SQL JOINs Explained Visually: INNER, LEFT, RIGHT, FULL & CROSS",
+      "type": "Article",
+      "url": "https://dev.to/visualeaf/sql-joins-explained-visually-inner-left-right-full-cross-22cj",
+      "author": "VisuaLeaf"
+    },
+    {
+      "title": "How Analysts Translate Messy Data, DAX, and Dashboards into Action Using Power BI",
+      "type": "Article",
+      "url": "https://dev.to/jason_ndalamia/how-analysts-translate-messy-data-dax-and-dashboards-into-action-using-power-bi-f77",
+      "author": "Jason Ndalamia"
+    },
+    {
+      "title": "UUIDv7 in PostgreSQL 18: What Random Primary Keys Actually Cost You",
+      "type": "Article",
+      "url": "https://dev.to/polliog/uuidv7-in-postgresql-18-what-random-primary-keys-actually-cost-you-51ob",
+      "author": "Polliog"
+    },
+    {
+      "title": "Is Data Science Worth It for Developers? My Honest Take",
+      "type": "Article",
+      "url": "https://dev.to/wpwebinfotech/is-data-science-worth-it-for-developers-my-honest-take-4gmp",
+      "author": "Elsie Rainee"
+    },
+    {
+      "title": "PostgreSQL INCLUDE indexes: what problem are they trying to solve?",
+      "type": "Article",
+      "url": "https://dev.to/franckpachot/postgresql-include-indexes-what-problem-are-they-trying-to-solve-4f4n",
+      "author": "Franck Pachot"
+    },
+    {
+      "title": "A Practical Guide To Entity Resolution in Python (No Database, No Machine Learning)",
+      "type": "Article",
+      "url": "https://dev.to/prithwish_nath/a-practical-guide-to-entity-resolution-in-python-no-database-no-machine-learning-3pnl",
+      "author": "Prithwish Nath"
+    },
+    {
+      "title": "Real world considerations: MS-SQL vs PostgreSQL vs MySQL",
+      "type": "Article",
+      "url": "https://dev.to/marko_mgi_b8a9b2bc90838b/real-world-considerations-ms-sql-vs-postgresql-vs-mysql-kce",
+      "author": "Marko Mägi"
+    },
+    {
+      "title": "Turso: A Rust Rewrite of SQLite. Setup Guide and Whether It's Worth Your Time",
+      "type": "Article",
+      "url": "https://dev.to/arshtechpro/turso-a-rust-rewrite-of-sqlite-setup-guide-and-whether-its-worth-your-time-16lk",
+      "author": "ArshTechPro"
+    },
+    {
+      "title": "PostgreSQL global statistics on partitionned table require a manual ANALYZE",
+      "type": "Article",
+      "url": "https://dev.to/aws-heroes/postgresql-global-statistics-on-partitionned-table-require-a-manual-analyze-473h",
+      "author": "Franck Pachot"
+    },
+    {
+      "title": "Stop Writing Ugly SQL: A Developer's Guide to Clean, Readable Queries",
+      "type": "Article",
+      "url": "https://dev.to/99tools/stop-writing-ugly-sql-a-developers-guide-to-clean-readable-queries-2lp5",
+      "author": "99Tools"
+    },
+    {
+      "title": "Claude for business: testing three Claude models as SQL agents on a CRM",
+      "type": "Article",
+      "url": "https://dev.to/kimolsen/claude-for-business-testing-three-claude-models-as-sql-agents-on-a-crm-1dc1",
+      "author": "Kim Olsen"
+    },
+    {
+      "title": "Mastering SQL Joins and Window Functions: A Practical Guide with an E‑commerce Dataset",
+      "type": "Article",
+      "url": "https://dev.to/charles_ndungu/mastering-sql-joins-and-window-functions-a-practical-guide-with-an-e-commerce-dataset-ejg",
+      "author": "Charles"
+    },
+    {
+      "title": "SQL Interviews in the Age of LLMs: Patterns Over Queries",
+      "type": "Article",
+      "url": "https://dev.to/olgabraginskaya/sql-interviews-in-the-age-of-llms-patterns-over-queries-13n1",
+      "author": "Olga Braginskaya"
+    },
+    {
+      "title": "How SQL JOINs Finally Clicked for Me (and How They Can for You Too)",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/how-sql-joins-finally-clicked-for-me-and-how-they-can-for-you-too-4502",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "SQL Aggregations Finally Made Sense: GROUP BY, HAVING, MIN, MAX, AVG",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/sql-aggregations-finally-made-sense-group-by-having-min-max-avg-2n44",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "Teradata, Explained Like the Warehouse That Was There First",
+      "type": "Article",
+      "url": "https://dev.to/ramkumar-m-n/teradata-explained-like-the-warehouse-that-was-there-first-hhm",
+      "author": "Ramkumar M N"
+    },
+    {
+      "title": "Database Scaling, Explained by Breaking Things: Indexing, Replication, Caching",
+      "type": "Article",
+      "url": "https://dev.to/devopsdaily/database-scaling-explained-by-breaking-things-indexing-replication-caching-1l8e",
+      "author": "DevOps Daily"
+    },
+    {
+      "title": "Run Oracle SQL on Any PC Without the Nightmare (Docker + Linux Way)",
+      "type": "Article",
+      "url": "https://dev.to/md8_habibullah/run-oracle-sql-on-any-pc-without-the-nightmare-docker-linux-way-57nk",
+      "author": "MD. HABIBULLAH SHARIF"
+    },
+    {
+      "title": "Table Design: Database Fundamentals to Know as a Beginner",
+      "type": "Article",
+      "url": "https://dev.to/mazinocodes/table-design-databases-for-developers-as-a-beginner-451c",
+      "author": "Jessica Aki"
+    },
+    {
+      "title": "SQL Basics: DDL, DML, Filtering & Data Transformation",
+      "type": "Article",
+      "url": "https://dev.to/reinhard_bonnke_3c96981a4/sql-basics-ddl-dml-filtering-data-transformation-2301",
+      "author": "Reinhard Bonnke"
+    },
+    {
+      "title": "Machine Learning for Data Engineers: The Patterns I Actually Used Across 7 Projects",
+      "type": "Article",
+      "url": "https://dev.to/de_clerke/machine-learning-for-data-engineers-the-patterns-i-actually-used-across-7-projects-eoi",
+      "author": "De' Clerke"
+    },
+    {
+      "title": "Window Functions in PostgreSQL using DBeaver",
+      "type": "Article",
+      "url": "https://dev.to/sharon_m/window-functions-in-postgresql-using-dbeaver-doj",
+      "author": "Sharon M."
+    },
+    {
+      "title": "End-to-end: From raw data to a shared Power BI app - Power BI | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/tutorial-end-to-end-power-bi",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Aggregating and Grouping Data",
+      "type": "Course",
+      "url": "https://datacarpentry.github.io/sql-ecology-lesson/02-sql-aggregation.html",
+      "author": "Data Carpentry",
+      "level": 2
+    },
+    {
+      "title": "Formatting data tables in Spreadsheets",
+      "type": "Course",
+      "url": "https://datacarpentry.github.io/spreadsheet-ecology-lesson/01-format-data.html",
+      "author": "Data Carpentry",
+      "level": 1
+    },
+    {
+      "title": "Functions and Tables - Computational and Inferential Thinking",
+      "type": "Course",
+      "url": "https://inferentialthinking.com/chapters/08/functions-and-tables/",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Sampling and Empirical Distributions - Computational and Inferential Thinking",
+      "type": "Course",
+      "url": "https://inferentialthinking.com/chapters/10/sampling-and-empirical-distributions/index.html",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "SQL Part 1 - Basic Queries - Database Systems",
+      "type": "Docs",
+      "url": "https://cs186berkeley.net/notes/note1/",
+      "author": "UC Berkeley",
+      "level": 1
+    },
+    {
+      "title": "SQL Part 2 - Joins & Subqueries - Database Systems",
+      "type": "Docs",
+      "url": "https://cs186berkeley.net/notes/note2/",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Tables - Computational and Inferential Thinking",
+      "type": "Course",
+      "url": "https://inferentialthinking.com/chapters/06/tables/",
+      "author": "UC Berkeley",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: Get started creating in the Power BI service",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/service-get-started",
+      "author": "Microsoft Learn",
+      "level": 1
+    },
+    {
+      "title": "Visualization - Computational and Inferential Thinking",
+      "type": "Course",
+      "url": "https://inferentialthinking.com/chapters/07/visualization/",
+      "author": "UC Berkeley",
+      "level": 1
+    },
+    {
+      "title": "Learn DAX basics in Power BI Desktop - Power BI | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-quickstart-learn-dax-basics",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "1 Data visualization - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/data-visualize.html",
+      "author": "R for Data Science",
+      "level": 1
+    },
+    {
+      "title": "3 Data transformation - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/data-transform.html",
+      "author": "R for Data Science",
+      "level": 1
+    },
+    {
+      "title": "5 Data tidying - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/data-tidy.html",
+      "author": "R for Data Science",
+      "level": 1
+    },
+    {
+      "title": "19 Joins - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/joins.html",
+      "author": "R for Data Science",
+      "level": 1
+    },
+    {
+      "title": "20 Spreadsheets - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/spreadsheets.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "21 Databases - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/databases.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "How do I create plots in pandas? - pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/04_plotting.html",
+      "author": "pandas",
+      "level": 1
+    },
+    {
+      "title": "How to handle time series data with ease - pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/09_timeseries.html",
+      "author": "pandas",
+      "level": 1
+    },
+    {
+      "title": "How to combine data from multiple tables - pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/08_combine_dataframes.html",
+      "author": "pandas",
+      "level": 1
+    },
+    {
+      "title": "7  Data import – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/data-import.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "The seaborn.objects interface",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/objects_interface.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "How do I select a subset of a DataFrame?",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/03_subset_data.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "9  Layers – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/layers.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "Visualizing distributions of data",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/distributions.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "How to calculate summary statistics — pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/06_calculate_statistics.html",
+      "author": "pandas",
+      "level": 1
+    },
+    {
+      "title": "What kind of data does pandas handle?",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/01_table_oriented.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "How do I read and write tabular data?",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "How to create new columns derived from existing columns",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/05_add_columns.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "How to reshape the layout of tables",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/07_reshape_table_layout.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "How to manipulate textual data",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/10_text_data.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "14  Strings – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/strings.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "15  Regular expressions – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/regexps.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "25  Functions – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/functions.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "26  Iteration – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/iteration.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "28  Quarto – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/quarto.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "An introduction to seaborn",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/introduction.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Overview of seaborn plotting functions",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/function_overview.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Data structures accepted by seaborn",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/data_structure.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Properties of Mark objects",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/properties.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Visualizing statistical relationships",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/relational.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Visualizing categorical data",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/categorical.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Statistical estimation and error bars",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/error_bars.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Estimating regression fits",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/regression.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Building structured multi-plot grids",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/axis_grids.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Controlling figure aesthetics",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/aesthetics.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Choosing color palettes",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/color_palettes.html",
+      "author": "seaborn",
+      "level": 2
+    }
+  ]
+}

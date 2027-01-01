@@ -1,0 +1,4124 @@
+{
+  "skill": "AI Video Models (Kling, Veo, Sora, Seedance)",
+  "resources": [
+    {
+      "title": "ComfyUI Official Examples & Workflows",
+      "type": "Docs",
+      "url": "https://github.com/comfyanonymous/ComfyUI",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs API & Voice Design Docs",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs",
+      "level": 1
+    },
+    {
+      "title": "Full AI Filmmaking Course: How to Make AI Video in 2026 (Become a PRO!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fQuJdcdLpEY",
+      "level": 1
+    },
+    {
+      "title": "GPT-6 Astra Finally Solves AI Video Editing (full guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o3IEkKXXXvo",
+      "level": 1
+    },
+    {
+      "title": "Kling AI FREE — Best AI Video Generator Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_EBgsqO0qj4",
+      "level": 1
+    },
+    {
+      "title": "Paano Gumawa ng AI Video Gamit ang Cellphone | Step-by-Step AI Video Tutorial Tagalog 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aeYgN0kJigY",
+      "level": 1
+    },
+    {
+      "title": "🔥Runway ML AI Video Generator & Editor | Full Tutorial + Live Demo 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vOEz4hq1XJs",
+      "level": 1
+    },
+    {
+      "title": "How to Edit Videos with ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cR0TaYikrz8",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Videos with Google Flow Storyboard Studio.",
+      "type": "X",
+      "url": "https://x.com/chrisdadiva/status/2077670971918438601",
+      "level": 1
+    },
+    {
+      "title": "Sora AI Tutorial — How to Create Stunning AI Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i8_Pz7sBp_M",
+      "level": 1
+    },
+    {
+      "title": "How To Edit Videos With AI in 2026 (complete guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x3Go2UiHZWk",
+      "level": 1
+    },
+    {
+      "title": "Gemini Omni Flash",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/omni",
+      "level": 1
+    },
+    {
+      "title": "How to Make an AI Video with Runway AI Beginner Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5DUHRr8x88U",
+      "level": 1
+    },
+    {
+      "title": "CLAUDE AI VIDEO EDITING 🔥 Complete Setup and Guide 🚀 How to Edit Videos with Claude #claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2f7qW3ICqIY",
+      "level": 1
+    },
+    {
+      "title": "How I Make Realistic AI Videos with Seedance 2.5 - Full Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2hJsvDSPWYM",
+      "level": 1
+    },
+    {
+      "title": "Master AI Filmmaking in 30 Minutes - Advanced AI Video Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e9ZupmL9BcM",
+      "level": 1
+    },
+    {
+      "title": "Kling O1 Tutorial: 13 Features & Tips for AI Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Em6pM_MPNmc",
+      "level": 1
+    },
+    {
+      "title": "Higgsfield AI Tutorial for Beginners (2026) – Full AI Video Creation Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vZqNHh0YdYE",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Videos with Seedance AI in 2026 (AI Filmmaking Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ScGdM3Ep9Tk",
+      "level": 1
+    },
+    {
+      "title": "How to Generate Sinhala Voice AI Video Using Veo 3 | Veo 3 Ai video generator sinhala",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yM9M7kMvaoE",
+      "level": 1
+    },
+    {
+      "title": "Best AI Video Editing Tools in 2026 (Don't Choose Wrong)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OHODMrUZlpo",
+      "level": 1
+    },
+    {
+      "title": "How To Start Making AI Videos in 2027 (Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iO9MiefIpVM",
+      "level": 1
+    },
+    {
+      "title": "AI Video Editing 1 Hour Course (+ how to make money with it)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5C_l4yBFeq8",
+      "level": 1
+    },
+    {
+      "title": "AI Video EDITING : Free AI Tutorial for BEGINNERS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=adHo5G2GjcE",
+      "level": 1
+    },
+    {
+      "title": "This AI video is an Absolute Masterpiece Opus 5.5 with Seedance 2.5 is unbelievablev Prompt below:",
+      "type": "X",
+      "url": "https://x.com/Viniai_/status/2126281185588555807",
+      "level": 1
+    },
+    {
+      "title": "Complete AI Video Editing Tutorial for Beginners! (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-mBKM7Aqmy8",
+      "level": 1
+    },
+    {
+      "title": "HIGGSFIELD AI: A Beginner’s Guide to Mind-Blowing AI Video!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N0X5naSpqTk",
+      "level": 1
+    },
+    {
+      "title": "I Finally Solved AI Video Editing (Full Guide + FREE Setup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sGt1ACELN4k",
+      "level": 1
+    },
+    {
+      "title": "3 Best FREE AI Image to Video Generators in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a0mvc9bLiR8",
+      "level": 1
+    },
+    {
+      "title": "Mastering AI Video: 42 Camera Movement Vocabulary for Prompts (Visual Guide) Motion Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HOjCT6TxlHM",
+      "level": 1
+    },
+    {
+      "title": "Runway ML Tutorial - How To Use The Best AI Video Generator of 2024",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hk8l3ISfwRM",
+      "level": 1
+    },
+    {
+      "title": "This AI video is an Absolute Masterpiece Made by Fable 5.2 + Seedance 2.5 is unbelievable Prompt below:",
+      "type": "X",
+      "url": "https://x.com/Viniai_/status/2122916879824306422",
+      "level": 1
+    },
+    {
+      "title": "How to Control AI Video Camera Moves with Claude + Blender (Seedance 2.5 on Artlist)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b5RI-tdtyE0",
+      "level": 1
+    },
+    {
+      "title": "3 Best Free AI Image-to-Video Tools 2026 | Turn Any Photo into a Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VsPwHVG_Qbc",
+      "level": 1
+    },
+    {
+      "title": "Sora 2 Tutorial: How to Generate Videos Easily",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7DwdKcAyvH0",
+      "level": 1
+    },
+    {
+      "title": "Google Flow AI Video Tutorial | No Cost, Full Features",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ETZexiibz2I",
+      "level": 1
+    },
+    {
+      "title": "Best AI Video Prompt Generator 2026 (FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oT-2VO8Jzpk",
+      "level": 1
+    },
+    {
+      "title": "How to Make Your First AI Video with Higgsfield AI!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QaG-biWIy3c",
+      "level": 1
+    },
+    {
+      "title": "How to Start Making AI Videos in 2027 (Beginner Friendly)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z3Zww2Q3J3g",
+      "level": 1
+    },
+    {
+      "title": "We wrote a 51-page production guide for Seedance 2.5.",
+      "type": "X",
+      "url": "https://x.com/higgsfield_ai/status/2131608019154915383",
+      "level": 1
+    },
+    {
+      "title": "Create with Flow | How to use Google’s AI Creative Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oKjDeMtBZ4g",
+      "level": 1
+    },
+    {
+      "title": "How I made this AI anime fight and how to monetize it $150 burnt in credits, 122 shots, 25 hours of work Opus 5.6 + Kling 4.5 + Higgsfield +",
+      "type": "X",
+      "url": "https://x.com/DeRonin_/status/2136177848843182384",
+      "level": 1
+    },
+    {
+      "title": "How to Use Google Flow (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0vQ7UEe7rLg",
+      "level": 1
+    },
+    {
+      "title": "Here's how to turn Claude Opus 5.6 into a one-person anime studio Connect Higgsfield Anime Studio via Higgsfield MCP and give Claude your st",
+      "type": "X",
+      "url": "https://x.com/adilinthewild/status/2136964441287884948",
+      "level": 1
+    },
+    {
+      "title": "you can chat with agents to make film now.. no more manually generating single clip, step by step OpenArt tutorial below:",
+      "type": "X",
+      "url": "https://x.com/EHuanglu/status/2070531797277163559",
+      "level": 1
+    },
+    {
+      "title": "Claude Opus 5.6 reimagined Isaac Newton’s life as a 7.5-minute anime here's how to automate the workflow: > connect Claude to Higgsfield Ani",
+      "type": "X",
+      "url": "https://x.com/madmadhere/status/2136974442999755164",
+      "level": 1
+    },
+    {
+      "title": "How to Make 3D Animation MOVIE with AI 🤖",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=amFOIYqN6dM",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.5 Tutorial: How to Make AI Videos With Seedance in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AuviLdG_PSc",
+      "level": 1
+    },
+    {
+      "title": "Some Silly Moves Seedance 2.5 prompt in the replies.",
+      "type": "X",
+      "url": "https://x.com/aimikoda/status/2115446648704827633",
+      "level": 1
+    },
+    {
+      "title": "Text-to-speech — Voice design",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/voice-design",
+      "level": 1
+    },
+    {
+      "title": "Don't F*** with her Made using Seedance 2.5 on @wavespeed_ai Prompt : Create a live-action cinematic revenge-comedy video set in a Seoul sub",
+      "type": "X",
+      "url": "https://x.com/AIwithSynthia/status/2108760866422415701",
+      "level": 1
+    },
+    {
+      "title": "I make animations people watch twice now, these 14 GitHub repos are my secret this is serious f*cking gold for Fable 5.2 and Opus 5.5 users",
+      "type": "X",
+      "url": "https://x.com/woodxbt/status/2125937761127444914",
+      "level": 1
+    },
+    {
+      "title": "Ultimate SORA Guide 2026: How To Use Sora For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DXjfV3zBhXw",
+      "level": 1
+    },
+    {
+      "title": "Google Flow Tutorial (How To Use Google Flow) 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5fX2xnWntaw",
+      "level": 1
+    },
+    {
+      "title": "Runway Gen 4.5 - Tutorial & How to Use in 5 MINUTES! [ 2026 ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w_kKWDyPZnI",
+      "level": 1
+    },
+    {
+      "title": "How to Use Sora 2 (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lHhHEw-Nkg0",
+      "level": 1
+    },
+    {
+      "title": "How to Make Viral Stickman Animated Shorts Using FREE AI TOOLS (NO CLAUDE CODE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-fgNFJCQZGk",
+      "level": 1
+    },
+    {
+      "title": "Goodbye VEO... Ultimate Kling 3.0 Guide 2026 (How to use Kling AI for beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k6jn5xjqYSo",
+      "level": 1
+    },
+    {
+      "title": "everyone is asking how I made this 3.5 hour Holy Bible anime here is how: > uploaded the Holy Bible to Claude > translated it into Japanese",
+      "type": "X",
+      "url": "https://x.com/emberclips_ai/status/2136582945460953103",
+      "level": 1
+    },
+    {
+      "title": "How to Make Cartoon Videos with AI (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BnquzIGVuKc",
+      "level": 1
+    },
+    {
+      "title": "i'm begging you to steal this AI anime fight pipeline tonight it took $150 in credits, 122 shots, 25 hours to build a full anime fight Opus",
+      "type": "X",
+      "url": "https://x.com/sakatayasha/status/2136397600257704158",
+      "level": 1
+    },
+    {
+      "title": "How to Start Making AI Anime in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JCgQWowTje4",
+      "level": 1
+    },
+    {
+      "title": "SORA BROKEN COMBOS THAT ONLY PRO PLAYERS KNOW | FULL GUIDE SORA 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FYm1H48GR2w",
+      "level": 1
+    },
+    {
+      "title": "PROMPT: \"Luffy coding on a Macbook on the Thousand Sunny, RAGING, then throwing it overboard.\" - Seedance 2.0 WOOOOOOOW",
+      "type": "X",
+      "url": "https://x.com/KingBootoshi/status/2021349878232907790",
+      "level": 1
+    },
+    {
+      "title": "Best AI Animation Tutorial - FREE Options | Step-by-Step (Ghibli Studio Inspired)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bFNArVcdG3Y",
+      "level": 1
+    },
+    {
+      "title": "How to Create Full Animated Stories Using ChatGPT Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9yvQTR2siPM",
+      "level": 1
+    },
+    {
+      "title": "Veo 3 prompt guide",
+      "type": "Docs",
+      "url": "https://deepmind.google/models/veo/prompt-guide/",
+      "level": 1
+    },
+    {
+      "title": "Veo",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/veo",
+      "level": 1
+    },
+    {
+      "title": "Text-to-speech — Voice replication",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/voice-replication",
+      "level": 1
+    },
+    {
+      "title": "Text-to-speech — Voice remixing",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/voice-remixing",
+      "level": 1
+    },
+    {
+      "title": "Build a voice agent that follows an SOP",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/audio/sop_voice_workflows/readme",
+      "level": 1
+    },
+    {
+      "title": "Evaluating and tuning GPT-Live voices with Audio Understanding",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/audio/audio_understanding_voice_tuning/guides/voice-tuning/readme",
+      "level": 1
+    },
+    {
+      "title": "Account",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/help-center/account",
+      "level": 1
+    },
+    {
+      "title": "Models",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/models",
+      "level": 1
+    },
+    {
+      "title": "Text to Dialogue",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/text-to-dialogue",
+      "level": 1
+    },
+    {
+      "title": "Image & Video",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/image-video",
+      "level": 1
+    },
+    {
+      "title": "Avatars",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/image-video/avatars",
+      "level": 1
+    },
+    {
+      "title": "Ads Engine",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/ads-engine",
+      "level": 1
+    },
+    {
+      "title": "Dubbing",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/dubbing",
+      "level": 1
+    },
+    {
+      "title": "Eleven Lipsync",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "level": 1
+    },
+    {
+      "title": "Voices",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/voices",
+      "level": 1
+    },
+    {
+      "title": "Voice remixing",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/voice-remixing",
+      "level": 1
+    },
+    {
+      "title": "Forced Alignment",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/forced-alignment",
+      "level": 1
+    },
+    {
+      "title": "my browser before Magnific Desktop Seedance 2.5 prompt + best features below",
+      "type": "X",
+      "url": "https://x.com/techhalla/status/2093364330985136572",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.5 vs Seedance 2.6 vs MAGI-2 vs HappyWan vs Kling 4.5 vs Muse Video 2 My biggest test yet on @Wivyai with one of my trickiest prom",
+      "type": "X",
+      "url": "https://x.com/YourAlphaMom/status/2135111125352288459",
+      "level": 1
+    },
+    {
+      "title": "a cursed ronin just got his own 8-minute anime how to run your own anime studio with Claude Opus 5.6 + Higgsfield Anime Studio: 1.",
+      "type": "X",
+      "url": "https://x.com/NiphermeDave/status/2137003134379565508",
+      "level": 1
+    },
+    {
+      "title": "How To Make AI Cartoon Animation Videos of Yourself",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JFUzS1I86c8",
+      "level": 1
+    },
+    {
+      "title": "How I Make Realistic AI Short Films Using Seedance 2.5 - Full Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wFbgrPmVXb0",
+      "level": 1
+    },
+    {
+      "title": "FREE AI Cartoon Animation Tutorial for Beginners (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2mJcMk3kC08",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Custom Text to Speech AI Voice Generator in AI Studio",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/build-custom-text-to-speech-app",
+      "level": 1
+    },
+    {
+      "title": "Text to Speech AI Voice Generator",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/text-to-speech",
+      "level": 1
+    },
+    {
+      "title": "How to Use Google VEO 3.1 Ultra for Free (Full Tutorial 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NicChuZkqlw",
+      "level": 1
+    },
+    {
+      "title": "How I Create AI Cartoon Movies (Complete Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F20s6U9EPoM",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.5 can now re-shoot any video from infinite angles.",
+      "type": "X",
+      "url": "https://x.com/Scenario_gg/status/2102365054389899695",
+      "level": 1
+    },
+    {
+      "title": "王家卫电影风格 有点像是刘德华和金城武混合体一样，有点像刘德华感觉有点像金城武哈哈！",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2020415877993156966",
+      "level": 1
+    },
+    {
+      "title": "Runway Workflows - Tutorial for Beginners & How to Use [ 2026 ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YIfw3QzP3A8",
+      "level": 1
+    },
+    {
+      "title": "How To Make an AI Animated Short Film (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zYPgz6sOy74",
+      "level": 1
+    },
+    {
+      "title": "Runway AI - Tutorial for Beginners in 13 MINUTES ! [ FULL GUIDE ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c38vtLw1nSk",
+      "level": 1
+    },
+    {
+      "title": "how to build an autonomous anime production pipeline with Claude Opus 5.6 and Higgsfield Anime Studio 1.",
+      "type": "X",
+      "url": "https://x.com/axultan/status/2136988555884818764",
+      "level": 1
+    },
+    {
+      "title": "RUNWAY AI - Komplettes Einsteiger-Tutorial in 9 Minuten! [Vollständige Anleitung 2026]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3MBlesCZ2Vw",
+      "level": 1
+    },
+    {
+      "title": "Isometric Anime Show Map Dioramas by GPT Image 2 ️ Prompt",
+      "type": "X",
+      "url": "https://x.com/TechieBySA/status/2091529289283866634",
+      "level": 1
+    },
+    {
+      "title": "USER SORA LIAT INI❗GAMEPLAY SORA PATCH TERBARU + TIPS JAGO SORA EXP LANE❗BUILD SORA TERSAKIT 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PK7LrgMfOFs",
+      "level": 1
+    },
+    {
+      "title": "How to Use ElevenLabs - Best Text to Speech AI Voices (FULL GUIDE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z0sD2BvUfM0",
+      "level": 1
+    },
+    {
+      "title": "How To Use Google Flow For Beginners (Step-By-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bAUHPkjRmAE",
+      "level": 1
+    },
+    {
+      "title": "SORA TUTORIAL 2026 | Tutorial for Beginners | Mobile Legends Bang: Bang",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m-v-BcgvAuA",
+      "level": 1
+    },
+    {
+      "title": "Claude Opus 5.6 + Higgsfield Kling 4.5 Preview is our internal benchmark for generative video at @higgsfield Here's the exact workflow I use",
+      "type": "X",
+      "url": "https://x.com/adilinthewild/status/2135885017159172404",
+      "level": 1
+    },
+    {
+      "title": "If Harry Potter met John Wick.",
+      "type": "X",
+      "url": "https://x.com/PJaccetturo/status/2134308450759024821",
+      "level": 1
+    },
+    {
+      "title": "CARA MAIN SORA SEASON 43 + GAMEPLAY SORA BUFF❗BUILD SORA TERSAKIT 2026❗TUTORIAL SORA PATCH BARU",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1IkYQhtSOaQ",
+      "level": 1
+    },
+    {
+      "title": "Runway ML Tutorial For Beginners 2026 | How To Use Runway ML Gen 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JD-kOEChEa4",
+      "level": 1
+    },
+    {
+      "title": "Made with seedance 2.5 Prompt A funny and heartwarming 3D animated comedy featuring a beautiful young pregnant woman with long brown hair,",
+      "type": "X",
+      "url": "https://x.com/Zarnab_with_Ai/status/2123018092427292995",
+      "level": 1
+    },
+    {
+      "title": "How to Make Cartoon Videos With AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v7Qv2QrRv1c",
+      "level": 1
+    },
+    {
+      "title": "this means AI camera now can film any complicated shot..",
+      "type": "X",
+      "url": "https://x.com/EHuanglu/status/2110753787287863579",
+      "level": 1
+    },
+    {
+      "title": "Runway AI - Tutorial for Beginners in 9 MINUTES ! [ FULL GUIDE 2026 ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oE0yxCaHpEE",
+      "level": 1
+    },
+    {
+      "title": "How To Make Insane AI Anime Using Kling 4.5 (ITOKIRI Breakdown)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_pCSCiFnKPg",
+      "level": 1
+    },
+    {
+      "title": "How to Make Viral AI Animation Videos with Claude (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FIBjaWuGSI8",
+      "level": 1
+    },
+    {
+      "title": "Smash Ultimate: How to Sora",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JL5qF6snEz8",
+      "level": 1
+    },
+    {
+      "title": "How To Make Epic Anime Using AI (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LFxKd0FbuQ4",
+      "level": 1
+    },
+    {
+      "title": "How To Make Your Own AI Cartoon Show - AI Animation Breakdown",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZRUpbbZF0_A",
+      "level": 1
+    },
+    {
+      "title": "How To Create AI Videos Using Google VEO 3 | Google VEO 3 Master Class",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TTrJrEKVhO0",
+      "level": 1
+    },
+    {
+      "title": "SORA BEST BUILD AND COMBOS - COMPLETE TUTORIAL ~ MLBB",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yw5nvBNIx20",
+      "level": 1
+    },
+    {
+      "title": "Runway AI Tutorial 2026 | How to Use Runway AI (For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wplust4WtPA",
+      "level": 1
+    },
+    {
+      "title": "How to Make Animated Cartoon videos with AI (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oEzIrS7cM3M",
+      "level": 1
+    },
+    {
+      "title": "Runway Can Create Characters?! | An AI Animation Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lLwdj865P7g",
+      "level": 1
+    },
+    {
+      "title": "How To Use Kling AI App | Kling AI App Tutorial (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HnZV6U6POuY",
+      "level": 1
+    },
+    {
+      "title": "Google Flow | Veo 3.1 Tutorial & Real Test Results",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H1QIXRFHAVU",
+      "level": 1
+    },
+    {
+      "title": "Full Sora Hero Breakdown: Thunder & Torrent Form Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S8pJclIRYT4",
+      "level": 1
+    },
+    {
+      "title": "Ultimate VEO 3.1 Update EXPLAINED: How To Use Google Veo-3 For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FMdIIBByNZo",
+      "level": 1
+    },
+    {
+      "title": "Runway AI - Tutorial for Beginners in 17 MINUTES ! [ FULL GUIDE ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FqYRkl12ON8",
+      "level": 1
+    },
+    {
+      "title": "Clone Your Voice For AI Voice Overs!! (ElevenLabs Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aMKeRfhZkuU",
+      "level": 1
+    },
+    {
+      "title": "f*ck it, here’s how i make these AI anime ads to promote my products.",
+      "type": "X",
+      "url": "https://x.com/simonecanciello/status/2133303890624041061",
+      "level": 1
+    },
+    {
+      "title": "I made 50 seconds of ultra-realistic sci-fi horror with Claude Opus 5.6 + Higgsfield Kling 4.5 Preview Here's my entire pipeline: > Higgsfie",
+      "type": "X",
+      "url": "https://x.com/adilinthewild/status/2136590317595869476",
+      "level": 1
+    },
+    {
+      "title": "How To Use Google Flow to Create Consistent AI Characters & Videos | Full Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oCcU1C8WilI",
+      "level": 1
+    },
+    {
+      "title": "Sometimes love means standing up for the person who matters most.",
+      "type": "X",
+      "url": "https://x.com/navi_Ai2/status/2122335176286187925",
+      "level": 1
+    },
+    {
+      "title": "Sora Guide: How to Double Dash & Reset Cooldowns Instantly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MroIteWS-0w",
+      "level": 1
+    },
+    {
+      "title": "How To Use Google VEO 3 (Easy Beginners Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lmdpH1duXps",
+      "level": 1
+    },
+    {
+      "title": "90% of Players Still Can’t Play Sora Properly – Here’s How to Fix It!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ltzg80kMZcQ",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Professional AI Animated Film",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aVfawxDj6uw",
+      "level": 1
+    },
+    {
+      "title": "I built an automated anime-to-live-action pipeline with Claude Opus 5.6 + Higgsfield Kling 4.5 The idea was to use the anime itself as both",
+      "type": "X",
+      "url": "https://x.com/adilinthewild/status/2135826653268037742",
+      "level": 1
+    },
+    {
+      "title": "卧槽给我看哭了妈耶 Seedance 2.0纯文生视频，短剧演员危️ prompt 【风格】国产热门短剧风（Mini-Drama Style），极致快剪节奏，高颜值滤镜，情绪爆发，雨夜唯美虐心。",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2020687040853975223",
+      "level": 1
+    },
+    {
+      "title": "The coolest use-case for AI animation I found of new Nano Banana 2 is that you can screenshot a map and ask it to generate a panorama in ani",
+      "type": "X",
+      "url": "https://x.com/icreatelife/status/2027085364872024311",
+      "level": 1
+    },
+    {
+      "title": "Tried 2000s anime style with MiniMax H3 I really love the bold colors, graphic transitions, and exaggerated cartoon look in this one Prompt",
+      "type": "X",
+      "url": "https://x.com/Mayz1169/status/2092937375802609835",
+      "level": 1
+    },
+    {
+      "title": "How to Make an Anime Only With AI (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bGxQlpX8bDc",
+      "level": 1
+    },
+    {
+      "title": "Grok AI Cinematography Masterclass 🚀 38 Cinematic Camera Movement Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XQXwNdR3J7I",
+      "level": 1
+    },
+    {
+      "title": "This Platform Lets You Make Insane AI Anime for FREE (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lAoT5uFmUJY",
+      "level": 1
+    },
+    {
+      "title": "What getting ready on Mondays is like...",
+      "type": "X",
+      "url": "https://x.com/GlitterPixely/status/2102028142294483208",
+      "level": 1
+    },
+    {
+      "title": "This Is Where Filmmaking Is Headed Next (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HVeHHAfiR44",
+      "level": 1
+    },
+    {
+      "title": "Stop wasting Credits! Master Seedance 2.0 in 25 min - Full Prompting Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lkL8mlpVScY",
+      "level": 1
+    },
+    {
+      "title": "ALL Camera Movement Prompts for AI Filmmaking Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7GWd4PV3hoA",
+      "level": 1
+    },
+    {
+      "title": "flying through Van Gogh's The Starry Night opus 5.5 made this via filmera MCP using seedance 2.5..",
+      "type": "X",
+      "url": "https://x.com/EHuanglu/status/2107073547701289211",
+      "level": 1
+    },
+    {
+      "title": "The Complete Seedance 2.0 Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tfs8U3CbAOs",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.0模型能力真的没有边界吗？",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2020788951678607813",
+      "level": 1
+    },
+    {
+      "title": "太炸裂了 字节Seedance 2.0，纯文生视频这效果 prompt：10 秒中国春晚风格舞台表演：《甄嬛 & 华妃脱口秀》 0–2 秒： 中景双人镜头（Two-shot）。",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2020027994429911370",
+      "level": 1
+    },
+    {
+      "title": "This feels like a scene straight out of a Hollywood action blockbuster Made with Seedance 2.5 Prompt below",
+      "type": "X",
+      "url": "https://x.com/Alina_with_Ai/status/2113816556140675163",
+      "level": 1
+    },
+    {
+      "title": "Voice memos",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Voice_memos.ipynb",
+      "level": 1
+    },
+    {
+      "title": "Get Started Voices",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Voices.ipynb",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Anime That Doesn't Look Generic",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FeUXqyK_Rv8",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Cartoon Videos of Yourself (No Drawing)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nugUCbt3H1s",
+      "level": 1
+    },
+    {
+      "title": "How to Make Studio-Quality Anime with AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=olw4phYFtKY",
+      "level": 1
+    },
+    {
+      "title": "Google Flow Full Tour: Everything You Can Make for FREE (2027 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7orOxPsqRlw",
+      "level": 1
+    },
+    {
+      "title": "How to Create Full AI Animated Stories with Lip Sync - AI Animation Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X2JDKlhhPtU",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Full Anime with AI (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=71qT2Ap4Si4",
+      "level": 1
+    },
+    {
+      "title": "She hid 3 dragon babies from everyone...",
+      "type": "X",
+      "url": "https://x.com/AiwithSafiya/status/2113945930185732358",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.5 Tutorial: Infinite Camera Angles (Hybrid Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4WYeOTUgnYY",
+      "level": 1
+    },
+    {
+      "title": "How to Start Making Cartoon Videos With AI (Beginner Friendly)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oSSffDH318s",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Anime with Seedance 2.0 (You're in Full Control)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Js2i75X0b5c",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.0这个模型太恐怖了 我甚至没有提鬼灭之刃任何提示词 这个文生视频的结果 我提示词真人版居然直接给我动漫版原著一样OMG prompt 真人漫改·呼吸法决战（15秒·超燃特效版） 【核心看点】：水之呼吸（蓝色水龙） VS 雷之呼吸（金色闪电），真人极速",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2021610292979876208",
+      "level": 1
+    },
+    {
+      "title": "How to Make VIRAL Anime Videos With AI (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yLGpIGzVcCY",
+      "level": 1
+    },
+    {
+      "title": "短剧行业这是要杀疯了呀！ 再来一弹竖版短剧Seedance 2.0纯文生视频 prompt 【风格】国产神豪爽剧（Viral CEO Drama），竖屏构图（Portrait Mode），高饱和度滤镜，极致的面部特写，情绪大开大合。",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2020688711172620665",
+      "level": 1
+    },
+    {
+      "title": "How to Use Seedance 2.0 for AI Filmmaking (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=suIwxbO-_ZE",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Anime FOR FREE with Japan's #1 Platform",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hfNaftWxWaw",
+      "level": 1
+    },
+    {
+      "title": "Dreamina Seedance 2.6 Tutorial: AI Product Ads",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N1HI3St8Njc",
+      "level": 1
+    },
+    {
+      "title": "How to Make Cartoon Videos With AI in 2027 (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=diFo0utLUv8",
+      "level": 1
+    },
+    {
+      "title": "不是啊 Seedance 2.0到底是什么神仙模型啊 无所不能啊感觉是 meme prompt 【风格】伪纪录片（Mockumentary），手机Vlog视角，超写实CG与实景合成，8K画质，毛发物理模拟完美。",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2020717903134204344",
+      "level": 1
+    },
+    {
+      "title": "How To Use Seedance 2.5 Like A PRO (Better than 99%)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=atl0fVwlzMA",
+      "level": 1
+    },
+    {
+      "title": "How to Master AI Cartoon Videos in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dr4_H-MwSp4",
+      "level": 1
+    },
+    {
+      "title": "I Tried EVERY Camera Movement Prompt in WAN 2.2 (FULL TUTORIAL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IZM49miWD2U",
+      "level": 1
+    },
+    {
+      "title": "How to Prompt Seedance 2.5 for Al Filmmaking (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RwhsE-GydKc",
+      "level": 1
+    },
+    {
+      "title": "Just one prompt. I created this video using Seedance 2.0: Tournament of Power with famous anime characters.",
+      "type": "X",
+      "url": "https://x.com/NACHOS2D_/status/2021295886978908547",
+      "level": 1
+    },
+    {
+      "title": "One bun. Two siblings.",
+      "type": "X",
+      "url": "https://x.com/abulu8/status/2118876172050415676",
+      "level": 1
+    },
+    {
+      "title": "The ULTIMATE Seedance 2.0 Prompting Guide (Complete Control + Amazing Results)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tZReV23ncuc",
+      "level": 1
+    },
+    {
+      "title": "Prompt example: Title: THE WRONG TARGET",
+      "type": "X",
+      "url": "https://x.com/Hope_Ai01/status/2122330543719366996",
+      "level": 1
+    },
+    {
+      "title": "How to ACTUALLY Use Seedance 2.0 - Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ez8gfygg8ho",
+      "level": 1
+    },
+    {
+      "title": "How to Use Seedance 2.5 for AI Filmmaking (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BgoKT9kihnE",
+      "level": 1
+    },
+    {
+      "title": "Complete Seedance 2.0 Tutorial For Beginners (Don't Waste Credits)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=odGyKad4N24",
+      "level": 1
+    },
+    {
+      "title": "5-Step Workflow To Make Ultra-Realistic AI Short Films (Seedance 2.0 4K)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HSON-SoFz7s",
+      "level": 1
+    },
+    {
+      "title": "9 Tips for BETTER Midjourney Videos | Camera Control, Stop Lip Movement, Visual Effects & More",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2o_MLnNWXLc",
+      "level": 1
+    },
+    {
+      "title": "Runway AI Tutorial for Beginners | Official 2027 Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Q3Of2bVS8E",
+      "level": 1
+    },
+    {
+      "title": "抽象动画也是没问题，甚至有点治愈系 Seedance 2.0 文生视频 prompt 【风格】梵高后印象派油画（Van Gogh Post-Impressionism），厚重颜料肌理（Heavy Impasto），标志性漩涡笔触，梦幻感，高饱和度蓝黄对比。",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2020778466405159207",
+      "level": 1
+    },
+    {
+      "title": "Image : Midjourney 8.2 + ChatGPT Video : Seedance 2.0, 2K.",
+      "type": "X",
+      "url": "https://x.com/Zidanstudio777/status/2119302185263743113",
+      "level": 1
+    },
+    {
+      "title": "A girl can take on two muscle guys Seedance 2.0 prompt 生成一段15秒、16:9横屏的写实电影级动作短片，直接根据文字生成。",
+      "type": "X",
+      "url": "https://x.com/Adam38363368936/status/2121537568961384863",
+      "level": 1
+    },
+    {
+      "title": "活久见！！谁能想到有一天能看到山姆·奥特曼和达里奥同台给美女伴舞？！ 视频prompt和3 个关键 Prompt 避坑参数无保留分享，拿去起号，不要找借口！不爆回来打我！！！",
+      "type": "X",
+      "url": "https://x.com/AYi_AInotes/status/2117810237314826563",
+      "level": 1
+    },
+    {
+      "title": "How To Make Insane AI Anime in 2027 (Full Breakdown)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gYwDrF72sqE",
+      "level": 1
+    },
+    {
+      "title": "From futuristic engineering to stunning design.Every layer reveals innovation, precision, and performance.",
+      "type": "X",
+      "url": "https://x.com/ZarnishNael/status/2118559810035593407",
+      "level": 1
+    },
+    {
+      "title": "EVERY Camera Movement Prompt in Kling 2.5 (in 6 Minutes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cHpgSf7LKEE",
+      "level": 1
+    },
+    {
+      "title": "A majestic eagle rises above the clouds, ruling the endless sky!",
+      "type": "X",
+      "url": "https://x.com/draavenai/status/2125228862774669606",
+      "level": 1
+    },
+    {
+      "title": "A dark sorcerer awakens the ancient power of a legendary dragon.",
+      "type": "X",
+      "url": "https://x.com/draavenai/status/2123414771961872677",
+      "level": 1
+    },
+    {
+      "title": "Yesterday you ignored me completely, from now on you won't be able to get close to me Seedance 2.0 fast Prompt： @Image 1 as the first frame",
+      "type": "X",
+      "url": "https://x.com/tongqinai/status/2126284904606666792",
+      "level": 1
+    },
+    {
+      "title": "Elegance in every drop, luxury in every detail.",
+      "type": "X",
+      "url": "https://x.com/AIwithRubii/status/2123825895358279903",
+      "level": 1
+    },
+    {
+      "title": "Made with seedance 2.0 prompt⤵️⤵️⤵️ Generate a 10-second vertical-screen absurd animated music short film.",
+      "type": "X",
+      "url": "https://x.com/XiaoZhe1984/status/2117995741616721964",
+      "level": 1
+    },
+    {
+      "title": "Kling Camera Prompts: 8 Camera Moves for Cinematic AI Short Films (+ Free PDF Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ygQIGDti_VA",
+      "level": 1
+    },
+    {
+      "title": "How to Write Drone Shot and Camera Movement Prompts for Omni Flash (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4E283u5WgCo",
+      "level": 1
+    },
+    {
+      "title": "AI Cinematography is Here… And Surprisingly Easy.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p_e2IAsB84A",
+      "level": 1
+    },
+    {
+      "title": "40 Camera Movements Every AI Filmmaker Needs (+ Prompt Library)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X_odebazHrk",
+      "level": 1
+    },
+    {
+      "title": "Camera Movements Every AI Filmmaker Needs (40+ Prompts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KSZTEeia0Cg",
+      "level": 1
+    },
+    {
+      "title": "Here's EVERY Camera Movement Prompt To Level-Up Your AI Filmmaking",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AVRSw-DnT8Y",
+      "level": 1
+    },
+    {
+      "title": "Quick Smooth Camera Movements by Polyfjord.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a7qyW1G350g",
+      "level": 1
+    },
+    {
+      "title": "3 Powerful Camera Angle Prompts for Next-Level AI Filmmaking #1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1D5eIb-P4s4",
+      "level": 1
+    },
+    {
+      "title": "wtf.. gpt-6 astra has automated AI filmmaking it can connect to filmera mcp, turns idea into full workflow with prompt automatically..",
+      "type": "X",
+      "url": "https://x.com/EHuanglu/status/2098897542197239865",
+      "level": 1
+    },
+    {
+      "title": "Try this workflow yourself with Higgsfield MCP.",
+      "type": "X",
+      "url": "https://x.com/higgsfield_ai/status/2122879673592139919",
+      "level": 1
+    },
+    {
+      "title": "FULL 2026 Midjourney AI Tutorial (for Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aodE4be2t-g",
+      "level": 1
+    },
+    {
+      "title": "Agentic video understanding in Gemini: Developer Guide",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/agentic-video-understanding-with-gemini",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Kids Animation Channel with AI (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NnvRMs_0UQ8",
+      "level": 1
+    },
+    {
+      "title": "How to Make Green Screen Backgrounds That Perfectly Match Your Shot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ANv6mRxbKVs",
+      "level": 1
+    },
+    {
+      "title": "Learn AI Filmmaking in 8 Minutes | (Full Step-By-Step Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IiOKhg4RUrw",
+      "level": 1
+    },
+    {
+      "title": "Introducing Midjourney V1 Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E9PvSeIO5NY",
+      "level": 1
+    },
+    {
+      "title": "Midjourney's VIDEO Model! Complete Guide (2025) + Tips | How to Animate Your Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lz0B-xNPw_4",
+      "level": 1
+    },
+    {
+      "title": "Higgsfield AI Tutorial: Complete Beginner's Guide (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YdUa1482_Jo",
+      "level": 1
+    },
+    {
+      "title": "Complete Guide to Midjourney Video Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z1bIGyXnh6U",
+      "level": 1
+    },
+    {
+      "title": "EXACTLY How to Make an AI Short Film (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0v534yAyhwg",
+      "level": 1
+    },
+    {
+      "title": "Autonomous video production with omni and agents",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Autonomous_video_production_with_omni_and_agents.ipynb",
+      "level": 1
+    },
+    {
+      "title": "How to Create Amazing Full Animated Stories Using Midjourney (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EJzarwvHf3c",
+      "level": 1
+    },
+    {
+      "title": "Higgsfield MCP 2.0 Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AYBn44tOLcE",
+      "level": 1
+    },
+    {
+      "title": "How to Make LONGER Midjourney Videos - FULL GUIDE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mJ1xbtd-EWU",
+      "level": 1
+    },
+    {
+      "title": "Can One Prompt Create an AI Short Film? | Dreamina MCP & CLI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z7zHGLzIc7E",
+      "level": 1
+    },
+    {
+      "title": "Animate MidJourney Images - Full AI Animation Workflow.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t5Vq4ahmn74",
+      "level": 1
+    },
+    {
+      "title": "Magnific AI Full Tutorial: Complete AI Movie Trailer Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xzJkXNMsBOU",
+      "level": 1
+    },
+    {
+      "title": "minimaxH3-ai-video-agent",
+      "type": "Repo",
+      "url": "https://github.com/304939905/minimaxH3-ai-video-agent",
+      "level": 1
+    },
+    {
+      "title": "Nano Banana + Midjourney = GOD MODE (Full-Process)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dkkcX6gmnlQ",
+      "level": 1
+    },
+    {
+      "title": "The Only AI Filmmaking Workflow You’ll Need",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EcA83ettJCI",
+      "level": 1
+    },
+    {
+      "title": "The Only AI Filmmaking Workflow You'll Ever Need",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sp-PVErfhk4",
+      "level": 1
+    },
+    {
+      "title": "Midjourney V9: This Changes Everything",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=md4T4YLb_p0",
+      "level": 1
+    },
+    {
+      "title": "Complete AI Filmmaking Workflow - From Concept to Film",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8FD8M7jhX20",
+      "level": 1
+    },
+    {
+      "title": "Why Midjourney is Sneakily One of the Most Important Ai's Again",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=--rrZ2mfhOE",
+      "level": 1
+    },
+    {
+      "title": "From Rhino Model to AI Render (Midjourney Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V55Fb4pKQ3s",
+      "level": 1
+    },
+    {
+      "title": "The NEW BEST Midjourney Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vqg-fUi98x8",
+      "level": 1
+    },
+    {
+      "title": "Quick Tip Remove Background in Photoshop Tutorial for beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TFSAX16mAV4",
+      "level": 1
+    },
+    {
+      "title": "PicsArt Photo Editing Tutorial | Ai Photo Edit Tutorial #shorts #PicsArt #PhotoEditing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rhSQi8zQ0fc",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT Se Photo Edit Kaise Kare | How to Edit Photos Using ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6dOddOaAPWY",
+      "level": 1
+    },
+    {
+      "title": "Trending Google Gemini Viral Photo Editing Ai Retro Style Vintage Photo Editing Prompts for boys#ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UCaFZgb-7I4",
+      "level": 1
+    },
+    {
+      "title": "Erase or replace objects in a video with AI",
+      "type": "Docs",
+      "url": "https://help.descript.com/generative-media/erase-and-replace",
+      "level": 1
+    },
+    {
+      "title": "Trending Instagram Ai Photo Editing | Gemini Ai Photo Editing Prompt | Google Gemini Photo Editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BXy2c1gDJO4",
+      "level": 1
+    },
+    {
+      "title": "How to Remove Video Background with AI – No Green Screen Needed! ✅",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JQNZjLMOwHU",
+      "level": 1
+    },
+    {
+      "title": "Tutorial for How to Remove Complex Backgrounds using Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OI9h0sZDq3Y",
+      "level": 1
+    },
+    {
+      "title": "How to Make YouTube Explainer Videos With AI (No Editing Required)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AROGVvDV4w0",
+      "level": 1
+    },
+    {
+      "title": "4 Ways to REMOVE OBJECTS & PEOPLE | FREE & STUDIO DaVinci Resolve Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qarvSa7_uB0",
+      "level": 1
+    },
+    {
+      "title": "How to Edit Photos Like a Pro with AI Tools in One Click (No Photoshop Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gHznxig-FtA",
+      "level": 1
+    },
+    {
+      "title": "EVOTO AI Tutorial – Edit Photos Faster With Powerful NEW FEATURES",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zh_-HBj8KLI",
+      "level": 1
+    },
+    {
+      "title": "Canva Image to Video Tutorial: How to Turn Any Photo into a Video (Updated June 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s06OHEXz2wU",
+      "level": 1
+    },
+    {
+      "title": "Evoto Ai Tutorial Edit photo FASTER & EASIER IN 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s38MravJ7Ag",
+      "level": 1
+    },
+    {
+      "title": "How To Use the New Mac AI Photo Editing Tools",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JQpxNFNUsGY",
+      "level": 1
+    },
+    {
+      "title": "Weavy AI | Photoshoot Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bjtDGrM0enI",
+      "level": 1
+    },
+    {
+      "title": "How To Remove Objects From Video In Premiere Pro 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T4gbopHe28w",
+      "level": 1
+    },
+    {
+      "title": "My Updated Photo Editing Workflow: Imagen AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jMYM2PxNvNY",
+      "level": 1
+    },
+    {
+      "title": "Photography has Changed Forever... INSANE AI Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4R2FpM4w5Gg",
+      "level": 1
+    },
+    {
+      "title": "How to Remove the Background of a Picture for Free with AI in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8dujXfM-CSA",
+      "level": 1
+    },
+    {
+      "title": "How To Remove a Background In Pixelmator Pro with AI tricks [For Beginners]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NyiV8SrBdLM",
+      "level": 1
+    },
+    {
+      "title": "How to Change Video Background Using AI (Just 5 Minutes!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lJES2sNSTGU",
+      "level": 1
+    },
+    {
+      "title": "How to Edit AI Generated Images in Canva (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2cEdfuVOUU4",
+      "level": 1
+    },
+    {
+      "title": "How To Use Photopea AI (Easy Step-By-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=owtwhSPzfug",
+      "level": 1
+    },
+    {
+      "title": "How to Use Magic Edit in Canva to Transform Any Image",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dU2MNgKEp8M",
+      "level": 1
+    },
+    {
+      "title": "How To Easily Remove Backgrounds In Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ubN_L9ug58w",
+      "level": 1
+    },
+    {
+      "title": "Remove background for free in Canva! #canva #canvatips #canvatutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d6pZQh20Vjk",
+      "level": 1
+    },
+    {
+      "title": "How To REMOVE OBJECTS From VIDEO In Davinci Resolve (Studio)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YIP7TbNvkOM",
+      "level": 1
+    },
+    {
+      "title": "This AI Photo Editing Will Edit All Your Photos at Once | Editing Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zo-YcxCEasU",
+      "level": 1
+    },
+    {
+      "title": "Google's FREE AI Image Editor is WILD! 🎨 Google AI Studio Gemini 2.0 Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YxrpN5b1_KY",
+      "level": 1
+    },
+    {
+      "title": "7 Updated Tips to Master Consistency in AI Video (Characters & Backgrounds)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Kjdz3gAwrL4",
+      "level": 1
+    },
+    {
+      "title": "How To Edit Photo Using AI | AI Photo Editing Tutorial | Free AI Tools Tutorial for Beginners (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mks6h61TvsM",
+      "level": 1
+    },
+    {
+      "title": "How to Generate Realistic AI Studio Photos | Free AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0alP5m-EBAA",
+      "level": 1
+    },
+    {
+      "title": "How to Edit Images Using Google Gemini",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EY-NHoExPIM",
+      "level": 1
+    },
+    {
+      "title": "How to Edit Pictures with Gemini AI (And Some Best Practices)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a39P1llvSAI",
+      "level": 1
+    },
+    {
+      "title": "Canva AI Photo Editing Tutorial (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RTZVcLuCBn8",
+      "level": 1
+    },
+    {
+      "title": "How to EDIT Photos ACCURATELY with Gemini Image Markup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i14XdLRO-4A",
+      "level": 1
+    },
+    {
+      "title": "UVR5 Tutorial for removing all FX / Background vocals - Acheive Ultra Clean Acapellas",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vxDRhlWj9X8",
+      "level": 1
+    },
+    {
+      "title": "Canva Tips & Tricks: Add Hair with Magic Edit ✨ | Easy Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=79ydlYrynCY",
+      "level": 1
+    },
+    {
+      "title": "How to remove background noise from video with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r1uTVAAI9Ak",
+      "level": 1
+    },
+    {
+      "title": "EASILY Replace & Remove Objects with AI! (Photopea Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qea7FY2u_rM",
+      "level": 1
+    },
+    {
+      "title": "LosslessCut",
+      "type": "Repo",
+      "url": "https://github.com/mifi/lossless-cut",
+      "level": 1
+    },
+    {
+      "title": "How to Use Gemini AI to Edit Photos on Android 2026 (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MSYI0hjo26w",
+      "level": 1
+    },
+    {
+      "title": "How to Use Canva AI Photo Editor + Some Cool Things You Can Do",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yL_P77HsoNY",
+      "level": 1
+    },
+    {
+      "title": "How to Use Magic Edit in Canva",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RHyPghoOPuU",
+      "level": 1
+    },
+    {
+      "title": "canva magic editing #canva #magicediting #ai #tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DnhTSXgZlcc",
+      "level": 1
+    },
+    {
+      "title": "How To Remove Background Noise In Videos (Awesome AI Tools!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=orFp81ju6yQ",
+      "level": 1
+    },
+    {
+      "title": "PHOTO Editing in Canva - Tutorials, tips & Ideas",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PL2jU5A3fxwC-dGgXoG5HjiqbjZxjNITdy",
+      "level": 1
+    },
+    {
+      "title": "How to Extend Photos with AI? Photopea Magic Replace Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G79U18sfuTI",
+      "level": 1
+    },
+    {
+      "title": "Krea AI Tutorial & Review | Is This the Best AI Editor for Creators?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yv5AIj3Fdoo",
+      "level": 1
+    },
+    {
+      "title": "BEST Canva Photo Editing Tips and Tricks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HF_0v4LyhyA",
+      "level": 1
+    },
+    {
+      "title": "How To Use Magic Edit On Canva",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rtWyZh8dEZw",
+      "level": 1
+    },
+    {
+      "title": "How to Use Magic Edit in Canva (Easy Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0-WSRBwNkQ4",
+      "level": 1
+    },
+    {
+      "title": "How to Use Ai Background Generator in Photopea",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gw3bZt_5n5M",
+      "level": 1
+    },
+    {
+      "title": "OpenCreator",
+      "type": "Repo",
+      "url": "https://github.com/krillinai/OpenCreator",
+      "level": 1
+    },
+    {
+      "title": "NarratoAI",
+      "type": "Repo",
+      "url": "https://github.com/linyqh/NarratoAI",
+      "level": 1
+    },
+    {
+      "title": "Remotion Agent Skills",
+      "type": "Repo",
+      "url": "https://github.com/remotion-dev/skills",
+      "level": 1
+    },
+    {
+      "title": "Gyroflow",
+      "type": "Repo",
+      "url": "https://github.com/gyroflow/gyroflow",
+      "level": 1
+    },
+    {
+      "title": "AutoCut",
+      "type": "Repo",
+      "url": "https://github.com/mli/autocut",
+      "level": 1
+    },
+    {
+      "title": "Mediabunny",
+      "type": "Repo",
+      "url": "https://github.com/Vanilagy/mediabunny",
+      "level": 1
+    },
+    {
+      "title": "AI Youtube Shorts Generator",
+      "type": "Repo",
+      "url": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
+      "level": 1
+    },
+    {
+      "title": "PySceneDetect",
+      "type": "Repo",
+      "url": "https://github.com/Breakthrough/PySceneDetect",
+      "level": 1
+    },
+    {
+      "title": "Canva Magic Edit Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i8hzMzLMp7o",
+      "level": 1
+    },
+    {
+      "title": "Krea AI Tutorial & Review | How To Use Krea AI Photo Editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v_0fZSerVOM",
+      "level": 1
+    },
+    {
+      "title": "How to Edit Images with AI in Photoshop | AI Assisted Editor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kFaDHMN9wgs",
+      "level": 1
+    },
+    {
+      "title": "CapCut AI for Beginners: Cut, Script & Create With AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KExvan2_TA0",
+      "level": 1
+    },
+    {
+      "title": "Photoshop short tips and tricks - Remove trick",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6uaeBSTHOYQ",
+      "level": 1
+    },
+    {
+      "title": "I Tested 6 ChatGPT Photo Editing Prompts — The Results Are 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7asBBDbw0Ps",
+      "level": 1
+    },
+    {
+      "title": "Gemini Ai Photo Edit 😱🔥🤯 Gemini Ai Photo Editing Prompt | Google Gemini Photo Editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C5wnExlsA4Y",
+      "level": 1
+    },
+    {
+      "title": "I Fully Automated My Video Editing Using Claude Code (Full Walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HzXD4GVqXwM",
+      "level": 1
+    },
+    {
+      "title": "How to Create YouTube Thumbnails with AI using ThumbnailCreator.com AI YouTube Thumbnail Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5feKFjDHl8U",
+      "level": 1
+    },
+    {
+      "title": "How to remove unwanted objects with Photoshop ✅",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b_1O5C4546E",
+      "level": 1
+    },
+    {
+      "title": "Auto Captions in Capcut ⚡ Free Auto Caption App 2025 | #shorts #autocaptions #capcuttutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X3pw5AZ6hJg",
+      "level": 1
+    },
+    {
+      "title": "Why Everyone is Switching to THIS AI Beginner Photo Editing Program | Luminar NEO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uqGGpda2PBc",
+      "level": 1
+    },
+    {
+      "title": "How to Enhance Photo Quality in Google Gemini | Convert Blur Images into HD Quality - Gemini Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hqDb8pDoR3k",
+      "level": 1
+    },
+    {
+      "title": "Turn Your Speech Into Captions in CapCut 😱🔥 | How to Add Auto Captions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZUSgEVfLgbc",
+      "level": 1
+    },
+    {
+      "title": "How To Make Thumbnails 10× Easier With AI in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NMCm1B9ROa0",
+      "level": 1
+    },
+    {
+      "title": "I'm Quitting Lightroom for LUMINAR NEO! (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F75ni7ywEQI",
+      "level": 1
+    },
+    {
+      "title": "Touch up your appearance with skin smoothing",
+      "type": "Docs",
+      "url": "https://help.descript.com/effects-animations-transitions/skin-smoothing",
+      "level": 1
+    },
+    {
+      "title": "Delete or restore a project",
+      "type": "Docs",
+      "url": "https://help.descript.com/working-in-projects/delete",
+      "level": 1
+    },
+    {
+      "title": "Restore removed media",
+      "type": "Docs",
+      "url": "https://help.descript.com/script-editing/restore-removed-media",
+      "level": 1
+    },
+    {
+      "title": "Generate a YouTube thumbnail",
+      "type": "Docs",
+      "url": "https://help.descript.com/generative-media/yt-thumbnail",
+      "level": 1
+    },
+    {
+      "title": "Ideogram Tutorial: Pro AI Headshots in Seconds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G_NG6dy1XLM",
+      "level": 1
+    },
+    {
+      "title": "Use THIS MASK to SEPARATE SUBJECT and BACKGROUND - Lightroom Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hQ_Q1y0IaEQ",
+      "level": 1
+    },
+    {
+      "title": "Aftershoot AI Retouching Tutorial: Faster Edits Start Here",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_4hSclmG3xI",
+      "level": 1
+    },
+    {
+      "title": "How to Edit Videos with AI (Full Workflow for Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hRinYOsKnsU",
+      "level": 1
+    },
+    {
+      "title": "Automate Your CapCut Editing With Claude (Step by Step + Free Skill)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U-AdnIz1jIk",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Videos With ChatGPT + CapCut | Complete Editing Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fZHnuet7XAg",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Videos With ChatGPT + CapCut | Create an AI Influencer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PKOxh9Kv2Hk",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT can now edit videos in CapCut 🤯… Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3vcuIfG5o0E",
+      "level": 1
+    },
+    {
+      "title": "How to Make Crazy Video Editing With Opus 5.6 (Claude Motion)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=exDMmwHpd7Q",
+      "level": 1
+    },
+    {
+      "title": "How To Make VIRAL Captions in CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oUU1Lj7hcNU",
+      "level": 1
+    },
+    {
+      "title": "EDIT Videos with Claude: Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-zL-hXIYRFQ",
+      "level": 1
+    },
+    {
+      "title": "How to Edit Videos with ChatGPT + CapCut AI (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RAPOrFZmtpU",
+      "level": 1
+    },
+    {
+      "title": "Master AI Video Editing in 25 Minutes (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AgUATWAOaKY",
+      "level": 1
+    },
+    {
+      "title": "How to Fully Automate Your Video Editing with Claude (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=damQlMUf3Y8",
+      "level": 1
+    },
+    {
+      "title": "The #1 Claude Video Editing Workflow Just Dropped",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EYzW3slyG24",
+      "level": 1
+    },
+    {
+      "title": "I taught Claude how to use Premiere Pro and it's INSANE.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ohyo6-VO1jY",
+      "level": 1
+    },
+    {
+      "title": "How to Use CapCut AI Video Maker for Free | 2026 Update",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=104dHOfZ4lM",
+      "level": 1
+    },
+    {
+      "title": "How to automate video editing with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qcpyZAJ2FQQ",
+      "level": 1
+    },
+    {
+      "title": "How to write effective prompts for Descript’s AI features",
+      "type": "Docs",
+      "url": "https://help.descript.com/ai-assistant/prompting",
+      "level": 1
+    },
+    {
+      "title": "How to Use CapCut's AI Editing Tool | CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7DnbaboteCo",
+      "level": 1
+    },
+    {
+      "title": "Adobe Photoshop 2025 Tips - Remove image background using Channels #ducthangds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dF9WqqnY1Fk",
+      "level": 1
+    },
+    {
+      "title": "Generative Fill - New Update in Adobe Photoshop 2024 #photoshoptutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_kBGY3irhTA",
+      "level": 1
+    },
+    {
+      "title": "AI Automatic Video Editor - AI AI, CAPTAIN #tutorial #premierepro #davinciresolve #Al #videoediting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-kyC0L3yBfQ",
+      "level": 1
+    },
+    {
+      "title": "How To Add AUTOMATIC SUBTITLES In Premiere Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rwiWFFdPFt8",
+      "level": 1
+    },
+    {
+      "title": "🔥 7 INSANE ChatGPT Photo Editing Hacks You NEED To Try! #ytshorts #chatgpt #chatgpthacks #prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PqJK1rMTjVQ",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT Broke Photo Editing — ONE Prompt, No Photoshop, No Skills",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TPJzcl5QjZg",
+      "level": 1
+    },
+    {
+      "title": "AI Edited My ENTIRE Video in DaVinci Resolve (One Prompt)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P_NL_hg-y_4",
+      "level": 1
+    },
+    {
+      "title": "I Let Claude Edit My Entire Video in DaVinci Resolve (Full Setup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fSJh8etPngU",
+      "level": 1
+    },
+    {
+      "title": "Extend Image Background in Adobe Photoshop Tutorial for beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zrDgfm7VJpQ",
+      "level": 1
+    },
+    {
+      "title": "Best AI Video Editing Software: Edit Video in a Minute (Beginners Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H60LeM4vTAg",
+      "level": 1
+    },
+    {
+      "title": "Captions",
+      "type": "Docs",
+      "url": "https://www.descript.com/captions",
+      "level": 1
+    },
+    {
+      "title": "Correcting misspelled captions after uploading to YouTube",
+      "type": "Docs",
+      "url": "https://help.descript.com/export-and-share/youtube-correct-captions",
+      "level": 1
+    },
+    {
+      "title": "Translate your captions into another language",
+      "type": "Docs",
+      "url": "https://help.descript.com/repurpose/translate-captions",
+      "level": 1
+    },
+    {
+      "title": "Set and customize thumbnails",
+      "type": "Docs",
+      "url": "https://help.descript.com/export-and-share/set-and-customize-thumbnails",
+      "level": 1
+    },
+    {
+      "title": "How to Create Smooth Style Captions in CapCut in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YddyvmAFxnY",
+      "level": 1
+    },
+    {
+      "title": "How To Add Subtitles In DaVinci Resolve 20 Fast!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZkfcIirQoPk",
+      "level": 1
+    },
+    {
+      "title": "How To Edit Images With Google Gemini #ai #gemini #aitools",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GUQrdTOOoI0",
+      "level": 1
+    },
+    {
+      "title": "how to extend image in photoshop Short Tips and Tricks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0KoXVkAHdYg",
+      "level": 1
+    },
+    {
+      "title": "Professional B&W photo on your phone. Chat GPT version #chatgpt #phototips #ai #tutorial #prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OLqpDHNZRrM",
+      "level": 1
+    },
+    {
+      "title": "How To Make VIRAL Captions in CapCut (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l9JlsmzQs7Y",
+      "level": 1
+    },
+    {
+      "title": "CapCut AI Video Editing for PC – Step by Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kRVexbDN7rY",
+      "level": 1
+    },
+    {
+      "title": "How to Add CAPTIVATING Auto Captions in Capcut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UBJcP21oEnM",
+      "level": 1
+    },
+    {
+      "title": "How I Make My Viral Captions in CapCut #capcutedit #capcuttutorial #captions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KZ_75ZgnX4U",
+      "level": 1
+    },
+    {
+      "title": "How to Make a YouTube Thumbnail with AI (in 3 Minutes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cXSyy3HgY5g",
+      "level": 1
+    },
+    {
+      "title": "Photoshop Generative Fill - Your Ultimate Guide To AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SB60EQG2HyE",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide to Ai Editing in Davinci Resolve 🤖",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Atej6n6tm4c",
+      "level": 1
+    },
+    {
+      "title": "CapCut Video Editing Full Course 🔥 Beginner to Advanced | How to edit videos in CapCut | CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=48BawrYL0BI",
+      "level": 1
+    },
+    {
+      "title": "How I Edit My Videos With AI (Claude + CapCut) | No Editing Skills Needed | Full Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J7M-VmkWBkI",
+      "level": 1
+    },
+    {
+      "title": "How to Remove Unwanted Objects in Photoshop | Easy Photoshop Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PPXItTTn8j4",
+      "level": 1
+    },
+    {
+      "title": "Adobe Premiere Pro Tutorial for Beginners (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h6oxKf7m3OM",
+      "level": 1
+    },
+    {
+      "title": "How to Remove Unwanted Objects | Photoshop in 5 | Adobe Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WmDG0xp2liA",
+      "level": 1
+    },
+    {
+      "title": "How to Use CapCut AI Tools Better than 99% of Editors",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lCly-zH6A78",
+      "level": 1
+    },
+    {
+      "title": "How to Use Claude in Photoshop Today (And You Don't Have to Wait for Adobe)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bQKqEThWppM",
+      "level": 1
+    },
+    {
+      "title": "How to Connect Canva with Gemini AI | Create Editable Designs from Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QUAA0JD-upg",
+      "level": 1
+    },
+    {
+      "title": "Claude Video Editing Free Course | AI Video Editing Tutorial Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bv4wcIWsBqc",
+      "level": 1
+    },
+    {
+      "title": "How To Use CapCut in ChatGPT for AI Video Editing (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IZncQJcRBWg",
+      "level": 1
+    },
+    {
+      "title": "5 Ways To Use AI in PHOTOSHOP - Tutorial ft. Higgsfield",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OwbOyUJ73uk",
+      "level": 1
+    },
+    {
+      "title": "How to design a YouTube thumbnail using ChatGPT and Canva",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3wc_bX1ihZg",
+      "level": 1
+    },
+    {
+      "title": "Is This the Best AI Video Generator? | CapCut Seedance 2 5 Full Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S4X6mI9GRds",
+      "level": 1
+    },
+    {
+      "title": "How To Use CapCut Web To Edit Videos With AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jqAGJuQKIMk",
+      "level": 1
+    },
+    {
+      "title": "How to Restore Old Photos with AI (Full AI Photo Restoration Guide) - Wondershare Repairit 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6tzaSyTPoqw",
+      "level": 1
+    },
+    {
+      "title": "How to Make YouTube Thumbnails with ChatGPT (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j5CKUUpRZV8",
+      "level": 1
+    },
+    {
+      "title": "How To Make Perfect Poses For AI Thumbnails (EASY)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BdGwhjNkAVA",
+      "level": 1
+    },
+    {
+      "title": "gemini ai photo editing | google gemini ai photo kaise banaye | gemini photo editing tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vsx7PkIp9sE",
+      "level": 1
+    },
+    {
+      "title": "How to Use Firefly 5 in Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XSdXFbpFRK0",
+      "level": 1
+    },
+    {
+      "title": "NEW: How to Use Reference Image in Photoshop 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7zE6s7_nmIs",
+      "level": 1
+    },
+    {
+      "title": "The Newest and Best AI Thumbnail Workflow in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yOUUHBFsMcc",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Videos With ChatGPT + CapCut | Full Workflow Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SPrzT-Ao-VE",
+      "level": 1
+    },
+    {
+      "title": "How to use AI to remove objects in Photoshop 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xEkOWG1E3gk",
+      "level": 1
+    },
+    {
+      "title": "Canva AI Video Editing 2026 — Every New Feature Explained (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=31J7FyTsgcM",
+      "level": 1
+    },
+    {
+      "title": "CapCut Auto Captions Tutorial: Get Perfect Subtitles in Seconds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pVbgEu6RPa4",
+      "level": 1
+    },
+    {
+      "title": "whisper.cpp",
+      "type": "Repo",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "level": 1
+    },
+    {
+      "title": "Descript Tutorial for Beginners: Edit Videos Like a Pro Without Experience",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JY5jYlyHaOM",
+      "level": 1
+    },
+    {
+      "title": "CapCut Beginner Tutorial (2027) - Beginner to Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WRVlYqUPeBQ",
+      "level": 1
+    },
+    {
+      "title": "Captions the easy way 😏 it really is that easy #capcut #capcuttutorial #shortswithcamilla",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FlCjnhoqTHo",
+      "level": 1
+    },
+    {
+      "title": "Adobe Photoshop 2025 tips and tricks Remove Background",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4v0P7GyN7-M",
+      "level": 1
+    },
+    {
+      "title": "LIGHTROOM MASKING TRICKS AND HACKS that took me forever to learn.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tGXNrXU8WlI",
+      "level": 1
+    },
+    {
+      "title": "📸 Free LinkedIn Professional Headshot/Photo with AI under 1 min - with Prompts! #headshottrick #ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GBLEyN17Z5Q",
+      "level": 1
+    },
+    {
+      "title": "Trending Instagram Ai Photo Editing || Gemini Ai Photo Editing Boys Prompt #gemini #aiphotoediting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=glq1LJ3iH60",
+      "level": 1
+    },
+    {
+      "title": "Photo Editing Tips in Photoshop 2025 with Generative Fill Integrated with Nano Banana - Part 01",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mMfZNMi4p9A",
+      "level": 1
+    },
+    {
+      "title": "Learn 90% about Captions Under 10 minutes | CapCut Captions Masterclass",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t5yFQJy9ZLM",
+      "level": 1
+    },
+    {
+      "title": "🎨 Learn Photopea: The Free Photoshop Alternative You Need!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yhR8Ea2z1qI",
+      "level": 1
+    },
+    {
+      "title": "📸 DaVinci Resolve 21 | 10 NEW AI FEATURES 💥 | GERMAN TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jLNHsYXGwO8",
+      "level": 1
+    },
+    {
+      "title": "How To Easily Use Generative Expand In Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JX7kr4PE7n4",
+      "level": 1
+    },
+    {
+      "title": "How To Mask In Lightroom Classic (2026 Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MMOxzLSX_Tg",
+      "level": 1
+    },
+    {
+      "title": "Build Your AI Editing workflow in Lightroom | Adobe Lightroom",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DzzazPcPBYk",
+      "level": 1
+    },
+    {
+      "title": "How to Use AI for Product Photography | Adobe Firefly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=35C8JuN1jKY",
+      "level": 1
+    },
+    {
+      "title": "3-Min Tutorial: How to Use Captions.AI on Mobile | Real Client Edits",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jooWXCpiU7Q",
+      "level": 1
+    },
+    {
+      "title": "How to Restore Old Photos with AI for FREE (ChatGPT, Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U3LmuyYXokA",
+      "level": 1
+    },
+    {
+      "title": "Prompt Techniques to Stop Wasting Canva Credits [CANVA AI TUTORIAL]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e_W38nZDe14",
+      "level": 1
+    },
+    {
+      "title": "LUMINAR UPDATE 2026 - AI Photo Editing Made Easier Than Ever! Short Desktop Tutorial - iPhone DUO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=03e2QPVDOYI",
+      "level": 1
+    },
+    {
+      "title": "How To Use Claude AI In Premiere Pro (Edit Videos With AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jlfWrFh7GMc",
+      "level": 1
+    },
+    {
+      "title": "How To Use Generative AI Features In Photoshop (2026 Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4IWXTyj7H8Q",
+      "level": 1
+    },
+    {
+      "title": "How To Restore Old Photos In Seconds With Canva AI (2026 Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ExDF487ptp0",
+      "level": 1
+    },
+    {
+      "title": "How to Use Generative Fill With Reference Image (Photoshop Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_tnIPTLnrVc",
+      "level": 1
+    },
+    {
+      "title": "Subtitle Edit Tutorial: Automatically Create Subtitles for Any Video [2026]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1jz-WwsseFc",
+      "level": 1
+    },
+    {
+      "title": "Trending Fashion Show AI Video Editing | How to Create Fashion Show AI Video | Iconic Fashion Show",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t2IDNrY3K-c",
+      "level": 1
+    },
+    {
+      "title": "How to Restore Old Photos with AI | 3 Free Tools Compared",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=asA0LDk-KfY",
+      "level": 1
+    },
+    {
+      "title": "CapCut Auto Captions Tutorial – Make Videos More Engaging!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YtQjacwzXeE",
+      "level": 1
+    },
+    {
+      "title": "Restore & Colorize Old Photos Free - Reve & ChatGPT tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cqPcecRj0W8",
+      "level": 1
+    },
+    {
+      "title": "How to Colorize Black & White Videos in Filmora 15 | AI Colorize Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j6Wuo6hVNeU",
+      "level": 1
+    },
+    {
+      "title": "Evoto AI Tutorial: The Ultimate Retouching Tool for Photographers!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FkaY_3Vvpkg",
+      "level": 1
+    },
+    {
+      "title": "My Lightroom Masking Workflow For EPIC Portrait Photos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R9C3O2jJUaw",
+      "level": 1
+    },
+    {
+      "title": "How to Make Viral Captions in CapCut | Auto Captions Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YEGvEm5AtTU",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Videos With ChatGPT and CapCut (Christmas Promo)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mIKpKPBqghk",
+      "level": 1
+    },
+    {
+      "title": "How To Restore Old Photos To 4K FOR FREE | AI Photo Restoration",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0RQIMTFb2PQ",
+      "level": 1
+    },
+    {
+      "title": "How To Restore Old Photos With Gemini Ai - Easy Guide (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pOitGDbl-kg",
+      "level": 1
+    },
+    {
+      "title": "How to Use Captions AI to Edit Videos & Add Auto Captions in 2026 (Easy Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bSz-N-sGDCg",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Product Photography That Doesn't Look Fake (Nano Banana Pro & GPT Image 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_r7NUcM41Kc",
+      "level": 1
+    },
+    {
+      "title": "How to Use Claude AI in Premiere Pro (Connect Claude & Auto Edit Videos)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MLFnzFe4_hY",
+      "level": 1
+    },
+    {
+      "title": "How to Make KILLER AI Thumbnails In MINUTES | Pikzels Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5uI6oGGSBoc",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale Blurry Images to 4K HD with Gemini AI for Free | Restore Old Photos 202",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8HwQ4aeN8cI",
+      "level": 1
+    },
+    {
+      "title": "How To Use Generative Fill In Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i8qJarChUwE",
+      "level": 1
+    },
+    {
+      "title": "How to Restore Old Photos with Gemini | AI Photo Restoration Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=smdU6qEvjAk",
+      "level": 1
+    },
+    {
+      "title": "Restore Old Photos for Free on Your Own Computer (ComfyUI, Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ilLIxw_ZjwI",
+      "level": 1
+    },
+    {
+      "title": "Old Photo Restoration | How to Restore Old Photo Using ChatGPT Image 2.5 in SECONDS! (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UlabJfQB0Qk",
+      "level": 1
+    },
+    {
+      "title": "How to Use AI Tools in Premiere Pro Full Guide 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MUgjY5tQAV0",
+      "level": 1
+    },
+    {
+      "title": "How To Use Photopea Generative Fill (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m57npw1aq9M",
+      "level": 1
+    },
+    {
+      "title": "AliveMoment Tutorial | The Best AI Headshot Generator?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Htq7xeM9GgE",
+      "level": 1
+    },
+    {
+      "title": "Best FREE AI Photo Restoration Tools Tested | How to Restore Old Photos?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x8ghMWoQTfY",
+      "level": 1
+    },
+    {
+      "title": "How to restore old photos in seconds with Canva AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KpWi9PDUrPI",
+      "level": 1
+    },
+    {
+      "title": "How to Restore Old Photos with Google Gemini in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J6kRqB-A8wg",
+      "level": 1
+    },
+    {
+      "title": "How to Create Professional Headshots Using ChatGPT (AI Headshots for Free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T-Gej9m3g4Y",
+      "level": 1
+    },
+    {
+      "title": "How to use Photoshop Generative Fill for object removal, background replacement & image expansion.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eAktnzFX7BQ",
+      "level": 1
+    },
+    {
+      "title": "2 Ways To Remove Difficult Ai Art Backgrounds (Photoshop & Adobe Illustrator Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xD6RdBadbBk",
+      "level": 1
+    },
+    {
+      "title": "Lightroom Just Added Text Prompts. Is Photo Editing Over?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qf-LzLHz08M",
+      "level": 1
+    },
+    {
+      "title": "Professional colour grading Gemini prompt. no Lightroom no Photoshop only AI #colorcorrection",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9kvyUHXvAkA",
+      "level": 1
+    },
+    {
+      "title": "Full Control AI Image Edit with JSON Prompt Trick 🤯 Nano Banana 2 AI Photo Editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zbl7qWsTGAA",
+      "level": 1
+    },
+    {
+      "title": "The FASTEST Way To Learn Lightroom in 2026 (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GVvODYCjvX4",
+      "level": 1
+    },
+    {
+      "title": "How to Edit a Photo on ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q8dO7JK4IA8",
+      "level": 1
+    },
+    {
+      "title": "How to create a professional thumbnail with AI for free 💪",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pL31gCXPk5I",
+      "level": 1
+    },
+    {
+      "title": "How To Colorize Black and White Videos QUICKLY with AI | ComfyUI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T5fRrQFV2Qg",
+      "level": 1
+    },
+    {
+      "title": "How to Restore Damaged Old Photos ACCURATELY with Gemini AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=scSOA9EHDpA",
+      "level": 1
+    },
+    {
+      "title": "Make Gemini AI Photos Look Exactly Like You ✅ (Prompt Tutorial + Business Tips)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TzXHO5DAJZM",
+      "level": 1
+    },
+    {
+      "title": "How To Edit Your Photos Inside Of ChatGPT!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VP7GVGLhdRM",
+      "level": 1
+    },
+    {
+      "title": "How to Find the Generative Fill Bar in Photoshop if its Not Showing?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3PcmkNd8KFU",
+      "level": 1
+    },
+    {
+      "title": "How to Fix Blurry Photos in Photoshop 2025 - Sharpen Image",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vThB53px59I",
+      "level": 1
+    },
+    {
+      "title": "Captions AI Tutorial - How to Create and Edit Videos using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X48HoONEIPs",
+      "level": 1
+    },
+    {
+      "title": "Colorize Old Photos with AI For FREE - Google Nano Banana Gemini Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UbS69Dt_854",
+      "level": 1
+    },
+    {
+      "title": "Photoshop (beta): Generative Fill for Beginners | 3 Quick & Easy Tutorials | Adobe Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JbpgHC9a6Rs",
+      "level": 1
+    },
+    {
+      "title": "Canva Tutorial - How To Make A Professional AI Headshot Using Canva! 💁‍♀️",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FVSNAmM7RkM",
+      "level": 1
+    },
+    {
+      "title": "How To Create A Professional Headshot With AI (For Free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tcg98a8Zz_k",
+      "level": 1
+    },
+    {
+      "title": "How to Colorize BLACK-WHITE Photo Accurately with Free AI Apps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BN073wyDwbY",
+      "level": 1
+    },
+    {
+      "title": "Enhance Photo Quality Using Google Gemini - Gemini AI Photo Enhancer Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uv4pCOKLaWQ",
+      "level": 1
+    },
+    {
+      "title": "Professional AI Headshot in 30 Seconds (ChatGPT Prompt)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lhejQfHum8k",
+      "level": 1
+    },
+    {
+      "title": "Restore Old Photos with Gemini: Best Nano Banana Pro AI Prompt (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OYTmJ2tUne8",
+      "level": 1
+    },
+    {
+      "title": "Master Old Photo Restoration With AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4J-7CDTbsy0",
+      "level": 1
+    },
+    {
+      "title": "WhisperX",
+      "type": "Repo",
+      "url": "https://github.com/m-bain/whisperX",
+      "level": 1
+    },
+    {
+      "title": "pyvideotrans",
+      "type": "Repo",
+      "url": "https://github.com/jianchang512/pyvideotrans",
+      "level": 1
+    },
+    {
+      "title": "How To Restore Old Photos with AI FREE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AowQggAExWs",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT How to Edit Photo (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CgppOxKlMdQ",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Professional AI Headshot Free for Your Resume - Eltima AI Headshot Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IKOahUsHDJM",
+      "level": 1
+    },
+    {
+      "title": "AI Bring Old Photos to Life Tutorial | Restore & Animate Old Damaged Photos in Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZgQQLBhgjwg",
+      "level": 1
+    },
+    {
+      "title": "LinkedIn Headshots in 5 Min — Midjourney v7 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZAeDeeRzCUE",
+      "level": 1
+    },
+    {
+      "title": "FREE AI Masking in Lightroom – Fast & Easy Tutorial Technique! (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cm4z2wG4rkA",
+      "level": 1
+    },
+    {
+      "title": "How to Restore Old Damaged Photos for Free Using ChatGPT Quick Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UjK8Pc_10MQ",
+      "level": 1
+    },
+    {
+      "title": "Create stunning photorealistic portraits with AI | Recraft Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aKL5veGw7dQ",
+      "level": 1
+    },
+    {
+      "title": "Turn Black & White Photos into Color with AI 🎨 | Lmarena Colorization Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b0YLXWrRUSQ",
+      "level": 1
+    },
+    {
+      "title": "How To Colourize Black and White Photos Using AI | Nano Banana Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LvgMZSoTfxc",
+      "level": 1
+    },
+    {
+      "title": "How to Create a FREE AI Professional Headshot in 3 Easy Steps! (2025 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UfBDjds-KMw",
+      "level": 1
+    },
+    {
+      "title": "How to use “AI Edit” in the the Captions App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iypkitpi5zA",
+      "level": 1
+    },
+    {
+      "title": "Generative Fill in Photoshop: Your Ultimate Guide To This Game-Changing AI Tool!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a3LXB-lA-Qw",
+      "level": 1
+    },
+    {
+      "title": "How To Remove Objects in Photoshop 2023 #shorts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3pgAhjfm3Q8",
+      "level": 1
+    },
+    {
+      "title": "How to use AI to generate your professional headshot 🤯 #careeradvice #linkedin #ai #remini #photo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IXcgxF_RW_w",
+      "level": 1
+    },
+    {
+      "title": "How To EASILY Colorize Black And White Photos In Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mRjgbNGk0qo",
+      "level": 1
+    },
+    {
+      "title": "180 VIRAL INSTAGRAM TRENDING AI PHOTO EDITING PROMPTS | GOOGLE GEMINI VIRAL PHOTO EDITING PROMPTS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wz53h0Jmsxs",
+      "level": 1
+    },
+    {
+      "title": "Lightroom AI Explained: No Hype—Just Powerful Editing Tools",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V0mUKBxGc98",
+      "level": 1
+    },
+    {
+      "title": "Photoshop Ai Generative Fill Tutorial! - Complete Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lpUhDw8JAjQ",
+      "level": 1
+    },
+    {
+      "title": "How To Make $10,000/Month Creating AI Thumbnails",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5SEFXrbYHvU",
+      "level": 1
+    },
+    {
+      "title": "Learn AI Basics in Photoshop (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hYzydXZ2dJU",
+      "level": 1
+    },
+    {
+      "title": "5 Powerful AI Prompts to Restore Old Photos 1\\. Complete Old Photo Restoration Restore this old photograph to its original condition. Remove",
+      "type": "X",
+      "url": "https://x.com/abs_crea8or/status/2128553771458306358",
+      "level": 1
+    },
+    {
+      "title": "image + video editing with ai is completely solved now nano banana 3 + happywan on higgsfield lets you edit any part of a video (full workfl",
+      "type": "X",
+      "url": "https://x.com/everestchris6/status/2130697181422322099",
+      "level": 1
+    },
+    {
+      "title": "Nano Banana 3 is INSANE at both edits and upscales EDIT/ISOLATION/REBUILD Prompts: isolate the bottom composition with the subject with gree",
+      "type": "X",
+      "url": "https://x.com/ai_artworkgen/status/2137678331810111959",
+      "level": 1
+    },
+    {
+      "title": "Captions AI Tutorial & Review | Best AI Tool For Video Editing?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z4bcNIIQw5E",
+      "level": 1
+    },
+    {
+      "title": "VideoLingo",
+      "type": "Repo",
+      "url": "https://github.com/Huanshere/VideoLingo",
+      "level": 1
+    },
+    {
+      "title": "DeOldify",
+      "type": "Repo",
+      "url": "https://github.com/jantic/DeOldify",
+      "level": 1
+    },
+    {
+      "title": "VideoCaptioner",
+      "type": "Repo",
+      "url": "https://github.com/WEIFENG2333/VideoCaptioner",
+      "level": 1
+    },
+    {
+      "title": "ffsubsync",
+      "type": "Repo",
+      "url": "https://github.com/smacke/ffsubsync",
+      "level": 1
+    },
+    {
+      "title": "6 Simple Ways to Master Lightroom AI Features in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PU-h3v0Y93g",
+      "level": 1
+    },
+    {
+      "title": "How To Use AI To Edit In Lightroom Classic | Imagen AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TlYpj5gHExs",
+      "level": 1
+    },
+    {
+      "title": "Adobe Photoshop Ai | Photo Restoration Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WeVVdHH1Xuw",
+      "level": 1
+    },
+    {
+      "title": "Photoshop AI Generative Fill Tutorial - Best Tips for Great Photos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bOaQFfaV9dU",
+      "level": 1
+    },
+    {
+      "title": "AutoSubs",
+      "type": "Repo",
+      "url": "https://github.com/tmoroney/auto-subs",
+      "level": 1
+    },
+    {
+      "title": "Colorful Image Colorization",
+      "type": "Repo",
+      "url": "https://github.com/richzhang/colorization",
+      "level": 1
+    },
+    {
+      "title": "SeedVR 2.5 ComfyUI Tutorial | FREE AI Video Upscaler to 4K",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9kEux1X_I-U",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale Images in ComfyUI (Ep05)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BRHodz0_Uc4",
+      "level": 1
+    },
+    {
+      "title": "Wan2.1 VACE in ComfyUI: Video Generation and Editing Workflows",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/video/wan/vace",
+      "level": 1
+    },
+    {
+      "title": "Topaz Video AI Tutorials Enhancing Low Quality Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XBEkVHd2tmw",
+      "level": 1
+    },
+    {
+      "title": "Take your videos to 4K with full control using Magnific AI Video Upscaler",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hPGYOU7nFbM",
+      "level": 1
+    },
+    {
+      "title": "Green Screen",
+      "type": "Docs",
+      "url": "https://help.descript.com/effects-animations-transitions/green-screen",
+      "level": 1
+    },
+    {
+      "title": "Nano Banana INSANE Product Photos (TUTORIAL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tSDSSJlHFL4",
+      "level": 1
+    },
+    {
+      "title": "STOP Paying for AI Upscaling - This FREE Tool is BETTER [ComfyUI Workflow + Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NpNagmQI4yg",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Videos from Product Photos - CapCut Design Studio Tutorial (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MYhOY5CO4VI",
+      "level": 1
+    },
+    {
+      "title": "Archive · Photo AI Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLzLq7NXEc-T4EPP4VVa-dO8ZCHuQyWmnB",
+      "level": 1
+    },
+    {
+      "title": "Photoroom Tutorial For Beginners | Professional Product Photography with AI!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gJPVmuqNaqA",
+      "level": 1
+    },
+    {
+      "title": "Wan 2.1 ID-V2V: Restyle a video from one edited frame in ComfyUI",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/video/wan/wan2-1-id-v2v",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale Edits in Topaz Video AI (BEST SETTINGS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wb8w3zCGDg4",
+      "level": 1
+    },
+    {
+      "title": "Topaz Labs Video Enhance AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vC01CNmhusU",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale Blurry image in Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ngQ3Y1ub8EQ",
+      "level": 1
+    },
+    {
+      "title": "How To Improve Image Quality With AI - More Than Just Upscaling (2026) - Aiarty Image Enhancer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kAGIIWLOpWY",
+      "level": 1
+    },
+    {
+      "title": "How To Upscale Videos with Topaz Video AI (Best Settings) 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nnielFlUX0M",
+      "level": 1
+    },
+    {
+      "title": "How to Make Old Footage Look NEW — This AI Video Enhancer Is Insane",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hre0msFbpXg",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale Video and Image to 4K with AI for FREE (Video2X Tutorial)?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d1NlcrzOLcA",
+      "level": 1
+    },
+    {
+      "title": "Photo AI: How to get started?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XhrecTdW2cw",
+      "level": 1
+    },
+    {
+      "title": "Magnific AI Is No Longer Just an Upscaler (2026 User Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rSSUwg55HIU",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale, Restore & Enhance Images in 1 Click with ComfyUI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tLi-BygaKpY",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale AI Images in ComfyUI to 4K (2026) - Ultimate SD Upscale Tutorial | Floyo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eTwozaM2Hbw",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale Image for FREE with AI in 60 Seconds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IVqCyf0ZXHw",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale AI Videos in ComfyUI | RelayVSR 2x & 4x (Ep45)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sVYvOanTDUk",
+      "level": 1
+    },
+    {
+      "title": "7 FREE AI Video Upscaler Tools | How to Use ComfyUI Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b4Cy9i8V6N8",
+      "level": 1
+    },
+    {
+      "title": "Video Enhancer AI (VideoProc Guide 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e5IF4V-m9m4",
+      "level": 1
+    },
+    {
+      "title": "The ONLY AI Video Upscaling Guide You'll Need - Topaz",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=23M80IbLpTs",
+      "level": 1
+    },
+    {
+      "title": "The Secret to 4K TikTok Edits (Topaz Video AI 7.0.0 Explained)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mdKbjQnZDCc",
+      "level": 1
+    },
+    {
+      "title": "How To Upscale Video To 4K For FREE | AI Video Upscaler",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nui05cO7fSw",
+      "level": 1
+    },
+    {
+      "title": "How To Use RunwayML Aleph 2.0 In Edit Studio (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ulQRsF3Moec",
+      "level": 1
+    },
+    {
+      "title": "AI Product Photo (2026 Strategy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a2RCBf700rw",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale Video Quality for FREE | Best FREE AI Video Upscaler",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7-a1IULkDx8",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale Video to 4K for FREE with AI | Waifu2x Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fnPzc-ErS6g",
+      "level": 1
+    },
+    {
+      "title": "Runway Aleph 2.0: How to Edit AI Videos Like a Pro [ Edit Studio ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DykDAbO1iqk",
+      "level": 1
+    },
+    {
+      "title": "Fastest & Best Image Upscaler | Kandinsky ImageSR 2.0 | ComfyUI Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n0QzmIRLaPE",
+      "level": 1
+    },
+    {
+      "title": "Unlimited Free Magnific Precision V2 Upscales ! | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bFAnB-5LpkQ",
+      "level": 1
+    },
+    {
+      "title": "KREA AI FULL TUTORIAL | Real-Time Generation, Upscaling, Video & Pattern Tools Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cHZXtKObNTo",
+      "level": 1
+    },
+    {
+      "title": "Best AI Photo Enhancer 2026 | How to Upscale Images with AI - HitPaw FotorPea Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tVYJPxrP1Cs",
+      "level": 1
+    },
+    {
+      "title": "How I Upscale Low-Quality Videos to 4K with AI | Aiarty Video Enhancer Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2bIXgb_nA5c",
+      "level": 1
+    },
+    {
+      "title": "AI Photo Enhancer (Step By Step Guide 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bL87tEZXzls",
+      "level": 1
+    },
+    {
+      "title": "How to Fix Blurry Photos with AI in 1 Click BeautyPlus Web Image Enhancer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tIyq-AxxgzA",
+      "level": 1
+    },
+    {
+      "title": "Upscale Videos to 4K for FREE! 😱 | Video2X AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9eEsgY773qc",
+      "level": 1
+    },
+    {
+      "title": "Topaz Video AI Tutorial | How to Easily Upscale Videos to 4K (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sLPWV8xbpVQ",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale 480p Videos to 4K with AI (🎉1-Click Method) | Aiarty Video Enhancer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qzWbVkrzCFQ",
+      "level": 1
+    },
+    {
+      "title": "How to Fix Blurry Photos in Photoshop 2026 | Upscale & Unblur",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vzoU7MkTCvk",
+      "level": 1
+    },
+    {
+      "title": "How To Use NextGenUp AI Video Upscaler - Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LSXluuPE4-Y",
+      "level": 1
+    },
+    {
+      "title": "How To Upscale Images In Magnific AI Desktop [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HvCLywvOU80",
+      "level": 1
+    },
+    {
+      "title": "How to Enhance Blurry Photos with AI | Artguru Image Enhancer Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l1k_EC7Q3vo",
+      "level": 1
+    },
+    {
+      "title": "How to Enhance Photo With Grok AI (2026 Step by Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g-OsrN8QTZU",
+      "level": 1
+    },
+    {
+      "title": "How to Fix Blurry Photos with AI Enhance Images Using Google Gemini",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VpBRxrNsmFM",
+      "level": 1
+    },
+    {
+      "title": "How to Easily Make Professional Product Photos With AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mH2SCj0n3HA",
+      "level": 1
+    },
+    {
+      "title": "I Fixed My AI Video Quality with This Tool - Aiarty Video Enhancer Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=shC4eqSh65w",
+      "level": 1
+    },
+    {
+      "title": "How to Upscale Blurry Photos With Gemini AI | Instant Fix | Easily 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t84f5bc_v3U",
+      "level": 1
+    },
+    {
+      "title": "Photoshops New Upscale Feautre (5x Zoom!) Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=URUqp55noTA",
+      "level": 1
+    },
+    {
+      "title": "How To UPSCALE Video To 4K In Davinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j3hKEJHsL7Y",
+      "level": 1
+    },
+    {
+      "title": "Top AI Video Enhancers - How To Enhance Video Quality, With AI Tools!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9Q1Qf6kUnaI",
+      "level": 1
+    },
+    {
+      "title": "Upscayl Tutorial - How to use Upscayl? | Best Free AI Image Upscaler for Linux, Mac and Windows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3M77flVZlVY",
+      "level": 1
+    },
+    {
+      "title": "Upscayl Explained: Free AI Image Upscaler, What It Can and Can't Do (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mIwT0PMGV-c",
+      "level": 1
+    },
+    {
+      "title": "Archive · Topaz Photo AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLzLq7NXEc-T5zWAmaw3PLTDhKRvKlEN6h",
+      "level": 1
+    },
+    {
+      "title": "Krea AI Tutorial - 2027 | How To Create Your Own Photo With AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PD4ktpFhbFQ",
+      "level": 1
+    },
+    {
+      "title": "ALEPH by Runway Will Change How You Edit Forever (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PPerCtyIKwA",
+      "level": 1
+    },
+    {
+      "title": "How to upscale your AI Video like a PRO (Topaz Video AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=biO6g_sv8Cc",
+      "level": 1
+    },
+    {
+      "title": "How To Upscale Images in Photoshop (𝟮𝟬𝟮𝟳) | 100% WORKS | NO Yapping, To The Point! | FAST & EASY",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K4uFAcBzBkg",
+      "level": 1
+    },
+    {
+      "title": "Make Your Edits Look 4K HD ✨ | Topaz Video AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q1xnBFfKnxU",
+      "level": 1
+    },
+    {
+      "title": "Image Upscaler Tutorial 2025: Free 4K/8K/16K AI Upscaling (Crisp Thumbnails + Prints)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NmpM06bEbWI",
+      "level": 1
+    },
+    {
+      "title": "How to upscale images using Magnific Precision | Magnific How-To",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PHkixb-4FXk",
+      "level": 1
+    },
+    {
+      "title": "Relight Interior Photos with AI (Real Estate / Architectural Editing Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8ZHoAPM9YTs",
+      "level": 1
+    },
+    {
+      "title": "Create Luxury Product Visuals with ChatGPT | One-Click AI Product Photography Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mKPv_VOE85g",
+      "level": 1
+    },
+    {
+      "title": "Runway Aleph Deep Dive: How Good Is Prompt-Based Video-to-Video Editing?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dOViZJeVAO0",
+      "level": 1
+    },
+    {
+      "title": "How to create product photos & videos with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PL7VBorktZT7KMNKQFZprx5qPr8SNVmPl9",
+      "level": 1
+    },
+    {
+      "title": "How to Generate Professional Beverage Product Photos with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8rycexGHJ38",
+      "level": 1
+    },
+    {
+      "title": "Realtime intro",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/guides/realtime-conversations",
+      "level": 1
+    },
+    {
+      "title": "Ultimate prompting guide for Veo 3.1",
+      "type": "Course",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1",
+      "level": 1
+    },
+    {
+      "title": "Voice agents guide",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/guides/voice-agents",
+      "level": 1
+    },
+    {
+      "title": "Pixar in a Box",
+      "type": "Course",
+      "url": "https://www.khanacademy.org/humanities/hass-storytelling/storytelling-pixar-in-a-box",
+      "level": 1
+    },
+    {
+      "title": "MAGI-2",
+      "type": "Repo",
+      "url": "https://agentcraft.dev/en/prompts/video/magi-2/",
+      "level": 1
+    },
+    {
+      "title": "MiniMax H3",
+      "type": "Repo",
+      "url": "https://agentcraft.dev/en/prompts/video/minimax-h3/",
+      "level": 1
+    },
+    {
+      "title": "Wan 3.0",
+      "type": "Repo",
+      "url": "https://agentcraft.dev/en/prompts/video/wan-3-0/",
+      "level": 1
+    },
+    {
+      "title": "Unlock agentic power — Agents SDK",
+      "type": "Article",
+      "url": "https://vimeo.com/1105245234",
+      "level": 1
+    },
+    {
+      "title": "Project: Color grade a 2-minute short",
+      "type": "Docs",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+      "level": 1
+    },
+    {
+      "title": "Remove Backgrounds and Objects",
+      "type": "Docs",
+      "url": "https://docs.ideogram.ai/edit/remove-backgrounds-and-objects",
+      "level": 1
+    },
+    {
+      "title": "Which photos work best for high-quality background removal?",
+      "type": "Docs",
+      "url": "https://docs.leonardo.ai/docs/which-photos-work-best-for-high-quality-background-removal",
+      "level": 1
+    },
+    {
+      "title": "Caption Templates Guide",
+      "type": "Docs",
+      "url": "https://www.capcut.com/resource/caption-template",
+      "level": 1
+    },
+    {
+      "title": "Old Photo Restoration",
+      "type": "Docs",
+      "url": "https://www.capcut.com/tools/old-photo-restoration",
+      "level": 1
+    },
+    {
+      "title": "Video Effects and Filters",
+      "type": "Docs",
+      "url": "https://www.capcut.com/tools/video-effect-and-filter",
+      "level": 1
+    },
+    {
+      "title": "Kling AI Image To Video Tutorial For Beginners (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T-mtKU3S15A",
+      "author": "App Tutor"
+    },
+    {
+      "title": "Kling Motion Control FREE | Create Realistic AI Dance Videos with Any Image (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ROCQLKFIHps",
+      "author": "AI Guruji"
+    },
+    {
+      "title": "I Created a Realistic AI Influencer with Kling Motion Control (100% FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SnWVLg1-e7U",
+      "author": "Version 2.0"
+    },
+    {
+      "title": "How to Make Anime With AI (Full Kling 4.5 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HFcR6gN6pnw",
+      "author": "WorldofAI"
+    },
+    {
+      "title": "Kling 4.5 is The Best AI Video Generator to Make AI Animation Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ytdJGdKAE7c",
+      "author": "Dan Kieft"
+    },
+    {
+      "title": "Kling AI Tutorial | The Complete Guide (Beginner to Pro)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gpPSYsbSuGU",
+      "author": "Jason Gandy"
+    },
+    {
+      "title": "How to Create Amazing Full Animated Stories Using ChatGPT & Kling 2.1 (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oBKBHaGkQk8",
+      "author": "Atomic Gains"
+    },
+    {
+      "title": "This Is How To Use Kling 3.0 Like A PRO (The Only Guide You Need)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HTBfxEqDCdU",
+      "author": "Sebastien Jefferies"
+    },
+    {
+      "title": "How to Get Kling 4.5 for Free (AI Anime Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2YA3pAbkiK4",
+      "author": "Ohio Gmod"
+    },
+    {
+      "title": "Kling AI 1.5 Image to Video Tutorial - Insane FREE AI Video Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nSKwrFmXe6M",
+      "author": "Roboverse"
+    },
+    {
+      "title": "How to Create AI Videos in Kling AI Tutorial | AI Video Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O9nCCjHN5hM",
+      "author": "United Top Tech"
+    },
+    {
+      "title": "Kling 4.0 Tutorial: How to Use Kling AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4R5goMD8z-c",
+      "author": "Moe Lueker"
+    },
+    {
+      "title": "How to Make AI Anime | Kling 4.5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=URpDPEyw4lw",
+      "author": "Ashen"
+    },
+    {
+      "title": "Kling 4 Full Guide: Prompts, Omni Reference and Keyframes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G0vhrwsnpBc",
+      "author": "Glitch | AI in 60 Seconds"
+    },
+    {
+      "title": "How To Make Cinematic AI Films With Kling 3.0 (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KrEO2Hzv-PY",
+      "author": "Rourke"
+    },
+    {
+      "title": "Kling Avatar 2.0 Full Beginner Tutorial – Image to Avatar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fxIetHy1wBc",
+      "author": "Critical Creator"
+    },
+    {
+      "title": "Kling 4.5 Just Changed Animation FOREVER (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GsHo_hkB6qI",
+      "author": "Jack Roberts"
+    },
+    {
+      "title": "How I Create AI Videos in 8 Minutes (Kling 3.0 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ybKm7W5pW2Y",
+      "author": "Nicky Saunders"
+    },
+    {
+      "title": "This Is The Most BROKEN Technique To Make AI Anime With GPT 6.3 Astra & Kling 4.5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bta5D3D4jcY",
+      "author": "NickStick"
+    },
+    {
+      "title": "Kling AI 4.0 Tutorial Part 1: Text to Video, Image to Video & Motion Control",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y8lpCP7fTMg",
+      "author": "I Am AI Keys"
+    },
+    {
+      "title": "Kling AI Image to Video Tutorial — AI Video Generation (Kling 1.6)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=17YPqat8aDE",
+      "author": "Cem Eygi Media"
+    },
+    {
+      "title": "Kling AI Tutorial for Beginners 2026 (Turning Image to Videos)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XhH8289MkN4",
+      "author": "Tutorials with Jordan"
+    },
+    {
+      "title": "Kling 4.5 Tutorial: 45 Second AI Video Kaise Banaye",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v9QzUegamtE",
+      "author": "YGMS"
+    },
+    {
+      "title": "4 FREE AI VIDEO GENERATORS?! Muse 2, Kling 4.5, Grok & Seedance 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OOgHmbQMTTU",
+      "author": "BABAQO"
+    },
+    {
+      "title": "How To Make Insane AI Anime With Kling 4.5 (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SubLK1FKxWg",
+      "author": "Danarov"
+    },
+    {
+      "title": "MOTION CONTROL in Kling Video AI – Full Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O-WFLK3em5I",
+      "author": "Critical Creator"
+    },
+    {
+      "title": "How to Fix Sloppy Kling 4.5 Scenes with GPT Image 2.6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2szv8N1V6N4",
+      "author": "Joseph Martin"
+    },
+    {
+      "title": "AI Short Film in CapCut Web: Seedance 2.6 + Kling 4.5 Preview Full Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OBXTLstCQXA",
+      "author": "Felix Hartmann"
+    },
+    {
+      "title": "Create Consistent AI Videos with Kling AI 4.0 – Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zhy6dKETkAA",
+      "author": "AI Boss"
+    },
+    {
+      "title": "How to use Kling 3.0 for AI Filmmaking",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tqZ0JuUevwA",
+      "author": "Jack Vs. AI"
+    },
+    {
+      "title": "Don’t Use Kling 4.0 Until You Watch This",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_JTkO0Z-iWo",
+      "author": "Jason Gandy"
+    },
+    {
+      "title": "Kling 4.5 & Seedance 2.6 FREE & Unlimited! Make 45 Second AI Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6GEiUROclGs",
+      "author": "Precious Gabriella"
+    },
+    {
+      "title": "How to create stunning animations with Kling AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UsVXX4gIO7g",
+      "author": "Create with AI"
+    },
+    {
+      "title": "Combine Images to Make a Video with Kling AI Elements",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NOUmnfPhfTs",
+      "author": "Excelerator"
+    },
+    {
+      "title": "Kling AI Tutorial 2026 | Turn Any Image Into Amazing AI Videos!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rkUwiRqUJAY",
+      "author": "Ai Source"
+    },
+    {
+      "title": "Kling 4 | Cinematic Guide and Halloween Music Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WzXKggH-0Io",
+      "author": "fal"
+    },
+    {
+      "title": "Kling AI Image Reference Feature Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w5APFG3OPV0",
+      "author": "AI Mind Revolution"
+    },
+    {
+      "title": "How to Change the Lighting of ANY of Video using AI - Kling vs SwitchX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wuw0OdeG-uY",
+      "author": "Ben Kaluza - Tips & Tutorials"
+    },
+    {
+      "title": "Kling Motion Control Tutorial | 100% Free (Easy Method)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TQVkzg3oSTQ",
+      "author": "Maamria AI"
+    },
+    {
+      "title": "Kling 4.5 + Claude = Insane AI Animation (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IDOdt30rAiQ",
+      "author": "Affiliation"
+    },
+    {
+      "title": "Kling AI 4.0 | Create Cinematic AI Videos with Omni Reference & Keyframes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uETaiCOZSwA",
+      "author": "AI Future"
+    },
+    {
+      "title": "Kling AI Image to Video: Image to Video AI Free Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4IH5pTrHxiQ",
+      "author": "Fayyaz Ahmed"
+    },
+    {
+      "title": "Kling 4.0 Is INSANE! The Biggest AI Video Upgrade Yet? (Full Review & Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9vbpjseMobE",
+      "author": "Logan Ai News"
+    },
+    {
+      "title": "Kling AI Video Tutorial for Beginners : Create Any Video You Imagine!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QL2oPRv_xs4",
+      "author": "Smart Webpreneur"
+    },
+    {
+      "title": "How to use Kling 3.0 | Kling AI Video Generator Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I4y_O8XYJM4",
+      "author": "Jason Gandy"
+    },
+    {
+      "title": "Kling AI Tutorial For Beginners 2027 | Kling AI Image To Video Generator | Kling AI | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k26_w9c3b3c",
+      "author": "Simplilearn"
+    },
+    {
+      "title": "How to Convert Image to Video in Kling AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=69g9lRhJq0o",
+      "author": "United Top Tech"
+    },
+    {
+      "title": "Kling 4.5 Is Insane for AI Animation (Master It in 13 Minutes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0pHRkRB-1lE",
+      "author": "Youri van Hofwegen"
+    },
+    {
+      "title": "NEW Kling AI 1.6 Image to Video Tutorial - Insane AI Video Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SPjKodmPGIo",
+      "author": "Roboverse"
+    },
+    {
+      "title": "Kling 3.0 Make Insanely Realistic Ai Influencer Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=11hU2AoRA8M",
+      "author": "Planet Ai"
+    },
+    {
+      "title": "How to Generate 30-Second AI Videos With Perfect Consistency Using Seedance 2.5 | Pollo AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PR87uwM_6n0",
+      "author": "Jelly AI"
+    },
+    {
+      "title": "Seedance 2.0 is INSANE! 🤯 Full Early Access & Workflow Tutorial! | ImranX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rMp6KcQmqGY",
+      "author": "ImranX"
+    },
+    {
+      "title": "AI Video Is Basically Free Now (MAGI-2 vs Seedance 2.5)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3kuatVUk0tw",
+      "author": "Rourke"
+    },
+    {
+      "title": "Kling 4.5 Preview! AI Filmmaking Just Changed Forever",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QCUvNQIb4T4",
+      "author": "AI BORDER"
+    },
+    {
+      "title": "Seedance 2.0 Prompting Tutorial and Comparison! (Seedance 2.0 vs Kling 3.0 vs Veo 3.1 vs Sora 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8MpBJlv2Rm0",
+      "author": "Phillip Im"
+    },
+    {
+      "title": "Muse Video 2, Kling 4.5, Seedance 2.6: What 30 Seconds Costs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nlJ8cP9mS6E",
+      "author": "Profit Mechanics"
+    },
+    {
+      "title": "How to Make a Professional Music Video with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p2mInyhUj2c",
+      "author": "Tao Prompts"
+    },
+    {
+      "title": "Seedance 2.5 + Blender + Claude = Full AI Filmmaking Control",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VcwXI40FDfk",
+      "author": "Mira AI"
+    },
+    {
+      "title": "How I Make Ultra Realistic AI Videos using Seedance 2.5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zo8KaTs0l6k",
+      "author": "Dan Kieft"
+    },
+    {
+      "title": "Grok Imagine vs Veo 3.1 vs Kling 3.0 vs Seedance 2.0 Which AI Video Tool Deserves Your Subscription?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=46XiwDdTAAY",
+      "author": "Nupeflaver Tv"
+    },
+    {
+      "title": "Meta Muse Video 2 Makes The Most Realistic AI Video I’ve Ever Seen",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OdyRCvcYy9g",
+      "author": "Dan Kieft"
+    },
+    {
+      "title": "Creating with Gen-4 Video - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/37327109429011-Creating-with-Gen-4-Video",
+      "author": "Runway",
+      "level": 3
+    },
+    {
+      "title": "Edit videos | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/edit-videos",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Extend videos | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/extend-videos",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Generate videos using first and last video frames | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-first-and-last-frames",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Best practices for generating videos | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/best-practice",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Gen-4 Video Prompting Guide - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide",
+      "author": "Runway",
+      "level": 3
+    },
+    {
+      "title": "Generate videos from references | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-references",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Prompting Guide | Runway Academy",
+      "type": "Docs",
+      "url": "https://academy.runwayml.com/guides/prompting-guide",
+      "author": "Runway",
+      "level": 3
+    },
+    {
+      "title": "Using reference media to guide your generations - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/52963720640275-Using-reference-media-to-guide-your-generations",
+      "author": "Runway",
+      "level": 3
+    },
+    {
+      "title": "How to Make Consistent Characters in Veo 3 (AI Video Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RK-989PgFk4",
+      "author": "AI Video School",
+      "level": 2
+    },
+    {
+      "title": "Generate video with Firefly models and add it to the timeline | Firefly",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/firefly-video-editor/generate-videos/generate-video-using-firefly-models.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Seedance 2.0 Officially Public! Full Prompting Tutorial (Claude + Higgsfield)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-k6BAe27dDU",
+      "author": "Matt Loui",
+      "level": 2
+    },
+    {
+      "title": "How to Use Runway's NEW References | Subject + Scene + Style Tools (Gen-4 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Iq6enWg9gQc",
+      "author": "Lines To Designs",
+      "level": 2
+    },
+    {
+      "title": "How To Use Google FLOW W/ VEO 3 (Easy Beginners Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yb_88t3o4bc",
+      "author": "Austin Armstrong",
+      "level": 2
+    },
+    {
+      "title": "How I Created This AI Film Trailer | KlingAi Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XjFsxzAoCJI",
+      "author": "Uhura Creators Academy",
+      "level": 2
+    },
+    {
+      "title": "Dreamina-Seedance-2.0 series prompt guide - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/docs/seedance-2-0-prompt-guide",
+      "author": "BytePlus",
+      "level": 2
+    },
+    {
+      "title": "Dreamina-Seedance-2.0 series tutorial - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://console.byteplus.com/ark/region%3Aap-southeast-1/docs/seedance-2-0",
+      "author": "BytePlus",
+      "level": 2
+    },
+    {
+      "title": "Dreamina-Seedance-2.6 and 2.5 series tutorial - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-and-2-6",
+      "author": "ai.byteplus.com",
+      "level": 2
+    },
+    {
+      "title": "Generate videos using text prompts | Firefly",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-using-text-prompts.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Creating videos with Seedance 2.6 – Runway",
+      "type": "Course",
+      "url": "https://help.runwayml.com/hc/en-us/articles/58708917159315-Creating-videos-with-Seedance-2-6",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Generate videos from an image  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-an-image",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Kling Video 2.6 Motion Control Prompt Guide | fal",
+      "type": "Course",
+      "url": "https://fal.ai/learn/devs/kling-video-2-6-motion-control-prompt-guide",
+      "author": "darkzOGx",
+      "level": 2
+    },
+    {
+      "title": "Video generation prompt guide  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Performance Capture with Act-Two – Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/42311337895827-Performance-Capture-with-Act-Two",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "How to Animate Specific Parts of an Image: The Motion Brush Guide",
+      "type": "Docs",
+      "url": "https://kling.ai/quickstart/how-to-animate-image-parts",
+      "author": "Kling AI",
+      "level": 2
+    },
+    {
+      "title": "How to Make Longer AI Videos: A Guide to Video Extension",
+      "type": "Docs",
+      "url": "https://kling.ai/quickstart/ai-video-extension",
+      "author": "Kling AI",
+      "level": 2
+    },
+    {
+      "title": "Kling 4.0 User Guide",
+      "type": "Docs",
+      "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+      "author": "Kling AI",
+      "level": 2
+    },
+    {
+      "title": "Quickstart | Runway Dev",
+      "type": "Course",
+      "url": "https://docs.dev.runwayml.com/guides/quickstart/",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Generate short videos with the Replicate playground – Replicate blog",
+      "type": "Course",
+      "url": "https://replicate.com/blog/generate-videos-with-playground",
+      "author": "darkzOGx",
+      "level": 2
+    },
+    {
+      "title": "Multi-shot video generation code examples - Amazon Nova",
+      "type": "Course",
+      "url": "https://docs.aws.amazon.com/nova/latest/userguide/video-gen-code-examples2.html",
+      "author": "darkzOGx",
+      "level": 2
+    },
+    {
+      "title": "Dreamina-Seedance-2.5 series prompt guide - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-prompt-guide",
+      "author": "ai.byteplus.com",
+      "level": 2
+    },
+    {
+      "title": "Video generation tutorial - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/video-generation-tutorial",
+      "author": "ai.byteplus.com",
+      "level": 2
+    },
+    {
+      "title": "Create portrait videos with Dreamina-Seedance models - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-portrait-asset-guide",
+      "author": "ai.byteplus.com",
+      "level": 2
+    }
+  ]
+}

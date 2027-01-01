@@ -1,0 +1,2500 @@
+{
+  "skill": "Productivity & Office Work",
+  "resources": [
+    {
+      "title": "prompts.chat: Book",
+      "type": "Repo",
+      "url": "https://github.com/f/prompts.chat/tree/main/src/content/book",
+      "level": 1,
+      "author": "f"
+    },
+    {
+      "title": "5 Hacks To Use ChatGPT So Well It’s Almost Unfair",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=loujaeBy8p0",
+      "level": 1,
+      "author": "Sandeep Swadia"
+    },
+    {
+      "title": "Introduction to Claude Cowork",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Introduction to Claude Tag",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-tag",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "The AI-native SDLC playbook",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-native-sdlc-playbook",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "How to Master ChatGPT Dots in 12 Minutes",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=trsjCFT5Gwk",
+      "level": 1,
+      "author": "Tenex"
+    },
+    {
+      "title": "prompts.chat",
+      "type": "Repo",
+      "url": "https://github.com/f/prompts.chat",
+      "level": 1,
+      "author": "f"
+    },
+    {
+      "title": "Master the Perfect ChatGPT Prompt Formula (in just 8 minutes)!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=jC4v5AS4RIM",
+      "level": 1,
+      "author": "Jeff Su"
+    },
+    {
+      "title": "Give Me 28 Minutes, I’ll Give You 10,000 Hours of ChatGPT Knowledge",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=w-lkP9XcZfg",
+      "level": 1,
+      "author": "Iman Gadzhi"
+    },
+    {
+      "title": "AI Fluency: Framework and foundations",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "AI capabilities and limitations",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Claude 101",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/claude-101",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Teaching AI Fluency",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/teaching-ai-fluency",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "AI Fluency for pK-12 Train the Trainer",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Claude Platform 101",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/claude-platform-101",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Deploying Claude Enterprise with confidence: The five decisions that shape your rollout",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Building effective human-agent teams (beta)",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/building-effective-human-agent-teams",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "ChatGPT Work Completely Changes How You Use ChatGPT (full guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=tqKGaqaQkNk",
+      "level": 1,
+      "author": "Futurepedia"
+    },
+    {
+      "title": "Learn 95% of ChatGPT's Desktop App in Under 20 Minutes",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=KmcTu2EigTs",
+      "level": 1,
+      "author": "Jeff Su"
+    },
+    {
+      "title": "These ChatGPT Hacks Will Make You SO Productive It Feels Illegal",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Mxy6MVbpNhg",
+      "level": 1,
+      "author": "Dan Martell"
+    },
+    {
+      "title": "Getting started with connectors",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/getting-started-with-connectors",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Getting started with Claude",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/getting-started-with-claude",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "A discussion guide for the AI Fluency Index",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/a-discussion-guide-for-the-ai-fluency-index",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Get started in Claude Cowork in three steps",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Getting started with ChatGPT for Marketing",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001758-getting-started-with-chatgpt-for-marketing",
+      "level": 1
+    },
+    {
+      "title": "Getting started with ChatGPT for Sales",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001707-getting-started-with-chatgpt-for-sales",
+      "level": 1
+    },
+    {
+      "title": "How to Ask ChatGPT About Its Features",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/12548278-how-to-ask-chatgpt-about-its-features",
+      "level": 1
+    },
+    {
+      "title": "Appealing a GPT restricted from sharing",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/8884073-appealing-a-gpt-restricted-from-sharing",
+      "level": 1
+    },
+    {
+      "title": "Configuring actions in GPTs",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/9442513-configuring-actions-in-gpts",
+      "level": 1
+    },
+    {
+      "title": "Sharing and publishing GPTs",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/8798878-sharing-and-publishing-gpts",
+      "level": 1
+    },
+    {
+      "title": "Claude Enterprise Owner Guide",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/claude-enterprise-administrator-guide",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "ChatGPT Tutorial for Beginners: How to Actually Get Work Done with AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=poM2n8fBcag",
+      "level": 1,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "How to Use ChatGPT Plugins (Full Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=HsLFoeOF6aw",
+      "level": 1,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "ChatGPT Dots Finally Clicked When I Learned This",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=9RYDaLnB6ec",
+      "level": 1,
+      "author": "Paul J Lipsky"
+    },
+    {
+      "title": "ChatGPT Tutorial: 35 Tips I Wish I Knew Sooner",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=WTF5qphyy8w",
+      "level": 1,
+      "author": "Matt Wolfe"
+    },
+    {
+      "title": "23 Ways to Use ChatGPT So Well it Feels Like Cheating",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=7zPQV1BSH_k",
+      "level": 1,
+      "author": "Dan Martell"
+    },
+    {
+      "title": "Top 8 ChatGPT Productivity Tips for Work!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Q07rFZtc2Ao",
+      "level": 1,
+      "author": "Jeff Su"
+    },
+    {
+      "title": "The 7 ChatGPT Work Skills I Use Every Day (Copy Them)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Dkdgut6i2xY",
+      "level": 1,
+      "author": "Paul J Lipsky"
+    },
+    {
+      "title": "The 4 Ds of AI Fluency — Behavioral Indicators",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/the-4-ds-of-ai-fluency-behavioral-indicators",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Intro to Projects",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/intro-to-projects",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Teach Claude your way of working using skills",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "What happens when you talk to AI?",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/what-happens-when-you-talk-to-ai",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Choosing between Claude Cowork or Chat",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Bringing Chat and Work together in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "Characteristics in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001038-characteristics-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT for PowerPoint",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001242-chatgpt-for-powerpoint",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT generated links",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/10984597-chatgpt-generated-links",
+      "level": 1
+    },
+    {
+      "title": "Crisis helpline support in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/12677603-crisis-helpline-support-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "Customizing Your ChatGPT Personality",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/11899719-customizing-your-chatgpt-personality",
+      "level": 1
+    },
+    {
+      "title": "Flashcards in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001533-flashcards-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "Intelligent UI in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "Resolving access issues for ChatGPT Mac or iOS Apps with Cloudflare Zero Trust",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/10496569-resolving-access-issues-for-chatgpt-mac-or-ios-apps-with-cloudflare-zero-trust",
+      "level": 1
+    },
+    {
+      "title": "Shopping from Shopify merchants in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001241-shopping-from-shopify-merchants-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "What is ChatGPT?",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/6783457-what-is-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT Sites",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/collections/20001370-chatgpt-sites",
+      "level": 1
+    },
+    {
+      "title": "Connected apps",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/collections/12923329-connected-apps",
+      "level": 1
+    },
+    {
+      "title": "Building with the Apps SDK",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/12515353-building-with-the-apps-sdk",
+      "level": 1
+    },
+    {
+      "title": "Connected apps in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "Managing Google Drive access in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001608-managing-google-drive-access-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "Managing Microsoft Teams access in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001609-managing-microsoft-teams-access-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "Managing Outlook email sensitivity-label exclusions",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001610-managing-outlook-email-sensitivity-label-exclusions",
+      "level": 1
+    },
+    {
+      "title": "Microsoft Teams app and setup in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/12552368-microsoft-teams-app-and-setup-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "SharePoint app and setup in ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/12143177-sharepoint-app-and-setup-in-chatgpt",
+      "level": 1
+    },
+    {
+      "title": "Using @ChatGPT in Slack and Microsoft Teams",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001537-using-chatgpt-in-slack-and-microsoft-teams",
+      "level": 1
+    },
+    {
+      "title": "Getting good at Claude: A research-backed curriculum",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/getting-good-at-claude-a-research-backed-curriculum",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Explore what Claude can do for you",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/explore-what-claude-can-do-for-you",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Choosing a Claude model for work",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/choosing-a-claude-model-for-work",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Compare and analyze competing options",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/compare-and-analyze-competing-options",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Create a custom webpage",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/create-a-custom-webpage",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Visualize the mechanism behind an explanation mid-chat",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/visualize-the-mechanism-behind-an-explanation-mid-chat",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Debate practice with feedback",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/debate-practice-with-feedback",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Chart your data in conversation with Claude before you commit to a reading",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/chart-your-data-before-you-commit",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Plan your career path",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/plan-your-career-path",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Practice case interviews with feedback",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/practice-case-interviews-with-feedback",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Using Claude for prototypes and UX",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/using-claude-design-for-prototypes-and-ux",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Build and share tools in Claude with custom artifacts",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/build-custom-artifacts-with-claude",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Customize Claude",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/customize-claude-cowork",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "One request, a workflow, or an agent",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/one-request-a-workflow-or-an-agent",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Send Claude the whole conversation with each new message",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/send-claude-the-whole-conversation",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Stream Claude's replies into your app",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Simplify your browsing experience with Claude in Chrome",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/simplify-your-browsing-experience-with-claude-for-chrome",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Best practices for using Claude Tag",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/best-practices-using-claude-tag",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Analyze patterns in user feedback",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/analyze-patterns-in-user-feedback",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Organize files across your desktop",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/organize-files-by-whats-in-them",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Create on-brand content",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/on-brand-content",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Draft the incident postmortem",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/incident-postmortem",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Answer deal and account questions from the CRM",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/pull-deal-and-account-state",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Answer requests in the IT help channel",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/answer-requests-in-the-it-help-channel",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Chart a metric from your data warehouse",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/chart-a-metric-from-your-data-warehouse",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Clean up promotional emails",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/clean-up-promotional-emails",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Compare products across sites",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/compare-products-across-sites",
+      "level": 1,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "ChatGPT Work Gives You Superpowers, Here's How to Unlock It",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Q8CkwmY7BME",
+      "level": 1,
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "Speed up research with Gemini Notebook | AI Professional Certificate",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=DIvmSWbcRI0",
+      "level": 1,
+      "author": "Grow with Google"
+    },
+    {
+      "title": "How to vibe code an interactive data dashboard | AI Professional Certificate",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=gWOp_s2sHFw",
+      "level": 1,
+      "author": "Grow with Google"
+    },
+    {
+      "title": "Anthropic Cookbook: Summarization",
+      "type": "Repo",
+      "url": "https://github.com/anthropics/anthropic-cookbook/tree/main/capabilities/summarization",
+      "level": 2,
+      "author": "anthropics"
+    },
+    {
+      "title": "Anthropic Cookbook: Upload PDFs to Claude",
+      "type": "Repo",
+      "url": "https://github.com/anthropics/anthropic-cookbook/blob/main/misc/pdf_upload_summarization.ipynb",
+      "level": 2,
+      "author": "anthropics"
+    },
+    {
+      "title": "Generate, edit, and preview files in Gemini",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=dJ-SIBF1nJQ",
+      "level": 2,
+      "author": "Google Gemini"
+    },
+    {
+      "title": "How to Use Google Gemini Al (Full Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=PDMcpthR88U",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "How to Use Copilot in Excel (Real Examples)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=YOeW8UIWJRQ",
+      "level": 2,
+      "author": "Leila Gharani"
+    },
+    {
+      "title": "Microsoft Copilot in Excel – Full Tutorial for Beginners (2025 Guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=PfzXwT7XJf4",
+      "level": 2,
+      "author": "Accounts Expert"
+    },
+    {
+      "title": "How to Use Microsoft Copilot in Outlook & Teams: Enhance Your Communications",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=RY1NRd-aoyI",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Getting started with Claude in Excel",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/getting-started-with-claude-in-excel",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "ChatGPT with Slack and Microsoft Teams",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001536-chatgpt-with-slack-and-microsoft-teams",
+      "level": 2
+    },
+    {
+      "title": "Use Google Gemini better than 99% of people (Beginner to Pro)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=uNiFrxdmiF0",
+      "level": 2,
+      "author": "Penolopie"
+    },
+    {
+      "title": "How to Use the NEW Copilot Facilitator in Microsoft Teams Meetings (2026)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=MRACRVCeGCE",
+      "level": 2,
+      "author": "Mike Tholfsen"
+    },
+    {
+      "title": "How to Use Copilot in Microsoft Teams Meetings | 5 Powerful Features (2026)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=l0nh1sYtY5A",
+      "level": 2,
+      "author": "Mike Tholfsen"
+    },
+    {
+      "title": "How to use Copilot in Microsoft Word to create awesome documents",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=7JRaFAYSOgI",
+      "level": 2,
+      "author": "Stuart Ridout"
+    },
+    {
+      "title": "How to use COPILOT in Microsoft Word | Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=phpBb_GXITI",
+      "level": 2,
+      "author": "Reza Dorrani"
+    },
+    {
+      "title": "How to Use Microsoft Copilot in Outlook – 2027 Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=_TPnQwieQfE",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "How to Use Copilot to Automate Meeting Notes in Microsoft Teams!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=JvGmRVAJyF8",
+      "level": 2,
+      "author": "Scott Brant"
+    },
+    {
+      "title": "Copilot learning hub for IT Pros",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/copilot",
+      "level": 2
+    },
+    {
+      "title": "Delegating your first task in Claude Cowork",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Build a daily briefing across your tools",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/build-a-daily-briefing-across-your-tools",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "PowerPoint Copilot Interactive Slides: A Mind-Blowing New Feature | Full Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=9ESy0tNudng",
+      "level": 2,
+      "author": "Mike Tholfsen"
+    },
+    {
+      "title": "How To Use Microsoft Copilot In PowerPoint",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=3CwhSzVLYWE",
+      "level": 2,
+      "author": "Lui Iacobellis"
+    },
+    {
+      "title": "PowerPoint Copilot Tutorial: How Microsoft’s New AI Changes Everything",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Yq6JlVrs-IU",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "10X Your Excel Skills with ChatGPT",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=JYtZ2zsdE_s",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Bring ChatGPT INSIDE Excel to Solve ANY Problem Lightning FAST",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=kQPUWryXwag",
+      "level": 2,
+      "author": "Leila Gharani"
+    },
+    {
+      "title": "How To Use ChatGPT To Make An Interactive Excel Dashboard",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=m2dCgrhwKY4",
+      "level": 2,
+      "author": "AIC Certified Accountants"
+    },
+    {
+      "title": "Copilot Excel Tutorial - Excel’s Biggest Upgrade Ever",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=KXqR6VuPBlk",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Microsoft Copilot in Excel: Here's How to Use It",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=iF1u3YMXnn0",
+      "level": 2,
+      "author": "Lisa Crosbie"
+    },
+    {
+      "title": "Excel + Copilot Tutorial For Beginners !",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FxCthbRIrPo",
+      "level": 2,
+      "author": "Deepak EduWorld"
+    },
+    {
+      "title": "How to use Gemini AI with Google Workspace (Gmail, Drive & Docs)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=VqTjJubt0kE",
+      "level": 2,
+      "author": "Simpletivity with Scott Friesen"
+    },
+    {
+      "title": "Microsoft 365 Copilot in Outlook: Your AI Chief of Staff (2026)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=wTm-AOm5Ia8",
+      "level": 2,
+      "author": "Mike Tholfsen"
+    },
+    {
+      "title": "How to Use Copilot in Excel: Full Tutorial 2026",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=gJnMV75Bxhk",
+      "level": 2,
+      "author": "Kenji Explains"
+    },
+    {
+      "title": "Microsoft 365 Copilot in PowerPoint",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=fzoZ_f7ji5Q",
+      "level": 2,
+      "author": "Microsoft Copilot"
+    },
+    {
+      "title": "How to create Slide presentations with Gemini",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=LOBexhRgf78",
+      "level": 2,
+      "author": "Google Workspace"
+    },
+    {
+      "title": "Using the chat bar, files, and screenshots in ChatGPT Classic for Mac",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/9295234-using-the-chat-bar-files-and-screenshots-in-chatgpt-classic-for-mac",
+      "level": 2
+    },
+    {
+      "title": "File uploads",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/collections/8475809-file-uploads",
+      "level": 2
+    },
+    {
+      "title": "ChatGPT for Word",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001526-chatgpt-for-word",
+      "level": 2
+    },
+    {
+      "title": "Create meeting notes and tasks from a call transcript",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/meeting-notes-and-filed-tasks-from-a-call-transcript",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "ChatGPT Record",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/11487532-chatgpt-record",
+      "level": 2
+    },
+    {
+      "title": "What is Microsoft Copilot?",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-overview",
+      "level": 2
+    },
+    {
+      "title": "What's new in Copilot",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/copilot/improve/release-notes",
+      "level": 2
+    },
+    {
+      "title": "Build your first plugin",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder",
+      "level": 2
+    },
+    {
+      "title": "Chat - Ask and refine",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/copilot/overview",
+      "level": 2
+    },
+    {
+      "title": "Cowork - Delegate tasks",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork",
+      "level": 2
+    },
+    {
+      "title": "Code - Build solutions (Frontier)",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/copilot/code",
+      "level": 2
+    },
+    {
+      "title": "Autopilot - Keep work moving (Frontier)",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/copilot/autopilot/overview",
+      "level": 2
+    },
+    {
+      "title": "Optimize settings",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/optimize-copilot-configuration-settings",
+      "level": 2
+    },
+    {
+      "title": "wrench Agent Builder",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/microsoft-365/copilot/extensibility/agent-builder",
+      "level": 2
+    },
+    {
+      "title": "Work IQ",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq",
+      "level": 2
+    },
+    {
+      "title": "Making slides and presentations with Claude",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Turn research into presentations",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/turn-research-into-presentations",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Building a PowerPoint with Claude",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/building-a-powerpoint-with-claude",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Creating and editing documents, spreadsheets, and presentations with ChatGPT",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt",
+      "level": 2
+    },
+    {
+      "title": "Quickly prep for your week",
+      "type": "Docs",
+      "url": "https://academy.claude.com/use-cases/quickly-prep-for-your-week",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Delegating and scheduling tasks in Claude Cowork",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Choose between a cloud session and Remote Control for a long task",
+      "type": "Docs",
+      "url": "https://academy.claude.com/tutorials/cloud-session-or-remote-control",
+      "level": 2,
+      "author": "Anthropic (Claude Academy)"
+    },
+    {
+      "title": "Memory",
+      "type": "Docs",
+      "url": "https://help.openai.com/en/collections/8471548-memory",
+      "level": 2
+    },
+    {
+      "title": "How to Use Copilot in Excel: Full Tutorial (2025)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=z8L2w5utx-M",
+      "level": 2,
+      "author": "Lisa Crosbie"
+    },
+    {
+      "title": "How to Use Copilot in Outlook | 7 Tips You'll Wish You Knew Sooner",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=r5KLE6rUYCs",
+      "level": 2,
+      "author": "Office Skills with Amy"
+    },
+    {
+      "title": "Excel Copilot Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Fr0nM_-jpjc",
+      "level": 2,
+      "author": "Learn Skills Daily"
+    },
+    {
+      "title": "How to Use Gemini in Google Sheets | Complete Gemini in Sheets Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=hPglmtJqv7k",
+      "level": 2,
+      "author": "Tasia Custode"
+    },
+    {
+      "title": "Microsoft Copilot AI Boost Productivity in Word, Excel & PowerPoint!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=CWhkEbykVoE",
+      "level": 2,
+      "author": "Pavan Lalwani"
+    },
+    {
+      "title": "Work Smarter with Google Sheets AI (Spreadsheet Gemini AI Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=QiRUQBwA4EA",
+      "level": 2,
+      "author": "Stewart Gauld"
+    },
+    {
+      "title": "This Copilot Trick Turns Outlook Into Your Executive Assistant",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=xkSWoo_-OgY",
+      "level": 2,
+      "author": "T-Minus365"
+    },
+    {
+      "title": "Microsoft 365 Copilot Full Tutorial | Word, Excel, Teams & Outlook (Free Beginner Guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=1beYHq8aMyE",
+      "level": 2,
+      "author": "A Guide to Cloud & AI"
+    },
+    {
+      "title": "NEW Excel COPILOT Function Will Replace Half of What You Do",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ITjl7J7zJro",
+      "level": 2,
+      "author": "MyOnlineTrainingHub"
+    },
+    {
+      "title": "Ultimate Google Workspace AI Tutorial | Everything You Can Do with Gemini AI! (2026)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=igs5bw5P47s",
+      "level": 2,
+      "author": "Stewart Gauld"
+    },
+    {
+      "title": "How to Create an Excel Dashboard with Copilot",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=YgcEesCDIkw",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "How to use Copilot in Excel",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FOx_4ri2MVc",
+      "level": 2,
+      "author": "Endless Knowledge"
+    },
+    {
+      "title": "Manage project documentation with Gemini Notebook | AI Professional Certificate",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=tI8s2-vJwlM",
+      "level": 2,
+      "author": "Grow with Google"
+    },
+    {
+      "title": "PowerPoint Copilot Tutorial: Create and Edit Slides With AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=U23E82Ugc9E",
+      "level": 2,
+      "author": "GoSkills.com"
+    },
+    {
+      "title": "Microsoft 365 Copilot Full FREE Course: AI in Outlook Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Rux_2r28R3E",
+      "level": 2,
+      "author": "CA Shivam Palan_CA Monk"
+    },
+    {
+      "title": "How to Use Google Gemini Notebook – Beginner’s Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=sdqD3syITUc",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Use Google Gemini in Google Sheets Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=GvsNa1vQXRk",
+      "level": 2,
+      "author": "Simple Metrics"
+    },
+    {
+      "title": "Copilot in PowerPoint Tutorial (2025) – New AI Features & Massive Improvements",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=mQDTJTGIvhg",
+      "level": 2,
+      "author": "Mike Tholfsen"
+    },
+    {
+      "title": "Copilot Just Turned My Outlook Into an Executive Assistant!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ienMotF6SC8",
+      "level": 2,
+      "author": "Scott Brant"
+    },
+    {
+      "title": "7 Essential Copilot AI Tips for Microsoft Outlook Users",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=tWiJA8-mJuQ",
+      "level": 2,
+      "author": "Teacher's Tech"
+    },
+    {
+      "title": "How to Use Gemini AI to Create a Google Sheets Dashboard",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=OYm80EVm0_8",
+      "level": 2,
+      "author": "DNhanlab"
+    },
+    {
+      "title": "Microsoft 365 #copilot in Outlook – How to use it correctly!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=xljGHSngOQ0",
+      "level": 2,
+      "author": "Alexander Eggers"
+    },
+    {
+      "title": "Gemini Now Creates PDFs, Docs, Sheets, Word, Excel, PPTs, Google Slides, Markdown… (Game Changing)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=AtTLckneAQU",
+      "level": 2,
+      "author": "Paul J Lipsky"
+    },
+    {
+      "title": "Copilot in Teams and Intelligent recap | After the meeting",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=rLC2frnUasw",
+      "level": 2,
+      "author": "Microsoft Copilot"
+    },
+    {
+      "title": "Major COPILOT in EXCEL Advancements! Now Everyone Can Be an Excel EXPERT",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=kN3_55RUu9I",
+      "level": 2,
+      "author": "Collaboration Simplified"
+    },
+    {
+      "title": "How to Enable Copilot in Microsoft Word | Everything You Need in 2026",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=UWSbCejx1TM",
+      "level": 2,
+      "author": "Simon Sez IT"
+    },
+    {
+      "title": "Beginner’s Guide to Outlook Made EASY - With Copilot Tips",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FoMJKrP9F6o",
+      "level": 2,
+      "author": "Teacher's Tech"
+    },
+    {
+      "title": "Use Copilot to edit in Word: Step-by-step walkthrough",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=vnxPcYGtw_8",
+      "level": 2,
+      "author": "Microsoft Copilot"
+    },
+    {
+      "title": "How to Use Copilot in Teams During a Meeting",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=hTw_SNNEXeg",
+      "level": 2,
+      "author": "Intellezy Learning"
+    },
+    {
+      "title": "Microsoft Copilot in Excel - Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=8HIOWIiUiLE",
+      "level": 2,
+      "author": "Excel-Flo"
+    },
+    {
+      "title": "Copilot in Excel: Complete Course for Beginners",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4z4eIaEEH9A",
+      "level": 2,
+      "author": "Lisa Crosbie"
+    },
+    {
+      "title": "How to Enable Copilot Pro in Microsoft Powerpoint - Complete Guide 2025",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=cIb5IXo04yM",
+      "level": 2,
+      "author": "Technoholic"
+    },
+    {
+      "title": "How to Use Teams Copilot During Meetings Without Transcription",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=bGa308y_D5Y",
+      "level": 2,
+      "author": "Chris Menard"
+    },
+    {
+      "title": "How-to guide for Copilot in Outlook",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=dLHLNb9ZNFg",
+      "level": 2,
+      "author": "Microsoft Copilot"
+    },
+    {
+      "title": "How To Connect Gemini To Google Drive | Gemini Google Drive Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=noPt3ZvmdWU",
+      "level": 2,
+      "author": "Lvl 99 TechSkillz"
+    },
+    {
+      "title": "PowerPoint Copilot Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=6Xlundj_s_A",
+      "level": 2,
+      "author": "Learn Skills Daily"
+    },
+    {
+      "title": "Microsoft Copilot: Das bringt er in Word, PowerPoint und Co",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Rj30Nq6zx0I",
+      "level": 2,
+      "author": "MediaMarktSaturn | TURN ON"
+    },
+    {
+      "title": "How to Use Copilot in Outlook: Write and Summarize Emails Using AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FLd9djxseVI",
+      "level": 2,
+      "author": "Microsoft Copilot"
+    },
+    {
+      "title": "Microsoft Word for Beginners – Full Tutorial + Copilot Tips",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=EuWTrvT_YyY",
+      "level": 2,
+      "author": "Teacher's Tech"
+    },
+    {
+      "title": "PowerPoint with Microsoft Copilot: Create a presentation with AI [Guide",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ZiY1nayu9kI",
+      "level": 2,
+      "author": "Stefan Malter | Malter365"
+    },
+    {
+      "title": "DIE BESTEN EXCEL TRICKS FÜR CHATGPT - So wirst du zum Excel-Profi dank künstlicher Intelligenz",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4RW9zHsHdkE",
+      "level": 2,
+      "author": "Digitale Profis"
+    },
+    {
+      "title": "Build ANY Excel Dashboard with ONE AI Master Prompt | Excel Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=LZ4T07pC7CI",
+      "level": 2,
+      "author": "Vedakarna"
+    },
+    {
+      "title": "How to use Copilot in PowerPoint",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=9CBHFoTMInU",
+      "level": 2,
+      "author": "Endless Knowledge"
+    },
+    {
+      "title": "How to Use Copilot in Teams for Meeting Notes",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=qcW6qxw3ceE",
+      "level": 2,
+      "author": "How To Support"
+    },
+    {
+      "title": "Gemini in Google Workspace FULL COURSE (1 Hour): Gmail, Docs & Sheets",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=IBrxP7OH_Ao",
+      "level": 2,
+      "author": "Your AI Workflow"
+    },
+    {
+      "title": "Copilot Skills in Excel: Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=52-rGpA806A",
+      "level": 2,
+      "author": "Lisa Crosbie"
+    },
+    {
+      "title": "How to Add ChatGPT to Excel (Easiest Way) (2026 Guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ClfW4fHW2Gk",
+      "level": 2,
+      "author": "Just Ask Leo"
+    },
+    {
+      "title": "How to Build Amazing PowerPoint Presentations with Copilot",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=NiKlxZrPFZ8",
+      "level": 2,
+      "author": "Scott Brant"
+    },
+    {
+      "title": "Easily Create PowerPoint Presentations with Copilot AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=RrXGjYl_mqQ",
+      "level": 2,
+      "author": "Chris Menard"
+    },
+    {
+      "title": "How To Create Dashboards with Gemini in Google Sheets (in 3 mins)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Lu9_3MYaYw0",
+      "level": 2,
+      "author": "Dean Stokes - Tech Tutorials"
+    },
+    {
+      "title": "How to Use Copilot in PowerPoint to Create Summaries and Executive Views | NEW Copilot Trick in 2026",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=NyJxQw10Zcc",
+      "level": 2,
+      "author": "Simon Sez IT"
+    },
+    {
+      "title": "How to Summarize Meeting and Recaps with AI in Teams",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=NtMAzee_KB8",
+      "level": 2,
+      "author": "How To Support"
+    },
+    {
+      "title": "This is how Copilot takes over your work in Outlook",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=XoCCI94tNCA",
+      "level": 2,
+      "author": "Jakob Neubauer"
+    },
+    {
+      "title": "NEW Copilot Features That Will Set You Apart in Excel",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=wZ8QAKiIfuo",
+      "level": 2,
+      "author": "MyOnlineTrainingHub"
+    },
+    {
+      "title": "Microsoft 365 Copilot in Outlook | Prioritize my inbox",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=9fEgd6WDP2w",
+      "level": 2,
+      "author": "Microsoft Copilot"
+    },
+    {
+      "title": "How To Record Meetings With Copilot In Microsoft Teams [Step By Step Guide",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=spLwrKRZnHA",
+      "level": 2,
+      "author": "Tutorials With Charles"
+    },
+    {
+      "title": "How To Add Gemini In Google Sheets (2026) (Complete Guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=CiDpDjwenJY",
+      "level": 2,
+      "author": "Three Step Guide"
+    },
+    {
+      "title": "How To Use Microsoft Copilot In Outlook | Integration Guide",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=zY6oaLQ3INQ",
+      "level": 2,
+      "author": "Ned HELP"
+    },
+    {
+      "title": "Watch ChatGPT Build Excel Spreadsheets In Seconds!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4vYCdBOqNVA",
+      "level": 2,
+      "author": "Technology for Teachers and Students"
+    },
+    {
+      "title": "Microsoft 365 Copilot ULTIMATE Guide: Excel, Word, Outlook & More!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4UkKFnuAHSY",
+      "level": 2,
+      "author": "Maksims Sics"
+    },
+    {
+      "title": "I Gave ChatGPT a Messy Excel File. Here's What Happened",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=0PzmVXPdkuk",
+      "level": 2,
+      "author": "Leila Gharani"
+    },
+    {
+      "title": "Connect Gemini to Google Sheets for Live AI Dashboards",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=_aAqahAEOgk",
+      "level": 2,
+      "author": "Analytics with Adam"
+    },
+    {
+      "title": "How to Use Gemini 3 AI in Google Sheets! (Full Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=CTg-_yx9fB0",
+      "level": 2,
+      "author": "PromoAmbitions"
+    },
+    {
+      "title": "How to master meeting recaps with Microsoft Copilot",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=c6rftgl9JPk",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Never Take Meeting Notes Again, Copilot Does It in Teams",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4VMeKXAFggc",
+      "level": 2,
+      "author": "Connie Clark, your Computer Friend"
+    },
+    {
+      "title": "Copilot webinar: How to create beautiful Microsoft PowerPoint presentations quickly with AI (Ep. 6)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4m1hhy33_b0",
+      "level": 2,
+      "author": "Microsoft Copilot"
+    },
+    {
+      "title": "How to Use Gemini in Google Sheets (2026 Step by Step Guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=v-5_mW-Q83g",
+      "level": 2,
+      "author": "Tutorialytics"
+    },
+    {
+      "title": "How to Write Meeting Minutes in Teams with Copilot",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=g5KeimQMHoc",
+      "level": 2,
+      "author": "How To Support"
+    },
+    {
+      "title": "How to Use Gemini in Google Sheets [2026 Guide",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=SN0f9U79cr0",
+      "level": 2,
+      "author": "Level Up with Louis"
+    },
+    {
+      "title": "Gemini in Google Docs Tutorial: How to Use Gemini in Google Docs",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=N4lTr1jB9u4",
+      "level": 2,
+      "author": "Tasia Custode"
+    },
+    {
+      "title": "Gemini: Your always-on AI assistant in Docs",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=qKnu9BguZmw",
+      "level": 2,
+      "author": "Google Workspace"
+    },
+    {
+      "title": "Write Meeting Minutes FAST in Teams with Copilot (5 Minute Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=SwDE1ajwft4",
+      "level": 2,
+      "author": "The AI Teacher"
+    },
+    {
+      "title": "How to Use ChatGPT in Excel (Full Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=w-Oj6wIm4IQ",
+      "level": 2,
+      "author": "Lvl 99 TechSkillz"
+    },
+    {
+      "title": "How to Create Professional Slides with Copilot: 3 Simple Levels",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=-J9ei1Poh00",
+      "level": 2,
+      "author": "Slides by Sander"
+    },
+    {
+      "title": "Top Excel Copilot Features You Need to Know",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=iFiAKCsGtAc",
+      "level": 2,
+      "author": "Benjamin Preston"
+    },
+    {
+      "title": "AI Simplified | Unlock meeting insights with intelligent meeting recap in Teams",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=uaoa-N0zsVQ",
+      "level": 2,
+      "author": "Microsoft Teams"
+    },
+    {
+      "title": "How To Add ChatGPT To Excel (Step-By-Step Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=RRTL6f65UCs",
+      "level": 2,
+      "author": "Obviyus Tutorials"
+    },
+    {
+      "title": "COPILOT in EXCEL TUTORIAL | All Key FEATURES",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=pyKHs-YqTmA",
+      "level": 2,
+      "author": "Nils Maier"
+    },
+    {
+      "title": "How to Use Gemini in Google Sheets | AI Function Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=XuG7I6_nAY0",
+      "level": 2,
+      "author": "Jotform"
+    },
+    {
+      "title": "The Complete CoPilot365 PowerPoint Guide: From Idea to Presentation",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Xg1-2wB5870",
+      "level": 2,
+      "author": "Learning and Technology with Frank"
+    },
+    {
+      "title": "How to Use Microsoft Copilot in Excel ? Full Tutorial",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=OWcu9I8WE3w",
+      "level": 2,
+      "author": "Deepak EduWorld"
+    },
+    {
+      "title": "Copilot in Teams: Meeting Notes, Agents & Recaps (2026)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=7hcvHQyNal0",
+      "level": 2,
+      "author": "M365 Copilot Connection"
+    },
+    {
+      "title": "ChatGPT for Excel Add-in | Easy Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=QtgQ6hwCovg",
+      "level": 2,
+      "author": "Ajay Anand"
+    },
+    {
+      "title": "How To Build Copilot Skills in PowerPoint Like a PRO (2027)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=asocnsptwh0",
+      "level": 2,
+      "author": "Nicolas Boucher"
+    },
+    {
+      "title": "How To Use Gemini In Google Sheets (Easy Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=BWJVVjw8dfA",
+      "level": 2,
+      "author": "Digital Commerce"
+    },
+    {
+      "title": "Build Branded Presentations from Google Docs | Gemini in Google Workspace",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=b0sVLrjVoJs",
+      "level": 2,
+      "author": "Google Workspace"
+    },
+    {
+      "title": "How to Set Up Copilot Skills in PowerPoint (and Build Your Own)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=0CA-k3FtPX0",
+      "level": 2,
+      "author": "Michael Goad"
+    },
+    {
+      "title": "How to Build AI Apps in Google Sheets With Gemini!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=1lUavpz-Fco",
+      "level": 2,
+      "author": "Julian Goldie SEO"
+    },
+    {
+      "title": "How to Create Excel Reports with ChatGPT (Full AI Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=QM07W6MzuKE",
+      "level": 2,
+      "author": "MaxonShire"
+    },
+    {
+      "title": "How to use Copilot in Excel for Beginners",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ynRZbs6GFkE",
+      "level": 2,
+      "author": "Office Skills with Amy"
+    },
+    {
+      "title": "Supercharge your workflow: Summarize, rephrase, and rewrite documents with Gemini in Google Docs",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=950kb-9Qzfg",
+      "level": 2,
+      "author": "Google Workspace"
+    },
+    {
+      "title": "Copilot in Excel Tutorial | 20 Powerful AI Features to Boost Your Productivity",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=7NTgtKzmEnY",
+      "level": 2,
+      "author": "A Guide to Cloud & AI"
+    },
+    {
+      "title": "How To Use Gemini In Google Sheets",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=kg5yi9VFusk",
+      "level": 2,
+      "author": "Howfinity"
+    },
+    {
+      "title": "How to Use Gemini in Google Sheets (Full Walkthrough)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=QiNjj4vRdKQ",
+      "level": 2,
+      "author": "Ritesh Hegde - Your AI Partner"
+    },
+    {
+      "title": "Microsoft Copilot Meeting Notes: Everything You Need to Know",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Mc0zuIzIj8U",
+      "level": 2,
+      "author": "Tactiq"
+    },
+    {
+      "title": "Microsoft Word with Copilot: Edit Documents with AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=sJvHFWKemK4",
+      "level": 2,
+      "author": "Stefan Malter | Malter365"
+    },
+    {
+      "title": "Use Microsoft #copilot effectively in PowerPoint - Complete introduction!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FtJhyDjO8Lw",
+      "level": 2,
+      "author": "Alexander Eggers"
+    },
+    {
+      "title": "How To Make Google Sheets With Gemini (Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=l4KtXN6kwO8",
+      "level": 2,
+      "author": "SaaS Beast Pro"
+    },
+    {
+      "title": "Microsoft Word Copilot Agent: Create Full Documents in Minutes",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=rG4YLwMGUVc",
+      "level": 2,
+      "author": "Chris Menard"
+    },
+    {
+      "title": "Most liked dataset",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/fka/prompts.chat",
+      "level": 2
+    },
+    {
+      "title": "Greg Brockman",
+      "type": "X",
+      "url": "https://x.com/gdb/status/1602072566671110144",
+      "level": 2
+    },
+    {
+      "title": "Wojciech Zaremba",
+      "type": "X",
+      "url": "https://x.com/woj_zaremba/status/1601362952841760769",
+      "level": 2
+    },
+    {
+      "title": "Clement Delangue",
+      "type": "X",
+      "url": "https://x.com/clementdelangue/status/1830976369389642059",
+      "level": 2
+    },
+    {
+      "title": "Full Notion Tutorial 2026 - Beginner To Master",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FI1ABCgKxeY",
+      "level": 3,
+      "author": "Matthias Frank"
+    },
+    {
+      "title": "how to get started in notion *without losing your mind* | notion for beginners",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FrhFvIsq86g",
+      "level": 3,
+      "author": "Wesley Anna"
+    },
+    {
+      "title": "Notion 3.0 Full Tutorial: Beginner to Master (2026 Guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=nUx2FMRuyGw",
+      "level": 3,
+      "author": "George Vlasyev"
+    },
+    {
+      "title": "Become a Notion Expert in 20 minutes | Notion Tutorial for Beginners (Full Guide)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=92LK3J0ZykA",
+      "level": 3,
+      "author": "Productive Setups"
+    },
+    {
+      "title": "Your Notion Setup For 2026 (Full Tutorial)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FQACLVfvnSg",
+      "level": 3,
+      "author": "Matthias Frank"
+    },
+    {
+      "title": "Getting started with Notion AI",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Y5FvtQomPh8",
+      "level": 3,
+      "author": "Notion"
+    },
+    {
+      "title": "How to Use Notion AI to Save HOURS Every Week",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=VSKIS5D-gQg",
+      "level": 3,
+      "author": "The AI Advantage"
+    },
+    {
+      "title": "Master 80% of Notion with this ONE Feature",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4Fu23_l9F_o",
+      "level": 3,
+      "author": "Jeff Su"
+    },
+    {
+      "title": "I knew AI + Notion would be good, but this... wow",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ofzHbyxkpVg",
+      "level": 3,
+      "author": "Jeff Su"
+    },
+    {
+      "title": "Getting started with Notion: your AI workspace",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=_1ZIgz9FOno",
+      "level": 3,
+      "author": "Notion"
+    },
+    {
+      "title": "How to Create Task Lists with Notion AI Full Guide 2027",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=zE9lwIKKbfk",
+      "level": 3,
+      "author": "Quick Fix Guide"
+    },
+    {
+      "title": "How to Get Started with Notion AI Full Guide 2027",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=dfZ3n1JDvfk",
+      "level": 3,
+      "author": "Quick Fix Guide"
+    },
+    {
+      "title": "Get started with Microsoft Copilot Notebooks",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-microsoft-365-copilot-notebooks",
+      "level": 2
+    },
+    {
+      "title": "Get help with Copilot",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/microsoft-copilot",
+      "level": 2
+    },
+    {
+      "title": "Get started with the Microsoft Copilot app",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/what-is-microsoft-copilot-app",
+      "level": 2
+    },
+    {
+      "title": "Get started with Microsoft Copilot Chat",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-microsoft-365-copilot-chat",
+      "level": 2
+    },
+    {
+      "title": "Get started with agents in the Microsoft Copilot app",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-agents-in-the-microsoft-365-copilot-app",
+      "level": 2
+    },
+    {
+      "title": "Create content using Microsoft Copilot Chat",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/create-content-using-microsoft-365-copilot-chat",
+      "level": 2
+    },
+    {
+      "title": "Get started with Microsoft Copilot Cowork for personal accounts (preview)",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-cowork",
+      "level": 2
+    },
+    {
+      "title": "Get Started with Create in the Microsoft Copilot App",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-create-in-the-microsoft-365-copilot-app",
+      "level": 2
+    },
+    {
+      "title": "Get started with the Microsoft Copilot mobile app",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-the-microsoft-365-copilot-mobile-app",
+      "level": 2
+    },
+    {
+      "title": "Learn more",
+      "type": "Article",
+      "url": "https://adoption.microsoft.com/copilot/users",
+      "level": 2
+    },
+    {
+      "title": "&nbsp;&nbsp;",
+      "type": "Article",
+      "url": "https://ironbee.ai",
+      "level": 2
+    },
+    {
+      "title": "Excel Copilot Edit Mode Builds Full Dashboards Automatically (Formerly Agent Mode)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cr1W1CdO2bw",
+      "author": "Chris Menard"
+    },
+    {
+      "title": "How to Pass File Uploads from Copilot Studio to Power Automate",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EEHW4TEZYdU",
+      "author": "I Love Automation"
+    },
+    {
+      "title": "Excel Copilot: Easily Code VBA Macros Even if You're a Beginner",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PmbjqduXlDk",
+      "author": "HowtoExcel.net"
+    },
+    {
+      "title": "Create a Powerful Excel Dashboard in 10 Minutes using Copilot AI (No Formula, No Pivot Table)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xyyKEbFv4Mk",
+      "author": "Pavan Lalwani"
+    },
+    {
+      "title": "Master Copilot Agents in 34 Minutes (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NGRZ2wrmK3Q",
+      "author": "David Fortin"
+    },
+    {
+      "title": "Create Custom Copilot Skills in Excel & Automate Your Work 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VMKHTJMVNnI",
+      "author": "Short and Clear Excel"
+    },
+    {
+      "title": "My Favorite Microsoft Copilot TIPS for Outlook, Excel & Copilot Chat",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0T39n8uAqOk",
+      "author": "Collaboration Simplified"
+    },
+    {
+      "title": "How to Use Microsoft Copilot at Work (20 Ways, Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_GSCxm0mYLM",
+      "author": "Rohit Beria"
+    },
+    {
+      "title": "Create Your Own Copilot Skills in Excel",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bsCtLq_Vnp0",
+      "author": "Excel Off The Grid"
+    },
+    {
+      "title": "NEW Copilot Workflows Agent Will Automate Your Job (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_w-jVw8Uhc0",
+      "author": "Collaboration Simplified"
+    },
+    {
+      "title": "Microsoft Copilot for Organizations – Complete Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WclbTYaieHo",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Excel Copilot: Create Power Queries and Automate Data Transformations with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mVluvpWD5vE",
+      "author": "BCTI"
+    },
+    {
+      "title": "The New Microsoft 365 Copilot: What to Use and When. (Maximize credit use & output quality)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9nd1FW3o1fs",
+      "author": "LearnAIR™"
+    },
+    {
+      "title": "Excel Agent Mode: Build Dashboards Automatically (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MlKyTKFWI4M",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Create Copilot Agents for Excel Dashboards & Automate Your Work 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RpJp4amefOM",
+      "author": "Short and Clear Excel"
+    },
+    {
+      "title": "Create PowerPoint Presentations from Excel Files with M365 Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z5lrPPm_Qvc",
+      "author": "Chris Menard"
+    },
+    {
+      "title": "Master Microsoft 365 Copilot Skills in 12 Minutes (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D8Iw8N7j5Ww",
+      "author": "David Fortin"
+    },
+    {
+      "title": "How to Build Your First Microsoft Copilot 365 Agent (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K3lyfJ-2RXQ",
+      "author": "David Fortin"
+    },
+    {
+      "title": "6 Incredible Use Cases For Copilot in Excel (steal these)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1GQ-SYn-Tew",
+      "author": "David Fortin"
+    },
+    {
+      "title": "Use Copilot Like a Macro to Automate Repetitive Excel Tasks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mjm1aYLM5rs",
+      "author": "Excel University"
+    },
+    {
+      "title": "How To Use Microsoft Copilot Better Than 99% Of People",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oHwdMkpcTyo",
+      "author": "David Fortin"
+    },
+    {
+      "title": "Create Incredible Copilot Dashboards in Excel, PowerPoint & SharePoint",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-XeCMdR7Zz4",
+      "author": "Mike Tholfsen"
+    },
+    {
+      "title": "How To Build Copilot Skills in Excel Like a PRO in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J_c5qj9f6TU",
+      "author": "Nicolas Boucher"
+    },
+    {
+      "title": "How to Use Copilot in Excel For Finance (5 INSANE Use Cases)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s5xIJgJcpTk",
+      "author": "Nicolas Boucher"
+    },
+    {
+      "title": "Copilot in Excel Just Changed Finance Forever (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j_4At6WIPh8",
+      "author": "Nicolas Boucher"
+    },
+    {
+      "title": "NEW Microsoft Workflows Will Automate Your Work | Masterclass By a Microsoft Engineer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CzzF74wP-3g",
+      "author": "Collaboration Simplified"
+    },
+    {
+      "title": "Master Microsoft 365 Copilot in 1 Hour (2027 Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f0auVDTTpZM",
+      "author": "David Fortin"
+    },
+    {
+      "title": "How to Trigger a Power Automate Flow in Copilot Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H-E2kpd5L3M",
+      "author": "Citizen Developer"
+    },
+    {
+      "title": "The EASIEST Way to Build a Copilot Agent (NEW Agent Builder Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9_Dw9qcjLgA",
+      "author": "Collaboration Simplified"
+    },
+    {
+      "title": "How to Create Workflows Using Copilot Agent Mode in Excel",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zKRswIjtFuU",
+      "author": "Simon Sez IT"
+    },
+    {
+      "title": "Build Custom Copilot Skills in Excel to Automate Work | Insights From A Microsoft Engineer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q9Un3XeNHvY",
+      "author": "M365 Copilot Connection"
+    },
+    {
+      "title": "Make your Own Agents in Copilot | Complete Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UTRTZMwElWg",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Master Copilot Agents for Microsoft 365 - Tips By a Microsoft Engineer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TlIhjl0aw6I",
+      "author": "Collaboration Simplified"
+    },
+    {
+      "title": "Automate Excel with Copilot Studio (No Code) — Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Tho2VyZ_0wo",
+      "author": "Stickumentary"
+    },
+    {
+      "title": "Automating Reconciliations with Copilot in Excel (The Right Way!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DNmePZQZ94o",
+      "author": "Excel Off The Grid"
+    },
+    {
+      "title": "Copilot Skills Explained: How to Build and Use Them (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8AIMW7BQhCk",
+      "author": "Lisa Crosbie"
+    },
+    {
+      "title": "I Asked Copilot to Build My Excel Dashboard. Here's What Happened",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AU938XbUjX8",
+      "author": "Andreas Exadaktylos"
+    },
+    {
+      "title": "NEW Copilot Agents Build What Used to Take Hours (Automatically)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I0k6zNC0OYQ",
+      "author": "MyOnlineTrainingHub"
+    },
+    {
+      "title": "Streamline Client Responses with Microsoft Copilot in Excel | Step-by-Step | Plain Tools",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XMX20lbAYYI",
+      "author": "Plain Tools"
+    },
+    {
+      "title": "How to Use the NEW Agent Builder in Microsoft Copilot - Build an AI Agent in Minutes (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=knOhSmOkqMM",
+      "author": "Mike Tholfsen"
+    },
+    {
+      "title": "Claude: Top 5 Tips for Productivity",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4wvLHFgnQZQ",
+      "author": "Jeff Su"
+    },
+    {
+      "title": "How to Use Todoist for Maximum Productivity (Todoist Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v-g2GUIBihc",
+      "author": "TechnologyAdvice"
+    },
+    {
+      "title": "Productivity Hacks Don't Work. These 5 Principles Do.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hw2clzJWdV0",
+      "author": "Mark Manson"
+    },
+    {
+      "title": "How To Plan Your Day in 5 Minutes (Easiest Productivity System EVER!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n_-Wf9Yx750",
+      "author": "Amy Landino"
+    },
+    {
+      "title": "Electronic Chill Music for Work | Future Garage Productivity Mix for Study & Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q44dSECIIqc",
+      "author": "Chill Guide"
+    },
+    {
+      "title": "The Easiest Windows 11 Productivity Guide You'll See in 2025 (15 Tips)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EPlmhn03WT8",
+      "author": "Productive Tech"
+    },
+    {
+      "title": "How I turned my iPad into a Productivity Machine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uu8gU8gyCZU",
+      "author": "Miles Mochizuki"
+    },
+    {
+      "title": "10 BEST Productivity Tips for Google Docs!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4rlqUHS9fgg",
+      "author": "Jeff Su"
+    },
+    {
+      "title": "This MacBook Setup Will 10x Your Productivity",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VsyYyRk99dg",
+      "author": "André Creates"
+    },
+    {
+      "title": "How to Be Productive Working From Home | 10 Productivity Tips for Remote Workers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=poozWlV3W5E",
+      "author": "kchoi"
+    },
+    {
+      "title": "10 Advanced Excel Features You Must Know for Office Jobs | Complete Guide | Computer Tech Academy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TuVe9Q9LfjA",
+      "author": "Computer Tech Academy"
+    },
+    {
+      "title": "Work From Home Routine | Mindfulness Habits + Productivity Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QZtwvXvqbVo",
+      "author": "Malama Life"
+    },
+    {
+      "title": "How to be Organized at Work: 8 Tips to Increase Productivity",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EhLhE8865tU",
+      "author": "CareerAddict"
+    },
+    {
+      "title": "The new standard office mouse - Logitech MX Master 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JqHOuaMTfo8",
+      "author": "ShortCircuit"
+    },
+    {
+      "title": "The Ultimate Apple Productivity Setup - Capture, Organize, Take Action",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JYZWtTTX4ys",
+      "author": "Brandon Meves"
+    },
+    {
+      "title": "How to Use Claude Cowork (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YYr7hw5EAtk",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Microsoft Copilot Tips and Tricks to Boost Your Productivity",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sdN7C8xRoH4",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "10 Time Management Tips to Boost Your Productivity",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xgp6eELYY1M",
+      "author": "CareerAddict"
+    },
+    {
+      "title": "How I turned my iPad mini into the Ultimate Productivity Machine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UV1oLgtvhC0",
+      "author": "KevZ"
+    },
+    {
+      "title": "Top 10 Work from Home Productivity Tips (and How to Not Go Crazy!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PLBYYdg0sfs",
+      "author": "Pat Flynn"
+    },
+    {
+      "title": "8 iPad Productivity Tips That Completely Change How You Use It",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gaq7M-Jdrs4",
+      "author": "Paperless Lab"
+    },
+    {
+      "title": "How to Use Microsoft Copilot at Work [Full Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Ag6Z17LG1o",
+      "author": "Learn with Cletus"
+    },
+    {
+      "title": "Top 5 Productivity Tips for Work!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1LOlJay5Sbw",
+      "author": "Jeff Su"
+    },
+    {
+      "title": "productivity desk setup tour 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vIhgK26nDY8",
+      "author": "Reysu"
+    },
+    {
+      "title": "Microsoft 365 Copilot Power User Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MuocazjjZmc",
+      "author": "Microsoft Mechanics"
+    },
+    {
+      "title": "Top 5 AI Productivity Tools for Managers and Professionals | 2026 Ultimate Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZLYKh5HOjZw",
+      "author": "Business Training Media"
+    },
+    {
+      "title": "Kanban Tutorial: How to Setup a Kanban Board | Project Management | Productivity Tools | Ed Tchoi",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7MDWfAsrrtw",
+      "author": "Ed Tchoi"
+    },
+    {
+      "title": "How to Use Gemini for business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yP1itqkFJEY",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "7 Google Workspace Tips and Tricks for 2025 | Productivity Hacks Every User Should Know",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e5RnhfA3NyA",
+      "author": "Be Productive"
+    },
+    {
+      "title": "Make a Productivity Tracker in Excel + FREE File",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4sPJNZMPxec",
+      "author": "Kenji Explains"
+    },
+    {
+      "title": "To-Do List Spreadsheet Tutorial | Smart To-Do List with Dashboard in Google Sheets & Excel",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rYpSlYOFWRk",
+      "author": "ForeverMoments"
+    },
+    {
+      "title": "How Claude Skills Replaced Our Documentation",
+      "type": "Article",
+      "url": "https://dev.to/magnusrodseth/how-claude-skills-replaced-our-documentation-emi",
+      "author": "Magnus Rødseth"
+    },
+    {
+      "title": "Building PoCs with Codex and GitHub Copilot while they try to adjust my PoC requirements along the way",
+      "type": "Article",
+      "url": "https://dev.to/missamarakay/building-pocs-with-codex-and-github-copilot-while-they-try-to-adjust-my-poc-requirements-along-the-1fc9",
+      "author": "Amara Graham"
+    },
+    {
+      "title": "I Made Claude Code Think Before It Codes. Here's the Prompt.",
+      "type": "Article",
+      "url": "https://dev.to/_vjk/i-made-claude-code-think-before-it-codes-heres-the-prompt-bf",
+      "author": "v.j.k."
+    },
+    {
+      "title": "The AI Development Workflow I Actually Use",
+      "type": "Article",
+      "url": "https://dev.to/olaproeis/the-ai-development-workflow-i-actually-use-549i",
+      "author": "Ola Prøis"
+    },
+    {
+      "title": "Adding Persistent Memory to Claude Code with claude-mem — Plus a DIY Lightweight Alternative",
+      "type": "Article",
+      "url": "https://dev.to/kanta13jp1/adding-persistent-memory-to-claude-code-with-claude-mem-plus-a-diy-lightweight-alternative-4gha",
+      "author": "kanta13jp1"
+    },
+    {
+      "title": "I Stopped Using Claude Code as a Giant Prompt and Started Using It as Project Ops",
+      "type": "Article",
+      "url": "https://dev.to/restofstack/i-stopped-using-claude-code-as-a-giant-prompt-and-started-using-it-as-project-ops-ec9",
+      "author": "Mary Olowu"
+    },
+    {
+      "title": "Calc Guide 26.2 - Chapter 10, Using Pivot Tables",
+      "type": "Docs",
+      "url": "https://books.libreoffice.org/en/CG262/CG26210-PivotTables.html",
+      "author": "LibreOffice",
+      "level": 2
+    },
+    {
+      "title": "Writer Guide 26.2 - Chapter 14, Mail Merge",
+      "type": "Docs",
+      "url": "https://books.libreoffice.org/en/WG262/WG26214-MailMerge.html",
+      "author": "LibreOffice",
+      "level": 2
+    },
+    {
+      "title": "Work smarter with Copilot across your Microsoft 365 apps",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/copilot-office-applications/",
+      "author": "Microsoft Learn",
+      "level": 1
+    },
+    {
+      "title": "Create & use pivot tables - Computer - Google Docs Editors Help",
+      "type": "Docs",
+      "url": "https://support.google.com/docs/answer/1272900",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Create a PivotTable to analyze worksheet data | Microsoft Support",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Manage email messages by using rules in Outlook | Microsoft Support",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/outlook/mail/manage-email-messages-by-using-rules-in-outlook",
+      "author": "Microsoft",
+      "level": 1
+    },
+    {
+      "title": "Use mail merge to personalize letters | Microsoft Support",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/word/use-mail-merge-to-personalize-letters",
+      "author": "Microsoft",
+      "level": 1
+    },
+    {
+      "title": "Create a mail merge with Gmail & Google Sheets | Apps Script | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/apps-script/samples/automations/mail-merge",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Manage Email Efficiently With Microsoft Outlook And Copilot Chat - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-email-efficiently/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Using Google Workspace with Gemini - Google Workspace Learning Center",
+      "type": "Docs",
+      "url": "https://support.google.com/a/users/answer/15146419?hl=en",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Draft and refine business content using Microsoft Copilot - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/draft-refine-business-content/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Empower Your Workforce with Microsoft Copilot: Communications - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-workforce-microsoft-365-copilot-communications-use-case/",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Use generative AI at work - Google Workspace Learning Center",
+      "type": "Docs",
+      "url": "https://support.google.com/a/users/answer/14628736",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Get data insights with Copilot in Excel | Microsoft Support",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Tips to analyze data - Google Workspace Learning Center",
+      "type": "Docs",
+      "url": "https://support.google.com/a/users/answer/9283139",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Empower Your Workforce with Microsoft Copilot: Marketing - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-workforce-copilot-marketing/",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Set up your project plan - Google Workspace Learning Center",
+      "type": "Docs",
+      "url": "https://support.google.com/a/users/answer/9310268",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Run end-to-end work in Microsoft Copilot - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/run-end-to-end-work-copilot/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Analyze data - Google Workspace Learning Center",
+      "type": "Docs",
+      "url": "https://support.google.com/a/users/answer/9330962",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Create an in-cell dropdown list - Computer - Google Docs Editors Help",
+      "type": "Docs",
+      "url": "https://support.google.com/docs/answer/186103",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Generate & send PDFs from Google Sheets  |  Apps Script  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/apps-script/samples/automations/generate-pdfs",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Empower Your Workforce with Microsoft Copilot: Operations - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-workforce-copilot-operations/",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Get More Done with Copilot Cowork - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/delegate-work-copilot-cowork/",
+      "author": "Microsoft",
+      "level": 1
+    }
+  ]
+}

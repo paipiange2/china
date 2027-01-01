@@ -1,0 +1,2156 @@
+{
+  "skill": "Real Estate & Geospatial AI",
+  "resources": [
+    {
+      "title": "Create Power Platform solutions with AI and Copilot - Training",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/training/paths/copilot-solutions/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Build a Power Apps canvas app for a real estate solution with data from Excel - Training",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-canvas-app-real-estate-excel/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "PropTech for Proactive Pricing of Houses in Classified Advertisements in the Indian Real Estate Market",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1904.05328",
+      "level": 4,
+      "author": "Sayan Putatunda"
+    },
+    {
+      "title": "House price estimation from visual and textual features",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1609.08399",
+      "level": 4,
+      "author": "Eman Ahmed"
+    },
+    {
+      "title": "House Price Prediction using Satellite Imagery",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2105.06060",
+      "level": 4,
+      "author": "Sina Jandaghi Semnani"
+    },
+    {
+      "title": "Housing Patterns and the Multi-Group Entropy Index",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/about/multi-group-entropy-index.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "2018 SIPP: Metadata for Rental Properties and Other Real Estate",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/sipp/tech-documentation/user-notes/2018-usernotes/2018sipp-metadata-for-rental-properties-other-real-estate.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "2024 SIPP: Comparing 2024 SIPP Parental Leave Data to Previous Year",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/sipp/tech-documentation/user-notes/2024-usernotes/2024-parental-leave.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Census Has Business Data? An Update on the Economic Census for the Transportation and Warehousing Sector",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/webinars/2020/2017-economic-census-webinar-series/update-on-economic-census-for-transportation-and-warehousing-sector.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Using LEHD and Zillow Data to Understand Housing Market Impacts",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/webinars/2019/zillow-housing-market-impacts.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Current Housing Reports",
+      "type": "Docs",
+      "url": "https://www.census.gov/library/publications/time-series/housing-reports.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "The American Housing Survey History",
+      "type": "Docs",
+      "url": "https://www.census.gov/about/history/historical-censuses-and-surveys/census-programs-surveys/housing/american-housing-survey.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Vacancy Survey History",
+      "type": "Docs",
+      "url": "https://www.census.gov/about/history/historical-censuses-and-surveys/census-programs-surveys/housing/housing-vacancy-survey.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Datasets",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/data/datasets.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Surveys History",
+      "type": "Docs",
+      "url": "https://www.census.gov/about/history/historical-censuses-and-surveys/census-programs-surveys/housing.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Spatial Joins #",
+      "type": "Docs",
+      "url": "https://docs.geopandas.org/en/latest/gallery/spatial_joins.html",
+      "level": 2,
+      "author": "GeoPandas"
+    },
+    {
+      "title": "Working Paper 18-03: Appraisal Accuracy and Automated Valuation Models in Rural Areas",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/research/papers/wp1803",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Working Paper 25-02: Disclosure Dilemmas: How Appraisal Information Reshapes Residential Property Valuations for Mortgage Lending",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/research/papers/wp2502",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Single-Family Housing Starts Using Satellite Imagery",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/experimental-data-products/single-family-housing-satellite-imagery.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Exploring Census Data: Housing & Real Estate",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/webinars/2023/exploring-census-data/housing-and-real-estate.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "National Mortgage Database (NMDB) Residential Mortgage Performance Statistics",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/data/dashboard/nmdb-residential-mortgage-performance-statistics",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Housing Data",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/data.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "The American Housing Survey and Non-Traditional Mortgage Products",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/ahs/research/publications/mortgage_prod.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Corrections to the American Housing Survey for the United States and Selected Metropolitan Areas: 1998-2007",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/ahs/tech-documentation/user-notes/data-error-in-the-american-housing-survey-for-the-united-states.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Rental Housing Finance Survey (RHFS)",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/rental-housing.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Patterns Data Tools",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/data/tools.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Corrections to the American Housing Survey: 2005-2007",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/ahs/tech-documentation/user-notes/corrections-to-the-american-housing-survey-for-the-united-states.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Data Tables",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/data/tables.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Understanding Housing Change with Census Data Tools",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/webinars/2026/understanding-housing-change.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Should I Apply the Person or Housing Weight in the Microdata Access Tool?",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/what-is-data-census-gov/guidance-for-data-users/frequently-asked-questions/should-i-apply-the-person-or-housing-weight-in-the-mdat.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "American Housing Survey: A Measure of (Poor) Housing Quality",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/ahs/research/publications/PoorHousingQuality.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Patterns Data Tables",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/data/tables.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Synthesizing Housing Units for the American Community Survey",
+      "type": "Docs",
+      "url": "https://www.census.gov/library/working-papers/2018/adrm/synthesizing-housing-units.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Affordability Data Tables",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-affordability/data.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "DATA GEM: How to Visualize Population and Housing Trends Between 2020 and 2010",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/data-gems/2021/how-to-visualize-population-and-housing-trends-between-2020-and-2010.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Data on the Risk Characteristics and Performance of Single-Family Mortgages 2001-2008",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/data-on-the-risk-characteristics-and-performance-of-single-family-mortgages-2001-2008",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Guidance for Housing Data Users",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/guidance.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Data Hunting on data.census.gov",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/webinars/2025/housing-data-hunting.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "American Housing Survey: Housing Adequacy and Quality As Measured by the AHS",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/ahs/research/publications/HousingAdequacy.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Data Tools",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/data/tools.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Data Gem: Explore Housing Data Insights: How to Find Key Housing Trends & Demographics",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/data-gems/2024/key-housing-trends-and-demographics.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Surveys and Programs Contributing to Housing",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/surveys.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Learn More About how to Access Key Housing Data",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/webinars/2025/access-key-housing-data.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "1994 American Housing Survey Briefs",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/ahs/visualizations/1994-american-housing-survey-briefs.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "National Mortgage Database (NMDB) Outstanding Residential Mortgage Statistics",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/data/dashboard/nmdb-outstanding-residential-mortgage-statistics",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Accessing 2020 Detailed Demographic and Housing Characteristics File B Data on data.census.gov",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/webinars/2024/accessing-2020-detailed-demographic-housing-file-b-data.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Patterns Data",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/data.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "DATA GEM: Tracking Housing Trends with the Housing Unit Change Viewer",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/data-gems/2025/tracking-housing-trends-with-housing-unit-change-viewer.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Patterns: Appendix C: Comparison with Other Data Sources",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/guidance/appendix-c.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "2021 Data Summit Series: Census Bureau Data About Housing Characteristics",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/webinars/2021/data-summit-series/census-bureau-data-about-housing-characteristics.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Guidance for Housing Patterns Data Users",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/guidance.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "FHFA House Price Index",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/fhfa-house-price-index",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "FHFA Announces 2021 Release Dates for House Price Index",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-announces-2021-release-dates-for-house-price-index",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "FHFA House Price Index Down 0.6 Percent in October; Up 1.5 Percent from Last Year",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Working Paper 16-04: Missing the Mark: House Price Index Accuracy and Mortgage Credit Modeling",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/research/papers/wp1604",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Mortgage Assistance Resources",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/homeowners-and-homebuyers/mortgage-assistance/resources",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Housing Affordability Publications",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-affordability/library.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Valuing Housing in Measures of Household and Family Economic Well-Being",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/ahs/research/publications/valuing_housing.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Sites Related to Housing Patterns",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/about/related-sites.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Does Your Issue with Fannie Mae, Freddie Mac, or a Federal Home Loan Bank Involve Fraud?",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/homeowners-and-homebuyers/mortgage-assistance/complaints-concerns-questions/issue-with-fraud",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Anemic Job Creation and Growth in the Aftermath of the Great Recession: Are Home Prices to Blame?",
+      "type": "Docs",
+      "url": "https://www.census.gov/library/working-papers/2013/adrm/bds-statbrief8-home-prices.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Patterns Working Papers",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/library/working-papers.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "FHLBank Affordable Housing Program Competitive Application Process",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/public-input/fhlbank-affordable-housing-program-competitive-application-process",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Elderly Housing Consumption: Historical Patterns and Projected Trends",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/ahs/research/publications/Elderly_Housing_Consumption.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "America Counts: Stories About Housing",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/stories.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Visualizations",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/library/visualizations.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Enterprises' Single-Family Mortgage Pricing Framework",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/public-input/enterprises-single-family-mortgage-pricing-framework",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Mortgage Education",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/homeowners-and-homebuyers/mortgage-education",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Housing Topics",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/guidance/topics.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Mortgage Loan and Natural Disaster Dashboard Instructions and FAQs",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/faqs/mortgage-loan-and-natural-disaster",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Housing Vacancies and Homeownership",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-vacancies.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Profiles of Mortgage Purchases by Fannie Mae and Freddie Mac",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/profiles-of-mortgage-purchases-by-fannie-mae-and-freddie-mac",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Housing",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/homeownership.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Mortgage Translations",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/mortgage-translations",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "2022 DTS Manufactured Housing",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/public-input/2022-dts-manufactured-housing",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Sites Related to Housing",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/about/related-sites.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Patterns: Appendix A: Measuring Segregation with New Race Categories",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/guidance/appendix-a.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "2022 Fintech in Housing Finance RFI",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/public-input/2022-fintech-in-housing-finance-rfi",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Frequently Asked Questions (FAQs) about Housing Affordability",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-affordability/about/faq.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "User Note Regarding Real Estate, Dependent Care, and Vehicles Topical Module",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/sipp/tech-documentation/user-notes/real-estate-dependent-care-and-vehicles-topical-module-usernote.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Library",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/library.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "2014 Panel Wave 1: Mortgage Term (EPRLOAN1YRS-EPRLOAN3YRS)",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/sipp/tech-documentation/user-notes/2014-usernotes/2014w1-mortgage.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Videos",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/library/videos.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "National, State, and County Housing Unit Totals: 2010-2020",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/popest/technical-documentation/research/evaluation-estimates/2020-evaluation-estimates/2010s-totals-housing-units.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Population & Housing Characteristics Resources",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/academy/topics/population-and-housing.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Group Quarters and Housing Unit Estimates Terms and Definitions",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/popest/about/glossary/housing.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Affordable Housing Program",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/programs/affordable-housing-program",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "About Housing Patterns",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/about.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "National Average Contract Mortgage Rate History",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/national-average-contract-mortgage-rate-history",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "FHLBank Affordable Housing Program Competitive Application Resources",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/programs/fhlbank-affordable-housing-program-competitive-application-resources",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Housing Patterns",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Affordability",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/financial-characteristics.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Fannie Mae & Freddie Mac Affordable Housing Allocations",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/policy/enterprise-affordable-housing-allocations",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Housing Costs, Housing Subsidies, Other Noncash Benefits",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/income-poverty/supplemental-poverty-measure/library/working-papers/topics/housing.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Office Of Federal Housing Enterprise Oversight Notice Number 2006-1",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/office-of-federal-housing-enterprise-oversight-notice-number-2006-1",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Fannie Mae Housing Goal Documents",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/programs/affordable-housing/enterprise-housing-goals/fannie-mae",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Affordable Housing & Community Investment",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/programs/affordable-housing",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Freddie Mac Housing Goal Documents",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/programs/affordable-housing/enterprise-housing-goals/freddie-mac",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Housing Patterns Library",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/library.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Patterns: Appendix B: Measures of Residential Segregation",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/guidance/appendix-b.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Sites Related to Housing Affordability",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-affordability/about/related-sites.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Contact Us about Housing",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/about/contact.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Working Papers",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/library/working-papers.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "2022 DTS Affordable Housing Preservation",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/public-input/2022-dts-affordable-housing-preservation",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Housing Affordability News",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-affordability/news.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Affordable Housing Program (AHP) Enabling Documents",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/programs/affordable-housing-program-ahp-enabling-documents",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Homeownership Rate Fact Sheet",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/guidance/homeownership-fact-sheet.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "2022 DTS Rural Housing",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/public-input/2022-dts-rural-housing",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Housing Cost and Housing Quality Fact Sheet",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/guidance/cost-quality-fact-sheet.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Mortgage Translations Questions and Comments Form",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/contact/mortgage-translations",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Rental Market Dynamics: Is Affordable Housing For the Poor an Endangered Species?",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/ahs/research/publications/RENTALMARKETDYNAMICS.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Housing Patterns and Core-Based Statistical Areas",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-patterns/about/core-based-statistical-areas.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "About Housing Affordability",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/housing-affordability/about.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Short-Term Rental Projects",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/public-input/short-term-rental-projects",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Mortgage Loan and Natural Disaster Dashboard",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/data/dashboard/mortgage-loan-and-natural-disaster",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "About Housing",
+      "type": "Docs",
+      "url": "https://www.census.gov/topics/housing/about.html",
+      "level": 2,
+      "author": "U.S. Census Bureau"
+    },
+    {
+      "title": "Working Paper 16-01: Local House Price Dynamics: New Indices and Stylized Facts",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/research/papers/wp1601",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Working Paper 16-02: Local House Price Growth Accelerations",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/research/papers/wp1602",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Working Paper 18-02: House Price Markups and Mortgage Defaults",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/research/papers/wp1802",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Working Paper 22-04: Effects of Mortgage Interest Rates on House Price Appreciation: The Role of Payment Constraints",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/research/papers/wp2204",
+      "level": 2,
+      "author": "FHFA"
+    },
+    {
+      "title": "Enhancing Information Extraction with Large Language Models: A Comparison with Human Annotation and Rule-Based Methods in a Real Estate Case Study",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2025.ldk-1.25/",
+      "level": 4,
+      "author": "Renzo Alva Principe"
+    },
+    {
+      "title": "Effects of neighborhood streetscape on the single-family housing price: Focusing on nonlinear and interaction effects using interpretable machine learning",
+      "type": "Paper",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323495",
+      "level": 4,
+      "author": "Han J"
+    },
+    {
+      "title": "An improved artificial gorilla troops optimizer for BP neural network-based housing price prediction",
+      "type": "Paper",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0332439",
+      "level": 4,
+      "author": "Li Y."
+    },
+    {
+      "title": "Sustainability in commercial property valuation: From theory to implementation",
+      "type": "Paper",
+      "url": "https://doi.org/10.69554/pbmd6066",
+      "level": 4,
+      "author": "Charles Golding"
+    },
+    {
+      "title": "Evolutionary Hyperparameter Optimization, Stacking and Explainability for Automated Residential Valuation: A Chronological Evaluation on the Dubai Land Registry",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/info0004623831",
+      "level": 4,
+      "author": "Yeganeh Roohparvar, Adel Ghazikhani, Andres Annuk"
+    },
+    {
+      "title": "Automated machine learning for residential property valuation",
+      "type": "Paper",
+      "url": "https://doi.org/10.1016/j.engappai.2025.112035",
+      "level": 4,
+      "author": "Lin Deng, Xueqing Zhang"
+    },
+    {
+      "title": "The Mathematics of Income Property Valuation",
+      "type": "Paper",
+      "url": "https://doi.org/10.64030/3065-9035.02.02.07",
+      "level": 4,
+      "author": ", David Ellerman"
+    },
+    {
+      "title": "Machine Learning Algorithms and Explainable Artificial Intelligence for Property Valuation",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/realestate2030012",
+      "level": 4,
+      "author": "Gabriella Maselli, Antonio Nesticò"
+    },
+    {
+      "title": "Predicting a Housing Price Index: A Two-Stage Machine Learning Approach Using Linked Micro-, Socio- and Macroeconomic Data from Frankfurt am Main",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/realestate3030008",
+      "level": 4,
+      "author": "Jan Schmid"
+    },
+    {
+      "title": "Beyond Prediction: A Generalized Explainable Hybrid Econometric-Machine Learning Framework for Real Estate Valuation",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/realestate3030015",
+      "level": 4,
+      "author": "Firangiz Mammadrzayeva, Nazim Jafarov, Ilgar G. Aliyev"
+    },
+    {
+      "title": "A Real Estate Development Risk Rating Model Using Machine Learning and Multidimensional Data (RED RM)",
+      "type": "Paper",
+      "url": "https://doi.org/10.2478/remav-2025-0034",
+      "level": 4,
+      "author": "Imane Rhzioual Berrada, Fatimazahra Barramou, Omar Bachir Alami"
+    },
+    {
+      "title": "Leakage-Aware Machine Learning for Residential Property Price Prediction: Evidence from a Mid-Sized U.S. Housing Market",
+      "type": "Paper",
+      "url": "https://doi.org/10.2478/bjreecm-2026-0011",
+      "level": 4,
+      "author": "Sameh Shamroukh"
+    },
+    {
+      "title": "Comparative Performance of Selected Machine Learning Algorithms in Predicting Residential Property Price Across Sub-Markets in Lagos Metropolis",
+      "type": "Paper",
+      "url": "https://doi.org/10.15641/jarer.v11i1.2029",
+      "level": 4,
+      "author": "Thomas Ashaolu, Amos Adewusi, Abiodun Oyelakin"
+    },
+    {
+      "title": "Intra-Urban Real Estate Cycles and Spatial Endogenous Regimes: Theory and Some Evidence",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/realestate2030007",
+      "level": 4,
+      "author": "João Victor Santana Andrade, Renan Pereira Almeida"
+    },
+    {
+      "title": "Automated real estate valuation with machine learning models using property descriptions",
+      "type": "Paper",
+      "url": "https://doi.org/10.1016/j.eswa.2022.119147",
+      "level": 4,
+      "author": "Katharina Baur, Markus Rosenfelder, Bernhard Lutz"
+    },
+    {
+      "title": "Towards a Hybrid Framework for Real Estate Valuation: Integrating Automated Valuation Models with Expert-Based Appraisal",
+      "type": "Paper",
+      "url": "https://doi.org/10.66248/cumfad.2024829",
+      "level": 4,
+      "author": "Menderes Çetin, Önder Gürsoy"
+    },
+    {
+      "title": "Auditing Predictive Coverage in Automated Property Valuation: A Reproducible Study of 414 Transactions",
+      "type": "Paper",
+      "url": "https://doi.org/10.84016/v1i1-008",
+      "level": 4,
+      "author": "Roman Kolotilo"
+    },
+    {
+      "title": "Using automated valuation models for real estate valuation",
+      "type": "Paper",
+      "url": "https://doi.org/10.5564/jase-a.v6i1.5392",
+      "level": 4,
+      "author": "Enkhsuren Adilbish, Bayartugs Tamjav, Enkhtuya Bavuudorj"
+    },
+    {
+      "title": "Benefits and Challenges of Using Satellite Imagery for Property Valuation Data Collection",
+      "type": "Paper",
+      "url": "https://doi.org/10.7771/3067-4883.2069",
+      "level": 4,
+      "author": "Phahla Kondile, Mandla Praisegod Msomi, Basiiraa Moosa"
+    },
+    {
+      "title": "Estimation of Commercial Property Premiums Using Machine Learning : Focusing on Comparative Analysis Between Models",
+      "type": "Paper",
+      "url": "https://doi.org/10.35136/krer.35.3.4",
+      "level": 4,
+      "author": ", Ji Young Kwon, Jae Hwan Kim"
+    },
+    {
+      "title": "Predicting Real Estate Prices Using Machine Learning in Bosnia and Herzegovina",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/data10090135",
+      "level": 4,
+      "author": "Zvezdan Stojanović, Dario Galić, Hava Kahrić"
+    },
+    {
+      "title": "Predictive Analytics for Sustainable Real Estate: Enhancing Rental Property Evaluation using Machine Learning",
+      "type": "Paper",
+      "url": "https://doi.org/10.55041/ijsrem49544",
+      "level": 4,
+      "author": "Utkarsh Agarwal"
+    },
+    {
+      "title": "Driving progress in corporate real estate with artificial intelligence and machine learning",
+      "type": "Paper",
+      "url": "https://doi.org/10.69554/tqfl5101",
+      "level": 4,
+      "author": "David Karpook, Pay Wu"
+    },
+    {
+      "title": "Forecasting Real Estate Performance during the COVID-19 Pandemic Crisis: A Comparison of Statistical and Machine Learning Models",
+      "type": "Paper",
+      "url": "https://doi.org/10.53383/100411",
+      "level": 4
+    },
+    {
+      "title": "A Spatial Hedonic Analysis of the Impact of Lake Parks on Residential Property Values",
+      "type": "Paper",
+      "url": "https://doi.org/10.35136/krer.36.1.3",
+      "level": 4,
+      "author": ", Sang Jun Lee, Sang-Gun Lee"
+    },
+    {
+      "title": "Optimizing Real Estate Portfolio Using Genetic Algorithm and Machine Learning Approaches",
+      "type": "Paper",
+      "url": "https://doi.org/10.33140/eoa.03.04.a02",
+      "level": 4,
+      "author": ", Leong Wei Ming"
+    },
+    {
+      "title": "A horizon on the evolution of machine learning applications in real estate",
+      "type": "Paper",
+      "url": "https://doi.org/10.3846/ijspm.2026.25981",
+      "level": 4,
+      "author": "Ruilin Wang, Hongqin Zhang, Fanrong Li"
+    },
+    {
+      "title": "A Machine Learning-Based Model for Predicting Residential Attitudes Among the Elderly",
+      "type": "Paper",
+      "url": "https://doi.org/10.37407/kres.2026.44.2.433",
+      "level": 4,
+      "author": ", In Jin Shin, Seung Hee Kim"
+    },
+    {
+      "title": "Future Prediction of Urban Real Estate Property Rates Using MATLAB-Based Machine Learning Models",
+      "type": "Paper",
+      "url": "https://doi.org/10.65521/ijasret.v10i1s.3618",
+      "level": 4,
+      "author": "Neeraj Gangurde, Pradeep B. Kodag"
+    },
+    {
+      "title": "Identifying Predictively Essential Information in Machine Learning: An Econometric-Guided Framework with Cross-Dataset Evidence from Housing Markets",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/realestate3040022",
+      "level": 4,
+      "author": "Aghalar Allahyarov, Ilgar G. Aliyev"
+    },
+    {
+      "title": "Forecasting pandemic-induced changes in real estate market values through machine learning approaches",
+      "type": "Paper",
+      "url": "https://doi.org/10.3846/ijspm.2025.24063",
+      "level": 4,
+      "author": "Adile Gülsüm Ulucan, Aslı Bozdağ, Murat Karakoyun"
+    },
+    {
+      "title": "Spatial Dependence in Urban Housing Prices: Evidence from Zagreb",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/realestate3020004",
+      "level": 4,
+      "author": "Dino Bečić"
+    },
+    {
+      "title": "Global Information Uncertainty and Real Estate Stock Valuation in Emerging Markets: an Integrated Behavioral - Theoretical and Machine Learning Framework",
+      "type": "Paper",
+      "url": "https://doi.org/10.2478/remav-2026-0006",
+      "level": 4,
+      "author": "Thuy Tu Pham"
+    },
+    {
+      "title": "Mapping the landscape: A systematic literature review on automated valuation models and strategic applications in real estate",
+      "type": "Paper",
+      "url": "https://doi.org/10.3846/ijspm.2024.22251",
+      "level": 4,
+      "author": "Asmae El Jaouhari, Ashutosh Samadhiya, Anil Kumar"
+    },
+    {
+      "title": "Comparison of Machine Learning Algorithms for Mass Appraisal of Real Estate Data",
+      "type": "Paper",
+      "url": "https://doi.org/10.2478/remav-2024-0019",
+      "level": 4,
+      "author": "Sibel Canaz Sevgen, Yeşim Tanrivermiş"
+    },
+    {
+      "title": "Unlocking insights in real estate markets: Integrating geo-spatial data for comprehensive property valuation and urban planning",
+      "type": "Paper",
+      "url": "https://doi.org/10.1016/j.dib.2024.111141",
+      "level": 4,
+      "author": "Serkan Varol, Serkan Catma"
+    },
+    {
+      "title": "The application of Machine Learning in Real Estate Enterprise Risk Management",
+      "type": "Paper",
+      "url": "https://doi.org/10.1504/ijbidm.2024.10055528",
+      "level": 4,
+      "author": "Hongtao Pan"
+    },
+    {
+      "title": "Spatially accounting for spillover effects of foreclosures in automated valuation models to promote accuracy and uniformity of property tax assessments",
+      "type": "Paper",
+      "url": "https://doi.org/10.63642/1357-1419.1179",
+      "level": 4,
+      "author": "Paul E. Bidanset, Michael McCord, Peadar Davis"
+    },
+    {
+      "title": "Residential property evaluation and climate change modelling",
+      "type": "Paper",
+      "url": "https://doi.org/10.69554/xfck3592",
+      "level": 4,
+      "author": "Michael Lawson, Graeme Winser"
+    },
+    {
+      "title": "Revisiting Urban Immovable Property Valuation: An Appraisal of Spatial Heterogeneities in Punjab Using Big Data",
+      "type": "Paper",
+      "url": "https://doi.org/10.30541/v62i4pp.493-520",
+      "level": 4,
+      "author": "Shoaib Khalid, Fariha Zameer"
+    },
+    {
+      "title": "A HOUSE PRICE VALUATION BASED ON THE RANDOM FOREST APPROACH: THE MASS APPRAISAL OF RESIDENTIAL PROPERTY IN SOUTH KOREA",
+      "type": "Paper",
+      "url": "https://doi.org/10.3846/ijspm.2020.11544",
+      "level": 4,
+      "author": "Jengei Hong, Heeyoul Choi, Woo-sung Kim"
+    },
+    {
+      "title": "A BIM and machine learning integration framework for automated property valuation",
+      "type": "Paper",
+      "url": "https://doi.org/10.1016/j.jobe.2021.102636",
+      "level": 4,
+      "author": "Tengxiang Su, Haijiang Li, Yi An"
+    },
+    {
+      "title": "Training and Interpreting Machine Learning Models: Application in Property Tax Assessment",
+      "type": "Paper",
+      "url": "https://doi.org/10.2478/remav-2022-0002",
+      "level": 4,
+      "author": "Changro Lee"
+    },
+    {
+      "title": "Big Data in Real Estate? From Manual Appraisal to Automated Valuation",
+      "type": "Paper",
+      "url": "https://doi.org/10.3905/jpm.2017.43.6.202",
+      "level": 4,
+      "author": "Nils Kok, Eija-Leena Koponen, Carmen Adriana Martínez-Barbosa"
+    },
+    {
+      "title": "Income Risk in Property Valuation for Loan Security Purposes",
+      "type": "Paper",
+      "url": "https://doi.org/10.2478/remav-2018-0012",
+      "level": 4,
+      "author": "Ewelina Nawrocka"
+    },
+    {
+      "title": "Reflecting Sustainability in Property Valuation - Defining the Problem",
+      "type": "Paper",
+      "url": "https://doi.org/10.2478/remav-2018-0016",
+      "level": 4,
+      "author": "Ewa Kucharska-Stasiak, Katarzyna Olbińska"
+    },
+    {
+      "title": "Enhancing Real Estate Lease Abstraction Services with Machine Learning, Deep Learning, and AI",
+      "type": "Paper",
+      "url": "https://doi.org/10.51219/jaimld/ramakrishna-manchana/273",
+      "level": 4,
+      "author": "Ramakrishna Manchana"
+    },
+    {
+      "title": "Integrative Machine Learning Approaches for Enhanced Real Estate Appraisal: A Multidisciplinary Analysis Incorporating Fuzzy Logic, Aerial Data, and Topographic Information",
+      "type": "Paper",
+      "url": "https://doi.org/10.21275/sr24127215501",
+      "level": 4,
+      "author": "Abhishek Shende"
+    },
+    {
+      "title": "Spatial Prediction of Apartment Rent using Regression-Based and Machine Learning-Based Approaches with a Large Dataset",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s11146-022-09929-6",
+      "level": 4,
+      "author": "Takahiro Yoshida, Daisuke Murakami, Hajime Seya"
+    },
+    {
+      "title": "SMART STRUCTURE AND REAL ESTATE BUSINESS MANAGEMENT OF REAL ESTATE SECTOR USING REAL ESTATE BUSINESS MACHINE LEARNING MODEL",
+      "type": "Paper",
+      "url": "https://doi.org/10.21917/ijms.2022.0234",
+      "level": 4,
+      "author": ", Raja M"
+    },
+    {
+      "title": "Spatial Determinants of Real Estate Appraisals in The Netherlands: A Machine Learning Approach",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/ijgi11020125",
+      "level": 4,
+      "author": "Evert Guliker, Erwin Folmer, Marten van Sinderen"
+    },
+    {
+      "title": "Using Machine Learning Models and Actual Transaction Data for Predicting Real Estate Prices",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/app10175832",
+      "level": 4,
+      "author": "Ping-Feng Pai, Wen-Chang Wang"
+    },
+    {
+      "title": "Analysis of generally available online sources of spatial data in the context of appraising historic real estate property",
+      "type": "Paper",
+      "url": "https://doi.org/10.15576/gll/2019.3.7",
+      "level": 4,
+      "author": "Agnieszka Bitner, Karol Król, Piotr Piotrowski"
+    },
+    {
+      "title": "REAL ESTATE PRICE FORECASTING USING MACHINE LEARNING ALGORITHMS",
+      "type": "Paper",
+      "url": "https://doi.org/10.32702/2307-2105-2022.1.81",
+      "level": 4,
+      "author": "I. Miroshnychenko, O. Krasheninnikova"
+    },
+    {
+      "title": "Housing Vulnerability and Property Prices: Spatial Analyses in the Turin Real Estate Market",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/su10093068",
+      "level": 4,
+      "author": "Alice Barreca, Rocco Curto, Diana Rolando"
+    },
+    {
+      "title": "House Prices and Flood Risk Exposure: An Integration of Hedonic Property Model and Spatial Econometric Analysis",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s11146-022-09930-z",
+      "level": 4,
+      "author": "Nam Bui, Le Wen, Basil Sharp"
+    },
+    {
+      "title": "Real estate valuation using machine learning techniques",
+      "type": "Paper",
+      "url": "https://doi.org/10.15388/lmr.2022.29753",
+      "level": 4,
+      "author": "Simonas Adomavičius"
+    },
+    {
+      "title": "Spatial Data Analysis and Modeling, Geoprocessing to Support Real Estate Decisions on Spatial Data of Tirana",
+      "type": "Paper",
+      "url": "https://doi.org/10.5120/ijca2021921316",
+      "level": 4,
+      "author": "Gerta Gradeci"
+    },
+    {
+      "title": "Spatial Dependence, Idiosyncratic Risk, and the Valuation of Disaggregated Housing Data",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s11146-017-9610-7",
+      "level": 4,
+      "author": "Prodosh Simlai"
+    },
+    {
+      "title": "A Machine Learning Approach to Price Indices: Applications in Commercial Real Estate",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s11146-022-09893-1",
+      "level": 4,
+      "author": "Felipe D. Calainho, Alex M. van de Minne, Marc K. Francke"
+    },
+    {
+      "title": "Boosting the Accuracy of Commercial Real Estate Appraisals: An Interpretable Machine Learning Approach",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s11146-023-09944-1",
+      "level": 4,
+      "author": "Juergen Deppner, Benedict von Ahlefeldt-Dehn, Eli Beracha"
+    },
+    {
+      "title": "Guyana tutorial: Simple GEE Land Cover Classification with lots of Remote Sensing Datasets.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oBWmci0wAv8",
+      "author": "Marc Simard"
+    },
+    {
+      "title": "LULC Classification using Google Earth Engine - Hands-on Practical Session #education",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=biQJ02p2Hhc",
+      "author": "amritpal.rsgistraining"
+    },
+    {
+      "title": "Google Earth Engine Tutorial: Fix Land Cover Classification Errors",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y72XYrLvjkI",
+      "author": "Kaung Si Thu"
+    },
+    {
+      "title": "Google Earth Engine Tutorial 12: Land Use Land Cover (LULC) Mapping",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DKLJ2-EW6wk",
+      "author": "GIS & RS Solution"
+    },
+    {
+      "title": "Classification of NDVI using Google Earth Engine Part-1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vjbVqS3Sm8Q",
+      "author": "Study Hacks-Institute of GIS & Remote Sensing"
+    },
+    {
+      "title": "Supervised Land Use Land Cover (LULC) Classification",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vs96lIXJQc4",
+      "author": "Tayyaba Aqeel"
+    },
+    {
+      "title": "Google Earth Engine Tutorial Part 3 - Calculating NDVI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yUnZwWBGxfg",
+      "author": "Maptical"
+    },
+    {
+      "title": "Tutorial 34: Build a Classification Model with Random Forest ML Algorithm in Google Earth Engine.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FFcDEmC2iM0",
+      "author": "GIS and Google Earth Engine"
+    },
+    {
+      "title": "Learning Google Earth Engine & SCP Plugin Classification in QGIS | Tutorial 198 | View From Space",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dmeSapQViVc",
+      "author": "View From Space"
+    },
+    {
+      "title": "Land Use Land Cover Mapping in Google Earth Engine in 2025 | GeoDev",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9EvF-zCQ4vI",
+      "author": "GeoDev"
+    },
+    {
+      "title": "Complete Step by Step Land Use Land Cover Supervised Classification in Google Earth Engine: GEE 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lhdzfko707E",
+      "author": "Geojay GIS Solution"
+    },
+    {
+      "title": "Image Classification using Google Earth Engine: Machine Learning: Supervised Image Classification",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N6WIDoB7jqA",
+      "author": "Pradeep Gyawali"
+    },
+    {
+      "title": "GEE Tutorial: Land Cover Classification Using Landsat 8",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IJnbCgB9gjA",
+      "author": "Geo Talks"
+    },
+    {
+      "title": "Google Earth Engine 8: Introduction to Image Classification",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e4Tz8rsKjNs",
+      "author": "Program Sam"
+    },
+    {
+      "title": "Google Earth Engine Tutorial 30 - Supervised Classification LandSat vs Sentinel; Clive Coetzee",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1Q9CXlgZ1Yo",
+      "author": "View From Space"
+    },
+    {
+      "title": "Supervised classification using Google Earth Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s0CznntCWOk",
+      "author": "Code with Yasir"
+    },
+    {
+      "title": "Google Earth Engine Tutorial 31 - Supervised Classification Split Screen View; Clive Coetzee",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yrAW1CO15fM",
+      "author": "View From Space"
+    },
+    {
+      "title": "GEE Tutorial #32 - Machine Learning with Earth Engine - Supervised Classification",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qWaEfgWi21o",
+      "author": "Open Geospatial Solutions"
+    },
+    {
+      "title": "Training Data for classification in Google Earth Engine || GEE || URSGISG ||",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NRju8h7q6IM",
+      "author": "Understanding RS-GIS & Geography"
+    },
+    {
+      "title": "Supervised Classification in Google Earth Engine - tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=auTVoKs-Uz8",
+      "author": "Erfan Fekri"
+    },
+    {
+      "title": "Supervised image classification tutorial in Google Earth Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8rL3J_l2tCo",
+      "author": "Dr. Eva Kinnebrew"
+    },
+    {
+      "title": "Object-based Land Cover Classification of Planetscope Imagery using Google Earth Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6lJIioK1wLs",
+      "author": "Ramadhan"
+    },
+    {
+      "title": "Google Earth Engine Tut191| LULC Image Classification in QGIS -OTB Machine Learning |View From Space",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2IykD_HLSeg",
+      "author": "View From Space"
+    },
+    {
+      "title": "Land Cover Classification using a Simple Deep Learning Model (TensorFlow) with Earth Engine Data",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NFoZPyQqVRA",
+      "author": "Ramadhan"
+    },
+    {
+      "title": "19th Batch: Supervised classification in Google Earth Engine | Land Use &Land Cover Classification",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z4hnvj8PRaU",
+      "author": "Study Hacks-Institute of GIS & Remote Sensing"
+    },
+    {
+      "title": "Supervised classification using Google Earth Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1EV8OPll8Rs",
+      "author": "Geological Engineering (By Azemeraw Wubalem)"
+    },
+    {
+      "title": "Google Earth Engine Tutorial - GEE interface overview",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7ecRxn9L7ss",
+      "author": "GIS with Raja Usama"
+    },
+    {
+      "title": "[UPDATED] Module 3: Machine Learning and Supervised Classification - End-to-End GEE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vQTknTHLtUQ",
+      "author": "Spatial Thoughts"
+    },
+    {
+      "title": "Day 30 - Introduction to Google Earth Engine (GEE )- Image Classification",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nNQN_jEeVIo",
+      "author": "Geospatial Developers"
+    },
+    {
+      "title": "Introduction to Google Earth Engine Python API for Machine Learning based Classification - Workshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bro3RKlTLZI",
+      "author": "Mirza Waleed"
+    },
+    {
+      "title": "Google Earth Engine Tutorial 32 - Winter vs Summer Supervised Image Classification; Clive Coetzee",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C8TzBHMczSk",
+      "author": "View From Space"
+    },
+    {
+      "title": "Google Earth Engine Tutorial 2 - Classification of Land Use from Sentinel 2 data",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2yyftB6btho",
+      "author": "Mou Leong TAN"
+    },
+    {
+      "title": "Google Earth Engine Tutorial Part 2 - Filtering Image Collections",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yHcP97gBi0Q",
+      "author": "Maptical"
+    },
+    {
+      "title": "Google Earth Engine - Tutorial 13: Image Classification",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MVi7b9bgN9o",
+      "author": "ESFTV"
+    },
+    {
+      "title": "Google Earth Engine - Tutorial 14: Image Classification Accuracy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g7RnKa-Jy8U",
+      "author": "ESFTV"
+    },
+    {
+      "title": "No Training Data Needed! KMeans for LULC Mapping in GEE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_QfOcBZiXk4",
+      "author": "Erni Saurmalinda Butar Butar"
+    },
+    {
+      "title": "Google Earth Engine Tutorial: Get Landsat Collections from 1980s to 2013",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xcWg2vNyR9k",
+      "author": "INS GIS"
+    },
+    {
+      "title": "Overview of Google Earth Engine II LULC Mapping in GEE II Online Workshop on GEE By Sujit K Roy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cUn42QAuBUI",
+      "author": "Dr. Jayanta Das"
+    },
+    {
+      "title": "Machine learning(ML) based Satellite Image Classification in Google Earth Engine using Sentinel-2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s7Gt9EqK_J8",
+      "author": "OpenGeo Lab"
+    },
+    {
+      "title": "Google Earth Engine Tutorial 28 - LandSat Supervised Classification Introduction; Clive Coetzee",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pqQe2LcueF4",
+      "author": "View From Space"
+    },
+    {
+      "title": "Land Use Land Cover Classification using Machine Learning || Google Earth Engine for LULC mapping",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OdmD6kppBkQ",
+      "author": "Study Hacks-Institute of GIS & Remote Sensing"
+    },
+    {
+      "title": "Google Earth Engine Tutorial 3 - Accuracy Assessment of Classified Land Use Map",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bt2A8jVZFRo",
+      "author": "Mou Leong TAN"
+    },
+    {
+      "title": "Supervised LULC Classification in Google Earth Engine Using Random Forest (Sentinel-2) | GEE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mY2lstSc-EE",
+      "author": "spatialTour"
+    },
+    {
+      "title": "Land Use and Land Cover Classification Using Machine Learning in Google Earth Engine | GEE Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TWwUii0D5dM",
+      "author": "Study Hacks-Institute of GIS & Remote Sensing"
+    },
+    {
+      "title": "LULC Classification in Google Earth Engine Using Machine Learning | Random Forest Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ykn23DxsywU",
+      "author": "Study Hacks-Institute of GIS & Remote Sensing"
+    },
+    {
+      "title": "How to Collect Training Samples for LULC Classification in Google Earth Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wyFrQma-QnY",
+      "author": "Study Hacks-Institute of GIS & Remote Sensing"
+    },
+    {
+      "title": "Supervised classification in Google Earth Engine Land Use and Land Cover Classification Earth Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2UkSN90WRuk",
+      "author": "Study Hacks-Institute of GIS & Remote Sensing"
+    },
+    {
+      "title": "Google Earth Engine Tutorial 13: Accuracy Assessment (Overall, Users, Producers, Kappa Coefficient)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lKtJAI7c2TA",
+      "author": "GIS & RS Solution"
+    },
+    {
+      "title": "Learn how to do Machine Learning Classification in Google Earth Engine (Explorer) with no codibng",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uWNrESG6G_E",
+      "author": "GeoWorld"
+    },
+    {
+      "title": "Google Earth Engine Tut192| LULC Image Classification in QGIS -OTB Machine Learning |View From Space",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=puXeLrGkQhI",
+      "author": "View From Space"
+    },
+    {
+      "title": "Land Use and Land Cover (LULC) Classification in Google Earth Engine | Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f84qlrDuBjY",
+      "author": "GeoMicrosphere_GIS"
+    },
+    {
+      "title": "Land Use Land Cover Classification in Google Earth Engine | Random Forest Classifier Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HqNEx_5nr_s",
+      "author": "GIS & RS Made Easy"
+    },
+    {
+      "title": "Supervised Classification using CART (Machine Learning) in Google Earth Engine Javascript.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yJ-3yjAqsQQ",
+      "author": "Kangah Academic tutors"
+    },
+    {
+      "title": "Google Earth Engine Tut197| Semi-Automatic Classification Plugin in QGIS - Learning |View From Space",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BFiXeoca1Ag",
+      "author": "View From Space"
+    },
+    {
+      "title": "Google AlphaEarth Land Cover Classification App (Easy Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lC2y_dAHKvM",
+      "author": "Felipe Benavides"
+    },
+    {
+      "title": "Unsupervised classification using Google Earth Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lo6YE18JN_k",
+      "author": "Study At Home"
+    },
+    {
+      "title": "Google Earth Engine Tutorial-67: Climate Data Classification, using Machine Learning Techniques",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l2szl6JeTOE",
+      "author": "Google Earth Engine with Amirhossein Ahrari"
+    },
+    {
+      "title": "Google Earth Engine TRAINING 4th Batch: Land Cover Classification using GOOGLE EARTH ENGINE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YS3yJ0hdId8",
+      "author": "Study Hacks-Institute of GIS & Remote Sensing"
+    },
+    {
+      "title": "Supervised Classification in Google Earth Engine: Sentinel-2 Land Cover Mapping Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uzh6-EORv5k",
+      "author": "GIS & RS Made Easy"
+    },
+    {
+      "title": "Decision Tree in Google Earth Engine: Hands-On Wetland Mapping (Exercise 1/3)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FEGRL2JfOoo",
+      "author": "Parisa | Earth from Space"
+    },
+    {
+      "title": "Google Earth Engine Tutorial 34 - Performing Unsupervised or Cluster Classification; Clive Coetzee",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zrkyAwPT-Wk",
+      "author": "View From Space"
+    },
+    {
+      "title": "Supervised classification using Google Earth Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VMab-HAXOpw",
+      "author": "Study At Home"
+    },
+    {
+      "title": "how geoAI change the world!!!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PAJ4v70-k2s",
+      "author": "Geodatamapper"
+    },
+    {
+      "title": "Why Urban Designers Are Abandoning Traditional GIS for This",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g5cY5KgwLag",
+      "author": "LandSpace Architecture"
+    },
+    {
+      "title": "Real Estate Price Prediction Using Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KS6GIGQs3N8",
+      "author": "Analytics in Practice"
+    },
+    {
+      "title": "How to Apply Data Science & Machine Learning to Real Estate | PropertyQuants | Unissu REConnect",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rSQvso6fD-c",
+      "author": "PropertyQuants"
+    },
+    {
+      "title": "What is Geospatial Intelligence (GEOINT)? | Complete Explanation with Real-World Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fQw4Cc8TZ2s",
+      "author": "Study Hacks-Institute of GIS & Remote Sensing"
+    },
+    {
+      "title": "SmartHousing: AI & GIS Real Estate Concierge | AI Agents: Intensive Vibe Coding Capstone Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XIZJkthBxFQ",
+      "author": "Jimmy"
+    },
+    {
+      "title": "ChatGPT o1 for Real Estate Development",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M5MeBzX4Nyw",
+      "author": "Jason Macht"
+    },
+    {
+      "title": "Kenya's Land Crisis Explained | How AI Is Transforming Land Ownership",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ecn7ChDuTq0",
+      "author": "Benchmark Land Surveying"
+    },
+    {
+      "title": "Teragence Geo-AI Demo: How to Improve Indoor Coverage with Analytics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C3uClBhfAI8",
+      "author": "Teragence"
+    },
+    {
+      "title": "Self-Service Location Analytics Using Alternative Data Sources for Real Estate Management.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1Vr7mg6lPXg",
+      "author": "xyzt"
+    },
+    {
+      "title": "How to Use Spatial Analysis in Real Estate to Identify Hotspots",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d_xH7TkEL4o",
+      "author": "Lead Developer"
+    },
+    {
+      "title": "Exploiting Geospatial Properties for Efficient Visual Data Management and Learning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bn_WraldRfY",
+      "author": "SeattleU Computer Science"
+    },
+    {
+      "title": "Deep Learning Challenge: From Learning to Real-World Application - ArcGIS Pro -",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ePQBeSIDG3I",
+      "author": "M.ALKAMEL"
+    },
+    {
+      "title": "How to Build a Geospatial RAG App with MariaDB Cloud",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aqzbSdaY6Hw",
+      "author": "MariaDB"
+    },
+    {
+      "title": "Introduction to InsurTech - Application of AI, InsurTech, and Real Estate Technology",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=robyAt-3LRw",
+      "author": "Pham Huu Dat"
+    },
+    {
+      "title": "Introduction to GIS databases for Real Estate Investing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Zn7p1BzIZU",
+      "author": "Commerical Real Estate Analyst"
+    },
+    {
+      "title": "How these 5 AI Agents are Automating Real estate Businesses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NVXJAG93KRo",
+      "author": "Gaurav Mitawa"
+    },
+    {
+      "title": "Giraffe: The Platform for Property Development",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nss4_X1uywk",
+      "author": "Giraffe"
+    },
+    {
+      "title": "Use of Geospatial Data for Smart Cities | Jyothi Gupta (UCL) | Global PropTech Online #9",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yegz2U7Cp-M",
+      "author": "Global PropTech"
+    },
+    {
+      "title": "Real Estate App - Technical PowerApps Demo (Part II)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sFnGIN9PIL0",
+      "author": "Alex Dan"
+    },
+    {
+      "title": "The Ultimate Real Estate Workflow: Sourcing, Feasibility, and 3D Modelling in Giraffe",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=keE3hxS4emg",
+      "author": "Giraffe"
+    },
+    {
+      "title": "🏗️ AI Apartments - Complete Building Design & Construction Management Platform | React + TypeScript",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3NLo4HN2hcw",
+      "author": "MEMO STUDIO DESIGN"
+    },
+    {
+      "title": "Commercial Real Estate Tech: Win More Deals Using IntelliSite AI with Ben Wilson",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PyiyiRF8ERw",
+      "author": "America's Commercial Real Estate Show"
+    },
+    {
+      "title": "ALKIS Data Workflow in QGIS, FME, and ArcGIS Pro | Geospatial Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o0lB3kgZwpE",
+      "author": "MWIMANGIRE CÉPHAS"
+    },
+    {
+      "title": "Using Location Data in Commercial Real Estate Research | Moody's Analytics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RiOIoIEN29k",
+      "author": "CARTO"
+    },
+    {
+      "title": "PropTech Interview Questions: Real Estate Tech Concepts & Programming Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-kwtjcJ138s",
+      "author": "CodeLucky"
+    },
+    {
+      "title": "Urban Context Analysis AI Agent Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-nV7Z9pgIBY",
+      "author": "LandSpace Architecture"
+    },
+    {
+      "title": "My Grok Bot Setup: The AI Bot Team Running My Real Estate Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yb8Vq-l7Mis",
+      "author": "Mike Weisman | AI Builders"
+    },
+    {
+      "title": "Introduction to Geographic Information System (GIS) | Real Estate, Mapping, and Spatial Analysis",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4rzKVyorNVw",
+      "author": "Appraiser Rodel Revilla"
+    },
+    {
+      "title": "Another Use Case for ChatGPT in Commercial Real Estate - Research and Data",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SC_WOIaVsDQ",
+      "author": "Adventures in CRE"
+    },
+    {
+      "title": "How I'm Using AI for Real Estate Development",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OrlGfMbQc1U",
+      "author": "Buckshotio"
+    },
+    {
+      "title": "Gautam Borgohain, PropertyGuru - Machine Learning Apps at PropertyGuru - #H2OWorld 2019 NYC",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4YjN8G6uEko",
+      "author": "H2O.ai"
+    },
+    {
+      "title": "AI Site Selection for Land in Minutes I Tool Demo: Pillar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TZdlqTlcgXc",
+      "author": "PLOT"
+    },
+    {
+      "title": "6.2. Lesson: Vector Analysis - QGIS Documentation documentation",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/vector_analysis/basic_analysis.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "7.3. Lesson: Terrain Analysis - QGIS Documentation documentation",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/rasters/terrain_analysis.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "13. Module: Assessment - QGIS Documentation documentation",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/assessment/index.html",
+      "author": "QGIS",
+      "level": 3
+    },
+    {
+      "title": "Geometric manipulations - GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/geometric_manipulations.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Lesson: Combining the Analyses",
+      "type": "Course",
+      "url": "https://docs.qgis.org/4.4/en/docs/training_manual/complete_analysis/analysis_combination.html",
+      "author": "QGIS project",
+      "level": 2
+    },
+    {
+      "title": "Projections - GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/projections.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Set operations with overlay - GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/set_operations.html",
+      "author": "GeoPandas",
+      "level": 3
+    },
+    {
+      "title": "Rapid Classification of Croplands | Google Earth Engine | Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/classify-maizeland-ng",
+      "author": "Google Earth Engine",
+      "level": 3
+    },
+    {
+      "title": "Spatial indexing - GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/spatial_indexing.html",
+      "author": "GeoPandas",
+      "level": 3
+    },
+    {
+      "title": "Sentinel-2 Cloud Masking with s2cloudless | Google Earth Engine | Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/sentinel-2-s2cloudless",
+      "author": "Google Earth Engine",
+      "level": 2
+    },
+    {
+      "title": "Merging data - GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/mergingdata.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Spatial Joins - GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/spatial_joins.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Overlays - GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/overlays.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Plotting polygons with Folium - GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/polygon_plotting_with_folium.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "8.4. Lesson: Supplementary Exercise ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/complete_analysis/analysis_exercise.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "2.4. Lesson: Symbology ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/basic_map/symbology.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "Clip Vector Data with GeoPandas — GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/plot_clip.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Using GeoPandas with Rasterio to sample point data — GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/geopandas_rasterio_sample.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Creating a GeoDataFrame from a DataFrame with coordinates — GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/create_geopandas_from_pandas.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "2.2. Lesson: Adding your first layers ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/basic_map/preparation.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "2.3. Lesson: Navigating the Map Canvas ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/basic_map/mapviewnavigation.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "3.1. Lesson: Vector Attribute Data ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/vector_classification/attribute_data.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "3.2. Lesson: Labels ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/vector_classification/label_tool.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "4.1. Lesson: Using Print Layout ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/map_composer/map_composer.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "4.2. Lesson: Creating a Dynamic Print Layout ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/map_composer/dynamic_layout.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "5.3. Lesson: Forms ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/create_vector_data/forms.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "5.4. Lesson: Actions ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/create_vector_data/actions.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "7.1. Lesson: Working with Raster Data ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/rasters/data_manipulation.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "7.2. Lesson: Changing Raster Symbology ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/rasters/changing_symbology.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "8.1. Lesson: Raster to Vector Conversion ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/complete_analysis/raster_to_vector.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "8.2. Lesson: Combining the Analyses ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/complete_analysis/analysis_combination.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "9.1. Lesson: Installing and Managing Plugins ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/qgis_plugins/fetching_plugins.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "9.2. Lesson: Useful QGIS Plugins ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/qgis_plugins/plugin_examples.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "10.1. Lesson: Web Mapping Services ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/online_resources/wms.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "10.2. Lesson: Web Feature Services ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/online_resources/wfs.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "11.2. Lesson: Serving WMS ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/qgis_server/wms.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "12.1. Lesson: GRASS Setup ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/grass/grass_setup.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "12.2. Lesson: GRASS Tools ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/grass/grass_tools.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "14.3. Lesson: Digitizing Forest Stands ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/forestry/stands_digitizing.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "14.4. Lesson: Updating Forest Stands ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/forestry/updating_stands.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "14.5. Lesson: Systematic Sampling Design ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/forestry/systematic_sampling.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "14.6. Lesson: Creating Detailed Maps with the Atlas Tool ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/forestry/forest_maps.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "Aggregation with dissolve #",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/aggregation_with_dissolve.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Re-projecting using GDAL with Rasterio and Fiona #",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/reproject_fiona.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Migration from PyGEOS geometry backend to Shapely 2.0 #",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/pygeos_to_shapely.html",
+      "author": "GeoPandas",
+      "level": 2
+    }
+  ]
+}

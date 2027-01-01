@@ -1,0 +1,2205 @@
+{
+  "skill": "AI Sales & Customer Support",
+  "resources": [
+    {
+      "title": "MCP Official TypeScript / Python SDK",
+      "type": "Docs",
+      "url": "https://github.com/modelcontextprotocol",
+      "level": 1
+    },
+    {
+      "title": "How to Build & Sell AI Agents in 2026: Ultimate Beginner’s Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AYQtRqW1xX4",
+      "level": 1
+    },
+    {
+      "title": "How to Start an AI Business in 2026 | STEP BY STEP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GTWWNZyIsSc",
+      "level": 1
+    },
+    {
+      "title": "Word of Mouth Marketing: What It Is and How to Make It Work",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/how-online-word-of-mouth-marketing-is-changing",
+      "level": 1
+    },
+    {
+      "title": "Learn AI From Zero in 2027 | Automations, Voice Agents, SaaS, Claude Code & Client Hunting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e5ExoaAJtxc",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Workflows (Without Starting an Agency)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QIsJe-nZ5XE",
+      "level": 1
+    },
+    {
+      "title": "How to Build a 1-Person Business with AI Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YD8uRumP8cM",
+      "level": 1
+    },
+    {
+      "title": "How to Sign Your First AI Automation Client (Without Starting an Agency)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9dA1VB8V8oo",
+      "level": 1
+    },
+    {
+      "title": "How to Build AI Chatbots That Sell 💰",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=waAmoninT_s",
+      "level": 1
+    },
+    {
+      "title": "Find Clients Who Immediately Need Your Service",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sGnHyLfw68A",
+      "level": 1
+    },
+    {
+      "title": "Start a 1-Person Business with Claude (4 HOUR COURSE 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mKyaNr3jK-E",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate AI Agency Masterclass (6+ HOUR FREE COURSE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C2NZs1fCLfo",
+      "level": 1
+    },
+    {
+      "title": "WhatsApp, Kik, & Snapchat: The Advertiser",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/advertisers-guide-mobile-messaging-apps",
+      "level": 1
+    },
+    {
+      "title": "Copy Advertising Isn",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/long-copy-ads",
+      "level": 1
+    },
+    {
+      "title": "10 Cause-Related Marketing Campaign Examples That Inspire Us",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/5-tips-to-boost-your-next-cause-marketing-campaigns-reach",
+      "level": 1
+    },
+    {
+      "title": "3 Traits to Look for in a Great Account Executive Profile",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/traits-account-executive",
+      "level": 1
+    },
+    {
+      "title": "Why I Don't Sell AI to Local Businesses (Despite What Gurus Claim)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TxMAUMUn-is",
+      "level": 1
+    },
+    {
+      "title": "The Advanced Guide to Building a Lead Generation Campaign for Your Agency",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/lead-generation-campaign-agency",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Lead Generation Campaign Using SlideShare",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/slideshare-lead-generation-campaign",
+      "level": 1
+    },
+    {
+      "title": "How to Email Really Busy People: 10 Tips for Standing Out in Their Inbox",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/email-attention-clients",
+      "level": 1
+    },
+    {
+      "title": "How to Become a Freelancer in 2026 💸 the ultimate step-by-step guide to freelancing for beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=meLZZXWxZlU",
+      "level": 1
+    },
+    {
+      "title": "the complete beginner’s guide to freelancing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WwHeSa0xv4E",
+      "level": 1
+    },
+    {
+      "title": "How To Become a Freelance Video Editor in 90 Days (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k3A4XPtcON0",
+      "level": 1
+    },
+    {
+      "title": "Beginners Complete AI Agency Tutorial for 2026 (10+ Hour Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1kJ8IUANR8s",
+      "level": 1
+    },
+    {
+      "title": "Work at the Frontier: AI's effect on freelance work",
+      "type": "Article",
+      "url": "https://openai.com/index/ai-effect-on-freelance-work",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel AI Agent Studio Tutorial 2025 | Build Powerful AI Agents & Automations for Your Agency",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uj-64okxsOM",
+      "level": 1
+    },
+    {
+      "title": "$0 to $1,000,000 AI Marketing Agency Course (18+ Hours)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fNgvMbjU-bk",
+      "level": 1
+    },
+    {
+      "title": "How to Start an AI Automation Agency in India | Start AI Agency Business in India (From 0) in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n6udgFHJzZo",
+      "level": 1
+    },
+    {
+      "title": "AI AGENTS MASTERCLASS 4 HOURS: Build & Sell (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0C6xYvQhjwQ",
+      "level": 1
+    },
+    {
+      "title": "How to Sell Claude Workflows (Without Starting an Agency)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zpS6JGJNaGg",
+      "level": 1
+    },
+    {
+      "title": "8 Tips for Mastering the Art of Email",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/mastering-art-email",
+      "level": 1
+    },
+    {
+      "title": "From Dr. Pepper to GoPro: 8 Brilliant Examples of Co-Branding Campaigns",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/co-branding-campaigns",
+      "level": 1
+    },
+    {
+      "title": "The Creative Elite: 21 of the Most Inspiring Ad Campaigns of the Past Year",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/creative-inspiring-ad-campaigns",
+      "level": 1
+    },
+    {
+      "title": "How Targeted Ads Change the Way We Think About Ourselves & Our Purchasing Decisions [New Research]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/targeted-ads-change-purchasing-research",
+      "level": 1
+    },
+    {
+      "title": "Oh, The Traffic You",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/consider-career-seo",
+      "level": 1
+    },
+    {
+      "title": "5 Apps That Will Help You Write Better Prospecting Emails",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/apps-write-better-prospecting-emails",
+      "level": 1
+    },
+    {
+      "title": "How to Use Email Templates Without Sounding Like a Robot",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/how-to-use-email-templates-without-sounding-like-a-robot",
+      "level": 1
+    },
+    {
+      "title": "A Concise Guide to Creating a Killer USP",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/concise-guide-creating-killer-usp",
+      "level": 1
+    },
+    {
+      "title": "How to Transition from Stay-at-Home Freelancing Parent to Developer: A Bootcamp Survivor’s Guide",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/from-stay-at-home-freelancing-parent-to-developer-tips/",
+      "level": 1
+    },
+    {
+      "title": "How i book 3-5 meetings a day Cold Calling ($319,000/month web design agency - full script)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tU52nLIUz8Y",
+      "level": 1
+    },
+    {
+      "title": "The best Cold Call you've ever seen (178k/month ai agency)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l7eJfXmaCjc",
+      "level": 1
+    },
+    {
+      "title": "I Started An Ai Agency From $0 To Prove It’s Not Luck",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rU1vjOzM158",
+      "level": 1
+    },
+    {
+      "title": "speedrunning an ai agency from $0 (cold calling + $6,500 close on cam)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZInH_RIDXQA",
+      "level": 1
+    },
+    {
+      "title": "I'm Begging You To Start This Business In 2027 (Not An AI Agency)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pop5unS_C3Q",
+      "level": 1
+    },
+    {
+      "title": "Watch me book 5-7 meetings a day (ai agency cold calling)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CfMJ01KP_ns",
+      "level": 1
+    },
+    {
+      "title": "23 Ways to Get Clients for Your AI Agency",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vmauKbbB5kQ",
+      "level": 1
+    },
+    {
+      "title": "Easiest way to get your first AI agency client with 0 social proof",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gz8tbgZTdpI",
+      "level": 1
+    },
+    {
+      "title": "Helping an Agency Get More Clients",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hHwqMqzyW_c",
+      "level": 1
+    },
+    {
+      "title": "I Asked 1,000+ AI Agency Owners How They're Signing Clients",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_zPkPW4ALDo",
+      "level": 1
+    },
+    {
+      "title": "Why AI Agencies Are The New SMMA (Crazy Opportunity)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RlnjZKMsXHI",
+      "level": 1
+    },
+    {
+      "title": "Helping a $2.2M/Year Cold Email Agency Scale to $10M",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cw7B2MbjSdo",
+      "level": 1
+    },
+    {
+      "title": "Helping a Marketing Agency Fix Their Pricing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zpr4J4EaMYg",
+      "level": 1
+    },
+    {
+      "title": "The 7-Figure AI Agency Pricing Strategy That ACTUALLY Works",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=owdN96DwdT4",
+      "level": 1
+    },
+    {
+      "title": "Helping an AI Marketing Agency Scale",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sgdLKYkCscw",
+      "level": 1
+    },
+    {
+      "title": "How to Start an AI Automation Agency in 2026 (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i4z0kCcByY8",
+      "level": 1
+    },
+    {
+      "title": "How to Start an AI Marketing Agency (Step-by-Step Agency Startup Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZT4LqD2_GwM",
+      "level": 1
+    },
+    {
+      "title": "How To Start An AI Automation Agency (Beginners Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dgs1tQngbec",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide to AI Agency for 2026 (7hr Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nmqhLQIpXRw",
+      "level": 1
+    },
+    {
+      "title": "These 7 AI-Powered Freelance Jobs Are Perfect for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FGsDnSKbtc4",
+      "level": 1
+    },
+    {
+      "title": "Beginners Complete AI Agency Guide For 2027 (5+ Hours)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9wAjfYX95mE",
+      "level": 1
+    },
+    {
+      "title": "How To Start An AI Lead Gen Agency & Get Clients In Under 7 Days | Step By Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3vxRz50rkIk",
+      "level": 1
+    },
+    {
+      "title": "How to Get Projects on Freelancer for Beginners l Tips for Bidding Correctly l Earn Money",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A7oMFC49Wvc",
+      "level": 1
+    },
+    {
+      "title": "How to Price Your AI Services (AI Agency 101)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IRivD1KYcD4",
+      "level": 1
+    },
+    {
+      "title": "How to start freelancing THIS WEEK",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aymkhtyJfYM",
+      "level": 1
+    },
+    {
+      "title": "How to Actually Start a PROFITABLE AI Agency in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s2KTYJOU7Yw",
+      "level": 1
+    },
+    {
+      "title": "How to Use GoHighLevel AI Voice Agents: Ultimate 2025 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VvYCVfoYuMk",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Agents to Local Businesses In 2026 (START HERE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HTWrhbtETuI",
+      "level": 1
+    },
+    {
+      "title": "Live AI Agency Lead Generation & Outreach (Full Walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5ToN7NJuOtI",
+      "level": 1
+    },
+    {
+      "title": "Build & Sell AI Chatbots to Local Businesses | Free Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0ZL9F15yKHc",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel AI Chatbot Tutorial V4 – Build in 5 Mins!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OXcBmoureyg",
+      "level": 1
+    },
+    {
+      "title": "How to Start an AI Agency in 30 Days and Get Clients (No Sales Calls)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CiJYpw_oU40",
+      "level": 1
+    },
+    {
+      "title": "Ultimate GoHighLevel AI Voice Agent Tutorial (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dvk72VwkvYI",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Chatbots to Your Clients | FastBots Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rQPusSMObWA",
+      "level": 1
+    },
+    {
+      "title": "From Freelancer to AI Agency: How to Get Clients, Price Work & Scale",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uuvlqe2R06M",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Consulting (Without Starting an Agency)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TlZLrIkz5E0",
+      "level": 1
+    },
+    {
+      "title": "How to Start an AI Automation Agency With AI Agents (Create Once, Sell Forever)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aha9UH04lFE",
+      "level": 1
+    },
+    {
+      "title": "11 Ads From the 11 Most LBGT-Friendly Brands",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/ads-lbgt-brands",
+      "level": 1
+    },
+    {
+      "title": "The 20 Most-Shared Ads of 2015",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/shared-ads-2015",
+      "level": 1
+    },
+    {
+      "title": "7 Email Newsletters Every Curious Creative Needs to Read",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/email-newsletters-curious-creative-read",
+      "level": 1
+    },
+    {
+      "title": "9 Tips for Making a Great First Impression",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/first-impression-tips",
+      "level": 1
+    },
+    {
+      "title": "What Does It Take to Be a Great Leader?",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/great-leader",
+      "level": 1
+    },
+    {
+      "title": "How to use AI as an accelerator, not a crutch, with freelance engineer Ankur Tyagi [Podcast #186]",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-use-ai-as-an-accelerator-not-a-crutch-with-freelance-engineer-ankur-tyagi-podcast-186/",
+      "level": 1
+    },
+    {
+      "title": "Freelancing 101: How to Start Earning Your Side-income as a Developer",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/freelancing-101/",
+      "level": 1
+    },
+    {
+      "title": "Helping a $1M Cold Email Agency Get to $10M",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AcVvVG3ucP4",
+      "level": 1
+    },
+    {
+      "title": "7 B2C Marketing Examples to Learn From",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/b2c-campaigns-b2b-marketers-learn",
+      "level": 1
+    },
+    {
+      "title": "How to Make Money as a Freelance Developer: Business Tips from an Expert",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/tips-for-making-money-as-a-freelance-developer-39fae6b76972/",
+      "level": 1
+    },
+    {
+      "title": "How I'd Start an AI Marketing Agency in 2026 (For Complete Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ze-IqS-UoFA",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Automation Services in 2026 (Step by Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D34sAzRiZmA",
+      "level": 1
+    },
+    {
+      "title": "How To ACTUALLY Start An AI Automation Agency (Beginners Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q0g7Bl59QbY",
+      "level": 1
+    },
+    {
+      "title": "Start a Profitable GoHighLevel AI Agency in 5 Hours (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RG1vKxKCGgI",
+      "level": 1
+    },
+    {
+      "title": "How To Start An AI Agency In 2026 (For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IgZ50oCbFSw",
+      "level": 1
+    },
+    {
+      "title": "How To Build AI Voice Agents In GoHighLevel (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X8Y6BPE5a-M",
+      "level": 1
+    },
+    {
+      "title": "How to Get AI Agency Clients With One Simple Service (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S5XsHQ_mo1E",
+      "level": 1
+    },
+    {
+      "title": "AI AGENCY 101: How to Price Your Services as a Beginner",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Svjtp4LJKc",
+      "level": 1
+    },
+    {
+      "title": "How to Sign Your First Lead Gen Agency Client With Cold Email in 2025 (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OtXWLQYVZfk",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Services on Fiverr in 2026 (Fiverr Go Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IsyJ04fAFAY",
+      "level": 1
+    },
+    {
+      "title": "31 AI Offers You Can Sell to Local Businesses ($2K-20K)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8pmyt49dUDs",
+      "level": 1
+    },
+    {
+      "title": "How To Make $2500/Wk Selling AI Chatbots To Local Businesses (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2TRqFSBdxqk",
+      "level": 1
+    },
+    {
+      "title": "Sell This AI Chatbot for $500+/Month — Full Build Tutorial.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uQE7_mijg_4",
+      "level": 1
+    },
+    {
+      "title": "How I Build & Sell GoHighLevel AI Chatbots (and how you can too)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1P86BUE2qk8",
+      "level": 1
+    },
+    {
+      "title": "How to Sell GoHighLevel AI Chatbots to Local Businesses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J8-lLv5yZdk",
+      "level": 1
+    },
+    {
+      "title": "Full Voiceflow Tutorial: How To Build AI Chatbots That Sell",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0YKpX9_imKM",
+      "level": 1
+    },
+    {
+      "title": "How To Sell AI Chatbots to Local Businesses (And Make Over 5K Per Month!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4FrJ5kQJskM",
+      "level": 1
+    },
+    {
+      "title": "How To Make Money Building AI Chatbots For Businesses In 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LTBlksTAB2o",
+      "level": 1
+    },
+    {
+      "title": "How to Build and Sell AI Chatbots to UK Businesses Using 1 Tool",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1zE0Nh3Oc2c",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Services on Fiverr (2026 Rules & What You Keep)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qpxTPnKpYL4",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Chatbots to Local Businesses in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-oO_UZOZqes",
+      "level": 1
+    },
+    {
+      "title": "A guide to freelancing in Finland",
+      "type": "Repo",
+      "url": "https://github.com/sam-hosseini/freelancing-in-finland",
+      "level": 1
+    },
+    {
+      "title": "Fiverr Tutorial for Beginners | The Complete Fiverr Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DnetNoirovA",
+      "level": 1
+    },
+    {
+      "title": "How to Write a Business Proposal Step-by-Step with FREE Template",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2j3cKR28r5Q",
+      "level": 1
+    },
+    {
+      "title": "How to Partner with Design Studios on Client Builds: A Freelance Developer's Guide",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/freelance-developer-design-studios/",
+      "level": 1
+    },
+    {
+      "title": "Project Proposal Writing: How to Write A Winning Project Proposal",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jsGBuu88WE0",
+      "level": 1
+    },
+    {
+      "title": "Cold Email FULL COURSE for Agencies & Freelancers (2027, 100% FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uSTGNHGFOAo",
+      "level": 1
+    },
+    {
+      "title": "Upwork Proposals: 8 Golden Rules for Writing Upwork Cover Letters to Get Top-Level Jobs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f4INGRluDAU",
+      "level": 1
+    },
+    {
+      "title": "Starting From ZERO? Do THIS to Get Clients",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7ewQDY8Elys",
+      "level": 1
+    },
+    {
+      "title": "How to Get Paid for Proposals",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/paid-proposals",
+      "level": 1
+    },
+    {
+      "title": "How I Made $500K On Upwork Using AI Automation (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iXkfIS0dJqQ",
+      "level": 1
+    },
+    {
+      "title": "Watch me start & scale an AI Agency in 72 hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J4vlxYiPbfQ",
+      "level": 1
+    },
+    {
+      "title": "The Problem With the Agency Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=psHDnh609vI",
+      "level": 1
+    },
+    {
+      "title": "The 5 Phases of Scaling an AI Agency: $0-100K/Month Roadmap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2-9GpXyduRE",
+      "level": 1
+    },
+    {
+      "title": "I got this cold email today about what I'd teach kids interested in web development and programming. I figured I'd share my full response here in case it helps others: — Learning to create software to",
+      "type": "X",
+      "url": "https://x.com/leerob/status/2120182450416500819",
+      "level": 1
+    },
+    {
+      "title": "Upwork Cover Letter for total BEGINNERS [FULL TEMPLATE!]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5LUX29sr8Ck",
+      "level": 1
+    },
+    {
+      "title": "Upwork Proposal Tutorial for Beginners: The COMPLETE Upwork Cover Letter Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dOVtO9JVLVY",
+      "level": 1
+    },
+    {
+      "title": "FASTEST WAY TO GET CLIENTS IN UPWORK! | Upwork Beginner Guide Philippines",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wkux4hc8bjE",
+      "level": 1
+    },
+    {
+      "title": "How To Use Upwork For Beginners In 2026 (Upwork Tutorial For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AomSFPbUMHQ",
+      "level": 1
+    },
+    {
+      "title": "Claude + Upwork = $7500/Month (Step By Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tp3-8woy808",
+      "level": 1
+    },
+    {
+      "title": "How to Get Unlimited Clients (Free Lead Generation + Email Outreach Method)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6ITyod_JlhI",
+      "level": 1
+    },
+    {
+      "title": "ULTIMATE Upwork Cover Letter Guide (7 Steps from $1.8M Freelancer)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SqNyKuoPs1Q",
+      "level": 1
+    },
+    {
+      "title": "Make Money on Fiverr With Claude AI — Build Websites for Clients Without Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oUU4EYGaS3A",
+      "level": 1
+    },
+    {
+      "title": "How to Get Clients in 2026: The Complete Outreach Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k6KvIidRsFY",
+      "level": 1
+    },
+    {
+      "title": "The Truth Of How To Get Your First Orders On Fiverr (30 DAY RESULTS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C-qVJNrWGAI",
+      "level": 1
+    },
+    {
+      "title": "I Don't Build ANYTHING. Clients Still Pay Me $3,000",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qyFhekdCHfQ",
+      "level": 1
+    },
+    {
+      "title": "Here's How To Get Your First Fiverr Order in 13 Minutes (Just Do This)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u0zgoY0tO54",
+      "level": 1
+    },
+    {
+      "title": "How to Price AI Workflows (Without Losing Clients)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wIcw0T9NhZM",
+      "level": 1
+    },
+    {
+      "title": "How to Sign AI Workflow Clients (With 0 Followers)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_rZAR-s4KIo",
+      "level": 1
+    },
+    {
+      "title": "Are You Managing or Leading Your Clients?",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/leading-clients",
+      "level": 1
+    },
+    {
+      "title": "How to Land Freelance Clients with Small Business Whisperer Luke Ciciliano (Developer Interview) [Podcast #211]",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-land-freelance-clients-with-small-business-whisperer-luke-ciciliano-developer-interview-podcast-211/",
+      "level": 1
+    },
+    {
+      "title": "Live SMMA Client Outreach Via Cold Email",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GxHSpG-Cm1c",
+      "level": 1
+    },
+    {
+      "title": "How I’d get freelance clients (starting from 0)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XG_-wR7AjLY",
+      "level": 1
+    },
+    {
+      "title": "Fiverr Is (Finally) Getting What They Deserve...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=522ZaE22Emc",
+      "level": 1
+    },
+    {
+      "title": "My Favorite Marketing Strategy for Getting Clients in 48 Hours (Free & Proven)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HwO7g5uHHYY",
+      "level": 1
+    },
+    {
+      "title": "70 clients from 100 Cold Outreach in 1 hour of work - Acquidition.COM - Alex Hormozi - 100M LEADS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9yVKNBY-59g",
+      "level": 1
+    },
+    {
+      "title": "Freelance Success | Get Clients Faster as a Freelancer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LUerotguf1Y",
+      "level": 1
+    },
+    {
+      "title": "How Freelancers Find BIG Clients on LinkedIn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d7Ms-a2Z9mY",
+      "level": 1
+    },
+    {
+      "title": "He Sold 100 AI Receptionists to Local Businesses in ONE Month (£399/mo clients)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nfsEyIYU3aU",
+      "level": 1
+    },
+    {
+      "title": "Client Hunting in 2026 | 3 Ways to Find Clients After AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pWgZqbcf25Y",
+      "level": 1
+    },
+    {
+      "title": "TOP 5 Upwork Proposal Tips from an $847,243 Freelancer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BBYNBO6IDn4",
+      "level": 1
+    },
+    {
+      "title": "Get Your First Freelance Client in 7 Days (2027) *THIS WORKS*",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YVIlN7Tzk5s",
+      "level": 1
+    },
+    {
+      "title": "Steal This Cold Outreach Strategy & Make $9K/Month Selling AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XE6VcwCBSqA",
+      "level": 1
+    },
+    {
+      "title": "Upwork Just Got 10x Easier Thanks To Claude Code (Free Agent)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IxUKbs-VF2g",
+      "level": 1
+    },
+    {
+      "title": "How to Start Upwork in 2026 | Upwork 2026 Beginners Guide | Faran Bilal",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q8kQdhzE-as",
+      "level": 1
+    },
+    {
+      "title": "How to Get UNLIMITED Freelance Clients: Cold Outreach Sales Explained!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yPTdkVXuzHk",
+      "level": 1
+    },
+    {
+      "title": "How to Rank Your Fiverr Gig on Page #1 Using ChatGPT (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=owla3m-jHL4",
+      "level": 1
+    },
+    {
+      "title": "Freelancing on LinkedIn: How to Get High Paying Clients (for Beginner and Advanced Freelancers)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fuz58Vk5wZc",
+      "level": 1
+    },
+    {
+      "title": "Upwork Tutorial For Beginners 2026 ($500K Earned, Top 1%)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0CeK5qs0zb0",
+      "level": 1
+    },
+    {
+      "title": "how to get freelance brand scaling clients (with no experience)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AvlD-wV8aCo",
+      "level": 1
+    },
+    {
+      "title": "How to Get Orders on Fiverr [The HIDDEN Formula] 👉 I Cracked the Code!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FeLkN9fhA9g",
+      "level": 1
+    },
+    {
+      "title": "How to Send Cold DMs on Instagram With AI Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u_Vkdbb9kLg",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Fiverr Gig Using AI in 2026 | Full Tutorial اردو / हिंदी",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SklCeAJEoiM",
+      "level": 1
+    },
+    {
+      "title": "How to Get 10 Local SEO Clients Every Month Without Cold Calling",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ExmFQUWbMhU",
+      "level": 1
+    },
+    {
+      "title": "S3: Ep3 | How to Get Direct Clients as a Freelancer (Without Using Upwork)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BMOv96ajJOQ",
+      "level": 1
+    },
+    {
+      "title": "How to get international clients in 3 days (specifically, USA) 🇺🇸",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QojgrkT32pY",
+      "level": 1
+    },
+    {
+      "title": "How I Send 3,000+ Cold Emails Every Day Using Instantly AI (Full Setup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kDt9J3oinVs",
+      "level": 1
+    },
+    {
+      "title": "How to Get Freelancing Clients?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_6zYyCzg-B4",
+      "level": 1
+    },
+    {
+      "title": "How to MAKE Money with Data Entry on Fiverr (AI Secrets 🤫)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wu8JB9pg2t4",
+      "level": 1
+    },
+    {
+      "title": "How to Start an AI Consulting Business & Get Clients | AI Business Summit w/ Nehemiah Davis",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Tt2wjv8hio",
+      "level": 1
+    },
+    {
+      "title": "How to Become an AI CONSULTANT Full Walkthrough (& get your first clients)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8CreHb-P0mU",
+      "level": 1
+    },
+    {
+      "title": "How to write winning bid proposal freelancer.com sinhala 2023/freelancing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oQ30QCK0xxs",
+      "level": 1
+    },
+    {
+      "title": "Upwork MCP Full Tutorial - Automate Your Entire Freelance Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v_wjvQv27Ps",
+      "level": 1
+    },
+    {
+      "title": "7 AI Videos You Can Sell on Fiverr Right Now (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DU7oiptm3uc",
+      "level": 1
+    },
+    {
+      "title": "How To Start Freelancing In 2026 Using AI! (Complete Roadmap)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cYi4g2zFKXw",
+      "level": 1
+    },
+    {
+      "title": "4 Key Points For Selling Marketing Automation to a Client",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/selling-marketing-automation-client",
+      "level": 1
+    },
+    {
+      "title": "5 Fiverr Gigs Using AI to Earn Money Quickly (No Experience Required)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-XVPW6IYltA",
+      "level": 1
+    },
+    {
+      "title": "How I Earned $100K+ on Upwork Using AI (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EmixKoL-xkg",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel Tutorial for Beginners 2026 (Get Your First Client, No Cold Calling)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LHgEUdWl9Tg",
+      "level": 1
+    },
+    {
+      "title": "steal my exact $19k/mo SMMA client onboarding process (step-by-step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n7Bl36lYz1g",
+      "level": 1
+    },
+    {
+      "title": "How To Get More Freelance Clients in 2025 (Beginners Guide to Freelancing)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L9J2bPW0LKQ",
+      "level": 1
+    },
+    {
+      "title": "How I Created an AI Skincare Ad for an Upwork Client (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1O8lbB01-nU",
+      "level": 1
+    },
+    {
+      "title": "How to Automate Fiverr Gigs with Muse AI (Full Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v55xzV-Tyt8",
+      "level": 1
+    },
+    {
+      "title": "I Built an AI Tool to Apply for Upwork Jobs Faster (Step by Step) @marivicsteppedaily",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yZXlg6gb-io",
+      "level": 1
+    },
+    {
+      "title": "How to Get Your First Upwork Client in 2026 Using AI (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DgE4iNa7kxk",
+      "level": 1
+    },
+    {
+      "title": "How to Get Your First Client on Upwork with AI in 2026 (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FolKYoyCCbg",
+      "level": 1
+    },
+    {
+      "title": "Write a Freelance Proposal with AI in 15 Minutes (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P3HGTKLAEyw",
+      "level": 1
+    },
+    {
+      "title": "How I Use Claude For Cold Outreach (B2B Sales)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QoiFASDh8J8",
+      "level": 1
+    },
+    {
+      "title": "Selling AI Receptionists To Local Businesses With Cold Calls ($5k Per)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Krnsw9WZtRA",
+      "level": 1
+    },
+    {
+      "title": "Freelance Proposals, Contracts & Terms",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ElPu0_HTdOg",
+      "level": 1
+    },
+    {
+      "title": "Alex Hormozi SECRETS for Scaling an Agency to $100k/mo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QxpFwFFUGDk",
+      "level": 1
+    },
+    {
+      "title": "Freelance Proposal: How to Write a Proposal for Freelance Work",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gXunX2sshN0",
+      "level": 1
+    },
+    {
+      "title": "2021 Freelancer Proposal Writing Guide from Top Rated Plus Freelancer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KebP1-bAaQY",
+      "level": 1
+    },
+    {
+      "title": "Cold Outreach with Claude (AI Agent Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t09iHXRvcxs",
+      "level": 1
+    },
+    {
+      "title": "Cold Email Marketing for Agencies (FULL GUIDE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VIuFO90q_Qk",
+      "level": 1
+    },
+    {
+      "title": "How to Write a Freelance Proposal That Wins",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f87gJAl9j4Q",
+      "level": 1
+    },
+    {
+      "title": "The BEST Way To Do Cold Outreach With AI (57% Reply Rate)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ajqub1jgsVM",
+      "level": 1
+    },
+    {
+      "title": "Why Most Ecom Agencies Fail at Cold Email (And How This One Won)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HGY84BjVB6g",
+      "level": 1
+    },
+    {
+      "title": "How to Build & Sell AI Automations: Ultimate Beginner’s Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5TxSqvPbnWw",
+      "level": 1
+    },
+    {
+      "title": "How to Build a $10M Solo AI Business (Zero Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w-XPlC3a2oI",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Personal Brand (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ch4Sl0POBhU",
+      "level": 1
+    },
+    {
+      "title": "How I'd Make $12,373/Mo as an AI Consultant in 2027 (Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=25KVZUg56_s",
+      "level": 1
+    },
+    {
+      "title": "9 Reasons Your Email Newsletter Open Rates Are Plummeting",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/9-reasons-email-newsletter-open-rates-plummeting",
+      "level": 1
+    },
+    {
+      "title": "I’ve Built 500 AI Workflows, This is What Businesses Want in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y3PcRp5RFzk",
+      "level": 1
+    },
+    {
+      "title": "Build a Customer Support Chatbot in 5 Minutes (No Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dn27M2vAc1Y",
+      "level": 1
+    },
+    {
+      "title": "Sell AI Automation to Local Businesses (Beginner Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iUNzRKOC25w",
+      "level": 1
+    },
+    {
+      "title": "Get Started with Voiceflow (Beginner Tutorial 2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OV1EX7d3fbY",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Profitable Personal Brand (In Just 30 Days)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dn7x0Sr2IhY",
+      "level": 1
+    },
+    {
+      "title": "The Best LinkedIn Growth Strategy For 2025 (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zBlvV0W4bDc",
+      "level": 1
+    },
+    {
+      "title": "How To Build an AI Chatbot For Your Website in 2024 - Botpress Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jb0qkNEhTRA",
+      "level": 1
+    },
+    {
+      "title": "The 9 Traits of Highly Effective Copywriters",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/traits-effective-copywriters",
+      "level": 1
+    },
+    {
+      "title": "The 6 Key Traits of Highly Effective Account Managers",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/traits-account-managers",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel AI Super Agents Full Tutorial (Beginner to Pro)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lJt5xm6qAHo",
+      "level": 1
+    },
+    {
+      "title": "The AI Business I'd Start in 2027 With $0",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A7vPE_5yWxE",
+      "level": 1
+    },
+    {
+      "title": "4 Claude Systems That Sell For $3000+ Right Now (With PROOF)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BQJRLZ2q_Ns",
+      "level": 1
+    },
+    {
+      "title": "Using Botpress To Build Custom Trained AI ChatBots (2023 Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tH3oBYzArfw",
+      "level": 1
+    },
+    {
+      "title": "🎯 How to build a complete AI automation business (without experience or capital) ‼️",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YWXggLaqRuU",
+      "level": 1
+    },
+    {
+      "title": "6 Ways Agencies Can Generate More Leads",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/ways-agencies-generate-more-leads",
+      "level": 1
+    },
+    {
+      "title": "The TRUTH About Selling AI Automations to Businesses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SAerRtQLD0I",
+      "level": 1
+    },
+    {
+      "title": "Sell These 5 Most In Demand AI Automations in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tgjYMym_0-c",
+      "level": 1
+    },
+    {
+      "title": "I Gave Claude 100 Real Freelance Jobs (It Earned $12,564)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T8IReVFl-lM",
+      "level": 1
+    },
+    {
+      "title": "the best ai automation to sell first (5-10x more money)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZLDYIDTYn3k",
+      "level": 1
+    },
+    {
+      "title": "FREE AI Chatbot Builder! How to Use Botpress Chatbot Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1EVE2jlFgOc",
+      "level": 1
+    },
+    {
+      "title": "Building AI Chatbots using Voiceflow | STEP BY STEP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HKn3IgmhZ_k",
+      "level": 1
+    },
+    {
+      "title": "Master the NEW Voiceflow V4 in 2 Hours: Complete Beginner's Guide for 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6ucYHV6WyRg",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel Agent Studio Tutorial Build Your AI Workforce",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FMsWzyIK7s0",
+      "level": 1
+    },
+    {
+      "title": "Building a $2,000 AI Chatbot for Real Estate Full Voiceflow Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DFyVP7JRqic",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate GoHighLevel AI Agent Studio Tutorial (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j3PYg9-fTWA",
+      "level": 1
+    },
+    {
+      "title": "How to Make $80k per Month as an AI Consultant: Grant Cardone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lq0al4uvp1A",
+      "level": 1
+    },
+    {
+      "title": "Developer Freelancing Basics – How to Earn At Least $500 in Side Income Each Month",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/developer-freelancing-basics/",
+      "level": 1
+    },
+    {
+      "title": "How to Build AI Chatbots: Full Guide from Beginner to Pro (Latest Update)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SWP3k-24jT4",
+      "level": 1
+    },
+    {
+      "title": "How to Integrate Your Online and Offline Efforts with Call Tracking",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/call-tracking-integration-improve-campaign-results",
+      "level": 1
+    },
+    {
+      "title": "n8n-ai-automations",
+      "type": "Repo",
+      "url": "https://github.com/lucaswalter/n8n-ai-automations",
+      "level": 1
+    },
+    {
+      "title": "How to Build Your Personal Brand as a Freelance Developer",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/branding-for-developer-freelancers/",
+      "level": 1
+    },
+    {
+      "title": "NEW GoHighLevel Pricing: Plans, Usage, & AI Employees Explained (My Costs)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a64esItGLK8",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel AI Agents: Beginner’s Guide (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ETmrbSK0pJ4",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Automation to Local Businesses (Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CDVbVmBQVyc",
+      "level": 1
+    },
+    {
+      "title": "NEW GoHighLevel Managed Agents Tutorial for Beginners (Build & Sell AI Employees)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ej3kHlcuGm0",
+      "level": 1
+    },
+    {
+      "title": "Don't Sell AI Automations Before You Watch THIS Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HMo8ixMd4ts",
+      "level": 1
+    },
+    {
+      "title": "I Stopped Selling GoHighLevel Voice AI Agent, and Did This Instead",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tSCQ8HTiCsg",
+      "level": 1
+    },
+    {
+      "title": "The TRUTH About Selling \"AI Receptionists\" to Businesses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VOY-37c6jVE",
+      "level": 1
+    },
+    {
+      "title": "Stop Selling \"AI Automations\", Sell THIS Instead (With PROOF)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HeJnjVrerUA",
+      "level": 1
+    },
+    {
+      "title": "From Zero to $10K/Month in AI Consulting in 90 Days",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eTSqLF8heZA",
+      "level": 1
+    },
+    {
+      "title": "How I Built a $300k Per Year (profit) AI Consulting Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mqgKqDwkn3o",
+      "level": 1
+    },
+    {
+      "title": "What Nobody Tells You About Selling AI Automations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I1NSFLOBQvc",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel’s NEW AI Managed Agents Are INSANE… Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1THKlo77PK0",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel AI Agent Setup 2026: Build It Once, Sell It to Every Local Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7oQhc0sM5vU",
+      "level": 1
+    },
+    {
+      "title": "I Built an AI That Builds ANY AI Agent in GoHighLevel",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fwPj7LVP_kU",
+      "level": 1
+    },
+    {
+      "title": "How to Use GoHighLevel in 2026 (Complete AI Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KPNEpy97pPA",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel AI Agent Tutorial 2027 — Full Agent Studio Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q7tToylmrLY",
+      "level": 1
+    },
+    {
+      "title": "How I’d Build a $500K AI Consulting Business From Scratch (again)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8Dxn3HTHYYM",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel Voice AI Tutorial 2026 — Complete Setup Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aSpzRqam9rU",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel AI Studio Tutorial 2026 | GAME-CHANGER!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cLRpVyLij-o",
+      "level": 1
+    },
+    {
+      "title": "This Ultimate WhiteLabel Tool for AI Agencies: ChatDash Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BUX_jqeEJCI",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel Voice AI Flow Builder: The New Way to Build AI Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7P9m_KBwMVk",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel AI Agent Tutorial 2026 | Build Your First AI Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KqZ8ycVCOes",
+      "level": 1
+    },
+    {
+      "title": "GoHighLevel AI Tutorial 2027 | All 7 Main AI Tools in One Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aUBVy5MUUY4",
+      "level": 1
+    },
+    {
+      "title": "What to Charge as a Freelance Developer – and Why You Should Avoid Being the Cheapest",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/what-to-charge-as-a-freelance-developer-dont-be-the-cheapest/",
+      "level": 1
+    },
+    {
+      "title": "You’re probably calculating freelance rates all wrong — so follow this strategy instead",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/youre-probably-calculating-freelance-rates-all-wrong-so-follow-this-strategy-instead-a5c738e51f70/",
+      "level": 1
+    },
+    {
+      "title": "What to charge as a freelancer: does value-based pricing live up to the hype?",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/what-to-charge-as-a-freelancer-does-value-based-pricing-live-up-to-the-hype-1af1d4d88ef7/",
+      "level": 1
+    },
+    {
+      "title": "10 Types of Sales Enablement Content You Should Be Creating",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/sales-enablement-content",
+      "level": 1
+    },
+    {
+      "title": "Stop Selling AI Automation in 2027. Sell This Instead ($297/Mo)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uSvDR4rbEek",
+      "level": 1
+    },
+    {
+      "title": "Don't Sell AI Workflows, Sell AI Audits (Massive Opportunity)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HPGSE4LXaQA",
+      "level": 1
+    },
+    {
+      "title": "How to Create a LinkedIn Sponsored Update Campaign to Increase Your Reach",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/agency/linkedin-sponsored-update-campaign",
+      "level": 1
+    },
+    {
+      "title": "How Jessica Chan went from photography student to successful freelancer and content creator (Podcast)",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-jessica-chan-codercoder-went-from-photography-degree-to-prolific-content-creator-and-successful-freelancer/",
+      "level": 1
+    },
+    {
+      "title": "How McKinsey Plans to Survive AI (and Reinvent Consulting)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hSpem_oGAf0",
+      "level": 1
+    },
+    {
+      "title": "How I'd Become an AI Consultant If I Had To Start Over (2 Paths)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VzOYty0siaM",
+      "level": 1
+    },
+    {
+      "title": "Start A Consulting Business From Scratch (Full Plan)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S9JIDHRS1nA",
+      "level": 1
+    },
+    {
+      "title": "HOW TO PROPERLY INVOICE CLIENTS!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aqqX19t1u90",
+      "level": 1
+    },
+    {
+      "title": "The Only Contract template you need for your Services Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FiLsKsIM2LM",
+      "level": 1
+    },
+    {
+      "title": "how to send contracts & invoices as a freelancer (+ a contract checklist & 6 free tools!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QTeokgrR--o",
+      "level": 1
+    },
+    {
+      "title": "The Four Key AI Consulting Basics (Full Framework)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ozp3k4qzmHo",
+      "level": 1
+    },
+    {
+      "title": "How I Would Start AI Consulting in 2026 (If I could start over)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bMmlCPLDk1c",
+      "level": 1
+    },
+    {
+      "title": "Will AI Replace Management Consultants? | Accenture, McKinsey, BCG & Bain",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1z72ReNXtyc",
+      "level": 1
+    },
+    {
+      "title": "The ULTIMATE AI Consulting Course For Beginners (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5aZZNskTsx0",
+      "level": 1
+    },
+    {
+      "title": "How To Set Up Contracts + Invoices As A Freelancer | Ep5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eaoq8_fkFRQ",
+      "level": 1
+    },
+    {
+      "title": "I Was Wrong About AI Consulting (what I learned)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=INlCLmWlojY",
+      "level": 1
+    },
+    {
+      "title": "How to Build an AI Consulting Business - FULL COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=idO9lnovxYw",
+      "level": 1
+    },
+    {
+      "title": "We Tried Building an AI Consulting Business in 6 Days!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CgwnMjUi290",
+      "level": 1
+    },
+    {
+      "title": "Basics of Freelance Invoicing, Brand Deal Contracts & Team Management",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VrzABlm4Q5s",
+      "level": 1
+    },
+    {
+      "title": "How to Create the Perfect Freelancing Contract | Freelance Contracts Explained | By Pari Jain",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NoBxHwqF3GQ",
+      "level": 1
+    },
+    {
+      "title": "How To Start A 1-Person AI Consulting Business (Full Step-By-Step Blueprint)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KR9O1tNb_mk",
+      "level": 1
+    },
+    {
+      "title": "I Started an AI Consulting Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AWepcG3Dluk",
+      "level": 1
+    },
+    {
+      "title": "Become An AI Certified Consultant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cFUuCG-SQQ4",
+      "level": 1
+    },
+    {
+      "title": "The 4 Things Consultants Should Sell in the AI Era",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3HsBya0vo_Q",
+      "level": 1
+    },
+    {
+      "title": "Why Engineers Should Consider AI Consulting (And How to Start)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nyNQtkiW-ME",
+      "level": 1
+    },
+    {
+      "title": "How to Launch (and Not Screw Up) Your AI Consulting Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=drbwfZkl9ig",
+      "level": 1
+    },
+    {
+      "title": "How to Automate a Web Consulting Project from Start to Finish",
+      "type": "Article",
+      "url": "https://zapier.com/blog/how-automate-web-consulting-project-start-finish/",
+      "level": 1
+    },
+    {
+      "title": "How Working as an Independent Contractor Can Help You Start Your Own Freelance Dev Business",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/working-as-independent-contractor-can-help-start-freelance-business/",
+      "level": 1
+    },
+    {
+      "title": "\"AI Consulting\" Is The Worst Business Model Yet",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iGK_37CABv4",
+      "level": 1
+    },
+    {
+      "title": "The Truth About Starting an AI Consulting Business (Don't Start Without This)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fLS92giCjfk",
+      "level": 1
+    },
+    {
+      "title": "Project: Build a 3-tool local agent loop",
+      "type": "Docs",
+      "url": "https://modelcontextprotocol.io/quickstart/server",
+      "level": 1
+    },
+    {
+      "title": "Project: Autonomous research-to-PR pipeline",
+      "type": "Docs",
+      "url": "https://modelcontextprotocol.io/examples",
+      "level": 1
+    },
+    {
+      "title": "How I went from $100-an-hour programming to $X0,000-a-week consulting",
+      "type": "Article",
+      "url": "https://training.kalzumeus.com/newsletters/archive/consulting_1",
+      "level": 1
+    },
+    {
+      "title": "Show HN: Software Freelancers Contract Template",
+      "type": "Article",
+      "url": "https://sopimusgeneraattori.ohjelmistofriikit.fi/?lang=en",
+      "level": 1
+    },
+    {
+      "title": "Show HN: I've build a stupidly simple invoicing for freelancers and contractors",
+      "type": "Tool",
+      "url": "https://onigiri.one/",
+      "level": 1
+    },
+    {
+      "title": "This AI Voice Chatbot Learns Your Website and Talks to Customers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lOMtD84-boE",
+      "author": "FastBots"
+    },
+    {
+      "title": "Build a Superchat AI Agent for Your Website (2026 n8n Chatbot Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T4LNxjvaACA",
+      "author": "Krystian Wojtarowicz AI"
+    },
+    {
+      "title": "Building an AI Agent for Customer Support in n8n (Day 7 of 30-Day AI Automation Challenge)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jX8k42jOc3M",
+      "author": "Olalekan Adeeko"
+    },
+    {
+      "title": "AI Chatbot Agency, How to Start One in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J5Pk3CYsIso",
+      "author": "DM Champ"
+    },
+    {
+      "title": "How to Build Your First AI Customer Support Chatbot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CgEa2Pd4AG8",
+      "author": "Caleb King"
+    },
+    {
+      "title": "Build an AI agent for customer service | SendSeven Academy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cLiS3-tRvy8",
+      "author": "SendSeven"
+    },
+    {
+      "title": "Chatbase Tutorial: How to Build an AI Customer Support Chatbot for E-commerce",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hG7ivnjsv2k",
+      "author": "Chatbase"
+    },
+    {
+      "title": "AI Chatbot & Customer Support Business (Full Audiobook) | AI Chatbot Business for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pw7uSqAsDRM",
+      "author": "Seattle Business Institute"
+    },
+    {
+      "title": "Day 14: Building Intelligent AI Chatbots with Python & Generative AI | Complete Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wGGT-zcwUBY",
+      "author": "Nexiform technologies"
+    },
+    {
+      "title": "AI Chatbot Business, How to Start One in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HB-GIAHtkTs",
+      "author": "DM Champ"
+    },
+    {
+      "title": "The ULTIMATE GoHighLevel AI Chatbot Tutorial (Fully Updated)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IFqkrIgZE84",
+      "author": "GHL Wizard"
+    },
+    {
+      "title": "Verbox Tutorial: Build & Deploy an AI Customer Support Chatbot (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=25_CKwLI8CU",
+      "author": "bufahad"
+    },
+    {
+      "title": "Create AI Chatbots for Local Businesses (Even If You're a Beginner)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OJPK81VmjiE",
+      "author": "Jason Wardrop"
+    },
+    {
+      "title": "How to Build an AI Chatbot for Customer Service",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hjbVmXTQltQ",
+      "author": "Jason West"
+    },
+    {
+      "title": "RAG Explained with a Real Project | Build an AI Customer Support Chatbot | FDE Full Course #11",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9oeF1Uckuxo",
+      "author": "Coder Army"
+    },
+    {
+      "title": "Build an AI Customer Support Chatbot with n8n (OpenAI + Google Sheets + Telegram)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gw2t4ZANR_M",
+      "author": "Automation_with_Adeel"
+    },
+    {
+      "title": "Let's build and deploy an AI powered customer care chatbot builder with Next JS | ScaleKit | ZenRows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yXpdhWRKWyI",
+      "author": "Becodemy"
+    },
+    {
+      "title": "22. End-to-End Customer Support AI Chatbot Project Using LangChain",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zJ3SOEPsnQM",
+      "author": "learn by doing it"
+    },
+    {
+      "title": "Hermes Agent Tutorial - Build a Real AI Customer Service System 🤖",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iDxBhPWF2RY",
+      "author": "Python Simplified"
+    },
+    {
+      "title": "n8n Complete Course (Beginner to Advanced) | Website AI Bot Automation Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NfI5uaswzfc",
+      "author": "Manish Digital Academy"
+    },
+    {
+      "title": "How to Build an AI Customer Support Chatbot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gLXvJpsk3ac",
+      "author": "Workflow Wins"
+    },
+    {
+      "title": "Tutorial 3- Live Build Agentic AI Chatbot Using LangGraph",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HCSPIH3I-vc",
+      "author": "Krish Naik"
+    },
+    {
+      "title": "Build a WhatsApp AI Agent for Adidas Customer Support Chatbot (n8n Tutorial) | 100% FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EoCdf-CKEHk",
+      "author": "AI with Hassan"
+    },
+    {
+      "title": "How to Build a Grok 4.5 AI Customer Support Chatbot for Facebook, WhatsApp & Instagram",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cpo1jKsimKo",
+      "author": "Chatic 💬 Media"
+    },
+    {
+      "title": "How To Build An AI Customer Support Agent with n8n (free template)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cEpbSVkt_Qc",
+      "author": "Bart Slodyczka"
+    },
+    {
+      "title": "Build an AI Customer Support Chatbot Anyone Can Embed 🔥 | Next.js + MongoDB + Scalekit + Vercel",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KsfYsgmlOe0",
+      "author": "VIRTUAL CODE"
+    },
+    {
+      "title": "How to Create an AI Chatbot in Intercom (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WOfMT04dBLU",
+      "author": "Tutorial Made Easy"
+    },
+    {
+      "title": "How to Use Grok Bot for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G6AwOYT-Gbw",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Free AI CRM: Organize Your Customer Pipeline and Stop Losing Sales",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8yr0C0m5Ixs",
+      "author": "Start a Business With Me"
+    },
+    {
+      "title": "AI Agents Explained: A Comprehensive Guide for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hLJTcVHW8_I",
+      "author": "AI Alfie"
+    },
+    {
+      "title": "How to Add an AI Sales Assistant to Your WordPress Website",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cYglZoTtXuw",
+      "author": "MORV_ai"
+    },
+    {
+      "title": "Cratio Help: Set Up an AI WhatsApp Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nya-_6wlF_k",
+      "author": "Cratio CRM"
+    },
+    {
+      "title": "Conversational AI: Sales and Customer Service Chatbot Use Cases for Small and Medium Sized Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ToH3Bo6s1Vk",
+      "author": "Nearform"
+    },
+    {
+      "title": "AI for Sales (Complete 2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PeLIweOFXTM",
+      "author": "Tech Sales With Higher Levels"
+    },
+    {
+      "title": "How to Make an AI Customer Support Phone Line in 3 Minutes (w/ Knowledge Base)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8K1z-5-74w8",
+      "author": "Liam Ottley"
+    },
+    {
+      "title": "I Built a 24/7 Customer Support AI Agent Using Grok Bot in 19 Minutes (Step by Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bUALqTpUze0",
+      "author": "Build Great Products"
+    },
+    {
+      "title": "How to Build AI Agent with ChatGPT (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zE2MJ3_muNQ",
+      "author": "AI Master"
+    },
+    {
+      "title": "WhatsApp AI Automation for Business | AI Agents, Customer Support & Sales Growth Explained !",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ft9tGT0CMOI",
+      "author": "Digital Seller Academy"
+    },
+    {
+      "title": "Shopify Tutorial: How To Automate Customer Support with an AI Sales Agent using Tidio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P4j2vx5Dh4M",
+      "author": "Shopify Success"
+    },
+    {
+      "title": "How AI Turns Customer Reviews Into More Sales and Happier Customers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ByTMRKp6qvE",
+      "author": "Yevhenii | Ai Business Automation"
+    },
+    {
+      "title": "Make.com AI Agent Tutorial – Build a No-Code Assistant That Works 24/7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wwhFP30uGmE",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "How to Use Jotform's AI Agents for Sales",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xwU_TmA66nc",
+      "author": "Jotform AI Agents"
+    },
+    {
+      "title": "CallFluent AI - Automate All Your Sales & Support Calls Using AI-Powered Phone Call Voice Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6GLa0m10zIw",
+      "author": "CallFluent AI"
+    },
+    {
+      "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5tigibIvyFo",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "How HubSpot’s AI tools boost Marketing, Sales and Service [INBOUND 2023]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=koP-wX_ErYg",
+      "author": "HubSpot"
+    },
+    {
+      "title": "AI Customer Support and Sales Assistant Demo plus Google Calendar Booking",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9sJoXvWU1eQ",
+      "author": "Emmanuel Erim"
+    },
+    {
+      "title": "How to Use AI for Sales Role-Play Practice",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qaI0mWjktk0",
+      "author": "The Act 1st Show"
+    },
+    {
+      "title": "3 Smart Ways to Use AI in Customer Service and Sales",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t4zNGrCwHHU",
+      "author": "Text"
+    },
+    {
+      "title": "Why AI Sales Automation Fails (And How Intent Fixes It)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xY0Cq9QzBus",
+      "author": "Smart Business AI and Finance Tips"
+    },
+    {
+      "title": "How to Set Up Claude for Small Business (AI Automation Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e8Ywi7AprYw",
+      "author": "AI Master"
+    },
+    {
+      "title": "AI Customer Support and Sales Assistant Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o4AbHsXPqmQ",
+      "author": "Emmanuel Erim"
+    },
+    {
+      "title": "Haleria AI Sales & Support | Complete Shopify WhatsApp Automation & AI Chatbot Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XORxg-W2yC4",
+      "author": "Haleria AI Sales and Support"
+    },
+    {
+      "title": "Make.com AI Agent Tutorial — Build Your First Agent in 20 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3L48KfOrIo8",
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "TailorTalk: Build a Hyper Custom Fully Automated AI Sales Agent (Complete Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZL7FrlM3YXY",
+      "author": "TailorTalk"
+    },
+    {
+      "title": "Build a WhatsApp AI Agent for Automated Sales & Support",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Oszn2u3Tz4k",
+      "author": "Pabbly"
+    },
+    {
+      "title": "Boost Sales with AI-Driven CRM Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WjS95os2qGQ",
+      "author": "Apex AI Systems"
+    },
+    {
+      "title": "Orchestration Building Blocks Steps",
+      "type": "Course",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/orchestrator-basics/build-a-simple-orchestration",
+      "author": "Salesforce",
+      "level": 2
+    },
+    {
+      "title": "Using Fin Attributes in workflows, reports, and the inbox | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/12397045-using-fin-attributes-in-workflows-reports-and-the-inbox",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Workflow recipe: Managing your escalation queue - Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408821995290-Workflow-recipe-Managing-your-escalation-queue",
+      "author": "Zendesk",
+      "level": 2
+    },
+    {
+      "title": "Workflow: Route tickets to groups based on support address - Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408823834394-Workflow-Route-tickets-to-groups-based-on-support-address",
+      "author": "Zendesk",
+      "level": 1
+    },
+    {
+      "title": "Automate Case Management for Faster Service Outcomes",
+      "type": "Docs",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/service_lex/service_lex_case_manage",
+      "author": "Salesforce",
+      "level": 2
+    },
+    {
+      "title": "Manage and troubleshoot assignment Workflows | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/11961281-manage-and-troubleshoot-assignment-workflows",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Manage Fin AI Agent's escalation guidance and rules | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/12396892-manage-fin-ai-agent-s-escalation-guidance-and-rules",
+      "author": "Intercom",
+      "level": 3
+    },
+    {
+      "title": "Creating Effective Case Escalation Rules in Salesforce",
+      "type": "Course",
+      "url": "https://trailhead.salesforce.com/content/learn/projects/create-a-process-for-managing-support-cases/create-an-escalation-rule",
+      "author": "Salesforce",
+      "level": 3
+    },
+    {
+      "title": "Workflow: Auto-assigning tickets to a specific agent or group - Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/7384207242778-Workflow-Auto-assigning-tickets-to-a-specific-agent-or-group",
+      "author": "Zendesk",
+      "level": 2
+    },
+    {
+      "title": "How to set up email workflows | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/12819765-how-to-set-up-email-workflows",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Hand off a conversation based on timezone | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/10531344-hand-off-a-conversation-based-on-timezone",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Choosing a routing method for automatically triaged tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4973607684506-Choosing-a-routing-method-for-automatically-triaged-tickets",
+      "author": "Zendesk",
+      "level": 2
+    },
+    {
+      "title": "Hand over Fin AI Agent conversations to another support tool | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/7995955-hand-over-fin-ai-agent-conversations-to-another-support-tool",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Route conversations to a team inbox | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/11868425-route-conversations-to-a-team-inbox",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Route conversations based on team capacity | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/8257517-route-conversations-based-on-team-capacity",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "How to auto reassign conversations from unresponsive teammates | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/11793789-how-to-auto-reassign-conversations-from-unresponsive-teammates",
+      "author": "Intercom",
+      "level": 2
+    }
+  ]
+}

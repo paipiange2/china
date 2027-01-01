@@ -1,0 +1,4132 @@
+{
+  "skill": "HR, Recruiting & People Ops",
+  "resources": [
+    {
+      "title": "Enhance nonprofit volunteer management with Microsoft Copilot - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-nonprofit-volunteer-management-microsoft-copilot/",
+      "level": 1
+    },
+    {
+      "title": "Work Smarter With Copilot Prompts For Human Resources Professionals - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/work-smarter-copilot-hr/",
+      "level": 1
+    },
+    {
+      "title": "Hiring-Radar",
+      "type": "Repo",
+      "url": "https://github.com/simonlin1212/Hiring-Radar",
+      "level": 1,
+      "author": "simonlin1212"
+    },
+    {
+      "title": "graviola-skills",
+      "type": "Repo",
+      "url": "https://github.com/heuv-technologies/graviola-skills",
+      "level": 1,
+      "author": "heuv-technologies"
+    },
+    {
+      "title": "LinkedIn-Skills-360",
+      "type": "Repo",
+      "url": "https://github.com/voyager67/LinkedIn-Skills-360",
+      "level": 1,
+      "author": "voyager67"
+    },
+    {
+      "title": "recruiter-plugin",
+      "type": "Repo",
+      "url": "https://github.com/andrew-shwetzer/recruiter-plugin",
+      "level": 1,
+      "author": "andrew-shwetzer"
+    },
+    {
+      "title": "Recrify",
+      "type": "Repo",
+      "url": "https://github.com/darshankerkar/Recrify",
+      "level": 1,
+      "author": "darshankerkar"
+    },
+    {
+      "title": "Recruitify",
+      "type": "Repo",
+      "url": "https://github.com/priyam-03/Recruitify",
+      "level": 1,
+      "author": "priyam-03"
+    },
+    {
+      "title": "Eazyrecruit-docs",
+      "type": "Repo",
+      "url": "https://github.com/yogeshrawal2/Eazyrecruit-docs",
+      "level": 1,
+      "author": "yogeshrawal2"
+    },
+    {
+      "title": "Implementing AIRM: a new AI recruiting model for the Saudi Arabia labour market",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s13731-023-00324-w.pdf",
+      "level": 1,
+      "author": "Monirah Ali Aleisa"
+    },
+    {
+      "title": "Does AI Debias Recruitment? Race, Gender, and AI’s “Eradication of Difference”",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s13347-022-00543-1.pdf",
+      "level": 1,
+      "author": "Eleanor Drage"
+    },
+    {
+      "title": "Examining the assumptions of AI hiring assessments and their impact on job seekers’ autonomy over self-representation",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00146-023-01783-1.pdf",
+      "level": 1,
+      "author": "Evgeni Aizenberg"
+    },
+    {
+      "title": "Can I show my skills? Affective responses to artificial intelligence in the recruitment process",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11846-021-00514-4.pdf",
+      "level": 1,
+      "author": "Alina Köchling"
+    },
+    {
+      "title": "AI-powered-hiring-system-using-FastAPI--NLP--and-resume-matching-with-intelligent-candidate-ranking",
+      "type": "Repo",
+      "url": "https://github.com/Allankw-dev/AI-powered-hiring-system-using-FastAPI--NLP--and-resume-matching-with-intelligent-candidate-ranking",
+      "level": 2,
+      "author": "Allankw-dev"
+    },
+    {
+      "title": "AI-Recruitment-Agent",
+      "type": "Repo",
+      "url": "https://github.com/Ancastal/AI-Recruitment-Agent",
+      "level": 2,
+      "author": "Ancastal"
+    },
+    {
+      "title": "Applying XAI to an AI-based system for candidate management to mitigate bias and discrimination in hiring",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s12525-022-00600-9.pdf",
+      "level": 2,
+      "author": "Lennart Hofeditz"
+    },
+    {
+      "title": "ai-native-hiring-guide",
+      "type": "Repo",
+      "url": "https://github.com/vorojar/ai-native-hiring-guide",
+      "level": 3,
+      "author": "vorojar"
+    },
+    {
+      "title": "ai-resume-screening-system",
+      "type": "Repo",
+      "url": "https://github.com/312323205202/ai-resume-screening-system",
+      "level": 3,
+      "author": "312323205202"
+    },
+    {
+      "title": "ai-recruiter-claude",
+      "type": "Repo",
+      "url": "https://github.com/zubair-trabzada/ai-recruiter-claude",
+      "level": 3,
+      "author": "zubair-trabzada"
+    },
+    {
+      "title": "boss-hiring-v2",
+      "type": "Repo",
+      "url": "https://github.com/fongfongfongwong/boss-hiring-v2",
+      "level": 3,
+      "author": "fongfongfongwong"
+    },
+    {
+      "title": "Workplace-Stress-Prediction-Using-Wearables-and-Survey-Data",
+      "type": "Repo",
+      "url": "https://github.com/Okes2024/Workplace-Stress-Prediction-Using-Wearables-and-Survey-Data",
+      "level": 3,
+      "author": "Okes2024"
+    },
+    {
+      "title": "AI-based-Resume-Screening-for-Cultural-Fit",
+      "type": "Repo",
+      "url": "https://github.com/Okes2024/AI-based-Resume-Screening-for-Cultural-Fit",
+      "level": 3,
+      "author": "Okes2024"
+    },
+    {
+      "title": "Hiring value of skill signals in occupations with different automation risks: evidence from a survey experiment in Germany",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s12651-026-00433-5.pdf",
+      "level": 3,
+      "author": "Benjamin Schimke"
+    },
+    {
+      "title": "Exploring perceptions of Indian graduates on the effectiveness of artificial intelligence in higher education campus hiring",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s44163-025-00526-z.pdf",
+      "level": 3,
+      "author": "Aaradhana Rukadikar"
+    },
+    {
+      "title": "Addressing intersectional bias in AI recruitment using HITHIRE model: a fair, ethical, green AI and transparent hiring solution for Saudi Arabia’s diverse workforce in line with vision 2030",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s43681-025-00844-z.pdf",
+      "level": 3,
+      "author": "Elham Albaroudi"
+    },
+    {
+      "title": "Yesterday's Interviews for Today's Engineers: Retrospective Perceptions and a Work-Aligned Hiring Framework (2005-2026)",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.14046",
+      "level": 4,
+      "author": "Vitalii Romaniuk"
+    },
+    {
+      "title": "EHR-Bench: A Chinese Multi-Task Benchmark for Recruitment AI",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.16689",
+      "level": 4,
+      "author": "Ruijia Yang"
+    },
+    {
+      "title": "Bias in the Tails: How Name-conditioned Evaluative Framing in Resume Summaries Destabilizes LLM-based Hiring",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.19984",
+      "level": 4,
+      "author": "Huy Nghiem"
+    },
+    {
+      "title": "I Think, Therefore I Am Under-Qualified? A Benchmark for Evaluating Linguistic Shibboleth Detection in LLM Hiring Evaluations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.04939",
+      "level": 4,
+      "author": "Julia Kharchenko"
+    },
+    {
+      "title": "Gender and Positional Biases in LLM-Based Hiring Decisions: Evidence from Comparative CV/Résumé Evaluations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.17049",
+      "level": 4,
+      "author": "David Rozado"
+    },
+    {
+      "title": "Application of LLM Agents in Recruitment: A Novel Framework for Resume Screening",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.08315",
+      "level": 4,
+      "author": "Chengguang Gan"
+    },
+    {
+      "title": "Adaptive Recruitment Resource Allocation to Improve Cohort Representativeness in Participatory Biomedical Datasets",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.01375",
+      "level": 4,
+      "author": "Victor Borza"
+    },
+    {
+      "title": "Exploring Fusion Techniques in Multimodal AI-Based Recruitment: Insights from FairCVdb",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.16892",
+      "level": 4,
+      "author": "Swati Swati"
+    },
+    {
+      "title": "VacancySBERT: the approach for representation of titles and skills for semantic similarity search in the recruitment domain",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.16638",
+      "level": 4,
+      "author": "Maiia Bocharova"
+    },
+    {
+      "title": "Bias in Multimodal AI: Testbed for Fair Automatic Recruitment",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2004.07173",
+      "level": 4,
+      "author": "Alejandro Peña"
+    },
+    {
+      "title": "Are Emily and Greg Still More Employable than Lakisha and Jamal? Investigating Algorithmic Hiring Bias in the Era of ChatGPT",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.05135",
+      "level": 4,
+      "author": "Akshaj Kumar Veldanda"
+    },
+    {
+      "title": "Degendering Resumes for Fair Algorithmic Resume Screening",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2112.08910",
+      "level": 4,
+      "author": "Prasanna Parasurama"
+    },
+    {
+      "title": "How To Build a Talent Acquisition Strategy [With Examples]",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/talent-acquisition-strategy/",
+      "level": 1
+    },
+    {
+      "title": "Job Description Examples & Templates [Free 1000+]",
+      "type": "Article",
+      "url": "https://resources.workable.com/job-descriptions/",
+      "level": 1
+    },
+    {
+      "title": "Ceo Job Description [+2024 TEMPLATE]",
+      "type": "Article",
+      "url": "https://resources.workable.com/ceo-job-description",
+      "level": 1
+    },
+    {
+      "title": "Global Talent Acquisition: 7 Steps To Build Your Strategy",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/global-talent-acquisition/",
+      "level": 1
+    },
+    {
+      "title": "Talent Acquisition",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/talent-acquisition/",
+      "level": 1
+    },
+    {
+      "title": "3 Key Talent Acquisition Jobs Explained",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/talent-acquisition-jobs/",
+      "level": 1
+    },
+    {
+      "title": "7 Steps to Building a Successful Talent Acquisition Team (+ Netflix Case Study)",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/talent-acquisition-team/",
+      "level": 1
+    },
+    {
+      "title": "[FREE] Job Posting Template and All-You-Need Guide for 2026",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/job-posting-template/",
+      "level": 1
+    },
+    {
+      "title": "Cfo Job Description [+2024 TEMPLATE]",
+      "type": "Article",
+      "url": "https://resources.workable.com/cfo-job-description",
+      "level": 1
+    },
+    {
+      "title": "Chief Information Officer - Cio Job Description +TEMPLATE",
+      "type": "Article",
+      "url": "https://resources.workable.com/cio-job-description",
+      "level": 1
+    },
+    {
+      "title": "Integrating Explainable AI (XAI) and NCA-Validated Clustering for an Interpretable Multi-Layered Recruitment Model",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/ai/ai-07-00053/article_deploy/ai-07-00053.pdf?version=1770013042",
+      "level": 1,
+      "author": "Marcin Nowak"
+    },
+    {
+      "title": "FairHR-X: An Explainable and Bias-Aware Artificial Intelligence Framework for Transparent Employee Recruitment and Selection",
+      "type": "Paper",
+      "url": "https://ijasca.zuj.edu.jo/index.php/IJASCA/article/download/184/73",
+      "level": 1,
+      "author": "Ahmad Nader Aloqaily"
+    },
+    {
+      "title": "A Comprehensive AI-Powered System for Screening Resumes and Ranking Job Applicants for Optimal Hiring Decisions",
+      "type": "Paper",
+      "url": "https://propulsiontechjournal.com/index.php/journal/article/download/10998/6426",
+      "level": 1,
+      "author": "Modem Mallikarjuna"
+    },
+    {
+      "title": "Human Judgment and AI in Employee Selection: An Exploration of Recruiters’ Experiences in U.S. Organizations",
+      "type": "Paper",
+      "url": "https://nonhumanjournal.com/index.php/JMLDEDS/article/download/85/64",
+      "level": 1,
+      "author": "Md Jashim Uddin"
+    },
+    {
+      "title": "Impact of AI in Recruitment Efficiency in Software Industries",
+      "type": "Paper",
+      "url": "https://bodhijournals.com/index.php/bijrhas/article/download/448/419",
+      "level": 1,
+      "author": "M. Nageswari"
+    },
+    {
+      "title": "Evaluating the Adoption of AI-Driven Recruitment and Talent Acquisition Tools in the Hospitality Sector",
+      "type": "Paper",
+      "url": "https://www.ijsr.net/archive/v15i7/SR26702171837.pdf",
+      "level": 1,
+      "author": "Mohd Tabish Khan"
+    },
+    {
+      "title": "PREDICTION OF CANDIDATE JOINING AND RECRUITING PROCESS USING MACHINE LEARNING",
+      "type": "Paper",
+      "url": "https://journals.mlacwresearch.org/index.php/mjacs/article/download/361/336",
+      "level": 1,
+      "author": "Mohitha M"
+    },
+    {
+      "title": "Human-AI collaboration in recruitment: orchestrating person-job-fit (PJF) and person-organization-fit (POF) for quality of hire",
+      "type": "Paper",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/10885785.pdf",
+      "level": 1,
+      "author": "Musrrat Parveen"
+    },
+    {
+      "title": "A STUDY ON OF ARTIFICIAL INTELLIGENCE IN RECRUITMENT IN HUMAN RESOURCE MANAGEMENT",
+      "type": "Paper",
+      "url": "https://ijpub.org/ijvra/papers/IJVRA2606849.pdf",
+      "level": 1,
+      "author": "Jagadam Nichitha Manoghna Rao"
+    },
+    {
+      "title": "AI-Enhanced Campus Recruitment Portal for Direct Student-Recruiter Interaction and Smart Resume Enhancement",
+      "type": "Paper",
+      "url": "https://digitalmanuscriptpedia.com/conferences/index.php/DMP-LNCSE/article/download/146/145",
+      "level": 1,
+      "author": "Dhruv Bansal"
+    },
+    {
+      "title": "An LLM-Based Resume Intelligence System for Recruiters and Job Seekers",
+      "type": "Paper",
+      "url": "https://rdems.in/index.php/RDEMS/article/download/37/37",
+      "level": 1,
+      "author": "N.Deekshitha"
+    },
+    {
+      "title": "AI Powered Recruitment Portal Using Natural Language Processing and Machine Learning",
+      "type": "Paper",
+      "url": "https://www.irjmets.com/upload_newfiles/irjmets81100037467/paper_file/irjmets81100037467.pdf",
+      "level": 1
+    },
+    {
+      "title": "“Impact of Artificial Intelligence on Recruitment and Selection in Human Resource Management”",
+      "type": "Paper",
+      "url": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss14-pg1206-1225-202604_pdf.pdf",
+      "level": 1,
+      "author": "Abhish Adappa"
+    },
+    {
+      "title": "Generative AI in Recruitment: Implications for Recruiter Fairness, Professional Identity and Talent Acquisition",
+      "type": "Paper",
+      "url": "https://al-kindipublisher.com/index.php/jbms/article/download/13224/12202",
+      "level": 1,
+      "author": "Masoom Peer Syed"
+    },
+    {
+      "title": "Explainable AI-Based Multilingual Fake Job Detection Using Transformer Models for Indian Recruitment Platform",
+      "type": "Paper",
+      "url": "https://rjwave.org/ijedr/papers/IJEDR2603230.pdf",
+      "level": 1,
+      "author": "A. Akil Nivetha"
+    },
+    {
+      "title": "Hireforensics: An Intelligent Model for Analyzing Deceptive Patterns in Recruitment Ecosystems Using Machine Learning",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/hireforensics-an-intelligent-model-for-analyzing-deceptive-patterns-in-recruitment-ecosystems-using-machine-learning?wpdmdl=64421&refresh=69831c8927f911770200201",
+      "level": 1,
+      "author": "Gopika. S"
+    },
+    {
+      "title": "A Review of AI-Based Job Portal Systems for Intelligent Job Matching and Recruitment",
+      "type": "Paper",
+      "url": "https://www.irejournals.com/formatedpaper/1724401.pdf",
+      "level": 1,
+      "author": "Ganesh Aradkar"
+    },
+    {
+      "title": "THE ROLE OF AI IN STREAMLINING RECRUITMENT PROCESSES",
+      "type": "Paper",
+      "url": "https://cdn.eprapublishing.org/article/1789813330950-18.EPRA29029.pdf",
+      "level": 1,
+      "author": "Shruti Gajanan Raut"
+    },
+    {
+      "title": "Explainable and Bias-Aware LLM Based Resume Screening System for Fair Automated Recruitment",
+      "type": "Paper",
+      "url": "https://ijcope.org/wp-content/uploads/2026/05/Explainable-and-Bias-Aware-LLM-Based-Resume-Screening-System-for-Fair-Automated-Recruitment.pdf",
+      "level": 1,
+      "author": "Sumalatha P."
+    },
+    {
+      "title": "Role of AI in Recruitment and Employee Selection: A Review of Literature",
+      "type": "Paper",
+      "url": "https://rjpn.org/jetnr/papers/JETNR2610098.pdf",
+      "level": 1,
+      "author": "Akshat Malkoti"
+    },
+    {
+      "title": "A feasibility study on integrating Generative AI and video conferencing into Indonesian recruitment processes",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1784986/pdf",
+      "level": 1,
+      "author": "Muhammad Ramaditya"
+    },
+    {
+      "title": "Integration of AI Agents in Recruitment: Opportunities and Challenges",
+      "type": "Paper",
+      "url": "https://ibr.iub.edu.bd/ibr/article/download/33/37",
+      "level": 1,
+      "author": "Labiba Hassan"
+    },
+    {
+      "title": "AN AI-DRIVEN CLOUD-BASED RECRUITMENT VERIFICATION FRAMEWORK USING COMPUTER VISION AND NATURAL LANGUAGE PROCESSING",
+      "type": "Paper",
+      "url": "https://www.irjmets.com/upload_newfiles/irjmets80300011614/paper_file/irjmets80300011614.pdf",
+      "level": 1
+    },
+    {
+      "title": "A Sustainable ML-Based Predictive Model for Semantically Intelligent Search Optimisation in Recruitment Systems",
+      "type": "Paper",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/34126/3/FullText.pdf",
+      "level": 1,
+      "author": "Mohammed-Hassan Ajjam"
+    },
+    {
+      "title": "Artificial Intelligence in Recruitment: Opportunities, Challenges, and Emerging Practices",
+      "type": "Paper",
+      "url": "https://www.awraqthaqafya.com/wp-content/uploads/2026/01/%D8%AC%D9%85%D8%A7%D9%84-%D8%B2%D8%BA%D9%8A%D8%A8.pdf",
+      "level": 1,
+      "author": "Jamal Zghaib"
+    },
+    {
+      "title": "A Study on the Role of Artificial Intelligence in Recruitment and Selection .",
+      "type": "Paper",
+      "url": "https://ijcope.org/wp-content/uploads/2026/04/A-Study-on-the-Role-of-Artificial-Intelligence-in-Recruitment-and-Selection-.pdf",
+      "level": 1,
+      "author": "Mansi Mansi"
+    },
+    {
+      "title": "A Comprehensive Review of AI Techniques for Addressing Algorithmic Bias in Job Hiring",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/a-comprehensive-review-of-ai-techniques-for-addressing-algorithmic-bias-in-job-hiring?wpdmdl=50772&refresh=6815c4aebeac11746257070",
+      "level": 1,
+      "author": "T. Adhikya"
+    },
+    {
+      "title": "Development of an online examination system for staff recruitment in Omani hospitals with automated grading and certification",
+      "type": "Paper",
+      "url": "https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2025-3031.pdf",
+      "level": 1,
+      "author": "Asan Banu Jinnah"
+    },
+    {
+      "title": "Designing an automated matching model to enhance recruitment process",
+      "type": "Paper",
+      "url": "https://ijeecs.iaescore.com/index.php/IJEECS/article/download/41334/19455",
+      "level": 1,
+      "author": "Sahar Idwan"
+    },
+    {
+      "title": "Smart Application for Recruiting Based on Natural Language Processing Methods, Transformer Models and Siamese Neural Network Architecture",
+      "type": "Paper",
+      "url": "https://www.mecs-press.org/ijisa/ijisa-v17-n5/IJISA-V17-N5-7.pdf",
+      "level": 1,
+      "author": "Diana Vyshotravka"
+    },
+    {
+      "title": "Transforming Human Resource Management with Artificial Intelligence in Recruitment, Performance, and Retention",
+      "type": "Paper",
+      "url": "https://oujournals.ly/index.php/LOUJAS/article/download/51/44",
+      "level": 1,
+      "author": "Reham Ershaid Nusair"
+    },
+    {
+      "title": "Bibliometric Mapping Of The Literature On Ai In Workforce Recruitment: Visualization Of Trends And Scientific Collaborations",
+      "type": "Paper",
+      "url": "https://jbmp.umsida.ac.id/index.php/jbmp/article/download/2192/1906",
+      "level": 1,
+      "author": "Rizky Kurnia Manggala"
+    },
+    {
+      "title": "AI-Powered Resume Parsing for Efficient Recruitment",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/ai-powered-resume-parsing-for-efficient-recruitment?wpdmdl=46430&refresh=67eabc7ece85f1743436926",
+      "level": 1,
+      "author": "Niranjan Kulkarni"
+    },
+    {
+      "title": "The use of Artificial Intelligence (AI) in the hiring process: Job applicants’ perceptions of procedural justice",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2451958825001289",
+      "level": 1,
+      "author": "Sajjad Hosain"
+    },
+    {
+      "title": "The Impact of Artificial Intelligence on Recruitment Processes",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/the-impact-of-artificial-intelligence-on-recruitment-processes?wpdmdl=55885&refresh=684d94b6362a81749914806",
+      "level": 1,
+      "author": "Devanshi Gaur"
+    },
+    {
+      "title": "Machine Learning Model for detecting Fraudulent Job Listings on Recruitment Platforms",
+      "type": "Paper",
+      "url": "https://irjiet.com/article_file/IRJIET-INSPIRE250351745456890.pdf",
+      "level": 1,
+      "author": "Babu Reddy"
+    },
+    {
+      "title": "Understanding Recruiters’ Acceptance of Artificial Intelligence: Insights from the Technology Acceptance Model",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-15-00746/article_deploy/applsci-15-00746.pdf?version=1736840830",
+      "level": 1,
+      "author": "Filomena Almeida"
+    },
+    {
+      "title": "Enhancing Recruiter Outreach: Predicting Job Ad Quality with Advanced Machine Learning and NLP Models",
+      "type": "Paper",
+      "url": "https://ojs.bonviewpress.com/index.php/AIA/article/download/4083/1371",
+      "level": 1,
+      "author": "Shaida Muhammad"
+    },
+    {
+      "title": "EXPLORING FAT-CAT MODEL OF AI ADOPTION IN AI-ENABLED RECRUITMENT: UNDERSTANDING THE MODERATING ROLE OF AUSTRALIAN RECRUITERS’ PERCEPTION",
+      "type": "Paper",
+      "url": "https://kjmr.ac.pk/kjmr/article/download/780/814",
+      "level": 1,
+      "author": "Irram Shahzadi"
+    },
+    {
+      "title": "Integrating Human Judgment and AI: An Empirical Study of Hybrid Leadership Recruitment Models",
+      "type": "Paper",
+      "url": "https://jisem-journal.com/index.php/journal/article/download/5744/2717",
+      "level": 1,
+      "author": "Singh Parul"
+    },
+    {
+      "title": "Leveraging AI Technologies for Enhanced Talent Acquisition Strategies in Modern Recruitment Processes",
+      "type": "Paper",
+      "url": "https://shanlaxjournals.in/journals/index.php/sijash/article/download/10435/8821",
+      "level": 1,
+      "author": "S Jeyalakshmi"
+    },
+    {
+      "title": "The Role of Artificial Intelligence Technology in Simplifying Employee Recruitment and Selection Processes",
+      "type": "Paper",
+      "url": "https://thejoas.com/index.php/thejoas/article/download/408/426",
+      "level": 1,
+      "author": "Syech Idrus"
+    },
+    {
+      "title": "Adaptive Job Search and Recruitment Using AI",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/adaptive-job-search-and-recruitment-using-ai?wpdmdl=45617&refresh=67ddfe268ba9e1742601766",
+      "level": 1,
+      "author": "Prachi Gunjawale"
+    },
+    {
+      "title": "The Impact of Artificial Intelligence (AI) on Recruitment Process",
+      "type": "Paper",
+      "url": "https://content.scirp.org/pdf/ojbm2025132_31534263.pdf",
+      "level": 1,
+      "author": "Oumaima El Ouakili"
+    },
+    {
+      "title": "AI -Powered Online Recruitment App",
+      "type": "Paper",
+      "url": "https://ijetms.in/Vol-9-issue-2/Vol-9-Issue-2-46.pdf",
+      "level": 1,
+      "author": "Naga Leela Gangala"
+    },
+    {
+      "title": "AI-driven hyper-personalization and transfer learning for precision recruitment",
+      "type": "Paper",
+      "url": "https://ijai.iaescore.com/index.php/IJAI/article/download/25928/14814",
+      "level": 1,
+      "author": "Nour Alqudah"
+    },
+    {
+      "title": "Calibrated Resume-Job Matching for Trustworthy LLM-Assisted Recruiter Screening: Pairwise Matching, Probability Calibration, and Selective Refusal on Two Public Recruitment Datasets",
+      "type": "Paper",
+      "url": "https://jtie.stekom.ac.id/index.php/jtie/article/download/529/332",
+      "level": 1,
+      "author": "Jiaying Jin"
+    },
+    {
+      "title": "Artificial Intelligence In HR: Enhancing Recruitment and Employee Management",
+      "type": "Paper",
+      "url": "https://www.ijfmr.com/papers/2024/2/14810.pdf",
+      "level": 1,
+      "author": "Mani Kanta"
+    },
+    {
+      "title": "Artificial Intelligence and its ability to reduce recruitment bias",
+      "type": "Paper",
+      "url": "https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2024-3054.pdf",
+      "level": 1,
+      "author": "Zaker Ul Oman"
+    },
+    {
+      "title": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN THE EMPLOYEE RECRUITMENT PROCESS",
+      "type": "Paper",
+      "url": "https://managementpapers.polsl.pl/wp-content/uploads/2024/12/208-Wa%C5%BCna.pdf",
+      "level": 1,
+      "author": "Elżbieta Ważna"
+    },
+    {
+      "title": "Integration of AI with Traditional Recruitment Methods",
+      "type": "Paper",
+      "url": "https://scipublication.com/index.php/JACS/article/download/23/12",
+      "level": 1,
+      "author": "Kiran Kumar Reddy Yanamala"
+    },
+    {
+      "title": "Zero-Shot Recommendation AI Models for Efficient Job–Candidate Matching in Recruitment Process",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-14-02601/article_deploy/applsci-14-02601-v2.pdf?version=1711006103",
+      "level": 1,
+      "author": "Jarosław Kurek"
+    },
+    {
+      "title": "The Possibilities of Using Artificial Intelligence as a Key Technology in the Current Employee Recruitment Process",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/admsci/admsci-14-00157/article_deploy/admsci-14-00157-v2.pdf?version=1721694763",
+      "level": 1,
+      "author": "Gabriel Koman"
+    },
+    {
+      "title": "Survey on Resume Parsing Models for JOBCONNECT+: Enhancing Recruitment Efficiency using Natural language processing and Machine Learning",
+      "type": "Paper",
+      "url": "https://www.ijcesen.com/index.php/ijcesen/article/download/660/417",
+      "level": 1,
+      "author": "R. N. Ashlin Deepa"
+    },
+    {
+      "title": "Application of Artificial Intelligence in Recruitment and Selection",
+      "type": "Paper",
+      "url": "https://drpress.org/ojs/index.php/ajst/article/download/17388/17222",
+      "level": 1,
+      "author": "Sha Ri Na"
+    },
+    {
+      "title": "Recruiters Perception on Ai Tools for Recruitment – Specific Study in Indian It Sector",
+      "type": "Paper",
+      "url": "https://www.veterinaria.org/index.php/REDVET/article/download/1864/1491",
+      "level": 1,
+      "author": "T P Ramprasad"
+    },
+    {
+      "title": "\"Artificial Intelligence in Human Resource Management: Revolutionizing Recruitment, Performance, and Employee Development\"",
+      "type": "Paper",
+      "url": "https://nano-ntp.com/index.php/nano/article/download/1785/1409",
+      "level": 1,
+      "author": "Lilia GHEDABNA"
+    },
+    {
+      "title": "The Role of Artificial Intelligence in Human Resource Management: Enhancing Recruitment, Employee Retention, and Performance Evaluation",
+      "type": "Paper",
+      "url": "https://bpasjournals.com/library-science/index.php/journal/article/download/2347/1553",
+      "level": 1,
+      "author": "Apeksha Garg"
+    },
+    {
+      "title": "Machine learning in recruiting: predicting personality from CVs and short text responses",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2023.1290295/full",
+      "level": 1,
+      "author": "Eric Grunenberg"
+    },
+    {
+      "title": "A Study on the Role of Artificial Intelligence in E-Recruitment in IT Industries Chennai",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/role-of-artificial-intelligence-in-e-recruitment-in-it-industries-chennai",
+      "level": 1,
+      "author": "F. Ashwith Ilavarasi"
+    },
+    {
+      "title": "A STUDY ON THE ROLE AND IMPACT OF ARTIFICIAL INTELLIGENCE IN RECRUITMENT PROCESSES: THE PERSPECTIVE OF HR PROFESSIONALS",
+      "type": "Paper",
+      "url": "https://hal.science/hal-04850865v1/document",
+      "level": 1,
+      "author": "S. Gokula Krishnan"
+    },
+    {
+      "title": "Job Seekers' Perspectives on the Use of AI Chatbots in the Recruitment Process",
+      "type": "Paper",
+      "url": "https://ejbm.apu.edu.my/index.php/EJBM/article/download/209/175",
+      "level": 1,
+      "author": "M. Monica"
+    },
+    {
+      "title": "Should I Trust the Artificial Intelligence to Recruit? Recruiters’ Perceptions and Behavior When Faced With Algorithm-Based Recommendation Systems During Resume Screening",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.895997/pdf",
+      "level": 1,
+      "author": "Alain Lacroux"
+    },
+    {
+      "title": "An Intelligent Arabic Model for Recruitment Fraud Detection Using Machine Learning",
+      "type": "Paper",
+      "url": "https://www.jait.us/uploadfile/2023/JAIT-V14N1-102.pdf",
+      "level": 1,
+      "author": "Mohamed A. Sofy"
+    },
+    {
+      "title": "ARTIFICIAL INTELLIGENCE INNOVATION AND HUMAN RESOURCE RECRUITMENT",
+      "type": "Paper",
+      "url": "https://tamjeedpub.com/index.php/TJHEST/en",
+      "level": 1,
+      "author": "Firas Tarik Jasim"
+    },
+    {
+      "title": "literature Review: Artificial Intelligence Impact on the Recruitment ProcessA LITERATURE REVIEW: ARTIFICIAL INTELLIGENCE IMPACT ON THE RECRUITMENT PROCESS",
+      "type": "Paper",
+      "url": "https://anubis.lib.unideb.hu/.within.website/?redir=https%3A%2F%2Fojs.lib.unideb.hu%2FIJEMS%2Farticle%2Fdownload%2F8288%2F8452",
+      "level": 1,
+      "author": "Jihad Fraij"
+    },
+    {
+      "title": "The Power of Artificial Intelligence in Recruitment: An Analytical Review of Current AI-Based Recruitment Strategies",
+      "type": "Paper",
+      "url": "https://openaccessojs.com/JBReview/article/view/2089",
+      "level": 1,
+      "author": "Wael Abdulrahman Albassam"
+    },
+    {
+      "title": "Unilever‘s Practice on AI-based Recruitment",
+      "type": "Paper",
+      "url": "https://drpress.org/ojs/index.php/HBEM/article/download/10565/10283",
+      "level": 1,
+      "author": "Qirui Hu"
+    },
+    {
+      "title": "The impact of artificial intelligence on human resources management recruitment processes: a systemic review",
+      "type": "Paper",
+      "url": "https://ympn.co.id/index.php/JCMTS/article/download/66/206",
+      "level": 1,
+      "author": "Mudassir Shamsi"
+    },
+    {
+      "title": "Candidate Sourcing Automation: How Workable and Workable Agents Cut Time to Hire - Workable",
+      "type": "Article",
+      "url": "https://resources.workable.com/inside-hr/candidate-sourcing-automation-hiring-speed",
+      "level": 2
+    },
+    {
+      "title": "JOB APPLICANTS WITH DISABILITIES TO BENEFIT FROM FACT SHEET ON RIGHTS THROUGHOUT HIRING PROCESS",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/job-applicants-disabilities-benefit-fact-sheet-rights-throughout-hiring-process",
+      "level": 2,
+      "author": "EEOC"
+    },
+    {
+      "title": "Ask Better Interview Questions, Hire Better Candidates | Workable",
+      "type": "Article",
+      "url": "https://resources.workable.com/interview-questions/",
+      "level": 2
+    },
+    {
+      "title": "AIHR Demo Portal - Resource Library",
+      "type": "Article",
+      "url": "https://www.aihr.com/demo-portal/resource-library/",
+      "level": 2
+    },
+    {
+      "title": "45 HR Interview Questions You Can Prepare for To Impress",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/hr-interview-questions/",
+      "level": 2
+    },
+    {
+      "title": "Candidate Sourcing: Your Ultimate 2026 Guide (+Tips & Strategies)",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/candidate-sourcing/",
+      "level": 2
+    },
+    {
+      "title": "Ask HR: Why Would Employers Check Your Credit Report in the Hiring Process?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/organizational-employee-development/ask-hr-employers-check-credit-report-hiring-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Designing a No-Fuss Skills-Based Hiring Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/enterprise-solutions/insights/designing-no-fuss-skills-based-hiring-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "FREE Interview Guide Template: Create a Consistent Interview Process",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/interview-guide/",
+      "level": 2
+    },
+    {
+      "title": "[Free Template] What Is an Interview Scorecard? Your 101 Guide to Rating Candidates",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/interview-scorecard/",
+      "level": 2
+    },
+    {
+      "title": "How to source candidates: An FAQ guide | Workable",
+      "type": "Article",
+      "url": "https://resources.workable.com/tutorial/faq-sourcing-candidates",
+      "level": 2
+    },
+    {
+      "title": "Candidate sourcing: Tools and techniques to find candidates | Workable",
+      "type": "Article",
+      "url": "https://resources.workable.com/hiring-with-workable/sourcing-candidates",
+      "level": 2
+    },
+    {
+      "title": "Refine your recruitment sourcing strategy",
+      "type": "Article",
+      "url": "https://resources.workable.com/tutorial/refine-recruitment-sourcing-strategy",
+      "level": 2
+    },
+    {
+      "title": "Feedback to and from Candidates Will Improve Your Hiring Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/feedback-to-candidates-will-improve-hiring-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Hiring Process Getting Longer, Recruiters Say",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/hiring-process-getting-longer-recruiters-say",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "How You Reject a Job Candidate Defines Your Recruitment Strategy",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/how-reject-job-candidate-defines-recruitment-strategy",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Create an Introvert-Friendly Hiring Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-create-introvert-friendly-hiring-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Job Postings Remain a Weak Link in Hiring Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/job-postings-remain-weak-link-hiring-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Job Seekers Must Have Patience During the Hiring Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/job-seekers-must-patience-hiring-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Job Shadowing Rounds Out the Hiring Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/job-shadowing-rounds-hiring-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Managing the Hiring Process in California",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/toolkits/managing-hiring-process-california",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Past Employment Checks Are Critical to the Hiring Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/past-employment-checks-critical-to-hiring-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "SHRM Foundation Guide Outlines 4-Step Recruitment Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/shrm-foundation-guide-outlines-4-step-recruitment-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Sourcing Parties Vest Employees in the Recruitment Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/sourcing-parties-vest-employees-recruitment-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Streamline Your Hiring Process with This Essential Checklist",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/forms/checklist-hiring-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Technology to Automate and Refine the Recruitment Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/technology-to-automate-refine-recruitment-process",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Algorithmic bias in AI-powered recruitment: Examining fairness, trust, and candidate experience in automated hiring systems",
+      "type": "Paper",
+      "url": "https://www.allcommercejournal.com/article/1277/7-5-84-990.pdf",
+      "level": 2,
+      "author": "Anand Rajmanisingh Rajput"
+    },
+    {
+      "title": "Effectiveness of Artificial Intelligence in Talent Acquisition: Examining Recruitment Efficiency, Candidate Experience, and Hiring Quality",
+      "type": "Paper",
+      "url": "https://rsisinternational.org/journals/ijrias/uploads/vol11-iss5-pg1168-1181-202606_pdf.pdf",
+      "level": 2,
+      "author": "Nitin Mishra"
+    },
+    {
+      "title": "AI-Driven Candidate Evaluation and Screening System for Intelligent Recruitment",
+      "type": "Paper",
+      "url": "https://irjaeh.com/index.php/journal/article/download/1563/1435",
+      "level": 2,
+      "author": "Sarthak Bhandari"
+    },
+    {
+      "title": "AI POWERED RECRUITMENT AND CANDIDATE SCREENING SYSTEM",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/ai-powered-recruitment-and-candidate-screening-system/fulltext.pdf",
+      "level": 2,
+      "author": "Yashvanth Kumar E"
+    },
+    {
+      "title": "Proposed $103,265 H-1B Is Changing Talent Acquisition Strategy",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/proposed-fee-is-changing-talent-acquisition-strategy",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Talent Acquisition: Creating Your Organization's Strategy",
+      "type": "Article",
+      "url": "https://www.shrm.org/events-education/education/seminars/talent-acquisition---retention/talent-acquisition-strategy",
+      "level": 2,
+      "author": "SHRM"
+    },
+    {
+      "title": "Hire Stream: Smarter Hiring with AI-Powered Interviews and Seamless Connections",
+      "type": "Paper",
+      "url": "https://goldncloudpublications.com/index.php/irjaem/article/download/1166/1132",
+      "level": 2,
+      "author": "Prajwal Vinayak Naik"
+    },
+    {
+      "title": "Optimizing Recruitment Processes Through Emerging Technologies: A Study on the Impact of Artificial Intelligence in Candidate Selection",
+      "type": "Paper",
+      "url": "https://www.rmci.ase.ro/no26vol4/04.pdf",
+      "level": 2,
+      "author": "Iulia Manghiuc"
+    },
+    {
+      "title": "Trust in Artificial Intelligence vs. Human Recruiters: Analyzing Candidate Perceptions of Credibility, Ethical Considerations and Decision-Making Transparency in Hiring Process",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/trust-in-artificial-intelligence-vs-human-recruiters-analyzing-candidate-perceptions-of-credibility-ethical-considerations-and-decision-making-transparency-in-hiring-process?wpdmdl=56340&refresh=6852d9f545a6e1750260213",
+      "level": 2,
+      "author": "Vansh Sharma"
+    },
+    {
+      "title": "Predictive Modeling of Candidate Personality Traits For Recruitment Using Machine Learning Techniques",
+      "type": "Paper",
+      "url": "https://www.ijfmr.com/papers/2025/3/48743.pdf",
+      "level": 2,
+      "author": "A Anjana"
+    },
+    {
+      "title": "Algorithmic Fairness in Recruitment: Designing AI-Powered Hiring Tools to Identify and Reduce Biases in Candidate Selection",
+      "type": "Paper",
+      "url": "https://pathofscience.org/index.php/ps/article/download/3471/1690",
+      "level": 2,
+      "author": "Chinyere Linda Agbasiere"
+    },
+    {
+      "title": "The role of artificial intelligence in recruitment: Examining candidate experience as a mediator and organizational culture as a moderator in quality of hires",
+      "type": "Paper",
+      "url": "https://journal.uii.ac.id/AMBR/article/download/37822/18041",
+      "level": 2,
+      "author": "Jamaluddin"
+    },
+    {
+      "title": "HR Analytics: Resume Parsing Using NER and Candidate Hiring Prediction Using Machine Learning Model",
+      "type": "Paper",
+      "url": "https://journal.ijresm.com/index.php/ijresm/article/download/2900/2913",
+      "level": 2,
+      "author": "B. V. Brindashree"
+    },
+    {
+      "title": "The Applicability of Artificial Intelligence in Candidate Interviews in the Recruitment Process",
+      "type": "Paper",
+      "url": "https://journal.iistr.org/index.php/JMSD/article/download/388/296",
+      "level": 2,
+      "author": "Anusha Hewage"
+    },
+    {
+      "title": "HR Skills Assessment: 7 Methods To Identify Gaps & Build a Stronger HR Team",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/hr-skills-assessment/",
+      "level": 3
+    },
+    {
+      "title": "Employee Onboarding: The Complete Process, Stages & Free Checklists",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/employee-onboarding/",
+      "level": 3
+    },
+    {
+      "title": "AI in Employee Onboarding: 8 Practical Use Cases + Real-Life Examples",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/ai-in-employee-onboarding/",
+      "level": 3
+    },
+    {
+      "title": "15 Best Pre-Employment Assessment Tools To Hire the Right Candidates in 2026",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/top-pre-employment-assessment-tools/",
+      "level": 3
+    },
+    {
+      "title": "Employee Skills Assessment: How To Properly Measure Employee Competencies",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/employee-skills-assessment/",
+      "level": 3
+    },
+    {
+      "title": "Improve Your Hiring Process: 5 Ways to Use AI Today | BambooHR",
+      "type": "Docs",
+      "url": "https://www.bamboohr.com/resources/ebooks/ai-in-hiring",
+      "level": 3
+    },
+    {
+      "title": "EEOC ISSUES FACT SHEET ON EMPLOYMENT TESTS AND SELECTION PROCEDURES TO SCREEN APPLICANTS, WORKERS",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/eeoc-issues-fact-sheet-employment-tests-and-selection-procedures-screen-applicants-workers",
+      "level": 3,
+      "author": "EEOC"
+    },
+    {
+      "title": "Transformative HR Training for Effective Hiring and Insightful Interviews at Tulkoff Food Products",
+      "type": "Docs",
+      "url": "https://www.nist.gov/mep/successstories/2024/transformative-hr-training-effective-hiring-and-insightful-interviews",
+      "level": 3,
+      "author": "NIST"
+    },
+    {
+      "title": "Beyond the Resume: Rethinking How Leaders Assess Talent",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/podcasts/beyond-resume-rethinking-how-leaders-assess-talent",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How AI Assessment Tools Affect Job Candidates’ Behavior",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/how-ai-assessment-tools-affect-candidates-behavior",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How Conversational AI Transforms Recruiting: Two Case Studies",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/flagships/ai-hi/conversational-ai-transforms-recruiting",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Rethinking HR Recruitment: Ethics of AI in Hiring Practices",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/flagships/ai-hi/rethinking-hr-recruitment-ethics-of-ai-in-hiring-practices",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Uncover and Stop AI Fraud in Hiring | BambooHR",
+      "type": "Docs",
+      "url": "https://www.bamboohr.com/resources/ebooks/stop-ai-fraud-in-hiring",
+      "level": 3
+    },
+    {
+      "title": "How to Simplify Hiring with AI | BambooHR",
+      "type": "Docs",
+      "url": "https://www.bamboohr.com/resources/guides/ai-in-hiring",
+      "level": 3
+    },
+    {
+      "title": "How to evaluate candidates with a pre-employment skills assessment test | Workable",
+      "type": "Article",
+      "url": "https://resources.workable.com/tutorial/skills-assessment",
+      "level": 3
+    },
+    {
+      "title": "Sales skills assessment: How to assess candidates | Workable",
+      "type": "Article",
+      "url": "https://resources.workable.com/tutorial/sales-skills-assessment-test",
+      "level": 3
+    },
+    {
+      "title": "How To Create a Hiring Process Flowchart (in 2026)",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/hiring-process-flowchart/",
+      "level": 3
+    },
+    {
+      "title": "Hiring process checklist - Workable",
+      "type": "Article",
+      "url": "https://resources.workable.com/hiring-process-checklist",
+      "level": 3
+    },
+    {
+      "title": "Assessing Recruitment Conversion Rates Can Lead to Better Hires",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/assessing-recruitment-conversion-rates-can-lead-to-better-hires",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Assessing Your Recruiting Function for Compliance and Best Practices",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/assessing-recruiting-function-compliance-best-practices",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Checklist: Pre-Employment Testing",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/forms/checklist-pre-employment-testing",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "DOL: AI and Inclusive Hiring Framework",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/express-requests/dol--ai-and-inclusive-hiring-framework-",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Hiring Smarter: Aligning Pre-Employment Assessments with Performance",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/hiring-smarter-aligning-pre-employment-assessments",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How AI Is Turbocharging Candidate Relationship Management Systems",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/how-ai-is-turbocharging-candidate-relationship-management-system",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How AI Will Transform the Talent Acquisition Function",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/how-ai-will-transform-talent-acquisition",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How Recruiters Are Using GenAI to Enhance Interview Prep",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/how-recruiters-are-using-genai-to-enhance-interview-prep",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How a Fire Department’s HR Leader Used AI to Rebuild Recruiting",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/how-fire-departments-hr-leader-used-ai-to-rebuild-recruiting",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How can employers cut through rehearsed responses during interviews and learn more about the candidates?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/hr-answers/how-can-employers-cut-rehearsed-responses-interviews-learn-candidates",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Choose Hiring Assessments That Work for You",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-choose-hiring-assessments-work",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Ease Candidate Interview Scheduling Pains with Automation",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/hr-magazine/how-to-ease-candidate-interview-scheduling-pains-automation",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Evaluate Hiring Assessments",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-evaluate-hiring-assessments",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Keep Hiring Managers From Asking Inappropriate Interview Questions",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/inclusion-diversity/how-to-keep-hiring-managers-asking-inappropriate-interview-questions",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Use AI for Duplicate Candidate Detection and Pipeline Cleanup",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/how-to-guides/how-to-use-ai-to-detect-duplicate-candidates-pipeline",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Use AI to Optimize Job Ads and Attract Better Candidates",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/how-to-guides/how-to-use-ai-to-optimize-job-ads-attract-better-candidates",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Use Social Media for Applicant Screening",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/how-to-guides/how-to-use-social-media-applicant-screening",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Interview Most Critical Part of Hiring Process, Candidates Say",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/interview-critical-part-hiring-process-candidates-say",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "LEGAL TRENDS Social Media Use in Hiring: Assessing the Risks",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/hr-magazine/legal-trends-social-media-use-hiring-assessing-risks",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Managers Need Training on the Interview Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/managers-need-training-interview-process",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "New York City Considers Regulating AI Hiring Tools",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/new-york-city-considers-regulating-ai-hiring-tools",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Panel Interviews Help Hone Executive-Recruitment Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/panel-interviews-help-hone-executive-recruitment-process",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Predictive Assessments Give Companies Insight into Candidates' Potential",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/predictive-assessments-give-companies-insight-candidates-potential",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Recruiters Give Tips on How to Tackle a Job Search in the Age of AI",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/recruiters-give-tips-how-to-tackle-job-search-age-ai",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Selecting, Using Hiring Assessments to Optimal Effect",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/selecting-using-hiring-assessments-to-optimal-effect",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "The Hidden Lawsuits in Your Hiring Process: Background Screening Compliance Explained",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/flagships/hr-daily/the-hidden-lawsuits-in-your-hiring-process-background-screening-compliance-explained",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Tips for Recruiters: How to Conduct Effective Phone Screens",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/tips-recruiters-how-to-conduct-effective-phone-screens",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Vendors Seek to Reduce Employers’ Fear of Using AI in Candidate Assessments",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/employers-fear-using-ai-candidate-assessments",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Viewpoint: Consider the Benefits of Using Video Interviews as a Hiring Tool",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/viewpoint-consider-benefits-using-video-interviews-hiring-tool",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "When Candidates Can Fake Skills in Real Time, Assessment Design Has to Catch Up",
+      "type": "Article",
+      "url": "https://www.shrm.org/labs/resources/when-candidates-can-fake-skills-real-time-assessment-design",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Your Hiring Assessments Could Get You in Trouble",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/hiring-assessments-get-trouble",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Artificial Intelligence in Recruitment and Selection: Ethical Challenges and Efficiency in Automated Hiring Systems",
+      "type": "Paper",
+      "url": "https://jheds.pedf.org.pk/index.php/jheds/article/download/117/109",
+      "level": 3,
+      "author": "Yousaf Ali"
+    },
+    {
+      "title": "When AI Becomes the Recruiter: An Experimental Audit of Demographic Bias in Software Engineering Hiring",
+      "type": "Paper",
+      "url": "https://www.oxfordjss.org/_files/ugd/a9c49e_de9f8c351d6b45979007ed3d451399c7.pdf",
+      "level": 3,
+      "author": "Will Ford"
+    },
+    {
+      "title": "HIRE SENSE: An AI-Powered Smart Hiring evaluator",
+      "type": "Paper",
+      "url": "https://goldncloudpublications.com/index.php/irjaem/article/download/1302/1262",
+      "level": 3,
+      "author": "H Yogeshwaran"
+    },
+    {
+      "title": "Algorithmic Bias in Artificial Intelligence-Assisted Hiring and Legal Exposure Under Anti-Discrimination Frameworks",
+      "type": "Paper",
+      "url": "https://iaiest.com/iaj/index.php/IAJOBHRM/article/download/IAJOBHRM1306/3049",
+      "level": 3,
+      "author": "Lukas Müller"
+    },
+    {
+      "title": "Algorithmic Bias in AI-Based Recruitment Systems: Implications for Fair Hiring Practices",
+      "type": "Paper",
+      "url": "https://ioro.org/article/031473660524/pdf",
+      "level": 3,
+      "author": "Rakshitha M M"
+    },
+    {
+      "title": "Digital Transformation and Algorithmic Hiring: Evaluating AI Recruitment Failures in Biotechnology Talent Acquisition",
+      "type": "Paper",
+      "url": "https://journal.rais.education/index.php/raiss/article/download/345/289",
+      "level": 3,
+      "author": "Andrew M. Makoge"
+    },
+    {
+      "title": "AI Recruitment Fairness in Higher Education: An HR Analytics Study of Resume Signals in University Staff Hiring",
+      "type": "Paper",
+      "url": "https://rcresearcharchive.com/index.php/Journal/article/download/530/514",
+      "level": 3,
+      "author": "Research Consortium Archive"
+    },
+    {
+      "title": "Causal Representation Learning for Bias Detection in AI Hiring Systems",
+      "type": "Paper",
+      "url": "https://www.ijcaonline.org/archives/volume187/number74/guyyala-2026-ijca-926254.pdf",
+      "level": 3,
+      "author": "Ajay Guyyala"
+    },
+    {
+      "title": "A Scoping Review on the Usage of AI-Based Hiring Systems on South Africa",
+      "type": "Paper",
+      "url": "https://irjbs.prasetiyamulya.ac.id/jurnalirjbs/article/download/921/351",
+      "level": 3,
+      "author": "Melanie Lourens"
+    },
+    {
+      "title": "Predicting Hiring Decisions Using Machine Learning: A Transparent and Fair Approach for Human Resource Management",
+      "type": "Paper",
+      "url": "https://cjos.histr.edu.ly/index.php/journal/en/article/download/2118/1843",
+      "level": 3,
+      "author": "Farhat M. A. Zargoun"
+    },
+    {
+      "title": "Multi-Modal Method for Candidate Interview Assessment Based on Computer Vision and Large Language Models",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/BDCC/BDCC-10-00106/article_deploy/BDCC-10-00106.pdf?version=1775050465",
+      "level": 3,
+      "author": "Kenan Kassab"
+    },
+    {
+      "title": "Harnessing AI for smarter hiring: machine learning and data analytics in transforming HR recruitment",
+      "type": "Paper",
+      "url": "https://pure-oai.bham.ac.uk/ws/files/317467911/4_Pure.pdf",
+      "level": 3,
+      "author": "Saeed Rouhani"
+    },
+    {
+      "title": "Sentiment and Tone Detection in Automated Hiring: A Critical Review of Validity and Bias Risks in NLP-Based Interview",
+      "type": "Paper",
+      "url": "https://irt.shodhsagar.com/index.php/j/article/download/1882/1985",
+      "level": 3,
+      "author": "Ishan Kalra"
+    },
+    {
+      "title": "Development of a new predictive hiring system with multi-model voting sets and advanced stacking techniques for assessing semantic soft skills",
+      "type": "Paper",
+      "url": "https://dm.ageditor.ar/index.php/dm/article/download/1287/1404",
+      "level": 3,
+      "author": "Asmaa Lamjid"
+    },
+    {
+      "title": "EFFICIENT ONLINE HIRING SCAM DETECTION USING AIPOWERED DEEP LEARNING MODELS",
+      "type": "Paper",
+      "url": "https://ijpams.com/journal/index.php/ijpams/article/download/167/162",
+      "level": 3,
+      "author": "Sindey.Aakanksha"
+    },
+    {
+      "title": "Opportunities, Risks and Ethics in Rising AI-Powered Hiring",
+      "type": "Paper",
+      "url": "https://www.thevoiceofcreativeresearch.com/index.php/vcr/article/download/251/285",
+      "level": 3,
+      "author": "Narayan Prasad Niroula"
+    },
+    {
+      "title": "Auditing Fairness in RAG-Augmented LLM Interview Systems: A Study of Ollama-Based Local Deployment for Automated Technical Hiring",
+      "type": "Paper",
+      "url": "https://rdems.in/index.php/RDEMS/article/download/33/33",
+      "level": 3,
+      "author": "Y. Chiranjeevi Ashok Kumar"
+    },
+    {
+      "title": "Transformation of Talent Acquisition - Evaluating the Impact of AI-Driven Recruitment Systems and Hiring Trends Of IT Sectors In Banglore",
+      "type": "Paper",
+      "url": "https://www.ijcrt.org/papers/IJCRT2603387.pdf",
+      "level": 3,
+      "author": "MS.A.DIXITHA MS.A.DIXITHA"
+    },
+    {
+      "title": "GenAI-Driven Interview Performance Assessment: Revolutionizing Recruitment with AI Insights",
+      "type": "Paper",
+      "url": "https://www.mecs-press.org/ijieeb/ijieeb-v18-n4/IJIEEB-V18-N4-6.pdf",
+      "level": 3,
+      "author": "Sathvik Vadarevu"
+    },
+    {
+      "title": "Career-IQ:Your AI Hiring and Career Companion",
+      "type": "Paper",
+      "url": "https://journals.mriindia.com/index.php/ijasret/article/download/3682/3487",
+      "level": 3,
+      "author": "Ayush Vishwakarma"
+    },
+    {
+      "title": "Predictive Talent Intelligence Platform for Smart Hiring Decisions",
+      "type": "Paper",
+      "url": "https://ijarsct.co.in/Paper37883.pdf",
+      "level": 3,
+      "author": "B Eshwari"
+    },
+    {
+      "title": "Personality Prediction for Employee Hiring Using AI",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/personality-prediction-for-employee-hiring-using-ai",
+      "level": 3,
+      "author": "Om Walzade"
+    },
+    {
+      "title": "Impact of AI-Enabled Recruitment Automation on Recruiter Productivity, Talent Acquisition Efficiency and Hiring Effectiveness: An Empirical Study of the Staffing Industry",
+      "type": "Paper",
+      "url": "https://ijrt.org/j/article/download/2199/2062",
+      "level": 3,
+      "author": "Joy Roy"
+    },
+    {
+      "title": "EEOC SPOTLIGHTS EMPLOYMENT TESTING AND SCREENING IN THE 21ST CENTURY WORKPLACE",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/eeoc-spotlights-employment-testing-and-screening-21st-century-workplace",
+      "level": 3,
+      "author": "EEOC"
+    },
+    {
+      "title": "EEOC TO EXAMINE EMPLOYMENT TESTING AND SCREENING AT COMMISSION MEETING WEDNESDAY",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/eeoc-examine-employment-testing-and-screening-commission-meeting-wednesday",
+      "level": 3,
+      "author": "EEOC"
+    },
+    {
+      "title": "EEOC To Explore Use Of Credit Histories In Employment Screening At Meeting On Wednesday, October 20",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/eeoc-explore-use-credit-histories-employment-screening-meeting-wednesday-october-20",
+      "level": 3,
+      "author": "EEOC"
+    },
+    {
+      "title": "Employment Tests and Selection Procedures",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/laws/guidance/employment-tests-and-selection-procedures",
+      "level": 3,
+      "author": "EEOC"
+    },
+    {
+      "title": "Meeting of May 16, 2007 - Employment Testing and Screening",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/meetings/meeting-may-16-2007-employment-testing-and-screening",
+      "level": 3,
+      "author": "EEOC"
+    },
+    {
+      "title": "12 Unconventional Interview Questions That Recruiters Should Ask",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/12-unconventional-interview-questions-recruiters-ask",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "2023 Brings New Challenges to Employment Screening Compliance",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/2023-brings-new-challenges-to-employment-screening-compliance",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "5 Questions to Ask About AI During a Job Interview",
+      "type": "Article",
+      "url": "https://www.shrm.org/membership/students/5-questions-to-ask-about-ai-during-a-job-interview",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "5 Unique Interview Questions Every Recruiter Should Ask",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/employee-relations/5-unique-interview-questions-every-recruiter-ask",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "7 HR Questions (and Answers) About Employment Screening",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/7-hr-questions-answers-employment-screening",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "AI Has the Potential to Advance Skills-First Hiring",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/ai-has-potential-advance-skills-first-hiring",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "AI in Hiring in the UK: New Guidance",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/ai-in-hiring-in-the-uk--new-guidance-",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "AI in Hiring: Smart Safeguards Canadian HR Teams Need for 2026",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/ai-hiring-smart-safeguards-canadian-hr-teams-need-2026",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "AI in Hiring: Why Transparency Matters More Than Ever",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/ai-hiring-why-transparency-matters-more-than-ever",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "AI vs. HI: Balancing Automation and Human Judgment in Talent Acquisition",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/ai-vs-hi-balancing-automation-human-judgment-talent-acquisition",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "AI-Written Resumes: Use a Discerning Eye, Hiring Managers Advise",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/ai-written-resumes--use-a-discerning-eye--hiring-managers-advise",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Are diversity initiatives impeded by pre-employment testing?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/hr-answers/diversity-initiatives-impeded-pre-employment-testing",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Automation Removes the Pain from Candidate Interview Scheduling",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/automation-removes-pain-candidate-interview-scheduling",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Behavioral Interview Questions to Weed Out AI-Generated Responses",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/forms/behavioral-interview-questions-to-weed-out-ai-generated",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Build Consistent Hiring Decisions with Job Interview Rating Scales",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/build-consistent-hiring-decisions-with-job-interview-rating-scal",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Canada: Do You Need to Tell Job Candidates About AI in Hiring?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/canada-do-you-need-to-tell-job-candidates-about-ai-hiring",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Candidates Reveal 4 Biggest Red Flags in Job Interviews",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/candidates-reveal-4-biggest-red-flags-job-interviews",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Creating the Ideal Interview Setting for Neurodivergent Candidates",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/inclusion-diversity/creating-ideal-interview-setting-neurodivergent-candidates",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "DOL Cracks Down on Company's Use of Hiring Tests",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/dol-cracks-companys-use-hiring-tests",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Debunking the Myths: Conversational AI in Recruiting",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/debunking-the-myths-conversational-ai-in-recruiting",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Ditch the 'Beer Test' and Start Hiring for Culture Add",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/ditch-beer-test-start-hiring-culture-add",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Do You Know the Rules for Pre-Employment Testing?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/quiz/know-rules-pre-employment-testing",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Drug Testing Policy (Pre-Employment)",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/policies/drug-testing-policy-pre-employment",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Drug Testing: Applicant Consent",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/forms/drug-testing-applicant-consent",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "EEOC Announces Focus on Use of AI in Hiring",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/eeoc-announces-focus-use-ai-hiring",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Effective Interview Questions for Hiring Sales and Business Development Staff",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/effective-interview-questions-hiring-sales-business-development-staff",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Employers Increasingly Drop Marijuana Testing of Job Applicants",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/employers-increasingly-drop-marijuana-testing-job-applicants",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Flirting at Job Interviews Is Common",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/flirting-job-interviews-common",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Future Focus: New-Grad Hiring, Headphone Norms, and AI Readiness",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/future-focus-new-grad-hiring-headphone-norms-ai-readiness",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Generative AI Will Disrupt Career Paths, Recruiting",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/generative-ai-will-disrupt-career-paths-recruiting",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "HR Professionals Weigh In on Automated Recruiting Software",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/hr-professionals-weigh-automated-recruiting-software",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Hair, Saliva or Urine—Which Is Best for Drug-Testing Job Candidates?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/hair-saliva-urine-which-best-drug-testing-job-candidates",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Hiring with Confidence in the AI Era",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/hiring-with-confidence-ai-era",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "In-Person Interviews Make a Comeback as Candidate AI Use Grows",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/in-person-interviews-make-comeback-candidate-ai-use-grows",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Insights from Oracle: Activating AI for Smarter Recruitment and Workforce Planning",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/flagships/ai-hi/activating-ai-for-smarter-recruitment-workforce-planning",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Interview Ice Breakers: 7 Questions to Segue into Meaningful Candidate Conversations",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/interview-ice-breakers-7-questions-to-segue-meaningful-candidate-conversations",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Interview Tips for Hiring Foreign National Workers",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/interview-tips-hiring-foreign-national-workers",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Interviewing a Technical Candidate When You're Not a Techie",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/managing-smart/interviewing-technical-candidate-youre-not-techie",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Know Before You Hire: 3 Employment-Screening Trends in 2021",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/know-hire-3-employment-screening-trends-2021",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Know Before You Hire: Employment-Screening Trends in 2022",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/know-hire-employment-screening-trends-2022",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "LinkedIn Debuts AI Agent to Streamline Recruiting Tasks",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/linkedin-debuts-ai-agent-to-streamline-recruiting-tasks",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Motivation-Based Interviewing: Body Language and Relaxing Your Candidate",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/motivation-based-interviewing-body-language-relaxing-candidate",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Motivation-Based Interviewing: When Candidates Blame the Environment",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/motivation-based-interviewing-candidates-blame-environment",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Nevada Curbs Use of Pre-Employment Tests for Marijuana",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/nevada-curbs-use-pre-employment-tests-marijuana",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "New York City Lawmakers Ban Pre-Employment Drug Testing for Marijuana",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/new-york-city-lawmakers-ban-pre-employment-drug-testing-marijuana",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "New York: NYC Restricts Use of AI in Hiring (7/5/23)",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/express-requests/new-york-nyc-restricts-use-ai-hiring",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Philadelphia Ban on Pre-Hire Marijuana Testing Takes Effect Jan 1",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/philadelphia-ban-pre-hire-marijuana-testing-takes-effect-jan-1",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Political Affiliation Questions in Job Interviews: What’s Allowed?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/hr-answers/can-employer-ask-job-applicant-political-party-preferences-job-interview",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Pre-employment Marijuana Screens Will Be Outlawed for Many in Philadelphia",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/pre-employment-marijuana-screens-will-outlawed-many-philadelphia",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Prepping Job Candidates for Interviews Increases Odds for Success",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/prepping-job-candidates-interviews-increases-odds-success",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Pros and Cons of Tests and Take-Home Assignments in Recruiting",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/pros-cons-tests-take-home-assignments-recruiting",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Putting Pre-Employment Tryouts to the Test",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/hr-magazine/putting-pre-employment-tryouts-to-test",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Recruiting 101: 5 Tips for Better Interviews",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/recruiting-101-5-tips-better-interviews",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Recruiting Gets Smart Thanks to Artificial Intelligence",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/hr-magazine/recruiting-gets-smart-thanks-to-artificial-intelligence",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Recruitment Marketing in 2025: AI, Employer Branding, and Emerging Media",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/recruitment-marketing-trends-2025-ai-employer-branding",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Recruitment and Selection Policy and Procedures",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/policies/recruitment-selection-process",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Reduce Hiring Risk with Behavior-Based Interviewing",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/fact-sheet/reduce-hiring-risk-with-behavior-based-interviewing",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Refocusing on 'Screening In' and More Recruiting Trends for 2022",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/refocusing-screening-recruiting-trends-2022",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Report Recommends Transparency When Using AI in Hiring",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/report-recommends-transparency-using-ai-hiring",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Resume Rejection Letter – No Interview",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/forms/resume-rejection-letter---no-interview",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "SHRM Talent 2025 Sneak Peek: AI, RTO, and Other Recruiting Trends",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/shrm-talent-2025-ai-rto-recruiting-trends",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Screening and Evaluating Job Candidates",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/toolkits/screening-evaluating-job-candidates",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Screening by Means of Pre-Employment Testing",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/toolkits/screening-means-pre-employment-testing",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Should Marijuana Be Removed from Pre-Employment Drug Screens?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/marijuana-removed-pre-employment-drug-screens",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Stop Fearing AI and 'Big Data' in Recruiting",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/stop-fearing-ai-big-data-recruiting",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Student and Exchange Worker Visa Interviews Resume",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/student-exchange-worker-visa-j1-f1-interviews-resume",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Talent Acquisition Is Being Reinvented for the AI Era",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/talent-acquisition-is-being-reinvented-for-the-ai-era",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "The AI Race: Why More HR Tech May Actually Break Your Hiring Funnel",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/ai-race-why-more-hr-tech-may-actually-break-hiring-funnel",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "The CHRO Response to Trump’s Executive Orders on Diversity, AI, Hiring, and Remote Work",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/chro-response-trump-executive-order-diversity-ai-hiring-remote-work",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "The Evolving Role of AI in Recruitment and Retention",
+      "type": "Article",
+      "url": "https://www.shrm.org/labs/resources/the-evolving-role-of-ai-in-recruitment-and-retention",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "The Future of Hiring: The Role of AI in Modern Recruitment Strategies",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/the-future-of-hiring--the-role-of-ai-in-modern-recruitment-strat",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "The Hiring Glitch: When AI Hires AI (Part 1)",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/flagships/ai-hi/hiring-glitch-when-ai-hires-ai",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "The Hiring Glitch: When AI Hires AI (Part 2)",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/flagships/ai-hi/hiring-glitch-when-ai-hires-ai-part-2",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "The Impact of AI on Talent Acquisition and Recruitment",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/the-impact-of-ai-on-talent-acquisition-and-recruitment",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "The Rise of AI-Powered Talent Acquisition",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/flagships/ai-hi/the-rise-of-ai-powered-talent-acquisition",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "The Risks of Pre-employment Social Media Screening",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/risks-pre-employment-social-media-screening",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Top 3 Pitfalls to Avoid When Investing in AI Recruitment Tech",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/top-pitfalls-to-avoid-when-investing-ai-recruitment-tech",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Transparency Essential When Using AI for Hiring",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/transparency-essential-using-ai-hiring",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Using AI to Break Barriers in Hiring Neurodivergent Talent",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/using-ai-to-break-barriers-hiring-neurodivergent-talent",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Validate Employment Tests to Avoid Lawsuits",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/validate-employment-tests-to-avoid-lawsuits",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Want to Really Get to Know Your Candidates? Interview for Emotional Intelligence",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/want-to-really-get-to-know-candidates-interview-emotional-intelligence",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "What AI Skills Should Hiring Employers Look For?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/what-ai-skills-should-hiring-employers-look-for",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "What compliance issues are involved in creating a pre-employment test?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/hr-answers/compliance-issues-involved-creating-pre-employment-test",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Will Human Recruiting Survive in an AI Future?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/will-human-recruiting-survive-ai-future",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "Your Resume, Not Your Cover Letter, Lands Interviews",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/career-advice-qa/resume-not-cover-letter-lands-interviews",
+      "level": 3,
+      "author": "SHRM"
+    },
+    {
+      "title": "AI-Driven Resume Ranking Ensuring Fair and Efficient Hiring Decision.",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/ai-driven-resume-ranking-ensuring-fair-and-efficient-hiring-decision?wpdmdl=52583&refresh=6826ec2d491af1747381293",
+      "level": 3,
+      "author": "author"
+    },
+    {
+      "title": "Ethical Implications of AI-Driven Recruitment: A Multi-Perspective Study on Bias and Transparency in Digital Hiring Platforms",
+      "type": "Paper",
+      "url": "https://jmi.stekom.ac.id/index.php/jmi/article/download/140/92",
+      "level": 3,
+      "author": "Fadlul Musrifah"
+    },
+    {
+      "title": "Equal Access or Algorithmic Barriers? AI and the Fight for Disability-Inclusive Hiring",
+      "type": "Paper",
+      "url": "https://ejournals.bc.edu/index.php/blsr/article/download/20977/13615",
+      "level": 3,
+      "author": "Kandel, Valerie"
+    },
+    {
+      "title": "From Resumes to Algorithms: The Rise of AI in Hiring",
+      "type": "Paper",
+      "url": "https://www.ijfmr.com/papers/2025/5/58660.pdf",
+      "level": 3,
+      "author": "Israr Qureshi"
+    },
+    {
+      "title": "A Study on Applicants’ Attitude Towards AI Chatbots in Hiring",
+      "type": "Paper",
+      "url": "https://www.ijfmr.com/papers/2025/4/54421.pdf",
+      "level": 3,
+      "author": "Priyanka Pramod Pawar"
+    },
+    {
+      "title": "AI Assistance in Human Resource Application Processing: Revolutionizing Recruitment and Hiring – Applicants Perspective",
+      "type": "Paper",
+      "url": "https://jier.org/index.php/journal/article/download/2503/2060",
+      "level": 3,
+      "author": "Ravinder Bonniga"
+    },
+    {
+      "title": "Streamlining Recruitment with AI: Design and Implementation of a Web Based Smart Hiring System",
+      "type": "Paper",
+      "url": "https://journals.umt.edu.pk/index.php/UMT-AIR/article/download/8106/3940",
+      "level": 3,
+      "author": "Aqsa Owais"
+    },
+    {
+      "title": "Leveraging AI and Digital Technologies to Transform On-Campus Recruitment for Design Students: Enhancing Employer Engagement and Hiring Outcomes",
+      "type": "Paper",
+      "url": "https://ijcesen.com/index.php/ijcesen/article/download/3779/1069",
+      "level": 3,
+      "author": "Kushal Karwa"
+    },
+    {
+      "title": "Ethical Implications of AI-Based Hiring Tools",
+      "type": "Paper",
+      "url": "https://sjaibt.org/index.php/j/article/download/27/681",
+      "level": 3,
+      "author": "Er. Lagan Goel"
+    },
+    {
+      "title": "Impact of ethical consideration on AI-Driven recruitment and hiring moderated through green HRM may lead to more ethical AI-Implementation",
+      "type": "Paper",
+      "url": "https://www.managementpaper.net/archives/2025/vol7issue1/PartD/7-1-51-862.pdf",
+      "level": 3,
+      "author": "L Kanagalakshmi"
+    },
+    {
+      "title": "AI'S ADOPTION IN RECRUITMENT ACROSS IT FIRMS IN CHENNAI DISTRICT: A DIGITAL TRANSFORMATION IN HIRING",
+      "type": "Paper",
+      "url": "https://tpmap.org/submission/index.php/tpm/article/download/3158/2360",
+      "level": 3,
+      "author": "S. KHAJA THAMEEM AHMED"
+    },
+    {
+      "title": "Edu Scan: Optimizing talent discovery and streamlining hiring practices using AI",
+      "type": "Paper",
+      "url": "https://ete.sciten.org/index.php/ete/article/download/19/34",
+      "level": 3,
+      "author": "Meghana Atmakuri"
+    },
+    {
+      "title": "Automated hiring platforms as mythmaking machines and their symbolic economy",
+      "type": "Paper",
+      "url": "https://publicera.kb.se/jdsr/article/download/40459/29395",
+      "level": 3,
+      "author": "Étienne Grenier"
+    },
+    {
+      "title": "How to Improve Fairness Perceptions of AI in Hiring: The Crucial Role of Positioning and Sensitization",
+      "type": "Paper",
+      "url": "https://www.aiethicsjournal.org/_files/ugd/c57e34_1f9717abf52b496c943981fb8e211d76.pdf",
+      "level": 3,
+      "author": "Anna Lena Hunkenschroer"
+    },
+    {
+      "title": "THE LEGAL ISSUES REGARDING THE USE OF ARTIFICIAL INTELLIGENCE TO SCREEN SOCIAL MEDIA PROFILES FOR THE HIRING OF PROSPECTIVE EMPLOYEES",
+      "type": "Paper",
+      "url": "https://obiter.mandela.ac.za/article/view/14254",
+      "level": 3,
+      "author": "Sershiv Reddy"
+    },
+    {
+      "title": "Data Governance for Equitable Automated Hiring",
+      "type": "Paper",
+      "url": "https://www.ideals.illinois.edu/items/135943/bitstreams/444743/data.pdf",
+      "level": 3,
+      "author": "Stefanie Nordstrom"
+    },
+    {
+      "title": "HR Analytics Blog",
+      "type": "Article",
+      "url": "https://www.aihr.com/hr-analytics-blog/",
+      "level": 4
+    },
+    {
+      "title": "People Analytics Archives",
+      "type": "Article",
+      "url": "https://www.aihr.com/skills/people-analytics/",
+      "level": 4
+    },
+    {
+      "title": "Different types of syntactic agreement recruit the same units within large language models",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2026.acl-long.7/",
+      "level": 4,
+      "author": "Daria Kryvosheieva"
+    },
+    {
+      "title": "How To Use AI in HR Analytics: Your 2026 Go-To Guide",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/ai-in-hr-analytics/",
+      "level": 4
+    },
+    {
+      "title": "1. Do the federal employment discrimination laws enforced by EEOC apply to my business?",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/employers/small-business/1-do-federal-employment-discrimination-laws-enforced-eeoc-apply-my",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "What is Employment Discrimination?",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/youth/what-employment-discrimination-1",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "AI in Recruitment: Managing the Risks for Successful Adoption",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/ai-in-recruitment/",
+      "level": 4
+    },
+    {
+      "title": "Irrelevant Alternatives Bias Large Language Model Hiring Decisions",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2024.findings-emnlp.405/",
+      "level": 4,
+      "author": "Kremena Valkanova"
+    },
+    {
+      "title": "Do Large Language Models Discriminate in Hiring Decisions on the Basis of Race, Ethnicity, and Gender?",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2024.acl-short.37/",
+      "level": 4,
+      "author": "Haozhe An"
+    },
+    {
+      "title": "The impact of AI on recruitment",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/impact-ai-recruitment/",
+      "level": 4
+    },
+    {
+      "title": "Algorithmic Management in Organizations: Benefits, Challenges, and Best Practices",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/algorithmic-management/",
+      "level": 4
+    },
+    {
+      "title": "What Is Workforce Analytics? Your 2026 A-Z Guide",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/workforce-analytics/",
+      "level": 4
+    },
+    {
+      "title": "EEOC Releases New Guide for Federal Employees Filing Employment Discrimination Appeals",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/eeoc-releases-new-guide-federal-employees-filing-employment-discrimination-appeals",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "How to File a Charge of Employment Discrimination",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/how-file-charge-employment-discrimination",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "NEW GALLUP POLL ON EMPLOYMENT DISCRIMINATION SHOWS PROGRESS, PROBLEMS 40 YEARS AFTER FOUNDING OF EEOC",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/new-gallup-poll-employment-discrimination-shows-progress-problems-40-years-after-1",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "People Analytics",
+      "type": "Article",
+      "url": "https://www.aihr.com/blog/people-analytics/",
+      "level": 4
+    },
+    {
+      "title": "5 Tips for Vetting, Buying, and Auditing AI Hiring Tools",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/5-tips-vetting-buying-auditing-ai-hiring-tools",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "7 Practical Ways to Reduce Bias in Your Hiring Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/7-practical-ways-to-reduce-bias-hiring-process",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "As AI Expands Talent Analytics, Metrics Alone Are No Longer an Advantage",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/as-ai-expands-talent-analytics-metrics-alone-are-no-longer",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Candidate Experience Audits Are Core to Recruiting",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/candidate-experience-audits-core-to-recruiting",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Ending Weight Bias in the Hiring Process Starts with Being Conscious of It",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/ending-weight-bias-hiring-process-starts-conscious",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "How CHROs Can Power Up Their People Analytics",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/how-chros-can-power-up-their-people-analytics--",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "How GenAI is Transforming People Analytics Software",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/artificial-intelligence-transform-people-analytics-softward",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "How Organizations Use Talent Analytics for Better People Decisions",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/workplace/how-organizations-use-talent-analytics",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "How People Analytics Shape Key Decisions",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/how-people-analytics-shape-key-decisions",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Avoid Beauty Bias When Hiring",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-avoid-beauty-bias-hiring",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Curb Unconscious Bias in Hiring",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-curb-unconscious-bias-in-hiring",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Drive Bias Out of Recruiting, Hiring",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/how-to-drive-bias-recruiting-hiring",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Gain Competitive Advantage Through Workforce Analytics",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/how-to-gain-competitive-advantage-workforce-analytics",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Make HR Analytics Simple and Human",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/hr-magazine/how-to-make-hr-analytics-simple-human",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "How to Start and Scale HR Analytics for Almost Free",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/how-to-start-scale-hr-analytics-almost-free",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Is Your AI Hiring Tool Discriminating? Here's How to Find Out",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/ai-hiring-tools-discrimination-how-to-validate",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Navigating Anti-Discrimination Law in the Hiring Process",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/navigating-anti-discrimination-law-hiring-process",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Pandemic Prompts Creation of New People Analytics Tools",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/pandemic-prompts-creation-new-people-analytics-tools",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "People Analytics: How Better Workplaces Start withData",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/flagships/all-things-work/people-analytics-how-better-workplaces-start-data",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Researchers Say New Study Method Catches Resume Bias",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/researchers-say-new-study-method-catches-resume-bias",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Translating Talent Analytics into Cost Metrics C-Suites Care About",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/fact-sheet/translating-talent-analytics-into-cost-metrics-c-suites",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Viewpoint: How a Person's Name Can Prompt Hiring Discrimination",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/employee-relations/viewpoint-how-persons-name-can-prompt-hiring-discrimination",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "AI-Recruitment And Talent Analytics System",
+      "type": "Paper",
+      "url": "https://iarjset.com/wp-content/uploads/2026/10/IARJSET131026-AI.pdf",
+      "level": 4,
+      "author": "Mrs. Hemalatha M"
+    },
+    {
+      "title": "2. What are my responsibilities under federal employment discrimination laws?",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/employers/small-business/2-what-are-my-responsibilities-under-federal-employment-discrimination",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "3. Who is protected from employment discrimination?",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/employers/small-business/3-who-protected-employment-discrimination",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Combating Employment Discrimination in Construction",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/combating-employment-discrimination-construction",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "EEOC ANNOUNCES PILOT PROJECTS TO TEST FOR EMPLOYMENT DISCRIMINATION",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/eeoc-announces-pilot-projects-test-employment-discrimination",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "EEOC Announces Featured Speakers at Annual EXCEL Conference on Employment Discrimination Law",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/eeoc-announces-featured-speakers-annual-excel-conference-employment-discrimination-law",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "EEOC Releases Information about Employment Discrimination Against Caregivers",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/eeoc-releases-information-about-employment-discrimination-against-caregivers",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "EEOC and Arab, Sikh, South Asian Groups Co-sponsor Community Forum On Employment Discrimination",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/eeoc-and-arab-sikh-south-asian-groups-co-sponsor-community-forum-employment-discrimination",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Employment Discrimination Based on Religion, Ethnicity, or Country of Origin",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/fact-sheet/employment-discrimination-based-religion-ethnicity-or-country-origin",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Employment Discrimination Laws 'New Frontier' In War Against Human Labor Trafficking",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/employment-discrimination-laws-new-frontier-war-against-human-labor-trafficking",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Employment Discrimination and the 2009 H1N1 Flu Virus (Swine Flu)",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/fact-sheet/employment-discrimination-and-2009-h1n1-flu-virus-swine-flu",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Employment Discrimination in the Aftermath of September 11",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/meetings/employment-discrimination-aftermath-september-11",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Interagency Collaboration in Enforcing Federal Employment Discrimination Laws",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/interagency-collaboration-enforcing-federal-employment-discrimination-laws",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Joint Statement Against Employment Discrimination in the Aftermath of the September 11 Terrorist Attacks",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/joint-statement-against-employment-discrimination-aftermath-september-11-terrorist-attacks",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Meeting of January 31, 2023 - Navigating Employment Discrimination in AI and Automated Systems: A New Civil Rights Frontier",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/meetings/meeting-january-31-2023-navigating-employment-discrimination-ai-and-automated-systems-new",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Meeting of November 20, 2008 - Employment Discrimination Faced by Individuals with Arrest and Conviction Records",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/meetings/meeting-november-20-2008-employment-discrimination-faced-individuals-arrest-and-conviction",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Protections Against Employment Discrimination for Service Members and Veterans",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/protections-against-employment-discrimination-service-members-and-veterans",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "READOUT: EEOC and US DOL’s OFCCP hosted A.I. and Algorithmic Fairness and HIRE Initiatives roundtable",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/readout-eeoc-and-us-dols-ofccp-hosted-ai-and-algorithmic-fairness-and-hire-initiatives",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Recission of Mandatory Binding Arbitration of Employment Discrimination Disputes as a Condition of Employment",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/wysk/recission-mandatory-binding-arbitration-employment-discrimination-disputes-condition",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Remedies For Employment Discrimination",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/remedies-employment-discrimination",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Repeal of Local EEO Ordinance Will Not Affect Employment Discrimination Filings with EEOC",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/repeal-local-eeo-ordinance-will-not-affect-employment-discrimination-filings-eeoc",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Social Media Is Part of Today's Workplace but its Use May Raise Employment Discrimination Concerns",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/social-media-part-todays-workplace-its-use-may-raise-employment-discrimination-concerns",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "WAL-MART TV AD TELLS THE STORY OF TWO DEAF MEN'S EMPLOYMENT DISCRIMINATION CLAIM AGAINST THE RETAIL GIANT",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/wal-mart-tv-ad-tells-story-two-deaf-mens-employment-discrimination-claim-against-retail",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Walmart to Pay $230,000 to Deaf Applicant in EEOC Disability Hiring Discrimination Suit",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/newsroom/walmart-pay-230000-deaf-applicant-eeoc-disability-hiring-discrimination-suit",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "What You Should Know: HIV/AIDS & Employment Discrimination",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/laws/guidance/what-you-should-know-hivaids-employment-discrimination",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "Who is an \"Employee\" Under Federal Employment Discrimination Laws?",
+      "type": "Docs",
+      "url": "https://www.eeoc.gov/employers/small-business/who-employee-under-federal-employment-discrimination-laws",
+      "level": 4,
+      "author": "EEOC"
+    },
+    {
+      "title": "AI Can Develop Its Own Hiring Biases, Research Finds",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/ai-can-develop-its-own-hiring-biases",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Artificial Intelligence Can Boost HR Analytics, but Buyer Beware",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/hr-magazine/artificial-intelligence-can-boost-hr-analytics-buyer-beware",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Bill Aims to End Hiring Bias Against Workers Without Bachelor’s Degrees",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/bill-aims-end-hiring-bias-against-workers-without-bachelors-degrees",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Breaking Through Bias: Ethical and Inclusive Hiring",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/flagships/all-things-work/breaking-through-bias-ethical-inclusive-hiring",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Building HR's Influence Through People Analytics",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/building-hr-s-influence-through-people-analytics",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Case Study: People Analytics Unearth Valuable Insights on PTO",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/case-study-people-analytics-unearth-valuable-insights-pto",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Does Hiring for 'Culture Fit' Perpetuate Bias?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/hr-magazine/hiring-culture-fit-perpetuate-bias",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Eliminating Biases in Hiring: Structured Interviewing and AI Solutions",
+      "type": "Article",
+      "url": "https://www.shrm.org/labs/resources/eliminating-biases-in-hiring--structured-interviewing-and-ai-solutions",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Is Human Network Analysis the Next Frontier in People Analytics?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/human-network-analysis-next-frontier-people-analytics",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "New Illinois Law Prohibits Employment Discrimination Against Caregivers",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/new-illinois-law-prohibits-discrimination-against-caregivers",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Nike to Make Changes to Remove Bias in Hiring, Promoting",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/inclusion-diversity/nike-to-make-changes-to-remove-bias-hiring-promoting",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Not All State Employment Discrimination Laws Are Created Equal",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/not-state-employment-discrimination-laws-created-equal",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Ohio Revamps Employment Discrimination Statutes",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/ohio-revamps-employment-discrimination-statutes",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Older Applicant Denied Job Interview Has No Discrimination Claim",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/older-applicant-denied-job-interview-no-discrimination-claim",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "People Analytics Credential",
+      "type": "Article",
+      "url": "https://www.shrm.org/credentials/specialty-credentials/people-analytics-credential",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "People Analytics Market Matures as AI Reshapes Technology",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/people-analytics-market-matures-ai-reshapes-technology",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "People Analytics: Taking Data-Driven Action",
+      "type": "Article",
+      "url": "https://www.shrm.org/events-education/education/seminars/strategy-leadership/people-analytics-taking-data-driven-action",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Political Bias in Hiring Can Impact Workplace Diversity",
+      "type": "Article",
+      "url": "https://www.shrm.org/enterprise-solutions/insights/political-bias-hiring-can-impact-workplace-diversity",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Privacy and Ethics ​in People Analytics",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/research/privacy-and-ethics-in-people-analytics",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Rejected Job Applicant May Go Forward with Disability Bias Claim",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/rejected-job-applicant-may-go-forward-disability-bias-claim",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Retaining Top Talent Through HR Analytics in Competitive Markets",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/retaining-top-talent-hr-analytics-competitive-markets",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "SHRM Now Offering People Analytics Specialty Credential",
+      "type": "Article",
+      "url": "https://www.shrm.org/about/press-room/shrm-now-offering-people-analytics-specialty-credential",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "SHRM Research: HR Professionals Seek the Responsible Use of People Analytics and AI",
+      "type": "Article",
+      "url": "https://www.shrm.org/about/press-room/shrm-research-hr-professionals-seek-responsible-use-people-analytics-ai",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Screening Candidates' Social Media May Lead to TMI, Discrimination Claims",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/screening-candidates-social-media-may-lead-to-tmi-discrimination-claims",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Talent Analytics",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/topics/talent-analytics",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Talent Analytics and Skills Gaps: A Practical Starting Point",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/employee-relations/talent-analytics-skills-gaps-practical-starting-point",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "The Benefits of People Analytics in a Time of Uncertainty",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/benefits-people-analytics-time-uncertainty",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "The Surge of People Analytics Technologies",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/technology/surge-people-analytics-technologies",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Using Talent Analytics to Predict and Perform: HR’s Playbook",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/tools/hr-answers/using-talent-analytics-to-predict-and-perform--hr-s-playbook",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Why Talent Analytics Could Be the Missing Link to HR Excellence",
+      "type": "Article",
+      "url": "https://www.shrm.org/executive-network/insights/why-talent-analytics-could-be-missing-link-to-hr-excellence",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Will AI Remove Hiring Bias?",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/will-ai-remove-hiring-bias",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Worker Hired by Staffing Agency Can Bring Bias Suit Against Client Company",
+      "type": "Article",
+      "url": "https://www.shrm.org/topics-tools/employment-law-compliance/worker-hired-staffing-agency-can-bring-bias-suit-client-company",
+      "level": 4,
+      "author": "SHRM"
+    },
+    {
+      "title": "Claude AI in HR & Recruiting (These 5 Use Cases Save 10+ Hours a Week)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gXPVOZf40yA",
+      "author": "Learning Systems by Selleo"
+    },
+    {
+      "title": "People Ops Foundation: the COO of HR & RACI · Head of People Operations with AI · Class 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_96BEznFkEI",
+      "author": "Mike Pritula Academy International"
+    },
+    {
+      "title": "Writing Job Descriptions with AI | AI for HR & Recruiting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4YFP7nLR460",
+      "author": "WBF Academy English"
+    },
+    {
+      "title": "Introducing AI in HR",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qY1c99gYeoM",
+      "author": "5 Tool Employee Framework"
+    },
+    {
+      "title": "I Built an AI System That Automates My Job Applications (n8n tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lq8OaM-SeJo",
+      "author": "Michele Torti"
+    },
+    {
+      "title": "AI in HR: Practical Strategies to Enhance People Operations [Webinar]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YTQmVcI1eD8",
+      "author": "Payentry"
+    },
+    {
+      "title": "How to use AI for Recruiting Operations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AWOXXhakonQ",
+      "author": "PromptMates"
+    },
+    {
+      "title": "How to Use Claude for HR: Advanced Workflows (Live Demos)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8PBWb3TNJpI",
+      "author": "Windmill"
+    },
+    {
+      "title": "anubhavv2/ats_analytics",
+      "type": "Repo",
+      "url": "https://github.com/anubhavv2/ats_analytics",
+      "author": "anubhavv2",
+      "level": 2
+    },
+    {
+      "title": "Create a HR Dashboard with Tableau - Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wSfyBw1rlJ4",
+      "author": "Chandoo",
+      "level": 2
+    },
+    {
+      "title": "Excel Skills EVERYONE Should Know | Step-by-step HR project walkthrough (dataset included!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Utlg5x34FqQ",
+      "author": "Maven Analytics",
+      "level": 2
+    },
+    {
+      "title": "HR Analytics with Pandas: Turnover & Retention Metrics in Python",
+      "type": "Course",
+      "url": "https://www.mathewkanalytics.com/lessons/pandas-projects/003-hr-analytics-with-pandas/",
+      "author": "Mathew Kan Analytics",
+      "level": 2
+    },
+    {
+      "title": "Power BI for HR | How to Build an Interactive Dashboard & HR Data Analytics [2025]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kqmqO_OPEbE",
+      "author": "AIHR - Academy to Innovate HR",
+      "level": 2
+    },
+    {
+      "title": "11.1 Performance Evaluation Systems - Introduction to Human Resource Management",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/introhrm/chapter/11-1-performance-evaluation-systems/",
+      "author": "University of Wisconsin",
+      "level": 2
+    },
+    {
+      "title": "11.2 Appraisal Methods - Introduction to Human Resource Management",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/introhrm/chapter/11-2-appraisal-methods/",
+      "author": "University of Wisconsin",
+      "level": 2
+    },
+    {
+      "title": "11.3 Completing and Conducting the Appraisal - Introduction to Human Resource Management",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/introhrm/chapter/11-3-completing-and-conducting-the-appraisal/",
+      "author": "University of Wisconsin",
+      "level": 2
+    },
+    {
+      "title": "11.6 Talent Development and Succession Planning - Principles of Management | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-management/pages/11-6-talent-development-and-succession-planning",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "12.2 Diversity and the Workforce - Principles of Management | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-management/pages/12-2-diversity-and-the-workforce",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "12.7 Recommendations for Managing Diversity - Principles of Management | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-management/pages/12-7-recommendations-for-managing-diversity",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "4.1 The Recruitment Process - Introduction to Human Resource Management",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/introhrm/chapter/4-1-the-recruitment-process/",
+      "author": "University of Wisconsin",
+      "level": 2
+    },
+    {
+      "title": "4.3 Recruitment Strategies - Introduction to Human Resource Management",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/introhrm/chapter/4-3-recruitment-strategies/",
+      "author": "University of Wisconsin",
+      "level": 2
+    },
+    {
+      "title": "5.2 Criteria Development and Résumé Review - Introduction to Human Resource Management",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/introhrm/chapter/5-2-criteria-development-and-resume-review/",
+      "author": "University of Wisconsin",
+      "level": 2
+    },
+    {
+      "title": "5.3 Interviewing - Introduction to Human Resource Management",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/introhrm/chapter/5-3-interviewing/",
+      "author": "University of Wisconsin",
+      "level": 2
+    },
+    {
+      "title": "5.4 Testing and Selecting - Introduction to Human Resource Management",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/introhrm/chapter/5-4-testing-and-selecting/",
+      "author": "University of Wisconsin",
+      "level": 2
+    },
+    {
+      "title": "A guide to structured interviewing for better hiring practices - Google re:Work",
+      "type": "Docs",
+      "url": "https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices?hl=en-US",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Accomplishment Records",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/accomplishment-records/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "anushreeayyar/Recruiting-Funnel-Analysis",
+      "type": "Repo",
+      "url": "https://github.com/anushreeayyar/Recruiting-Funnel-Analysis",
+      "author": "anushreeayyar",
+      "level": 2
+    },
+    {
+      "title": "Anway-Manegaonkar/Recruitment-Analytics",
+      "type": "Repo",
+      "url": "https://github.com/Anway-Manegaonkar/Recruitment-Analytics",
+      "author": "Anway-Manegaonkar",
+      "level": 2
+    },
+    {
+      "title": "Ayush07-sys/job_hunt_analytics: End-to-End recruitment analytics project using Python, SQL, and Power BI",
+      "type": "Repo",
+      "url": "https://github.com/Ayush07-sys/job_hunt_analytics",
+      "author": "Ayush07-sys",
+      "level": 2
+    },
+    {
+      "title": "Businessexcellence/M-M---Process-Audit-Dashboard: NA",
+      "type": "Repo",
+      "url": "https://github.com/Businessexcellence/M-M---Process-Audit-Dashboard",
+      "author": "Business excellence",
+      "level": 2
+    },
+    {
+      "title": "Conducting interviews | Careers & Employability | The University of Sheffield",
+      "type": "Docs",
+      "url": "https://sheffield.ac.uk/careers/employers/support/conducting-interviews",
+      "author": "University of Sheffield",
+      "level": 2
+    },
+    {
+      "title": "How to build an Interactive HR Dashboard in Excel | HR Analytics in Excel [2025]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0IFYY7a5pAo",
+      "author": "AIHR - Academy to Innovate HR",
+      "level": 2
+    },
+    {
+      "title": "Interviews and selection | Recruitment and selection | University of Exeter",
+      "type": "Docs",
+      "url": "https://www.exeter.ac.uk/staff/employment/recruitment/guidance/interviews-selection/",
+      "author": "University of Exeter",
+      "level": 2
+    },
+    {
+      "title": "kartik20021111/recruitment-funnel-analytics",
+      "type": "Repo",
+      "url": "https://github.com/kartik20021111/recruitment-funnel-analytics",
+      "author": "kartik20021111",
+      "level": 2
+    },
+    {
+      "title": "modhialhamdan/hr-analytics-dashboard: HR analytics dashboard built using Python, SQLite, and Streamlit.",
+      "type": "Repo",
+      "url": "https://github.com/modhialhamdan/hr-analytics-dashboard",
+      "author": "modhialhamdan",
+      "level": 2
+    },
+    {
+      "title": "mohit-ogalapur/hr-recruitment-funnel-power-bi-dashboard-mohit",
+      "type": "Repo",
+      "url": "https://github.com/mohit-ogalapur/hr-recruitment-funnel-power-bi-dashboard-mohit",
+      "author": "mohit-ogalapur",
+      "level": 2
+    },
+    {
+      "title": "Nicoloiudica/Recruitment-Funnel-Analysis",
+      "type": "Repo",
+      "url": "https://github.com/Nicoloiudica/Recruitment-Funnel-Analysis",
+      "author": "Nicoloiudica",
+      "level": 2
+    },
+    {
+      "title": "priyabiradar59/recruitment-funnel-intelligence",
+      "type": "Repo",
+      "url": "https://github.com/priyabiradar59/recruitment-funnel-intelligence",
+      "author": "Priya Biradar",
+      "level": 2
+    },
+    {
+      "title": "Selection Methods and Criteria | Recruitment",
+      "type": "Docs",
+      "url": "https://www.recruitment.admin.cam.ac.uk/selection-methods-and-criteria",
+      "author": "University of Cambridge",
+      "level": 2
+    },
+    {
+      "title": "Sharayu-Irale/Recruitment_and_Hiring_Funnel_Analytics",
+      "type": "Repo",
+      "url": "https://github.com/Sharayu-Irale/Recruitment_and_Hiring_Funnel_Analytics",
+      "author": "Sharayu-Irale",
+      "level": 2
+    },
+    {
+      "title": "ShivamPatidar3/-hiring-process-analytics",
+      "type": "Repo",
+      "url": "https://github.com/ShivamPatidar3/-hiring-process-analytics",
+      "author": "ShivamPatidar3",
+      "level": 2
+    },
+    {
+      "title": "tal-lez/hr-attrition-analysis",
+      "type": "Repo",
+      "url": "https://github.com/tal-lez/hr-attrition-analysis",
+      "author": "tal-lez",
+      "level": 2
+    },
+    {
+      "title": "Uthpala2002/Recruitment-Analytics-Dashboard",
+      "type": "Repo",
+      "url": "https://github.com/Uthpala2002/Recruitment-Analytics-Dashboard",
+      "author": "Uthpala2002",
+      "level": 2
+    },
+    {
+      "title": "vineet416/Hiring_Process_Analytics",
+      "type": "Repo",
+      "url": "https://github.com/vineet416/Hiring_Process_Analytics",
+      "author": "vineet416",
+      "level": 2
+    },
+    {
+      "title": "11.5 Building an Organization for the Future - Principles of Management | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-management/pages/11-5-building-an-organization-for-the-future",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "ammarelsayed-2a/Project-15-Python-For-Data-Analysis-HR",
+      "type": "Repo",
+      "url": "https://github.com/ammarelsayed-2a/Project-15-Python-For-Data-Analysis-HR",
+      "author": "Ammar El Sayed",
+      "level": 2
+    },
+    {
+      "title": "brengoh/HR-Recruitment-Funnel-Analysis-Improvement",
+      "type": "Repo",
+      "url": "https://github.com/brengoh/HR-Recruitment-Funnel-Analysis-Improvement",
+      "author": "brengoh",
+      "level": 2
+    },
+    {
+      "title": "Inder616/Recruitment-Funnel-Hiring-Analytics-Dashboard",
+      "type": "Repo",
+      "url": "https://github.com/Inder616/Recruitment-Funnel-Hiring-Analytics-Dashboard",
+      "author": "Inder616",
+      "level": 2
+    },
+    {
+      "title": "mohdkhalid575/Recruitment-Funnel-Analysis",
+      "type": "Repo",
+      "url": "https://github.com/mohdkhalid575/Recruitment-Funnel-Analysis",
+      "author": "Mohd Khalid",
+      "level": 2
+    },
+    {
+      "title": "Rosalyn-DSAI/hr-hiring-funnel: Power BI hiring funnel & hires-by-source dashboard (sample HR dataset)",
+      "type": "Repo",
+      "url": "https://github.com/Rosalyn-DSAI/hr-hiring-funnel",
+      "author": "Rosalyn-DSAI",
+      "level": 2
+    },
+    {
+      "title": "rutika-oss/Recruitment-Analysis-Dashboard",
+      "type": "Repo",
+      "url": "https://github.com/rutika-oss/Recruitment-Analysis-Dashboard",
+      "author": "Rutika",
+      "level": 2
+    },
+    {
+      "title": "vikashGiri27/HR-Analytics-end-to-end-project",
+      "type": "Repo",
+      "url": "https://github.com/vikashGiri27/HR-Analytics-end-to-end-project",
+      "author": "vikashGiri27",
+      "level": 2
+    },
+    {
+      "title": "HR Analytics Data Science Project Using Python | Sachin Sirohi",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QHKJrYtu-_4",
+      "author": "Code With Sachin Sirohi",
+      "level": 2
+    },
+    {
+      "title": "Claude for Excel: Run an Adverse Impact Analysis in 15 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m5XityG5w7E",
+      "author": "The Talent Supply Chain",
+      "level": 2
+    },
+    {
+      "title": "Python Tutorial: Human Resources Analytics: Predicting Employee Churn in Python | Intro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mQVaIHE9ePU",
+      "author": "DataCamp",
+      "level": 2
+    },
+    {
+      "title": "scientific12/Hr_recruitment-dashboard",
+      "type": "Repo",
+      "url": "https://github.com/scientific12/Hr_recruitment-dashboard",
+      "author": "scientific12",
+      "level": 2
+    },
+    {
+      "title": "NelsonRamos-code/End-to-End-HR-Pipeline-Analysis-and-Dashboard",
+      "type": "Repo",
+      "url": "https://github.com/NelsonRamos-code/End-to-End-HR-Pipeline-Analysis-and-Dashboard",
+      "author": "NelsonRamos-code",
+      "level": 2
+    },
+    {
+      "title": "FAT* 2018 Translation Tutorial: People Analytics and Employment Selection",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5R5bdahjc9Q",
+      "author": "ACM FAccT Conference",
+      "level": 2
+    },
+    {
+      "title": "13.2 Industrial Psychology: Selecting and Evaluating Employees - Psychology 2e | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/psychology-2e/pages/13-2-industrial-psychology-selecting-and-evaluating-employees",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "16.5: Effective Selection and Placement Strategies - Business LibreTexts",
+      "type": "Course",
+      "url": "https://biz.libretexts.org/Bookshelves/Management/Principles_of_Management/16%3A_Strategic_Human_Resource_Management/16.5%3A_Effective_Selection_and_Placement_Strategies",
+      "author": "LibreTexts",
+      "level": 2
+    },
+    {
+      "title": "Chapter 37 Investigating Disparate Impact | R for HR: An Introduction to Human Resource Analytics Using R",
+      "type": "Course",
+      "url": "https://rforhr.com/disparateimpact.html",
+      "author": "David Caughlin",
+      "level": 3
+    },
+    {
+      "title": "pratiksha-rohankar/Talent-Acquisition-Analytics-Dashboard",
+      "type": "Repo",
+      "url": "https://github.com/pratiksha-rohankar/Talent-Acquisition-Analytics-Dashboard",
+      "author": "pratiksha-rohankar",
+      "level": 2
+    },
+    {
+      "title": "ranjanii925/Job-Portal-and-Recruitment-Analysis",
+      "type": "Repo",
+      "url": "https://github.com/ranjanii925/Job-Portal-and-Recruitment-Analysis",
+      "author": "ranjanii925",
+      "level": 2
+    },
+    {
+      "title": "Chapter 38 Estimating Criterion-Related Validity of a Selection Tool Using Correlation | R for HR: An Introduction to Human Resource Analytics Using R",
+      "type": "Course",
+      "url": "https://rforhr.com/criterionrelatedvalidity.html",
+      "author": "David Caughlin",
+      "level": 3
+    },
+    {
+      "title": "Chapter 39 Predicting Criterion Scores Based on Selection Tool Scores Using Simple Linear Regression | R for HR: An Introduction to Human Resource Analytics Using R",
+      "type": "Course",
+      "url": "https://rforhr.com/predictingcriterionscores.html",
+      "author": "David Caughlin",
+      "level": 3
+    },
+    {
+      "title": "Chapter 40 Estimating Incremental Validity of a Selection Tool Using Multiple Linear Regression | R for HR: An Introduction to Human Resource Analytics Using R",
+      "type": "Course",
+      "url": "https://rforhr.com/incrementalvalidity.html",
+      "author": "David Caughlin",
+      "level": 3
+    },
+    {
+      "title": "Chapter 41 Applying a Compensatory Approach to Selection Decisions Using Multiple Linear Regression | R for HR: An Introduction to Human Resource Analytics Using R",
+      "type": "Course",
+      "url": "https://rforhr.com/compensatory.html",
+      "author": "David Caughlin",
+      "level": 3
+    },
+    {
+      "title": "Chapter 42 Applying a Noncompensatory Approach to Selection Decisions Using Angoff Method | R for HR: An Introduction to Human Resource Analytics Using R",
+      "type": "Course",
+      "url": "https://rforhr.com/multiplecutoff.html",
+      "author": "David Caughlin",
+      "level": 3
+    },
+    {
+      "title": "Chapter 43 Testing for Differential Prediction Using Moderated Multiple Linear Regression | R for HR: An Introduction to Human Resource Analytics Using R",
+      "type": "Course",
+      "url": "https://rforhr.com/differentialprediction.html",
+      "author": "David Caughlin",
+      "level": 3
+    },
+    {
+      "title": "Chapter 44 Statistically & Empirically Cross-Validating a Selection Tool | R for HR: An Introduction to Human Resource Analytics Using R",
+      "type": "Course",
+      "url": "https://rforhr.com/crossvalidation.html",
+      "author": "David Caughlin",
+      "level": 3
+    },
+    {
+      "title": "anuhyasiddanthi/Time-to-Hire-and-Cost-per-Hire-Analysis-",
+      "type": "Repo",
+      "url": "https://github.com/anuhyasiddanthi/Time-to-Hire-and-Cost-per-Hire-Analysis-",
+      "author": "anuhyasiddanthi",
+      "level": 2
+    },
+    {
+      "title": "agrimams58/hiring-analytics-excel",
+      "type": "Repo",
+      "url": "https://github.com/agrimams58/hiring-analytics-excel",
+      "author": "agrimams58",
+      "level": 2
+    },
+    {
+      "title": "Reference checks - Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/reference-checks/",
+      "author": "University of Washington",
+      "level": 2
+    },
+    {
+      "title": "Gupta-Unnati/Recruitment-Analysis-Project-EXCEL-",
+      "type": "Repo",
+      "url": "https://github.com/Gupta-Unnati/Recruitment-Analysis-Project-EXCEL-",
+      "author": "Gupta-Unnati",
+      "level": 2
+    },
+    {
+      "title": "chaithanya-nandam/Recruitment-Analytics-Dashboard",
+      "type": "Repo",
+      "url": "https://github.com/chaithanya-nandam/Recruitment-Analytics-Dashboard",
+      "author": "chaithanya-nandam",
+      "level": 2
+    },
+    {
+      "title": "atulpal02/HR-recruitment-analysis-Dashboard",
+      "type": "Repo",
+      "url": "https://github.com/atulpal02/HR-recruitment-analysis-Dashboard",
+      "author": "atulpal02",
+      "level": 2
+    },
+    {
+      "title": "Theofficialilakkiyaraja/HR-Recruitment-Analytics-Dashboard",
+      "type": "Repo",
+      "url": "https://github.com/Theofficialilakkiyaraja/HR-Recruitment-Analytics-Dashboard",
+      "author": "Theofficialilakkiyaraja",
+      "level": 2
+    },
+    {
+      "title": "Bmounika4/Hiring-Process-Analytics",
+      "type": "Repo",
+      "url": "https://github.com/Bmounika4/Hiring-Process-Analytics",
+      "author": "Bmounika4",
+      "level": 2
+    },
+    {
+      "title": "debabratapruseth/FairHire-Detecting-and-Fixing-Bias-in-AI-Hiring-Models",
+      "type": "Repo",
+      "url": "https://github.com/debabratapruseth/FairHire-Detecting-and-Fixing-Bias-in-AI-Hiring-Models",
+      "author": "Debabrata Pruseth",
+      "level": 3
+    },
+    {
+      "title": "7.20: Recruiting and Selecting Qualified Job Applicants - Business LibreTexts",
+      "type": "Course",
+      "url": "https://biz.libretexts.org/Courses/Lumen_Learning/Principles_of_Management_%28Lumen%29/07%3A_Human_Resource_Management/7.20%3A_Recruiting_and_Selecting_Qualified_Job_Applicants",
+      "author": "Lumen Learning",
+      "level": 2
+    },
+    {
+      "title": "Prepare and conduct the interview - Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/interviewing/prepare-and-conduct-the-interview/",
+      "author": "University of Washington",
+      "level": 2
+    },
+    {
+      "title": "Developing and extending the offer - Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/developing-and-extending-the-offer/",
+      "author": "University of Washington",
+      "level": 2
+    },
+    {
+      "title": "Preparing for an Interview | People & Culture",
+      "type": "Docs",
+      "url": "https://hr.berkeley.edu/hr-network/central-guide-managing-hr/managing-hr/recruiting-staff/employment/interviewing/preparing",
+      "author": "University of California, Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Developing Candidate Criteria/Rubric | Campus Human Resources",
+      "type": "Docs",
+      "url": "https://chr.ucla.edu/talent-acquisition-jobs/campus-staff-recruitment/screening-interviewing/candidate-rubric",
+      "author": "UCLA",
+      "level": 2
+    },
+    {
+      "title": "Realistic Job Previews",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/realistic-job-previews/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Selection Methods | CIPD",
+      "type": "Docs",
+      "url": "https://www.cipd.org/uk/knowledge/factsheets/selection-factsheet/",
+      "author": "CIPD",
+      "level": 2
+    },
+    {
+      "title": "How to Screen and Interview Prospective Staff | Human Resources",
+      "type": "Docs",
+      "url": "https://hr.ucmerced.edu/node/103",
+      "author": "University of California, Merced",
+      "level": 2
+    },
+    {
+      "title": "9.3: The Recruitment and Selection Process - Understanding Business",
+      "type": "Docs",
+      "url": "https://ecampusontario.pressbooks.pub/understandingbusiness/chapter/9-3-the-recruitment-and-selection-process/",
+      "author": "eCampusOntario",
+      "level": 2
+    },
+    {
+      "title": "Longlisting/Shortlisting | Recruitment",
+      "type": "Docs",
+      "url": "https://www.recruitment.admin.cam.ac.uk/longlistingshortlisting",
+      "author": "University of Cambridge",
+      "level": 2
+    },
+    {
+      "title": "Recruitment and Selection code of practice",
+      "type": "Docs",
+      "url": "https://www.bath.ac.uk/legal-information/recruitment-and-selection-code-of-practice/",
+      "author": "University of Bath",
+      "level": 2
+    },
+    {
+      "title": "Designing an Assessment Strategy",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/assessment-strategy/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Employee Hiring and History sample: Take a tour - Power BI | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-employee-hiring-history",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Staff Search Guide: Screening - Human Resources",
+      "type": "Docs",
+      "url": "https://hr.wfu.edu/welcome/careers/staff-search-guide/screening/",
+      "author": "Wake Forest University",
+      "level": 2
+    },
+    {
+      "title": "Effective interviewer training for better candidate experiences - Google re:Work",
+      "type": "Docs",
+      "url": "https://rework.withgoogle.com/intl/en/guides/effective-interviewer-training-for-better-candidate-experiences",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "8.4 Designing a Training Program – Introduction to Human Resource Management",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/introhrm/chapter/8-4-designing-a-training-program/",
+      "author": "University of Wisconsin",
+      "level": 2
+    },
+    {
+      "title": "Unit 4: Designing Structured Interviews",
+      "type": "Course",
+      "url": "https://oxford.edu.eu/training/talent-acquisition-and-interviewing/4/",
+      "author": "Oxford",
+      "level": 2
+    },
+    {
+      "title": "Training and Experience (T & E) Evaluations",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/training-and-experience-evaluations/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "8.3 Employee Selection - Introduction to Business 2e | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/introduction-business-2e/pages/8-3-employee-selection",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "ICMI 2026 Hiring-Bias Analysis — Reproducibility Package",
+      "type": "Repo",
+      "url": "https://github.com/HairuFan/icmi-2026-algorithmic-bias-hiring",
+      "author": "Hairu Fan and S. Wang",
+      "level": 2
+    },
+    {
+      "title": "Reference Checking",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/reference-checking/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "5.1 The Selection Process – Introduction to Human Resource Management",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/introhrm/chapter/5-1-the-selection-process/",
+      "author": "University of Wisconsin",
+      "level": 2
+    },
+    {
+      "title": "Situational Judgment Tests",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/situational-judgment-tests/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Interviews | People Directorate | StaffNet | The University of Manchester",
+      "type": "Docs",
+      "url": "https://www.staffnet.manchester.ac.uk/people/managers-essentials/recruiting-the-right-people/preparing-to-recruit/guidelines/interviews/",
+      "author": "www.staffnet.manchester.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Hiring Manager's Guide | Division of Human Resources",
+      "type": "Docs",
+      "url": "https://www.tarleton.edu/human-resources/current-employees/talent-acquisition/hiring-managers-guide/",
+      "author": "www.tarleton.edu",
+      "level": 2
+    },
+    {
+      "title": "Job Posting Procedures and Hiring Checklists | Human Resources Management",
+      "type": "Docs",
+      "url": "https://www.hrm.msstate.edu/managers/employment/procedures",
+      "author": "www.hrm.msstate.edu",
+      "level": 2
+    },
+    {
+      "title": "Selection Arrangements | Recruitment",
+      "type": "Docs",
+      "url": "https://www.recruitment.admin.cam.ac.uk/selection-arrangements",
+      "author": "www.recruitment.admin.cam.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Guidance for Candidates - University of Chichester",
+      "type": "Docs",
+      "url": "https://www.chi.ac.uk/about-us/working-for-us/guidance-for-candidates/",
+      "author": "www.chi.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Recruitment Services  | Florida Atlantic University | Florida Atlantic University",
+      "type": "Docs",
+      "url": "https://www.fau.edu/administration/hr/recruitment-services/",
+      "author": "www.fau.edu",
+      "level": 2
+    },
+    {
+      "title": "Hiring staff – Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/staff-hiring-process-overview/",
+      "author": "hr.uw.edu",
+      "level": 2
+    },
+    {
+      "title": "Developing Interview Questions - Recruitment - Supervisors - Human Resources | UMKC",
+      "type": "Docs",
+      "url": "https://www.umkc.edu/hr/supervisors/recruitment/developing-interview-questions.php",
+      "author": "www.umkc.edu",
+      "level": 2
+    },
+    {
+      "title": "3.1 Process for Recruiting 01 Full-Time Regular and 03 Part-Time Regular Staff | Human Resources",
+      "type": "Docs",
+      "url": "https://www.uab.edu/humanresources/home/recruitmentservices/managers-recruitment-toolkit/uab-staff-hiring-guidelines/recruitment-process/process-ft-pt-regular",
+      "author": "www.uab.edu",
+      "level": 2
+    },
+    {
+      "title": "Fair pre-employment inquiries – Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/interviewing/fair-pre-employment-inquiries/",
+      "author": "University of Washington",
+      "level": 2
+    },
+    {
+      "title": "Final Candidate Evaluation - TTF Searches | Office of the Provost",
+      "type": "Docs",
+      "url": "https://provost.uoregon.edu/final-candidate-evaluation-ttf-searches",
+      "author": "University of Oregon",
+      "level": 2
+    },
+    {
+      "title": "Planning and preparation | Recruitment and selection | University of Exeter",
+      "type": "Docs",
+      "url": "https://www.exeter.ac.uk/staff/employment/recruit/recruitment/selectionpanel/guidancenotesforchairofpanel/",
+      "author": "www.exeter.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Interviewing & Making an Offer | University of Rochester Human Resources",
+      "type": "Docs",
+      "url": "https://www.rochester.edu/human-resources/professional-success/managers-toolkit/recruiting-onboarding/interviewing-making-an-offer/",
+      "author": "www.rochester.edu",
+      "level": 2
+    },
+    {
+      "title": "Interview and Selection | UCOP",
+      "type": "Docs",
+      "url": "https://www.ucop.edu/local-human-resources/resources/manager-resources/hiring-process/interview-and-selection.html",
+      "author": "www.ucop.edu",
+      "level": 2
+    },
+    {
+      "title": "Staff Hiring and Extension Approvals - \n                Human Resources - Carnegie Mellon University",
+      "type": "Docs",
+      "url": "https://www.cmu.edu/hr/career/managers/recruiting-staffing/approvals.html",
+      "author": "www.cmu.edu",
+      "level": 2
+    },
+    {
+      "title": "Assessment Centers",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/assessment-centers/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Biographical Data (Biodata) Tests",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/biographical-data-biodata-tests/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Cognitive Ability Tests",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/cognitive-ability-tests/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Emotional Intelligence Tests",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/emotional-intelligence-tests/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Integrity/Honesty Tests",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/integrityhonesty-tests/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Job Knowledge Tests",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/job-knowledge-tests/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Personality Tests",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/personality-tests/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Work Samples and Simulations",
+      "type": "Docs",
+      "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/work-samples-and-simulations/",
+      "author": "U.S. Office of Personnel Management",
+      "level": 2
+    },
+    {
+      "title": "Interview Questions | Recruitment",
+      "type": "Docs",
+      "url": "https://www.recruitment.admin.cam.ac.uk/interview-questions",
+      "author": "University of Cambridge",
+      "level": 2
+    },
+    {
+      "title": "Principles of shortlisting | HR | University of York",
+      "type": "Docs",
+      "url": "https://www.york.ac.uk/staff/hr/managers/recruitment/shortlisting/principles/",
+      "author": "University of York",
+      "level": 2
+    },
+    {
+      "title": "Shortlist and interviews | People Directorate | StaffNet | The University of Manchester",
+      "type": "Docs",
+      "url": "https://www.staffnet.manchester.ac.uk/people/managers-essentials/recruiting-the-right-people/preparing-to-recruit/interviews/",
+      "author": "University of Manchester",
+      "level": 2
+    },
+    {
+      "title": "Candidate evaluation tips and guidelines – Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/interviewing/candidate-evaluation-tips-and-guidelines/",
+      "author": "University of Washington",
+      "level": 2
+    },
+    {
+      "title": "Phone screening – Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/interviewing/phone-screening/",
+      "author": "University of Washington",
+      "level": 2
+    },
+    {
+      "title": "Behavioral/Competency-based interviewing – Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/interviewing/behavioral-competency-based-interviewing/",
+      "author": "University of Washington",
+      "level": 2
+    },
+    {
+      "title": "Types of Interviews | People & Culture",
+      "type": "Docs",
+      "url": "https://hr.berkeley.edu/hr-network/central-guide-managing-hr/managing-hr/recruiting-staff/employment/interviewing/types",
+      "author": "University of California, Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Reference Checks | People & Culture",
+      "type": "Docs",
+      "url": "https://hr.berkeley.edu/hr-network/central-guide-managing-hr/managing-hr/recruiting-staff/employment/reference-checks",
+      "author": "University of California, Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Principles of Equitable Staff Recruitment: Unconscious Bias in the Hiring Process | Diversity and Human Rights (DHR)",
+      "type": "Docs",
+      "url": "https://www.uoguelph.ca/diversity-human-rights/training-educational-resources/principles-equitable-staff-recruitment-unconscious-bias-hiring",
+      "author": "University of Guelph",
+      "level": 2
+    },
+    {
+      "title": "Guidance on diversity interview questions – Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/interviewing/guidance-on-diversity-interview-questions/",
+      "author": "University of Washington",
+      "level": 2
+    },
+    {
+      "title": "Interviewing - CIRES",
+      "type": "Docs",
+      "url": "https://ciresconnect.colorado.edu/en_US/university-staff-hires/interviewing",
+      "author": "CIRES, University of Colorado Boulder",
+      "level": 2
+    },
+    {
+      "title": "Resumes & Interviews: Student Affairs - Northwestern",
+      "type": "Docs",
+      "url": "https://www.northwestern.edu/studentaffairs/community/student-affairs-staff/student-affairs-human-resources/staff-hiring/resumes-interviews.html",
+      "author": "Northwestern University",
+      "level": 2
+    },
+    {
+      "title": "Hire Inclusively | Career Services | University of Colorado Boulder",
+      "type": "Docs",
+      "url": "https://www.colorado.edu/career/employers/inclusive-hiring-and-retention-guide-employers/hire-inclusively",
+      "author": "University of Colorado Boulder",
+      "level": 2
+    },
+    {
+      "title": "Select Candidate and Make Offer: Student Affairs - Northwestern",
+      "type": "Docs",
+      "url": "https://www.northwestern.edu/studentaffairs/community/student-affairs-staff/student-affairs-human-resources/staff-hiring/select-candidate-and-make-offer.html",
+      "author": "www.northwestern.edu",
+      "level": 2
+    },
+    {
+      "title": "Offer and appointment | Recruitment and selection | University of Exeter",
+      "type": "Docs",
+      "url": "https://www.exeter.ac.uk/staff/employment/recruitment/guidance/offer/",
+      "author": "www.exeter.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Developing Interview Questions | Campus Human Resources",
+      "type": "Docs",
+      "url": "https://chr.ucla.edu/node/32491",
+      "author": "chr.ucla.edu",
+      "level": 2
+    },
+    {
+      "title": "Developing Candidate Criteria/Rubric | Campus Human Resources",
+      "type": "Docs",
+      "url": "https://chr.ucla.edu/node/36314",
+      "author": "chr.ucla.edu",
+      "level": 2
+    },
+    {
+      "title": "Screening & Interviewing | Campus Human Resources",
+      "type": "Docs",
+      "url": "https://chr.ucla.edu/talent-acquisition-jobs/campus-staff-recruitment/screening-interviewing",
+      "author": "chr.ucla.edu",
+      "level": 2
+    },
+    {
+      "title": "Review and shortlist | People Directorate | StaffNet | The University of Manchester",
+      "type": "Docs",
+      "url": "https://www.staffnet.manchester.ac.uk/people/managers-essentials/recruiting-the-right-people/preparing-to-recruit/guidelines/candidates/",
+      "author": "www.staffnet.manchester.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "University Selection Panels | Recruitment",
+      "type": "Docs",
+      "url": "https://www.recruitment.admin.cam.ac.uk/university-selection-panels",
+      "author": "www.recruitment.admin.cam.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Diversity in Hiring | People & Culture",
+      "type": "Docs",
+      "url": "https://hr.berkeley.edu/talent-acquisition/diversity-hiring",
+      "author": "hr.berkeley.edu",
+      "level": 2
+    },
+    {
+      "title": "Accommodating candidates with disabilities – Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/interviewing/accommodating-candidates-with-disabilities/",
+      "author": "hr.uw.edu",
+      "level": 2
+    },
+    {
+      "title": "Virtual interviewing – Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/interviewing/virtual-interviewing/",
+      "author": "hr.uw.edu",
+      "level": 2
+    },
+    {
+      "title": "Documenting the recruiting and hiring process – Total Talent Management",
+      "type": "Docs",
+      "url": "https://hr.uw.edu/talent/hiring-process/recording-the-hiring-process/documenting-the-recruiting-and-hiring-process/",
+      "author": "hr.uw.edu",
+      "level": 2
+    },
+    {
+      "title": "Candidate Evaluation and Selection - Recruitment - Supervisors - Human Resources | UMKC",
+      "type": "Docs",
+      "url": "https://www.umkc.edu/hr/supervisors/recruitment/candidate-evaluation-and-selection.php",
+      "author": "www.umkc.edu",
+      "level": 2
+    },
+    {
+      "title": "Competency Based Behavioral Interviewing - Recruitment - Supervisors - Human Resources | UMKC",
+      "type": "Docs",
+      "url": "https://www.umkc.edu/hr/supervisors/recruitment/competency-based-behavioral-interviewing.php",
+      "author": "www.umkc.edu",
+      "level": 2
+    },
+    {
+      "title": "Interview Planning and Structure - Recruitment - Supervisors - Human Resources | UMKC",
+      "type": "Docs",
+      "url": "https://www.umkc.edu/hr/supervisors/recruitment/interview-planning-and-structure.php",
+      "author": "www.umkc.edu",
+      "level": 2
+    },
+    {
+      "title": "Search Committees - Recruitment - Supervisors - Human Resources | UMKC",
+      "type": "Docs",
+      "url": "https://www.umkc.edu/hr/supervisors/recruitment/search-committees.php",
+      "author": "www.umkc.edu",
+      "level": 2
+    },
+    {
+      "title": "Conducting the interviews | HR | University of York",
+      "type": "Docs",
+      "url": "https://www.york.ac.uk/staff/hr/managers/recruitment/interviewing/conducting-interview/",
+      "author": "www.york.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Interview questions | HR | University of York",
+      "type": "Docs",
+      "url": "https://www.york.ac.uk/staff/hr/managers/recruitment/interviewing/questions/",
+      "author": "www.york.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Form a selection panel | HR | University of York",
+      "type": "Docs",
+      "url": "https://www.york.ac.uk/staff/hr/managers/recruitment/selection-panels/",
+      "author": "www.york.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Shortlisting | HR | University of York",
+      "type": "Docs",
+      "url": "https://www.york.ac.uk/staff/hr/managers/recruitment/shortlisting/",
+      "author": "www.york.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Agreeing a final shortlist | HR | University of York",
+      "type": "Docs",
+      "url": "https://www.york.ac.uk/staff/hr/managers/recruitment/shortlisting/final/",
+      "author": "www.york.ac.uk",
+      "level": 2
+    },
+    {
+      "title": "Academic Selection and Interview Panel Guidelines – University of Auckland",
+      "type": "Docs",
+      "url": "https://www.auckland.ac.nz/en/about-us/about-the-university/policy-hub/people-culture/recruitment-appointment-induction/academic-selection-interview-panel-guidelines.html",
+      "author": "www.auckland.ac.nz",
+      "level": 2
+    },
+    {
+      "title": "Candidate Review & Selection | Human Resources",
+      "type": "Docs",
+      "url": "https://hr.duke.edu/managers/recruitment/candidate-review-selection/",
+      "author": "hr.duke.edu",
+      "level": 2
+    },
+    {
+      "title": "Exceptions to Recruitment and Selection Procedures (Waiver Process) | Human Resources Management",
+      "type": "Docs",
+      "url": "https://www.hrm.msstate.edu/managers/employment/exceptions",
+      "author": "www.hrm.msstate.edu",
+      "level": 2
+    },
+    {
+      "title": "Screening and Selection | Human Resources Management",
+      "type": "Docs",
+      "url": "https://www.hrm.msstate.edu/managers/employment/screening",
+      "author": "www.hrm.msstate.edu",
+      "level": 2
+    },
+    {
+      "title": "Candidates & Job Seekers | Ithaca College",
+      "type": "Docs",
+      "url": "https://www.ithaca.edu/human-resources/candidates-job-seekers",
+      "author": "www.ithaca.edu",
+      "level": 2
+    },
+    {
+      "title": "Recruitment Toolkit | Ithaca College",
+      "type": "Docs",
+      "url": "https://www.ithaca.edu/human-resources/candidates-job-seekers/recruitment-toolkit",
+      "author": "www.ithaca.edu",
+      "level": 2
+    },
+    {
+      "title": "Recruiting Employees | Human Resources",
+      "type": "Docs",
+      "url": "https://www.uab.edu/humanresources/home/managers-toolkit/recruiting-employees",
+      "author": "www.uab.edu",
+      "level": 2
+    },
+    {
+      "title": "Hiring Process  | UCOP",
+      "type": "Docs",
+      "url": "https://www.ucop.edu/local-human-resources/resources/manager-resources/hiring-process/index.html",
+      "author": "www.ucop.edu",
+      "level": 2
+    },
+    {
+      "title": "Supervisors and Hiring Managers - \n                Human Resources - Carnegie Mellon University",
+      "type": "Docs",
+      "url": "https://www.cmu.edu/hr/career/managers/index.html",
+      "author": "www.cmu.edu",
+      "level": 2
+    }
+  ]
+}

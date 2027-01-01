@@ -1,0 +1,5102 @@
+{
+  "skill": "Writing, Copywriting & Newsletters",
+  "resources": [
+    {
+      "title": "Everyone Can Spot AI Writing, Here's How To Fix It",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-wreCvpBdso",
+      "level": 1,
+      "author": "Sandeep Swadia"
+    },
+    {
+      "title": "I Made Claude Write Like a Human Forever (Humanizer Skill Install Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1d3uOVakNBk",
+      "level": 1,
+      "author": "Rohit Beria"
+    },
+    {
+      "title": "Collaborative Writing and Coding with OpenAI Canvas",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/collaborative-writing-and-coding-with-openai-canvas",
+      "level": 1
+    },
+    {
+      "title": "FREE Full AI Content Writing and Ghostwriting Course | Step By Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pN71PVdlJJg",
+      "level": 1,
+      "author": "BLACK HUSTLR ACADEMY"
+    },
+    {
+      "title": "How To Copyright AI (Step By Step Guide) | Lawyer Explains",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lCIFGCJDj90",
+      "level": 1,
+      "author": "Top Music Attorney"
+    },
+    {
+      "title": "The Ultimate Guide to Writing with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wvcu_iieFxw",
+      "level": 1,
+      "author": "David Perell"
+    },
+    {
+      "title": "How to Write a Full Research Paper in 24 Hours (AI-Enhanced Walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YdpFu6Fkr58",
+      "level": 1,
+      "author": "Prof. David Stuckler"
+    },
+    {
+      "title": "This Advanced AI Writing System Writes ENTIRE Books (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pZs0Ichhl1E",
+      "level": 1,
+      "author": "The Nerdy Novelist"
+    },
+    {
+      "title": "AI Resume Builder — How to Automate Job Applications & Resume Writing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qzCMlJ62Xq0",
+      "level": 1,
+      "author": "AI Master"
+    },
+    {
+      "title": "How to Make AI Write Like a Human",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rrlhKtx0dlE",
+      "level": 1,
+      "author": "Sujal Shrestha"
+    },
+    {
+      "title": "FREE AI Copywriting Course | How to make $500k/year in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c2bWizZ4pqQ",
+      "level": 1,
+      "author": "Cardinal Mason"
+    },
+    {
+      "title": "How to Make ChatGPT Writing Clearer and More Natural",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7q0lT3kz5YA",
+      "level": 1,
+      "author": "Sabrina Ramonov 🍄"
+    },
+    {
+      "title": "I Tested ChatGPT for Resume Writing (Here’s What Actually Works) NEW 2026 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_hlcLVRypFc",
+      "level": 1,
+      "author": "Professor Heather Austin"
+    },
+    {
+      "title": "Claude Code Can Write Like a Real Person Using Wikipedia's Guide to Spotting AI Writing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HG4tEdYSjfU",
+      "level": 1,
+      "author": "Nick Automates"
+    },
+    {
+      "title": "This AI Tool Makes AI Writing Sound Human (Complete Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bmvg5UAb9tc",
+      "level": 1,
+      "author": "The Nerdy Novelist"
+    },
+    {
+      "title": "heretic",
+      "type": "Repo",
+      "url": "https://github.com/p-e-w/heretic",
+      "level": 1,
+      "author": "p-e-w"
+    },
+    {
+      "title": "awesome-ai-research-writing",
+      "type": "Repo",
+      "url": "https://github.com/Leey21/awesome-ai-research-writing",
+      "level": 1,
+      "author": "Leey21"
+    },
+    {
+      "title": "How to Start LinkedIn Ghost Writing Business with Claude AI #linkedin #claudeai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oYtT_9Si4CM",
+      "level": 1,
+      "author": "Lets Uncover"
+    },
+    {
+      "title": "How To Use Claude For Creative Writing (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Hi1kE6qTfk",
+      "level": 1,
+      "author": "Shax Finds"
+    },
+    {
+      "title": "How to Teach Claude to Write Content Like You",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yh_fZZVbNwc",
+      "level": 1,
+      "author": "Simon Scrapes"
+    },
+    {
+      "title": "FREE AI Copywriting Course | How to Make $10k/Month in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rhjKVaRv7Tw",
+      "level": 1,
+      "author": "Brandon Storey | Copywriting Coach"
+    },
+    {
+      "title": "How to Use Claude AI for Script Writing (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZgRDzWs39Cw",
+      "level": 1,
+      "author": "Best Online Tutorials"
+    },
+    {
+      "title": "How to Build a Claude Skill That Writes Blog Posts (No AI Slop)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FPR8h6InHqw",
+      "level": 1,
+      "author": "Meghan's Media"
+    },
+    {
+      "title": "How to Use Claude AI for Writing | Write Better Content, Emails & Articles with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5FyVIK-TTJU",
+      "level": 1,
+      "author": "Learn AI Tools"
+    },
+    {
+      "title": "How to Make AI Writing Sound 100% Human",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OOshGzXwJ_U",
+      "level": 1,
+      "author": "Charlie Hills"
+    },
+    {
+      "title": "AI Copywriting Tutorial: How To Write Copy With AI (No AI Slop)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yM5nwozgQ3c",
+      "level": 1,
+      "author": "Jamie Garside | AI Business Growth"
+    },
+    {
+      "title": "How to Make Your AI Writing Sound Human",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4bPqu4sQMEo",
+      "level": 1,
+      "author": "Brandon Storey | Copywriting Coach"
+    },
+    {
+      "title": "Start WRITING WITH AI! (Complete Beginner Course 2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q1QJhvrDnF0",
+      "level": 1,
+      "author": "The Nerdy Novelist"
+    },
+    {
+      "title": "ChatGPT & Claude Prompt to Write Like a Human (Copy it)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vBII28LqMt4",
+      "level": 1,
+      "author": "Qualitative Researcher Dr Kriukow"
+    },
+    {
+      "title": "4 Prompting Techniques That Make AI Writing Sound Human",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pDQDgSm43pw",
+      "level": 1,
+      "author": "The Nerdy Novelist"
+    },
+    {
+      "title": "(NEW) FREE 2 Hour AI Copywriting Course For Beginners | $0-$10k/mo In 60 Days",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OpVgTCSaIZY",
+      "level": 1,
+      "author": "Saheli Chatterjee"
+    },
+    {
+      "title": "Train Claude to write like humans actually do #claude #ai #prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k_sIUmMTl8Y",
+      "level": 1,
+      "author": "Will Francis"
+    },
+    {
+      "title": "This AI Writing Tool is Quickly Becoming a Favorite (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fQQzPf2y2l8",
+      "level": 1,
+      "author": "The Nerdy Novelist"
+    },
+    {
+      "title": "How to Write a Resume Using AI in Microsoft Word with Copilot - Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VlzcoYBLBDI",
+      "level": 1,
+      "author": "Sharon Smith"
+    },
+    {
+      "title": "How To (Really) Write With AI — Jimmy Soni",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mqupPpnGtP8",
+      "level": 1,
+      "author": "David Perell"
+    },
+    {
+      "title": "How to Build Your AI Writing System: The FULL Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TUfGJY7gRxw",
+      "level": 1,
+      "author": "Tiago Forte"
+    },
+    {
+      "title": "The ultimate guide to writing WITHOUT A.I.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jmUlhEAS6GE",
+      "level": 1,
+      "author": "William Fitzpatrick | Writer Science"
+    },
+    {
+      "title": "How to write an ATS-optimized Resume with AI (according to research)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zju7e7MEwNc",
+      "level": 1,
+      "author": "CareerShakers"
+    },
+    {
+      "title": "4 PROMPTS to Make AI Writing Sound 100% Human",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sw4_ioOSGVE",
+      "level": 1,
+      "author": "Creative Venus"
+    },
+    {
+      "title": "How To Write a First Class Essay Using AI|Step-by-Step Guide With Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j-7e_fU7FtI",
+      "level": 1,
+      "author": "Paperpal Official"
+    },
+    {
+      "title": "How to use AI to write your essays FOR YOU 😉✅ #essaywriter #studentproblems #studenthack #essay #ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jBIL3fcD5Go",
+      "level": 1,
+      "author": "EasyA"
+    },
+    {
+      "title": "How To Write A MIND-BLOWING Resume With ChatGPT - FULL TUTORIAL With TEMPLATE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WFX-an9ZEIA",
+      "level": 1,
+      "author": "Professor Heather Austin"
+    },
+    {
+      "title": "How To Write An A+ Essay Using AI in 3 Simple Steps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EeMm-kaYgI0",
+      "level": 1,
+      "author": "Andy Stapleton"
+    },
+    {
+      "title": "AI Writing Masterclass: 4 Prompts To Make $100,000 As An AI Ghostwriter",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wu1G1w6EvtI",
+      "level": 1,
+      "author": "Nicolas Cole"
+    },
+    {
+      "title": "Claude AI Writing Crash Course [Beginners Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l0Zw-5Yic6Q",
+      "level": 1,
+      "author": "AI Writing School"
+    },
+    {
+      "title": "Building a content strategy that holds up",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/building-a-solid-content-strategy",
+      "level": 1
+    },
+    {
+      "title": "The easy way to generate great blog post ideas",
+      "type": "Article",
+      "url": "https://ghost.org/resources/great-blog-post-ideas/",
+      "level": 1
+    },
+    {
+      "title": "How to create your first content calendar step-by-step",
+      "type": "Article",
+      "url": "https://ghost.org/resources/how-to-create-a-content-calendar/",
+      "level": 1
+    },
+    {
+      "title": "I Tested 100,000 AI Writing Prompts (Here's What Works)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n13rYTKbmZM",
+      "level": 1,
+      "author": "Writing Secrets"
+    },
+    {
+      "title": "How to Use Claude 3 to Write Compelling Screenplays: A Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aw0YPNsk38Q",
+      "level": 1,
+      "author": "Flavorbot"
+    },
+    {
+      "title": "How to Make AI Writing Sound More Human (In Seconds)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RspGKBpSQTI",
+      "level": 1,
+      "author": "AI Writing School"
+    },
+    {
+      "title": "The use of AI tools in Scientific Writing (Complete Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PL9XvIvvVL50EUKTAszQW2X6DcZ_0GrJKx",
+      "level": 1,
+      "author": "Codanics"
+    },
+    {
+      "title": "Sudowrite Simplified - Learn to Use AI Writing Tools in 11 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LwUIAvOIGUE",
+      "level": 1,
+      "author": "Sudowrite"
+    },
+    {
+      "title": "This AI Agent Plans, Researches & Writes Blogs Automatically using LangGraph | Agentic AI Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ou_v9lk0rxg",
+      "level": 1,
+      "author": "CampusX"
+    },
+    {
+      "title": "How to write an AI prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QAKtNOWsaHI",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "ChatGPT Enterprise Prompting Guide",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/readme",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "How to Write Perfect AI Prompts in 2025 (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P08jrZhyNxw",
+      "level": 2,
+      "author": "Anik Singal"
+    },
+    {
+      "title": "Get ad offers | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/ad-network-offers/index",
+      "level": 2
+    },
+    {
+      "title": "Get ad offer advertisements | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/ad-network-offers/advertisements",
+      "level": 2
+    },
+    {
+      "title": "Accept ad offer | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/ad-network-offers/create",
+      "level": 2
+    },
+    {
+      "title": "How to Write SEO Content That Ranks in Google and AI Search (Content Writing for SEO 2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QL_fgTOS4pI",
+      "level": 2,
+      "author": "Surfer Academy"
+    },
+    {
+      "title": "How I Use Claude To Create Blogs That Make Money (Step by Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UfxsqedfDEw",
+      "level": 2,
+      "author": "Brendan Gillen"
+    },
+    {
+      "title": "How To Master AI Copywriting in 30 Days (Complete System For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w6RwDVwPls8",
+      "level": 2,
+      "author": "Tyson 4D"
+    },
+    {
+      "title": "\"How to Write a Memoir with ChatGPT: Step-by-Step Guide for Beginners\"",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ErNM-BFZ608",
+      "level": 2,
+      "author": "Joel Mark Harris"
+    },
+    {
+      "title": "The Best AI for Copywriting (+ How to Stop Sounding Like AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U6qWSTS03iM",
+      "level": 2,
+      "author": "Science Based AI"
+    },
+    {
+      "title": "How to Use AI to Write a Memoir (Without Losing Your Voice or Copyright)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K_h7OSJC_-c",
+      "level": 2,
+      "author": "Ari The Creator"
+    },
+    {
+      "title": "How To Write An Article With ChatGPT (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4tERPQhSp3s",
+      "level": 2,
+      "author": "Tedd's Tutorials"
+    },
+    {
+      "title": "AI copywriting tools: 8 worth adding to your stack",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/best-ai-copywriting-tools",
+      "level": 2
+    },
+    {
+      "title": "How AI-Generated Images Can Grow Your Newsletter (and Build Your",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/how-ai-generated-images-can-grow-your-newsletter-and-build-your-brand",
+      "level": 2
+    },
+    {
+      "title": "How to Use AI for Newsletter Ads, Growth, and Writing",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/how-to-use-ai-for-newsletter-ads-growth-and-writing",
+      "level": 2
+    },
+    {
+      "title": "Beginners guide to AI copywriting (Claude Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JhMIgUy8nL4",
+      "level": 2,
+      "author": "Luke Alexander"
+    },
+    {
+      "title": "Create blog posts from briefs in new Airtable records with AI Chatbot Hub",
+      "type": "Article",
+      "url": "https://zapier.com/apps/airtable/integrations/airtable/255591818/create-blog-posts-from-briefs-in-new-airtable-records-with-ai-chatbot-hub",
+      "level": 2
+    },
+    {
+      "title": "writing-dna-skill",
+      "type": "Repo",
+      "url": "https://github.com/larashero3-dotcom/writing-dna-skill",
+      "level": 2,
+      "author": "larashero3-dotcom"
+    },
+    {
+      "title": "How to automate blog writing with AI from keyword to published | Ryan Law (Ahrefs)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iVZrVeESnFQ",
+      "level": 2,
+      "author": "Ahrefs Podcast"
+    },
+    {
+      "title": "How to Write a Blog Outline in 3 Minutes with ChatGPT — Free Blog Outline Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4C6pkUQIOYQ",
+      "level": 2,
+      "author": "Josiah Roche — Google Ads + SEO Training"
+    },
+    {
+      "title": "AI blog writer in n8n - turn one keyword into a full SEO blog post",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d-4iJkYl4bc",
+      "level": 2,
+      "author": "Daniel Agrici"
+    },
+    {
+      "title": "Create post | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/posts/create",
+      "level": 2
+    },
+    {
+      "title": "Update a tier | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/tiers/put",
+      "level": 2
+    },
+    {
+      "title": "Pause a paid recommendations offer | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-offers/pause",
+      "level": 2
+    },
+    {
+      "title": "List workspace post templates | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/post-templates/workspace-index",
+      "level": 2
+    },
+    {
+      "title": "Add post content tags | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/post-content-tags/create",
+      "level": 2
+    },
+    {
+      "title": "List publications | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publications/index",
+      "level": 2
+    },
+    {
+      "title": "Get token info | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/oauth2/tokens/token-info",
+      "level": 2
+    },
+    {
+      "title": "Subscription Resumed | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/subscription/resumed",
+      "level": 2
+    },
+    {
+      "title": "List paid recommendation partnerships | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-partnerships/index",
+      "level": 2
+    },
+    {
+      "title": "Delete publication | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publications/delete",
+      "level": 2
+    },
+    {
+      "title": "Delete a webhook | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/webhooks/delete",
+      "level": 2
+    },
+    {
+      "title": "Reschedule a sponsorship slot | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/reschedule-slot",
+      "level": 2
+    },
+    {
+      "title": "Create workspace post template | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/post-templates/workspace-create",
+      "level": 2
+    },
+    {
+      "title": "Create token | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/oauth2/tokens/token",
+      "level": 2
+    },
+    {
+      "title": "Get a sponsorship slot report | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/get-slot-report",
+      "level": 2
+    },
+    {
+      "title": "Get referral program | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/referral-program/show",
+      "level": 2
+    },
+    {
+      "title": "Get paid recommendations wallet | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-wallet/get",
+      "level": 2
+    },
+    {
+      "title": "Create subscription | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/subscriptions/create",
+      "level": 2
+    },
+    {
+      "title": "Get ad network report summary | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/ad-network-reports/summary",
+      "level": 2
+    },
+    {
+      "title": "List custom fields | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/custom-fields/index",
+      "level": 2
+    },
+    {
+      "title": "Update subscription by email | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/subscriptions/update-by-email",
+      "level": 2
+    },
+    {
+      "title": "Create subscription export | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/exports/create",
+      "level": 2
+    },
+    {
+      "title": "Post Updated | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/post/updated",
+      "level": 2
+    },
+    {
+      "title": "List post click subscribers | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/posts/click-subscribers",
+      "level": 2
+    },
+    {
+      "title": "Update a sponsorship advertiser | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/update-advertiser",
+      "level": 2
+    },
+    {
+      "title": "Subscription Tier Paused | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/subscription/tier-paused",
+      "level": 2
+    },
+    {
+      "title": "Create a webhook | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/webhooks/create",
+      "level": 2
+    },
+    {
+      "title": "List paid recommendation applications | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-applications/index",
+      "level": 2
+    },
+    {
+      "title": "Slot Booked | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/direct-sponsorships/slot-booked",
+      "level": 2
+    },
+    {
+      "title": "Pause paid recommendation partnership | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-partnerships/pause",
+      "level": 2
+    },
+    {
+      "title": "Update subscription by ID | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/subscriptions/patch",
+      "level": 2
+    },
+    {
+      "title": "List poll responses | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/polls/list-responses",
+      "level": 2
+    },
+    {
+      "title": "Get private feed by email | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/podcasts/get-private-feed-by-email",
+      "level": 2
+    },
+    {
+      "title": "Get direct sponsorships inventory | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/get-inventory",
+      "level": 2
+    },
+    {
+      "title": "List subscription updates | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/bulk-subscription-updates/index",
+      "level": 2
+    },
+    {
+      "title": "Podcast Episode Published | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/podcasts/episode-published",
+      "level": 2
+    },
+    {
+      "title": "Resume paid recommendation partnership | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-partnerships/resume",
+      "level": 2
+    },
+    {
+      "title": "Get aggregate stats | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/posts/aggregate-stats",
+      "level": 2
+    },
+    {
+      "title": "Send test email | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/posts/test-send",
+      "level": 2
+    },
+    {
+      "title": "Get subscription export | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/exports/show",
+      "level": 2
+    },
+    {
+      "title": "List paid recommendations offers | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-offers/list",
+      "level": 2
+    },
+    {
+      "title": "Get publication | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publications/show",
+      "level": 2
+    },
+    {
+      "title": "Update reusable block | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/reusable-blocks/update",
+      "level": 2
+    },
+    {
+      "title": "Get post | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/posts/show",
+      "level": 2
+    },
+    {
+      "title": "Podcast Private Feed Access Revoked | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/podcasts/private-feed-access-revoked",
+      "level": 2
+    },
+    {
+      "title": "Delete post | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/posts/delete",
+      "level": 2
+    },
+    {
+      "title": "Get a paid recommendations offer | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-offers/get",
+      "level": 2
+    },
+    {
+      "title": "Podcast Private Feed Activated | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/podcasts/private-feed-activated",
+      "level": 2
+    },
+    {
+      "title": "List podcast episodes | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/podcasts/list-episodes",
+      "level": 2
+    },
+    {
+      "title": "Get publications by subscription email | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/workspaces/publications-by-subscription-email",
+      "level": 2
+    },
+    {
+      "title": "Reject paid recommendation application | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-applications/reject",
+      "level": 2
+    },
+    {
+      "title": "List tiers | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/tiers/index",
+      "level": 2
+    },
+    {
+      "title": "List publication fields | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publication-fields/index",
+      "level": 2
+    },
+    {
+      "title": "Update publication | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publications/update",
+      "level": 2
+    },
+    {
+      "title": "Post Scheduled | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/post/scheduled",
+      "level": 2
+    },
+    {
+      "title": "Create a sponsorship advertiser | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/create-advertiser",
+      "level": 2
+    },
+    {
+      "title": "Create publication field | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publication-fields/create",
+      "level": 2
+    },
+    {
+      "title": "Update webhook | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/webhooks/update",
+      "level": 2
+    },
+    {
+      "title": "List automation emails | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/automations/list-emails",
+      "level": 2
+    },
+    {
+      "title": "Get paid recommendations auto-accept settings | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-auto-accept-settings/get",
+      "level": 2
+    },
+    {
+      "title": "List reusable blocks | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/reusable-blocks/index",
+      "level": 2
+    },
+    {
+      "title": "Create publication duplicate | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publication-duplicates/create",
+      "level": 2
+    },
+    {
+      "title": "Get paid recommendation partner report | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-reports/show",
+      "level": 2
+    },
+    {
+      "title": "Create a paid recommendations offer | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-offers/create",
+      "level": 2
+    },
+    {
+      "title": "List webhooks | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/webhooks/index",
+      "level": 2
+    },
+    {
+      "title": "Recalculate segment | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/segments/recalculate",
+      "level": 2
+    },
+    {
+      "title": "Get post template | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/post-templates/show",
+      "level": 2
+    },
+    {
+      "title": "Revoke token | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/oauth2/tokens/revoke",
+      "level": 2
+    },
+    {
+      "title": "Create a sponsorship agreement | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/create-agreement",
+      "level": 2
+    },
+    {
+      "title": "List publication tags | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publications/list-tags",
+      "level": 2
+    },
+    {
+      "title": "Update subscriptions | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/bulk-subscription-updates/patch",
+      "level": 2
+    },
+    {
+      "title": "Update content tag | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/content-tags/update",
+      "level": 2
+    },
+    {
+      "title": "List segment subscriber IDs | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/segments/expand-results",
+      "level": 2
+    },
+    {
+      "title": "Update custom field | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/custom-fields/patch",
+      "level": 2
+    },
+    {
+      "title": "Podcast Episode Updated | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/podcasts/episode-updated",
+      "level": 2
+    },
+    {
+      "title": "Create an advertiser contact | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/create-advertiser-contact",
+      "level": 2
+    },
+    {
+      "title": "Subscription Deleted | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/subscription/deleted",
+      "level": 2
+    },
+    {
+      "title": "Get subscription by ID | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/subscriptions/get-by-id",
+      "level": 2
+    },
+    {
+      "title": "Get reusable block | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/reusable-blocks/show",
+      "level": 2
+    },
+    {
+      "title": "No-Code Integrations | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/welcome/no-code-integrations",
+      "level": 2
+    },
+    {
+      "title": "Add subscription to an automation | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/automation-journeys/create",
+      "level": 2
+    },
+    {
+      "title": "Send private feed email by email | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/podcasts/send-private-feed-email-by-email",
+      "level": 2
+    },
+    {
+      "title": "Rate Limiting | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/welcome/rate-limiting",
+      "level": 2
+    },
+    {
+      "title": "Identify workspace | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/workspaces/identify",
+      "level": 2
+    },
+    {
+      "title": "Get publication engagements | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/engagements/index",
+      "level": 2
+    },
+    {
+      "title": "Place a sponsorship slot in a post | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/place-slot",
+      "level": 2
+    },
+    {
+      "title": "Get workspace post template | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/post-templates/workspace-show",
+      "level": 2
+    },
+    {
+      "title": "Subscription Confirmed | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/subscription/confirmed",
+      "level": 2
+    },
+    {
+      "title": "Get custom field | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/custom-fields/show",
+      "level": 2
+    },
+    {
+      "title": "Subscription Tier Deleted | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/subscription/tier-deleted",
+      "level": 2
+    },
+    {
+      "title": "Add a one-off sponsorship date | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/add-one-off-date",
+      "level": 2
+    },
+    {
+      "title": "List automation journeys | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/automation-journeys/index",
+      "level": 2
+    },
+    {
+      "title": "Introspect token | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/oauth2/tokens/introspect",
+      "level": 2
+    },
+    {
+      "title": "Send private feed email | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/podcasts/send-private-feed-email",
+      "level": 2
+    },
+    {
+      "title": "Archive a paid recommendations offer | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-offers/archive",
+      "level": 2
+    },
+    {
+      "title": "Subscription Downgraded | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/subscription/downgraded",
+      "level": 2
+    },
+    {
+      "title": "Bulk create subscription | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/bulk-subscriptions/create",
+      "level": 2
+    },
+    {
+      "title": "Survey Response Submitted | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/survey/submitted",
+      "level": 2
+    },
+    {
+      "title": "List complimentary access | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/complimentary-access/index",
+      "level": 2
+    },
+    {
+      "title": "Webhooks | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks",
+      "level": 2
+    },
+    {
+      "title": "Get data deletion request | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/data-deletion/show",
+      "level": 2
+    },
+    {
+      "title": "Slot Canceled | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/direct-sponsorships/slot-canceled",
+      "level": 2
+    },
+    {
+      "title": "Get post templates | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/post-templates/index",
+      "level": 2
+    },
+    {
+      "title": "Accept paid recommendation application | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-applications/accept",
+      "level": 2
+    },
+    {
+      "title": "List data deletion requests | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/data-deletion/index",
+      "level": 2
+    },
+    {
+      "title": "Delete subscription | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/subscriptions/delete",
+      "level": 2
+    },
+    {
+      "title": "List condition sets | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/condition-sets/index",
+      "level": 2
+    },
+    {
+      "title": "Post Sent | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/post/sent",
+      "level": 2
+    },
+    {
+      "title": "List sponsorship advertisers | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/list-advertisers",
+      "level": 2
+    },
+    {
+      "title": "List polls | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/polls/index",
+      "level": 2
+    },
+    {
+      "title": "Subscription Created | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/subscription/created",
+      "level": 2
+    },
+    {
+      "title": "Slot Assets Received | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/direct-sponsorships/slot-assets-received",
+      "level": 2
+    },
+    {
+      "title": "List posts | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/posts/index",
+      "level": 2
+    },
+    {
+      "title": "Get ad network reports | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/ad-network-reports/index",
+      "level": 2
+    },
+    {
+      "title": "Delete custom field | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/custom-fields/delete",
+      "level": 2
+    },
+    {
+      "title": "Get subscription update | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/bulk-subscription-updates/show",
+      "level": 2
+    },
+    {
+      "title": "List advertiser contacts | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/list-advertiser-contacts",
+      "level": 2
+    },
+    {
+      "title": "Get paid recommendation application | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-applications/show",
+      "level": 2
+    },
+    {
+      "title": "Get complimentary access | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/complimentary-access/show",
+      "level": 2
+    },
+    {
+      "title": "Get poll | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/polls/show",
+      "level": 2
+    },
+    {
+      "title": "List segment subscribers | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/segments/list-members",
+      "level": 2
+    },
+    {
+      "title": "End paid recommendation partnership | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-partnerships/end",
+      "level": 2
+    },
+    {
+      "title": "Get webhook | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/webhooks/show",
+      "level": 2
+    },
+    {
+      "title": "Assign publication field values | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publication-fields/values-update",
+      "level": 2
+    },
+    {
+      "title": "Update an advertiser contact | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/update-advertiser-contact",
+      "level": 2
+    },
+    {
+      "title": "Update workspace post template | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/post-templates/workspace-update",
+      "level": 2
+    },
+    {
+      "title": "Subscription Upgraded | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/subscription/upgraded",
+      "level": 2
+    },
+    {
+      "title": "Withdraw a paid recommendations invite | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-invites/delete",
+      "level": 2
+    },
+    {
+      "title": "Podcast Episode Archived | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/podcasts/episode-archived",
+      "level": 2
+    },
+    {
+      "title": "List paid recommendation partner reports | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-reports/index",
+      "level": 2
+    },
+    {
+      "title": "Delete reusable block | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/reusable-blocks/delete",
+      "level": 2
+    },
+    {
+      "title": "Cancel a sponsorship slot | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/cancel-slot",
+      "level": 2
+    },
+    {
+      "title": "Update subscriptions' status | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/bulk-subscription-updates/patch-status",
+      "level": 2
+    },
+    {
+      "title": "Get private feed | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/podcasts/get-private-feed",
+      "level": 2
+    },
+    {
+      "title": "Get advertisement opportunities | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/advertisement-opportunities/index",
+      "level": 2
+    },
+    {
+      "title": "Publish reusable block | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/reusable-blocks/publish",
+      "level": 2
+    },
+    {
+      "title": "Get condition set | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/condition-sets/show",
+      "level": 2
+    },
+    {
+      "title": "Getting Started | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/welcome/getting-started",
+      "level": 2
+    },
+    {
+      "title": "Update a paid recommendations offer | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-offers/patch",
+      "level": 2
+    },
+    {
+      "title": "Authorize | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/oauth2/authorizations/authorize",
+      "level": 2
+    },
+    {
+      "title": "Podcast Episode Deleted | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/podcasts/episode-deleted",
+      "level": 2
+    },
+    {
+      "title": "OAuth2 | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/oauth2",
+      "level": 2
+    },
+    {
+      "title": "Podcast Private Feed Deactivated | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/podcasts/private-feed-deactivated",
+      "level": 2
+    },
+    {
+      "title": "Delete segment | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/segments/delete",
+      "level": 2
+    },
+    {
+      "title": "Update post | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/posts/update",
+      "level": 2
+    },
+    {
+      "title": "List content tags | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/content-tags/index",
+      "level": 2
+    },
+    {
+      "title": "Delete content tag | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/content-tags/delete",
+      "level": 2
+    },
+    {
+      "title": "Get podcast | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/podcasts/get-podcast",
+      "level": 2
+    },
+    {
+      "title": "Send a paid recommendations invite | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-invites/create",
+      "level": 2
+    },
+    {
+      "title": "Get workspace permissions | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/workspaces/permissions",
+      "level": 2
+    },
+    {
+      "title": "Create content tag | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/content-tags/create",
+      "level": 2
+    },
+    {
+      "title": "Get tier | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/tiers/show",
+      "level": 2
+    },
+    {
+      "title": "Subscription Paused | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/subscription/paused",
+      "level": 2
+    },
+    {
+      "title": "List publication field values | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publication-fields/values-index",
+      "level": 2
+    },
+    {
+      "title": "Create custom field | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/custom-fields/create",
+      "level": 2
+    },
+    {
+      "title": "Get account ad network report summary | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/ad-network-reports/account-summary",
+      "level": 2
+    },
+    {
+      "title": "Changelog | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/changelog",
+      "level": 2
+    },
+    {
+      "title": "Identify user | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/oauth-users/identify",
+      "level": 2
+    },
+    {
+      "title": "Get automation | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/automations/show",
+      "level": 2
+    },
+    {
+      "title": "List paid recommendations invites | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-invites/list",
+      "level": 2
+    },
+    {
+      "title": "Get podcast episode | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/podcasts/get-episode",
+      "level": 2
+    },
+    {
+      "title": "Create an API Key | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/welcome/create-an-api-key",
+      "level": 2
+    },
+    {
+      "title": "Update publication field | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publication-fields/update",
+      "level": 2
+    },
+    {
+      "title": "Get segment | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/segments/show",
+      "level": 2
+    },
+    {
+      "title": "Create data deletion request | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/data-deletion/create",
+      "level": 2
+    },
+    {
+      "title": "List automations | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/automations/index",
+      "level": 2
+    },
+    {
+      "title": "Remove post content tags | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/post-content-tags/destroy",
+      "level": 2
+    },
+    {
+      "title": "Pagination | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/welcome/pagination",
+      "level": 2
+    },
+    {
+      "title": "Slot Delivered | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/direct-sponsorships/slot-delivered",
+      "level": 2
+    },
+    {
+      "title": "List segments | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/segments/index",
+      "level": 2
+    },
+    {
+      "title": "Create a tier | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/tiers/create",
+      "level": 2
+    },
+    {
+      "title": "Update post template | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/post-templates/update",
+      "level": 2
+    },
+    {
+      "title": "Create post template | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/post-templates/create",
+      "level": 2
+    },
+    {
+      "title": "Get subscription by email | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/subscriptions/get-by-email",
+      "level": 2
+    },
+    {
+      "title": "Slot Placed | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/direct-sponsorships/slot-placed",
+      "level": 2
+    },
+    {
+      "title": "List subscription exports | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/exports/index",
+      "level": 2
+    },
+    {
+      "title": "Resume a paid recommendations offer | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-offers/resume",
+      "level": 2
+    },
+    {
+      "title": "Block a sponsorship slot | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/block-slot",
+      "level": 2
+    },
+    {
+      "title": "Create reusable block | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/reusable-blocks/create",
+      "level": 2
+    },
+    {
+      "title": "List subscriptions | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/subscriptions/index",
+      "level": 2
+    },
+    {
+      "title": "Get publication field | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publication-fields/show",
+      "level": 2
+    },
+    {
+      "title": "Get a sponsorship agreement report | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/direct-sponsorships/get-agreement-report",
+      "level": 2
+    },
+    {
+      "title": "Get publication duplicate | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/publication-duplicates/get",
+      "level": 2
+    },
+    {
+      "title": "Create segment | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/segments/create",
+      "level": 2
+    },
+    {
+      "title": "Get paid recommendation partnership | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/paid-recommendations-partnerships/show",
+      "level": 2
+    },
+    {
+      "title": "List podcasts | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/podcasts/list-podcasts",
+      "level": 2
+    },
+    {
+      "title": "Generate post preview URL | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/posts/preview",
+      "level": 2
+    },
+    {
+      "title": "Subscription Tier Created | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/subscription/tier-added",
+      "level": 2
+    },
+    {
+      "title": "Add subscription tag | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/subscription-tags/create",
+      "level": 2
+    },
+    {
+      "title": "Get automation journey | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/automation-journeys/show",
+      "level": 2
+    },
+    {
+      "title": "How to Write Prompts for Claude (Best Claude Prompts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XNhTOc7GZHc",
+      "level": 2,
+      "author": "Metics Media+"
+    },
+    {
+      "title": "How to use AI for writing without losing your voice",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-use-ai-for-writing",
+      "level": 2
+    },
+    {
+      "title": "AI content rules on YouTube, Spotify, and Audible",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/ai-content-on-youtube-spotify-audible",
+      "level": 2
+    },
+    {
+      "title": "The Secret to Better AI Videos: Stop Writing Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cGTBzed4S4w",
+      "level": 2,
+      "author": "AI Video School"
+    },
+    {
+      "title": "How I Write Perfect AI SEO Prompts In Claude & GPT (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kRQOA0ElT0o",
+      "level": 2,
+      "author": "Nico | AI Ranking"
+    },
+    {
+      "title": "How to Write a Blog Post with Claude AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RLU0kc8sWJQ",
+      "level": 2,
+      "author": "Ramesh Fadatare - AI & Tech"
+    },
+    {
+      "title": "Write SEO Friendly Blogs with Claude AI Free | Complete Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fcx4654Asf0",
+      "level": 2,
+      "author": "Skilss AI"
+    },
+    {
+      "title": "How to Use AI to Write Blog Posts that Rank #1 on Google",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yltTZO1HTBc",
+      "level": 2,
+      "author": "Arvow"
+    },
+    {
+      "title": "How to Use AI in Your Newsletter Writing Workflow (ft. Kortex)",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/how-to-use-ai-in-your-newsletter-writing-workflow-ft-kortex",
+      "level": 2
+    },
+    {
+      "title": "How To Start AI Copywriting In 2026 Even If You Have No Experience",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aDsx1D8NtyE",
+      "level": 2,
+      "author": "Tyson 4D"
+    },
+    {
+      "title": "How To Become An AI Copywriter Making $2500/Week (FREE Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lenhsCrsr6I",
+      "level": 2,
+      "author": "Tyson 4D"
+    },
+    {
+      "title": "How to land your first AI Copywriting client in 30 days or less",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DujcAtsvNWQ",
+      "level": 2,
+      "author": "Cardinal Mason"
+    },
+    {
+      "title": "SEOWriting AI Tutorial - 2027 | SEO AI Writing Tool for Generating 1-Click Blog Posts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rzWt-Gq9KzY",
+      "level": 2,
+      "author": "Dan - Smart Tutorials"
+    },
+    {
+      "title": "Content Writing Using AI | GBOB Course Lecture#15 | Guest Posting Full Course by Shahzad Ahmad Mirza",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KLT_y1XK1rw",
+      "level": 2,
+      "author": "Learn With Shahzad Ahmad Mirza"
+    },
+    {
+      "title": "How To Get Dangerously Good At AI Copywriting In 30 Days Or Less",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8dGAIFi9dyU",
+      "level": 2,
+      "author": "Tyson 4D"
+    },
+    {
+      "title": "How to Write the BEST AI Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U8rjoxDo18w",
+      "level": 2,
+      "author": "AI with Alex"
+    },
+    {
+      "title": "The only video you need to watch to start AI Copywriting in 2026 Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yc-nppcnA8o",
+      "level": 2,
+      "author": "Tyson 4D"
+    },
+    {
+      "title": "How to Write ChatGPT Prompts for Beginners | AI Prompt Engineering Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aD1DUp9CJdo",
+      "level": 2,
+      "author": "Aga Murdoch | AI Training"
+    },
+    {
+      "title": "How I Use Claude AI as a Blogger (My Full Setup + Prompts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VQAXz8xhcm8",
+      "level": 2,
+      "author": "Meghan's Media"
+    },
+    {
+      "title": "The FASTEST Way To Write Blog Posts With AI That Rank [Full AI SEO Process]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pLoYVBUdIK0",
+      "level": 2,
+      "author": "Eddy Ballesteros"
+    },
+    {
+      "title": "Make Unlimited AI Writing Prompts in 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g-wMvNqX7I0",
+      "level": 2,
+      "author": "Qualitative Researcher Dr Kriukow"
+    },
+    {
+      "title": "Make ChatGPT Write Like You with These Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VlgmMsgl65o",
+      "level": 2,
+      "author": "Intellectualead"
+    },
+    {
+      "title": "The BEST ChatGPT Copywriting Prompt I Tested 100’s",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a867InmIBfA",
+      "level": 2,
+      "author": "Rachael Weaver"
+    },
+    {
+      "title": "Prompt Engineering 2027: Let AI Write Your Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uijMgEK1Ww8",
+      "level": 2,
+      "author": "Matthew Esposito | AI"
+    },
+    {
+      "title": "The Prompt I Use To Get ChatGPT To Write An Article That People Want To Read",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UHKwqgDNseE",
+      "level": 2,
+      "author": "Neil Patel"
+    },
+    {
+      "title": "How to Actually Learn Copywriting in the AI Era",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=soY85PZjRaw",
+      "level": 2,
+      "author": "Mark Builds Brands"
+    },
+    {
+      "title": "10 step guide to become an AI Copywriter in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5acY618GORM",
+      "level": 2,
+      "author": "Tyson 4D"
+    },
+    {
+      "title": "How To Write A Long Blog Post With Jasper Ai 2025 (Step By Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mSUZvg0VoYU",
+      "level": 2,
+      "author": "Stellar Media"
+    },
+    {
+      "title": "How to Write a Blog using AI in 10 minutes (Undetectable & Plagiarism Free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HCaURbwBA8k",
+      "level": 2,
+      "author": "Website Learners"
+    },
+    {
+      "title": "AI Copywriting in 2026: Tutorials, Tools & Real Results",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLwc6dEwglIWeUg4ZJYHnsdbDl9LBWoGU3",
+      "level": 2,
+      "author": "Brandon Storey | Copywriting Coach"
+    },
+    {
+      "title": "How to Create a Solid Blog Draft With ChatGPT Work | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0j9yDUDMrBs",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "How to Use AI to Write a Blog Post That Ranks #1 on Google",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FTrbtUbvMzA",
+      "level": 2,
+      "author": "Wealth Wisdom"
+    },
+    {
+      "title": "How To Write A Killer Blog Post (Using AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UaHT_y0Q_-Q",
+      "level": 2,
+      "author": "Eddy Ballesteros"
+    },
+    {
+      "title": "markdown-ninja",
+      "type": "Repo",
+      "url": "https://github.com/skerkour/markdown-ninja",
+      "level": 2,
+      "author": "skerkour"
+    },
+    {
+      "title": "How To Write a Blog Post with AI in 10 Minutes or LESS (FREE Template)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=74ECLerijhc",
+      "level": 2,
+      "author": "HubSpot Marketing"
+    },
+    {
+      "title": "How to describe your writing voice to AI tools",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-describe-your-writing-voice-for-ai-tools-tips-from-a-professional-ghostwriter",
+      "level": 2
+    },
+    {
+      "title": "Content creator survey: What 1,000 creators say about AI",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/creator-trends-how-ai-is-impacting-content-creation-survey",
+      "level": 2
+    },
+    {
+      "title": "How to format a blog post that readers love",
+      "type": "Article",
+      "url": "https://ghost.org/resources/how-to-format-a-blog-post/",
+      "level": 2
+    },
+    {
+      "title": "Copywriting - O Melhor Prompt Do ChatGPT Para Fazer Copywriting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xDtQPvlO74I",
+      "level": 2,
+      "author": "Matheus Jorel - Copywriter"
+    },
+    {
+      "title": "Write Blog Posts with ChatGPT that Rank #1 (Prompts Included)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8KtsGVbmg-0",
+      "level": 2,
+      "author": "Yves Lummer"
+    },
+    {
+      "title": "FREE AI Prompt Writing Masterclass for Copywriters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rrtS5Q5qwjU",
+      "level": 2,
+      "author": "Sean Ferres"
+    },
+    {
+      "title": "5 FREE AI Prompts That Write Books For You! (Copy & Paste)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4y6Gh0w_lPU",
+      "level": 2,
+      "author": "Emperor Jefe"
+    },
+    {
+      "title": "The Only 7 Prompts AI Authors Need to Write Their First Book",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ucLX4ZrzzC0",
+      "level": 2,
+      "author": "The Nerdy Novelist"
+    },
+    {
+      "title": "ChatGPT Copywriting Tutorial (7 BEST Chat GPT Prompts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ckcM9vkAga0",
+      "level": 2,
+      "author": "Jesse Forrest"
+    },
+    {
+      "title": "🤖 AI Copywriting",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLjflPnnP2Li9p1VoGd78ikOlLXb_kNYMu",
+      "level": 2,
+      "author": "Tyson 4D"
+    },
+    {
+      "title": "6 Steps Bloggers are Taking to Prepare for AI in Search [New Data]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/prepare-for-ai-in-search",
+      "level": 2
+    },
+    {
+      "title": "AI website content vs manual content writing: What marketers need to know",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/website/ai-vs-manual-content-writing",
+      "level": 2
+    },
+    {
+      "title": "Create Notion pages with blog posts when new AI responses are generated in Carbon Voice",
+      "type": "Article",
+      "url": "https://zapier.com/apps/carbon-voice/integrations/notion/255562719/create-notion-pages-with-blog-posts-when-new-ai-responses-are-generated-in-carbon-voice",
+      "level": 2
+    },
+    {
+      "title": "Create freebies from new Wix blog posts with Decktopus AI",
+      "type": "Article",
+      "url": "https://zapier.com/apps/decktopus-ai/integrations/wix/255683162/create-freebies-from-new-wix-blog-posts-with-decktopus-ai",
+      "level": 2
+    },
+    {
+      "title": "Create pages or blog posts in Confluence Cloud from new ai summaries in Fathom",
+      "type": "Article",
+      "url": "https://zapier.com/apps/confluence-cloud/integrations/fathom/1661529/create-pages-or-blog-posts-in-confluence-cloud-from-new-ai-summaries-in-fathom",
+      "level": 2
+    },
+    {
+      "title": "Generate Confluence Server pages or blog posts from new ai summaries in Fathom",
+      "type": "Article",
+      "url": "https://zapier.com/apps/confluence/integrations/fathom/1742874/generate-confluence-server-pages-or-blog-posts-from-new-ai-summaries-in-fathom",
+      "level": 2
+    },
+    {
+      "title": "How AI makes me a better blog writer",
+      "type": "Article",
+      "url": "https://zapier.com/blog/ai-for-content-writers/",
+      "level": 2
+    },
+    {
+      "title": "How to Make the Most of AI Writing Tools, According to Bloggers",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/ai-writing-tools-blogging",
+      "level": 2
+    },
+    {
+      "title": "I tested AI website builders for blogs: How to choose the best one",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/website/ai-blog-website-builder",
+      "level": 2
+    },
+    {
+      "title": "Using AI for blog writing (with free Notion template)",
+      "type": "Article",
+      "url": "https://zapier.com/blog/blog-writing-ai/",
+      "level": 2
+    },
+    {
+      "title": "How to Write a Newsletter From Scratch With ChatGPT",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/how-do-i-write-a-newsletter-with-chatgpt",
+      "level": 2
+    },
+    {
+      "title": "Top AI Writing Tools for Epic Newsletter Content",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/top-ai-writing-tools",
+      "level": 2
+    },
+    {
+      "title": "lieflat-less-ai-tone",
+      "type": "Repo",
+      "url": "https://github.com/larashero3-dotcom/lieflat-less-ai-tone",
+      "level": 2,
+      "author": "larashero3-dotcom"
+    },
+    {
+      "title": "How To Use ChatGPT For Copywriting In 2026 (For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mQef9reKJ_0",
+      "level": 2,
+      "author": "Mr. Money"
+    },
+    {
+      "title": "FREE ChatGPT Copywriting Tutorial (6 BEST Prompts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K8XV90AsCrU",
+      "level": 2,
+      "author": "Jesse Forrest"
+    },
+    {
+      "title": "ChatGPT Tutorial - How to Create a Profitable Blog with AI (Step By Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/VZFg3E0WzX4",
+      "level": 2,
+      "author": "Adam Enfroy"
+    },
+    {
+      "title": "How to Build a Full Stack AI Powered Blog App using MERN Stack, Google Gemini and ImageKit API",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yl9pwazDHUw",
+      "level": 2,
+      "author": "GreatStack"
+    },
+    {
+      "title": "Free AI Blogging Course in 2026 using facebook, Instagrama and Youtube | Pavan Agrawal .",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FuGz9XNR9OA",
+      "level": 2,
+      "author": "Learn and Earn with Pavan Agrawal"
+    },
+    {
+      "title": "How to Write a Blog Post with Jasper AI in 10 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Kh4VRj6VLg",
+      "level": 2,
+      "author": "David Utke"
+    },
+    {
+      "title": "How to write an effective GPT-3 prompt | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/gpt-3-prompt/",
+      "level": 2
+    },
+    {
+      "title": "Software Engineering and Foundation Models: Insights from Industry Blogs Using a Jury of Foundation Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.09012v2",
+      "level": 2,
+      "author": "Hao Li, Cor-Paul Bezemer, Ahmed E. Hassan"
+    },
+    {
+      "title": "Triplètoile: Extraction of Knowledge from Microblogging Text",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.14908v1",
+      "level": 2,
+      "author": "Vanni Zavarella, Sergio Consoli, Diego Reforgiato Recupero"
+    },
+    {
+      "title": "The Future of Scientific Publishing: Automated Article Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.17586v1",
+      "level": 2,
+      "author": "Jeremy R. Harper"
+    },
+    {
+      "title": "SpearBot: Leveraging Large Language Models in a Generative-Critique Framework for Spear-Phishing Email Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.11109v1",
+      "level": 2,
+      "author": "Qinglin Qi, Yun Luo, Yijia Xu"
+    },
+    {
+      "title": "Tech-Doc-Style-Chinese",
+      "type": "Repo",
+      "url": "https://github.com/Fenng/Tech-Doc-Style-Chinese",
+      "level": 2,
+      "author": "Fenng"
+    },
+    {
+      "title": "Mikupad",
+      "type": "Repo",
+      "url": "https://github.com/lmg-anon/mikupad",
+      "level": 2,
+      "author": "lmg-anon"
+    },
+    {
+      "title": "some9000/StylePile",
+      "type": "Repo",
+      "url": "https://github.com/some9000/StylePile",
+      "level": 2,
+      "author": "some9000"
+    },
+    {
+      "title": "sendlit",
+      "type": "Repo",
+      "url": "https://github.com/codelitdev/sendlit",
+      "level": 2
+    },
+    {
+      "title": "24 ChatGPT Copywriting Prompts: Unleash Your Digital Marketing Potential",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CAhJIBedA4o",
+      "level": 2,
+      "author": "Blazing Zebra"
+    },
+    {
+      "title": "This AI Creates Top-Ranking Blogs in 7 Minutes (Gemini 3 + n8n | Rankenstein v9.2 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/Rom8v1NlvrM",
+      "level": 2,
+      "author": "Daniel Agrici"
+    },
+    {
+      "title": "How To Write A Blog Using ChatGPT With Prompt Templates",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sMqYwc9MLm0",
+      "level": 2,
+      "author": "Keywords Everywhere"
+    },
+    {
+      "title": "How to Write a Blog Using Copy.ai | Quick Blog Writing Tips with Copy.ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/eQOVtoqnhcs",
+      "level": 2,
+      "author": "Research Rocks"
+    },
+    {
+      "title": "FREE ChatGPT Blog Writing Masterclass",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/ivx0_1KTt9w",
+      "level": 2,
+      "author": "Khalil Ullah Khan"
+    },
+    {
+      "title": "How to Create an AI Powered Newsletter for your Online Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zo5ttYDaxIQ",
+      "level": 2,
+      "author": "Make Money with Stacy La"
+    },
+    {
+      "title": "👩‍💻 Create a mind blowing NEWSLETTER in 30 seconds | AI Tool for newsletters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OEEZVzg74xI",
+      "level": 2,
+      "author": "Kanika BK"
+    },
+    {
+      "title": "How To Write Blogs And Articles Rapidly With Chat GPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bqiwOeDSLus",
+      "level": 2,
+      "author": "Success With AI"
+    },
+    {
+      "title": "How To Write A Blog Post With Jasper AI (2000+ words in 10 minutes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/s0pWumw9Ebg",
+      "level": 2,
+      "author": "Digital Creator Avi"
+    },
+    {
+      "title": "How to Create Your Newsletter With AI (ChatGPT) in Just 4 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YqCpl0zmeco",
+      "level": 2,
+      "author": "Matt Giaro"
+    },
+    {
+      "title": "AI Writes My Newsletters in Seconds!",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/v-ejlOCy76g",
+      "level": 2,
+      "author": "Website Learners"
+    },
+    {
+      "title": "How to Create (Actually Good) Newsletters with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pNbGAzmXTIo",
+      "level": 2,
+      "author": "Ryan Carr"
+    },
+    {
+      "title": "The Ultimate ChatGPT Blog Post Writing Tutorial (Full 2024 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/o72lTMI7CpY",
+      "level": 2,
+      "author": "Digital Creator Avi"
+    },
+    {
+      "title": "The NEW Way to Write Newsletters Using AI (Free Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8nXifPiqADY",
+      "level": 2,
+      "author": "Eddy Ballesteros"
+    },
+    {
+      "title": "Cascading Behavior in Large Blog Graphs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/0704.2803v1",
+      "level": 2,
+      "author": "Jure Leskovec, Mary McGlohon, Christos Faloutsos"
+    },
+    {
+      "title": "HmBlogs: A big general Persian corpus",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2111.02362v1",
+      "level": 2,
+      "author": "Hamzeh Motahari Khansari, Mehrnoush Shamsfard"
+    },
+    {
+      "title": "How to Write A Blog With ai in minutes _ Copy.ai Blogging Tutorials for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/HIGpFQEE6b8",
+      "level": 2,
+      "author": "Matt GG"
+    },
+    {
+      "title": "Identifying Influential Bloggers: Time Does Matter",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/0905.2416v1",
+      "level": 2,
+      "author": "Leonidas Akritidis, Dimitrios Katsaros, Panayiotis Bozanis"
+    },
+    {
+      "title": "Sentence based semantic similarity measure for blog-posts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1201.2084v1",
+      "level": 2,
+      "author": "Mehwish Aziz, Muhammad Rafi"
+    },
+    {
+      "title": "AI for Newsletter Writers: Complete Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3dBaRI8CoXI",
+      "level": 2,
+      "author": "Flowstate Tools"
+    },
+    {
+      "title": "Newsletter Recommendations Network - beehiiv",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/features/recommendations",
+      "level": 2
+    },
+    {
+      "title": "How to write a research paper with Claude without AI detection",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EPZBHiBCvHQ",
+      "level": 3,
+      "author": "Academic English Now"
+    },
+    {
+      "title": "How To Humanize Your Writing With Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ubsm-rsgPBc",
+      "level": 3,
+      "author": "Tyler Mommsen"
+    },
+    {
+      "title": "How to Use Descript: Beginner’s Guide to Video Editing with Text & AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aK4hGfDmLag",
+      "level": 3,
+      "author": "Descript"
+    },
+    {
+      "title": "EXACTLY How to Write INSANELY Good YouTube Scripts with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jaOIw-NiEPM",
+      "level": 3,
+      "author": "Youri van Hofwegen"
+    },
+    {
+      "title": "Finally... An AI Filmmaking Tool Built Around Your Script | Utopai Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S3rwfqmqD6k",
+      "level": 3,
+      "author": "AI Video School"
+    },
+    {
+      "title": "AgriciDaniel/claude-blog",
+      "type": "Repo",
+      "url": "https://github.com/AgriciDaniel/claude-blog",
+      "level": 3,
+      "author": "AgriciDaniel"
+    },
+    {
+      "title": "email-marketing-skills-hub/email-marketing-skills",
+      "type": "Repo",
+      "url": "https://github.com/email-marketing-skills-hub/email-marketing-skills",
+      "level": 3,
+      "author": "email-marketing-skills-hub"
+    },
+    {
+      "title": "AIRclub-UdeSA/AIR-newsletter",
+      "type": "Repo",
+      "url": "https://github.com/AIRclub-UdeSA/AIR-newsletter",
+      "level": 3,
+      "author": "AIRclub-UdeSA"
+    },
+    {
+      "title": "How To Use Grammarly AI For Academic Writing (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hS1ofZhLPeo",
+      "level": 3,
+      "author": "Guides by Leonard"
+    },
+    {
+      "title": "TalEliyahu/AI-Security-Newsletter",
+      "type": "Repo",
+      "url": "https://github.com/TalEliyahu/AI-Security-Newsletter",
+      "level": 3,
+      "author": "TalEliyahu"
+    },
+    {
+      "title": "Sending email newsletters",
+      "type": "Article",
+      "url": "https://ghost.org/resources/sending-email-newsletters/",
+      "level": 3
+    },
+    {
+      "title": "SEO in Ghost",
+      "type": "Docs",
+      "url": "https://ghost.org/help/seo/",
+      "level": 3
+    },
+    {
+      "title": "OCEANOFANYTHINGOFFICIAL/AI-Blog-Article-Generator",
+      "type": "Repo",
+      "url": "https://github.com/OCEANOFANYTHINGOFFICIAL/AI-Blog-Article-Generator",
+      "level": 3,
+      "author": "OCEANOFANYTHINGOFFICIAL"
+    },
+    {
+      "title": "How is Google's AI Overview affecting SEO blogging?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-is-googles-ai-overview-affecting-seo-blogging/",
+      "level": 3
+    },
+    {
+      "title": "Add new Craftify AI blog posts to WordPress",
+      "type": "Article",
+      "url": "https://zapier.com/apps/craftifyai/integrations/wordpress/255693502/add-new-craftify-ai-blog-posts-to-wordpress",
+      "level": 3
+    },
+    {
+      "title": "Create Webflow CMS items from new Craftify AI blog posts",
+      "type": "Article",
+      "url": "https://zapier.com/apps/craftifyai/integrations/webflow/255693500/create-webflow-cms-items-from-new-craftify-ai-blog-posts",
+      "level": 3
+    },
+    {
+      "title": "gaurav18115/blogen",
+      "type": "Repo",
+      "url": "https://github.com/gaurav18115/blogen",
+      "level": 3,
+      "author": "gaurav18115"
+    },
+    {
+      "title": "Write, Review and Publish a Blog Post with AI in WordPress",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/igyfl5lNIg0",
+      "level": 3,
+      "author": "SynaPost – AI Content & SEO for WordPress"
+    },
+    {
+      "title": "How to Personalize 1000 Emails in Minutes with AI | lemlist AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EoGXKQ6uzSw",
+      "level": 3,
+      "author": "MMH News"
+    },
+    {
+      "title": "How to Use Claude to Make Your Resume Unrejectable | Complete Script",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RpZ6gNDVUxI",
+      "level": 3,
+      "author": "Yash Mittra - YMGrad"
+    },
+    {
+      "title": "Make Your First Video in Descript - Full 2026 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XpHM6wisrd4",
+      "level": 3,
+      "author": "Hit Publish with Ross"
+    },
+    {
+      "title": "How to Write AI Film Scripts with Claude (Story and Script Skill)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FoO_hJ-uO-w",
+      "level": 3,
+      "author": "AI Shot Studio"
+    },
+    {
+      "title": "How To Use Descript: Beginner Walkthrough for Video Editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N5hwWwEXvJA",
+      "level": 3,
+      "author": "Tim Peakman"
+    },
+    {
+      "title": "How to Not Use AI for Screenwriting… By Using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Trd8fAVx30",
+      "level": 3,
+      "author": "createscifi"
+    },
+    {
+      "title": "Screenwriting Software Tutorial: Write, Translate & Export a Screenplay with AI | Studiovity",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B9MMB3xwDxM",
+      "level": 3,
+      "author": "Studiovity AI Film Production Hub"
+    },
+    {
+      "title": "The Smartest Way to Use AI for Screenwriting (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pdbr3QG5qSM",
+      "level": 3,
+      "author": "Mike From Scriptmatix"
+    },
+    {
+      "title": "I Let ChatGPT Edit My Video! Descript AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oO4v8oTHcHY",
+      "level": 3,
+      "author": "Lee Whitmore"
+    },
+    {
+      "title": "How to Edit Writing With Claude AI - Quick Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZoGHfRoTHiw",
+      "level": 3,
+      "author": "Jon's Education"
+    },
+    {
+      "title": "How to Use Grammarly AI for Professional Writing [2026 Full Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-INdfCTO8gI",
+      "level": 3,
+      "author": "Tutorials with Ilker"
+    },
+    {
+      "title": "How AI Can Transform Your Email Writing Process",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/how-ai-can-transform-your-email-writing-process-in-2025",
+      "level": 3
+    },
+    {
+      "title": "How There's An AI For That Built a 1.7M Subscriber Newsletter Empire",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/case-study-there-s-an-ai-for-that",
+      "level": 3
+    },
+    {
+      "title": "Descript For Beginners 2025 | Everything You NEED To KNOW!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qHtqRWUKPfc",
+      "level": 3,
+      "author": "Vince Opra"
+    },
+    {
+      "title": "I Built a Master Script Writing Prompt Using Claude AI | YouTube Automation Hack",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7FZKnoceR-g",
+      "level": 3,
+      "author": "SpotLight"
+    },
+    {
+      "title": "Grammarly Tutorial: How to Improve Your Writing Instantly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fU7OCJwA1a8",
+      "level": 3,
+      "author": "Kevin Stratvert and Grammarly"
+    },
+    {
+      "title": "How To Write ENTIRE Movie Script With AI (Best Movie Script Writing Software)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z2ZJwXjekcQ",
+      "level": 3,
+      "author": "Jake AI Student"
+    },
+    {
+      "title": "Complete Beginners Guide To Descript 2026 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Brdr66IcqU",
+      "level": 3,
+      "author": "Hit Publish with Ross"
+    },
+    {
+      "title": "Edit Pro YouTube Videos in Descript | Tutorial For Complete Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z1ajPE7mmag",
+      "level": 3,
+      "author": "Jerry Potter"
+    },
+    {
+      "title": "analyticalrohit/ai-blog-generator",
+      "type": "Repo",
+      "url": "https://github.com/analyticalrohit/ai-blog-generator",
+      "level": 3,
+      "author": "analyticalrohit"
+    },
+    {
+      "title": "marketinguys/awesome-email-marketing",
+      "type": "Repo",
+      "url": "https://github.com/marketinguys/awesome-email-marketing",
+      "level": 3,
+      "author": "marketinguys"
+    },
+    {
+      "title": "AI Screenplay Writing — But With Structure (Full Demo)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3SzJ7T0wDAI",
+      "level": 3,
+      "author": "Magic Bookifier"
+    },
+    {
+      "title": "ananeridev/newsletter-agent",
+      "type": "Repo",
+      "url": "https://github.com/ananeridev/newsletter-agent",
+      "level": 3,
+      "author": "ananeridev"
+    },
+    {
+      "title": "9 AI News Newsletters You Should Follow",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/10-beehiiv-ai-news-newsletters-that-should-be-on-your-radar-for-2024",
+      "level": 3
+    },
+    {
+      "title": "How These 100k+ Subscriber AI Newsletters Leverage beehiiv",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/how-these-100k-subscriber-ai-newsletters-leverage-beehiiv",
+      "level": 3
+    },
+    {
+      "title": "beehiiv x Atria: How to Make Winning Newsletter Ads With AI",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/beehiiv-x-atria-how-to-make-winning-newsletter-ads-with-ai",
+      "level": 3
+    },
+    {
+      "title": "How to Quickly Write Scripts for YouTube (Using AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CZiUdHQzy4o",
+      "level": 3,
+      "author": "Think Media"
+    },
+    {
+      "title": "How to Use Grammarly AI to Improve Your Writing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AUejmYbxKtA",
+      "level": 3,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "I Wrote a Full Movie Script Using AI (AI Screenplay Writer) 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oUhhs7ibFfM",
+      "level": 3,
+      "author": "Website Learners"
+    },
+    {
+      "title": "10 GENIUS ChatGPT Prompts For Screenwriters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sM_Ml4EvrMI",
+      "level": 3,
+      "author": "The Media Insider"
+    },
+    {
+      "title": "How to Use Descript - Tips, Tricks, and Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLFu0BoE4fNZOKjhSBq95jxiUnHX5DfSLG",
+      "level": 3,
+      "author": "Meredith Marsh"
+    },
+    {
+      "title": "How to organize your content: A guide for publishers",
+      "type": "Article",
+      "url": "https://ghost.org/resources/content-organization/",
+      "level": 3
+    },
+    {
+      "title": "Post analytics",
+      "type": "Docs",
+      "url": "https://ghost.org/help/post-analytics/",
+      "level": 3
+    },
+    {
+      "title": "aws-samples/generative-ai-newsletter-app",
+      "type": "Repo",
+      "url": "https://github.com/aws-samples/generative-ai-newsletter-app",
+      "level": 3,
+      "author": "aws-samples"
+    },
+    {
+      "title": "felixggj/multi-agent-ai-newsletter",
+      "type": "Repo",
+      "url": "https://github.com/felixggj/multi-agent-ai-newsletter",
+      "level": 3,
+      "author": "felixggj"
+    },
+    {
+      "title": "samestrin/llm-newsletter-generator",
+      "type": "Repo",
+      "url": "https://github.com/samestrin/llm-newsletter-generator",
+      "level": 3,
+      "author": "samestrin"
+    },
+    {
+      "title": "How to Use ChatGPT to Edit Writing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qIlKLwkM46M",
+      "level": 3,
+      "author": "Ai Legend"
+    },
+    {
+      "title": "Claude for YouTube Scripts",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLWr1Sl4XM0SMR9scmpSEVFs2nFdP9iUYr",
+      "level": 3,
+      "author": "Luke Scripted"
+    },
+    {
+      "title": "How to automatically write blog posts with ChatGPT",
+      "type": "Article",
+      "url": "https://zapier.com/blog/write-blog-posts-with-chatgpt/",
+      "level": 3
+    },
+    {
+      "title": "9 Ways to Use AI for Your Email Newsletter",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/email-newsletter-ai",
+      "level": 3
+    },
+    {
+      "title": "Crafting Your Personal Newsletter Style Guide Using ChatGPT: A How-To",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/crafting-your-personal-newsletter-style-guide-using-chatgpt",
+      "level": 3
+    },
+    {
+      "title": "How This AI Newsletter Launched & Got Acquired in Only 7 Months",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/creator-spotlight-ai-with-vibes",
+      "level": 3
+    },
+    {
+      "title": "The 11 AI Newsletters You Should Be Reading",
+      "type": "Article",
+      "url": "https://www.beehiiv.com/blog/top-ai-newsletters-should-reading-beehiiv",
+      "level": 3
+    },
+    {
+      "title": "The Best AI Newsletters in 2027",
+      "type": "Article",
+      "url": "https://zapier.com/blog/best-ai-newsletters/",
+      "level": 3
+    },
+    {
+      "title": "YouTube, newsletters, and X — the AI workflows that will help you dominate them all",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/ai-tips-newsletters-youtube-x",
+      "level": 3
+    },
+    {
+      "title": "Turnitout-Humanizer",
+      "type": "Repo",
+      "url": "https://github.com/AhmadHassan-BTed/Turnitout-Humanizer",
+      "level": 3,
+      "author": "AhmadHassan-BTed"
+    },
+    {
+      "title": "human-writing",
+      "type": "Repo",
+      "url": "https://github.com/KKKKhazix/human-writing",
+      "level": 3,
+      "author": "KKKKhazix"
+    },
+    {
+      "title": "How a screenwriter learned to coexist with AI | Jonathon E. Stewart | TEDxUCSB",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZVWWyVe1md0",
+      "level": 3,
+      "author": "TEDx Talks"
+    },
+    {
+      "title": "De-AI-Prompt-Enhancer-Writer-Booster-SKILL",
+      "type": "Repo",
+      "url": "https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL",
+      "level": 3,
+      "author": "OUBIGFA"
+    },
+    {
+      "title": "Best AI Book Editor for Writers? editGPT Full Review",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jZBEbsRSB9c",
+      "level": 3,
+      "author": "Rankingonai"
+    },
+    {
+      "title": "How I use Descript to edit my videos #descript #tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bBvAFb3GvdU",
+      "level": 3,
+      "author": "Ian's Videos ⚡"
+    },
+    {
+      "title": "Can ChatGPT Edit Your Book? | How to Write a Book Using ChatGPT | AI for Authors | Copyediting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BXalV-oLKVk",
+      "level": 3,
+      "author": "Sydney Faith Author"
+    },
+    {
+      "title": "magefan/module-blog",
+      "type": "Repo",
+      "url": "https://github.com/magefan/module-blog",
+      "level": 3,
+      "author": "magefan"
+    },
+    {
+      "title": "skolo-online/ai-blog-writer-openai",
+      "type": "Repo",
+      "url": "https://github.com/skolo-online/ai-blog-writer-openai",
+      "level": 3,
+      "author": "skolo-online"
+    },
+    {
+      "title": "rediumvex/seo-blog-writer-claude",
+      "type": "Repo",
+      "url": "https://github.com/rediumvex/seo-blog-writer-claude",
+      "level": 3,
+      "author": "rediumvex"
+    },
+    {
+      "title": "brayden-s-haws/pm_am_newsletter",
+      "type": "Repo",
+      "url": "https://github.com/brayden-s-haws/pm_am_newsletter",
+      "level": 3,
+      "author": "brayden-s-haws"
+    },
+    {
+      "title": "manthan89-py/AI-Blog-Writter",
+      "type": "Repo",
+      "url": "https://github.com/manthan89-py/AI-Blog-Writter",
+      "level": 3,
+      "author": "manthan89-py"
+    },
+    {
+      "title": "mingi3314/blog-factory",
+      "type": "Repo",
+      "url": "https://github.com/mingi3314/blog-factory",
+      "level": 3,
+      "author": "mingi3314"
+    },
+    {
+      "title": "🤖Editing Your Book with ChatGPT - A Quick Guide📕",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xQld-tAU5qU",
+      "level": 3,
+      "author": "Best Interest"
+    },
+    {
+      "title": "5 Chat GPT Prompts for Screenwriting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1IAK2YpnsJ4",
+      "level": 3,
+      "author": "The Knives Monroe Podcast"
+    },
+    {
+      "title": "manju-laoli-skill",
+      "type": "Repo",
+      "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
+      "level": 3,
+      "author": "lixiaoxiao9888-create"
+    },
+    {
+      "title": "sepia",
+      "type": "Repo",
+      "url": "https://github.com/Nanako0129/sepia",
+      "level": 3,
+      "author": "Nanako0129"
+    },
+    {
+      "title": "humanize-text",
+      "type": "Repo",
+      "url": "https://github.com/lynote-ai/humanize-text",
+      "level": 3,
+      "author": "lynote-ai"
+    },
+    {
+      "title": "shuorenhua",
+      "type": "Repo",
+      "url": "https://github.com/MrGeDiao/shuorenhua",
+      "level": 3,
+      "author": "MrGeDiao"
+    },
+    {
+      "title": "AIWriteX",
+      "type": "Repo",
+      "url": "https://github.com/iniwap/AIWriteX",
+      "level": 3,
+      "author": "iniwap"
+    },
+    {
+      "title": "screenwriting-skills",
+      "type": "Repo",
+      "url": "https://github.com/jtydhr88/screenwriting-skills",
+      "level": 3,
+      "author": "jtydhr88"
+    },
+    {
+      "title": "BypassAIGC",
+      "type": "Repo",
+      "url": "https://github.com/chi111i/BypassAIGC",
+      "level": 3,
+      "author": "chi111i"
+    },
+    {
+      "title": "clapper",
+      "type": "Repo",
+      "url": "https://github.com/jbilcke-hf/clapper",
+      "level": 3,
+      "author": "jbilcke-hf"
+    },
+    {
+      "title": "shanyin-screenwriting-master",
+      "type": "Repo",
+      "url": "https://github.com/Shanyin-ai/shanyin-screenwriting-master",
+      "level": 3,
+      "author": "Shanyin-ai"
+    },
+    {
+      "title": "unslop",
+      "type": "Repo",
+      "url": "https://github.com/theclaymethod/unslop",
+      "level": 3,
+      "author": "theclaymethod"
+    },
+    {
+      "title": "speak-human-tw",
+      "type": "Repo",
+      "url": "https://github.com/Raymondhou0917/speak-human-tw",
+      "level": 3,
+      "author": "Raymondhou0917"
+    },
+    {
+      "title": "qu-ai-wei",
+      "type": "Repo",
+      "url": "https://github.com/LifelongLazyLearner/qu-ai-wei",
+      "level": 3,
+      "author": "LifelongLazyLearner"
+    },
+    {
+      "title": "ai-flavor-remover",
+      "type": "Repo",
+      "url": "https://github.com/hylarucoder/ai-flavor-remover",
+      "level": 3,
+      "author": "hylarucoder"
+    },
+    {
+      "title": "textlint-rule-preset-ai-writing",
+      "type": "Repo",
+      "url": "https://github.com/textlint-ja/textlint-rule-preset-ai-writing",
+      "level": 3,
+      "author": "textlint-ja"
+    },
+    {
+      "title": "Humanizer-zh-TW",
+      "type": "Repo",
+      "url": "https://github.com/kevintsai1202/Humanizer-zh-TW",
+      "level": 3,
+      "author": "kevintsai1202"
+    },
+    {
+      "title": "flymd",
+      "type": "Repo",
+      "url": "https://github.com/flyhunterl/flymd",
+      "level": 3,
+      "author": "flyhunterl"
+    },
+    {
+      "title": "short-drama-factory",
+      "type": "Repo",
+      "url": "https://github.com/lixiaoxiao9888-create/short-drama-factory",
+      "level": 3,
+      "author": "lixiaoxiao9888-create"
+    },
+    {
+      "title": "humanize",
+      "type": "Repo",
+      "url": "https://github.com/harshaneel/humanize",
+      "level": 3,
+      "author": "harshaneel"
+    },
+    {
+      "title": "muse-video-skill",
+      "type": "Repo",
+      "url": "https://github.com/LuoJiangYong/muse-video-skill",
+      "level": 3,
+      "author": "LuoJiangYong"
+    },
+    {
+      "title": "How to Write 100% SEO Blog Post with ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/ZV5iyewew1s",
+      "level": 3,
+      "author": "ImagineGo"
+    },
+    {
+      "title": "AI Auto Blogging - Find, Write & Publish in Minutes (No Code!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jRueDfP5KEk",
+      "level": 3,
+      "author": "Website Learners"
+    },
+    {
+      "title": "ChatGPT Blogging Workflow (84% Unique Content from AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/9-qWU05Ko-M",
+      "level": 3,
+      "author": "LearnWire"
+    },
+    {
+      "title": "Create a WordPress Blog with the Help of AI – Beginner's Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2mrxvLvz_rk",
+      "level": 3,
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Smart AI Blog Writing System: Fully Automated Content with n8n",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/jdyO1l8Hokk",
+      "level": 3,
+      "author": "Wayne Ergle"
+    },
+    {
+      "title": "I Built a Fully-Automated Newsletter with AI Agents (free n8n template)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nv5_LU0q1IY",
+      "level": 3,
+      "author": "Lucas Walter"
+    },
+    {
+      "title": "AI Automated SEO Blog Posts With n8n (Free Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/sqynh-jtDOM",
+      "level": 3,
+      "author": "Hadidiz"
+    },
+    {
+      "title": "Launching a New Shopify Store with AI: Full Blog Automation (ChatGPT, Gemini, N8N Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cdjco9adzwg",
+      "level": 3,
+      "author": "Jay AI Automation"
+    },
+    {
+      "title": "How To Use Google NotebookLM AI for SEO Blogs | Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/v_5lthglXhM",
+      "level": 3,
+      "author": "Nico | AI Ranking"
+    },
+    {
+      "title": "Automate Your Blog & Pinterest Traffic with Muse AI | Complete AI Blogging Automation 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e1nQsglvqjM",
+      "level": 3,
+      "author": "Digital Haical"
+    },
+    {
+      "title": "Automate WordPress Blog Posts with Open AI and Zapier🤖",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/hb8c5XgZ13s",
+      "level": 3,
+      "author": "RED Marketing"
+    },
+    {
+      "title": "How I use ChatGPT with Microsoft Outlook Email",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/wvqaizDSAn0",
+      "level": 3,
+      "author": "Kilian Ekamp"
+    },
+    {
+      "title": "Write a SEO-Ranked Blog in 10 Minutes with AI (ChatGPT Tutorial 2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6FHOsQ6ms7w",
+      "level": 3,
+      "author": "Daybe Commerce"
+    },
+    {
+      "title": "Write SEO Blogs with Claude AI + Semrush (Complete Workflow 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/nDxtvsKDjCw",
+      "level": 3,
+      "author": "Anujeet Shivam"
+    },
+    {
+      "title": "Explore | Substack",
+      "type": "Article",
+      "url": "https://substack.com/explore",
+      "level": 3
+    },
+    {
+      "title": "Create newsletter list subscription | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-list-subscriptions/create",
+      "level": 4
+    },
+    {
+      "title": "Create newsletter list subscriber import | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-list-subscriptions/create-import",
+      "level": 4
+    },
+    {
+      "title": "Get newsletter list subscriber import | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-list-subscriptions/get-import",
+      "level": 4
+    },
+    {
+      "title": "Content repurposing: How to get more from one piece",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-repurpose-content",
+      "level": 4
+    },
+    {
+      "title": "Earn with AI Writing: How to Make Money Ghostwriting with ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JI-zN1MSMjI",
+      "level": 4,
+      "author": "Growth Hacker"
+    },
+    {
+      "title": "How to Build an AI Agent for LinkedIn Ghostwriting (No-Code Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9-nwdkDjXcE",
+      "level": 4,
+      "author": "Worldwide Studios"
+    },
+    {
+      "title": "NU:BRIEF -- A Privacy-aware Newsletter Personalization Engine for Publishers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2109.03955",
+      "level": 4,
+      "author": "Ernesto Diaz-Aviles"
+    },
+    {
+      "title": "Update newsletter list | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-lists/update",
+      "level": 4
+    },
+    {
+      "title": "List newsletter list subscriptions | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-list-subscriptions/index",
+      "level": 4
+    },
+    {
+      "title": "Newsletter List Subscription Unsubscribed | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/newsletter-list-subscription/unsubscribed",
+      "level": 4
+    },
+    {
+      "title": "Newsletter List Subscription Paused | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/newsletter-list-subscription/paused",
+      "level": 4
+    },
+    {
+      "title": "Delete newsletter list | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-lists/delete",
+      "level": 4
+    },
+    {
+      "title": "Get newsletter list | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-lists/show",
+      "level": 4
+    },
+    {
+      "title": "Newsletter List Subscription Resumed | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/newsletter-list-subscription/resumed",
+      "level": 4
+    },
+    {
+      "title": "Update newsletter list subscription | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-list-subscriptions/update",
+      "level": 4
+    },
+    {
+      "title": "Create newsletter list | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-lists/create",
+      "level": 4
+    },
+    {
+      "title": "Get newsletter list subscription | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-list-subscriptions/show",
+      "level": 4
+    },
+    {
+      "title": "Update newsletter list subscription by subscription ID | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-list-subscriptions/update-by-subscription-id",
+      "level": 4
+    },
+    {
+      "title": "Newsletter List Subscription Subscribed | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/webhooks/newsletter-list-subscription/subscribed",
+      "level": 4
+    },
+    {
+      "title": "List newsletter lists | beehiiv | Developer Documentation",
+      "type": "Docs",
+      "url": "https://developers.beehiiv.com/api-reference/newsletter-lists/index",
+      "level": 4
+    },
+    {
+      "title": "Ghost",
+      "type": "Repo",
+      "url": "https://github.com/TryGhost/Ghost",
+      "level": 4,
+      "author": "TryGhost"
+    },
+    {
+      "title": "openwriter",
+      "type": "Repo",
+      "url": "https://github.com/travsteward/openwriter",
+      "level": 4,
+      "author": "travsteward"
+    },
+    {
+      "title": "Podcast newsletter: How to write one people open",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-write-a-newsletter",
+      "level": 4
+    },
+    {
+      "title": "SillyTavern",
+      "type": "Repo",
+      "url": "https://github.com/SillyTavern/SillyTavern",
+      "level": 4,
+      "author": "SillyTavern"
+    },
+    {
+      "title": "ChatGPT As Your Personal Ghostwriter? Master this PROVEN Framework!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rTnvsr3vQko",
+      "level": 4,
+      "author": "Alicia Lyttle"
+    },
+    {
+      "title": "AI-rss-newsletter-saas-openai-mongodb-prisma-clerk-nextjs-16",
+      "type": "Repo",
+      "url": "https://github.com/sonnysangha/AI-rss-newsletter-saas-openai-mongodb-prisma-clerk-nextjs-16",
+      "level": 4,
+      "author": "sonnysangha"
+    },
+    {
+      "title": "How do I send a welcome email to new members?",
+      "type": "Article",
+      "url": "https://ghost.org/help/send-a-welcome-email/",
+      "level": 4
+    },
+    {
+      "title": "How to increase paid-for newsletter subscribers",
+      "type": "Article",
+      "url": "https://ghost.org/resources/newsletter-signup-landing-page-tips/",
+      "level": 4
+    },
+    {
+      "title": "Newsletter landing pages: How to get more paid subscribers",
+      "type": "Article",
+      "url": "https://ghost.org/resources/newsletter-upgrade-landing-page/",
+      "level": 4
+    },
+    {
+      "title": "How to start a local newsletter",
+      "type": "Article",
+      "url": "https://ghost.org/resources/how-to-start-a-local-newsletter/",
+      "level": 4
+    },
+    {
+      "title": "How to start a paid newsletter (+ successful case studies)",
+      "type": "Article",
+      "url": "https://ghost.org/resources/how-to-create-a-newsletter/",
+      "level": 4
+    },
+    {
+      "title": "Why content distribution is the key to growth",
+      "type": "Article",
+      "url": "https://ghost.org/resources/content-distribution/",
+      "level": 4
+    },
+    {
+      "title": "Delivering emails to your audience",
+      "type": "Article",
+      "url": "https://ghost.org/help/delivering-emails/",
+      "level": 4
+    },
+    {
+      "title": "5 ways to repurpose content for faster growth",
+      "type": "Article",
+      "url": "https://ghost.org/resources/how-to-repurpose-content/",
+      "level": 4
+    },
+    {
+      "title": "Dawn",
+      "type": "Repo",
+      "url": "https://github.com/TryGhost/Dawn",
+      "level": 4,
+      "author": "TryGhost"
+    },
+    {
+      "title": "Edition",
+      "type": "Repo",
+      "url": "https://github.com/TryGhost/Edition",
+      "level": 4,
+      "author": "TryGhost"
+    },
+    {
+      "title": "Journal",
+      "type": "Repo",
+      "url": "https://github.com/TryGhost/Journal",
+      "level": 4,
+      "author": "TryGhost"
+    },
+    {
+      "title": "KoboldAI-Client",
+      "type": "Repo",
+      "url": "https://github.com/KoboldAI/KoboldAI-Client",
+      "level": 4,
+      "author": "KoboldAI"
+    },
+    {
+      "title": "Building a Robust AI-driven Content Strategy for Enterprise Success | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/ai-content-strategy",
+      "level": 1
+    },
+    {
+      "title": "A Beginner's Guide to Content Planning: Tips and Tools | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/content-planning-tips-and-tools",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Content Calendar That Drives Results | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/content-calendar",
+      "level": 1
+    },
+    {
+      "title": "How to Create an Endless Supply of Great Blog Topic Ideas | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/blog-topic-ideas",
+      "level": 1
+    },
+    {
+      "title": "20 Newsletter Content Ideas to Keep Your Audience Engaged | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/newsletter-content-ideas",
+      "level": 1
+    },
+    {
+      "title": "How to Use a Blog Idea Generator to Speed Up Brainstorming | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/blog-ideas-generator",
+      "level": 1
+    },
+    {
+      "title": "8-Step Guide to Developing a Fail-Proof Content Strategy | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/guide-to-develop-content-strategy",
+      "level": 1
+    },
+    {
+      "title": "Cybersecurity Newsletter: TLDR InfoSec - Free, 5 Minutes",
+      "type": "Article",
+      "url": "https://tldr.tech/infosec",
+      "level": 1
+    },
+    {
+      "title": "RTCSec newsletter: monthly and weekly – Enable Security",
+      "type": "Article",
+      "url": "https://www.enablesecurity.com/newsletter/",
+      "level": 1
+    },
+    {
+      "title": "Author The Smashing Newsletter Team — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/author/newsletter-team/",
+      "level": 1
+    },
+    {
+      "title": "Sign Up for NN/g’s Newsletter - NN/G",
+      "type": "Article",
+      "url": "https://www.nngroup.com/articles/subscribe/",
+      "level": 1
+    },
+    {
+      "title": "What OpenClaw (Agentic AI) Means for Content Creators & Bloggers",
+      "type": "Article",
+      "url": "https://shoutmeloud.com/openclaw-agentic-ai-bloggers.html",
+      "level": 2
+    },
+    {
+      "title": "How to Structure a Blog Post That Stands Out | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/how-to-structure-a-blog-post",
+      "level": 2
+    },
+    {
+      "title": "How Long Should a Top Blog Post Be? We Asked 100+ SEO Experts. | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/how-long-should-a-blog-post-be",
+      "level": 2
+    },
+    {
+      "title": "7 Blog Post Templates That Help You Get Results | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/blog-post-templates",
+      "level": 2
+    },
+    {
+      "title": "How to Use AI to Write Blog Posts (Without Losing Your Soul)",
+      "type": "Article",
+      "url": "https://wordpress.com/blog/2025/08/22/use-ai-write-blog-posts/",
+      "level": 2
+    },
+    {
+      "title": "Free AI Blog Post Title Generator",
+      "type": "Article",
+      "url": "https://www.grammarly.com/ai/ai-writing-tools/blog-post-title-generator",
+      "level": 2
+    },
+    {
+      "title": "New Google AI Content Guidelines: Google Approves AI Content | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/google-ai-content-guidelines",
+      "level": 2
+    },
+    {
+      "title": "AI Copywriting Tools: Features, Benefits, and Use Cases | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/ai-copywriting",
+      "level": 2
+    },
+    {
+      "title": "Newsletter #30: 🚀 Universal-1 Model Launch | AssemblyAI",
+      "type": "Article",
+      "url": "https://www.assemblyai.com/blog/assemblyai-newsletter-30",
+      "level": 2
+    },
+    {
+      "title": "Newsletter #33: Make.com Voice AI Integration and Streaming STT Updates | AssemblyAI",
+      "type": "Article",
+      "url": "https://www.assemblyai.com/blog/assemblyai-newsletter-33",
+      "level": 2
+    },
+    {
+      "title": "11 Email Writing Tools to Engage and Entice Your Prospects | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/email-writing-tools",
+      "level": 2
+    },
+    {
+      "title": "How to Create the Non-Commodity Content That Wins AI Search | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/non-commodity-content-ai-search",
+      "level": 2
+    },
+    {
+      "title": "Sender email validation - Ghost Developer Docs",
+      "type": "Docs",
+      "url": "https://docs.ghost.org/admin-api/newsletters/sender-email-validation",
+      "level": 2
+    },
+    {
+      "title": "Email Newsletters - Ghost Developer Docs",
+      "type": "Docs",
+      "url": "https://docs.ghost.org/newsletters",
+      "level": 2
+    },
+    {
+      "title": "Overview - Ghost Developer Docs",
+      "type": "Docs",
+      "url": "https://docs.ghost.org/admin-api/newsletters/overview",
+      "level": 2
+    },
+    {
+      "title": "Migrating from BeeHiiv - Ghost Developer Docs",
+      "type": "Docs",
+      "url": "https://docs.ghost.org/migration/beehiiv",
+      "level": 2
+    },
+    {
+      "title": "Why do I have to set up Mailgun? - Ghost Developer Docs",
+      "type": "Docs",
+      "url": "https://docs.ghost.org/faq/mailgun-newsletters",
+      "level": 2
+    },
+    {
+      "title": "Migrating from Substack - Ghost Developer Docs",
+      "type": "Docs",
+      "url": "https://docs.ghost.org/migration/substack",
+      "level": 2
+    },
+    {
+      "title": "Migrating from Mailchimp - Ghost Developer Docs",
+      "type": "Docs",
+      "url": "https://docs.ghost.org/migration/mailchimp",
+      "level": 2
+    },
+    {
+      "title": "How to use AI to write blog posts—and should you?",
+      "type": "Article",
+      "url": "https://www.wix.com/blog/how-to-use-ai-to-write-blog-posts",
+      "level": 2
+    },
+    {
+      "title": "20+ Essential AI Statistics Every Blogger Needs To Know in 2026",
+      "type": "Article",
+      "url": "https://bloggingwizard.com/artificial-intelligence-statistics/",
+      "level": 2
+    },
+    {
+      "title": "AI Blog Writing Tool",
+      "type": "Article",
+      "url": "https://www.grammarly.com/ai/ai-writing-tools/blog-post-generator",
+      "level": 2
+    },
+    {
+      "title": "AI Copywriting Software: Transform Content",
+      "type": "Article",
+      "url": "https://www.copy.ai/blog/ai-copywriting-software",
+      "level": 2
+    },
+    {
+      "title": "AI Copywriting: Transform Your Sales Content",
+      "type": "Article",
+      "url": "https://www.copy.ai/blog/copywriting-ai",
+      "level": 2
+    },
+    {
+      "title": "AI for Ecommerce Copywriting: Getting Conversions at Scale",
+      "type": "Article",
+      "url": "https://www.copy.ai/blog/ai-for-ecommerce-copywriting-getting-conversions-that-scale",
+      "level": 2
+    },
+    {
+      "title": "AI for blogging",
+      "type": "Article",
+      "url": "https://www.notion.com/blog/ai-blogging",
+      "level": 2
+    },
+    {
+      "title": "An Introduction to Artificial Intelligence in Blogging",
+      "type": "Article",
+      "url": "https://problogger.com/an-introduction-to-artificial-intelligence-in-blogging/",
+      "level": 2
+    },
+    {
+      "title": "Content Writing with AI: A Beginner's Guide",
+      "type": "Article",
+      "url": "https://www.copy.ai/blog/content-writing-with-ai",
+      "level": 2
+    },
+    {
+      "title": "How To Use AI To Become A More Productive Blogger",
+      "type": "Article",
+      "url": "https://bloggingwizard.com/productive-blogging-with-ai/",
+      "level": 2
+    },
+    {
+      "title": "How to Build a Blog Writer AI Agent",
+      "type": "Article",
+      "url": "https://www.copy.ai/ai-agents/how-to-build-a-blog-writer-ai-agent",
+      "level": 2
+    },
+    {
+      "title": "How to Copywrite With AI",
+      "type": "Article",
+      "url": "https://www.grammarly.com/blog/writing-with-ai/ai-copywriting/",
+      "level": 2
+    },
+    {
+      "title": "How to Use AI for Blogging at Scale",
+      "type": "Article",
+      "url": "https://www.copy.ai/blog/ai-for-blogging",
+      "level": 2
+    },
+    {
+      "title": "How to Write a Blog Post With AI",
+      "type": "Article",
+      "url": "https://www.grammarly.com/blog/writing-with-ai/ai-blogging/",
+      "level": 2
+    },
+    {
+      "title": "Introducing Anyword: Over $1B of Copywriting A/B Test Data for Claude, ChatGPT, and Copilot",
+      "type": "Article",
+      "url": "https://www.anyword.com/blog/anyword-ab-test-data-for-ai",
+      "level": 2
+    },
+    {
+      "title": "Key Skills for Adapting to the Times of AI Copywriting",
+      "type": "Article",
+      "url": "https://www.anyword.com/blog/key-skills-for-adapting-to-the-times-of-ai-copywriting",
+      "level": 2
+    },
+    {
+      "title": "Using \"Text to Image\"​ AI to Improve Your Livestream | Opus Blog",
+      "type": "Article",
+      "url": "https://www.opus.pro/blog/adopting-ai-driven-text-to-image-to-make-your-show-more-engaging-and-intelligent",
+      "level": 2
+    },
+    {
+      "title": "What Are AI Article Writers?",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/ai-article-writer",
+      "level": 2
+    },
+    {
+      "title": "WordLift Agent",
+      "type": "Article",
+      "url": "https://wordlift.io/agent/",
+      "level": 2
+    },
+    {
+      "title": "Community Digests - Stack Exchange",
+      "type": "Article",
+      "url": "https://stackexchange.com/digests",
+      "level": 2
+    },
+    {
+      "title": "From draft to a finished blog post with AI in WordPress (Video Lesson)",
+      "type": "Article",
+      "url": "https://wordpress.com/support/courses/ai-agents/draft-to-blog-post-ai/",
+      "level": 3
+    },
+    {
+      "title": "Start a Newsletter with ChatGPT and Claude",
+      "type": "Article",
+      "url": "https://wordpress.com/blog/2026/11/12/start-newsletter-chatgpt-claude/",
+      "level": 3
+    },
+    {
+      "title": "WordPress.com Changelog: AI Agents, Newsletter Defaults, & More",
+      "type": "Article",
+      "url": "https://wordpress.com/blog/2026/03/27/changelog-ai-write-newsletter/",
+      "level": 3
+    },
+    {
+      "title": "7 SEO Content Success Stories to Inspire Your Strategy | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/seo-content-success-stories",
+      "level": 3
+    },
+    {
+      "title": "The What, When, Why, and How of Content Optimization | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/content-optimization",
+      "level": 3
+    },
+    {
+      "title": "How to Use A Content Refresh To Boost Traffic To Old Posts | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/content-refresh",
+      "level": 3
+    },
+    {
+      "title": "How To Use AI To Assist in Writing SEO Articles",
+      "type": "Article",
+      "url": "https://www.hyperwriteai.com/blog/how-to-use-ai-to-assist-in-writing-seo-articles",
+      "level": 3
+    },
+    {
+      "title": "SEO Copywriting AI: Transform Your Content",
+      "type": "Article",
+      "url": "https://www.copy.ai/blog/seo-copywriting-ai",
+      "level": 3
+    },
+    {
+      "title": "AI Email Writing: Personalize at Scale with Copy.ai",
+      "type": "Article",
+      "url": "https://www.copy.ai/blog/ai-email-writing",
+      "level": 3
+    },
+    {
+      "title": "Boost your email campaign with Wix’s new AI feature",
+      "type": "Article",
+      "url": "https://www.wix.com/blog/wix-feature-email-ai",
+      "level": 3
+    },
+    {
+      "title": "AI Bulk Blog Post SEO Writer | Wix App Market",
+      "type": "Article",
+      "url": "https://www.wix.com/app-market/ai-blog-post-generator-eyweb",
+      "level": 3
+    },
+    {
+      "title": "20 Of The Top AI Newsletters to Follow (Organized By Category)",
+      "type": "Article",
+      "url": "https://www.hyperwriteai.com/blog/the-top-ai-newsletters-to-follow",
+      "level": 3
+    },
+    {
+      "title": "AI Email Copywriting: Transform Your GTM Strategy",
+      "type": "Article",
+      "url": "https://www.copy.ai/blog/ai-email-copywriting",
+      "level": 3
+    },
+    {
+      "title": "AI for Email Campaigns: Better Results with Fewer Resources",
+      "type": "Article",
+      "url": "https://www.copy.ai/blog/ai-for-email-campaigns",
+      "level": 3
+    },
+    {
+      "title": "AI-Powered Marketing: Conversations for Beginner Digital Marketers and Small Business Owners to Confidently Leverage AI, Automation, and Proven Strategies to Build, Grow and Scale Your Online Business - \"Ink to Inbox: Newsletters Reimagined\"",
+      "type": "Article",
+      "url": "https://shows.async.com/funnellosophy-the-ai-powered-marketing-show-5795/ink-to-inbox-newsletters-reimagined-93-Jm8YyPVy",
+      "level": 3
+    },
+    {
+      "title": "Advanced AI Tools for Video, Newsletters, and Articles : Social Media Examiner",
+      "type": "Article",
+      "url": "https://www.socialmediaexaminer.com/advanced-ai-tools-for-video-newsletters-and-articles/",
+      "level": 3
+    },
+    {
+      "title": "Best AI Email Writing Tools (2026): 7 Compared & Priced",
+      "type": "Article",
+      "url": "https://www.hyperwriteai.com/articles/ai-email-writing-tools",
+      "level": 3
+    },
+    {
+      "title": "Free Email Writer | AI-powered Email Writing Assistant",
+      "type": "Article",
+      "url": "https://www.grammarly.com/ai/ai-writing-tools/email-writer",
+      "level": 3
+    },
+    {
+      "title": "Run Your Newsletter From ChatGPT",
+      "type": "Article",
+      "url": "https://wordpress.com/ai/newsletter/",
+      "level": 3
+    },
+    {
+      "title": "U.S. Copyright Office guidance on AI",
+      "type": "Article",
+      "url": "https://www.copyright.gov/ai/",
+      "level": 3
+    },
+    {
+      "title": "Monetize your developer site or newsletter | distribution.dev",
+      "type": "Article",
+      "url": "https://distribution.dev/publishers/",
+      "level": 3
+    },
+    {
+      "title": "AI Newsletter – Be on the Right Side of Change",
+      "type": "Article",
+      "url": "https://blog.finxter.com/ai/",
+      "level": 3
+    },
+    {
+      "title": "How to Repurpose Content to Maximize Reach and Engagement | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/repurposing-content",
+      "level": 4
+    },
+    {
+      "title": "Content Distribution: A Beginner's Guide to Creating a Distribution Strategy | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/content-distribution",
+      "level": 4
+    },
+    {
+      "title": "How to Create a Newsletter to Win at Email Marketing | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/how-to-create-a-newsletter",
+      "level": 4
+    },
+    {
+      "title": "Creating a Newsletter - Ghost Developer Docs",
+      "type": "Docs",
+      "url": "https://docs.ghost.org/admin-api/newsletters/creating-a-newsletter",
+      "level": 4
+    },
+    {
+      "title": "Updating a Newsletter - Ghost Developer Docs",
+      "type": "Docs",
+      "url": "https://docs.ghost.org/admin-api/newsletters/updating-a-newsletter",
+      "level": 4
+    },
+    {
+      "title": "Awesome Go Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://go.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Newsletter — Build Blockchain Tech",
+      "type": "Article",
+      "url": "https://www.buildblockchain.tech/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Awesome PHP Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://php.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "rendezvous with cassidoo",
+      "type": "Article",
+      "url": "https://cassidoo.co/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "Weekly Intelligence Brief & Live Sample Issue | The Silicon Report",
+      "type": "Article",
+      "url": "https://www.thesiliconreport.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Newsletter Archive - Last Week in AWS",
+      "type": "Article",
+      "url": "https://www.lastweekinaws.com/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "Archive ✣ UI Dev Newsletter",
+      "type": "Article",
+      "url": "https://www.silvestar.codes/side-projects/ui-dev-newsletter/archive/",
+      "level": 4
+    },
+    {
+      "title": "Awesome Ruby Newsletter | LibHunt",
+      "type": "Article",
+      "url": "https://ruby.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Awesome Elixir Newsletter - Archive | LibHunt",
+      "type": "Article",
+      "url": "https://elixir.libhunt.com/newsletter/archive",
+      "level": 4
+    },
+    {
+      "title": "Awesome Swift Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://swift.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Awesome .NET Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://dotnet.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Awesome iOS Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://ios.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Laravel Daily",
+      "type": "Article",
+      "url": "https://laraveldaily.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Awesome Rust Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://rust.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "The Real Python Newsletter – Real Python",
+      "type": "Article",
+      "url": "https://realpython.com/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "Newsletter - Cloud Study Weekly",
+      "type": "Article",
+      "url": "https://cloudstudy.net/newsletter",
+      "level": 4
+    },
+    {
+      "title": "🗣️ Tech Conferences - Tech Talks Weekly",
+      "type": "Article",
+      "url": "https://www.techtalksweekly.io/p/tech-conferences",
+      "level": 4
+    },
+    {
+      "title": "The Best Startup Newsletters for Founders AND Investors",
+      "type": "Article",
+      "url": "https://smash.vc/startup-newsletter/",
+      "level": 4
+    },
+    {
+      "title": "Awesome Android Newsletter | LibHunt",
+      "type": "Article",
+      "url": "https://android.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Newsletter - Actually Relevant",
+      "type": "Article",
+      "url": "https://actuallyrelevant.news/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Crypto-Gram Newsletter - Schneier on Security",
+      "type": "Article",
+      "url": "https://www.schneier.com/crypto-gram/",
+      "level": 4
+    },
+    {
+      "title": "Newsletter | Hive Five",
+      "type": "Article",
+      "url": "https://www.hivefive.community/t/newsletter",
+      "level": 4
+    },
+    {
+      "title": "PHP Annotated | JetBrains: Developer Tools for Professionals and Teams",
+      "type": "Article",
+      "url": "https://www.jetbrains.com/lp/php-annotated/",
+      "level": 4
+    },
+    {
+      "title": "Daily AI Newsletter — 7min.ai",
+      "type": "Article",
+      "url": "https://7min.ai/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "🔨 AI Tools | Altern AI Newsletter | Dariush Abbasi | Substack",
+      "type": "Article",
+      "url": "https://newsletter.altern.ai/s/ai-tools",
+      "level": 4
+    },
+    {
+      "title": "Python Morsels Newsletter: Python Tips & Tricks",
+      "type": "Article",
+      "url": "https://www.pythonmorsels.com/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "Agent Stack Weekly — newsletter",
+      "type": "Article",
+      "url": "https://agentstackwatch.com/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "Awesome JavaScript Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://js.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Node.js Security Newsletter",
+      "type": "Article",
+      "url": "https://www.nodejs-security.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "AI News Newsletter - Personalized & Free | Briefed",
+      "type": "Article",
+      "url": "https://briefednewsletter.com/newsletters/ai-news",
+      "level": 4
+    },
+    {
+      "title": "O'Reilly Newsletters - O'Reilly Media",
+      "type": "Article",
+      "url": "https://www.oreilly.com/emails/newsletters",
+      "level": 4
+    },
+    {
+      "title": "Docker Newsletter | Docker",
+      "type": "Article",
+      "url": "https://www.docker.com/newsletter-subscription/",
+      "level": 4
+    },
+    {
+      "title": "Email Newsletters - Drag & Drop Editor - MailerLite",
+      "type": "Article",
+      "url": "https://www.mailerlite.com/features/drag-and-drop-editor",
+      "level": 4
+    },
+    {
+      "title": "Exaltitude Newsletter Interviews",
+      "type": "Article",
+      "url": "https://www.exaltitude.io/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Newsletter Archives - Daniel Engberg",
+      "type": "Article",
+      "url": "https://www.danielengberg.com/category/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "Free AI Marketing Newsletter for Solo Marketers | Solo Ad Lab",
+      "type": "Article",
+      "url": "https://soloadlab.com/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "Awesome Scala Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://scala.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Archive - Tech Talks Weekly",
+      "type": "Article",
+      "url": "https://www.techtalksweekly.io/archive",
+      "level": 4
+    },
+    {
+      "title": "Web Design References: Webdev Newsletter",
+      "type": "Article",
+      "url": "https://www.d.umn.edu/itss/training/online/webdesign/webdev_listserv.html",
+      "level": 4
+    },
+    {
+      "title": "Awesome Java Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://java.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "About - ai5nines",
+      "type": "Article",
+      "url": "https://ai5nines.com/about",
+      "level": 4
+    },
+    {
+      "title": "Newsletter | Swift by Sundell",
+      "type": "Article",
+      "url": "https://www.swiftbysundell.com/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "The cron.weekly newsletter · ma.ttias.be",
+      "type": "Article",
+      "url": "https://ma.ttias.be/cronweekly/",
+      "level": 4
+    },
+    {
+      "title": "IntroSend",
+      "type": "Article",
+      "url": "https://www.introsend.com/communities/rad-letters/join",
+      "level": 4
+    },
+    {
+      "title": "Newsletter Archive | DevOps Daily",
+      "type": "Article",
+      "url": "https://devops-daily.com/newsletters",
+      "level": 4
+    },
+    {
+      "title": "Subscribe to the Phaser newsletter | Phaser",
+      "type": "Article",
+      "url": "https://phaser.io/newsletter/subscribe",
+      "level": 4
+    },
+    {
+      "title": "Swift Developments",
+      "type": "Article",
+      "url": "https://andybargh.com/swiftdevelopments/",
+      "level": 4
+    },
+    {
+      "title": "VibeToolRank Weekly — the tested-tools email",
+      "type": "Article",
+      "url": "https://vibetoolrank.com/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "Techpresso newsletter | #1 AI & Tech Newsletter",
+      "type": "Article",
+      "url": "https://dupple.com/techpresso",
+      "level": 4
+    },
+    {
+      "title": "Awesome Python Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://python.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Reports | InfoStealers",
+      "type": "Article",
+      "url": "https://www.infostealers.com/info-stealers-reports/",
+      "level": 4
+    },
+    {
+      "title": "PHP Annotated Monthly : The PhpStorm Blog | The JetBrains Blog",
+      "type": "Article",
+      "url": "https://blog.jetbrains.com/phpstorm/tag/php-annotated-monthly/",
+      "level": 4
+    },
+    {
+      "title": "Awesome Self Hosted Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://selfhosted.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Awesome Elixir Newsletter | LibHunt",
+      "type": "Article",
+      "url": "https://elixir.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Updates · Agent Cookbook",
+      "type": "Article",
+      "url": "https://agentcookbook.dev/updates",
+      "level": 4
+    },
+    {
+      "title": "Awesome Node.js Weekly | LibHunt",
+      "type": "Article",
+      "url": "https://nodejs.libhunt.com/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Metron Security Blogs",
+      "type": "Article",
+      "url": "https://hub.metronlabs.com/newsletter/",
+      "level": 4
+    },
+    {
+      "title": "AI Coding Newsletter: Twice Weekly, Weekly or Monthly | sAIgnals",
+      "type": "Article",
+      "url": "https://saignals.buzz/newsletter",
+      "level": 4
+    },
+    {
+      "title": "Integration Digests",
+      "type": "Article",
+      "url": "https://wearecommunity.io/collections/DLY4smPzao",
+      "level": 4
+    },
+    {
+      "title": "Mr. Jay's Language Learning Tips — Free Weekly Practical Language-Learning Tip",
+      "type": "Article",
+      "url": "https://mrjkorea.github.io/wait-for-languages/",
+      "level": 4
+    },
+    {
+      "title": "How to Write Your First Newsletter Issue in beehiiv (Step by Step, 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yHph6i2ngVI",
+      "author": "One Million Newsletter"
+    },
+    {
+      "title": "beehiiv Landing Page 2026: What You Can Build on Each Plan",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vmTTTxBI7a0",
+      "author": "Toolbench Tutorials"
+    },
+    {
+      "title": "Beehiiv Newsletter Tutorial & Review - How to use Beehiiv for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l-MQoXUzLek",
+      "author": "Project Wisdom"
+    },
+    {
+      "title": "How to Create Newsletter Templates in beehiiv (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QTxWRtX6fpQ",
+      "author": "beehiiv"
+    },
+    {
+      "title": "How to Create a Newsletter Like \"The Hustle\" in beehiiv (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NJVqDNfk0rM",
+      "author": "beehiiv"
+    },
+    {
+      "title": "Email gating and pop-ups - beehiiv 101 (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UgXw7Y4W1Qg",
+      "author": "beehiiv"
+    },
+    {
+      "title": "Beehiiv Tutorial for Beginners | Learn Beehiiv in 16 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XSC1m8nWh-8",
+      "author": "Tutorial Stack"
+    },
+    {
+      "title": "How to Start & Grow a Newsletter With AI (30-Day Beehiiv Strategy)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SPTl6VYqDwI",
+      "author": "Evergreen Income"
+    },
+    {
+      "title": "How to write a newsletter - MONETIZATION with sponsorships",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v2Wmcuzgf8Q",
+      "author": "Michael Parrish"
+    },
+    {
+      "title": "The Easiest Way to Build a Local Newsletter",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y0MRAjVp_Uo",
+      "author": "Chris Koerner on The Koerner Office Podcast"
+    },
+    {
+      "title": "beehiiv Walkthrough - How I Write my Newsletter in 2024",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=flRZUPw68t8",
+      "author": "Eamonn Cottrell"
+    },
+    {
+      "title": "Start a Newsletter with beehiiv — Free Plan Checklist for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZSbuLVQ26yA",
+      "author": "Stackly"
+    },
+    {
+      "title": "Beehiiv Newsletter Tutorial (2026) How To Create A Newsletter In Beehiiv",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nkDxvZWPDYs",
+      "author": "Thrive Media"
+    },
+    {
+      "title": "Create Your First Post in Just 5 Minutes (beehiiv Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_gHXro71828",
+      "author": "beehiiv"
+    },
+    {
+      "title": "Integrate with Segment - beehiiv Integration Guides (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rhgrGcfUehw",
+      "author": "beehiiv"
+    },
+    {
+      "title": "How to create Email Automations in beehiiv (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LKy66wNwRWY",
+      "author": "beehiiv"
+    },
+    {
+      "title": "How to create & use segments in beehiiv (+ use cases)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ouNSXx2NY90",
+      "author": "beehiiv"
+    },
+    {
+      "title": "Beehiiv Newsletter Template 2027 | Design Your Own Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nxvgmpgfCFg",
+      "author": "Automation Stack"
+    },
+    {
+      "title": "Full Beehiiv Tutorial for Beginners: Launch a Profitable Newsletter in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ip5RwyWYqpg",
+      "author": "Software Scope"
+    },
+    {
+      "title": "How to Monetize Your Newsletter with beehiiv Boosts (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=60QRopFkI1o",
+      "author": "beehiiv"
+    },
+    {
+      "title": "BeeHiiv Newsletter App Review and Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XxelAOGo5xI",
+      "author": "Patrick Walsh"
+    },
+    {
+      "title": "How To Start a Newsletter For Your Business in 2026 (FREE COURSE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n8XYlLZKiZM",
+      "author": "Ryan Carr"
+    },
+    {
+      "title": "beehiiv Tutorial 2026: How to Build a Newsletter Business From Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NgIKDLFdQvU",
+      "author": "Software Scope"
+    },
+    {
+      "title": "How to start a passion newsletter in 2027 (step-by-step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yqj54sw5Mdo",
+      "author": "Caroline"
+    },
+    {
+      "title": "How I Grew My Newsletter by 120,000 Subscribers (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F31tD75wn7c",
+      "author": "beehiiv"
+    },
+    {
+      "title": "How to Promote Your Digital Product on beehiiv",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AFoOg91w-2I",
+      "author": "beehiiv"
+    },
+    {
+      "title": "How I Set Up Tip Jar on My Newsletter",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=61C66iaCZ4Y",
+      "author": "beehiiv"
+    },
+    {
+      "title": "How to Start a Newsletter From Zero With beehiiv (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CWpIxVyN09I",
+      "author": "Simple Creator Tools"
+    },
+    {
+      "title": "Beehiiv Newsletter App Walkthrough - Should You Use Beehiiv",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PNftiwarZPQ",
+      "author": "Online Income Toolz"
+    },
+    {
+      "title": "Building referrals through sponsorship - beehiiv Partner 101 (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1GYRwreF4Ko",
+      "author": "beehiiv"
+    },
+    {
+      "title": "Beehiiv Newsletter Tutorial 🚀 Get Paid To Write Newsletters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tpICuORcxIE",
+      "author": "AI Copywriting Creators"
+    },
+    {
+      "title": "How to Build & Monetize a Newsletter on beehiiv (Full Walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JrSs1UnVxOA",
+      "author": "Nylon Brunson"
+    },
+    {
+      "title": "Beehiiv Newsletter Tutorial | Full Step-by-Step Walkthrough (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D0Je34wrBuY",
+      "author": "Tutorial Stack"
+    },
+    {
+      "title": "How to Write & Send a Newsletter: how to start, what to share, when, & why they're so important",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RLYyBmVJca8",
+      "author": "Bethany Atazadeh - YA Fantasy Author"
+    },
+    {
+      "title": "How to Write Newsletters Like a Pro | Live Webinar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1TX_4C60MNc",
+      "author": "beehiiv"
+    },
+    {
+      "title": "How to create Subscribe Form Embeds in beehiiv (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wmbYBwW1fws",
+      "author": "beehiiv"
+    },
+    {
+      "title": "How to Grow a Newsletter From Zero | beehiiv Steal My Setup Episode 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a-8NoqWX86M",
+      "author": "beehiiv"
+    },
+    {
+      "title": "How to Use Beehiiv | Everything Explained in One Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZT3TSXVqmTs",
+      "author": "Tutorial Stack"
+    },
+    {
+      "title": "beehiiv vs Substack: making money with newsletters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FGuMM5PRNbg",
+      "author": "Expression Bytes"
+    },
+    {
+      "title": "How to Write a Post in beehiiv (Full Beginner's Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=70dA7vYHZSQ",
+      "author": "beehiiv"
+    },
+    {
+      "title": "9 simple newsletter writing best practices",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cvw0ASGgU9Y",
+      "author": "ConvertKit Creator Education (archive)"
+    },
+    {
+      "title": "Homepage Copywriting Tutorial (With Examples)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jtjukhcXL-A",
+      "author": "Bryan Collins"
+    },
+    {
+      "title": "Email Copywriting Tutorial; let's look at some real subject lines",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d_8RB4PYpBQ",
+      "author": "Adrianna Anna"
+    },
+    {
+      "title": "Easy Email Copywriting Tutorial (Step By Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=asQ-naffXkE",
+      "author": "Mike Nardi"
+    },
+    {
+      "title": "Email Marketing Tutorial: How To Write Emails That DOUBLE Conversions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9dwos0EtL00",
+      "author": "Alex Cattoni"
+    },
+    {
+      "title": "Learn Copywriting in 71 Minutes (Harry Dry Interview)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TUMjnmfsPeM",
+      "author": "David Perell"
+    },
+    {
+      "title": "Copywriting Secrets to Show Personality: HOLIDAY Copy Edition 🎄🍂☘️",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SPiuNR4rwT0",
+      "author": "Ashlyn Writes"
+    },
+    {
+      "title": "How Often Should You Email Your List in 2025? (Email Copywriting Tips)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jboxiE2iG94",
+      "author": "Brandon Storey | Copywriting Coach"
+    },
+    {
+      "title": "How To Master Storytelling In Copywriting (Effortlessly like a pro)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LqHWulyLolE",
+      "author": "Kolin Geofrey"
+    },
+    {
+      "title": "5 SIMPLE Tips for Writing Better Newsletters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=06H4nL9H2Dk",
+      "author": "Ashlyn Writes"
+    },
+    {
+      "title": "Watch Me Critique My Own Copy - Email Copywriting For e-Learning + Info Product [Client Case Study]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EfKmULLQDkw",
+      "author": "Michael J. McGovern"
+    },
+    {
+      "title": "How to do email copywriting #copywriting #emailmarketing #ai #hoppycopy #CopywritingTricks #writing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sg3JKaMO-qA",
+      "author": "Average AI Enjoyer"
+    },
+    {
+      "title": "Copywriting Examples To Help You Learn Copywriting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t9QNsPkfDDg",
+      "author": "Mike Nardi"
+    },
+    {
+      "title": "Soap Opera Sequence Email Marketing Copywriting Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k7c_3JIrRjE",
+      "author": "LoverFighterWriter"
+    },
+    {
+      "title": "Copywriting for Beginners: The Ultimate 2026 Guide to Writing Words That Sell",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YSFvTTa7_Pw",
+      "author": "Adam Erhart"
+    },
+    {
+      "title": "How To Write Effective Email Campaigns | Copywriting Secrets W/ Darryl Gray Jr. | Masterclass 7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8SQS9uDxRro",
+      "author": "Digital Escape"
+    },
+    {
+      "title": "How To Master Newsletter Copywriting, Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xDN2guWr12s",
+      "author": "danktredaily"
+    },
+    {
+      "title": "3 FREE Tools To Write Winning Headlines (Copywriting Pros Use These)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bwDbXrr23A8",
+      "author": "Wavely"
+    },
+    {
+      "title": "Blank Newsletter Draft? 50 Subject Line Formulas + 15 Email Templates — Honest Swipe File Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2W3t7-8V0hg",
+      "author": "Creator Kit Daily"
+    },
+    {
+      "title": "How to Build a Newsletter For Beginners (Step By Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nuogjLJrW4k",
+      "author": "StartupWise"
+    },
+    {
+      "title": "Lesson 2 - Writing To Engage - Master the Basics of Email Copywriting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sp0779FoaEU",
+      "author": "Clyde Golden | Member Retention Agency"
+    },
+    {
+      "title": "Email copywriting for beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ul4Vc6xWYZk",
+      "author": "Adrianna Anna"
+    },
+    {
+      "title": "Easy Email Copywriting Tutorial (Step By Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Z4M6krmk2E",
+      "author": "Kolin Geofrey"
+    },
+    {
+      "title": "8 Copywriting Tips For High Converting Emails & SMS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jhb-glH68tg",
+      "author": "Nikita Vakhrushev"
+    },
+    {
+      "title": "How to Write a Newsletter That Keeps Subscribers Hooked (and Makes You Money!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=avU_EzaTflc",
+      "author": "EmailTooltester"
+    },
+    {
+      "title": "Copywriting Tutorials for Beginners - How to Write Emails Effectively",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VweckHOjw5Y",
+      "author": "Ray Edwards"
+    },
+    {
+      "title": "How To Build A 10k/mo Newsletter Ghostwriting Business (2026 Masterclass)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7gm0J-aiNbw",
+      "author": "Nicolas Cole"
+    },
+    {
+      "title": "Affiliate Marketing for Beginners - Copywriting Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qpaz3p29XXI",
+      "author": "Rodney L. Bruce"
+    },
+    {
+      "title": "Copywriting Tutorial: How To Write Email Subject Lines",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MDYV7VMvrmw",
+      "author": "Jesse Forrest"
+    },
+    {
+      "title": "Email Copywriting Tutorial For Dummies (Live Walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bzkYVwOY_vg",
+      "author": "Cardinal Mason"
+    },
+    {
+      "title": "Copywriting Headlines That Hook: A Beginner's Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bJh7b9fzKsg",
+      "author": "Pots of Honey Lessons"
+    },
+    {
+      "title": "5 Email Copywriting Tips That Will Impress Your Subscribers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vpdkGWbs5Yw",
+      "author": "WebFX"
+    },
+    {
+      "title": "Copywriting Tutorial: How to Write Headlines",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uhiw4oz1-ZA",
+      "author": "Darius Lukas"
+    },
+    {
+      "title": "Ultimate Sales Copywriting Tutorial: Copy-Paste Formulas For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qtyAceyrmWo",
+      "author": "Jason Whaling"
+    },
+    {
+      "title": "how to write an copywriting email that actually sells",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dJ-EEGOanr8",
+      "author": "CwurtleCW"
+    },
+    {
+      "title": "How To Write A Profitable Newsletter Readers Love",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ltNEDHbbKU8",
+      "author": "HubSpot Marketing"
+    },
+    {
+      "title": "How to Speak Your Customer's Language in Your Email Copywriting | Email Marketing Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R9nWuUQfALo",
+      "author": "Ceci Rapper (inventicity) Cecilia Elise Wallin"
+    },
+    {
+      "title": "The ULTIMATE Email Marketing Tutorial: Complete Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=By7qL9Wk44M",
+      "author": "Charlie Chang"
+    },
+    {
+      "title": "How to Write Emails People Actually Read. 4. Email Marketing Course by JourneyKit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k1dbCrojBns",
+      "author": "Josef from JourneyKit"
+    },
+    {
+      "title": "How To Come Up With Email Newsletter Content | My Best Email Copywriting Tips Revealed!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A7c5-aADco0",
+      "author": "Ashlyn Writes"
+    },
+    {
+      "title": "Best AI tool for email copywriting with AI tool for email newsletter AI tool How To HoppyCopy Review",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jtwr28JXDyU",
+      "author": "AI Toolbox"
+    },
+    {
+      "title": "Copywriting Exercise & Critique: How To Write Better Subject Lines",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ilxUbVjLfRQ",
+      "author": "Alex Cattoni"
+    },
+    {
+      "title": "2021 email marketing copywriting tips FOR BEGINNERS!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wVtw3j6_R_U",
+      "author": "Marketing Nerd Show | Jamie Doerschuck (Jamiedoer)"
+    },
+    {
+      "title": "Copywriting 101: How Do You Actually Write Copy? What Do You Deliver to Clients?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FH2r2MIRIRA",
+      "author": "Copy That!"
+    },
+    {
+      "title": "📖 If You Are Not A Copywriter, A Complete Copywriting Guide in 3 Easy Steps & Under 12 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pR_pyG6BVUI",
+      "author": "David Alex"
+    },
+    {
+      "title": "Copywriting for email marketing | Write irresistible emails | Email copywriting course for begginers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oD5cUq0qcYs",
+      "author": "Pareto Sales"
+    },
+    {
+      "title": "How to Start an Email Newsletter",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ozWseKZV6Ac",
+      "author": "Ali Abdaal"
+    },
+    {
+      "title": "Building Intrigue in Email Copywriting: The Curiosity Gap That Drives Clicks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AbrBgDu7hZo",
+      "author": "Kav Legacy"
+    },
+    {
+      "title": "Simple Email Copywriting Masterclass (Live Demo)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zUX-25RU0ok",
+      "author": "Ben Bader"
+    },
+    {
+      "title": "how to become a savage copywriter (full tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hznST9h7RiY",
+      "author": "Mark Builds Brands Highlights"
+    },
+    {
+      "title": "Complete Copywriting Tutorial - Examples, Tips and formulas Phil Pallen",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6HUxsEC2GwM",
+      "author": "Phil Pallen"
+    },
+    {
+      "title": "Create a Multivariate Test | Mailchimp",
+      "type": "Docs",
+      "url": "https://mailchimp.com/help/create-multivariate-tests/",
+      "author": "Mailchimp",
+      "level": 2
+    },
+    {
+      "title": "Create a Regular Email | Mailchimp",
+      "type": "Docs",
+      "url": "https://mailchimp.com/help/create-and-send-regular-email/",
+      "author": "Mailchimp",
+      "level": 2
+    },
+    {
+      "title": "8 Must-Have Tips for Writing Landing Page Copy That Converts",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/landing-page-writing-tips",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Concision - Purdue OWL® - Purdue University",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/index.html",
+      "author": "Purdue OWL",
+      "level": 1
+    },
+    {
+      "title": "Conclusions | Harvard College Writing Center",
+      "type": "Docs",
+      "url": "https://writingcenter.fas.harvard.edu/conclusions",
+      "author": "Harvard College Writing Center",
+      "level": 2
+    },
+    {
+      "title": "Counterargument | Harvard College Writing Center",
+      "type": "Docs",
+      "url": "https://writingcenter.fas.harvard.edu/counterargument",
+      "author": "Harvard College Writing Center",
+      "level": 2
+    },
+    {
+      "title": "Create an A/B Test",
+      "type": "Docs",
+      "url": "https://mailchimp.com/help/create-ab-tests/",
+      "author": "Mailchimp",
+      "level": 2
+    },
+    {
+      "title": "How to Tell Imaginative Stories to Captivate Your Target Audience",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/storytelling",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Introductions | Harvard College Writing Center",
+      "type": "Docs",
+      "url": "https://writingcenter.fas.harvard.edu/introductions",
+      "author": "Harvard College Writing Center",
+      "level": 2
+    },
+    {
+      "title": "My Go-To Copywriting Templates, As a Marketer With 20 Years of Experience",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/copywriting-templates",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Preview and Test Your Email | Mailchimp",
+      "type": "Docs",
+      "url": "https://mailchimp.com/help/preview-and-test-your-email-campaign/",
+      "author": "Mailchimp",
+      "level": 1
+    },
+    {
+      "title": "Setting up email newsletters",
+      "type": "Docs",
+      "url": "https://ghost.org/help/setup-email-newsletters/",
+      "author": "Ghost",
+      "level": 2
+    },
+    {
+      "title": "Steps for Revising Your Paper",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/steps_for_revising.html",
+      "author": "Purdue OWL",
+      "level": 1
+    },
+    {
+      "title": "Technical Writing One introduction | Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/tech-writing/one",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Technical Writing Two introduction | Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/tech-writing/two",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Tips for Organizing Your Essay | Harvard College Writing Center",
+      "type": "Docs",
+      "url": "https://writingcenter.fas.harvard.edu/tips-organizing-your-essay",
+      "author": "Harvard College Writing Center",
+      "level": 2
+    },
+    {
+      "title": "Transitions | Harvard College Writing Center",
+      "type": "Docs",
+      "url": "https://writingcenter.fas.harvard.edu/transitions",
+      "author": "Harvard College Writing Center",
+      "level": 2
+    },
+    {
+      "title": "Welcome emails",
+      "type": "Docs",
+      "url": "https://ghost.org/help/welcome-emails/",
+      "author": "Ghost",
+      "level": 1
+    },
+    {
+      "title": "How to increase the open rates of your email newsletter",
+      "type": "Docs",
+      "url": "https://ghost.org/resources/how-to-increase-email-newsletter-open-rate/",
+      "author": "Ghost",
+      "level": 2
+    },
+    {
+      "title": "How to start a blog and write posts people want to read [+ free templates]",
+      "type": "Docs",
+      "url": "https://blog.hubspot.com/marketing/how-to-start-a-blog",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "I've Discovered 159 of the Best Email Subject Lines I've Ever Seen",
+      "type": "Docs",
+      "url": "https://blog.hubspot.com/marketing/best-email-subject-lines-list",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Symptoms and Cures for Writer's Block - Purdue OWL® - Purdue University",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/writers_block/",
+      "author": "Purdue OWL",
+      "level": 2
+    },
+    {
+      "title": "How to Outline - Purdue OWL® - Purdue University",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html",
+      "author": "Purdue OWL",
+      "level": 1
+    },
+    {
+      "title": "Revision Strategies for Longer Projects - The Writing Center - UW-Madison",
+      "type": "Docs",
+      "url": "https://writing.wisc.edu/handbook/processandstructure/revisinglongprojects/",
+      "author": "UW Madison",
+      "level": 2
+    },
+    {
+      "title": "How to Write an Effective Email: 14 Pro Email Writing Tips",
+      "type": "Docs",
+      "url": "https://blog.hubspot.com/marketing/email-writing-for-international-teams",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Write for a global audience | Google developer documentation style guide | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/style/translation",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Write accessible documentation | Google developer documentation style guide | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/style/accessibility",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "10 Tips for Writing Compelling Email Copy | Mailchimp",
+      "type": "Docs",
+      "url": "https://mailchimp.com/resources/writing-compelling-email-copy/",
+      "author": "Mailchimp",
+      "level": 2
+    },
+    {
+      "title": "🏗️ Sending with structure",
+      "type": "Docs",
+      "url": "https://ghost.org/resources/sending-with-structure/",
+      "author": "Ghost",
+      "level": 2
+    },
+    {
+      "title": "Crafting Better Automated Emails | Mailchimp",
+      "type": "Docs",
+      "url": "https://mailchimp.com/andco/resources/crafting-better-automated-emails/",
+      "author": "Mailchimp",
+      "level": 2
+    },
+    {
+      "title": "Sentence Clarity - Purdue OWL® - Purdue University",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+      "author": "Purdue OWL",
+      "level": 1
+    },
+    {
+      "title": "Identify user needs - GOV.UK content and publishing guidance",
+      "type": "Docs",
+      "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/",
+      "author": "GOV.UK",
+      "level": 2
+    },
+    {
+      "title": "Voice and tone | Google developer documentation style guide | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/style/tone",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Writing Email Newsletters | Mailchimp Content Style Guide",
+      "type": "Docs",
+      "url": "https://styleguide.mailchimp.com/writing-email-newsletters/",
+      "author": "Mailchimp",
+      "level": 1
+    },
+    {
+      "title": "Understand content design - GOV.UK content and publishing guidance",
+      "type": "Docs",
+      "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/understand-content-design/",
+      "author": "GOV.UK",
+      "level": 2
+    },
+    {
+      "title": "Using Transitional Words and Phrases - The Writing Center - UW-Madison",
+      "type": "Docs",
+      "url": "https://writing.wisc.edu/handbook/grammarandstyle/transitions/",
+      "author": "University of Wisconsin Madison",
+      "level": 2
+    },
+    {
+      "title": "AI email subject lines that drive 3x more revenue and actually convert [+ exclusive insights]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/ai-email-subject-line-optimization",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Email Etiquette - \n\t\t\t Purdue OWL® -  Purdue University",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html",
+      "author": "Purdue OWL",
+      "level": 1
+    },
+    {
+      "title": "Copywriting fundamentals: 15 traits of excellent copy readers will remember",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/good-copywriting-practices-list",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "About Preview Text | Mailchimp",
+      "type": "Docs",
+      "url": "https://mailchimp.com/help/about-preview-text/",
+      "author": "Mailchimp",
+      "level": 1
+    },
+    {
+      "title": "Can artificial intelligence write better email subject lines than humans?",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/ai-email-subject-lines",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "General Introduction - \n\t\t\t Purdue OWL® -  Purdue University",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/memos/index.html",
+      "author": "Purdue OWL",
+      "level": 2
+    },
+    {
+      "title": "How to Use Blog Post Templates in Google Docs [My Favorite Free Templates]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/blog-post-templates",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Website Copywriting: 11 Expert Tips to Increase Conversions",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/copywriting-tips-for-increasing-conversions",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "11 Conversion Copywriting Tips that Grew Our Revenue by 240%, According to Lately’s CEO",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/copywriting-tips-improve-conversions",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Thesis and Purpose Statements – The Writing Center – UW–Madison",
+      "type": "Docs",
+      "url": "https://writing.wisc.edu/handbook/processandstructure/thesis_or_purpose/",
+      "author": "University of Wisconsin Madison",
+      "level": 2
+    },
+    {
+      "title": "Elements of Rhetorical Situations - \n\t\t\t Purdue OWL® -  Purdue University",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/rhetorical_situation/elements_of_rhetorical_situations.html",
+      "author": "Purdue OWL",
+      "level": 2
+    },
+    {
+      "title": "General Guidelines - \n\t\t\t Purdue OWL® -  Purdue University",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/business_writing_for_administrative_and_clerical_staff/general_guidelines.html",
+      "author": "Purdue OWL",
+      "level": 1
+    },
+    {
+      "title": "Prewriting Questions - \n\t\t\t Purdue OWL® -  Purdue University",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/prewriting/questions.html",
+      "author": "Purdue OWL",
+      "level": 2
+    },
+    {
+      "title": "Audience Analysis Overview - \n\t\t\t Purdue OWL® -  Purdue University",
+      "type": "Docs",
+      "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/audience_analysis/",
+      "author": "Purdue OWL",
+      "level": 2
+    },
+    {
+      "title": "How to Write Catchy Headlines and Blog Titles Your Readers Can't Resist",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/a-simple-formula-for-writing-kick-ass-titles-ht",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "The Anatomy of a Perfect Blog Post",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/anatomy-perfect-blog-post",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Peer Reviews – The Writing Center – UW–Madison",
+      "type": "Docs",
+      "url": "https://writing.wisc.edu/handbook/processandstructure/peerreview/",
+      "author": "UW Madison",
+      "level": 2
+    },
+    {
+      "title": "8 Copywriting Hacks Backed By Science",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/copywriting-insights",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Creating Content That Sells: 9 Top Lessons From a Conversion Copywriter",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/copywriting-lessons-joanna-wiebe",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Six Direct Response Copywriting Tips (and Examples)",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/direct-response-copywriting",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Do Blog Posts Actually Lead to Purchases? [New Data]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/do-blog-posts-lead-to-purchases",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "28 Creative Email Subject Lines That Restart Stalled Sales Conversations",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/email-subject-lines-restart-conversations",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "8 Reasons Why Your Blog Posts Are Hard to Read (And How to Fix 'Em)",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/hard-to-read-blog-posts",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "How to Write High-Level Blog Posts That Don't Overwhelm Your Readers",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/high-level-blog-posts-dont-overwhelm",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Here's How I Wrote This 1,000-Word Blog Post in 10 Minutes",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/how-i-wrote-1000-word-blog-post-in-10-minutes-ht",
+      "author": "HubSpot",
+      "level": 2
+    }
+  ]
+}

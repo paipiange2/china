@@ -1,0 +1,1538 @@
+{
+  "skill": "Accounting, Bookkeeping & Invoice OCR",
+  "resources": [
+    {
+      "title": "Empower your workforce with Microsoft Copilot: Finance",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-workforce-copilot-finance/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Orchestrate configuration of prebuilt agents and apps",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/orchestrate-configuration-prebuilt-agents-apps/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Invoice Processing",
+      "type": "Docs",
+      "url": "https://github.com/googlecloudplatform/generative-ai/blob/HEAD/agents/invoice-processing/README.md",
+      "level": 2,
+      "author": "googlecloudplatform"
+    },
+    {
+      "title": "Deployment Guide",
+      "type": "Docs",
+      "url": "https://github.com/googlecloudplatform/generative-ai/blob/HEAD/agents/invoice-processing/deployment/README.md",
+      "level": 2,
+      "author": "googlecloudplatform"
+    },
+    {
+      "title": "General Invoice Processing Rules Book",
+      "type": "Docs",
+      "url": "https://github.com/googlecloudplatform/generative-ai/blob/HEAD/agents/invoice-processing/invoice_processing/data/reconstructed_rules_book.md",
+      "level": 2,
+      "author": "googlecloudplatform"
+    },
+    {
+      "title": "Reconcile bank accounts",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Work smarter with Copilot prompts for finance professionals",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/work-smarter-copilot-finance/",
+      "level": 3,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Expense Agent overview (Preview)",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/expense/expense-agent-overview",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Get started with financial reporting",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/financial-reporting-getting-started",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Configure the Invoice capture solution",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/config-invoice-capture",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Install the Invoice capture solution",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/install-invoice-capture",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Invoice capture solution",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/invoice-capture-overview",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "VisR-RAG-Fin: Benchmarking Multimodal RAG over Visually Rich Financial Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.24822",
+      "level": 4,
+      "author": "Omar El Bachyr"
+    },
+    {
+      "title": "FinanceComplexQA: Benchmarking Agentic Reasoning on Industrial-grade Financial Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.19238",
+      "level": 4,
+      "author": "Xianfu Cheng"
+    },
+    {
+      "title": "FinixDoc: Rethinking Financial Document Parsing Beyond Saturated Benchmarks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.22842",
+      "level": 4,
+      "author": "Hang Wang"
+    },
+    {
+      "title": "Where A Small Language Model Helps in Invoice Categorisation, Understood Through Embedding Geometry",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.18033",
+      "level": 4,
+      "author": "Emma Ceccherini"
+    },
+    {
+      "title": "Multilateral Clearing on Invoice Graphs: Path Enabled Compensation Versus Cycle Restricted Netting",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.26126",
+      "level": 4,
+      "author": "Peplluis de la Rosa Esteva"
+    },
+    {
+      "title": "ExTTNet: A Deep Learning Algorithm for Extracting Table Texts from Invoice Images",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.02246",
+      "level": 4,
+      "author": "Adem Akdoğan"
+    },
+    {
+      "title": "Human-Centred, Risk-Constrained Evaluation of Financial Document Recognition: Evidence, Critical Errors, and Selective Automation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.02775",
+      "level": 4,
+      "author": "Subodh Lonkar"
+    },
+    {
+      "title": "Document-Level Numerical Reasoning across Single and Multiple Tables in Financial Reports",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.03664",
+      "level": 4,
+      "author": "Yi-Cheng Wang"
+    },
+    {
+      "title": "When Ink Meets Pixel: Intent-Aware OCR with VLMs for Human-Corrected Financial Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.32446",
+      "level": 4,
+      "author": "Akshata A Bhat"
+    },
+    {
+      "title": "Crypto Accounting Bench: Evaluating Frontier and Open-Weight Models on Crypto-Asset Accounting Tasks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.14811",
+      "level": 4,
+      "author": "Kareem Khattab"
+    },
+    {
+      "title": "Finch: Benchmarking Finance & Accounting across Spreadsheet-Centric Enterprise Workflows",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.13168",
+      "level": 4,
+      "author": "Haoyu Dong"
+    },
+    {
+      "title": "Spatial ModernBERT: Spatial-Aware Transformer for Table and Key-Value Extraction in Financial Documents at Scale",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.08865",
+      "level": 4,
+      "author": "Javis AI Team"
+    },
+    {
+      "title": "FinAI-BERT: A Transformer-Based Model for Sentence-Level Detection of AI Disclosures in Financial Reports",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.01991",
+      "level": 4,
+      "author": "Muhammad Bilal Zafar"
+    },
+    {
+      "title": "Template-Based Financial Report Generation in Agentic and Decomposed Information Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.14233",
+      "level": 4,
+      "author": "Yong-En Tian"
+    },
+    {
+      "title": "BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.07860",
+      "level": 4,
+      "author": "Rahul Kumar"
+    },
+    {
+      "title": "Characterizing Multimodal Long-form Summarization: A Case Study on Financial Reports",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.06162",
+      "level": 4,
+      "author": "Tianyu Cao"
+    },
+    {
+      "title": "Fine-tuning Smaller Language Models for Question Answering over Financial Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.12337",
+      "level": 4,
+      "author": "Karmvir Singh Phogat"
+    },
+    {
+      "title": "FinDVer: Explainable Claim Verification over Long and Hybrid-Content Financial Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.05764",
+      "level": 4,
+      "author": "Yilun Zhao"
+    },
+    {
+      "title": "Kuaiji: the First Chinese Accounting Large Language Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.13866",
+      "level": 4,
+      "author": "Jiayuan Luo"
+    },
+    {
+      "title": "FATURA: A Multi-Layout Invoice Image Dataset for Document Analysis and Understanding",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.11856",
+      "level": 4,
+      "author": "Mahmoud Limam"
+    },
+    {
+      "title": "Nearest Neighbor Search over Vectorized Lexico-Syntactic Patterns for Relation Extraction from Financial Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.17714",
+      "level": 4,
+      "author": "Pawan Kumar Rajpoot"
+    },
+    {
+      "title": "Online Similarity Learning with Feedback for Invoice Line Item Matching",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2001.00288",
+      "level": 4,
+      "author": "Chandresh Kumar Maurya"
+    },
+    {
+      "title": "Optimize Cash Collection: Use Machine learning to Predicting Invoice Payment",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1912.10828",
+      "level": 4,
+      "author": "Ana Paula Appel"
+    },
+    {
+      "title": "Numerical Reasoning for Financial Reports",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.14870",
+      "level": 4,
+      "author": "Abhinav Arun"
+    },
+    {
+      "title": "Zero-Shot Question Answering over Financial Documents using Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.14722",
+      "level": 4,
+      "author": "Karmvir Singh Phogat"
+    },
+    {
+      "title": "Deep Structured Feature Networks for Table Detection and Tabular Data Extraction from Scanned Financial Document Images",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2102.10287",
+      "level": 4,
+      "author": "Siwen Luo"
+    },
+    {
+      "title": "Knowledge Graph Enhanced Event Extraction in Financial Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2109.02592",
+      "level": 4,
+      "author": "Kaihao Guo"
+    },
+    {
+      "title": "Internal audit 101: Understanding the process",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/internal-audit/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Internal audit: types, process, and tips for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/internal-audit/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is an audit trail? Why your business needs one",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/audit-trail/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How AI auto-reconciliation saves hours of manual work",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/ai-auto-reconciliation/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to do a bank reconciliation: steps to match balance",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/how-to-do-bank-reconciliation/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to do bookkeeping",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/how-to-do-bookkeeping/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to do bookkeeping data entry",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/how-to-do-bookkeeping/bookkeeping-data-entry/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to manage accounts receivable",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/how-to-do-bookkeeping/manage-accounts-receivable/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accrued expenses: What they are and how to record them",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/accrued-expenses/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Business expenses: Complete tracking & management guide",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/business-expenses/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Interest expenses: a guide for small business owners",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/interest-expenses/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Black Friday cash flow plan: How to stock up without running dry",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/black-friday-cash-flow-plan/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Cash flow forecasting tools: How to choose the right one",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/cash-flow-forecasting-tools/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to manage your finances and cash flow",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/managing-finances-and-cash-flow/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounts payable process explained",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/accounts-payable-process/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to chase outstanding invoices and get paid faster",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/chasing-outstanding-invoices/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to make an invoice that's taken seriously",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/invoicing/how-to-make-an-invoice/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to do payroll",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/how-to-do-bookkeeping/how-to-do-payroll/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Understanding online payroll for small business",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/understanding-online-payroll/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Small business tax preparation: a complete guide",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/tax-preparation-overview/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is payroll tax? A guide for small business owners",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/what-is-payroll-tax/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to automate payroll with AI & smart software",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/automate-payroll/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Miscellaneous expenses: definition, examples, tax tips",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/miscellaneous-expense-examples/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "IRS audit triggers: what small businesses need to know",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/irs-audit-triggers/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to do bank reconciliation",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/how-to-do-bookkeeping/bank-reconciliation/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "5 accounting tasks you can automate with Claude Skills (and how to set them up)",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/accounting-prompts-for-ai/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "AI bookkeeping: what it is and how small businesses can use it",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/ai-bookkeeping/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounts receivable aging report: How to use it to get paid faster",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/accounts-receivable-aging-report/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounts receivable process: 7 steps to collect payments on time",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/accounts-receivable-process/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounts receivable: definition, process, and management tips",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/what-is-accounts-receivable/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Construction accounting: a complete guide for contractors",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/construction-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Consulting business accounting: A financial guide",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/consulting-business-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Dental practice accounting: Financial management for dentists",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/dental-practice-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Double entry bookkeeping: what it is and how it works",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/double-entry-bookkeeping/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "E-commerce accounting: A complete guide for online sellers",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/e-commerce-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Food truck accounting: Financial management for mobile vendors",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/food-truck-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "General ledger basics: A guide for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/general-ledger-basics/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "General ledger in accounting: Definition and how it works for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/general-ledger-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Gym accounting: A simple guide for fitness business owners",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/gym-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Healthcare accounting: A guide for small medical practices",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/healthcare-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How AI bookkeeping tools can help small businesses save time each week",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/ai-bookkeeping-tools/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How AI is changing small business accounting in 2026",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/ai-small-business-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to handle multi-location business accounting",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/multi-location-business-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to use Claude for small business bookkeeping: A step-by-step walk-through",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/claude-for-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Impairment accounting: how to test and record losses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/impairments-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Legal practice accounting: Financial management for law firms",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/law-firm-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Mobile accounting apps: a guide for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/mobile-accounting-app/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Professional services accounting: A complete guide for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/professional-services-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Real estate accounting: a guide for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/real-estate-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Recording accounting transactions",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/record-accounting-transactions/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Retail accounting: Understanding the retail inventory method",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/retail-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Salon accounting: A simple guide for self-employed beauty pros",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/salon-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Sustainability accounting: A guide for US accounting professionals",
+      "type": "Article",
+      "url": "https://www.xero.com/us/accountant-bookkeeper-guides/guide-to-sustainability-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "The small business owner's guide to AI accounting tools",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/ai-accounting-tools-for-small-business/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is accounts receivable and where can it go wrong?",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/what-is-accounts-receivable/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is bookkeeping?",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/what-is-bookkeeping/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is bookkeeping? Definition, basics, and how it helps your small business",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/what-is-bookkeeping/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is fund accounting? Types and examples for nonprofits",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/fund-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is inventory accounting? A guide for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/what-is-inventory-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to track business expenses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/track-business-expenses/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Prepaid expenses: what they are and how to record them",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/prepaid-expenses/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Cash flow analysis: a guide for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/monthly-cash-flow-analysis/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Cash flow forecasting: a guide for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/cash-flow-forecasting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Cash flow management: Simple steps for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/managing-cash-flow/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to create monthly financial reports",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/how-to-do-bookkeeping/monthly-financial-reports/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to manage seasonal cash flow fluctuations",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/seasonal-cash-flow-management/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Operating cash flow: how to calculate and improve it",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/operating-cash-flow/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounts payable automation: benefits and how it works",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/accounts-payable-automation/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounts payable process: a complete guide for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/accounts-payable-process/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounts payable: What it is, how it works, and tips to manage",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/how-to-do-bookkeeping/manage-accounts-payable/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Freelance invoicing: create invoices and get paid",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/freelance-invoice-guide/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "How to send an invoice and get paid faster",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/how-to-send-an-invoice/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Invoice disputes: How to handle customer payment objections",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/invoice-dispute/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Invoice factoring: how it works, costs, and benefits",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/invoice-factoring-what-it-is-how-to-use/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Manual vs automated invoicing: is it time for an invoice management system?",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/invoice-management-system/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is a pro forma invoice?",
+      "type": "Article",
+      "url": "https://www.xero.com/us/glossary/what-is-a-proforma-invoice/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is a vendor invoice? Key details and how to manage",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/what-is-vendor-invoice/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is an invoice?",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/invoicing/what-is-an-invoice/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What to include on an invoice: a complete guide for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/what-to-include-on-invoice/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Small business payroll: a complete guide for 2026",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/small-business-payroll/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Understanding online payroll",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/understanding-online-payroll/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What is payroll?",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/what-is-payroll/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounts payable process: steps, workflow and automation",
+      "type": "Article",
+      "url": "https://www.xero.com/hk/guides/accounts-payable-process/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "2026 payroll tax deadlines: Compliance calendar for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/payroll-tax-deadlines/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Payroll compliance: what small businesses need to know",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/payroll-compliance/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accountant and bookkeeper resources",
+      "type": "Article",
+      "url": "https://www.xero.com/us/resources/accountant-bookkeeper-resources/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounting spreadsheets are holding your business back",
+      "type": "Article",
+      "url": "https://www.xero.com/us/resources/pacesetters/accounting-spreadsheets-are-holding-your-business-back/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounting system for small businesses: types and setup",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/how-to-develop-accounting-system/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Accounting transactions",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/record-accounting-transactions/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Bookkeeper vs CPA: Roles, costs, and when to hire each",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/bookkeeper-vs-cpa/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Bookkeeping for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/how-to-do-bookkeeping/bookkeeping-for-small-business/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Claude for accounting: what Xero's Anthropic partnership means for your business",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/claude-ai-for-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Cost accounting: definition, methods, and examples",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/what-is-cost-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Double-entry bookkeeping explained",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/what-is-bookkeeping/double-entry-bookkeeping/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Hospitality accounting: Managing finances for hotels and B&Bs",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/hospitality-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Introduction to bookkeeping",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/what-is-bookkeeping/introduction-to-bookkeeping/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Mid-year bookkeeping cleanup: 8 tasks before Q4",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/mid-year-bookkeeping/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Nonprofit accounting",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/non-profit-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Small business accounting 101",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/starting-a-business/small-business-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Trades and contractor accounting: Plumbing, electrical, HVAC",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/trades-accounting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What does a bookkeeper do?",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/what-is-bookkeeping/what-does-a-bookkeeper-do/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What types of bookkeeper are there?",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/what-is-bookkeeping/types-of-bookkeeper/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "When to hire a bookkeeper as your small business grows",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/hire-bookkeeper/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Business expense categories: What you can and can't deduct",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/business-expense-categories/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What are incidental expenses?",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/what-are-incidental-expenses/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Bookkeeping for freelancers: taxes, expenses, cash flow",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/bookkeeping-freelancers/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Cash flow forecasting for small businesses",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/cash-flow-forecasting/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Retail SMBs: Managing returns, credits & cash flow in the new year",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/retail-cash-flow/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Invoice financing",
+      "type": "Article",
+      "url": "https://www.xero.com/guides/financing-your-business/invoice-financing/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Invoice payment terms: definitions, examples, and tips",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/invoice-payment-terms/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Invoice payment terms: what they are and 7 tips to get paid faster",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/invoice-payment-terms-tips/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "What your invoice payment times tell you about business health",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/invoice-payment-times/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Employer payroll taxes: What you owe and when to pay",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/employer-payroll-taxes/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Run payroll for your employees",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/hiring-employees/run-payroll/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Year-end payroll checklist for small employers",
+      "type": "Article",
+      "url": "https://www.xero.com/us/guides/year-end-payroll-checklist-for-small-employers/",
+      "level": 2,
+      "author": "Xero"
+    },
+    {
+      "title": "Extract Invoice Data to Excel Automatically | AI Scanner That Replaces Manual Entry",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j072uJBh7tE",
+      "author": "Technologiate"
+    },
+    {
+      "title": "Otomatisasi Invoice Processing dengan AI - n8n + Mistral OCR (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xduyy_oeB-M",
+      "author": "Handy Hokardi"
+    },
+    {
+      "title": "Automating Invoice Data Extraction Just Got Easier! (Mistral OCR Build Showcase)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CD9d2PBylHY",
+      "author": "Ippo AI"
+    },
+    {
+      "title": "Build Smart OCR Automations in n8n (Invoices, Receipts, Docs!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-sORpH05trU",
+      "author": "Ben Gee ┃ AI Automation"
+    },
+    {
+      "title": "Automatic OCR Receipt & Invoice Parsing in Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dSCJ7DImGdA",
+      "author": "NeuralNine"
+    },
+    {
+      "title": "AI Lesson 03 Part 02 OCR Azure Document Intelligence Tutorial: Parse Invoices with Python (Part 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ASiIsPZRpIY",
+      "author": "Alexey Voronin IT Channel"
+    },
+    {
+      "title": "Invoice OCR in 30 Seconds: Extract Invoice Data Automatically to Excel (Best Way)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=flwv_EhZWaU",
+      "author": "Lido"
+    },
+    {
+      "title": "AP Invoice Automation using OCR Technology",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5N8FQX8pvJI",
+      "author": "DAX Software Solutions"
+    },
+    {
+      "title": "n8n Invoice OCR in 10 Minutes – Free Workflow & Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fKDoh0_jN1M",
+      "author": "Simpler AI with Ysqander"
+    },
+    {
+      "title": "How to Extract Invoice Data Using AI | SoceTonAI DoxTract Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z3k54B4V_S0",
+      "author": "SoceTonAI"
+    },
+    {
+      "title": "Stop Manually Entering Invoices: Build This n8n + Vision AI Extractor (Save 12 Hrs/Wk)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BEAnoUBLhqs",
+      "author": "OpsGrid AI"
+    },
+    {
+      "title": "AI based Invoice Entry Automation (OCR) for Restaurants",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jsL9Q70u9fs",
+      "author": "EagleOwl"
+    },
+    {
+      "title": "n8n Gemini 2.5 Pro: The Ultimate OCR Workflow for Invoice Processing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q2SFqp_f9wI",
+      "author": "Eric Tech"
+    },
+    {
+      "title": "How to Automate Invoice Processing with OCR and AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H8p74eNxzAs",
+      "author": "Klippa"
+    },
+    {
+      "title": "From Paper to Posted: Automating Invoice Capture with OCR in Dynamics 365 Finance",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0UHzYpw136c",
+      "author": "Rand Group"
+    },
+    {
+      "title": "I Built An AI Agent That Processes Your Invoices Automatically (n8n tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VdWYDfy5-mU",
+      "author": "Michele Torti"
+    },
+    {
+      "title": "Infor CSI CloudSuite Industrial AP invoice OCR Automation1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W031lZFw2dM",
+      "author": "Business Predictability on Infor and NetSuite"
+    },
+    {
+      "title": "WEBINAR: Using Cloud Based OCR with Office 365 for AP Invoice Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ue8Rz0VN3e4",
+      "author": "DynamicPoint"
+    },
+    {
+      "title": "How to use RPA for Invoice Extraction and Processing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=10_MkXNMpVw",
+      "author": "UiPath"
+    },
+    {
+      "title": "Simplify Invoice Processing with Sanad.ai’s OCR Solution | UiPath Integration",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dWaVwLhB8Iw",
+      "author": "Proven Solution"
+    },
+    {
+      "title": "No-Code AI Invoice Automation with n8n & OCR",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fOM2ZHoU8fo",
+      "author": "MD Automates"
+    },
+    {
+      "title": "Norming AP Automation for Sage 300 | OCR Invoice Processing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hpQzbatmyjY",
+      "author": "IWI Consulting Group"
+    },
+    {
+      "title": "AI Se Invoice Data Entry: 75 Hours Se 7.5 Hours | OCR, GSTIN Checks, Prompt | #InvoiceAutomation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bWyMciQhdNI",
+      "author": "Learn With CA Ravi Shankar Sharma"
+    },
+    {
+      "title": "How AI OCR Learns New Suppliers & Corrects Invoice Misreads | AP Automation for Epicor Kinetic",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q5XX3ZoWNKM",
+      "author": "Cre8tive Technology & Design"
+    },
+    {
+      "title": "How I Use Claude to Automate Tax and Bookkeeping (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ztXUJa58r9o",
+      "author": "Softgirlnocode"
+    },
+    {
+      "title": "Multi-Vendor Invoice & QuickBooks Automation (Even When Suppliers Send Blurry PDFs)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xX3VaovTcO4",
+      "author": "Nav AI Ops"
+    },
+    {
+      "title": "How to Automate Invoice Processing with AI | Gennai Full Tutorial (Xero, QuickBooks & Holded)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bI2KZcELurg",
+      "author": "Gennai"
+    },
+    {
+      "title": "[FULL WEBINAR Part 1] Xero Cloud Accounting - Xero Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ohv7QNGXCQ0",
+      "author": "Alpha Pro Partners"
+    },
+    {
+      "title": "How to use free Accounting & Bookkeeping Software! (Wave)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H9hOA46FTk8",
+      "author": "GrowMore Tech"
+    },
+    {
+      "title": "How to Automate Invoice Processing with AI (Step by Step for Small Business)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tIkIjMOvVQs",
+      "author": "Lucarne AI"
+    },
+    {
+      "title": "How Smart Accountants Are Using AI to Automate Accounts Payable",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AsCJ-pn_AKA",
+      "author": "Accounting Firm Coach with Jason Staats"
+    },
+    {
+      "title": "n8n PDF & Invoice to Google Sheets Tutorial (2026): 99.4% Accurate AI Extraction",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ytUt4yJxZG4",
+      "author": "FlowForge"
+    },
+    {
+      "title": "Sage Paperless OCR Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xVeA3P-bJK0",
+      "author": "Sage Guided Success"
+    },
+    {
+      "title": "How to check a purchase invoice",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1BTFPJMu660",
+      "author": "Paula's Web3 & Crypto"
+    },
+    {
+      "title": "Odoo AI Invoice Automation: Reduce Manual Bookkeeping Fast",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ty-lvxqBLBg",
+      "author": "Glorium Technologies"
+    },
+    {
+      "title": "How I use Bill com and PDF2XL to get my Billing Done Fast",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eQSpxeeZVaY",
+      "author": "Modernize My Business"
+    },
+    {
+      "title": "Xero Tutorial Training - How to create and send an Invoice from Xero",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sye5QBy4VHY",
+      "author": "Alpha Pro Partners"
+    },
+    {
+      "title": "Built an n8n AI Agent to Read All My Invoices (Full n8n Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OhTZ48lnG2c",
+      "author": "Eric Tech"
+    },
+    {
+      "title": "Tutorial how to use master accounting software upload expenses bill and using AI scan to post to acc",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oRK46-gYAp4",
+      "author": "Gigatech Technology Concepts Co."
+    },
+    {
+      "title": "AI-Powered AP: How Technology is Reshaping Financial Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZAINPAwDo_M",
+      "author": "Insightful Accountant"
+    },
+    {
+      "title": "AP Automation vs AI: Is Yours Actually Intelligent?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yljqv4ehDVA",
+      "author": "MakersHub"
+    },
+    {
+      "title": "How to Use QuickBooks Online AI to Auto-Create Bills (Save Time in QBO)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bl4FyPa-hEU",
+      "author": "The Good Steward Online Bookkeeping"
+    },
+    {
+      "title": "10.1 Describe and Demonstrate the Basic Inventory Valuation Methods and Their Cost Flow Assumptions - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-1-describe-and-demonstrate-the-basic-inventory-valuation-methods-and-their-cost-flow-assumptions",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "2.3 Prepare an Income Statement, Statement of Owner’s Equity, and Balance Sheet - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/2-3-prepare-an-income-statement-statement-of-owners-equity-and-balance-sheet",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "3.5 Use Journal Entries to Record Transactions and Post to T-Accounts - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/3-5-use-journal-entries-to-record-transactions-and-post-to-t-accounts",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "3.6 Prepare a Trial Balance - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/3-6-prepare-a-trial-balance",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "4.3 Record and Post the Common Types of Adjusting Entries - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/4-3-record-and-post-the-common-types-of-adjusting-entries",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "4.5 Prepare Financial Statements Using the Adjusted Trial Balance - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/4-5-prepare-financial-statements-using-the-adjusted-trial-balance",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "8.6 Define the Purpose of a Bank Reconciliation, and Prepare a Bank Reconciliation and Its Associated Journal Entries - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/8-6-define-the-purpose-of-a-bank-reconciliation-and-prepare-a-bank-reconciliation-and-its-associated-journal-entries",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "invoice2data/docs/tutorial.md at master · invoice-x/invoice2data",
+      "type": "Docs",
+      "url": "https://github.com/invoice-x/invoice2data/blob/master/docs/tutorial.md",
+      "author": "invoice-x",
+      "level": 2
+    },
+    {
+      "title": "12.2 Analyze, Journalize, and Report Current Liabilities - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/12-2-analyze-journalize-and-report-current-liabilities",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "7.3 Analyze and Journalize Transactions Using Special Journals - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/7-3-analyze-and-journalize-transactions-using-special-journals",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "6.7 Appendix: Analyze and Record Transactions for Merchandise Purchases and Sales Using the Periodic Inventory System - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-7-appendix-analyze-and-record-transactions-for-merchandise-purchases-and-sales-using-the-periodic-inventory-system",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "10.2 Calculate the Cost of Goods Sold and Ending Inventory Using the Periodic Method - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-2-calculate-the-cost-of-goods-sold-and-ending-inventory-using-the-periodic-method",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "11.3 Explain and Apply Depreciation Methods to Allocate Capitalized Costs - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "Analyzing invoices and receipts with Amazon Textract Core - Amazon Textract",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html",
+      "author": "Amazon Web Services",
+      "level": 3
+    },
+    {
+      "title": "4.2 Discuss the Adjustment Process and Illustrate Common Types of Adjusting Entries",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/4-2-discuss-the-adjustment-process-and-illustrate-common-types-of-adjusting-entries",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "5.1 Describe and Prepare Closing Entries for a Business",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/5-1-describe-and-prepare-closing-entries-for-a-business",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "7.4 Prepare a Subsidiary Ledger - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/7-4-prepare-a-subsidiary-ledger",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "5.3 Apply the Results from the Adjusted Trial Balance to Compute Current Ratio and Working Capital Balance, and Explain How These Measures Represent Liquidity",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/5-3-apply-the-results-from-the-adjusted-trial-balance-to-compute-current-ratio-and-working-capital-balance-and-explain-how-these-measures-represent-liquidity",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "Ch. 8 Exercise Set B - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/8-exercise-set-b",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "3.4 Analyze Business Transactions Using the Accounting Equation and Show the Impact of Business Transactions on Financial Statements",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/3-4-analyze-business-transactions-using-the-accounting-equation-and-show-the-impact-of-business-transactions-on-financial-statements",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "4.1 Explain the Concepts and Guidelines Affecting Adjusting Entries",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/4-1-explain-the-concepts-and-guidelines-affecting-adjusting-entries",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "4.4 Use the Ledger Balances to Prepare an Adjusted Trial Balance",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/4-4-use-the-ledger-balances-to-prepare-an-adjusted-trial-balance",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "5.2 Prepare a Post-Closing Trial Balance",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/5-2-prepare-a-post-closing-trial-balance",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "5.4 Appendix: Complete a Comprehensive Accounting Cycle for a Business",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/5-4-appendix-complete-a-comprehensive-accounting-cycle-for-a-business",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "6.1 Compare and Contrast Merchandising versus Service Activities and Transactions",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-1-compare-and-contrast-merchandising-versus-service-activities-and-transactions",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "6.2 Compare and Contrast Perpetual versus Periodic Inventory Systems",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-2-compare-and-contrast-perpetual-versus-periodic-inventory-systems",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "6.3 Analyze and Record Transactions for Merchandise Purchases Using the Perpetual Inventory System",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-3-analyze-and-record-transactions-for-merchandise-purchases-using-the-perpetual-inventory-system",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "6.4 Analyze and Record Transactions for the Sale of Merchandise Using the Perpetual Inventory System",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-4-analyze-and-record-transactions-for-the-sale-of-merchandise-using-the-perpetual-inventory-system",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "6.5 Discuss and Record Transactions Applying the Two Commonly Used Freight-In Methods",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-5-discuss-and-record-transactions-applying-the-two-commonly-used-freight-in-methods",
+      "author": "OpenStax",
+      "level": 2
+    }
+  ]
+}

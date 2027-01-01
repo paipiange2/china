@@ -1,0 +1,1370 @@
+{
+  "skill": "AI Motion Graphics & Interactive Rive",
+  "resources": [
+    {
+      "title": "MDN CSS Animations & Keyframes Guide",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations",
+      "level": 1
+    },
+    {
+      "title": "Remotion Official Documentation",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/",
+      "level": 1
+    },
+    {
+      "title": "Project: 25-second SaaS launch film",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/showcase",
+      "level": 1
+    },
+    {
+      "title": "How To Make Explainer Videos That Go Viral in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LkC0rkA0sxo",
+      "level": 1
+    },
+    {
+      "title": "HOW To Learn Motion Design In 2026 From ZERO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UQtOde5--ak",
+      "level": 1
+    },
+    {
+      "title": "I Learned ANIMATION in 1 WEEK... 🎨👀 (ft. Skynix)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5DFefQKctyA",
+      "level": 1
+    },
+    {
+      "title": "Learning How to Animate with No Experience",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OjNwWW9dUk4",
+      "level": 1
+    },
+    {
+      "title": "Create the Most AMAZING Animations with Rive - Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9_Gz-fFfFek",
+      "level": 1
+    },
+    {
+      "title": "Introduction",
+      "type": "Docs",
+      "url": "https://rive.app/docs/getting-started/introduction",
+      "level": 1
+    },
+    {
+      "title": "Fundamentals Overview",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/fundamentals/overview",
+      "level": 1
+    },
+    {
+      "title": "How to Create Free 2D Animated Explainer Videos for Your Business using Canva",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QsQhaatwSnU",
+      "level": 1
+    },
+    {
+      "title": "An interactive camera lens lab",
+      "type": "X",
+      "url": "https://x.com/RyanSael/status/2102591147927654847",
+      "level": 1
+    },
+    {
+      "title": "SQLite: The Life of a Query",
+      "type": "X",
+      "url": "https://x.com/deedydas/status/2104391577091407965",
+      "level": 1
+    },
+    {
+      "title": "An animated cocktail recipe",
+      "type": "X",
+      "url": "https://x.com/Ror_Fly/status/2102853258582880547",
+      "level": 1
+    },
+    {
+      "title": "every solo designer can steal the workflow",
+      "type": "X",
+      "url": "https://x.com/beamnxw/status/2108953385189732416",
+      "level": 1
+    },
+    {
+      "title": "DaVinci Resolve Fusion Tutorial – Learn Motion Graphics & VFX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gaFT_Kj2yeQ",
+      "level": 1
+    },
+    {
+      "title": "Animation Basics in 14 Minutes (6 Big ideas for beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pF--YKCCUMw",
+      "level": 1
+    },
+    {
+      "title": "15 open-source repos that turn your AI agent into a motion designer 1.",
+      "type": "X",
+      "url": "https://x.com/unicodef1wn/status/2135777031950655735",
+      "level": 1
+    },
+    {
+      "title": "One shape, a seamless UI morph loop",
+      "type": "X",
+      "url": "https://x.com/twoclipping/status/2103273003555402193",
+      "level": 1
+    },
+    {
+      "title": "How to do Basic Animation from a beginner to a beginner",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Al_k9hmd4ws",
+      "level": 1
+    },
+    {
+      "title": "Anthropic: pre-release projects",
+      "type": "X",
+      "url": "https://x.com/claudeai/status/2119899459761131615",
+      "level": 1
+    },
+    {
+      "title": "How to Make Professional Motion Graphics With AI - 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l1__YJ2cGdE",
+      "level": 1
+    },
+    {
+      "title": "How to Make Viral Animated Shorts Using Claude (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OtbLL6OBNE4",
+      "level": 1
+    },
+    {
+      "title": "Gave Opus 5.5 donald's prompt, Midjourney, and a moodboard 12 hours later, woke up to this:",
+      "type": "X",
+      "url": "https://x.com/anabology/status/2103534482930491441",
+      "level": 1
+    },
+    {
+      "title": "How to Create Your First Animated Film",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=llnm4x7Zf30",
+      "level": 1
+    },
+    {
+      "title": "How to Create Motion Graphics with Claude AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZE9URNHaP5M",
+      "level": 1
+    },
+    {
+      "title": "Typography Motion Graphics Animation in CapCut - CapCut Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Shgr6TkJTDI",
+      "level": 1
+    },
+    {
+      "title": "Clip Studio - How to Animate Like a PRO - 2D Animation in CSP (Beginners Tutorial Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B31Js65_Big",
+      "level": 1
+    },
+    {
+      "title": "I let AI make all my animations now, these 13 GitHub repos are my secret this is a f*cking goldmine for Fable 5.2 and Opus 5.5 users Ink.",
+      "type": "X",
+      "url": "https://x.com/woodxbt/status/2129671294186606926",
+      "level": 1
+    },
+    {
+      "title": "Motion Design Systems",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/design-systems",
+      "level": 1
+    },
+    {
+      "title": "Animation math",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/animation-math",
+      "level": 1
+    },
+    {
+      "title": "Prompt to Motion Graphics SaaS Starter Kit",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/ai/ai-saas-template",
+      "level": 1
+    },
+    {
+      "title": "Turn a chart or data visualization into an animated video",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/prompting/data-and-maps",
+      "level": 1
+    },
+    {
+      "title": "Layout Animation",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/layouts/layout-animation",
+      "level": 1
+    },
+    {
+      "title": "Make a faceless explainer video from a script with AI",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/guides/faceless-explainer",
+      "level": 1
+    },
+    {
+      "title": "Performance",
+      "type": "Docs",
+      "url": "https://rive.app/docs/getting-started/best-practices",
+      "level": 1
+    },
+    {
+      "title": "Libraries",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/libraries",
+      "level": 1
+    },
+    {
+      "title": "Keyboard Shortcuts",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/keyboard-shortcuts",
+      "level": 1
+    },
+    {
+      "title": "Tagging",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/tagging",
+      "level": 1
+    },
+    {
+      "title": "Using the Rive Editor",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/get-rive",
+      "level": 1
+    },
+    {
+      "title": "AI Agent",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/ai-agent/ai-agent",
+      "level": 1
+    },
+    {
+      "title": "Trim and Dash",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/manipulating-shapes/trim-path",
+      "level": 1
+    },
+    {
+      "title": "Rigging Overview",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/manipulating-shapes/manipulating-shapes",
+      "level": 1
+    },
+    {
+      "title": "Masks",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/manipulating-shapes/masks",
+      "level": 1
+    },
+    {
+      "title": "Meshes",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/manipulating-shapes/meshes",
+      "level": 1
+    },
+    {
+      "title": "Bones",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/manipulating-shapes/bones",
+      "level": 1
+    },
+    {
+      "title": "Clipping",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/manipulating-shapes/clipping",
+      "level": 1
+    },
+    {
+      "title": "Motion Graphics Tutorial | Pro Logo Animation in After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pJLZU7ffXDA",
+      "level": 1
+    },
+    {
+      "title": "Motion Design for the Web | FREE COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vqXLGX0szIQ",
+      "level": 1
+    },
+    {
+      "title": "5 Tips I Wish I Knew Before I Started Motion Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9DhC0QYij5I",
+      "level": 1
+    },
+    {
+      "title": "Netflix engineers just shared 20 GitHub repos that can turn Claude Opus 5.5 into a complete motion design studio.",
+      "type": "X",
+      "url": "https://x.com/dyfwsammy/status/2118615353336922149",
+      "level": 1
+    },
+    {
+      "title": "I'm kind of shocked that this prompt worked.",
+      "type": "X",
+      "url": "https://x.com/fofrAI/status/2130742061485711704",
+      "level": 1
+    },
+    {
+      "title": "Quick & Easy Animated Logo Tutorial in Canva! (No Watermarks)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V_HeL2jPi1Y",
+      "level": 1
+    },
+    {
+      "title": "Master Motion Design with Ben Marriott | An Advanced Animation Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EyHO1liVCpo",
+      "level": 1
+    },
+    {
+      "title": "5 Great Beginner Motion Graphics Techniques | DaVinci Resolve Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JSV9uMEosOo",
+      "level": 1
+    },
+    {
+      "title": "What is Motion Graphics? - After Effects Basics Tutorial Series | Motion Graphics Basics - Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hksg2s3gF6s",
+      "level": 1
+    },
+    {
+      "title": "How to Learn Motion Graphics in 2026 | Complete Beginner Roadmap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oeXiCLy_LwY",
+      "level": 1
+    },
+    {
+      "title": "Learning 2d animation for 1 month",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NlRpsfqLaFw",
+      "level": 1
+    },
+    {
+      "title": "how to make whiteboard animation video in Canva || whiteboard animation tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-Be0qYh0WNI",
+      "level": 1
+    },
+    {
+      "title": "How To Make Insane Motion Graphics With Opus 5.5 (Claude Motion)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AsvN_feasyY",
+      "level": 1
+    },
+    {
+      "title": "How to Make Animated Youtube Videos/Documentaries",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9Uk9PW1_eSo",
+      "level": 1
+    },
+    {
+      "title": "Collage Animation in CANVA | Stop Motion Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YZTBRLjBek0",
+      "level": 1
+    },
+    {
+      "title": "Claude Opus 5.5: How To Make Motion Graphics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cDb-wPq0Iyk",
+      "level": 1
+    },
+    {
+      "title": "2d Animation Tutorial - Learn how to make 2d animations!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=35K8N3iFpXw",
+      "level": 1
+    },
+    {
+      "title": "Canva Tutorial: Animate Like a Pro Using Match and Move",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=206sc-0Dv4M",
+      "level": 1
+    },
+    {
+      "title": "Rive Tutorial For Beginners (FULL PROJECT)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RWwfriljGeg",
+      "level": 1
+    },
+    {
+      "title": "An Explorable Raptor 3 Rocket Engine",
+      "type": "X",
+      "url": "https://x.com/konstantinsaifo/status/2104094723887501736",
+      "level": 1
+    },
+    {
+      "title": "Rive Tutorial for Beginners - Interactive Animation in 25 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N3zGbAwL10U",
+      "level": 1
+    },
+    {
+      "title": "Create animation for web without coding - Rive / Lotties tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xm5DfC7jY3M",
+      "level": 1
+    },
+    {
+      "title": "How to Get Really, Really Damn Good At Motion Design Fast (2027 Roadmap)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LIDQI-cAx3A",
+      "level": 1
+    },
+    {
+      "title": "A Five-Minute Layered Explanation of UMAP",
+      "type": "X",
+      "url": "https://x.com/goodside/status/2103505085292593220",
+      "level": 1
+    },
+    {
+      "title": "Interactive UI/UX Animations Without Code | LottieFiles State Machines Full Guide 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mG_NMMJPlPc",
+      "level": 1
+    },
+    {
+      "title": "Assembling Circuit Boards Part by Part",
+      "type": "X",
+      "url": "https://x.com/0xMovez/status/2112940162103615783",
+      "level": 1
+    },
+    {
+      "title": "Dance choreography blocked out with practice visuals",
+      "type": "X",
+      "url": "https://x.com/khajochi/status/2131963981061669166",
+      "level": 1
+    },
+    {
+      "title": "Explaining UX Decisions Through Animation",
+      "type": "X",
+      "url": "https://x.com/moguzbulbul/status/2104206095313215591",
+      "level": 1
+    },
+    {
+      "title": "How To Make Viral Explainer Videos (For Free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O-9KU9fb71M",
+      "level": 1
+    },
+    {
+      "title": "Rive for ABSOLUTE BEGINNERS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7m4dwz8SCKo",
+      "level": 1
+    },
+    {
+      "title": "Lottie Files Tutorial for Beginners - How to Animate with AI @LottieFiles",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cW8FuU_QfKY",
+      "level": 1
+    },
+    {
+      "title": "Explain a business in five scenes",
+      "type": "X",
+      "url": "https://x.com/alex_prompter/status/2103499977632997524",
+      "level": 1
+    },
+    {
+      "title": "From Human Life to the Brain",
+      "type": "X",
+      "url": "https://x.com/chetaslua/status/2109244702235275680",
+      "level": 1
+    },
+    {
+      "title": "How to Do Great Work video",
+      "type": "X",
+      "url": "https://x.com/deedydas/status/2104151743907160546",
+      "level": 1
+    },
+    {
+      "title": "From Cells to the Eye",
+      "type": "X",
+      "url": "https://x.com/rege_dev/status/2102498682931441977",
+      "level": 1
+    },
+    {
+      "title": "How To Make Every Explained Videos (Fast Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bAqToxit9qQ",
+      "level": 1
+    },
+    {
+      "title": "How to Create VIRAL POV Explainer Videos (Step-by-Step AI Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ao_d-uaMJvk",
+      "level": 1
+    },
+    {
+      "title": "How to Create INSANE Explainer Videos for $0 with Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6NNp1tgKLgE",
+      "level": 1
+    },
+    {
+      "title": "Kling 4.0 Tutorial: 30-Second AI Explainer Videos in One Generation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bnXXBC1nAcU",
+      "level": 1
+    },
+    {
+      "title": "Rive Quick Start Tutorial - Interactive Menu",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u2kThOXc3Ek",
+      "level": 1
+    },
+    {
+      "title": "How to Make Stickman Explainer Videos for a Faceless Channel (AI Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W4z2LzVGzrA",
+      "level": 1
+    },
+    {
+      "title": "How to Make Explainer Videos With AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a_qUx3YV8QQ",
+      "level": 1
+    },
+    {
+      "title": "How I Make VIRAL Explainer Videos Using FREE AI Tools (FULL COURSE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fLnJ69x2hVM",
+      "level": 1
+    },
+    {
+      "title": "Want to Learn Rive? Watch this first!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OyHqYH2rNXs",
+      "level": 1
+    },
+    {
+      "title": "How to make an EXPLAINER video? Tutorial (1/4) - Pre-production",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3jQf-0FE0m0",
+      "level": 1
+    },
+    {
+      "title": "#5 How to animate SVG files | Lottie Creator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7zuaqX60pP4",
+      "level": 1
+    },
+    {
+      "title": "Easy animations for your website (LottieFiles Crash Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NOvcy64apD4",
+      "level": 1
+    },
+    {
+      "title": "Learn Rive by Building a Real Interactive Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qop7pVwbh9o",
+      "level": 1
+    },
+    {
+      "title": "Integrating your RIVE Animations on the Web!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WOOtILLrb0Q",
+      "level": 1
+    },
+    {
+      "title": "How to Create Animations for Beginners | LottieFiles",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qw44JxtcC8g",
+      "level": 1
+    },
+    {
+      "title": "How to Make Animated Explainer Videos With AI in 2027 (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xfrMzofDxP8",
+      "level": 1
+    },
+    {
+      "title": "Motion Canvas is now Open Source!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H5GETOP7ivs",
+      "level": 1
+    },
+    {
+      "title": "Rive AI Avatar Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3MXQPXCiJu8",
+      "level": 1
+    },
+    {
+      "title": "How to Make Viral 3D Explainer Videos for FREE ( Full Tutorial )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zrc8UAN2RGc",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Customizable Interactive Avatar in Rive in 20 Minutes! + Free File",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p7SYJfYBVus",
+      "level": 1
+    },
+    {
+      "title": "Rive Academy Vol. 1 | Learn the basics of interactive animation with Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U9TRo3VUsQg",
+      "level": 1
+    },
+    {
+      "title": "How to Make Your Rive Character Feel Alive (3 Keyframes) #rive #characteranimation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UaIH-F02X38",
+      "level": 1
+    },
+    {
+      "title": "Next BIG UI Design Trend - State Machines! | LottieFiles State Machines Tutorial For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=84MrYnf6IQI",
+      "level": 1
+    },
+    {
+      "title": "Rive Masterclass for Product Designers | Animations & Interactions Tutorial by Vikas Raj Yadav",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fTUbis6k8w8",
+      "level": 1
+    },
+    {
+      "title": "14 Explainer Video Styles | by Yum Yum Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F96q9CiOtq8",
+      "level": 1
+    },
+    {
+      "title": "Rive Animation Tutorial For Beginners - Get Started with Rive Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ymhtQRdp6Ls",
+      "level": 1
+    },
+    {
+      "title": "Turn Scripts into Animated Explainer Videos with One Click!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=76bo8tbXREk",
+      "level": 1
+    },
+    {
+      "title": "How to create a morphing shape animation with Lottie Creator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=66pA5UfqwiQ",
+      "level": 1
+    },
+    {
+      "title": "LottieFiles State Machines Beginner Tutorial | Interactive Animation without Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BYwSV73TOhE",
+      "level": 1
+    },
+    {
+      "title": "Mastering AI Tools in LottieFiles: A Guide for Figma and Lottie Creator Users",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R9wE3_4wLGA",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Simple Interactive Rive Animated Button (Easy Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-oy29l-4-KU",
+      "level": 1
+    },
+    {
+      "title": "Get started with Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mMpik32gkt4",
+      "level": 1
+    },
+    {
+      "title": "Animating with Code - Motion Canvas",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WTUafAwrunE",
+      "level": 1
+    },
+    {
+      "title": "visual-explainer",
+      "type": "Repo",
+      "url": "https://github.com/nicobailon/visual-explainer",
+      "level": 1
+    },
+    {
+      "title": "How to use Motion Tokens on Lottie Creator | Create an Interactive Data-Driven Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1L7qR4gLvGc",
+      "level": 1
+    },
+    {
+      "title": "Learn Motion Canvas with Me - Livestream 21 - Learning about the Blog",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S_4-Tzx3wyw",
+      "level": 1
+    },
+    {
+      "title": "Build Interactive Characters in Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-vuQvvFiR8s",
+      "level": 1
+    },
+    {
+      "title": "Introducing Animotion: Visualize Ideas With Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dBfZjv-lt2k",
+      "level": 1
+    },
+    {
+      "title": "This video is written in code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wGkazw8x1Dg",
+      "level": 1
+    },
+    {
+      "title": "One Year of Motion Canvas",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4kjEwvrDKlg",
+      "level": 1
+    },
+    {
+      "title": "How I Make Viral 3d Explainer Shorts For FREE (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O-qP2ueuT3M",
+      "level": 1
+    },
+    {
+      "title": "Create Animations with Code (Motion Canvas)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kC51TiPAgQ4",
+      "level": 1
+    },
+    {
+      "title": "SaaS Explainer Video for AI Startup | Skedul Motion Graphics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X0gqDPDh6jM",
+      "level": 1
+    },
+    {
+      "title": "[Motion Canvas] bubble sort demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rJWJW96IIYs",
+      "level": 1
+    },
+    {
+      "title": "Как я делаю анимацию для видео? Введение в Motion Canvas",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fz3rTwD4iCM",
+      "level": 1
+    },
+    {
+      "title": "Making animations programmatically | TypeScript & Motion Canvas",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KWiXuauQQto",
+      "level": 1
+    },
+    {
+      "title": "Project: Export a 10s 60fps UI motion clip",
+      "type": "Docs",
+      "url": "https://motion.dev/docs",
+      "level": 1
+    },
+    {
+      "title": "FFmpeg Video Pipeline Reference",
+      "type": "Docs",
+      "url": "https://ffmpeg.org/documentation.html",
+      "level": 1
+    },
+    {
+      "title": "Introduction",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/",
+      "level": 1
+    },
+    {
+      "title": "Quickstart",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/quickstart/",
+      "level": 1
+    },
+    {
+      "title": "Blog home",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/blog/",
+      "level": 1
+    },
+    {
+      "title": "Animating the Long Tail: Visualising Search Demand with Motion Canvas",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/blog/animating-the-long-tail-visualising-search-demand-with-motion-canvas/",
+      "level": 1
+    },
+    {
+      "title": "Turning Offline Attention Into Online Growth: A Local Business Playbook",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/blog/turning-offline-attention-into-online-growth-a-local-business-playbook/",
+      "level": 1
+    },
+    {
+      "title": "Fintech Web Design",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/blog/service/fintech-web-design/",
+      "level": 1
+    },
+    {
+      "title": "Fintech SEO Services",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/blog/service/fintech-seo-services/",
+      "level": 1
+    },
+    {
+      "title": "Fintech PPC Agency",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/blog/service/fintech-ppc-agency/",
+      "level": 1
+    },
+    {
+      "title": "Fintech Content Marketing",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/blog/service/fintech-content-marketing/",
+      "level": 1
+    },
+    {
+      "title": "Fintech Social Media Marketing",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/blog/service/fintech-social-media-marketing/",
+      "level": 1
+    },
+    {
+      "title": "Controlling Animations with Blend States - Rive Tutorial [Part 4]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YPpKvbsf-HM",
+      "author": "Design Pilot"
+    },
+    {
+      "title": "How to Build an Interactive Toggle Button in Rive #rive #rivetutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Rv8IwQTa0l4",
+      "author": "Rive Masterclass | Tom Acco"
+    },
+    {
+      "title": "Learn simple rigging, animation, and state machine techniques with the Pepp-o-rater",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=px90Eipc4u0",
+      "author": "Rive"
+    },
+    {
+      "title": "02. Lottie vs Rive | Introduction to Rive | What is Rive and How to Use it?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u9FqjtOW8v8",
+      "author": "Boltbite"
+    },
+    {
+      "title": "Rive 101 - Build a simple button",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hlEPcxhc2pI",
+      "author": "Rive"
+    },
+    {
+      "title": "How to Create a Star Rating Component in Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=emyVDiE7XZw",
+      "author": "Rive"
+    },
+    {
+      "title": "Creating Scroll Activated RIVE Animations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fy9a1mnUwhg",
+      "author": "DesignCourse"
+    },
+    {
+      "title": "Rive State Machine Tutorial - All Basics Features Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WKZhGjP2FJI",
+      "author": "VinCrea"
+    },
+    {
+      "title": "How to Create Confetti Animation in Rive (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5KcF6UNCLcc",
+      "author": "Create With Timi"
+    },
+    {
+      "title": "Create scrolling interactions with Rive's State Machine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ALksXXYXsg8",
+      "author": "Rive"
+    },
+    {
+      "title": "The Easiest Way to Make an Interactive Button in Rive (Databinding)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8Gv3NTAQUBU",
+      "author": "Motion Slickness"
+    },
+    {
+      "title": "How to get perfect blink animations in Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JiKAGfAXx9g",
+      "author": "The Rive Dive School"
+    },
+    {
+      "title": "Rive vs Lottie: Animation Framework Comparison for Developers (State Machines + Repo Demo) #Komatech",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-CY8UUC-k6w",
+      "author": "Ivan Koma"
+    },
+    {
+      "title": "Rive with ChatGPT Skydive: Santa Animation with AI | First Experience",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BQnysuKXXqE",
+      "author": "Rive Animator"
+    },
+    {
+      "title": "How to Fake 3D in Rive With One Animation (Parallax)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-wmu0Lhiayg",
+      "author": "Rive Masterclass | Tom Acco"
+    },
+    {
+      "title": "Build iOS app with Rive Animations - Full 3-hour course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h4vyOz4Tztg",
+      "author": "DesignCode"
+    },
+    {
+      "title": "Rive State Machines & Interactivity – Beginner Tutorial (Day 3)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i9xH3o67HpI",
+      "author": "Create With Timi"
+    },
+    {
+      "title": "Rive Workshop: Intro to Interactivity - June 30, 2022",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J4wPApR6geQ",
+      "author": "Rive"
+    },
+    {
+      "title": "Workshop - State Machine setups",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sx6Ax-eH4rA",
+      "author": "Rive"
+    },
+    {
+      "title": "Rive Lip Sync set up",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C64RtiMRTUI",
+      "author": "Jeff McAvoy"
+    },
+    {
+      "title": "Common State Machine setups",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IIW1RnBUfCw",
+      "author": "Rive"
+    },
+    {
+      "title": "How to COMPARE VALUES in Rive's State Machine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lEyegO6s_Qw",
+      "author": "Rive"
+    },
+    {
+      "title": "Make Duolingo’s Button Responsive in Rive (Layouts + Stack)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EiwtZH1caIY",
+      "author": "Rive Masterclass | Tom Acco"
+    },
+    {
+      "title": "Rive.app Tutorial - 5-Star Bus - Loopable Animations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PbFyX96bX8s",
+      "author": "Timothy Howe"
+    },
+    {
+      "title": "Rive.app Tutorial - Pressing, Clicking, Hovering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vH_Fi5YFkok",
+      "author": "Timothy Howe"
+    },
+    {
+      "title": "Number Spinner in Rive | Quick Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lO7FN08Cd_E",
+      "author": "Afterhours Crew"
+    },
+    {
+      "title": "Football Time! Animate with IK and use the State Machine.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tYJpwXo4PDQ",
+      "author": "Rive"
+    },
+    {
+      "title": "Rive Animation for Beginners – Mood Slider with Blend States",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8kXeOz9BZec",
+      "author": "Create With Timi"
+    },
+    {
+      "title": "Rive State Machine Triggers in Flutter | Success & Fail Animations - Episode 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1qhnDx0VzJE",
+      "author": "Suneel Codes"
+    },
+    {
+      "title": "Lesson 1: Introduction to Scripting w/ Rive without the AI Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jzrMohE_xYg",
+      "author": "The Rive Dive School"
+    },
+    {
+      "title": "Make an interactive pull-to-refresh with Rive’s State Machine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JSm4iomiAu8",
+      "author": "Rive"
+    },
+    {
+      "title": "Exploring Rive - Meet: the State Machine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K-fhbOjlRyg",
+      "author": "How Not to Be Obsolete"
+    },
+    {
+      "title": "Getting started with Rive and React",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5hvhOb9zLeg",
+      "author": "Rive"
+    },
+    {
+      "title": "Gamepad Setup in Rive: Buttons, D-Pad and Joysticks with Listeners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_mn4iinNB90",
+      "author": "Rive"
+    },
+    {
+      "title": "Best Way to Approach Scripting in Rive w/ Ilya Gusinski",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-UrOn-LOjDE",
+      "author": "The Rive Dive School"
+    },
+    {
+      "title": "Lesson 03 - How to Build any Interactive Animation in Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ioI7I0zK9C0",
+      "author": "The Rive Dive School"
+    },
+    {
+      "title": "Rive.app Tutorial - Character Rigging",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZPWG0HrV528",
+      "author": "Timothy Howe"
+    },
+    {
+      "title": "Make Your Animations INTERACTIVE with Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LvGDdNdzNGA",
+      "author": "Jake In Motion"
+    },
+    {
+      "title": "AI replaced Lottie animations in my app (this is how)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gi-y_O5v1FQ",
+      "author": "Adam Lyttle"
+    },
+    {
+      "title": "Build an Interactive Spinner in Rive! (You CAN’T do this in After Effects!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WNlHTNXQkzQ",
+      "author": "School of Motion"
+    },
+    {
+      "title": "Rive Brush Tool: Tips for Drawing, Erasing, and Filling",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v52DbNX6lVM",
+      "author": "Rive"
+    },
+    {
+      "title": "Intro to Microinteractions with Rive – Make Your Designs Feel Alive! | SuperteamNG Workshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r3NV38ob0OA",
+      "author": "Create With Timi"
+    },
+    {
+      "title": "I Made an Animated Mascot Using Only Claude and FREE Tools",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tCilXO7qLMU",
+      "author": "Flyke"
+    },
+    {
+      "title": "Lesson 2 - Rive Jumpstart - Here's Where to Start Learning Rive as a Beginner",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kz0Yp-uHEXY",
+      "author": "The Rive Dive School"
+    },
+    {
+      "title": "Recreate Duolingo’s Round 3D Button in Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BOw2zQmsJIk",
+      "author": "Rive Masterclass | Tom Acco"
+    },
+    {
+      "title": "Claude Fable 5.2 Builds Super Smooth Mobile App Animations (It's too good)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3pgGmuN0Kc8",
+      "author": "Jason Lee"
+    },
+    {
+      "title": "Designing Interactive UI with Rive — Sanu Sagar x UI Peeps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NqSsPw9UCgQ",
+      "author": "UI Peeps"
+    },
+    {
+      "title": "Creating an Image-Based Character Animation with Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7N3pBBMxrOY",
+      "author": "Joel Page"
+    },
+    {
+      "title": "Rive Scripting: How to Use Your Own Art as Confetti",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zp119_RaBb0",
+      "author": "Rive"
+    },
+    {
+      "title": "Rive Meets 3D: Importing GLB Models with Custom Scripts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rEzIgCFzLnM",
+      "author": "The Rive Dive School"
+    },
+    {
+      "title": "Rive Data Binding Tutorial: Create a Dynamic Icon Grid with Lists",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qa1Pc4Bw_rQ",
+      "author": "MoGraph Guide"
+    },
+    {
+      "title": "Create a Slick and Sexy Animated Button in Rive (Beginner Friendly)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XZDSV-FbEZg",
+      "author": "Motion Slickness"
+    },
+    {
+      "title": "Micro Interactions With Rive Animation - Notification Bell Icon",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FjV5uBTGeHs",
+      "author": "The Motion Magic"
+    },
+    {
+      "title": "Rive State Machine Tutorial - Interactive Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=acbUvtjUZSY",
+      "author": "The Motion Magic"
+    },
+    {
+      "title": "Intro To Interactive Animation In Rive | UI Animation Tool",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yaP07L5J50E",
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to use Rive files in Framer Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uj7D5Exaboo",
+      "author": "Rive"
+    },
+    {
+      "title": "Create an Interactive Character with Rive!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q90q7UNY4W8",
+      "author": "Jacob Rankin"
+    },
+    {
+      "title": "03. After Effects vs Rive | Introduction to Rive | What is Rive and How to Use it?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pErTAKLSrno",
+      "author": "Boltbite"
+    },
+    {
+      "title": "Make Your Logo MOVE with Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=11sFTPHmLSE",
+      "author": "Motion by Nick (Nick Greenawalt)"
+    },
+    {
+      "title": "7 GitHub Repos That Make Claude INSANE at Motion Graphics & Animations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7Y656bMpANs",
+      "author": "RandomAI"
+    },
+    {
+      "title": "How we animate the Duolingo world - The innovative tech behind our characters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fgOqvyPif3g",
+      "author": "Duolingo"
+    },
+    {
+      "title": "Figma to Rive to Web: Learn to Create & Embed Production-Ready High-Performance Web Animations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0OYeMIgFSU4",
+      "author": "Risshi Bhagatt"
+    },
+    {
+      "title": "Make Rive Animations in Minutes With Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hrcq00y9EhU",
+      "author": "Lukas Margerie"
+    },
+    {
+      "title": "Animated login screen design",
+      "type": "Course",
+      "url": "https://rive.app/blog/animated-login-screen-design",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Avatar creator tutorial: build one in Rive | Rive",
+      "type": "Course",
+      "url": "https://rive.app/use-cases/avatar-creator-tutorial",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "State Machine Overview",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/state-machine/state-machine",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Making Rive designs more visually accessible",
+      "type": "Article",
+      "url": "https://rive.app/blog/making-rive-designs-more-visually-accessible",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Getting started with Rive Data Binding: the core concepts",
+      "type": "Course",
+      "url": "https://rive.app/blog/getting-started-with-data-binding",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "How to prep illustrations before animating in Rive",
+      "type": "Article",
+      "url": "https://www.rive.app/blog/prepping-illustrations-before-animating-in-rive",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Build an interactive badge component with Rive Data Binding",
+      "type": "Docs",
+      "url": "https://rive.app/blog/how-to-build-an-interactive-component-with-data-binding",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Animated yeti teaches refugee children and wins MIT Solve Award",
+      "type": "Docs",
+      "url": "https://rive.app/blog/how-rive-helped-yeti-confetti-win-the-mit-solve-award",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Getting started with Rive Data Binding: Learn by doing pt. 3",
+      "type": "Docs",
+      "url": "https://rive.app/blog/getting-started-with-data-binding-learn-by-doing-pt.-iii",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Build a holiday spinning loader with Data Binding",
+      "type": "Docs",
+      "url": "https://rive.app/blog/build-a-holiday-spinning-loader-with-data-binding",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Getting started with Rive Data Binding: Learn by doing Pt. 2",
+      "type": "Docs",
+      "url": "https://rive.app/blog/getting-started-with-data-binding-learn-by-doing-pt-ii",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Getting started with Rive Data Binding: Learn by doing Pt. 1",
+      "type": "Docs",
+      "url": "https://rive.app/blog/getting-started-with-data-binding-learn-by-doing",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Rive Components: Nested Artboards, done right",
+      "type": "Course",
+      "url": "https://rive.app/blog/components-are-here-nested-artboards-done-right",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Rive Data Binding, supercharged: Lists, Images, and Artboards",
+      "type": "Course",
+      "url": "https://rive.app/blog/data-binding-supercharged-lists-images-and-artboards",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "A beginner's guide to the Rive State Machine",
+      "type": "Course",
+      "url": "https://rive.app/blog/how-state-machines-work-in-rive",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Rive Data Binding: a better way to design with data",
+      "type": "Course",
+      "url": "https://rive.app/blog/data-binding-in-rive-a-shared-language-for-designers-and-developers",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Dropbox launches interactive brand guidelines site using Rive",
+      "type": "Docs",
+      "url": "https://rive.app/blog/dropbox-launches-interactive-brand-guidelines-site-using-rive",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "How Brilliant.org motivates learners with animations",
+      "type": "Docs",
+      "url": "https://rive.app/blog/how-brilliant-org-motivates-learners-with-rive-animations",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Add sounds to animations with Audio Events in Rive",
+      "type": "Docs",
+      "url": "https://rive.app/blog/add-sounds-to-animations-with-audio-events",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "State machines make iteration a breeze",
+      "type": "Docs",
+      "url": "https://rive.app/blog/state-machines-make-iteration-a-breeze-for-designers-and-developers",
+      "author": "Rive",
+      "level": 2
+    },
+    {
+      "title": "Accesible web animations: ARIA live regions",
+      "type": "Docs",
+      "url": "https://rive.app/blog/accesible-web-animations-aria-live-regions",
+      "author": "Rive",
+      "level": 2
+    }
+  ]
+}

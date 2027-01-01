@@ -1,0 +1,2375 @@
+{
+  "skill": "MQTT, Zigbee, Matter & Edge Vision",
+  "resources": [
+    {
+      "title": "phonebox",
+      "type": "Repo",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "level": 2,
+      "author": "ersinkoc"
+    },
+    {
+      "title": "YAML syntax - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/configuration/yaml",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT Cover - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/cover.mqtt",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "HTTP - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/http",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mqtt",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Logger - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/logger",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT Fan - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/fan.mqtt",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT tag scanner - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/tag.mqtt",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT Date - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/date.mqtt",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT Lock - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/lock.mqtt",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT Text - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/text.mqtt",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT Time - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/time.mqtt",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT Event - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/event.mqtt",
+      "level": 2,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "meow-ware",
+      "type": "Repo",
+      "url": "https://github.com/soto74123695741-cpu/meow-ware",
+      "level": 2,
+      "author": "soto74123695741-cpu"
+    },
+    {
+      "title": "ir2mqtt",
+      "type": "Repo",
+      "url": "https://github.com/steelcuts/ir2mqtt",
+      "level": 2,
+      "author": "steelcuts"
+    },
+    {
+      "title": "zigduck",
+      "type": "Repo",
+      "url": "https://github.com/QuackHack-McBlindy/zigduck",
+      "level": 2,
+      "author": "QuackHack-McBlindy"
+    },
+    {
+      "title": "ha_washdata",
+      "type": "Repo",
+      "url": "https://github.com/3dg1luk43/ha_washdata",
+      "level": 2,
+      "author": "3dg1luk43"
+    },
+    {
+      "title": "IOT-Based-Home-Automation-and-Safety-System",
+      "type": "Repo",
+      "url": "https://github.com/fraisasghar/IOT-Based-Home-Automation-and-Safety-System",
+      "level": 2,
+      "author": "fraisasghar"
+    },
+    {
+      "title": "mysa2mqtt",
+      "type": "Repo",
+      "url": "https://github.com/bourquep/mysa2mqtt",
+      "level": 2,
+      "author": "bourquep"
+    },
+    {
+      "title": "Smart-Home-Automation",
+      "type": "Repo",
+      "url": "https://github.com/mvkro1/Smart-Home-Automation",
+      "level": 2,
+      "author": "mvkro1"
+    },
+    {
+      "title": "ha-smart-cover-automation",
+      "type": "Repo",
+      "url": "https://github.com/helgeklein/ha-smart-cover-automation",
+      "level": 2,
+      "author": "helgeklein"
+    },
+    {
+      "title": "ReolinkANPR",
+      "type": "Repo",
+      "url": "https://github.com/Harky911/ReolinkANPR",
+      "level": 2,
+      "author": "Harky911"
+    },
+    {
+      "title": "HomeSense",
+      "type": "Repo",
+      "url": "https://github.com/thena73/HomeSense",
+      "level": 2,
+      "author": "thena73"
+    },
+    {
+      "title": "Heating in human-HVAC interaction for smart homes: An interdisciplinary overview",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.23508",
+      "level": 2,
+      "author": "Delong K. Du"
+    },
+    {
+      "title": "OpenGrowBox",
+      "type": "Repo",
+      "url": "https://github.com/OpenGrow-Box/OpenGrowBox",
+      "level": 2,
+      "author": "OpenGrow-Box"
+    },
+    {
+      "title": "OpenGrowBox-HA",
+      "type": "Repo",
+      "url": "https://github.com/OpenGrow-Box/OpenGrowBox-HA",
+      "level": 2,
+      "author": "OpenGrow-Box"
+    },
+    {
+      "title": "IoTProject-ZonePresenceDetection-LD2450",
+      "type": "Repo",
+      "url": "https://github.com/nick28s/IoTProject-ZonePresenceDetection-LD2450",
+      "level": 2,
+      "author": "nick28s"
+    },
+    {
+      "title": "Smart home and spaces with multiple stakeholders: automation, conflicts, security and recommender systems",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s43926-025-00136-2.pdf",
+      "level": 2,
+      "author": "Eran Kaufman"
+    },
+    {
+      "title": "An effective IoT-based demand response for energy-efficient smart homes",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s42162-025-00590-w.pdf",
+      "level": 2,
+      "author": "Habibu M. A"
+    },
+    {
+      "title": "Jointly Achieving Smart Homes Security and Privacy through Bidirectional Trust",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s13635-025-00199-2.pdf",
+      "level": 2,
+      "author": "Osman Abul"
+    },
+    {
+      "title": "Smart home energy management with long-term memory artificial rabbit algorithm for cost and load optimization",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10586-024-04968-5.pdf",
+      "level": 2,
+      "author": "Heba Youssef"
+    },
+    {
+      "title": "gpt-home",
+      "type": "Repo",
+      "url": "https://github.com/judahpaul16/gpt-home",
+      "level": 2,
+      "author": "judahpaul16"
+    },
+    {
+      "title": "mqtt-smarthome",
+      "type": "Repo",
+      "url": "https://github.com/mqtt-smarthome/mqtt-smarthome",
+      "level": 2,
+      "author": "mqtt-smarthome"
+    },
+    {
+      "title": "mqtt-hisensetv",
+      "type": "Repo",
+      "url": "https://github.com/Krazy998/mqtt-hisensetv",
+      "level": 2,
+      "author": "Krazy998"
+    },
+    {
+      "title": "Homegear",
+      "type": "Repo",
+      "url": "https://github.com/Homegear/Homegear",
+      "level": 2,
+      "author": "Homegear"
+    },
+    {
+      "title": "diy-smart-home",
+      "type": "Repo",
+      "url": "https://github.com/ei23com/diy-smart-home",
+      "level": 2,
+      "author": "ei23com"
+    },
+    {
+      "title": "Home_Assistant_Hisense_TV",
+      "type": "Repo",
+      "url": "https://github.com/tiagofreire-pt/Home_Assistant_Hisense_TV",
+      "level": 2,
+      "author": "tiagofreire-pt"
+    },
+    {
+      "title": "IoT-Smart-Home-Automation",
+      "type": "Repo",
+      "url": "https://github.com/abhijain2472/IoT-Smart-Home-Automation",
+      "level": 2,
+      "author": "abhijain2472"
+    },
+    {
+      "title": "mqtt-433mhz-gateway-homie",
+      "type": "Repo",
+      "url": "https://github.com/mhaack/mqtt-433mhz-gateway-homie",
+      "level": 2,
+      "author": "mhaack"
+    },
+    {
+      "title": "IoT-SMART-HOME-AUTOMATION-ARDUINO-FIREBASE-ESP32-ANDROID-MyHome",
+      "type": "Repo",
+      "url": "https://github.com/narender-rk10/IoT-SMART-HOME-AUTOMATION-ARDUINO-FIREBASE-ESP32-ANDROID-MyHome",
+      "level": 2,
+      "author": "narender-rk10"
+    },
+    {
+      "title": "IRISv2",
+      "type": "Repo",
+      "url": "https://github.com/MrNeuronix/IRISv2",
+      "level": 2,
+      "author": "MrNeuronix"
+    },
+    {
+      "title": "CiscoPacketTracer",
+      "type": "Repo",
+      "url": "https://github.com/SmartHome-Automation/CiscoPacketTracer",
+      "level": 2,
+      "author": "SmartHome-Automation"
+    },
+    {
+      "title": "zengge-lightbulbs",
+      "type": "Repo",
+      "url": "https://github.com/kirillsimin/zengge-lightbulbs",
+      "level": 2,
+      "author": "kirillsimin"
+    },
+    {
+      "title": "ha-netro-watering",
+      "type": "Repo",
+      "url": "https://github.com/kcofoni/ha-netro-watering",
+      "level": 2,
+      "author": "kcofoni"
+    },
+    {
+      "title": "ESP32-Smart-Home",
+      "type": "Repo",
+      "url": "https://github.com/Enjoy-Mechatronics/ESP32-Smart-Home",
+      "level": 2,
+      "author": "Enjoy-Mechatronics"
+    },
+    {
+      "title": "Smart-Connect",
+      "type": "Repo",
+      "url": "https://github.com/quocbao238/Smart-Connect",
+      "level": 2,
+      "author": "quocbao238"
+    },
+    {
+      "title": "Albuschat.LogicNodes",
+      "type": "Repo",
+      "url": "https://github.com/daniel-kun/Albuschat.LogicNodes",
+      "level": 2,
+      "author": "daniel-kun"
+    },
+    {
+      "title": "Real-Time Energy Management in Smart Homes Through Deep Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10464301.pdf",
+      "level": 2,
+      "author": "Jamal Aldahmashi"
+    },
+    {
+      "title": "Enhancing smart home interaction through multimodal command disambiguation",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00779-024-01827-3.pdf",
+      "level": 2,
+      "author": "Tommaso Calò"
+    },
+    {
+      "title": "Explainable Activity Recognition for Smart Home Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2105.09787",
+      "level": 2,
+      "author": "Devleena Das"
+    },
+    {
+      "title": "A Survey on Conflict Detection in IoT-based Smart Homes",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.04447",
+      "level": 2,
+      "author": "Bing Huang"
+    },
+    {
+      "title": "Bringing Smart Home Technology to Peer-to-Peer Accommodation: Exploring the Drivers of Intention to Stay in Smart Accommodation",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10796-021-10227-4.pdf",
+      "level": 2,
+      "author": "Savvas Papagiannidis"
+    },
+    {
+      "title": "A user-guided personalization methodology to facilitate new smart home occupancy",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10209-022-00883-x.pdf",
+      "level": 2,
+      "author": "Syed Mubarak Ali"
+    },
+    {
+      "title": "Activities Recognition, Anomaly Detection and Next Activity Prediction Based on Neural Networks in Smart Homes",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx7/6287639/9668973/09729817.pdf",
+      "level": 2,
+      "author": "Khaled Abdulaziz Alaghbari"
+    },
+    {
+      "title": "Use of Clustering Algorithms for Sensor Placement and Activity Recognition in Smart Homes",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10024815.pdf",
+      "level": 2,
+      "author": "Simon Simonsson"
+    },
+    {
+      "title": "A study on the quality evaluation index system of smart home care for older adults in the community ——based on Delphi and AHP",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s12889-023-15262-1.pdf",
+      "level": 2,
+      "author": "Huaxiao Chen"
+    },
+    {
+      "title": "Cyber-Security of Embedded IoTs in Smart Homes: Challenges, Requirements, Countermeasures, and Trends",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx7/8782711/9932544/10005800.pdf",
+      "level": 2,
+      "author": "Aaesha Aldahmani"
+    },
+    {
+      "title": "Assessment of a mixed reality smart home controller: HoloHome pilot study on healthy adults",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10055-023-00834-8.pdf",
+      "level": 2,
+      "author": "Atieh Mahroo"
+    },
+    {
+      "title": "Long Term Energy Savings Through User Behavior Modeling in Smart Homes",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10114922.pdf",
+      "level": 2,
+      "author": "Bruno Miguel Mataloto"
+    },
+    {
+      "title": "Design and Implementation of a Pilot Model for IoT Smart Home Networks",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10141607.pdf",
+      "level": 2,
+      "author": "Amin S. Ibrahim"
+    },
+    {
+      "title": "Smart Homes: How Much Will They Support Us? A Research on Recent Trends and Advances",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09335602.pdf",
+      "level": 2,
+      "author": "Adam� Zielonka"
+    },
+    {
+      "title": "Bluetooth - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bluetooth",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Device tracker - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/device_tracker",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Bluetooth Adapters - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bluetooth_adapters",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Camera - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/camera",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "FFmpeg Camera - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/camera.ffmpeg",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Bosch Smart Camera - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/bosch_smart_camera",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Motion - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/motion",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Person - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/person",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "motionEye - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/motioneye",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Occupancy - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/occupancy",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Vogel's MotionMount - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/motionmount",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "FFmpeg Motion - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/ffmpeg_motion",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Motionblinds - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/motion_blinds",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Motionblinds Bluetooth - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/motionblinds_ble",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Gardena Bluetooth - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/gardena_bluetooth",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Motionblinds Matter - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/motionblinds_matter",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Image - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/image",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Reolink - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/reolink",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Facebook Messenger - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/facebook",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Hikvision - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/hikvision",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Image upload - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/image_upload",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Collection image - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/collection_image",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Image processing - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/image_processing",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Trafikverket Camera - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/trafikverket_camera",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Cameras integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/security_safety/cameras",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Image recognition integrations - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/category/ai_voice/image_recognition",
+      "level": 3,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Event - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/event",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "ESPHome - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/esphome",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Areas - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/docs/organizing/areas",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Zigbee Home Automation - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/zha",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Matter - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/matter",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Thread - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/thread",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT JSON - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mqtt_json",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT room presence - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mqtt_room",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Manual MQTT alarm control panel - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/manual_mqtt",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Nuki Matter - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/nuki_matter",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Home Assistant Core Integration - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/homeassistant",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT Eventstream - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mqtt_eventstream",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "MQTT Statestream - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/mqtt_statestream",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "SwitchBot Matter - Home Assistant",
+      "type": "Docs",
+      "url": "https://www.home-assistant.io/integrations/switchbot_matter",
+      "level": 4,
+      "author": "Home Assistant"
+    },
+    {
+      "title": "Authentication Mechanisms in the Internet of Things: A Comparative Analysis Across RFID, Smart Grids, Vehicular Networks, and Smart Homes",
+      "type": "Paper",
+      "url": "https://www.mdpi.com/1424-8220/26/18/5893",
+      "level": 2,
+      "author": "Supraja Ayyamgari"
+    },
+    {
+      "title": "Cyber-physical systems in the smart home: a review",
+      "type": "Paper",
+      "url": "https://cisai.com.pe/index.php/ojs/article/download/10/35",
+      "level": 2,
+      "author": "Enrique Ferruzola-Gómez"
+    },
+    {
+      "title": "SMART HOMES AND BUILDING AUTOMATION: THE INTERSECTION OF IOT AND MODERN LIVING",
+      "type": "Paper",
+      "url": "https://cyberleninka.ru/article/n/smart-homes-and-building-automation-the-intersection-of-iot-and-modern-living/pdf",
+      "level": 2,
+      "author": "Тыллануров Ысламберди"
+    },
+    {
+      "title": "SMART HOMES: TECHNOLOGIES, APPLICATIONS, BENEFITS, CHALLENGES, AND PERSPECTIVES",
+      "type": "Paper",
+      "url": "https://revistatopicos.com.br/generate/pdf_zenodo/pub_779746219.pdf",
+      "level": 2,
+      "author": "Humberto Rabelo"
+    },
+    {
+      "title": "Smart Homes: Energy Efficiency and Safety Issues",
+      "type": "Paper",
+      "url": "https://smarttechjournal.wcu.edu.az/image/smartTechJournalVol1Num1Article2.pdf",
+      "level": 2,
+      "author": "Ghadyani Shokrollah"
+    },
+    {
+      "title": "Smart home automation using internet of things",
+      "type": "Paper",
+      "url": "https://ijeecs.iaescore.com/index.php/IJEECS/article/download/43777/19890",
+      "level": 2,
+      "author": "Roopa Chandrika R"
+    },
+    {
+      "title": "IoT Technologies for Smart Home Systems: Protocols and Architectures",
+      "type": "Paper",
+      "url": "https://drpress.org/ojs/index.php/ajst/article/download/34252/33492",
+      "level": 2,
+      "author": "Jiaxuan Niu"
+    },
+    {
+      "title": "IoT Based Smart Home Automation System",
+      "type": "Paper",
+      "url": "https://ijesat.com/ijesat/files/V26I30150_1774877289.pdf",
+      "level": 2,
+      "author": "K. Durga Prasad"
+    },
+    {
+      "title": "Feedback-Driven Coevolutionary Hybrid Intelligence for Personalized Recommendation in Smart Home Social Internet of Things: Enhancing User Satisfaction through Adaptive Learning",
+      "type": "Paper",
+      "url": "https://cspub-ijcisim.org/index.php/ijcisim/article/download/2715/2961",
+      "level": 2,
+      "author": "Kirthan K. M."
+    },
+    {
+      "title": "Performance Evaluation of ESP32 Sensors for Blynk-Based Smart Home Monitoring",
+      "type": "Paper",
+      "url": "https://jurnal-edunitro.jedunitro.com/edunitro/article/download/2/1",
+      "level": 2,
+      "author": "Fitri Puspasari"
+    },
+    {
+      "title": "SMART HOME SENSORS FOR AMBIENT ASSISTED LIVING IN THE GERIATRIC POPULATION: CLINICAL EFFICACY, ETHICAL CONSIDERATIONS, AND SOCIOECONOMIC DISPARITIES",
+      "type": "Paper",
+      "url": "https://rspublisher.org/index.php/ijitss/article/download/6512/4982",
+      "level": 2,
+      "author": "Antoni Kantor"
+    },
+    {
+      "title": "Optimized Support Vector Machine for Human Activity Recognition in Smart Homes",
+      "type": "Paper",
+      "url": "https://iiardjournals.org/get/IJCSMT/VOL.%2011%20NO.%2011%202025/Optimized%20Support%20Vector%20Machine%2062-75.pdf",
+      "level": 2,
+      "author": "Victor Peters"
+    },
+    {
+      "title": "IoT-Based Smart Home Automation System Using Cloud Integration",
+      "type": "Paper",
+      "url": "https://cspub-ijcisim.org/index.php/ijcisim/article/download/2759/2226",
+      "level": 2,
+      "author": "Prathviraj Singh Rathore"
+    },
+    {
+      "title": "Smart Home Security System Based on Digital Twin Technology",
+      "type": "Paper",
+      "url": "https://drpress.org/ojs/index.php/ajst/article/download/33592/32874",
+      "level": 2,
+      "author": "Fei Gao"
+    },
+    {
+      "title": "Bluetooth-controlled smart home automation with adaptive lighting and security",
+      "type": "Paper",
+      "url": "https://abmyod.aydin.edu.tr/wp-content/uploads/2026/07/ABMYOD-Temmuz-2026-9.Makale.pdf",
+      "level": 2,
+      "author": "Kutay Damar"
+    },
+    {
+      "title": "An AI Enabled Smart Home System with Energy Monitoring and Vision Security",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/an-ai-enabled-smart-home-system-with-energy-monitoring-and-vision-security/fulltext.pdf",
+      "level": 2,
+      "author": "SHITAL BHUJBAL"
+    },
+    {
+      "title": "SMART HOME SPACE DESIGN INTEGRATING XR AND AIGC",
+      "type": "Paper",
+      "url": "https://upsjournals.com/jcsee/article/download/2584/2317",
+      "level": 2,
+      "author": "LingJuan Wang"
+    },
+    {
+      "title": "AI and IoT: Transforming Smart Home Technology",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/ai-and-iot-transforming-smart-home-technology/fulltext.pdf",
+      "level": 2,
+      "author": "Ajeet Kumar"
+    },
+    {
+      "title": "The Perception of Smart Home Technology: A Determinant of the Transition Toward the Smart City in Casablanca",
+      "type": "Paper",
+      "url": "https://www.openscience.fr/IMG/pdf/iste_entropie26v7n3_4.pdf",
+      "level": 2,
+      "author": "Hiba Raissi"
+    },
+    {
+      "title": "AI-ENABLED SMART HOME AUTOMATION SYSTEM USING NODEMCU",
+      "type": "Paper",
+      "url": "https://www.irjmets.com/upload_newfiles/irjmets70700026241/paper_file/irjmets70700026241.pdf",
+      "level": 2
+    },
+    {
+      "title": "A Comprehensive Review of IoT-Based Smart Home Systems: Architecture, Applications, and Challenges",
+      "type": "Paper",
+      "url": "https://drpress.org/ojs/index.php/mmaa/article/download/35577/34751",
+      "level": 2,
+      "author": "Zixi Wang"
+    },
+    {
+      "title": "Towards smart home automation based on containerization",
+      "type": "Paper",
+      "url": "https://assets-eu.researchsquare.com/files/rs-4761820/v1_covered_336b58a1-1bcd-4948-a0f0-ac2cbd601777.pdf?c=1723519380",
+      "level": 2,
+      "author": "Mounira Tarhouni"
+    },
+    {
+      "title": "Assistive Living in IoT-Based Smart Home Systems for Aging in Place: A Review",
+      "type": "Paper",
+      "url": "https://vfast.org/journals/index.php/VTSE/article/download/2102/1682",
+      "level": 2,
+      "author": "Shahid Munir Shah"
+    },
+    {
+      "title": "DESIGN AND IMPLEMENTATION OF IOT-ENABLED EMBEDDED SYSTEMS FOR SMART HOME AUTOMATION",
+      "type": "Paper",
+      "url": "https://theaspd.com/index.php/ijes/article/download/977/710",
+      "level": 2,
+      "author": "R Presilla"
+    },
+    {
+      "title": "IoT-Enabled Laundry Drying Rack for Smart Home",
+      "type": "Paper",
+      "url": "https://jisem-journal.com/index.php/journal/article/download/10716/4940",
+      "level": 2,
+      "author": "Kobkiat Saraubon"
+    },
+    {
+      "title": "Improving the control system of smart home automation",
+      "type": "Paper",
+      "url": "https://stecep.deanfrancis.press/article/download/888/888",
+      "level": 2,
+      "author": "Zekai Tang"
+    },
+    {
+      "title": "Multidisciplinary ML Techniques on Gesture Recognition for People with Disabilities in a Smart Home Environment",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/ai/ai-06-00017/article_deploy/ai-06-00017.pdf?version=1737103432",
+      "level": 2,
+      "author": "Christos Panagiotou"
+    },
+    {
+      "title": "Personalized Smart Home Automation Using Machine Learning: Predicting User Activities",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-25-06082/article_deploy/sensors-25-06082.pdf?version=1759400387",
+      "level": 2,
+      "author": "Mark M. Gad"
+    },
+    {
+      "title": "Integration of Domestic and Foreign Technologies in Smart Home Systems for the Elderly in China",
+      "type": "Paper",
+      "url": "https://www.ewadirect.com/proceedings/ace/article/view/29887/pdf",
+      "level": 2,
+      "author": "Yulin Zhang"
+    },
+    {
+      "title": "Enhancing Smart Home Efficiency with Heuristic-Based Energy Optimization",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/computers/computers-14-00149/article_deploy/computers-14-00149.pdf?version=1744813994",
+      "level": 2,
+      "author": "Yasir Khan"
+    },
+    {
+      "title": "THE FUTURE OF IOT IN SMART HOMES: TRANSFORMING RESIDENTIAL LIVING",
+      "type": "Paper",
+      "url": "https://australiansciencejournals.com/ajiot/article/download/3009/3325",
+      "level": 2,
+      "author": "Haruto Suzuki"
+    },
+    {
+      "title": "Factors Influencing Consumer Buying Behavior for Smart Home Technologies",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sustainability/sustainability-17-02992/article_deploy/sustainability-17-02992-v2.pdf?version=1743163177",
+      "level": 2,
+      "author": "Jung-Yi (Capacity) Lin"
+    },
+    {
+      "title": "AI-ENHANCED WI-FI SMART HOME WITH SENSOR FEEDBACK",
+      "type": "Paper",
+      "url": "https://www.journalijar.com/uploads/2025/11/697b03612f9b9_NCS-016.pdf",
+      "level": 2,
+      "author": "Goregoundla Bharath Goud"
+    },
+    {
+      "title": "Anomaly Detection in Smart Home IoT Systems Using Machine Learning Approaches",
+      "type": "Paper",
+      "url": "https://aipublications.com/uploads/issue_files/5IJEBM-APR202587-Anomaly.pdf",
+      "level": 2,
+      "author": "Rajesh Rajaan"
+    },
+    {
+      "title": "Advanced IoT-Based Smart Home Security System",
+      "type": "Paper",
+      "url": "https://www.ijsat.org/papers/2025/2/4955.pdf",
+      "level": 2,
+      "author": "Yuvraj Singh Rathore -"
+    },
+    {
+      "title": "EMBEDDED SYSTEM DESIGN FOR SMART HOME AUTOMATION",
+      "type": "Paper",
+      "url": "https://zesterapublications.com/journals/index.php/ijaei/article/download/51/51",
+      "level": 2,
+      "author": "Antoine Richard"
+    },
+    {
+      "title": "Generative AI in Smart Homes: Implementation, Challenges, and Future Directions",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/generative-ai-in-smart-homes-implementation-challenges-and-future-directions",
+      "level": 2,
+      "author": "Ashwin Singh"
+    },
+    {
+      "title": "Fine-Grained Mapping Between Daily Activity Features in Smart Homes",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/algorithms/algorithms-18-00131/article_deploy/algorithms-18-00131-v2.pdf?version=1740650446",
+      "level": 2,
+      "author": "Yahui Wang"
+    },
+    {
+      "title": "Federated Meta-Learning for Privacy-Preserving AI in Smart Home Ecosystems",
+      "type": "Paper",
+      "url": "https://eccsubmit.com/index.php/congress/article/download/79/297",
+      "level": 2,
+      "author": "C.C. Kingdon"
+    },
+    {
+      "title": "Design and Implementation of a Voice-Controlled Smart Home Automation System",
+      "type": "Paper",
+      "url": "https://www.ijitee.org/wp-content/uploads/papers/v14i8/F109314060525.pdf",
+      "level": 2,
+      "author": "Stephen Eduku"
+    },
+    {
+      "title": "Integrating generative adversarial networks with IoT for adaptive AI-powered personalized elderly care in smart homes",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1520592/pdf",
+      "level": 2,
+      "author": "Fawad Naseer"
+    },
+    {
+      "title": "ACTIVITY SIMULATION IN UNITY FOR OLDER ADULTS IN SMART HOMES",
+      "type": "Paper",
+      "url": "https://thescholarship.ecu.edu/bitstreams/4fd8de23-bd4b-4f31-9778-3ee5d10a87f4/download",
+      "level": 2,
+      "author": "Kenly Montes"
+    },
+    {
+      "title": "Exploration on the Integration of AI-Driven Urban Renewal Projects and Smart Home Technologies",
+      "type": "Paper",
+      "url": "https://drpress.org/ojs/index.php/jeer/article/download/31374/30725",
+      "level": 2,
+      "author": "Zepu Wang"
+    },
+    {
+      "title": "Smart Home Automation Using IoT and AI",
+      "type": "Paper",
+      "url": "https://ijarsct.co.in/Paper30650.pdf",
+      "level": 2,
+      "author": "Amol Darekar"
+    },
+    {
+      "title": "The Impact of IoT-Enabled Smart Home Systems on Energy Consumption",
+      "type": "Paper",
+      "url": "https://dergipark.org.tr/en/download/article-file/4878153",
+      "level": 2,
+      "author": "Ipek Unluakin"
+    },
+    {
+      "title": "User-Centric Internet Performance Monitoring in Smart Homes",
+      "type": "Paper",
+      "url": "https://jisis.org/wp-content/uploads/2025/11/2025.I4.011.pdf",
+      "level": 2,
+      "author": "Manoranjan Parhi"
+    },
+    {
+      "title": "Smart Home Surveillance, Monitoring, and Automation with Real-Time Alerts via Raspberry Pi",
+      "type": "Paper",
+      "url": "https://ijiee.org/index.php/ijiee/article/download/1027/1006",
+      "level": 2,
+      "author": "S. Sandhya Rani Srija Thatikonda"
+    },
+    {
+      "title": "Innovations in Voice-Controlled Smart Home Technology: Exploring AI Roles and Future Potential",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/innovations-in-voice-controlled-smart-home-technology-exploring-ai-roles-and-future-potential-",
+      "level": 2,
+      "author": "Mrs. S. Sri Saye Lakshmi"
+    },
+    {
+      "title": "Privacy Threat Modeling in Voice-Activated Smart Home Devices",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/privacy-threat-modeling-in-voice-activated-smart-home-devices",
+      "level": 2,
+      "author": "Komal Gawade"
+    },
+    {
+      "title": "ENHANCING SMART HOME AUTOMATION WITH AI AND TOPSIS-BASED DECISION MAKING",
+      "type": "Paper",
+      "url": "https://iaeme.com/MasterAdmin/Journal_uploads/IJITMIS/VOLUME_16_ISSUE_6/IJITMIS_16_06_001.pdf",
+      "level": 2,
+      "author": "Suresh Deepak Gurubasannavar"
+    },
+    {
+      "title": "IoT-Based Smart Home Security System with AI-Powered Intrusion Detection",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/iotbased-smart-home-security-system-with-aipowered-intrusion-detection",
+      "level": 2,
+      "author": "Kunal Singh Bisht"
+    },
+    {
+      "title": "Integration of Technologies in Daily Life in Smart Homes: A Bibliometric Approach",
+      "type": "Paper",
+      "url": "https://posthumanism.co.uk/jp/article/download/1715/908",
+      "level": 2,
+      "author": "Luís Fernando Garcés Giraldo"
+    },
+    {
+      "title": "An IoT Approach Enhanced with AI Capabilities for Predictive Neurology in Smart Homes",
+      "type": "Paper",
+      "url": "https://brain.edusoft.ro/index.php/brain/article/download/1675/1997",
+      "level": 2,
+      "author": "Daniel-Costin Ebâncă"
+    },
+    {
+      "title": "IoT-based Smart Home Security System with Machine Learning Models",
+      "type": "Paper",
+      "url": "https://dergipark.org.tr/en/download/article-file/2897423",
+      "level": 2,
+      "author": "Selman Hızal"
+    },
+    {
+      "title": "Emergency Detection in Smart Homes Using Inactivity Score for Handling Uncertain Sensor Data",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-06583/article_deploy/sensors-24-06583.pdf?version=1728732834",
+      "level": 2,
+      "author": "Sebastian Wilhelm"
+    },
+    {
+      "title": "Barriers to Older Adults Adapting Smart Homes: Perceived Risk Scale Development",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/buildings/buildings-14-01226/article_deploy/buildings-14-01226.pdf?version=1714047853",
+      "level": 2,
+      "author": "Yuqi Liu"
+    },
+    {
+      "title": "Design and Implementation of a LoRa Technology - Based Smart Home Monitoring Circuit",
+      "type": "Paper",
+      "url": "https://journal.esrgroups.org/jes/article/download/2293/1811",
+      "level": 2,
+      "author": "Hussam Dheaa Kamel Al-Janabi"
+    },
+    {
+      "title": "Security Monitoring in Smart Homes Using IoT Data Analytics",
+      "type": "Paper",
+      "url": "https://ijci.uoitc.edu.iq/index.php/ijci/article/download/465/230",
+      "level": 2,
+      "author": "Zahraa Al-smaysim"
+    },
+    {
+      "title": "Development of an Open-Source Voice-Controlled Smart Home System",
+      "type": "Paper",
+      "url": "https://doisrpska.nub.rs/index.php/jita/article/download/11369/10953",
+      "level": 2,
+      "author": "Olja Krčadinac"
+    },
+    {
+      "title": "Based on Raspberry Pi Voice Controlled Smart Home System",
+      "type": "Paper",
+      "url": "https://drpress.org/ojs/index.php/fcis/article/download/22098/21632",
+      "level": 2,
+      "author": "X. Zhang"
+    },
+    {
+      "title": "User Perception of Smart Home Surveillance: An Integrative Review",
+      "type": "Paper",
+      "url": "https://ojs.library.queensu.ca/index.php/surveillance-and-society/en/article/download/16084/11735",
+      "level": 2,
+      "author": "Jessica Percy Campbell"
+    },
+    {
+      "title": "Smart Home Automation Using Embedded Systems and AI Integration",
+      "type": "Paper",
+      "url": "https://gjmas.com/index.php/gjmas/article/download/98/131",
+      "level": 2,
+      "author": "Ali Imran"
+    },
+    {
+      "title": "The potential of light fidelity in smart home automation",
+      "type": "Paper",
+      "url": "https://beei.org/index.php/EEI/article/download/7199/3867",
+      "level": 2,
+      "author": "Hakan Aydin"
+    },
+    {
+      "title": "Advancements in smart home automation through fuzzy logic systems",
+      "type": "Paper",
+      "url": "https://ojseditorahawking.com.br/RCS/pt_BR",
+      "level": 2,
+      "author": "Fabiana de Sá Ferreira"
+    },
+    {
+      "title": "An appraisal of smart homes users’ perceptions in North Cyprus student housing",
+      "type": "Paper",
+      "url": "https://ojs.southfloridapublishing.com/ojs/index.php/jdev/article/download/4428/3169",
+      "level": 2,
+      "author": "Praise Takpatore"
+    },
+    {
+      "title": "A Scheduler for Smart Home Appliances Based on a Novel Concept of Tariff Space",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-01875/article_deploy/sensors-24-01875-v2.pdf?version=1710769812",
+      "level": 2,
+      "author": "Luís Rodolfo Rebouças Coutinho"
+    },
+    {
+      "title": "Optimizing Smart Home Energy Management for Sustainability Using Machine Learning",
+      "type": "Paper",
+      "url": "https://ijnrd.org/papers/IJNRD2401344.pdf",
+      "level": 2,
+      "author": "Nikhil Jain"
+    },
+    {
+      "title": "Optimal control of cooling management system for energy conservation in smart home with ANNs-PSO data analytics microservice platform",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2405844024029682",
+      "level": 2,
+      "author": "Somporn Sirisumrannukul"
+    },
+    {
+      "title": "Cadio Interfaced Smart Home with IoT Enabled Automation Systems",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/cadio-interfaced-smart-home-with-iot-enabled-automation-systems?wpdmdl=31067&refresh=665be6d015c061717298896",
+      "level": 2,
+      "author": "Teena George"
+    },
+    {
+      "title": "A Secure Smart Home Automation System with Mobile Platform",
+      "type": "Paper",
+      "url": "https://journals.tasued.edu.ng/index.php/josit/article/download/80/73",
+      "level": 2,
+      "author": "Tawakalitu Afoluwaso Giwa"
+    },
+    {
+      "title": "MQTT Protocol in Smart Home Environments: Principles of Operation and Application",
+      "type": "Paper",
+      "url": "https://doisrpska.nub.rs/index.php/IJEEC/article/download/11299/10886",
+      "level": 2,
+      "author": "Tijana Begović"
+    },
+    {
+      "title": "A Comprehensive Review of Machine Learning Approaches for Anomaly Detection in Smart Homes: Experimental Analysis and Future Directions",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/futureinternet/futureinternet-16-00139/article_deploy/futureinternet-16-00139-v2.pdf?version=1713780741",
+      "level": 2,
+      "author": "Md. Motiur Rahman"
+    },
+    {
+      "title": "Deep learning approaches for protecting IoT devices in smart homes from MitM attacks",
+      "type": "Paper",
+      "url": "https://public-pages-files-2025.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2024.1477501/pdf",
+      "level": 2,
+      "author": "Neder Karmous"
+    },
+    {
+      "title": "Enhancing Human Activity Recognition in Smart Homes with Self-Supervised Learning and Self-Attention",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-00884/article_deploy/sensors-24-00884-v2.pdf?version=1706602736",
+      "level": 2,
+      "author": "Hui Chen"
+    },
+    {
+      "title": "Research on Designing Context-Aware Interactive Experiences for Sustainable Aging-Friendly Smart Homes",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-13-03507/article_deploy/electronics-13-03507.pdf?version=1725436071",
+      "level": 2,
+      "author": "Yi Lu"
+    },
+    {
+      "title": "Generating and Evaluating Data of Daily Activities with an Autonomous Agent in a Virtual Smart Home",
+      "type": "Paper",
+      "url": "https://hal.science/hal-04803327v1/file/Gramoli%20-%20Generating%20and%20Evaluating%20Data%20of%20Daily%20Activities%20with%20an%20Autonomous%20Agent%20in%20a%20Virtual%20Smart%20Home%20-%202024.pdf",
+      "level": 2,
+      "author": "Lysa Gramoli"
+    },
+    {
+      "title": "Matter Protocol Integration Using Espressif’s Solutions to Achieve Smart Home Interoperability",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-13-02217/article_deploy/electronics-13-02217.pdf?version=1717674906",
+      "level": 2,
+      "author": "Afonso Mota"
+    },
+    {
+      "title": "SMART HOME SOLUTIONS WITH SOLAR PANEL SYSTEMS",
+      "type": "Paper",
+      "url": "https://ejournal.unikl.edu.my/index.php/mjit/article/download/654/657",
+      "level": 2,
+      "author": "C. F. W. Che Daud"
+    },
+    {
+      "title": "Smart Homes as Catalysts for Sustainable Consumption: A Digital Economy Perspective",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sustainability/sustainability-16-04676/article_deploy/sustainability-16-04676-v2.pdf?version=1717748270",
+      "level": 2,
+      "author": "Artur Strzelecki"
+    },
+    {
+      "title": "A study on smart home use intention of elderly consumers based on technology acceptance models",
+      "type": "Paper",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0300574&type=printable",
+      "level": 2,
+      "author": "Chengmin Zhou"
+    },
+    {
+      "title": "Secure and User-Friendly Smart Home Automation: A Mobile-Centric IoT Approach",
+      "type": "Paper",
+      "url": "https://irojournals.com/tcsst/article/download/2072/1885",
+      "level": 2,
+      "author": "Rishi Matura"
+    },
+    {
+      "title": "An Intelligent Fuzzy-PID Controller for Supporting Comfort Microclimate in Smart Homes",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume15No2/Paper_55-An_Intelligent_Fuzzy_PID_Controller.pdf",
+      "level": 2,
+      "author": "Nazbek Katayev"
+    },
+    {
+      "title": "An optimized hybrid encryption framework for smart home healthcare: Ensuring data confidentiality and security",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2542660524002555",
+      "level": 2,
+      "author": "Olusogo Joshua Popoola"
+    },
+    {
+      "title": "Smart home system using blockchain technology in green lighting environment in rural areas",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2405844024026513",
+      "level": 2,
+      "author": "Ying Huang"
+    },
+    {
+      "title": "Perspectives on Wider Integration of the Health-Assistive Smart Home",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/jal/jal-02-00013/article_deploy/jal-02-00013.pdf?version=1655373839",
+      "level": 2,
+      "author": "Gordana Dermody"
+    },
+    {
+      "title": "IOTHEALTH: EDGE-BASED TRANSFER LEARNING FRAMEWORK FOR SMART HOME HEALTHCARE",
+      "type": "Paper",
+      "url": "https://ajmimc.com/journal/index.php/ajmimc/article/download/49/49",
+      "level": 2,
+      "author": "Sakar Mizar"
+    },
+    {
+      "title": "Design of Aging Smart Home Products Based on Radial Basis Function Speech Emotion Recognition",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.882709/pdf",
+      "level": 2,
+      "author": "Xu Wu"
+    },
+    {
+      "title": "Optimization of energy consumption in smart homes using firefly algorithm and deep neural networks",
+      "type": "Paper",
+      "url": "https://sei.ardascience.com/index.php/journal/article/download/210/177",
+      "level": 2,
+      "author": "Rituraj Jain"
+    },
+    {
+      "title": "Context-aware recommender system for multi-user smart home",
+      "type": "Paper",
+      "url": "https://ijece.iaescore.com/index.php/IJECE/article/download/29509/16565",
+      "level": 2,
+      "author": "Shymaa Sobhy"
+    },
+    {
+      "title": "An Accessible Smart Home Based on Integrated Multimodal Interaction",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-21-05464/article_deploy/sensors-21-05464.pdf?version=1628849298",
+      "level": 2,
+      "author": "Ana Patrícia Rocha"
+    },
+    {
+      "title": "The Acceptance Behavior of Smart Home Health Care Services in South Korea: An Integrated Model of UTAUT and TTF",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/ijerph/ijerph-19-13279/article_deploy/ijerph-19-13279-v2.pdf?version=1666672429",
+      "level": 2,
+      "author": "Hyo‐Jin Kang"
+    },
+    {
+      "title": "General Overview and Proof of Concept of a Smart Home Energy Management System Architecture",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-12-04453/article_deploy/electronics-12-04453.pdf?version=1698575946",
+      "level": 2,
+      "author": "Lucas Lui Motta"
+    },
+    {
+      "title": "Embedded control unit design for energy management in smart homes",
+      "type": "Paper",
+      "url": "https://beei.org/index.php/EEI/article/download/4103/2896",
+      "level": 2,
+      "author": "Rawan Mazen Abusharia"
+    },
+    {
+      "title": "Semi-Markov Models for Process Mining in Smart Homes",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/mathematics/mathematics-11-05001/article_deploy/mathematics-11-05001.pdf?version=1702907416",
+      "level": 2,
+      "author": "Sally I. McClean"
+    },
+    {
+      "title": "A Graph-Attention-Based Method for Single-Resident Daily Activity Recognition in Smart Homes",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-23-01626/article_deploy/sensors-23-01626.pdf?version=1675316712",
+      "level": 2,
+      "author": "Jiancong Ye"
+    },
+    {
+      "title": "Power Quality Enhancement of Smart Home Energy Management System in Smart Grid Using MAORDF-CapSA Technique",
+      "type": "Paper",
+      "url": "https://www.ecoeet.com/pdf-151627-77173?filename=Power%20Quality%20Enhancement.pdf",
+      "level": 2,
+      "author": "Vinjamuri Usha Rani"
+    },
+    {
+      "title": "CONSUMER DIMENSION OF SMART HOME IN THE PERSPECTIVE OF SOCIETY 5.0 DEVELOPMENT",
+      "type": "Paper",
+      "url": "https://managementpapers.polsl.pl/wp-content/uploads/2023/07/173-Kali%C5%84ska-Kula.pdf",
+      "level": 2,
+      "author": "Magdalena Kalińska-Kula"
+    },
+    {
+      "title": "A Blockchain-based Approach for Securing IoT Devices in Smart Homes",
+      "type": "Paper",
+      "url": "https://www.ijcert.org/index.php/ijcert/article/download/870/774/1556",
+      "level": 2,
+      "author": "Omar Levano-Stella"
+    },
+    {
+      "title": "Smart Home Automation by Internet-of-Things Edge Computing Platform",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume13No4/Paper_55-Smart_Home_Automation_by_Internet_of_Things.pdf",
+      "level": 2,
+      "author": "Zubair Sharif"
+    },
+    {
+      "title": "Fast-prototyping Approach to Design and Validate Architectures for Smart Home",
+      "type": "Paper",
+      "url": "https://jcoms.fesb.unist.hr/10.24138/jcomss-2021-0005/",
+      "level": 2,
+      "author": "Teodoro Montanaro"
+    },
+    {
+      "title": "Optimum Energy Management for Air Conditioners in IoT-Enabled Smart Home",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-22-07102/article_deploy/sensors-22-07102-v3.pdf?version=1663808902",
+      "level": 2,
+      "author": "Ashleigh Philip"
+    },
+    {
+      "title": "A PSL-based Approach to Human Activity Recognition in Smart Home Environments",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume14No4/Paper_75-A_PSL_based_Approach_to_Human_Activity_Recognition.pdf",
+      "level": 2,
+      "author": "Yan Li"
+    },
+    {
+      "title": "Design and Implementation of a Framework for Smart Home Automation Based on Cellular IoT, MQTT, and Serverless Functions",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-23-04459/article_deploy/sensors-23-04459.pdf?version=1683103189",
+      "level": 2,
+      "author": "Marco Esposito"
+    },
+    {
+      "title": "The Evolution of Smart Homes: Iot Innovations for Improved Living Experiences",
+      "type": "Paper",
+      "url": "https://www.australiansciencejournals.com/ajiot/article/download/2957/3273",
+      "level": 2,
+      "author": "Thomas Keller"
+    },
+    {
+      "title": "Complex online harms and the smart home: A scoping review",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0167739X23003199",
+      "level": 2,
+      "author": "Shola Abidemi Olabode"
+    },
+    {
+      "title": "An Empirical Study on the Influence of Smart Home Interface Design on the Interaction Performance of the Elderly",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/ijerph/ijerph-19-09105/article_deploy/ijerph-19-09105-v2.pdf?version=1659431868",
+      "level": 2,
+      "author": "Chengmin Zhou"
+    },
+    {
+      "title": "WSAMLP: Water Strider Algorithm and Artificial Neural Network-based Activity Detection Method in Smart Homes",
+      "type": "Paper",
+      "url": "https://jad.shahroodut.ac.ir/article_2244_6aba33a13247f865c51941aa5a1e81e3.pdf",
+      "level": 2,
+      "author": "J. Barazande"
+    },
+    {
+      "title": "Intelligent Deep Learning for Anomaly-Based Intrusion Detection in IoT Smart Home Networks",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/mathematics/mathematics-10-04598/article_deploy/mathematics-10-04598-v2.pdf?version=1670395787",
+      "level": 2,
+      "author": "Nazia Butt"
+    },
+    {
+      "title": "Systematic Analysis of Safety and Security Risks in Smart Homes",
+      "type": "Paper",
+      "url": "https://www.techscience.com/cmc/v68n1/41837",
+      "level": 2,
+      "author": "Habib Ullah Khan"
+    },
+    {
+      "title": "The Design of Environment Monitoring Systems Based on Digital Twins in Smart Home",
+      "type": "Paper",
+      "url": "https://francis-press.com/uploads/papers/Oy9uAOKNFD4OdHaj2LArXVA20yvlAyeBYfQHdq6F.pdf",
+      "level": 2,
+      "author": "Baichun Bing"
+    },
+    {
+      "title": "Optimal Planning of Electrical Appliance of Residential Units in a Smart Home Network Using Cloud Services",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/smartcities/smartcities-04-00063/article_deploy/smartcities-04-00063.pdf?version=1631797513",
+      "level": 2,
+      "author": "Morteza Azimi Nasab"
+    },
+    {
+      "title": "ADVANCEMENTS IN AI-DRIVEN IOT SYSTEMS FOR SMART HOME ENERGY EFFICIENCY",
+      "type": "Paper",
+      "url": "https://ephijse.com/index.php/SE/article/download/293/432",
+      "level": 2,
+      "author": "Nikhil Jain"
+    },
+    {
+      "title": "Internet of Things (IoT) and Smart Home Automation: Enhancing Living Spaces",
+      "type": "Paper",
+      "url": "https://ijarsct.co.in/Paper13066.pdf",
+      "level": 2,
+      "author": "Diksha Rambhad"
+    },
+    {
+      "title": "An empirical study on the collaborative usability of age-appropriate smart home interface design",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1097834/pdf",
+      "level": 2,
+      "author": "Chengmin Zhou"
+    },
+    {
+      "title": "Design of Smart Home Monitoring System Based on IOT and AWS",
+      "type": "Paper",
+      "url": "https://www.philstat.org/index.php/MSEA/article/download/1197/758",
+      "level": 2,
+      "author": "Thiyagesan M"
+    },
+    {
+      "title": "INTELLIGENT HOME: EMPOWERING SMART HOME WITH MACHINE LEARNING FOR USER ACTION PREDICTION",
+      "type": "Paper",
+      "url": "https://sjuoz.uoz.edu.krd/index.php/sjuoz/article/download/1145/670",
+      "level": 2,
+      "author": "Ayad Abdulrahman Saleem"
+    },
+    {
+      "title": "Smart Home Automation Using Wireless Sensor Network Protocols",
+      "type": "Paper",
+      "url": "https://www.australiansciencejournals.com/ajsnwc/article/download/3178/3507",
+      "level": 2,
+      "author": "Anna K. Li"
+    },
+    {
+      "title": "Evaluation of IoT-Based Smart Home Assistance for Elderly People Using Robot",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-12-02627/article_deploy/electronics-12-02627.pdf?version=1686473071",
+      "level": 2,
+      "author": "Abdulrahman A. Alshdadi"
+    },
+    {
+      "title": "Perceived creepiness in response to smart home assistants: A multi-method study",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0268401223001019",
+      "level": 2,
+      "author": "Stefan Raff"
+    },
+    {
+      "title": "Global Research Trends on Smart Homes for Older Adults: Bibliometric and Scientometric Analyses",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/ijerph/ijerph-19-14821/article_deploy/ijerph-19-14821-v2.pdf?version=1668590628",
+      "level": 2,
+      "author": "Yi-Kyung Hong"
+    },
+    {
+      "title": "The Challenge for Energy Saving in Smart Homes: Exploring the Interest for IoT Devices Acquisition in Romania",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/energies/energies-14-07589/article_deploy/energies-14-07589-v2.pdf?version=1637028014",
+      "level": 2,
+      "author": "Adrian Micu"
+    },
+    {
+      "title": "Analysis of Smart Home Technology Acceptance and Preference for Elderly in Dubai, UAE",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/designs/designs-05-00070/article_deploy/designs-05-00070.pdf?version=1636092963",
+      "level": 2,
+      "author": "Mohammad Shihadeh A. Arar"
+    },
+    {
+      "title": "A Preference-Driven Smart Home Service for the Elderly’s Biophilic Experience",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-21-05108/article_deploy/sensors-21-05108-v2.pdf?version=1627539166",
+      "level": 2,
+      "author": "Eun Ji Lee"
+    },
+    {
+      "title": "A Bibliometric Analysis of Smart Home Acceptance by the Elderly (2004-2023)",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume14No9/Paper_11-A_Bibliometric_Analysis_of_Smart_Home_Acceptance.pdf",
+      "level": 2,
+      "author": "Bo Yuan"
+    },
+    {
+      "title": "Behavioral Biometrics for IoT Security: A Machine Learning Framework for Smart Homes",
+      "type": "Paper",
+      "url": "https://jrtcse.com/index.php/home/article/download/JRTCSE.2022.2.7/JRTCSE.2022.2.7/499",
+      "level": 2,
+      "author": "Arpit Garg"
+    },
+    {
+      "title": "A critical literature review of security and privacy in smart home healthcare schemes adopting IoT & blockchain: Problems, challenges and solutions",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2096720923000532",
+      "level": 2,
+      "author": "Olusogo Joshua Popoola"
+    },
+    {
+      "title": "Smart Home Energy Management System",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume12No3/Paper_29-Smart_Home_Energy_Management_System.pdf",
+      "level": 2,
+      "author": "Yasser AL Sultan"
+    },
+    {
+      "title": "Attuning smart home scripts to household and energy care",
+      "type": "Paper",
+      "url": "https://storage.googleapis.com/jnl-up-j-bc-files/journals/1/articles/220/submission/proof/220-1-6461-1-10-20220907.pdf",
+      "level": 2,
+      "author": "Deborah A. Chambers"
+    },
+    {
+      "title": "Development of Smart Home Gesture-based Control System",
+      "type": "Paper",
+      "url": "https://sensors.myu-group.co.jp/sm_pdf/SM2702.pdf",
+      "level": 2,
+      "author": "Rong-Jing Wang"
+    },
+    {
+      "title": "Application of Scheduling Techniques for Load-Shifting in Smart Homes with Renewable-Energy-Sources Integration",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/buildings/buildings-13-00134/article_deploy/buildings-13-00134.pdf?version=1672830036",
+      "level": 2,
+      "author": "Otilia Elena Dragomir"
+    },
+    {
+      "title": "A Fine-Tuning Based Approach for Daily Activity Recognition between Smart Homes",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-13-05706/article_deploy/applsci-13-05706.pdf?version=1683288123",
+      "level": 2,
+      "author": "Yunqian Yu"
+    },
+    {
+      "title": "A Prosumer-Oriented, Interoperable, Modular and Secure Smart Home Energy Management System Architecture",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/smartcities/smartcities-05-00053/article_deploy/smartcities-05-00053-v2.pdf?version=1662702520",
+      "level": 2,
+      "author": "Pedro Gonzalez-Gil"
+    },
+    {
+      "title": "Human Fall Detection for Smart Home Caring using Yolo Networks",
+      "type": "Paper",
+      "url": "https://thesai.org/Downloads/Volume14No4/Paper_9-Human_Fall_Detection_for_Smart_Home_Caring.pdf",
+      "level": 2,
+      "author": "Bo LUO"
+    },
+    {
+      "title": "Smart Home Gateway Based on Integration of Deep Reinforcement Learning and Blockchain Framework",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/processes/processes-09-01593/article_deploy/processes-09-01593-v4.pdf?version=1631194121",
+      "level": 2,
+      "author": "Zeinab Shahbazi"
+    },
+    {
+      "title": "Big Data and Personalisation for Non-Intrusive Smart Home Automation",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/BDCC/BDCC-05-00006/article_deploy/BDCC-05-00006-v2.pdf?version=1617286215",
+      "level": 2,
+      "author": "Suriya Priya R. Asaithambi"
+    },
+    {
+      "title": "Identifying the Key Drivers and Barriers of Smart Home Adoption: A Thematic Analysis from the Business Perspective",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sustainability/sustainability-14-09053/article_deploy/sustainability-14-09053.pdf?version=1658642649",
+      "level": 2,
+      "author": "Birgül Basarir-Ozel"
+    },
+    {
+      "title": "Blockchain-Modeled Edge-Computing-Based Smart Home Monitoring System with Energy Usage Prediction",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-23-05263/article_deploy/sensors-23-05263.pdf?version=1685625879",
+      "level": 2,
+      "author": "Faiza Iqbal"
+    },
+    {
+      "title": "Data Science and its Usage in the Application of Smart Home Environment",
+      "type": "Paper",
+      "url": "https://www.philstat.org/index.php/MSEA/article/download/2783/2212",
+      "level": 2,
+      "author": "Neetu Agarwal, Sujata Veerangouda Patil"
+    },
+    {
+      "title": "Symmetrifying Smart Home: Topological Power and the New Governmentality of the Internet of Things",
+      "type": "Paper",
+      "url": "https://journalcontent.mediatheoryjournal.org/index.php/mt/article/download/911/599",
+      "level": 2,
+      "author": "Sungyong Ahn"
+    },
+    {
+      "title": "Smart Home Sensor Systems: Advancements and Applications",
+      "type": "Paper",
+      "url": "https://ijees.org/index.php/ijees/article/download/55/27",
+      "level": 2,
+      "author": "Ali Eltaleb"
+    },
+    {
+      "title": "Research on Proactive Interaction Design for Smart Home System",
+      "type": "Paper",
+      "url": "https://files.sciengine.com/pdfs/1003-9775/D1D88EF2F7F649EF91BACC5D8D206579.pdf",
+      "level": 2,
+      "author": "Sen Ge"
+    },
+    {
+      "title": "An Internet of Things based approach for Smart Home Management",
+      "type": "Paper",
+      "url": "https://rebicte.org/index.php/rebicte/article/download/150/141",
+      "level": 2,
+      "author": "Francesco Colace"
+    },
+    {
+      "title": "A Study for Development of Digital Contents Management Systems Based on Smart Home",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sustainability/sustainability-14-05524/article_deploy/sustainability-14-05524.pdf?version=1651740864",
+      "level": 2,
+      "author": "Byeongtae Ahn"
+    },
+    {
+      "title": "IoT Based Smart Home and Plant Watering System",
+      "type": "Paper",
+      "url": "https://ijsrset.com/IJSRSET229130",
+      "level": 2,
+      "author": "Prof . Pravin M. Tambe"
+    },
+    {
+      "title": "Secure smart home automation and monitoring system using internet of things",
+      "type": "Paper",
+      "url": "https://ijeecs.iaescore.com/index.php/IJEECS/article/download/28335/16707",
+      "level": 2,
+      "author": "Mohamed Khudhair Al-Gburi"
+    },
+    {
+      "title": "Investigation of Smart Home Energy Management System for Demand Response Application",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2021.772027/pdf",
+      "level": 2,
+      "author": "Yunlong Ma"
+    },
+    {
+      "title": "Livestream #3 MQTT Basics and Automation Troubleshooting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G1e0n-7p28A",
+      "author": "ResinChem Tech"
+    },
+    {
+      "title": "How to Install MQTT for Home Assistant and Connect Your First Device in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lHdtCQNudv4",
+      "author": "Byte of Geek"
+    },
+    {
+      "title": "Advanced Smart Home Automation Solutions with Home Assistant | 8. Exploring the MQTT Ecosystem",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EKwymNK8hls",
+      "author": "Code in Action"
+    },
+    {
+      "title": "Build an MQTT Dashboard on iPhone to Monitor and Control a Greenhouse | Routix Dash",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s3Zfsr4dVSw",
+      "author": "Routix Dash - MQTT, JSON API, WebSocket & Modbus"
+    },
+    {
+      "title": "Home Assistant MQTT Explained: Full Setup, How It Works & Live Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aJJj8YxK0QA",
+      "author": "Lazy Tech Geek"
+    },
+    {
+      "title": "Build a DIY ESP32 LoRa Gateway to MQTT & Flask | RYLR998 & DHT11",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RFSa_13i4xE",
+      "author": "IoT Bhai"
+    },
+    {
+      "title": "Lesson 11: Potentiometer & MQTT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fscFQVryskI",
+      "author": "OSOYOO"
+    },
+    {
+      "title": "449 OpenMQTTGateway Connects Many Things to Your Home Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_gdXR1uklaY",
+      "author": "Andreas Spiess"
+    },
+    {
+      "title": "Using Servo Motors in ESPHome and Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1f2tuS_PxIE",
+      "author": "3ATIVE VFX"
+    },
+    {
+      "title": "Building a Smart Home with MQTT: Two-Way Communication using Home Assistant and ESP32 (Part. 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W0E-juQZDEY",
+      "author": "That Project"
+    },
+    {
+      "title": "Connecting Victron to Home Assistant using MQTT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xppw_gIaKNk",
+      "author": "Melon Monkey Garage"
+    },
+    {
+      "title": "ESP32 Keycloak Authentication with MQTT & OAuth2 (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aR_XYwop1iQ",
+      "author": "IOT Station"
+    },
+    {
+      "title": "How to Use Advantech WISE-4060 with MQTT and Node-RED | Step-by-Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dMPjQpA3SYk",
+      "author": "Skillion Academy"
+    },
+    {
+      "title": "Node-RED vs MQTT Explorer | Build Your Own Inspector",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=slzp2kBLiF4",
+      "author": "Csongor Varga"
+    },
+    {
+      "title": "Simple ESP32 IoT Sensor Node Tutorial: WiFi Enabled MQTT Sensor Data Node",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x5A5S0hoyJ0",
+      "author": "Learn Embedded Systems"
+    },
+    {
+      "title": "Super Simple ESPNow to Wi-Fi / MQTT Gateway & Why I Use Two ESP8266s",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AqpCiIf_XJM",
+      "author": "MrDIY"
+    },
+    {
+      "title": "🚀 ScanLabs iot MQTT Panel Layout Builder: Create Custom BMS Dashboards in Minutes | PART 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l8NB_Wk8uVw",
+      "author": "ScanLabs Engineering"
+    },
+    {
+      "title": "ESP32 Soil Moisture Sensor + MQTT + Home Assistant Dashboard Full Setup Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tmUptv8wHMo",
+      "author": "Evan HomeLab"
+    },
+    {
+      "title": "Getting Started with ESPHome on ESP32",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vZFC3IDGrS0",
+      "author": "ILoveBacteria"
+    },
+    {
+      "title": "Exploring MQTT Protocol: Intercepting Webcam Streams | AoC2022 DAY21",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3zxESiuPqnk",
+      "author": "fdvmlab"
+    },
+    {
+      "title": "How to Publish DHT11 Sensor Data from NodeMCU to Mosquitto MQTT Broker over LAN | NodeMCU | MQTT |",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5rHWeV0dwxo",
+      "author": "Fusion Automate"
+    },
+    {
+      "title": "how to use ESPHome on Windows PC without home assistant & raspberry pi",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BX6tDsux_X4",
+      "author": "KinCony IoT"
+    },
+    {
+      "title": "Getting Started with ESP32 & MQTT: The Complete Beginner's Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OAoM5IV393o",
+      "author": "IoT Bhai"
+    },
+    {
+      "title": "Tutorial - Multi-sensor setups for ESP32 & Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M3YetBHXsaU",
+      "author": "Byte My Bits"
+    },
+    {
+      "title": "How to use ESPHome without Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a3iay-g1AsI",
+      "author": "Csongor Varga"
+    },
+    {
+      "title": "ESP32 MQTT Tutorial: Publish & Subscribe to Topics Using ESP-IDF",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jCzsN81Gvo0",
+      "author": "ControllersTech"
+    },
+    {
+      "title": "ESP32 and Home Assistant MQTT Setup in 10 Minutes! [Lesson #3]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LvweY-6NV6A",
+      "author": "Built 4 Home Assistant"
+    },
+    {
+      "title": "You can make your own Zigbee devices! DIY Zigbee How To",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GOFw5GytG5E",
+      "author": "TechteamGB"
+    },
+    {
+      "title": "Home Assistant MQTT Install and Setup - A Beginner's Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dqTn-Gk4Qeo",
+      "author": "Everything Smart Home"
+    },
+    {
+      "title": "Sonoff NSPanel ESPHome Custom UI MQTT control HOWTO Part 2: Nextion Editor, Understanding, Flashing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5ghKIqYd_Bc",
+      "author": "Cables & Coffee"
+    },
+    {
+      "title": "How to Control Sonoff OpenEdge Devices via Local MQTT & RPC",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lnaCoZ_iRWw",
+      "author": "Csongor Varga"
+    },
+    {
+      "title": "The Zigbee2MQTT Setup Guide I WISH I Had When I Started...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ibi5rX2ZcVs",
+      "author": "Tom's Smart Home"
+    },
+    {
+      "title": "Zigbee + Home Assistant: Ultimate Beginner's Guide (2024)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fHq2Bzrsnr8",
+      "author": "digiblur DIY"
+    },
+    {
+      "title": "ESP32 embedded Rust setup explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dxgufYRcNDg",
+      "author": "The Rusty Bits"
+    },
+    {
+      "title": "MQTT with ESP32 and DHT22 using Wokwi | Display on Node-Red Dashboard",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fbQRF_IKuo4",
+      "author": "IoT Frontier"
+    },
+    {
+      "title": "MQTT Explained: Basics, Components, Working, Methods, Advantages, and Applications",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OD2pxBN-MyI",
+      "author": "Engineering Funda"
+    },
+    {
+      "title": "How to Use Multiple Zigbee2MQTT Coordinators (Full Setup + Device Migration Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xvVvBKk9dN4",
+      "author": "Lazy Tech Geek"
+    },
+    {
+      "title": "AI Magic Wand with TensorFlow Lite for Microcontrollers and Arduino | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/magicwand",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Build a Matter device | Google Home Developers",
+      "type": "Course",
+      "url": "https://developers.home.google.com/codelabs/matter-device",
+      "author": "Google Home",
+      "level": 3
+    },
+    {
+      "title": "Build a Matter virtual device | Google Home Developers",
+      "type": "Course",
+      "url": "https://developers.home.google.com/codelabs/matter-device-virtual",
+      "author": "Google Home",
+      "level": 3
+    },
+    {
+      "title": "Build a mobile app using the Home APIs on Android | Home APIs - Android | Google Home Developers",
+      "type": "Course",
+      "url": "https://developers.home.google.com/codelabs/home-apis-android-build-mobile-app",
+      "author": "Google Home",
+      "level": 3
+    },
+    {
+      "title": "Build and deploy a custom object detection model with TensorFlow Lite (Android) | Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/codelabs/tflite-object-detection-android",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "edge-ai-tinyml/camera-image-classification-esp32.mdx at main · SiliconWit/edge-ai-tinyml",
+      "type": "Course",
+      "url": "https://github.com/SiliconWit/edge-ai-tinyml/blob/main/camera-image-classification-esp32.mdx",
+      "author": "SiliconWit",
+      "level": 3
+    },
+    {
+      "title": "edgeimpulse/example-ming-stack: MING stack with Edge Impulse running on Docker for Arduino UNO Q",
+      "type": "Repo",
+      "url": "https://github.com/edgeimpulse/ei-ming-stack-example",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "edgeimpulse/workshop-arduino-tinyml-roshambo",
+      "type": "Repo",
+      "url": "https://github.com/edgeimpulse/workshop-arduino-tinyml-roshambo",
+      "author": "Edge Impulse",
+      "level": 2
+    },
+    {
+      "title": "Image classification - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/image-classification",
+      "author": "Edge Impulse",
+      "level": 2
+    },
+    {
+      "title": "Make a smart webcam in JavaScript with a TensorFlow.js pre-trained Machine Learning model | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/tensorflowjs-object-detection",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Matter Scenes Quick Start Guide | Matter Application Development | Silicon Labs Matter | v2.8.0 | Silicon Labs",
+      "type": "Course",
+      "url": "https://docs.silabs.com/matter/2.8.0/matter-application-development/matter-scenes-quick-start-guide",
+      "author": "Silicon Labs",
+      "level": 3
+    },
+    {
+      "title": "Object detection with bounding boxes - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/object-detection-bounding-boxes",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "Recognize text and facial features with ML Kit: Android | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/mlkit-android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "ShawnHymel/openmv-lego-brick-finder",
+      "type": "Repo",
+      "url": "https://github.com/ShawnHymel/openmv-lego-brick-finder",
+      "author": "Shawn Hymel",
+      "level": 2
+    },
+    {
+      "title": "Visual anomaly detection - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/visual-anomaly-detection",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "wiki-documents/sites/en/docs/Sensor/SeeedStudio_XIAO/SeeedStudio_XIAO_ESP32S3/Application/Edgeimpulse/Image_classification_project.md at docusaurus-version · Seeed-Studio/wiki-documents",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Studio/wiki-documents/blob/docusaurus-version/sites/en/docs/Sensor/SeeedStudio_XIAO/SeeedStudio_XIAO_ESP32S3/Application/Edgeimpulse/Image_classification_project.md",
+      "author": "Seeed Studio",
+      "level": 2
+    },
+    {
+      "title": "Abhislit/ESP32-CAM-TinyML-Image-Classification---Fruits-vs-Veggies",
+      "type": "Repo",
+      "url": "https://github.com/Abhislit/ESP32-CAM-TinyML-Image-Classification---Fruits-vs-Veggies",
+      "author": "Abhislit",
+      "level": 2
+    },
+    {
+      "title": "apicov/esp32s3_cam_mqtt",
+      "type": "Repo",
+      "url": "https://github.com/apicov/esp32s3_cam_mqtt",
+      "author": "Apicov",
+      "level": 2
+    },
+    {
+      "title": "soham-2020/Edge-Visual-Inspection-ESP32",
+      "type": "Repo",
+      "url": "https://github.com/soham-2020/Edge-Visual-Inspection-ESP32",
+      "author": "Soham Vashistha",
+      "level": 3
+    },
+    {
+      "title": "Build a handwritten digit classifier Android app with MediaPipe Tasks | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/mp-digit-classifier-android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Object detection with centroids - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/object-detection-centroids",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "Build an Android App for Matter | Google Home Developers",
+      "type": "Course",
+      "url": "https://developers.home.google.com/codelabs/matter-sample-app",
+      "author": "Google Home",
+      "level": 3
+    },
+    {
+      "title": "Motion recognition with anomaly detection - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/motion-recognition",
+      "author": "Edge Impulse",
+      "level": 2
+    },
+    {
+      "title": "Keyword spotting - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/keyword-spotting",
+      "author": "Edge Impulse",
+      "level": 2
+    },
+    {
+      "title": "Sound recognition - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/sound-recognition",
+      "author": "Edge Impulse",
+      "level": 2
+    },
+    {
+      "title": "Visual regression - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/visual-regression",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "Coral Edge TPU with MQTT on a Raspberry Pi | ConnectMQ",
+      "type": "Course",
+      "url": "https://connectmq.com/blog/coral-edge-tpu/",
+      "author": "ConnectMQ",
+      "level": 3
+    },
+    {
+      "title": "tinyML/README.md at master · wxarm/tinyML",
+      "type": "Course",
+      "url": "https://github.com/wxarm/tinyML/blob/master/README.md",
+      "author": "Arm / wxarm",
+      "level": 3
+    },
+    {
+      "title": "Overview | Running TensorFlow Lite Object Recognition on the Raspberry Pi 4 or Pi 5 | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/running-tensorflow-lite-on-the-raspberry-pi-4?view=all",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "Home Assistant | Zigbee2MQTT",
+      "type": "Docs",
+      "url": "https://www.zigbee2mqtt.io/guide/usage/integrations/home_assistant.html",
+      "author": "Zigbee2MQTT",
+      "level": 2
+    },
+    {
+      "title": "Enable local fulfillment for Cloud-to-cloud integrations | Google Home Developers",
+      "type": "Course",
+      "url": "https://developers.home.google.com/codelabs/smarthome-local",
+      "author": "Google Home",
+      "level": 3
+    },
+    {
+      "title": "How to deploy YOLO11n - - - ESP-DL User Guide latest documentation",
+      "type": "Course",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_deploy_yolo11n.html",
+      "author": "Espressif",
+      "level": 3
+    },
+    {
+      "title": "Overview | Raspberry Pi + Teachable Machine = Teachable Pi | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/teachable-machine-raspberry-pi-tensorflow-camera?view=all",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "How to deploy YOLO11n-pose - - - ESP-DL User Guide latest documentation",
+      "type": "Course",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_deploy_yolo11n-pose.html",
+      "author": "Espressif",
+      "level": 3
+    },
+    {
+      "title": "Overview | CircuitPython OctoPrint Controller and Monitor | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/circuitpython-octoprint-controller-and-monitor?view=all",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "expert-projects/readme/prototype-and-concept-projects/getting-started-openmv-rt1062.md at main · edgeimpulse/expert-projects",
+      "type": "Course",
+      "url": "https://github.com/edgeimpulse/expert-projects/blob/main/readme/prototype-and-concept-projects/getting-started-openmv-rt1062.md",
+      "author": "Edge Impulse / Roni Bandini",
+      "level": 2
+    },
+    {
+      "title": "7.3. Hello BlazeFace - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/ml/foundations/hello-blazeface.html",
+      "author": "OpenMV",
+      "level": 2
+    },
+    {
+      "title": "Support new devices | Zigbee2MQTT",
+      "type": "Docs",
+      "url": "https://www.zigbee2mqtt.io/advanced/support-new-devices/01_support_new_devices.html",
+      "author": "Zigbee2MQTT",
+      "level": 2
+    },
+    {
+      "title": "How to deploy MobileNetV2 -  -  — ESP-DL User Guide latest documentation",
+      "type": "Course",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_deploy_mobilenetv2.html",
+      "author": "Espressif",
+      "level": 3
+    },
+    {
+      "title": "Networking with the wifi module | Networking in CircuitPython | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/networking-in-circuitpython/networking-with-the-wifi-module",
+      "author": "Adafruit",
+      "level": 1
+    },
+    {
+      "title": "GitHub - SairamKotekar/Embedded-TinyML-Object-Detection · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/SairamKotekar/Embedded-TinyML-Object-Detection",
+      "author": "Sairam Kotekar",
+      "level": 3
+    },
+    {
+      "title": "Getting started | Zigbee2MQTT",
+      "type": "Course",
+      "url": "https://www.zigbee2mqtt.io/guide/getting-started/",
+      "author": "Zigbee2MQTT",
+      "level": 2
+    },
+    {
+      "title": "MQTT TCP Example -  -  — ESP-Techpedia latest documentation",
+      "type": "Course",
+      "url": "https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/get-started/case-study/protocols-examples/mqtt-examples/mqtt-tcp-example.html",
+      "author": "Espressif",
+      "level": 2
+    },
+    {
+      "title": "Getting Started on Adafruit IO | MQTT, Adafruit IO & You! | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/mqtt-adafruit-io-and-you/getting-started-on-adafruit-io",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "Image Recognition with TinyML, Nano 33 BLE and OV7670 - Hackster.io",
+      "type": "Article",
+      "url": "https://www.hackster.io/umpheki/image-recognition-with-tinyml-nano-33-ble-and-ov7670-084b2a",
+      "author": "Hackster / Umpheki",
+      "level": 2
+    },
+    {
+      "title": "5.25. Finding blobs - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/finding/blobs.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.28. QR codes and AprilTags - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/decoding/qr-apriltag.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "2. Developing with ESP Zigbee SDK - ESP32 -  — ESP Zigbee SDK latest documentation",
+      "type": "Docs",
+      "url": "https://docs.espressif.com/projects/esp-zigbee-sdk/en/latest/esp32/developing.html",
+      "author": "Espressif",
+      "level": 3
+    },
+    {
+      "title": "7.14. YOLOv8 walkthrough - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/ml/postprocessing/yolov8-walkthrough.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "Binding | Zigbee2MQTT",
+      "type": "Docs",
+      "url": "https://www.zigbee2mqtt.io/guide/usage/binding.html",
+      "author": "Zigbee2MQTT",
+      "level": 2
+    },
+    {
+      "title": "5.11. Frame differencing - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/pixel-math/frame-differencing.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.14. Gaussian smoothing and edges - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/filters/gaussian-and-edges.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.15. Morphological operations - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/filters/morphology.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.20. Regression and similarity - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/analysis/regression-and-similarity.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.22. Lens and perspective correction - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/transforms/lens-and-perspective.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.23. Perspective correction - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/transforms/perspective-correction.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.30. Template matching - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/matching/template-and-similarity.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.31. Displacement matching - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/matching/displacement-and-keypoints.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "How to quantize model -  -  — ESP-DL User Guide latest documentation",
+      "type": "Docs",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_quantize_model.html",
+      "author": "Espressif",
+      "level": 3
+    },
+    {
+      "title": "How to load & test & profile model -  -  — ESP-DL User Guide latest documentation",
+      "type": "Docs",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_load_test_profile_model.html",
+      "author": "Espressif",
+      "level": 3
+    }
+  ]
+}

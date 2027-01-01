@@ -1,0 +1,2160 @@
+{
+  "skill": "Motion Principles & After Effects",
+  "resources": [
+    {
+      "title": "3D Logo Animation Tutorial in After Effects | No Plugins | 3D Intro Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AncnuhGuzvE",
+      "level": 1
+    },
+    {
+      "title": "After Effects: The Ultimate Guide for Beginners | 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5_EUK_k2q5A",
+      "level": 1
+    },
+    {
+      "title": "Learn After Effects in 10 Minutes! Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hb2bbfiNBXA",
+      "level": 1
+    },
+    {
+      "title": "GPT-6.3 Astra: How to Turn It Into a Motion Studio (Full Course)",
+      "type": "X",
+      "url": "https://x.com/slash1sol/status/2132187700958572639",
+      "level": 1
+    },
+    {
+      "title": "The #1 Animation Principle (How To In-Between)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6UXjRCORV44",
+      "level": 1
+    },
+    {
+      "title": "Timing and trimming",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/timing",
+      "level": 1
+    },
+    {
+      "title": "How To ACTUALLY Learn After Effects In 2026 (From Zero)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6CGtpZj5sLQ",
+      "level": 1
+    },
+    {
+      "title": "Motion Graphics & VFX Full Course for Beginners (14 Hours) | Adobe After Effects 2026 | Hindi/Urdu",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-jfake3csI0",
+      "level": 1
+    },
+    {
+      "title": "After Effects Tutorial for Beginners | Complete After Effects Course 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x7bYJrROWdo",
+      "level": 1
+    },
+    {
+      "title": "Trendy Logo Animation in After Effects - After Effects Tutorial - Simple Logo Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Eb9gH2wLa2k",
+      "level": 1
+    },
+    {
+      "title": "Learn EVERYTHING about After Effects | TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sbnh8-T2wn4",
+      "level": 1
+    },
+    {
+      "title": "Motion Graphics for BEGINNERS (After Effects Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5tQ0hf2SCeo",
+      "level": 1
+    },
+    {
+      "title": "After Effects for Beginners | FREE Mega Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PWvPbGWVRrU",
+      "level": 1
+    },
+    {
+      "title": "How To Use After Effects: Beginner to Pro Full 2025 Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FgIovTjK59o",
+      "level": 1
+    },
+    {
+      "title": "after effects for beginners // basic transitions, effects, and layout introduction",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CxNKGrg_Ru8",
+      "level": 1
+    },
+    {
+      "title": "Learn After Effects : Beginners Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mjBb6ZqNuD0",
+      "level": 1
+    },
+    {
+      "title": "How to Animate in After Effects | FREE COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XNhxpOT8FMg",
+      "level": 1
+    },
+    {
+      "title": "Complete Intro to Motion Design | FULL AFTER EFFECTS COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ROw_Xnmg2W4",
+      "level": 1
+    },
+    {
+      "title": "After Effects Tutorial for Beginners 2025 | Everything Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZLy41RRjmzI",
+      "level": 1
+    },
+    {
+      "title": "Import from After Effects",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/after-effects",
+      "level": 1
+    },
+    {
+      "title": "Easing",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/easing",
+      "level": 1
+    },
+    {
+      "title": "Timings",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transitions/timings",
+      "level": 1
+    },
+    {
+      "title": "Custom timings",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transitions/timings/custom",
+      "level": 1
+    },
+    {
+      "title": "Edit timing on the timeline",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/studio/timeline",
+      "level": 1
+    },
+    {
+      "title": "Interpolation (Easing)",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/animate-mode/interpolation-easing",
+      "level": 1
+    },
+    {
+      "title": "Stroke Logo Animation in After Effects - After Effects Tutorial (Simple Logo animation)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r0OTQCvD92Y",
+      "level": 1
+    },
+    {
+      "title": "Kinetic Typography In After Effects - After Effects Tutorial - No Plugins",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kD73GVXwLXg",
+      "level": 1
+    },
+    {
+      "title": "Mastering The Mograph Edit Style (Easy) | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XLOwAihsftE",
+      "level": 1
+    },
+    {
+      "title": "Learn After Effects in 16 Minutes | Complete Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4oNTuPmhgx0",
+      "level": 1
+    },
+    {
+      "title": "After Effects For Beginners 2025 | Everything You NEED to KNOW!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rNJMh4lHxp4",
+      "level": 1
+    },
+    {
+      "title": "The ULTIMATE Beginner Guide || After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9EjN8c6u-xo",
+      "level": 1
+    },
+    {
+      "title": "ae tips & tricks I wish I knew as a beginner || after effects tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iDf1Vo5AVcM",
+      "level": 1
+    },
+    {
+      "title": "After Effects for Beginners | A Free Masterclass",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m5GIbXbxn1o",
+      "level": 1
+    },
+    {
+      "title": "After Effects Full Course 2026 Complete Beginner to Professional Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_pEytmviot4",
+      "level": 1
+    },
+    {
+      "title": "Learn Apple Style Motion Graphics in 20 minutes | After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cpQzSKuEAkM",
+      "level": 1
+    },
+    {
+      "title": "Stunning 3D Glass UI Explainer with Interactive Text - After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qobkYjVL8Og",
+      "level": 1
+    },
+    {
+      "title": "How To Animate Infographics Like VOX (After Effects Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nHh0NRo8G2U",
+      "level": 1
+    },
+    {
+      "title": "After Effects Beginners Tutorial 2025: Animate like a PRO for FREE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b0mFBoZIyfI",
+      "level": 1
+    },
+    {
+      "title": "The 12 Principles of Animation Explained — The Most Important Rules for Animating",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tYc1yUt0IeA",
+      "level": 1
+    },
+    {
+      "title": "Minimal Circle Motion Graphics Text Animation in After Effects - After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HPWzLpHdBJg",
+      "level": 1
+    },
+    {
+      "title": "Day 1 - Master After Effects in 7 days [Full Course]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RiIFl8NB8Ck",
+      "level": 1
+    },
+    {
+      "title": "How To Make Map Animation Like Netflix Documentaries in After Effects (NO PLUGINS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JRCCTbBR2tI",
+      "level": 1
+    },
+    {
+      "title": "12 Principles of Animation (Official Full Series)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uDqjIdI4bF4",
+      "level": 1
+    },
+    {
+      "title": "Make Modern Logo Animation in After Effects - After Effects Tutorial - No Plugins Required",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Int2_IKbdA0",
+      "level": 1
+    },
+    {
+      "title": "How to make Tik Tok edits | Ultimate After Effects Beginner Tutorial | Without Plugins!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nbQwumRH1Tg",
+      "level": 1
+    },
+    {
+      "title": "Beginner Motion Graphics in After Effects Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d8E4UEVdkXM",
+      "level": 1
+    },
+    {
+      "title": "How To Master Saas Explainer – Full After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u302hpxNDFs",
+      "level": 1
+    },
+    {
+      "title": "Energetic Logo Animation in After Effects | No Plugins | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=epLByUP1hm8",
+      "level": 1
+    },
+    {
+      "title": "how to use after effects for beginners | getting familiar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h3B5_XIctMU",
+      "level": 1
+    },
+    {
+      "title": "HOW TO: Make A Tuff TikTok Edit I After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NQJgTkFQQys",
+      "level": 1
+    },
+    {
+      "title": "To kick off your creativity, here are some Nano Banana 2 prompts to try out.",
+      "type": "X",
+      "url": "https://x.com/GoogleAI/status/2027094912357761319",
+      "level": 1
+    },
+    {
+      "title": "The 12 Principles of Animation EXPLAINED | DrawlikeaSir",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C7M75FSwOsg",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Motion Identity | Branding. Done.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZYto_7cnBoU",
+      "level": 1
+    },
+    {
+      "title": "A Love Letter to The 12 Principles of Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V7rlHwHoz6s",
+      "level": 1
+    },
+    {
+      "title": "The Principles of Motion Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0N0NHlvMEWs",
+      "level": 1
+    },
+    {
+      "title": "The Illusion of Life | Principle of Animation | 12 Basic Principle of Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yiGY0qiy8fY",
+      "level": 1
+    },
+    {
+      "title": "The Principles of Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wtJeoPAGbfY",
+      "level": 1
+    },
+    {
+      "title": "Yutaka Nakamura's 12 action animation principles",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p8scn9zyvJA",
+      "level": 1
+    },
+    {
+      "title": "12 Principles of Animation Flipbook Set by Flipboku",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MyfNNdtcIZQ",
+      "level": 1
+    },
+    {
+      "title": "12 Animation Principles You Need To Know",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vwk5UA927Ok",
+      "level": 1
+    },
+    {
+      "title": "The principles of animation in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QqBxR1QuemQ",
+      "level": 1
+    },
+    {
+      "title": "12 principles of animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GcryIdriSe4",
+      "level": 1
+    },
+    {
+      "title": "They Turned a Pile of Gems Into a Dream Floor Made with Seedance 2.0 Prompt: Vertical 9:16 video, fast-motion timelapse style in a bright em",
+      "type": "X",
+      "url": "https://x.com/Rajrana12476547/status/2117570244390629582",
+      "level": 1
+    },
+    {
+      "title": "The 12 Principles of Animation with Emanuele Colombo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EqMi1AzbFqs",
+      "level": 1
+    },
+    {
+      "title": "The 12 Principles Of Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f0cZfw3XrG8",
+      "level": 1
+    },
+    {
+      "title": "Disney's 12 Principles of Animation [Full Series]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uXHnudwQde0",
+      "level": 1
+    },
+    {
+      "title": "12 Principles of Animation Compilation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pDVfNf5GvPg",
+      "level": 1
+    },
+    {
+      "title": "School stuff - 12 principles of animation ((quick update on the description))",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E4NfITYV8B4",
+      "level": 1
+    },
+    {
+      "title": "12 Principles of animation, Stopmotion Basics #3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VtE87CNs-O0",
+      "level": 1
+    },
+    {
+      "title": "12 principle of animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fLe5qoTP97U",
+      "level": 1
+    },
+    {
+      "title": "ARCS - The 12 Principles of Animation in Games",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lOzgxMgAnxQ",
+      "level": 1
+    },
+    {
+      "title": "10 Motion Design Principles Every Animator Needs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cz-GcIITNrs",
+      "level": 1
+    },
+    {
+      "title": "10 principles of motion design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MepJ8aFDK5k",
+      "level": 1
+    },
+    {
+      "title": "Animate Like Disney! Animation Principles in Blender 3D",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gkNBvquaBFM",
+      "level": 1
+    },
+    {
+      "title": "Disney's 12 Principles of Animation for AI Videos (Do This First)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A0LZFKOxC_c",
+      "level": 1
+    },
+    {
+      "title": "a vid on the 12 principles of animation for fun (and college)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dhjPUXzYbIk",
+      "level": 1
+    },
+    {
+      "title": "Principles of Motion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0aO3yrhjcIU",
+      "level": 1
+    },
+    {
+      "title": "12 principles of animation with examples | Motionplex",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2p77nNWq3oU",
+      "level": 1
+    },
+    {
+      "title": "The 12 Principles of Animation – Made Simple",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=75nDBBd6BYI",
+      "level": 1
+    },
+    {
+      "title": "12 Principles of Animation: All 12 principles",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bTb8EcfGGaQ",
+      "level": 1
+    },
+    {
+      "title": "These 15 GitHub repos turn your Opus 5.5 into 𝗮𝗻 𝗲𝗻𝘁𝗶𝗿𝗲 𝗺𝗼𝘁𝗶𝗼𝗻 𝘀𝘁𝘂𝗱𝗶𝗼.",
+      "type": "X",
+      "url": "https://x.com/Voxyz_ai/status/2108905392776360333",
+      "level": 1
+    },
+    {
+      "title": "Product launch video: what it is and how to make one with AI",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/guides/product-launch-video",
+      "level": 1
+    },
+    {
+      "title": "UDC: An Animated Conference Poster",
+      "type": "X",
+      "url": "https://x.com/johncodunayo/status/2105270766996701686",
+      "level": 1
+    },
+    {
+      "title": "A character-led Pocketsflow product explainer",
+      "type": "X",
+      "url": "https://x.com/achxvi/status/2103918792845963545",
+      "level": 1
+    },
+    {
+      "title": "A Fully Coded Launch Film for a Fictional Calendar App",
+      "type": "X",
+      "url": "https://x.com/LexnLin/status/2104148233106723099",
+      "level": 1
+    },
+    {
+      "title": "ClimbX Motion with Marks and Information Cards",
+      "type": "X",
+      "url": "https://x.com/DanielSmidstrup/status/2104013515623170390",
+      "level": 1
+    },
+    {
+      "title": "Claude Makes Its Own Typographic Ad",
+      "type": "X",
+      "url": "https://x.com/LexnLin/status/2106101651010449796",
+      "level": 1
+    },
+    {
+      "title": "Personal website redesign trailer",
+      "type": "X",
+      "url": "https://x.com/trq212/status/2102477340920152162",
+      "level": 1
+    },
+    {
+      "title": "Model-Built Launch Film",
+      "type": "X",
+      "url": "https://x.com/athrix_codes/status/2096209514248958161",
+      "level": 1
+    },
+    {
+      "title": "Monke: from prompt box to full-page reveal",
+      "type": "X",
+      "url": "https://x.com/notdwd/status/2104138101102621133",
+      "level": 1
+    },
+    {
+      "title": "Inbox Zero: a code-based product-video workflow",
+      "type": "X",
+      "url": "https://x.com/elie2222/status/2107186094777434454",
+      "level": 1
+    },
+    {
+      "title": "A Cartoon-Branded Payment App Ad",
+      "type": "X",
+      "url": "https://x.com/gonahmias/status/2102893439159251247",
+      "level": 1
+    },
+    {
+      "title": "A Conversational Motion Launch for Mtioon",
+      "type": "X",
+      "url": "https://x.com/javiiarchive/status/2103897550449516644",
+      "level": 1
+    },
+    {
+      "title": "Dimensional Type Cards for Mobile App Updates",
+      "type": "X",
+      "url": "https://x.com/SebastianRoehl/status/2103912457836323096",
+      "level": 1
+    },
+    {
+      "title": "Best product launch video you will see in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N-WftcsNjPA",
+      "level": 1
+    },
+    {
+      "title": "How to Make a LYRIC VIDEO (For Beginners) | Make Your Own FREE Lyric Videos! (VideoPad Edition)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BGH10OzCslU",
+      "level": 1
+    },
+    {
+      "title": "Liquid Apple Logo Animation | Procreate Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vhqCiCS4dJM",
+      "level": 1
+    },
+    {
+      "title": "Make a music video or lyric video",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/guides/music-to-video",
+      "level": 1
+    },
+    {
+      "title": "Build a beautiful personal blog",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/templates-personal-blog",
+      "level": 1
+    },
+    {
+      "title": "How to make CCL (Color Coded Lyrics)? || special for 10k subscribers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xlVDMwCyRIg",
+      "level": 1
+    },
+    {
+      "title": "How to Make a LYRIC VIDEO in 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z8AJu7eoBi4",
+      "level": 1
+    },
+    {
+      "title": "Typography Motion Graphics Animation in After Effects - After Effects Tutorial | Kinetic Typography",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UahA-6QYfC0",
+      "level": 1
+    },
+    {
+      "title": "How To Create a Lyric Video Like A Pro (The Easiest Way)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dp85NmrfuAI",
+      "level": 1
+    },
+    {
+      "title": "Easy Typography Tutorial: Reveal Text Animation in Adobe After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FQcp1tKf2qY",
+      "level": 1
+    },
+    {
+      "title": "Typography Motion Graphics Animation in After Effects - After Effects Tutorial Kinetic Typography #4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4vLwhXY0ZRw",
+      "level": 1
+    },
+    {
+      "title": "How to Make Kinetic Warp Text Animation in After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IvTXbHLtod4",
+      "level": 1
+    },
+    {
+      "title": "Clean Glossy Logo Animation Tutorial in After Effects | No plugins | Modern Logo Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DNOtzTNpKPM",
+      "level": 1
+    },
+    {
+      "title": "How to Make LYRIC VIDEO with CANVA (Easy Canva Lyric Video Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t375rLZldvI",
+      "level": 1
+    },
+    {
+      "title": "How to Make a LYRIC VIDEO in 5 Minutes (FREE KIT)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z_31LHAV68U",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Lyric Video | LYRIC GENERATOR",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GAAZtHL0QI0",
+      "level": 1
+    },
+    {
+      "title": "Lyrics Kinetic Typography Animation in After Effects - After Effects Tutorial | Motion Graphics Text",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cumF26fTp2E",
+      "level": 1
+    },
+    {
+      "title": "How to Stretch Kinetic Typography with Slit Scan Effect | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c13_lUSzX2I",
+      "level": 1
+    },
+    {
+      "title": "Kinetic Typography Motion Posters | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u4Y84MBFM-Q",
+      "level": 1
+    },
+    {
+      "title": "Typography Motion Graphics Animation in After Effects - After Effects Tutorial Kinetic Typography #3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uAp5qNvF1MU",
+      "level": 1
+    },
+    {
+      "title": "The Easiest Way to Make a Lyric Video in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nwjUa3NtM6w",
+      "level": 1
+    },
+    {
+      "title": "Music Film About Functional Emotions",
+      "type": "X",
+      "url": "https://x.com/eudaemonea/status/2102610626321490404",
+      "level": 1
+    },
+    {
+      "title": "How to make a Typography Edit in CAPCUT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T0GAkQPAmVI",
+      "level": 1
+    },
+    {
+      "title": "Liquid Apple Logo Animation THE EASY WAY | Procreate Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rCGmmRMtF8I",
+      "level": 1
+    },
+    {
+      "title": "Kinetic typography animation | After Effects tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2HUXsUbx_SU",
+      "level": 1
+    },
+    {
+      "title": "CapCut's Auto Lyrics Trick Adds Lyrics to Any Song Instantly! | CapCut Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WOtZuDmL-Ks",
+      "level": 1
+    },
+    {
+      "title": "How to make CCL (Color Coded Lyrics)? Special for 1K subscribers II Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6f8Qkv42204",
+      "level": 1
+    },
+    {
+      "title": "How to Animate Text in After Effects | Kinetic Typography",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lzQwR5Gaz1A",
+      "level": 1
+    },
+    {
+      "title": "Piano composition and JavaScript animation",
+      "type": "X",
+      "url": "https://x.com/kevin_t_ngo/status/2103482164193165711",
+      "level": 1
+    },
+    {
+      "title": "New Kinetic Typography v.1 | After Effect tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oH-WvVDjCCs",
+      "level": 1
+    },
+    {
+      "title": "How To Easily Make A Lyric Video In CapCut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R7jUbHBJAVA",
+      "level": 1
+    },
+    {
+      "title": "Techno remix music video",
+      "type": "X",
+      "url": "https://x.com/qiqing/status/2104241160487338005",
+      "level": 1
+    },
+    {
+      "title": "Simple kinetic Typography Technique - Canva Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RIF0PIt3E4M",
+      "level": 1
+    },
+    {
+      "title": "New Kinetic Typography v.2 | After Effect tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Bj_TYvMRCc",
+      "level": 1
+    },
+    {
+      "title": "Create AMAZING Lyric Videos in After Effects with typography!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P502HuM4WF0",
+      "level": 1
+    },
+    {
+      "title": "Kinetic Typography in After Effects Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TjxIdXJBVAA",
+      "level": 1
+    },
+    {
+      "title": "How to Make Better Lyric Videos for FREE in DaVinci Resolve (Step-by-Step Tutorial + Visual Tips)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vS5ALmXADik",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Lyric Video | Motion Graphics and Editing Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IPJtzHiRrnE",
+      "level": 1
+    },
+    {
+      "title": "Give Opus 5.5 a motion design stack, not just a prompt.",
+      "type": "X",
+      "url": "https://x.com/RoundtableSpace/status/2108456177029845346",
+      "level": 1
+    },
+    {
+      "title": "stop generating AI motion slop with Opus 5.6 until you send this list to Claude a f*cking goldmine for turning Claude Opus 5.6 into a 3D mot",
+      "type": "X",
+      "url": "https://x.com/m4lkxx/status/2135348516251750696",
+      "level": 1
+    },
+    {
+      "title": "Make your first video",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/quickstart",
+      "level": 1
+    },
+    {
+      "title": "Video and Audio",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/video-and-audio",
+      "level": 1
+    },
+    {
+      "title": "Render your video",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/render",
+      "level": 1
+    },
+    {
+      "title": "Server-side rendering",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/ssr",
+      "level": 1
+    },
+    {
+      "title": "What is HyperFrames?",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/introduction",
+      "level": 1
+    },
+    {
+      "title": "Install the Studio app",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/studio-app",
+      "level": 1
+    },
+    {
+      "title": "Make your first video in the Studio app",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/studio-app/first-video",
+      "level": 1
+    },
+    {
+      "title": "Make videos with coding agents",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/agents",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/help",
+      "level": 1
+    },
+    {
+      "title": "30 Days of HyperFrames",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/thirty-days",
+      "level": 1
+    },
+    {
+      "title": "HyperFrames FAQ",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/faq",
+      "level": 1
+    },
+    {
+      "title": "Product updates",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/product-updates",
+      "level": 1
+    },
+    {
+      "title": "Inspiration",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/examples",
+      "level": 1
+    },
+    {
+      "title": "What do you want to make?",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/workflows",
+      "level": 1
+    },
+    {
+      "title": "Recreating something you saw",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/prompting/recreating-references",
+      "level": 1
+    },
+    {
+      "title": "Colour, effects, 3D and generated art",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/prompting/color-grading",
+      "level": 1
+    },
+    {
+      "title": "Brand, templates and storyboards",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/prompting/design-systems",
+      "level": 1
+    },
+    {
+      "title": "Ask for a great video",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/prompting/overview",
+      "level": 1
+    },
+    {
+      "title": "Rendering using SSR APIs (Node.js and Bun)",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/ssr-node",
+      "level": 1
+    },
+    {
+      "title": "Distributed rendering",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/distributed-rendering",
+      "level": 1
+    },
+    {
+      "title": "Rendering GIFs",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/render-as-gif",
+      "level": 1
+    },
+    {
+      "title": "Rendering transparent videos",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transparent-videos",
+      "level": 1
+    },
+    {
+      "title": "Render videos programmatically from a dataset",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/dataset-render",
+      "level": 1
+    },
+    {
+      "title": "Audio Sample Rate",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/sample-rate",
+      "level": 1
+    },
+    {
+      "title": "Render all compositions",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/render-all",
+      "level": 1
+    },
+    {
+      "title": "Rendering ProRes",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/prores",
+      "level": 1
+    },
+    {
+      "title": "Could not play video/audio with src",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/media-playback-error",
+      "level": 1
+    },
+    {
+      "title": "Exporting audio",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/audio/exporting",
+      "level": 1
+    },
+    {
+      "title": "Audio Visualization",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/audio/visualization",
+      "level": 1
+    },
+    {
+      "title": "Add voice, music and sound",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/prompting/media-and-audio",
+      "level": 1
+    },
+    {
+      "title": "Text, captions and code on screen",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/prompting/captions-catalog",
+      "level": 1
+    },
+    {
+      "title": "Captions, assets and variables",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/studio/assets-and-blocks",
+      "level": 1
+    },
+    {
+      "title": "Export and slideshows",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/studio/export",
+      "level": 1
+    },
+    {
+      "title": "Mix audio",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/studio/audio-effects",
+      "level": 1
+    },
+    {
+      "title": "Choose a rendering path",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/deploy/overview",
+      "level": 1
+    },
+    {
+      "title": "Cloud rendering",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/deploy/cloud",
+      "level": 1
+    },
+    {
+      "title": "Render templates on Lambda",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/deploy/templates-on-lambda",
+      "level": 1
+    },
+    {
+      "title": "Deterministic Rendering",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/concepts/determinism",
+      "level": 1
+    },
+    {
+      "title": "Export a video",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/studio-app/export",
+      "level": 1
+    },
+    {
+      "title": "Audio effects implementation",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/reference/audio-effects",
+      "level": 1
+    },
+    {
+      "title": "Render from the command line",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/guides/rendering",
+      "level": 1
+    },
+    {
+      "title": "Fix a slow preview or render",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/guides/performance",
+      "level": 1
+    },
+    {
+      "title": "Render a video to MP4",
+      "type": "Docs",
+      "url": "https://hyperframes.heygen.com/guides/export-and-share",
+      "level": 1
+    },
+    {
+      "title": "Exporting Videos & Images",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/exporting/exporting-for-video-and-static-design",
+      "level": 1
+    },
+    {
+      "title": "Exporting for Runtime",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/exporting/exporting-for-runtime",
+      "level": 1
+    },
+    {
+      "title": "Exporting Names",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/exporting/exporting-names",
+      "level": 1
+    },
+    {
+      "title": "Exporting for Backup",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/exporting/exporting-for-backup",
+      "level": 1
+    },
+    {
+      "title": "Audio Events",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/events/audio-events",
+      "level": 1
+    },
+    {
+      "title": "Audio Assets",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/assets/audio",
+      "level": 1
+    },
+    {
+      "title": "stop making AI motion slop with Claude Opus 5.6 until you feed Claude Code this list it's a whole f*cking motion design studio in 20 free re",
+      "type": "X",
+      "url": "https://x.com/elessarxi/status/2136023829239550456",
+      "level": 1
+    },
+    {
+      "title": "Summarize YouTube videos with AI in Google AI Studio",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/youtube-video-summarizer",
+      "level": 1
+    },
+    {
+      "title": "Hyperframes Setup Guide 2026 - Create Videos with Ease! 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uKnJGspGguI",
+      "level": 1
+    },
+    {
+      "title": "20 GitHub repos to turn Claude into a motion-design machine instead of another chatbot you argue with.",
+      "type": "X",
+      "url": "https://x.com/sector_sol/status/2108622166971514888",
+      "level": 1
+    },
+    {
+      "title": "GPT 6.3 Astra vs GPT 6.2 vs Opus 5.5 on video editing.",
+      "type": "X",
+      "url": "https://x.com/motion_so/status/2131491238235025830",
+      "level": 1
+    },
+    {
+      "title": "How to make FREE AI Videos with Claude (and Hyperframes) - Full Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3sEuuAk-lYc",
+      "level": 1
+    },
+    {
+      "title": "HeyGen Hyperframes Tutorial for Beginners: Getting Started (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IDkycf5vfhI",
+      "level": 1
+    },
+    {
+      "title": "Claude Video Editing Just Became Unrecognizable",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Aw3BkmhYu4I",
+      "level": 1
+    },
+    {
+      "title": "Make Unlimited AI Video for Free with Claude! (Full Tutorial with Prompts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FAeVq2SyIaw",
+      "level": 1
+    },
+    {
+      "title": "Full Tutorial: Make Professional Launch Videos for Free with Hyperframes | Bin Liu & Jake Moran",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iqb5Rd6KKr8",
+      "level": 1
+    },
+    {
+      "title": "How to Use Claude AI to Make FREE Videos (Hyperframes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ncpA7rRk2Is",
+      "level": 1
+    },
+    {
+      "title": "Hyperframes + Claude = Insane AI Motion Graphics In Minutes! (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eOhomP4vees",
+      "level": 1
+    },
+    {
+      "title": "HyperFrames - Full Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zsRYYZ0EowE",
+      "level": 1
+    },
+    {
+      "title": "How to Connect HeyGen Hyperframes to Any AI Agent (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4iMWm0aOx8E",
+      "level": 1
+    },
+    {
+      "title": "How to Make Amazing Videos with Claude and HyperFrames | Jake Moran",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MC1g2fHYC88",
+      "level": 1
+    },
+    {
+      "title": "Hyperframes: Edit and Create Videos With AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GBlJEJUlUmg",
+      "level": 1
+    },
+    {
+      "title": "How to Animate UI Designs With AI (No Motion Experience Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7rPa1GvX4Do",
+      "level": 1
+    },
+    {
+      "title": "HyperFrames 101: Beginner's Guide to Understanding the Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mg7Wcrujkqs",
+      "level": 1
+    },
+    {
+      "title": "How to edit like a Pro with Claude + Hyperframes (Prompts included)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cTowY2t3qf4",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT Video Editing with Codex + HyperFrames (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=11teNwXS_Fw",
+      "level": 1
+    },
+    {
+      "title": "Hyperframes Studio Walkthrough: How to Edit Videos with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pV_ZfZ96_tk",
+      "level": 1
+    },
+    {
+      "title": "Claude MOTION is Unreal for Video. Master it in 12 minutes.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Eg08Lr3zqdw",
+      "level": 1
+    },
+    {
+      "title": "Video Ad for AI / SaaS Product | Doks.AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jX4dLxiso6A",
+      "level": 1
+    },
+    {
+      "title": "lanshu-awesome-ai-video-kit",
+      "type": "Repo",
+      "url": "https://github.com/cclank/lanshu-awesome-ai-video-kit",
+      "level": 1
+    },
+    {
+      "title": "awesome-ai-video",
+      "type": "Repo",
+      "url": "https://github.com/zhaotoday/awesome-ai-video",
+      "level": 1
+    },
+    {
+      "title": "Soundza",
+      "type": "Repo",
+      "url": "https://github.com/soundza/soundza-mcp/tree/main/skills/soundza",
+      "level": 1
+    },
+    {
+      "title": "Awesome Stock Resources",
+      "type": "Repo",
+      "url": "https://github.com/neutraltone/awesome-stock-resources",
+      "level": 1
+    },
+    {
+      "title": "Create Viral Motion Graphic Titles & Sound Design - DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t_PPy3H1Q64",
+      "level": 1
+    },
+    {
+      "title": "MMAudio",
+      "type": "Repo",
+      "url": "https://github.com/hkchengrex/MMAudio",
+      "level": 1
+    },
+    {
+      "title": "New audio models intro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lXb0L16ISAc",
+      "level": 1
+    },
+    {
+      "title": "Practical Typography (Matthew Butterick)",
+      "type": "Docs",
+      "url": "https://practicaltypography.com/",
+      "level": 1
+    },
+    {
+      "title": "Swiss Grid Systems Reference",
+      "type": "Docs",
+      "url": "https://grid-systems.net/",
+      "level": 1
+    },
+    {
+      "title": "Printed Text Effect Tutorial | Print Text Animation in After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=27WCoquxdB8",
+      "author": "EasyEdit Tutorials"
+    },
+    {
+      "title": "Signature Style Text Animation in After Effects | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AdFfYP8eRKk",
+      "author": "sheikh sohel"
+    },
+    {
+      "title": "3D Camera Text Animation in After Effects - After Effects Tutorial | Text Animation - No Plugins",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VW8nK_G0UJo",
+      "author": "Motion Nations"
+    },
+    {
+      "title": "4 ADVANCED Text Effects I After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NRt0nWYn6N4",
+      "author": "rdylt09"
+    },
+    {
+      "title": "Smooth Text Animations Tutorial | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=njp8totQUQs",
+      "author": "Parthedits"
+    },
+    {
+      "title": "Viral SaaS Text Animations in After Effects | Easy & Modern Text Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hu0woAhi85c",
+      "author": "Mojtaba Sorbi"
+    },
+    {
+      "title": "Particle Text Disintegration Animation in After Effects - After Effects Tutorial | No Plugins Used",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zdvYqalqL8g",
+      "author": "Motion Nations"
+    },
+    {
+      "title": "The BEST Text Animations in After Effects | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EJQ6hIDwmw4",
+      "author": "7 Minute AE Tutorials"
+    },
+    {
+      "title": "Master Text Animation in Under 6 Minutes (After Effects 2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1zX-MHQ9u60",
+      "author": "Legends Know It"
+    },
+    {
+      "title": "6 VIRAL Text Animations I After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NYDdGtVbAuA",
+      "author": "rdylt09"
+    },
+    {
+      "title": "How to Make Clean Text Animation in After Effects | FREE Presets",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zEZqDXClPe4",
+      "author": "Zakaria HQ"
+    },
+    {
+      "title": "8 Easy Text Animations in After Effects || AFTER EFFECTS TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F6I_zPfi0UQ",
+      "author": "theRichy"
+    },
+    {
+      "title": "Rolling Text Animation Tutorial in After Effects | Scrolling Text | No Plugins",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g0bK8ug-7PM",
+      "author": "Smertimba Graphics"
+    },
+    {
+      "title": "Cross Glitch Trending Text Tutorial | After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zjNKsagTnsc",
+      "author": "CAF Edits"
+    },
+    {
+      "title": "Ball Motion Graphics Text Animation - After Effects Tutorial | No Plugin #2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F8GSkr5ISg0",
+      "author": "Motion Nations"
+    },
+    {
+      "title": "Mask Text Reveal Animation in After Effects - After Effects Tutorial | Text Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=93u_vKnwDXg",
+      "author": "Motion Nations"
+    },
+    {
+      "title": "Light Stroke Text Tutorial in After Effects | Text Reveal | Text Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hfCAdQQJrqw",
+      "author": "Smertimba Graphics"
+    },
+    {
+      "title": "TEXT Effect Tutorial in After Effects | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yc2E9szi0eA",
+      "author": "Creative Graphicz"
+    },
+    {
+      "title": "(UPDATED) TRENDING TEXT ROTATE EFFECT TUTORIAL ¦ AFTER EFFECTS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ct3V-ceXAlQ",
+      "author": "jenssify"
+    },
+    {
+      "title": "Text Animations for TikTok Edits || No Plugins After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=liavE7llz7M",
+      "author": "izzy!!"
+    },
+    {
+      "title": "10 Text Animations in After Effects | 10 Title Animations | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lRYGnwitZpY",
+      "author": "Smertimba Graphics"
+    },
+    {
+      "title": "Text Animations & Effects Tutorial | After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IQ8VNLhKEb8",
+      "author": "jayd3nfx"
+    },
+    {
+      "title": "Text to Sand Animation Tutorial | After Effects Particle Dissolve | Text to Dust Effect | NO PLUGIN",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LCOySy_ByV0",
+      "author": "Smertimba Graphics"
+    },
+    {
+      "title": "Blur Displacement Tutorial | Thermal Blur Text Animation in After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pnNsr3_Dqlg",
+      "author": "EasyEdit Tutorials"
+    },
+    {
+      "title": "5 SaaS Style Text Animation in After Effects | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8pPk9c7eSM4",
+      "author": "Dope Motions"
+    },
+    {
+      "title": "Top 6 Most Advance Text Animation In After Effects | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7OIAJkJCQws",
+      "author": "Edits27"
+    },
+    {
+      "title": "Smooth fade in+out text tutorial on after effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4SL3WyG-HE0",
+      "author": "HOBO Ae"
+    },
+    {
+      "title": "Ball Motion Graphics Text Animation - After Effects Tutorial | No Plugin",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xNuuf9xc_PU",
+      "author": "Motion Nations"
+    },
+    {
+      "title": "3D Camera Typography Tunnel | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dQhMNN2Ku0Q",
+      "author": "jayd3nfx"
+    },
+    {
+      "title": "Creative Text Animation In Adobe After Effects - After Effects Tutorial - No Plugins.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YTntizUeOwA",
+      "author": "Ag Motion Designs"
+    },
+    {
+      "title": "Colorful Text Fade Animation in After Effects - After Effects Tutorial | Text Preset",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-O_WQBwRlQQ",
+      "author": "Motion Nations"
+    },
+    {
+      "title": "How to make VIRAL TEXT EFFECTS I After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q0IGYbII7js",
+      "author": "catchthedit"
+    },
+    {
+      "title": "Text Animators for Beginners - After Effects Type Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IJ3QHNQSJg8",
+      "author": "Motion by Nick (Nick Greenawalt)"
+    },
+    {
+      "title": "Animated Title Tutorial in After Effects | Text Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v8NIICaq51I",
+      "author": "Smertimba Graphics"
+    },
+    {
+      "title": "Creative Text Animation in After Effects Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9TuXt3j27J8",
+      "author": "Nijat Ibrahimli"
+    },
+    {
+      "title": "How to Animate Text in After Effects (Free Presets)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MpaGgpw9Qys",
+      "author": "Bricks"
+    },
+    {
+      "title": "The SECRET to Smooth Text Animation in After Effects (No plugins)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ph91d0Mb9sQ",
+      "author": "Lambodar Motion"
+    },
+    {
+      "title": "Flicker Text Animation Tutorial in After Effects | Flickering Text Effect",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=leryJQre62o",
+      "author": "Smertimba Graphics"
+    },
+    {
+      "title": "Glitch Text Animation | Tutorial for After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0841i_8NhIU",
+      "author": "Motionflow"
+    },
+    {
+      "title": "How to Use Text Animators in After Effects!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qNvlDZeVStQ",
+      "author": "School of Motion"
+    },
+    {
+      "title": "Create a glowing text animation in After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7ntbWTZ9WzA",
+      "author": "RobikFX"
+    },
+    {
+      "title": "Create Stunning SaaS Text Animations in After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=asx4gnH1c8k",
+      "author": "Stephan Zammit"
+    },
+    {
+      "title": "Stacked Repeated Text Animation | Adobe After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a-Idh7fI18k",
+      "author": "ANIMOTION by Sharin Y"
+    },
+    {
+      "title": "Smooth Text Animations Tutorial | After Effects Guide [Free Text Animations Pack]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0-mDpFMCE8s",
+      "author": "AfridiAE"
+    },
+    {
+      "title": "Line Text Reveal Animation Tutorial in After Effects | Mask Text Reveal",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7cMQWBSf3ME",
+      "author": "Smertimba Graphics"
+    },
+    {
+      "title": "5 Title Animations in After Effects | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=50jjngdM1Eo",
+      "author": "Smertimba Graphics"
+    },
+    {
+      "title": "Bouncy Text Animation in After Effects - After Effects Tutorial - Text Animation Tutorial - Easy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jwZAeGNXgoU",
+      "author": "Avnish Parker"
+    },
+    {
+      "title": "HOW TO MAKE: The Best Text for Tiktok Edits || After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OkVo0XJZQsE",
+      "author": "MNCE"
+    },
+    {
+      "title": "Minimal Shape Text Animation in After Effects - After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CDc1d-8x8lQ",
+      "author": "Motion Nations"
+    },
+    {
+      "title": "The Right Way to Animate Text | After Effects Text Animation Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c-Q06JnT6mE",
+      "author": "Stephan Zammit"
+    },
+    {
+      "title": "Rolling Text Animation in After Effects - After Effects Tutorial | No Plugins Used",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zoUpttAazNM",
+      "author": "Motion Nations"
+    },
+    {
+      "title": "Create Dynamic and Professional Title Animation in After Effects (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b62WvMw8AGw",
+      "author": "Dope Motions"
+    },
+    {
+      "title": "Viral Glowing Text Reveal Animation in After Effects (Advanced Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qxqdMaNfUMc",
+      "author": "sheikh sohel"
+    },
+    {
+      "title": "How I Make my Text Animations & Effects! | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=udK7iqmqzo8",
+      "author": "Parthedits"
+    },
+    {
+      "title": "How To Master Text Animation In After Effects (5 Minutes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h5F3QM72PY0",
+      "author": "trikstr"
+    },
+    {
+      "title": "How to Animate Text in After Effects - Start Here!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cxqHMp2th8I",
+      "author": "Stephan Zammit"
+    },
+    {
+      "title": "How to Create 10 Text Animation in After Effects ( Easy Tutorial )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6sQGVxaCPl0",
+      "author": "Flicky ae"
+    },
+    {
+      "title": "Split Typography Animation Tutorial in After Effects | Creative Typography | Split-Stack Text",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3LYKtywGQz0",
+      "author": "Smertimba Graphics"
+    },
+    {
+      "title": "Smooth Text Animation in After Effects - After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aWFHsMl3q7c",
+      "author": "Dope Motions"
+    },
+    {
+      "title": "Minimal Shape Text Animation in After Effects - After Effects Tutorial #2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BrYQhw8WmIM",
+      "author": "Motion Nations"
+    },
+    {
+      "title": "After effects: Learn principles of animation with adobe after effects tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YMkxAjZn_Vk",
+      "author": "Chandu's Learning channel"
+    },
+    {
+      "title": "Animation Principle: Follow through & Overlap | After effects Tutorial Part1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SYaR61fAdrQ",
+      "author": "Francis.J Motion Design"
+    },
+    {
+      "title": "The Ultimate Guide to Animation Principles Secrets of Great Motion Graphics (Course 03)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W2evIakwrpk",
+      "author": "Course Mine"
+    },
+    {
+      "title": "Principles of Animation | Anticipation | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eqEmour_IEs",
+      "author": "Ben Ibbo"
+    },
+    {
+      "title": "Unlocking Zilious Style 3 Key Animation Principles for Stunning Motion Graphics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mpAhquXqeoc",
+      "author": "SSB Otaru"
+    },
+    {
+      "title": "2D Orbital Animation | Motion Design Principles | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PeHJlS3elW0",
+      "author": "sheikh sohel"
+    },
+    {
+      "title": "Principles of Animation | Follow Through | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zUwSauxBp4s",
+      "author": "Ben Ibbo"
+    },
+    {
+      "title": "ART 184 Principles of Motion Design Part 1_Spring 2023",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tlFEp7_9wqs",
+      "author": "Amanda Makara"
+    },
+    {
+      "title": "The Ultimate Guide to Animation Principles Secrets of Great Motion Graphics (Course 02)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aiwokJjsdwQ",
+      "author": "Course Mine"
+    },
+    {
+      "title": "Animation Basics - Bouncing Ball (After Effects Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KbpFCtXesbs",
+      "author": "Ross Plaskow"
+    },
+    {
+      "title": "How to create Motion Design like Seven (Wonil Seo)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=893Qzazk5g0",
+      "author": "MotionXP"
+    },
+    {
+      "title": "How to Animate a Logo Using the Principles of Animation in After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8gVErzni6KU",
+      "author": "Animation Explained"
+    },
+    {
+      "title": "Beyond the Basics: Motion Tracking in After Effects | Adobe Video x @filmriot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MOg-0Cj9L4Y",
+      "author": "Adobe Video"
+    },
+    {
+      "title": "🔥Create This VIRAL Motion Graphics Animation in After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y5rCNyLNWuo",
+      "author": "Vane Motion"
+    },
+    {
+      "title": "Vector Animation And Animation Principles In Adobe After Effects - After Effects Tutorial.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EA3gzlAZr6Q",
+      "author": "Ag Motion Designs"
+    },
+    {
+      "title": "The Motion Design Roadmap - How to Learn After Effects in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LLWGfFy9ZGQ",
+      "author": "Animation Explained"
+    },
+    {
+      "title": "The 5 Stages of a Motion Design Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1nChUaFL3rc",
+      "author": "School of Motion"
+    },
+    {
+      "title": "Jammin' Out After Effects Character Animation Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DhQkyAWY63s",
+      "author": "edwin rowin"
+    },
+    {
+      "title": "Animation Principles - After Effects 2018/2019 tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PnBYVicJUt4",
+      "author": "LearnKey"
+    },
+    {
+      "title": "Make EVERYTHING 3D Like A BOSS! (After Effects Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7mXYN4fjpvo",
+      "author": "After Effects Basics"
+    },
+    {
+      "title": "Bouncing Ball Animation in after effect | tutorial | after Effect| Slow motion Principle animation.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ET2bm4oL3c4",
+      "author": "Mr. Motion"
+    },
+    {
+      "title": "The Ultimate Apple Style Animation Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5j4HmfgPCDI",
+      "author": "NaughtyyJuan"
+    },
+    {
+      "title": "Animating a Simple Character in After Effects - Animation Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8dRrWi6JMeE",
+      "author": "Ben Marriott"
+    },
+    {
+      "title": "After Effects Tutorial - Easing (Motion Design Techniques)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AlXEzbhfZJM",
+      "author": "MediaWorkbench"
+    },
+    {
+      "title": "Animation Principles Every Motion Designer in After Effects Must Know!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fTPUlU0vVvo",
+      "author": "MotionRamAgency"
+    },
+    {
+      "title": "CAPTIVATE Your Audience with this Motion Graphics Technique | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wempNLnTs6w",
+      "author": "TipTut"
+    },
+    {
+      "title": "Animation Principles In Action Practice | Logo Animation in After Effects Part-3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vyA6191wxO8",
+      "author": "Learning_Tutorial"
+    },
+    {
+      "title": "Animation in After Effects | The Power of Animation Principles",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mT2Fv5bF6Ik",
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Make Stop Motion Videos SMOOTHER | A Beginner’s Guide to Stop Motion | Episode 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XB4VHfV0hQY",
+      "author": "Marvelous Stop Motions"
+    },
+    {
+      "title": "Unlock Powerful Tools in After Effects 07 | Typography Principles 3 & 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HnOzLAP5jVw",
+      "author": "MJ_Motion"
+    },
+    {
+      "title": "Animation Principles In Action Lesson | Logo Animation in After Effects Part-2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cT4D0VIlG5U",
+      "author": "Learning_Tutorial"
+    },
+    {
+      "title": "Unlock Powerful Tools in After Effects 06 | Typography principles 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=61q_MftBDa8",
+      "author": "MJ_Motion"
+    },
+    {
+      "title": "Keyframe Principles - After Effects Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aslD9AOt3fw",
+      "author": "Nijat Ibrahimli"
+    },
+    {
+      "title": "12 Principles of Animation: Ultimate Guide for Adobe Certification (After Effects)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=25oBmmxHwVw",
+      "author": "Learning With Mendoza: Animation I"
+    },
+    {
+      "title": "The Ultimate Guide to Motion Design (Where to Start)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bKxuon6iGhg",
+      "author": "Plainly Simple"
+    },
+    {
+      "title": "Procedural Transition Composer principles of work in MotionSkill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BJd0tnnuE90",
+      "author": "Motion Skill"
+    },
+    {
+      "title": "5 Logo Animation Principles Every Motion Designer Should Know",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uAgfLhoPnXw",
+      "author": "Ag Motion Designs"
+    },
+    {
+      "title": "after effects techniques to improve any motiongraphics project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kaP50qSKmWE",
+      "author": "olly"
+    },
+    {
+      "title": "Create SMOOTHER animation with FEWER FRAMES",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HOkQYYJsJig",
+      "author": "Kuzillon"
+    },
+    {
+      "title": "After Effects Smooth Transitions - Animation Tutorial pt. 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UVDpgP7sRbw",
+      "author": "Ben Marriott"
+    },
+    {
+      "title": "How To Make Your Animations Look Professional (5 After Effects Techniques)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=daa5hKgo0Tw",
+      "author": "Stephan Zammit"
+    },
+    {
+      "title": "Anticipation- The 12 principles of Animation | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cxuk8wJQNsY",
+      "author": "Purple Pie Studios"
+    },
+    {
+      "title": "Beyond the Basics of Motion Design | Adobe Creative Cloud",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HlHkCpqUvyk",
+      "author": "Adobe Creative Cloud"
+    },
+    {
+      "title": "Why Your Motion Design Looks Cheap (5 Fixes In After Effects)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xMUn0LZp21o",
+      "author": "Stephan Zammit"
+    },
+    {
+      "title": "Complete Intro to Motion Design [1/5] | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RxLhJuL0XTM",
+      "author": "TipTut"
+    },
+    {
+      "title": "The LAST graph editor tutorial you'll ever need. \\\\ After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7pOCtlrrE3Y",
+      "author": "Jake In Motion"
+    },
+    {
+      "title": "Motion Graphics PRINCIPLES in AFTER EFFECTS and workflow Tutorial by CREATIF SINGH",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=snDSrOSEPHY",
+      "author": "CREATIF SINGH"
+    },
+    {
+      "title": "The Techniques Behind Addictive Edits | After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vpnVit-AJLs",
+      "author": "Bart_VFX"
+    },
+    {
+      "title": "12 Principles of Animation + Bouncing Ball Tutorial - After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dS_9Coeb8CY",
+      "author": "Justin Gagen"
+    },
+    {
+      "title": "5 Tips for Learning Motion Design & Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M4i0_s5MokM",
+      "author": "Ben Marriott"
+    },
+    {
+      "title": "12 Principles of Animation: Staging",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5bIhuWrRFoQ",
+      "author": "TipTut"
+    },
+    {
+      "title": "PRINCIPLES OF ANIMATION in Flat Design / Adobe Illustrator and After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F2wANmIdO14",
+      "author": "Mark Rise"
+    },
+    {
+      "title": "Unlock the power of Keyframes in After Effects \\\\ AE Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PerFI3xPXtI",
+      "author": "Jake In Motion"
+    },
+    {
+      "title": "Principles of Design Part 1: 2D Motion Graphics in AE by Mehreen Bazm",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kgW0CZ5nsdg",
+      "author": "Mehreen Bazm"
+    },
+    {
+      "title": "12 Principles Of Animation: Squash & Stretch with Titles in AE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i0MKF25x-Q4",
+      "author": "Oliver Reeve"
+    },
+    {
+      "title": "Tutorial: Intro to the Graph Editor in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/intro-to-the-graph-editor-in-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Kinetic Typography in After Effects | Part 1",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/kinetic-typography-after-effects-part-1",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Animation basics in Adobe After Effects",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-basics/animation-basics.html",
+      "author": "Adobe",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: Create a Cartoon Explosion in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/cartoon-explosion-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: How to Create a Toon-Shaded Look in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/toon-shaded-after-effects",
+      "author": "School of Motion",
+      "level": 3
+    },
+    {
+      "title": "Animation Principle: Communicate Effectively Using Anticipation",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/anticipation-principle-quick-tip",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Using Stop Motion Animation with After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/stop-motion-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Using Polar Coordinates in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/polar-coordinates-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "The 3 Most Important Tools in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/tools-after-effects",
+      "author": "School of Motion",
+      "level": 1
+    },
+    {
+      "title": "Text Animators in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/after-effects-text-animators",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Whoa! After Effects 3D Camera Into Unreal Engine!",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/after-effects-to-unreal-engine",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Easy 2D to 3D In After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/2d-to-3d-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Insanely Easy Character Animation in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/character-animation-in-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "The Secret to Creating Dynamic Bends in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/dynamic-bends-in-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Animated Retro Text in Photoshop and After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/animated-retro-text-photoshop-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Design an Animated Eye in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/design-an-animated-eye-in-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Why Cavalry Is the Houdini of 2D for After Effects Artists",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/cavalry-houdini-of-2d-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "5 2D Character Animation Workflow Hacks for After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/5-hacks-that-will-supercharge-your-2d-character-animation-workflow-in-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "After Effects Expressions: What You Need To Know To Get Started",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/after-effects-expressions-what-you-need-to-know-to-get-started",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Working with Cameras in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/cameras-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Work Faster in After Effects with the Animation Menu",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/guide-after-effects-menus-animation",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Using Mocha for Tracking and Clean Up in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/mocha-tracking-clean-up-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Using Master Properties in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/master-properties-after-effects",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Using Adobe Media Encoder as a Remote Render Farm for Adobe After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/remote-render-farm-after-effects-media-encoder",
+      "author": "School of Motion",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Using MIDI to Control Animation in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/midi-controlled-animation-after-effects-part-2",
+      "author": "School of Motion",
+      "level": 2
+    }
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "skill": "Publishing & Marketing Games",
+  "resources": [
+    {
+      "title": "AI Game Dev 2027 — Interactive Roadmap",
+      "type": "Docs",
+      "url": "https://aigamedev2027.xyz",
+      "level": 1
+    },
+    {
+      "title": "Project: Playable 60-second vertical slice",
+      "type": "Docs",
+      "url": "https://docs.godotengine.org/en/stable/",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Game With Claude Code and Publish It on Steam (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r2z01arn2aE",
+      "level": 1
+    },
+    {
+      "title": "Chris Zukowski: How To Make Your First Game Blow Up On Steam (With No Following) | Ep. #045",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MLLLZR_vz38",
+      "level": 1
+    },
+    {
+      "title": "Steam Marketing EXPERT on how to find SUCCESS in 2026!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NjNbIHHu9Z0",
+      "level": 1
+    },
+    {
+      "title": "How to Publish your Game on Steam! (FREE Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZXANmGW_D20",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Game Using Claude Code (+Publish on Steam)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yrZDupTc8RU",
+      "level": 1
+    },
+    {
+      "title": "How To Upload Game In Itch.io (2026 Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JLdu2g0IQoU",
+      "level": 1
+    },
+    {
+      "title": "How to Upload a Unity Game to itch.io",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BdV3zeTX-cg",
+      "level": 1
+    },
+    {
+      "title": "How To Publish In Itch.Io (2026 Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z6AatTu8MJU",
+      "level": 1
+    },
+    {
+      "title": "How To Publish Game In Itch.Io (2026 Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EWiNikX2M0I",
+      "level": 1
+    },
+    {
+      "title": "How to Create a CINEMATIC AI Video Game Trailer (Full Tutorial) | Make Games With AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wmLQ5pnw9RQ",
+      "level": 1
+    },
+    {
+      "title": "How to Export Your Godot Game to itch.io (Play in Browser!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FNMSdxQjeWs",
+      "level": 1
+    },
+    {
+      "title": "How to Export Your AI Game to Itch.io",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P469uAhEGvo",
+      "level": 1
+    },
+    {
+      "title": "How to publish a TTRPG adventure on Itch.io",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tgAZQ3iYGLs",
+      "level": 1
+    },
+    {
+      "title": "How To Publish Game In Itch Io (Step-By-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JWai3b3ekq4",
+      "level": 1
+    },
+    {
+      "title": "How to Build and Upload a Unity 6 Webgl Game to itch.io",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8iApGVX--B0",
+      "level": 1
+    },
+    {
+      "title": "How to Make a GOOD STEAM PAGE for Your Indie Game!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nMEb9DAptnM",
+      "level": 1
+    },
+    {
+      "title": "How To Setup Your Steam Page (And Demo)!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=neJZ6mmzM1M",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Steam Game Page for Your RPG Maker Game",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EWpQVuE-Ka0",
+      "level": 1
+    },
+    {
+      "title": "How To Sell More Games on Steam! (Store Page Optimization)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ht6xx9en-ZU",
+      "level": 1
+    },
+    {
+      "title": "Steamworks Setup from Scratch: LLC, $100 Fee, & Store Page Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NRpNwwmTYA4",
+      "level": 1
+    },
+    {
+      "title": "Steam EXPERT explains How To Make a GREAT Steam page! (Indie Game Marketing)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OzYnPGnDDIk",
+      "level": 1
+    },
+    {
+      "title": "Uploading Your Game to Itch.io Tutorial 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_aaU43AmwNE",
+      "level": 1
+    },
+    {
+      "title": "How to make a Steam Page",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z2FGNoQkcSc",
+      "level": 1
+    },
+    {
+      "title": "How To Publish A UNITY Game On Itch.io (Full Guide 2024)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hz5zyqc_Vho",
+      "level": 1
+    },
+    {
+      "title": "Full Control! Turn Your 3D Models into Cinematic Game Trailers (NEW AI TOOL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6q2I5rSVPhw",
+      "level": 1
+    },
+    {
+      "title": "How To Market A Game (Free Guides)",
+      "type": "Docs",
+      "url": "https://howtomarketagame.com/",
+      "level": 1
+    },
+    {
+      "title": "Butler",
+      "type": "Docs",
+      "url": "https://itch.io/docs/butler/",
+      "level": 1
+    },
+    {
+      "title": "FOSS GameDev",
+      "type": "Docs",
+      "url": "https://docs.google.com/document/u/0/d/1HMtvSenYvd9SN58gTmRNs-FqiHhbnnVgkMEV5mqKKaQ/mobilebasic",
+      "level": 1
+    },
+    {
+      "title": "Game Industry Resources",
+      "type": "Docs",
+      "url": "https://docs.google.com/document/d/1G0YTvNM8pzqjy_paxvEyVQSfb7KAJFGxJ5fY2ui8FEI/edit",
+      "level": 1
+    },
+    {
+      "title": "VGDC at UCI Resources",
+      "type": "Docs",
+      "url": "https://docs.google.com/document/d/1yGzqp1Cq8emRasH0JHYMXE4-Z6xYxQ0GDe6ZyemctVM/edit",
+      "level": 1
+    },
+    {
+      "title": "itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/html5",
+      "level": 1
+    },
+    {
+      "title": "Steam Marketing EXPERT on how to find SUCCESS in 2027!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9ssyQx2jz5M",
+      "author": "Code Monkey"
+    },
+    {
+      "title": "How Indie Games Get Wishlists (2027): Steam Marketing in 10 Steps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7A7LR1rboV8",
+      "author": "E3 Reach Studio"
+    },
+    {
+      "title": "How to Publish Your Game on Steam in 2022",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D_Uh3EuDlH0",
+      "author": "Gorka Games"
+    },
+    {
+      "title": "Creating STEAM PAGE | Steam Capsule Art? | Indie Game marketing tips | Part 29",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MppYKhZ1zI4",
+      "author": "RIFTFALL☢️"
+    },
+    {
+      "title": "How to Price Your Indie Game on Steam (2027 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PRmvX3jv7Ww",
+      "author": "Manalens"
+    },
+    {
+      "title": "How to Grow a Gaming Channel Using Steam?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SJdazOudTd4",
+      "author": "Alan Spicer"
+    },
+    {
+      "title": "How to Promote Your Steam Games (in 2018) video game marketing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WY3qMJQgFpQ",
+      "author": "Ask Gamedev"
+    },
+    {
+      "title": "Steam page mistakes that YOU are making",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0qqxtEYqy1U",
+      "author": "BiteMe Games"
+    },
+    {
+      "title": "How to Sell Your Game on Steam!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kBMeL_GLA28",
+      "author": "Jonas Tyroller"
+    },
+    {
+      "title": "I will teach you how to make a great Steam page",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XKNSPoFKVro",
+      "author": "How To Market A Game"
+    },
+    {
+      "title": "How to Tag Your Game On Steam // Improving Steam Tags to Optimize Your Store Page",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dH8bsY85C9o",
+      "author": "AuroDev"
+    },
+    {
+      "title": "How to Launch a Game on Steam - Before Release",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CAQsIDxI7rU",
+      "author": "Code Monkey"
+    },
+    {
+      "title": "Steam 101 - Getting Started with Marketing Features and Tools",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eok0W1nKjM0",
+      "author": "Steamworks Development"
+    },
+    {
+      "title": "Indie Game Steam How To Guide | Let's Talk About Steam Wishlist Emails",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j6AAGKeSB-g",
+      "author": "Jeff Giasson - Your Indie Game CEO"
+    },
+    {
+      "title": "How to Make GIFs So People Buy Your Game on Steam",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=61f24wNmkiU",
+      "author": "Jake's Very Good Game Dev Advice"
+    },
+    {
+      "title": "How I Market My Steam Game with UTM Analytics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EUo4RXDOAJc",
+      "author": "The Seahorse"
+    },
+    {
+      "title": "How I Launched My First Steam Game | Demo LIVE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RPSLA23FI-E",
+      "author": "SiriusGaming"
+    },
+    {
+      "title": "How do you Publish a Game to the Steam Store Page?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PVcLOJ22xSw",
+      "author": "The Seahorse"
+    },
+    {
+      "title": "How to Make a Steam Page to Get Wishlists Early DevLog 6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KALKSjfKzpY",
+      "author": "BlackCitadel Studios"
+    },
+    {
+      "title": "Everything you need to make a great Steam page",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cYvV_RLwKJ8",
+      "author": "BiteMe Games"
+    },
+    {
+      "title": "Creating Game Trailer | Steam Indie Game Marketing tips | Part 27",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hmuglx9v4EM",
+      "author": "RIFTFALL☢️"
+    },
+    {
+      "title": "Launching with Steam Achievements - Indie Game Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t_S2rpe3-NY",
+      "author": "Still Not Famous"
+    },
+    {
+      "title": "How I Released My FIRST STEAM GAME",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oByVuKwkLEI",
+      "author": "Skye Makes Games"
+    },
+    {
+      "title": "Steam Page GIF Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xPwtc_EbxYg",
+      "author": "Chris the Game Dev"
+    },
+    {
+      "title": "How to market a game on Steam in 2020",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c-bRx95qQ5M",
+      "author": "IndieGameBusiness®"
+    },
+    {
+      "title": "How to Publish a Game on Steam in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BAJQGyxMQ6o",
+      "author": "Frontmark Ideas"
+    },
+    {
+      "title": "How to Get a Game on Steam // Creating a Steam Page",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vwb1HV8KTx8",
+      "author": "AuroDev"
+    },
+    {
+      "title": "Steam capsule art, what is there to know? [Marketing for Indie developers]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hfZHMi1JFNY",
+      "author": "1up Indie"
+    },
+    {
+      "title": "How to make Steam UTM Links - Know if your game marketing is bringing visits, wishlists, and buys",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=afuq4uOQzGI",
+      "author": "Crowning Games"
+    },
+    {
+      "title": "A Masterclass in How NOT to Launch a Steam Game",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0aBIgcVi8FI",
+      "author": "Studio Kunic"
+    },
+    {
+      "title": "How to upload your game to Steam - SteamPipe 2024",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w1RZWMA8EMA",
+      "author": "AviXeL"
+    },
+    {
+      "title": "Publishing v0.4 Build & New Steam Page | Deepstone Rift Dev",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gXefzFCo5A8",
+      "author": "Omer Dev"
+    },
+    {
+      "title": "How to make a good Steam page",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8_PdOofYN9A",
+      "author": "Valadria"
+    },
+    {
+      "title": "Steam Secrets: Use this tool to make great capsule art",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OOECePJ3Brw",
+      "author": "Indie Dev Lab"
+    },
+    {
+      "title": "How to Create Game Cover Art for Steam // Indie Game Box Art",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yl2wsfBWOfM",
+      "author": "AuroDev"
+    },
+    {
+      "title": "How To Design A Professional Steam Capsule That Grabs Attention (in less than 20 minutes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yNksw84wGtg",
+      "author": "Indie Game Marketing Tips"
+    },
+    {
+      "title": "4 Steam Page Reviews | How To Get More Steam Wishlists",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zVnQdM0vNE8",
+      "author": "Jeff Giasson - Your Indie Game CEO"
+    },
+    {
+      "title": "How To Market A Game on Steam",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WR2bpxd-EJw",
+      "author": "Georgia Game Developers Association"
+    },
+    {
+      "title": "Guide to making easy, quality Steam capsules",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ua-9GJq9zMQ",
+      "author": "BiteMe Games"
+    },
+    {
+      "title": "Developer Steam Page Review | WILD DOSE | Game Dev Unlocked",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Px3AOFuDElk",
+      "author": "Jeff Giasson - Your Indie Game CEO"
+    },
+    {
+      "title": "How to win at Steam Next Fest (2025 data)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Px2Zsvag29c",
+      "author": "How To Market A Game"
+    },
+    {
+      "title": "Expert Guide to Successful Mobile Game Publishing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=57COBshMhbM",
+      "author": "HIT Games Conference"
+    },
+    {
+      "title": "Upload HTML5 Games On Poki.com & Earn Money (Full Tutorial 2027 )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=meVha0h9m8U",
+      "author": "TipsTV4You"
+    },
+    {
+      "title": "Ultimate guide to self-publishing your game",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DFCnakxBA_M",
+      "author": "BiteMe Games"
+    },
+    {
+      "title": "Smart self publishing guide to kickstart your studio - Fernando Cordoba | Game Connection Online",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UGkeFLbD1mA",
+      "author": "Game Connection"
+    },
+    {
+      "title": "Chinese Marketing: A Practical Guide for Solo Devs to Publishers | Xin Yang | Game Camp 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LkUvttW8JFE",
+      "author": "Game Camp"
+    },
+    {
+      "title": "Building Mobile Games for All | A Publisher's Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9jrzPokGvOQ",
+      "author": "yodo1"
+    },
+    {
+      "title": "Roll Camera! | Solo Board Game Tutorial and Playthrough (Review copy provided)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LpvGDn6zbeI",
+      "author": "Totally Tabled"
+    },
+    {
+      "title": "Part 12: Exporting and Publishing [The Only GameMaker Tutorial You Need in 2026]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yDH_1WFARm8",
+      "author": "Sky LaRell Anderson"
+    },
+    {
+      "title": "Solo Dev Steam Publishing - A Guide From My Experience",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A2r9cLqKEkE",
+      "author": "SirBuhlington"
+    },
+    {
+      "title": "Indie Game Publishing Contracts: A Walkthrough for Videogame Developers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dFxkkBSCUd4",
+      "author": "Fasken"
+    },
+    {
+      "title": "3 game theory tactics, explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PsLaI4jDftA",
+      "author": "Big Think"
+    },
+    {
+      "title": "Unity Mobile Game Tutorial - part 15 - Publishing on Google Play",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9hx4Dgy1E-M",
+      "author": "Grizzly Punch Games"
+    },
+    {
+      "title": "App Publishing Detail Guide 2026 || App and game publish requirements",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NCFWw6rj3zI",
+      "author": "Ayaaz Tech"
+    },
+    {
+      "title": "every step to actually make your dream game (then sell it)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dXy8_T4Z5Kc",
+      "author": "samyam"
+    },
+    {
+      "title": "Do You Need a Game Publisher? (2027 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9lYOC7qJzww",
+      "author": "Manalens"
+    },
+    {
+      "title": "A Foolproof Guide to Approaching a Publisher - PocketGamer.biz RoundTable",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UGwBMF7tvrk",
+      "author": "PocketGamerbiz"
+    },
+    {
+      "title": "Store Graphical Assets",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/assets/standard",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Testing On Steam",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/testing",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "UTM Analytics",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/utm_analytics",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Your first itch.io page",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/getting-started",
+      "author": "itch.io",
+      "level": 1
+    },
+    {
+      "title": "Uploading to Steam (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/sdk/uploading",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Steam Playtest (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/features/playtest",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Steam Next Fest (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Updating Your Game - Best Practices (Steamworks Documentation)",
+      "type": "Article",
+      "url": "https://partner.steamgames.com/doc/store/updates?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Release Process (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/releasing",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Pushing builds · The butler manual - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/butler/pushing.html",
+      "author": "itch.io",
+      "level": 2
+    },
+    {
+      "title": "Store Page, Building and Editing (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/page?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Builds (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/builds?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Testing On Steam (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/testing?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Review Process (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/review_process",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Branches (Betas) (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/branches?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Coming Soon (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/coming_soon",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Demos (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/demos",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Events and Announcements Tools (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/event_tools",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Quick start · The itch.io app book - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/itch/integrating/quickstart.html",
+      "author": "itch.io",
+      "level": 2
+    }
+  ]
+}

@@ -1,0 +1,980 @@
+{
+  "skill": "Privacy, Ethics & AI Governance",
+  "resources": [
+    {
+      "title": "Google Research Blog",
+      "type": "Article",
+      "url": "https://research.google/blog/vaultgemma-the-worlds-most-capable-differentially-private-llm",
+      "level": 2
+    },
+    {
+      "title": "Day 6 | Session 14 | Responsible AI: Ethics, Bias, Privacy, and Explainability | AICTE–ATAL FDP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8nvOybwWUYU",
+      "author": "ATAL-Online-FDP-GPH"
+    },
+    {
+      "title": "Ethical AI: Lesson 3 - Building Responsible AI Systems",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E9m17DkSkyQ",
+      "author": "InstinctHub (InstinctHub)"
+    },
+    {
+      "title": "Introduction to AI Governance | Intro | AI GOVERNANCE COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CV8z1g81Q1c",
+      "author": "EthicaLogic"
+    },
+    {
+      "title": "AI Compliance & Governance Explained: 7 Building Blocks + 13-Point Checklist (DPDP, EU AI Act)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=phgqI8aCPeo",
+      "author": "Rahul Ingle"
+    },
+    {
+      "title": "AI Security Full Course, Domain 2: AI Governance, Ethics, Risk and Compliance",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xLtv-rcy65w",
+      "author": "Enterprise Security Architecture"
+    },
+    {
+      "title": "32 · AI ethics by design: turn values into requirements | AI Governance in Practice",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m111-9e2O-A",
+      "author": "Kopi & Shiksha"
+    },
+    {
+      "title": "Lesson 2: What AI Governance Actually Does (and Doesn't) | AI Governance In Practice",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VWTR8jBwI-o",
+      "author": "DevSamurai Team"
+    },
+    {
+      "title": "AI Ethics in Healthcare: The Governance Framework Every Healthcare PM Needs (Full Roadmap Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8rmY6wBJwlc",
+      "author": "Healthcare AI Product Manager with Jennifer Rist"
+    },
+    {
+      "title": "VAHTOR – Full AI Governance Platform Walkthrough (Shadow AI, DLP & EU AI Act)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FNus-QseaC8",
+      "author": "Vahtor"
+    },
+    {
+      "title": "Responsible AI Masterclass | Everything Businesses & Employees Need to Know while using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g4umNhu7wNs",
+      "author": "Start-Tech Academy"
+    },
+    {
+      "title": "Building Trust in AI Appliances: Data Privacy & AI Governance",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OkQQx3weACA",
+      "author": "espincgroup"
+    },
+    {
+      "title": "Ethical AI Explained: Data Bias, Privacy & Fairness in Machine Learning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KDekO7v68uo",
+      "author": "Xertiance AI Academy"
+    },
+    {
+      "title": "Data Ethics Full Course | Responsible AI, Bias & Data Privacy | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O3PbtX5Hi7A",
+      "author": "Simplilearn"
+    },
+    {
+      "title": "AIGP Domain I, Lecture 4: Responsible AI Principles & Roles | AIGP Study Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4RK7Iulgqfc",
+      "author": "AIGP PLAYBOOK"
+    },
+    {
+      "title": "AI Ethics: From Principles to Governance | Intro | AI GOVERNANCE COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EQA4Oex2ifM",
+      "author": "EthicaLogic"
+    },
+    {
+      "title": "Defining Generative AI Governance: Ethics, Security, and Best Practices",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6VGOG2SHMw0",
+      "author": "BK'sTechStack"
+    },
+    {
+      "title": "Automated Governance for AI Ethical Issues | Exclusive Lesson",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4U3RBJDGauM",
+      "author": "YouAccel"
+    },
+    {
+      "title": "What Is AI Ethics? AI Ethics Explained in Simple Terms",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XURLxG36JOA",
+      "author": "Fortivance Academy"
+    },
+    {
+      "title": "Understanding Identity Governance for AI | Exclusive Lesson",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OxlU_SWZ7Yc",
+      "author": "YouAccel"
+    },
+    {
+      "title": "Aligning Governance with Ethical Standards | Exclusive Lesson",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4sVSfqMta-Q",
+      "author": "YouAccel"
+    },
+    {
+      "title": "AI Ethics, Privacy and Governance in the Cannabis Industry | Cannabis AI Lesson 6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BI0skLeL_A8",
+      "author": "University of Cannabis"
+    },
+    {
+      "title": "Responsible AI Explained: Bias, Privacy, Ethics & Compliance",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ecUiPTp-yD4",
+      "author": "IT Code"
+    },
+    {
+      "title": "Course #13 | Responsible AI & AI Governance Explained - AWS Certified AI Practitioner (AIF-C01)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jQslhIli_LI",
+      "author": "SmartOnData AI"
+    },
+    {
+      "title": "Ethical AI in Marketing: Marketers' Guide to Privacy, Policy, and Regulatory Compliance—Ruth Carter",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0-NWLHnJAis",
+      "author": "MarketingProfs"
+    },
+    {
+      "title": "ISC2 AI Security Domain 2: AI Governance, Ethics, Risk & Compliance | Full Course 2026 (Ep 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UXtNMnX1cFY",
+      "author": "CISSP Coffee Shot | Cybersecurity Exam Prep"
+    },
+    {
+      "title": "What is AI Governance? | Ethics, Bias & Data Privacy Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=elkuuUBKhH8",
+      "author": "JULIANNE GABRIEL"
+    },
+    {
+      "title": "Responsible AI and Ethics TBIGS AI Governance Academy fulll– Course 6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ckbodLeJgmc",
+      "author": "TBIGS"
+    },
+    {
+      "title": "Data Privacy & AI Governance: From Policy to Practice | Privacy in Practice – Episode 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mq_iyNSBzBg",
+      "author": "Petanque NXT"
+    },
+    {
+      "title": "AI Ethics & Governance Certification (AIGP) Study Guide Exam Prep — Who Controls AI?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t3EdUnClqZg",
+      "author": "GetCertPrep"
+    },
+    {
+      "title": "AI Ethics Explained: Build Fair, Responsible, and Trustworthy Artificial Intelligence in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fzyUHUQilTE",
+      "author": "Networks Professionals"
+    },
+    {
+      "title": "AI Ethics Explained: Bias, Privacy, Transparency & Accountability",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JxJCOfDSSto",
+      "author": "Xertiance AI Academy"
+    },
+    {
+      "title": "AI Ethics FAQ: How to integrate ethical principles within a software architecture?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JOP9MVfCI3A",
+      "author": "Straits Interactive"
+    },
+    {
+      "title": "Pass the 2026 AIGP Exam Fast! Ultimate IAPP AI Governance Professional Flashcards & Study Guide 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xX9G8bRBFRU",
+      "author": "Quizzprep free"
+    },
+    {
+      "title": "Building Ethical AI Governance Framework Essentials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AjtZYnG4WlE",
+      "author": "The NextGen Ai Frontier"
+    },
+    {
+      "title": "ITIL AI Governance (Version 5) Full Course | 7+ Hours of Exam Prep",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=leGTQdU2aoo",
+      "author": "NextLevel Professional"
+    },
+    {
+      "title": "Basics 2-6: Data Governance in Healthcare Artificial Intelligence",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HsgnJy4s13U",
+      "author": "FREE Healthcare AI Education e Umer Khan MD"
+    },
+    {
+      "title": "Intro to Gen AI - Unit 6 - AI Ethics, Governance, and Responsible Use - Fall 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3MEIom8q964",
+      "author": "Takis Kinis"
+    },
+    {
+      "title": "AI Safety & Privacy: Guardrails Explained | Day 26",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SN9Wt4c__Hs",
+      "author": "Aniruddha Patil"
+    },
+    {
+      "title": "Data Ethics Full Course | Responsible AI, Bias & Data Privacy | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PeaJrLPyE6M",
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Cisco 810-110 AITECH Exam Prep: AI Ethics, Security & Governance | Lesson 05",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yq10br1ABMA",
+      "author": "PrepNavi"
+    },
+    {
+      "title": "AI Governance: Legal, Privacy, and Explainability | CompTIA SecurityX CAS-005 (Objective 1.5)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OFyK0puUVcs",
+      "author": "Morse Group Institute of Technology"
+    },
+    {
+      "title": "AI Ethics and Governance Explained for Beginners (2026 Guide) | AutomateNG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K1Obs4IyajE",
+      "author": "David Azuokwu"
+    },
+    {
+      "title": "What is Responsible AI? | Bias, Privacy, Ethics Explained for Gen AI & LLM Interviews",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HKYmYFHiJ_I",
+      "author": "Siddhartha Chakraborty"
+    },
+    {
+      "title": "Can We Trust AI with Our Personal Data? | Ethical AI, Data Privacy and Governance Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fhTi7ckZn5c",
+      "author": "Technology Whisper"
+    },
+    {
+      "title": "AI Regulations Explained | Data Protection, AI Laws & Ethics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yvvli1q7_Vc",
+      "author": "CODE PILOT"
+    },
+    {
+      "title": "Data Governance in AI: Privacy, Risks, and Roles | 2.1 | AI GOVERNANCE COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mbJTjqxEgdw",
+      "author": "EthicaLogic"
+    },
+    {
+      "title": "Ethics in AI Explained: Bias, Privacy & Accountability",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ugnY0yIINfw",
+      "author": "ZoneTechAi"
+    },
+    {
+      "title": "FLIPHAT · FLIPHAT: Joint Differential Privacy for High Dimensional Linear Bandits",
+      "type": "Repo",
+      "url": "https://github.com/sunritc/FLIPHAT",
+      "author": "sunritc"
+    },
+    {
+      "title": "scalable_fair_spectral_clustering · Scalable Spectral Clustering with Group Fairness Constraints",
+      "type": "Repo",
+      "url": "https://github.com/jiiwang/scalable_fair_spectral_clustering",
+      "author": "jiiwang"
+    },
+    {
+      "title": "Wasserstein-ball-center · Finding Wasserstein Ball Center: Efficient Algorithm and The Applications in Fairness",
+      "type": "Repo",
+      "url": "https://github.com/Malik-Wang/Wasserstein-ball-center",
+      "author": "Malik-Wang"
+    },
+    {
+      "title": "Generalized_PTR · Generalized PTR: User-Friendly Recipes for Data-Adaptive Algorithms with Differential Privacy",
+      "type": "Repo",
+      "url": "https://github.com/jeremy43/Generalized_PTR",
+      "author": "jeremy43"
+    },
+    {
+      "title": "ami · Active Membership Inference Attack under Local Differential Privacy in Federated Learning",
+      "type": "Repo",
+      "url": "https://github.com/trucndt/ami",
+      "author": "trucndt"
+    },
+    {
+      "title": "FairHTEforCENSORED · Advancing Fairness in Precision Medicine: A Universal Framework for Optimal Treatment Estimation in Censored Data",
+      "type": "Repo",
+      "url": "https://github.com/wangholly/FairHTEforCENSORED",
+      "author": "wangholly"
+    },
+    {
+      "title": "grdpg-ldp · Signal Recovery from Random Dot-Product Graphs under Local Differential Privacy",
+      "type": "Repo",
+      "url": "https://github.com/sidv23/grdpg-ldp",
+      "author": "sidv23"
+    },
+    {
+      "title": "FSNS · Achieving Fairness through Separability: A Unified Framework for Fair Representation Learning",
+      "type": "Repo",
+      "url": "https://github.com/Taeuk-Jang/FSNS",
+      "author": "Taeuk-Jang"
+    },
+    {
+      "title": "Fair-FL · Global Group Fairness in Federated Learning via Function Tracking",
+      "type": "Repo",
+      "url": "https://github.com/yvesrychener/Fair-FL",
+      "author": "yvesrychener"
+    },
+    {
+      "title": "PriSMA · Differential Privacy in Distributed Learning: Beyond Uniformly Bounded Stochastic Gradients",
+      "type": "Repo",
+      "url": "https://github.com/Etherial-h/PriSMA",
+      "author": "Etherial-h"
+    },
+    {
+      "title": "FairPFN · FairPFN: A Tabular Foundation Model for Causal Fairness",
+      "type": "Repo",
+      "url": "https://github.com/jr2021/FairPFN",
+      "author": "jr2021"
+    },
+    {
+      "title": "inequity-bounds · Auditing Fairness under Unobserved Confounding",
+      "type": "Repo",
+      "url": "https://github.com/lasilab/inequity-bounds",
+      "author": "lasilab"
+    },
+    {
+      "title": "label_differential_privacy · Does Label Differential Privacy Prevent Label Inference Attacks?",
+      "type": "Repo",
+      "url": "https://github.com/jinpz/label_differential_privacy",
+      "author": "jinpz"
+    },
+    {
+      "title": "BCDP-CodeBase.git · Enhancing Feature-Specific Data Protection via Bayesian Coordinate Differential Privacy",
+      "type": "Repo",
+      "url": "https://github.com/syomantak/BCDP-CodeBase.git",
+      "author": "syomantak"
+    },
+    {
+      "title": "Counting-Graphlets-of-Size-k-under-Local-Differential-Privacy · Counting Graphlets of Size k under Local Differential Privacy",
+      "type": "Repo",
+      "url": "https://github.com/gcwsilver/Counting-Graphlets-of-Size-k-under-Local-Differential-Privacy",
+      "author": "gcwsilver"
+    },
+    {
+      "title": "AUC-based-Fairness-Constraints · Stochastic Methods for AUC Optimization subject to AUC-based Fairness Constraints",
+      "type": "Repo",
+      "url": "https://github.com/yaoyao7/AUC-based-Fairness-Constraints",
+      "author": "yaoyao7"
+    },
+    {
+      "title": "CCLB · Causal Logistic Bandits with Counterfactual Fairness Constraints",
+      "type": "Repo",
+      "url": "https://github.com/jchen-research/CCLB",
+      "author": "jchen-research"
+    },
+    {
+      "title": "FACTER · FACTER: Fairness-Aware Conformal Thresholding and Prompt Engineering for Enabling Fair LLM-Based Recommender Systems",
+      "type": "Repo",
+      "url": "https://github.com/AryaFayyazi/FACTER",
+      "author": "AryaFayyazi"
+    },
+    {
+      "title": "Dame · Distribution-Aware Mean Estimation under User-level Local Differential Privacy",
+      "type": "Repo",
+      "url": "https://github.com/hugorichard/Dame",
+      "author": "hugorichard"
+    },
+    {
+      "title": "Online Multi-Class Selection with Group Fairness Guarantee",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/1e4ee602db582b0a8c36d24d8e29dd0b-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "FACTER: Fairness-Aware Conformal Thresholding and Prompt Engineering for Enabling Fair LLM-Based Recommender Systems",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/fayyazi25a.html",
+      "author": "Arya Fayyazi"
+    },
+    {
+      "title": "DANCE: Dual Unbiased Expansion with Group-acquired Alignment for Out-of-distribution Graph Fairness Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/wang25bf.html",
+      "author": "Yifan Wang"
+    },
+    {
+      "title": "Unifying Proportional Fairness in Centroid and Non-Centroid Clustering",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/32b640528f5b67975562210f00c131ed-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Kernel-based Equalized Odds: A Quantification of Accuracy-Fairness Trade-off in Fair Representation Learning",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/85a47d32fbf29bb8d42cdd980b719959-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Fairness-Regularized Online Optimization with Switching Costs",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/1bd359b32ab8b2a6bbafa1ed2856cf40-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Efficient Fairness-Performance Pareto Front Computation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/38a07d590cc758ab4daa845ca36a372d-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "A Checks-and-Balances Framework for Context-Aware Ethical AI Alignment",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/chang25a.html",
+      "author": "Edward Y Chang"
+    },
+    {
+      "title": "Size-adaptive Hypothesis Testing for Fairness",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/8cdc8e07038dcd423d382048b7063d07-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Optimal Regret of Bandits under Differential Privacy",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/a70522d112322111cbf19c69e927eaf2-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Optimizing Noise Distributions for Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/gilani25a.html",
+      "author": "Atefeh Gilani"
+    },
+    {
+      "title": "Bridging Fairness and Efficiency in Conformal Inference: A Surrogate-Assisted Group-Clustered Approach",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/gao25c.html",
+      "author": "Chenyin Gao"
+    },
+    {
+      "title": "Continual Release Moment Estimation with Differential Privacy",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/52eebfd420ebdb66bd9b925981af922c-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Mitigating the Privacy–Utility Trade-off in Decentralized Federated Learning via f-Differential Privacy",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/f6913c4fd14f608077a4145f2744ec89-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Convex Approximation of Two-Layer ReLU Networks for Hidden State Differential Privacy",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/68b8d2bc77268facfc75a78782da9559-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Causal Logistic Bandits with Counterfactual Fairness Constraints",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/chen25bk.html",
+      "author": "Jiajun Chen"
+    },
+    {
+      "title": "InvisibleInk: High-Utility and Low-Cost Text Generation with Differential Privacy",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/61432775ec681f7ac6e7d335fa933e4f-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Do You Really Need Public Data? Surrogate Public Data for Differential Privacy on Tabular Data",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/0e9354232996c1b2c54d38a41393d791-Abstract-Datasets_and_Benchmarks_Track.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Collaborative Mean Estimation Among Heterogeneous Strategic Agents: Individual Rationality, Fairness, and Truthful Contribution",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/clinton25a.html",
+      "author": "Alex Clinton"
+    },
+    {
+      "title": "FedFACT: A Provable Framework for Controllable Group-Fairness Calibration in Federated Learning",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/17ca2b635fdb94dbd3292da790e3fd46-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Preserving AUC Fairness in Learning with Noisy Protected Groups",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/wu25q.html",
+      "author": "Mingyang Wu"
+    },
+    {
+      "title": "Accelerating Spectral Clustering under Fairness Constraints",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/tonin25a.html",
+      "author": "Francesco Tonin"
+    },
+    {
+      "title": "Settling the Maximin Share Fairness for Scheduling among Groups of Machines",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/li25cp.html",
+      "author": "Bo Li"
+    },
+    {
+      "title": "FairRR: Pre-Processing for Group Fairness through Randomized Response",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v238/john-ward24a.html",
+      "author": "Joshua John Ward"
+    },
+    {
+      "title": "Standardized Interpretable Fairness Measures for Continuous Risk Scores",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/becker24a.html",
+      "author": "Ann-Kristin Becker"
+    },
+    {
+      "title": "Causal Conceptions of Fairness and their Consequences",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v162/nilforoshan22a.html",
+      "author": "Hamed Nilforoshan"
+    },
+    {
+      "title": "Distribution-Aware Mean Estimation under User-level Local Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v258/pla25a.html",
+      "author": "Corentin Pla"
+    },
+    {
+      "title": "Interpolating Item and User Fairness in Multi-Sided Recommendations",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/59d4e18a60490b9ed9913f3be2b14839-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Fully-Adaptive Composition in Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/whitehouse23a.html",
+      "author": "Justin Whitehouse"
+    },
+    {
+      "title": "Perceptual Fairness in Image Restoration",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/821d5c03ff3bbb574c876bb6beef98b2-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Efficient Estimation of a Gaussian Mean with Local Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v258/nikita25a.html",
+      "author": "Kalinin Nikita"
+    },
+    {
+      "title": "Prior-itizing Privacy: A Bayesian Approach to Setting the Privacy Budget in Differential Privacy",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/a47f5cdff1469751597d78e803fc590f-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Fair Risk Control: A Generalized Framework for Calibrating Multi-group Fairness Risks",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/zhang24be.html",
+      "author": "Lujing Zhang"
+    },
+    {
+      "title": "Position: Beyond Personhood: Agency, Accountability, and the Limits of Anthropomorphic Ethical Analysis",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/dai24a.html",
+      "author": "Jessica Dai"
+    },
+    {
+      "title": "Achieving Fairness at No Utility Cost via Data Reweighing with Influence",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v162/li22p.html",
+      "author": "Peizhao Li"
+    },
+    {
+      "title": "Label differential privacy via clustering",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v151/esfandiari22a.html",
+      "author": "Hossein Esfandiari"
+    },
+    {
+      "title": "Auditing Fairness under Unobserved Confounding",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v238/byun24a.html",
+      "author": "Yewon Byun"
+    },
+    {
+      "title": "Remembering to Be Fair: Non-Markovian Fairness in Sequential Decision Making",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/alamdari24a.html",
+      "author": "Parand A. Alamdari"
+    },
+    {
+      "title": "Federated Linear Contextual Bandits with User-level Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/huang23q.html",
+      "author": "Ruiquan Huang"
+    },
+    {
+      "title": "Concurrent Shuffle Differential Privacy Under Continual Observation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/tenenbaum23a.html",
+      "author": "Jay Tenenbaum"
+    },
+    {
+      "title": "Enhancing Feature-Specific Data Protection via Bayesian Coordinate Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v258/aliakbarpour25a.html",
+      "author": "Maryam Aliakbarpour"
+    },
+    {
+      "title": "Generalized PTR: User-Friendly Recipes for Data-Adaptive Algorithms with Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v206/redberg23a.html",
+      "author": "Rachel Redberg"
+    },
+    {
+      "title": "Does Label Differential Privacy Prevent Label Inference Attacks?",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v206/wu23a.html",
+      "author": "Ruihan Wu"
+    },
+    {
+      "title": "Subset Selection Based On Multiple Rankings in the Presence of Bias: Effectiveness of Fairness Constraints for Multiwinner Voting Score Functions",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/boehmer23a.html",
+      "author": "Niclas Boehmer"
+    },
+    {
+      "title": "Individual Fairness in Graph Decomposition",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/munagala24a.html",
+      "author": "Kamesh Munagala"
+    },
+    {
+      "title": "Regret, stability & fairness in matching markets with bandit learners",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v151/cen22a.html",
+      "author": "Sarah H. Cen"
+    },
+    {
+      "title": "On The Fairness Impacts of Hardware Selection in Machine Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/nelaturu24a.html",
+      "author": "Sree Harsha Nelaturu"
+    },
+    {
+      "title": "Instance-Specific Asymmetric Sensitivity in Differential Privacy",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/fed12564dc3dd40cfdc1c359a2e6884e-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Differentially Private Graph Data Release: Inefficiencies & Unfairness",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v258/fioretto25a.html",
+      "author": "Ferdinando Fioretto"
+    },
+    {
+      "title": "Understanding Instance-Level Impact of Fairness Constraints",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v162/wang22ac.html",
+      "author": "Jialu Wang"
+    },
+    {
+      "title": "User-item fairness tradeoffs in recommendations",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/cf836efd32fd53493e02d26670f04d46-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Stability and Multigroup Fairness in Ranking with Uncertain Predictions",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/devic24a.html",
+      "author": "Siddartha Devic"
+    },
+    {
+      "title": "Differential Privacy, Linguistic Fairness, and Training Data Influence: Impossibility and Possibility Theorems for Multilingual Language Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/rust23a.html",
+      "author": "Phillip Rust"
+    },
+    {
+      "title": "Scalable Spectral Clustering with Group Fairness Constraints",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v206/wang23h.html",
+      "author": "Ji Wang"
+    },
+    {
+      "title": "On the Vulnerability of Fairness Constrained Learning to Malicious Noise",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v238/blum24a.html",
+      "author": "Avrim Blum"
+    },
+    {
+      "title": "Fairness in Matching under Uncertainty",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/devic23a.html",
+      "author": "Siddartha Devic"
+    },
+    {
+      "title": "Fast Feature Selection with Fairness Constraints",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v206/quinzan23a.html",
+      "author": "Francesco Quinzan"
+    },
+    {
+      "title": "Global Group Fairness in Federated Learning via Function Tracking",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v258/rychener25a.html",
+      "author": "Yves Rychener"
+    },
+    {
+      "title": "Transfer Learning In Differential Privacy’s Hybrid-Model",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v162/kohen22a.html",
+      "author": "Refael Kohen"
+    },
+    {
+      "title": "FLIPHAT: Joint Differential Privacy for High Dimensional Linear Bandits",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v258/roy25b.html",
+      "author": "Saptarshi Roy"
+    },
+    {
+      "title": "Intersectional Unfairness Discovery",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/xu24d.html",
+      "author": "Gezheng Xu"
+    },
+    {
+      "title": "Wasserstein Distributionally Robust Optimization through the Lens of Structural Causal Models and Individual Fairness",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/4ae5cdacb9152d95661bc3c620b75aba-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Active fairness auditing",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v162/yan22c.html",
+      "author": "Tom Yan"
+    },
+    {
+      "title": "Fairness in Submodular Maximization over a Matroid Constraint",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v238/el-halabi24a.html",
+      "author": "Marwa El Halabi"
+    },
+    {
+      "title": "Robin Hood and Matthew Effects: Differential Privacy Has Disparate Impact on Synthetic Data",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v162/ganev22a.html",
+      "author": "Georgi Ganev"
+    },
+    {
+      "title": "Discrete Distribution Estimation under User-level Local Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v206/acharya23a.html",
+      "author": "Jayadev Acharya"
+    },
+    {
+      "title": "Counting Graphlets of Size k under Local Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v258/suppakitpaisarn25a.html",
+      "author": "Vorapong Suppakitpaisarn"
+    },
+    {
+      "title": "Label differential privacy and private training data release",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/busa-fekete23a.html",
+      "author": "Robert Istvan Busa-Fekete"
+    },
+    {
+      "title": "FairProof : Confidential and Certifiable Fairness for Neural Networks",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/yadav24a.html",
+      "author": "Chhavi Yadav"
+    },
+    {
+      "title": "Stochastic Methods for AUC Optimization subject to AUC-based Fairness Constraints",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v206/yao23b.html",
+      "author": "Yao Yao"
+    },
+    {
+      "title": "Proportional Fairness in Non-Centroid Clustering",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/220cbc7435d6a56205c87d73d15d9eda-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Flexible Accuracy for Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v151/bansal22a.html",
+      "author": "Aman Bansal"
+    },
+    {
+      "title": "Beyond the Calibration Point: Mechanism Comparison in Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/kaissis24a.html",
+      "author": "Georgios Kaissis"
+    },
+    {
+      "title": "Advancing Fairness in Precision Medicine: A Universal Framework for Optimal Treatment Estimation in Censored Data",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v258/wang25k.html",
+      "author": "Hongni Wang"
+    },
+    {
+      "title": "Improved Communication-Privacy Trade-offs in $L_2$ Mean Estimation under Streaming Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24v.html",
+      "author": "Wei-Ning Chen"
+    },
+    {
+      "title": "FAIRER: Fairness as Decision Rationale Alignment",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/li23h.html",
+      "author": "Tianlin Li"
+    },
+    {
+      "title": "Active Sampling for Min-Max Fairness",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v162/abernethy22a.html",
+      "author": "Jacob D Abernethy"
+    },
+    {
+      "title": "The Fairness-Quality Tradeoff in Clustering",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/d52ae52af3e3fcf1266fb1f282fd7206-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Fairness Indicators on TF-Hub Text Embeddings | Responsible AI Toolkit | TensorFlow",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/responsible_ai/fairness_indicators/tutorials/Fairness_Indicators_on_TF_Hub_Text_Embeddings",
+      "author": "TensorFlow",
+      "level": 3
+    },
+    {
+      "title": "Tutorial - Addressing Bias and Fairness in Machine Learning: A Practical Guide and Hands-on Tutorial | Dealing with Bias and Fairness in Building Data Science/ML/AI Systems",
+      "type": "Course",
+      "url": "https://dssg.github.io/fairness_tutorial/",
+      "author": "Data Science for Social Good",
+      "level": 3
+    },
+    {
+      "title": "NIST AI RMF Playbook: Govern",
+      "type": "Docs",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+      "author": "NIST",
+      "level": 2
+    },
+    {
+      "title": "Performing a Fairness Assessment",
+      "type": "Docs",
+      "url": "https://fairlearn.org/main/user_guide/assessment/perform_fairness_assessment.html",
+      "author": "Fairlearn contributors",
+      "level": 2
+    },
+    {
+      "title": "FaceSSD Fairness Indicators Example Colab | Responsible AI Toolkit | TensorFlow",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/responsible_ai/fairness_indicators/tutorials/Facessd_Fairness_Indicators_Example_Colab",
+      "author": "TensorFlow",
+      "level": 3
+    },
+    {
+      "title": "Quick start: Evaluate a machine learning model | IBM watsonx.ai and watsonx.governance 2.3.x | IBM Documentation",
+      "type": "Course",
+      "url": "https://www.ibm.com/docs/en/watsonx/w-and-w/2.3.x?topic=ai-evaluate-machine-learning-model",
+      "author": "IBM",
+      "level": 2
+    },
+    {
+      "title": "Tutorial to the fairness R package",
+      "type": "Docs",
+      "url": "https://cran.r-project.org/web/packages/fairness/vignettes/fairness.html",
+      "author": "CRAN",
+      "level": 2
+    },
+    {
+      "title": "Assess AI Systems and Make Data-Driven Decisions with Azure Machine Learning Responsible AI Dashboard - Azure Machine Learning | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/train-model-debug-with-responsible-ai-dashboard-azure-machine-learning/",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Implement Differential Privacy with TensorFlow Privacy  |  Responsible AI Toolkit",
+      "type": "Docs",
+      "url": "https://www.tensorflow.org/responsible_ai/privacy/tutorials/classification_privacy",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "Pandas DataFrame to Fairness Indicators Case Study  |  Responsible AI Toolkit  |  TensorFlow",
+      "type": "Docs",
+      "url": "https://www.tensorflow.org/responsible_ai/fairness_indicators/tutorials/Fairness_Indicators_Pandas_Case_Study",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "Mitigations — Fairlearn 0.13.0 documentation",
+      "type": "Docs",
+      "url": "https://fairlearn.org/v0.13/user_guide/mitigation/index.html",
+      "author": "Fairlearn",
+      "level": 2
+    },
+    {
+      "title": "Measure\n\n\n      \n  \n  - AIRC",
+      "type": "Docs",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+      "author": "NIST",
+      "level": 3
+    },
+    {
+      "title": "Introduction to Fairness Indicators  |  Responsible AI Toolkit  |  TensorFlow",
+      "type": "Docs",
+      "url": "https://www.tensorflow.org/responsible_ai/fairness_indicators/tutorials/Fairness_Indicators_Example_Colab",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "TensorFlow Constrained Optimization Example Using CelebA Dataset  |  Responsible AI Toolkit",
+      "type": "Docs",
+      "url": "https://www.tensorflow.org/responsible_ai/fairness_indicators/tutorials/Fairness_Indicators_TFCO_CelebA_Case_Study",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "Manage\n\n\n      \n  \n  - AIRC",
+      "type": "Docs",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+      "author": "NIST",
+      "level": 2
+    }
+  ]
+}

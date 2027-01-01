@@ -1,0 +1,1878 @@
+{
+  "skill": "Voiceover & Text-to-Speech (ElevenLabs)",
+  "resources": [
+    {
+      "title": "Meta Demucs Open-Source Stem Splitter",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/demucs",
+      "level": 1
+    },
+    {
+      "title": "How to make AI Voiceovers that sound Human (2025 ElevenLabs Text to Speech Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vs6vJwmJL0Y",
+      "level": 1
+    },
+    {
+      "title": "How to Generate Trending AI Voice for Free (Unlimited Use)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JNEYa2YrpT8",
+      "level": 1
+    },
+    {
+      "title": "How to Make Your AI Voice Sound 100% Real",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qS4EfRE84Q4",
+      "level": 1
+    },
+    {
+      "title": "The Free Claude Skill That Gives AI Characters a Real Voice (entire workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r2K2ZvJio7I",
+      "level": 1
+    },
+    {
+      "title": "With Inworld’s voice direction, you can guide your AI’s tone, pitch, and delivery. #tts #voiceai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QyZr-nRzb-k",
+      "level": 1
+    },
+    {
+      "title": "How to make an AI conversation with multiple voices | Inworld Text-to-Speech tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-jsWZeKgIE0",
+      "level": 1
+    },
+    {
+      "title": "Gemini 3.8 Flash TTS: Developer Guide",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/learn/gemini-3-8-flash-tts-developer-guide",
+      "level": 1
+    },
+    {
+      "title": "Hugging Face Audio Course",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/audio-course/chapter0/introduction",
+      "level": 1
+    },
+    {
+      "title": "How to make this AI generated voice 🎙️😵 |Day-1| #shorts #capcut #edit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=njP23L91Jjg",
+      "level": 1
+    },
+    {
+      "title": "How to do text to speech🔥 #fyp #capcut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xVlESuvoA1k",
+      "level": 1
+    },
+    {
+      "title": "Google AI Studio Text-to-Speech Tutorial: 100% Free & More Realistic than ElevenLabs!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a57G-r-0Faw",
+      "level": 1
+    },
+    {
+      "title": "How to get my LIGHT YAGAMI ai VOICE [Easeus]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k7xEjZdeefE",
+      "level": 1
+    },
+    {
+      "title": "🎙️ InShot AI Speech | Convert Text to Speech with AI | 🗣️InShot AI Voice Generator Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CqR7BhTh23w",
+      "level": 1
+    },
+    {
+      "title": "How to Use Text to Speech in CapCut 2026 🔥 | AI Voice Editing Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zqgzmc-S860",
+      "level": 1
+    },
+    {
+      "title": "How to Get PERFECT Voice Consistency in Your AI Videos (NEW Method)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IX21wLPF5JM",
+      "level": 1
+    },
+    {
+      "title": "How to Edit AI Voice Overs for YouTube Monetization (Masterclass 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=shZrY08up4E",
+      "level": 1
+    },
+    {
+      "title": "AI Voice Generator Tutorial using Google AI Studio (Gemini) | Text to Voice | Waqas Bhatti",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zG1RVp08MFo",
+      "level": 1
+    },
+    {
+      "title": "How To Make Realistic AI Voice That Sounds 100% Human (Full Breakdown)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_KSUS6Z2Afg",
+      "level": 1
+    },
+    {
+      "title": "How to Use Fish Audio S2 Text to Speech in ComfyUI (Ep10)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yUYB8p6zhoE",
+      "level": 1
+    },
+    {
+      "title": "How To Use Google Ai Studio For Voice Generation (Tutorial 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8TT7MM6XMIc",
+      "level": 1
+    },
+    {
+      "title": "Qwen3-TTS Tutorial: Open-Source Voice Design & Cloning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MOIyC9w1Wi0",
+      "level": 1
+    },
+    {
+      "title": "How To Use Google AI Studio Text To Speech - Step By Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7yoZMtZjDuU",
+      "level": 1
+    },
+    {
+      "title": "How to Direct an AI Voice Like a Real Actor (Eleven v4 Tutorial)vv",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pcEIM985Nk8",
+      "level": 1
+    },
+    {
+      "title": "Chatterbox TTS Is the Best Voice Mimicking Tool I’ve Tested Yet (Full Install Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jzt4D2V0cNY",
+      "level": 1
+    },
+    {
+      "title": "Google AI Studio Text to Speech Is UNLIMITED ! (2026 Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uh0r4I6CCAk",
+      "level": 1
+    },
+    {
+      "title": "How to Generate Text-to-Speech Using Google AI Studio (2026) | Free AI Voice Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=so6RQ4-N1jI",
+      "level": 1
+    },
+    {
+      "title": "Google AI Studio Text to Speech Is UNLIMITED (2026 Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5qU_dc23JOU",
+      "level": 1
+    },
+    {
+      "title": "How to Use Text-to-Speech with Google AI Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o6AW5vpLILg",
+      "level": 1
+    },
+    {
+      "title": "How to Create Text to Speech Voiceovers with ElevenLabs! (Easy Tutorial 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bDbLTeTr6to",
+      "level": 1
+    },
+    {
+      "title": "How to Use Gemini Text to Speech in Google AI Studio (Quick Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Td3oMV-qYTU",
+      "level": 1
+    },
+    {
+      "title": "How to Make Ai Sing with YOUR Voice (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lH3lWuwu3r8",
+      "level": 1
+    },
+    {
+      "title": "Local Text-to-Speech with Python | Kokoro TTS Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5sT-nx1ZhFA",
+      "level": 1
+    },
+    {
+      "title": "How to Use Google AI Studio for Voice Generation | Gemini TTS Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DXgA25tkwZ8",
+      "level": 1
+    },
+    {
+      "title": "How To USE Google AI Studio For Text To Speech Voice (QUICK & EASY) 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GgTRVEK1EX8",
+      "level": 1
+    },
+    {
+      "title": "Kokoro TTS Extend Complete Installation Guide (2026) | Realistic AI Voices on CPU",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-gEfcqNPcPw",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Voiceovers for YouTube Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eTY_bcki-Pk",
+      "level": 1
+    },
+    {
+      "title": "How to Run Kokoro TTS on Google Colab Free T4 GPU Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Oqx6-C63R88",
+      "level": 1
+    },
+    {
+      "title": "Inworld AI Voice Generate Kaise Kare – Step by Step Guide (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V9pTGJND_9M",
+      "level": 1
+    },
+    {
+      "title": "Install Kokoro TTS: Free AI Voice, Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=11wj3HS1w-8",
+      "level": 1
+    },
+    {
+      "title": "How to Get Free Unlimited AI Voices (Kokoro TTS & Fish Audio)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TvN5WzbGM8E",
+      "level": 1
+    },
+    {
+      "title": "How To USE Google AI Studio For Text To Speech Voice (step by step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D0B985AnjlA",
+      "level": 1
+    },
+    {
+      "title": "How to Create NPC Voices with AI | Text to Speech for Games",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bTHBrkf9DaQ",
+      "level": 1
+    },
+    {
+      "title": "How To Create REALISTIC Voice Overs with AI!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rohpHVAWo_A",
+      "level": 1
+    },
+    {
+      "title": "How to Generate Realistic AI Voice for YouTube - like Isaac 🚀 (Step-by-Step Guide!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ENxKhMrZE8A",
+      "level": 1
+    },
+    {
+      "title": "CapCut Voice Over Tutorial: Create Professional Voiceovers with Your Voice & AI!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LtGSDvW8XdE",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI Text-to-Speech for Beginners (comfyui Kokoro Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JTnr_6raw1c",
+      "level": 1
+    },
+    {
+      "title": "This Open-Source TTS Turns Any Voice Into Full Song",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7ss815sohes",
+      "level": 1
+    },
+    {
+      "title": "How to create an AI voiceover for video (text to speech)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VtJc4ITPk8k",
+      "level": 1
+    },
+    {
+      "title": "Best Free Realistic AI Voice Generator? - Chatterbox TTS Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jcS1OXLMC2k",
+      "level": 1
+    },
+    {
+      "title": "How to Install and Use ChatterBox AI TTS with Pinokio AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ahsgeipby1Q",
+      "level": 1
+    },
+    {
+      "title": "Shaunwei/RealChar",
+      "type": "Repo",
+      "url": "https://github.com/Shaunwei/RealChar",
+      "level": 1
+    },
+    {
+      "title": "Generate Image & Video with ElevenLabs (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BmMxkpm12vc",
+      "level": 1
+    },
+    {
+      "title": "How to Create Audiobooks with ElevenLabs for Free (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KI7fb8_XCd0",
+      "level": 1
+    },
+    {
+      "title": "Build Full AI Ads with Flows in ElevenLabs (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nlq81YXkn3Q",
+      "level": 1
+    },
+    {
+      "title": "How to Use ElevenLabs AI (Complete Voiceover Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yDTbAxJ3sKI",
+      "level": 1
+    },
+    {
+      "title": "How to Transcribe Audio to Text for Free on PC",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FhDf_3K1PFA",
+      "level": 1
+    },
+    {
+      "title": "I Built an AI Voice Agent That Actually Works (AI Receptionist Full Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JSYOZvtkAx4",
+      "level": 1
+    },
+    {
+      "title": "Gemini 3.5 Transcribe: Developer Guide",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/learn/gemini-3-5-transcribe-developer-guide",
+      "level": 1
+    },
+    {
+      "title": "Recording start/stop audio tone",
+      "type": "Docs",
+      "url": "https://help.descript.com/squadcast/record-tone",
+      "level": 1
+    },
+    {
+      "title": "Audiobooks",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-creative/products/audiobooks",
+      "level": 1
+    },
+    {
+      "title": "How to choose the right model",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/choosing-the-right-model",
+      "level": 1
+    },
+    {
+      "title": "Create Custom AI Voices with ElevenLabs - AI Voice Creator (Full Prompt Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WbNvWy4FHhg",
+      "level": 1
+    },
+    {
+      "title": "Speech to Text quickstart",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/speech-to-text",
+      "level": 1
+    },
+    {
+      "title": "Speech to Text",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-creative/playground/speech-to-text",
+      "level": 1
+    },
+    {
+      "title": "Transcripts",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-creative/products/transcripts",
+      "level": 1
+    },
+    {
+      "title": "How to get the viral AI voice | Elevenlabs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_QvmVbdMLCo",
+      "level": 1
+    },
+    {
+      "title": "How To Use Elevenlabs - Master This AI Voice Generator in 23 minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s7p6OLwV_50",
+      "level": 1
+    },
+    {
+      "title": "How to Automatically Transcribe Audio or Video to Text For Free",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KsX3fRnC_HQ",
+      "level": 1
+    },
+    {
+      "title": "How to Use OpenAI's Whisper for Perfect Transcriptions (Speech to Text)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dg_TWk8Zfjk",
+      "level": 1
+    },
+    {
+      "title": "How to Use ElevenLabs | Beginner's Guide 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GtnRt1QlVkA",
+      "level": 1
+    },
+    {
+      "title": "How to Use Eleven Labs Text-to-Speech – Eleven Labs Beginner Tutorial (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zZ5b4mzdh6M",
+      "level": 1
+    },
+    {
+      "title": "Master ElevenLabs in 2 Hours: Complete Voice AI Beginner's Guide for 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8U1pkGRGudw",
+      "level": 1
+    },
+    {
+      "title": "Eleven Realtime",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime",
+      "level": 1
+    },
+    {
+      "title": "How to Use ElevenLabs: Create Ultra Realistic AI Voices (Text-to-Speech)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1h0X9aZ8Ww8",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.5 Tutorial: Consistent Voices With Elevenlabs V4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lnr568_7FJw",
+      "level": 1
+    },
+    {
+      "title": "How to Transcribe Audio to Text with ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8SV_Dj9Kebo",
+      "level": 1
+    },
+    {
+      "title": "The Only ElevenLabs Tutorial You'll Need (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zozt9QfAwcg",
+      "level": 1
+    },
+    {
+      "title": "Elevenlabs Is Insane for AI Filmmaking & Realism (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jj7mH9tX99g",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs Voice Cloning (How To Clone Voice In ElevenLabs)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Siz_aFR3vhU",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs Speech to Speech Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GBdOQClluIA",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Your Voice with ElevenLabs for AI Voiceovers (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5i04KFo-UWE",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate Beginners Guide To ElevenLabs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dg9euwJr4tU",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs for Beginners - Full Course (2026) | Complete 1-Hour Tutorial & Step by Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Njl6qCc5qKw",
+      "level": 1
+    },
+    {
+      "title": "Elevenlabs Studio Tutorial For Beginners 2026 (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-Hhm3d1nEGI",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs for Beginners – Creating and Cloning AI Voices, Generating Music and Sounds (German) P...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LMdwLKobQfk",
+      "level": 1
+    },
+    {
+      "title": "How to Use ElevenLabs v4: Complete Beginner's Guide [ +Voice Cloning ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RjLRfnTVlqE",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs Complete Platform Tutorial 2026: Beginner To Pro In 50 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6-WqxzJz8Wg",
+      "level": 1
+    },
+    {
+      "title": "How to use Elevenlabs in 2027 | Elevenlabs Complete Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gbgVKzIDhoo",
+      "level": 1
+    },
+    {
+      "title": "Transform Your Voice into a Career: Audiobook Narration 101",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c98GvZsqU6w",
+      "level": 1
+    },
+    {
+      "title": "How to Make an Audiobook with AI (Step by Step Full Tutorial 2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yZHhPov3neM",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Your Voice With ElevenLabs in 10 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jrlC3TDKJx4",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Your Voice With ElevenLabs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VcglBp7gA4k",
+      "level": 1
+    },
+    {
+      "title": "How to Create an Audiobook using ElevenLabs AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w7YDAdoj7vE",
+      "level": 1
+    },
+    {
+      "title": "How To Make A Custom Voice In ElevenLabs (Fast & Easy Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KMWFoWlsxck",
+      "level": 1
+    },
+    {
+      "title": "How To Clone Your Voice In ElevenLabs - Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1v8qJRUBaDM",
+      "level": 1
+    },
+    {
+      "title": "Make Money With ElevenLabs Voice Cloning (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cND2UJXcgD4",
+      "level": 1
+    },
+    {
+      "title": "How to Create Realistic AI Voiceovers (FREE) | AI Narration Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k_O_-PwW_6Q",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Your Voice in ElevenLabs Free Plan 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KMdHrvef_0w",
+      "level": 1
+    },
+    {
+      "title": "FREE AI Transcription in Concat Video Editor | Whisper AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ChhbXPdq9S8",
+      "level": 1
+    },
+    {
+      "title": "Create & Edit Monetization-Safe AI Narration/Dialogue Videos | Complete Step-by-Step Masterclass",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dm50wsC6FqY",
+      "level": 1
+    },
+    {
+      "title": "Turn Your Book into an Audiobook with AI (ElevenLabs Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JL9ORwNDOb4",
+      "level": 1
+    },
+    {
+      "title": "How to Automate Transcription with Whisper AI (Step-by-Step Setup) 2026 (Free Version)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xc5ICZm1pgA",
+      "level": 1
+    },
+    {
+      "title": "How to Transcribe Long Audio Files with Whisper AI 2026 (Free Version)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cmhjIGUVXt8",
+      "level": 1
+    },
+    {
+      "title": "I Made an Audiobook With AI Voices (NotebookLM + VocalLab AI Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9k1ckBi3sB4",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs Voice Cloning Free & No Credit Cad (How to Clone a Voice in ElevenLabs 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hmiDcKf5GOk",
+      "level": 1
+    },
+    {
+      "title": "Free AI Transcription With Whisper: Step-by-Step Guide (2026) | Kept or Cut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7MkZ1m2aW4Q",
+      "level": 1
+    },
+    {
+      "title": "How to turn your book into an audiobook with AI voices | Audiobook Studio tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pgx94jIQCTo",
+      "level": 1
+    },
+    {
+      "title": "How To Dub A YouTube Video in ElevenLabs (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7d9mET1FJJ8",
+      "level": 1
+    },
+    {
+      "title": "How to Use ElevenLabs Dubbing (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WJQmNjT7vKc",
+      "level": 1
+    },
+    {
+      "title": "Elevenlabs Instant Soundtrack Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=koL3fVfKvwA",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs Voice Cloning Tutorial Made Simple (Anyone Can Do This)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6AvhJHQ6SqI",
+      "level": 1
+    },
+    {
+      "title": "How To Create an Audiobook With AI in 2025 (Make AI Narrated Audiobooks Fast & Easy)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PFoZlVYwvaY",
+      "level": 1
+    },
+    {
+      "title": "How to Use Google Gemini to Automatically Transcribe Audio or Video to Text Transcripts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BMe9QFU2GSY",
+      "level": 1
+    },
+    {
+      "title": "How to Make Money Narrating Audiobooks (No Experience Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nW9oJuj772A",
+      "level": 1
+    },
+    {
+      "title": "How to Make the Perfect AI Voice Clone with Eleven Labs (And Why You Should)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vd3BYlsAFxg",
+      "level": 1
+    },
+    {
+      "title": "MacWhisper Tutorial 2026 — The Best Free AI Transcription App?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dNHRVUGT5e0",
+      "level": 1
+    },
+    {
+      "title": "How to Create Audiobooks Using ElevenLabs AI (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fpYoEMG_3fw",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs Multiple Voices Master Class (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MZHxRpI0rPc",
+      "level": 1
+    },
+    {
+      "title": "faster-whisper",
+      "type": "Repo",
+      "url": "https://github.com/guillaumekln/faster-whisper",
+      "level": 1
+    },
+    {
+      "title": "How To Use Whisper AI To Transcribe Anything For Free!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FDreeybn5FY",
+      "level": 1
+    },
+    {
+      "title": "How to Transcribe Audio with ChatGPT Using Whisper (Easy ✅)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5uX27H3FBfs",
+      "level": 1
+    },
+    {
+      "title": "Transcribe Audio & Video to Text Using Whisper FREE with Python (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FarqAx_RoNg",
+      "level": 1
+    },
+    {
+      "title": "How To Use OpenAI Whisper for Transcription 2025 (Complete Walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=djnCtjlr8tg",
+      "level": 1
+    },
+    {
+      "title": "How to Make Ai Audiobooks Step-by-Step Tutorial (Free Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ChYjngr-FXs",
+      "level": 1
+    },
+    {
+      "title": "How to Make UNIQUE Voices with AI — NEW ElevenLabs Voice Design (2025 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tsRsFUw-RYo",
+      "level": 1
+    },
+    {
+      "title": "Elevenlabs Voice Design (𝟮𝟬𝟮𝟲) | BEST FULL GUIDE | NO Yapping, To The Point | FAST & EASY",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2eTMd4Wo-Qk",
+      "level": 1
+    },
+    {
+      "title": "How to Install & Use Whisper AI Voice to Text",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ABFqbY_rmEk",
+      "level": 1
+    },
+    {
+      "title": "Transcribe Audio to Text for FREE | Whisper AI Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3_2McMS4wNM",
+      "level": 1
+    },
+    {
+      "title": "Essential Tips for First-Time Audiobook Narrators: Time, Voice, and Stamina | Audible ACX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XvIdC56hHVo",
+      "level": 1
+    },
+    {
+      "title": "What Is ElevenLabs? | ElevenLabs Explained For Dummies",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lgvWO4tOBqs",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLM4Qw3eLZV5womdOS9vcvMO3qEVyEOiPY",
+      "level": 1
+    },
+    {
+      "title": "Use OpenAI's WHISPER for Speech-To-Text on iPhone! | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xykzZ_jX7Ww",
+      "level": 1
+    },
+    {
+      "title": "Clone Your Voice With AI in 5 Minutes - ElevenLabs Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SqrexKjTCQ8",
+      "level": 1
+    },
+    {
+      "title": "How to Make UNIQUE Voices with AI - NEW ElevenLabs Voice Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=veZWdziCas8",
+      "level": 1
+    },
+    {
+      "title": "Learn 97% of ElevenLabs in 20 minutes. I tested ElevenCreative: speech to text, voice cloning, music generation, dubbing, Studio and Flows,",
+      "type": "X",
+      "url": "https://x.com/arsh_goyal/status/2135702677145460942",
+      "level": 1
+    },
+    {
+      "title": "Inworld AI My Review | New Best Text To Voice Ai Tool - ElevenLabs Alternative (Inworld AI Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uaEdrmEInP0",
+      "level": 1
+    },
+    {
+      "title": "How to do Free Speech-to-Text Transcription Better Than Google Premium API",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=msj3wuYf3d8",
+      "level": 1
+    },
+    {
+      "title": "3 Must-Know Tips for Perfect Descript Transcripts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3t3im43TOeU",
+      "level": 1
+    },
+    {
+      "title": "AI and Machine Learning Audiobook",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLMfB6WI9uMzkf3llqPwlgjxMAdzU09L3J",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs",
+      "type": "Article",
+      "url": "https://elevenlabs.io/dubbing",
+      "level": 1
+    },
+    {
+      "title": "VoiceInk",
+      "type": "Repo",
+      "url": "https://github.com/Beingpax/VoiceInk",
+      "level": 1
+    },
+    {
+      "title": "whisper-diarization",
+      "type": "Repo",
+      "url": "https://github.com/MahmoudAshraf97/whisper-diarization",
+      "level": 1
+    },
+    {
+      "title": "openai/whisper-large-v3",
+      "type": "Repo",
+      "url": "https://huggingface.co/openai/whisper-large-v3",
+      "level": 1
+    },
+    {
+      "title": "p0n1/epub_to_audiobook",
+      "type": "Repo",
+      "url": "https://github.com/p0n1/epub_to_audiobook",
+      "level": 1
+    },
+    {
+      "title": "How to Swap Your Voice with AI — ElevenLabs Voice Changer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xU72OLqGdRo",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Your Voice with AI - Realistic AI Voice Clones (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AiRksVoiUAI",
+      "level": 1
+    },
+    {
+      "title": "The Best AI Voice Changer (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d3B3BiCmczc",
+      "level": 1
+    },
+    {
+      "title": "Direct AI Voices with Audio Tags and Voice Changer (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eKSVnRvBTXc",
+      "level": 1
+    },
+    {
+      "title": "How To Remove Background Noise from Audio & Video with AI - Voice Isolator Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QsgYv7-lfCM",
+      "level": 1
+    },
+    {
+      "title": "Voice Isolator quickstart",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/voice-isolator",
+      "level": 1
+    },
+    {
+      "title": "Instant Voice Cloning quickstart",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/voices/instant-voice-cloning",
+      "level": 1
+    },
+    {
+      "title": "Professional Voice Cloning quickstart",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/voices/professional-voice-cloning",
+      "level": 1
+    },
+    {
+      "title": "Voice Design quickstart",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/voices/voice-design",
+      "level": 1
+    },
+    {
+      "title": "Repair audio drift",
+      "type": "Docs",
+      "url": "https://help.descript.com/add-and-manage-media/repair-audio-drift",
+      "level": 1
+    },
+    {
+      "title": "Voice Design",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-creative/voices/voice-design",
+      "level": 1
+    },
+    {
+      "title": "Voice Changer quickstart",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/voice-changer",
+      "level": 1
+    },
+    {
+      "title": "Voice Changer",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/voice-changer",
+      "level": 1
+    },
+    {
+      "title": "Studio Sound",
+      "type": "Docs",
+      "url": "https://help.descript.com/effects-animations-transitions/studio-sound",
+      "level": 1
+    },
+    {
+      "title": "Voice isolator",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-creative/audio-tools/voice-isolator",
+      "level": 1
+    },
+    {
+      "title": "Voice Cloning",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning",
+      "level": 1
+    },
+    {
+      "title": "How To Easily Download And Use An AI-Girl VOICE CHANGER. [No BS Tutorial].",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SxdnGxicJOg",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Your Voice with AI (AI Voice Cloner) | LALAL.AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-N-Yhn26RKU",
+      "level": 1
+    },
+    {
+      "title": "Clone Any Voice FREE: AI Voice Cloning Tutorial (Unlimited!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YSOxJIRaaNE",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Any Voice with RVC on Google Colab | FREE Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VJgOxeGir4M",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Voice For FREE with AI in 60 Seconds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MY2zQ-9VEGY",
+      "level": 1
+    },
+    {
+      "title": "How To Use Your Own Voice In Suno (2026 Update)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VF814YrFQ7U",
+      "level": 1
+    },
+    {
+      "title": "[Free] RVC‘s Realtime AI Voice Changer | The Ultimate AI Voice Changer Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XIKSVb9AYa8",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Your Voice with AI (Most Realistic)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cdzdy2R4JOU",
+      "level": 1
+    },
+    {
+      "title": "How to Train an RVC AI Voice Model in Applio | Complete Training Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aK74dT5VCHs",
+      "level": 1
+    },
+    {
+      "title": "How to use AI Voice Changer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q31dUEypW-E",
+      "level": 1
+    },
+    {
+      "title": "How to Sound Like an Anime Girl With This New AI Voice Changer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_JXbvSTGPoo",
+      "level": 1
+    },
+    {
+      "title": "Real Time AI Voice Changer with RVC ✔ Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JQ8H0pjcrNc",
+      "level": 1
+    },
+    {
+      "title": "Free AI Voice Cloner Tutorial – Sing Any Song With Your Own Voice | AI Music Studio (100% Free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a7gzMFH3cPk",
+      "level": 1
+    },
+    {
+      "title": "How to Setup GPT-SoVITS: The Ultimate Local AI Voice Cloning Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kKE4nm7kLTs",
+      "level": 1
+    },
+    {
+      "title": "How To Fix Bad Audio in Seconds! (Adobe Podcast Enhancement Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B2yLZA7hIVY",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Any Voice Using OPEN-SOURCE AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_HNvflSfPXs",
+      "level": 1
+    },
+    {
+      "title": "How to Clone Any Voice for FREE Using Claude (FREE Skill)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n3YWf4YVzxQ",
+      "level": 1
+    },
+    {
+      "title": "How to Use a FREE AI Girl Voice Changer in Discord & Games (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QtkHCsgzEt4",
+      "level": 1
+    },
+    {
+      "title": "How To Use Adobe Podcast To Enhance Audio (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KfmqU7KSeqk",
+      "level": 1
+    },
+    {
+      "title": "How To Use Adobe Podcast To Enhance Audio (Quick Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ke85qbZuMl4",
+      "level": 1
+    },
+    {
+      "title": "Clone Your Voice Free with Inworld AI | Best AI Voice Cloning Tutorial (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QOGWPrPFiqw",
+      "level": 1
+    },
+    {
+      "title": "Clone ANY Voice for FREE (Unlimited AI Voice Cloning Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mtCLiGYz9OI",
+      "level": 1
+    },
+    {
+      "title": "How to Fix Bad Audio Without a Mic (Adobe Podcast Enhance Speech)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qBPE4LuEN3Q",
+      "level": 1
+    },
+    {
+      "title": "Ai Voice Cloning: How To Clone Your Voice Easily (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6d2jgc_RxUs",
+      "level": 1
+    },
+    {
+      "title": "How To Clone Your Voice Using AI!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y8QPCyTNl0k",
+      "level": 1
+    },
+    {
+      "title": "How To Use RVC Voice Conversion ONLINE For FREE (No GPU Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TSLM1mEAc18",
+      "level": 1
+    },
+    {
+      "title": "How to clone your voice using GPT-SoVITS for FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DbVgXnzyOBY",
+      "level": 1
+    },
+    {
+      "title": "How To Clone Your Voice With AI For Singing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YW8WFa_c_SA",
+      "level": 1
+    },
+    {
+      "title": "Voice to Voice Clone for FREE on Your PC! (RVC Voice Model + Pinokio) | Beginner friendly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OZgHZUTP4YY",
+      "level": 1
+    },
+    {
+      "title": "RVC Web UI - FREE, Open Source AI Voice Cloning - Even For Beginners!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g4td-n8-QZk",
+      "level": 1
+    },
+    {
+      "title": "How to Change Your Voice with AI | Complete Voice.AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UWOadapU-0k",
+      "level": 1
+    },
+    {
+      "title": "How To Build AI Voice Clones on Toys with ESP32 and Hume",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gtann5pdV0I",
+      "level": 1
+    },
+    {
+      "title": "How to Create Stunning AI Voices with Hume AI ( Better Than EleveLabs?)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mnN8PkzpnxM",
+      "level": 1
+    },
+    {
+      "title": "How to make AI covers and AI models with RVC v2 (EASIEST WAY) 🤖 Clone any voice with AI in minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hSxTLCR_95Y",
+      "level": 1
+    },
+    {
+      "title": "How to Sound Like an Anime Girl With This New AI Voice Changer (Short)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dnQotnbHax4",
+      "level": 1
+    },
+    {
+      "title": "Make UNLIMITED AI Voice Conversions, Training, & Covers for FREE: RVCv2 Installation & Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ixB9oalT3cQ",
+      "level": 1
+    },
+    {
+      "title": "RVC V2 Tutorial - Speak in any voice! - Retrieval-based Voice Conversion - Easy AI Voice Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5i_Pyw0gH-M",
+      "level": 1
+    },
+    {
+      "title": "RVC Voice Cloning Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLNcpGzfESCs0",
+      "level": 1
+    },
+    {
+      "title": "CloneVoice AI Review & Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLcA1J1GDabdyVtbcYhBue8kdO2e2qGMTb",
+      "level": 1
+    },
+    {
+      "title": "CloneVoice.ai Official Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PL9iHvM9bPK5U4JtHWFyhmZsuZCgDTqeco",
+      "level": 1
+    },
+    {
+      "title": "Voice Cloning with RVC - Step by Step - Easiest method",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PYQnzIwa4mA",
+      "level": 1
+    },
+    {
+      "title": "LALAL AI - The BEST Voice Changer | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OTaGn4GqPto",
+      "level": 1
+    },
+    {
+      "title": "RVC (Retrieval-based Voice Conversion)",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLknlHTKYxuNshtQQQ0uyfulwfWYRA6TGn",
+      "level": 1
+    },
+    {
+      "title": "RVC Web UI - Open Source AI Voice Cloning",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLTZeh6btm6CBtEJVnSuZyyga2fwZYJN7E",
+      "level": 1
+    },
+    {
+      "title": "New top AI text to speech is here! Free & offline. IndexTTS2 tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=puPqhv52_3Y",
+      "level": 1
+    },
+    {
+      "title": "Here is how to use the Open Source Elevenlabs Alternative! | Voicebox Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7qjp2EI0yK8",
+      "level": 1
+    },
+    {
+      "title": "How to Run Kokoro TTS Locally to Replace ElevenLabs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yt2wAbiYBso",
+      "level": 1
+    },
+    {
+      "title": "how to install kokoro tts locally",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oqs_iVIndRY",
+      "level": 1
+    },
+    {
+      "title": "Replace ElevenLabs with FREE Open-Source Kokoro-82M (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dp7xYix3AW0",
+      "level": 1
+    },
+    {
+      "title": "How to Use Chatterbox: The Ultimate Open-Source Voice Cloning & TTS Guide [English]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sT2t66AFN04",
+      "level": 1
+    },
+    {
+      "title": "Clone Any Voice Locally in 23 Languages: Free Chatterbox TTS Tutorial (No Cloud!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=clcrYB26xQI",
+      "level": 1
+    },
+    {
+      "title": "Clone Any Voice Locally: Free Open-Source TTS Tutorial (No Cloud!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VNb31bw1Itc",
+      "level": 1
+    },
+    {
+      "title": "Kokoro TTS - The Best Local AI Voice Generator (One Click Local Install Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vvQXbZVrTKc",
+      "level": 1
+    },
+    {
+      "title": "How to setup the BEST Free Text-to-Speech Locally 💥 Kokoro TTS Local Installation 💥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LVINm5vUSW8",
+      "level": 1
+    },
+    {
+      "title": "Unlimited AI Voice Locally: My Full Kokoro TTS Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KpbmKZiBDvA",
+      "level": 1
+    },
+    {
+      "title": "Kokoro TTS Explained: The Tiny Open Source Voice Model That Runs Offline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yb8pyfPSsv0",
+      "level": 1
+    },
+    {
+      "title": "Kokoro TTS Explained: The 82M Voice Model That Runs Offline on Your Laptop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R4hK4KGfI_c",
+      "level": 1
+    },
+    {
+      "title": "Create AI Voices for Free – Set Up Kokoro TTS Locally (Docker Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5AEoL51F_wM",
+      "level": 1
+    },
+    {
+      "title": "KOKORO TTS OPEN SOURCE - MAXIMISER",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLbLhPc04S5xEyqYlAp5Oz6iMHGtLJveMx",
+      "level": 1
+    },
+    {
+      "title": "KOKORO the OPEN SOURCE TTS - MAXIMIZE its PERFORMANCE",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PL6-GCLeKuEAQta97Jh4x7EetwYcykPu_P",
+      "level": 1
+    },
+    {
+      "title": "Convert Speech to Text Tutorial",
+      "type": "Docs",
+      "url": "https://fal.ai/docs/examples/audio-speech/convert-speech-to-text",
+      "level": 1
+    },
+    {
+      "title": "API Conversation Quickstart",
+      "type": "Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/quickstart/cvi-quickstart",
+      "level": 1
+    },
+    {
+      "title": "Magic Canvas Quickstart",
+      "type": "Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/magic-canvas/quickstart",
+      "level": 1
+    },
+    {
+      "title": "Realtime Speech-to-Text Quickstart",
+      "type": "Docs",
+      "url": "https://docs.cartesia.ai/get-started/realtime-speech-to-text-quickstart",
+      "level": 1
+    },
+    {
+      "title": "Browser Use",
+      "type": "Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/skills/browser-use",
+      "level": 1
+    },
+    {
+      "title": "Build a realtime speech app with OpenAI, Cloudflare, and Replicate",
+      "type": "Docs",
+      "url": "https://replicate.com/docs/guides/extend/openai-realtime",
+      "level": 1
+    },
+    {
+      "title": "Medical Intake",
+      "type": "Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/conversation/usecases/medical-intake",
+      "level": 1
+    },
+    {
+      "title": "Sales Development Representative",
+      "type": "Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/conversation/usecases/sales-development-representative",
+      "level": 1
+    },
+    {
+      "title": "Welcome to Cartesia",
+      "type": "Docs",
+      "url": "https://docs.cartesia.ai/get-started/overview",
+      "level": 1
+    },
+    {
+      "title": "What Is CVI?",
+      "type": "Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/overview-cvi",
+      "level": 1
+    },
+    {
+      "title": "What Is a PAL?",
+      "type": "Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/pal/what-is-a-pal",
+      "level": 1
+    },
+    {
+      "title": "Replicate",
+      "type": "Article",
+      "url": "https://replicate.com/openai/whisper",
+      "level": 1
+    },
+    {
+      "title": "Voices",
+      "type": "Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/voices",
+      "level": 1
+    },
+    {
+      "title": "Voice Enhancer",
+      "type": "Docs",
+      "url": "https://www.capcut.com/tools/voice-enhancer",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs Voice Design Tutorial: How to Create a Custom Brand Voice for Your YouTube Channel",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G-yxRATc4es",
+      "author": "AI Money Labs"
+    },
+    {
+      "title": "Make the Best AI Voices with Emotion (Realistic TTS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_cEcV96wQ1k",
+      "author": "ElevenLabs"
+    },
+    {
+      "title": "How To Use ElevenLabs Create a Custom AI Voice with a Free Account",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S5iM-Bxpu4o",
+      "author": "YaYa Creator Hub"
+    },
+    {
+      "title": "ElevenLabs Voice Design for Characters: Make an Evil Ogre Voice from One Prompt (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f1drYOhTZig",
+      "author": "ElevenLabs Tools Learning"
+    },
+    {
+      "title": "ElevenLabs Tutorial: Give a Silent Film Two Voices",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7BZWvjTnJVU",
+      "author": "Palle de Groot-Poulsen"
+    },
+    {
+      "title": "I Created a Custom AI Voice from Just Text (ElevenLabs Voice Design)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O7RRJ-t9xvE",
+      "author": "Tutorial Monk"
+    },
+    {
+      "title": "ElevenLabs Voice Design Tutorial: Create a Custom Voice from Text (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NRRpb31-To4",
+      "author": "ElevenLabs Tools Learning"
+    },
+    {
+      "title": "How to Give Your AI Influencer a Voice with ElevenLabs (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7jF5hbh5Tng",
+      "author": "Juno Strand"
+    },
+    {
+      "title": "VoiceStudio Full Tutorial: Free ElevenLabs Alternative (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1qoVC1dS42I",
+      "author": "CodeCourt"
+    },
+    {
+      "title": "How to Create a Custom AI Voice With ElevenLabs Voice Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fcHVcKxE89A",
+      "author": "Netverse Guides"
+    },
+    {
+      "title": "How I Made This AI Voice With 64 Words (ElevenLabs Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-xWzesj8nKM",
+      "author": "Paid By Robots"
+    },
+    {
+      "title": "Getting Started with ElevenLabs Voice Design: Tutorial via Appuna",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gmOOkOk11cQ",
+      "author": "Workflow Lens"
+    },
+    {
+      "title": "ElevenLabs v4 Tutorial: Build Your Own AI Voice and Voice Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jN5qMgYyHQ4",
+      "author": "Sayeret"
+    },
+    {
+      "title": "ElevenLabs Voice Design Prompts That Actually Work (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b-1WA0dcgK0",
+      "author": "ElevenLabs Tools Learning"
+    },
+    {
+      "title": "ElevenLabs Full Tutorial 2026: Create Ultra-Realistic AI Voices for FREE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w5GvnybELU0",
+      "author": "The AI Navigate"
+    },
+    {
+      "title": "How to Use ElevenLabs AI Voice Generator? (ElevenLabs Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mWRU9wYLZpk",
+      "author": "Cem Eygi Media"
+    },
+    {
+      "title": "ElevenLabs Voice Cloning Tutorial (Full Guide for YouTube)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t8CutllYPas",
+      "author": "Polar Playbook"
+    },
+    {
+      "title": "@Elevenlabs for Beginners: Make a Custom Voice [LIVE Lesson ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ngr21r2vEuk",
+      "author": "The AI Case Studies by Ashlee Mason"
+    },
+    {
+      "title": "How to Create a Voice in ElevenLabs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9XU2y3BrNFo",
+      "author": "Hayes Tutorials"
+    },
+    {
+      "title": "How to Create Expressive AI Voice in ElevenLabs Voice Design (V3)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F_vquNlhJOA",
+      "author": "AsapGuide"
+    },
+    {
+      "title": "ElevenLabs AI Full Tutorial: Create, Clone & Customize AI Voices!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=us2JrQ74V_8",
+      "author": "AI Riches Academy"
+    },
+    {
+      "title": "Can't Find the Perfect AI Voice? Create One in ElevenLabs 👑",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j10Hon3Mg3A",
+      "author": "AI Royal Creations"
+    },
+    {
+      "title": "🎤 ElevenLabs Full Tutorial (2025) | AI Voice Design, Voice Cloning, Dubbing, AI Music Generation 🎧🤖",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bJjUnj-WWfQ",
+      "author": "Sayan Roy"
+    },
+    {
+      "title": "ElevenLabs Voice Design v4: Create an AI Voice From a Text Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mnpyCySDIpY",
+      "author": "Leo Learns AI"
+    },
+    {
+      "title": "How to Add Emotions to A.I Voices on ElevenLabs - Sound Super Realistic Like Isaac 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LSnmBnaP2Nw",
+      "author": "4tuneGuide"
+    },
+    {
+      "title": "ElevenLabs Tutorial for Beginners: First AI Voice to Full Voiceover (elevenlabs.io, 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GnCMko1SNGQ",
+      "author": "AI Made Simple with Ibrahim Elsayed"
+    },
+    {
+      "title": "How to Use ElevenLabs for Beginners – Create Realistic AI Voices (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1-rdaSteW7g",
+      "author": "Smart Digital Lab"
+    },
+    {
+      "title": "Create Realistic AI Voice-Overs with ElevenLabs in Minutes.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qHy36pV4SAY",
+      "author": "HARBIHTECH"
+    },
+    {
+      "title": "ElevenLabs V4 Voice Model: It’s Actually Scary How Good This Is",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b1y0eo6TONw",
+      "author": "Aira Tech"
+    },
+    {
+      "title": "ElevenLabs Tutorial for Beginners (2025) – Create Realistic AI Voices Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w3jjkRTzbuA",
+      "author": "Digibase Media"
+    },
+    {
+      "title": "How to Get Better AI Voices in Google Veo 3 tutorial - ElevenLabs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1Dmyvzw356s",
+      "author": "ElevenLabs"
+    },
+    {
+      "title": "ElevenLabs Tutorial for Beginners: Free AI Voiceover Without a Mic (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IEY04PMeJGw",
+      "author": "ToolNest AI — Daily AI Tools"
+    },
+    {
+      "title": "How to Use ElevenLabs Text to Speech (It’s Surprisingly Easy!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R-2P9iiizfs",
+      "author": "Krypton Calls Investing w/ Defi Shaun"
+    },
+    {
+      "title": "ElevenLabs v4 Tutorial: How to Make a Realistic AI Voiceover",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fzGnQ-zabO4",
+      "author": "Real Test AI"
+    },
+    {
+      "title": "HOW TO CONVERT TEXT to VOICE in ELEVENLABS AI - Easy Guide (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nFtNET6YO1g",
+      "author": "Ninja Guides"
+    },
+    {
+      "title": "ElevenLabs AI tutorial | Get voiceovers for your projects in minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xDzcsX-PHNo",
+      "author": "Cybernews"
+    },
+    {
+      "title": "ElevenLabs Studio Tutorial for Beginners: Create AI Voiceovers, Podcasts & More",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=au4vivDjlCE",
+      "author": "Shax Finds"
+    },
+    {
+      "title": "How to Use ElevenLabs: AI Voiceover Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NqWQejfHi8g",
+      "author": "AI Tool Next"
+    },
+    {
+      "title": "How I Actually Make AI Voice Sound Real",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KhQTKG3Xtbs",
+      "author": "Isaac"
+    },
+    {
+      "title": "ElevenLabs Tutorial: My Secret for Making AI Voices Sound 100% Human",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z9R6hSDruv8",
+      "author": "Solopreneur"
+    },
+    {
+      "title": "ElevenLabs v4 Tutorial: The Easy Way to Pro Voice-Overs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XgkC38WkkR8",
+      "author": "Digital Verdict"
+    },
+    {
+      "title": "How to Make an AI Voiceover in ElevenLabs | 3 Takes, 1 Voice",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UyD7DTsV7Yg",
+      "author": "The Prompt Edit"
+    },
+    {
+      "title": "How to Use ChatGPT's Text-to-Speech Voice Generation | Elevenlabs Alternative",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KtYooOgW7t0",
+      "author": "AI Motion Studio"
+    },
+    {
+      "title": "ElevenLabs Explained: Make Natural AI Voiceovers, Dubbing & More (Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Od31PAH0qKw",
+      "author": "AI & Beyond"
+    },
+    {
+      "title": "ElevenLabs AI Tutorial 2026: Complete Beginner Guide to AI Voiceovers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aGFJVYyNh9Q",
+      "author": "It's Niil"
+    },
+    {
+      "title": "How to use Elevenlabs Text To Speech (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2DGh_Gk6Dys",
+      "author": "Carina Belmonte"
+    },
+    {
+      "title": "Best Text to Speech AI in 2026: ElevenLabs Walkthrough + 15s Voice Test",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CblBGBUP7i4",
+      "author": "Marketing Veer"
+    },
+    {
+      "title": "How to Clone Your Voice in ElevenLabs (Instant & Professional Voice Cloning)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nziwjDeIRbk",
+      "author": "Netverse Guides"
+    },
+    {
+      "title": "Shallow Flow Matching for Coarse-to-Fine Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/6ee0ebd0983f0926496b7d4e0d48b8e3-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "OpenOmni: Advancing Open-Source Omnimodal Large Language Models with Progressive Multimodal Alignment and Real-time Emotional Speech Synthesis",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/e92381dba235a8309f08ce46376189a9-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Word-Level Emotional Expression Control in Zero-Shot Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/d896636c2cbf9f0afbb9f693ac16b66c-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "DMOSpeech: Direct Metric Optimization via Distilled Diffusion Model in Zero-Shot Speech Synthesis",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/li25ay.html",
+      "author": "Yinghao Aaron Li"
+    },
+    {
+      "title": "YourTTS: Towards Zero-Shot Multi-Speaker TTS and Zero-Shot Voice Conversion for Everyone",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v162/casanova22a.html",
+      "author": "Edresson Casanova"
+    },
+    {
+      "title": "Guided-TTS: A Diffusion Model for Text-to-Speech via Classifier Guidance",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v162/kim22d.html",
+      "author": "Heeseung Kim"
+    },
+    {
+      "title": "ELF: Encoding Speaker-Specific Latent Speech Feature for Speech Synthesis",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/kong24c.html",
+      "author": "Jungil Kong"
+    },
+    {
+      "title": "Streaming text to speech | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/text-to-speech/streaming",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "Text to Speech: Best practices",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "ElevenAPI quickstart | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/text-to-speech",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "How do audio tags work with Eleven v3 and v4? | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/help-center/product/core-capabilities/text-to-speech/how-do-audio-tags-work-with-eleven-v3-and-v4",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "Text to Dialogue quickstart | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/text-to-dialogue",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "Using pronunciation dictionaries | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/text-to-speech/pronunciation-dictionaries",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "resemble-ai/chatterbox: SoTA open-source TTS",
+      "type": "Repo",
+      "url": "https://github.com/resemble-ai/chatterbox",
+      "author": "Resemble AI",
+      "level": 2
+    },
+    {
+      "title": "yl4579/StyleTTS2",
+      "type": "Repo",
+      "url": "https://github.com/yl4579/StyleTTS2",
+      "author": "StyleTTS 2 authors",
+      "level": 3
+    },
+    {
+      "title": "Text-to-Speech with Tacotron2 - Torchaudio 2.8.0 documentation",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/audio/2.8/tutorials/tacotron2_pipeline_tutorial.html",
+      "author": "PyTorch",
+      "level": 3
+    },
+    {
+      "title": "MelGAN-based spectrogram inversion using feature matching",
+      "type": "Course",
+      "url": "https://keras.io/examples/audio/melgan_spectrogram_inversion/",
+      "author": "Keras",
+      "level": 3
+    },
+    {
+      "title": "hexgrad/kokoro: https://hf.co/hexgrad/Kokoro-82M",
+      "type": "Repo",
+      "url": "https://github.com/hexgrad/kokoro",
+      "author": "Hexgrad",
+      "level": 2
+    },
+    {
+      "title": "Quickstart: Create audio from text by using client libraries | Cloud Text-to-Speech | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/create-audio-text-client-libraries?hl=en",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "GitHub - remsky/Kokoro-FastAPI: Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/remsky/Kokoro-FastAPI",
+      "author": "remsky",
+      "level": 2
+    },
+    {
+      "title": "GitHub - Plachtaa/VALL-E-X: An open source implementation of Microsoft's VALL-E X zero-shot TTS model. Demo is available in https://plachtaa.github.io/vallex/ · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Plachtaa/VALL-E-X",
+      "author": "Plachtaa",
+      "level": 2
+    },
+    {
+      "title": "GitHub - nari-labs/dia: A TTS model capable of generating ultra-realistic dialogue in one pass. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/nari-labs/Dia",
+      "author": "nari-labs",
+      "level": 2
+    },
+    {
+      "title": "Python example (HTML5 Client and Python Server) - Amazon Polly",
+      "type": "Repo",
+      "url": "https://docs.aws.amazon.com/en_en/polly/latest/dg/examples-python.html",
+      "author": "Amazon Web Services",
+      "level": 3
+    },
+    {
+      "title": "Quickstart: Synthesize speech with bidirectional streaming quickstart  |  Cloud Text-to-Speech  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/create-audio-text-streaming",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Create voice audio files  |  Cloud Text-to-Speech  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/create-audio",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "GitHub - thewh1teagle/kokoro-onnx: TTS with kokoro and onnx runtime · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/thewh1teagle/kokoro-onnx",
+      "author": "thewh1teagle",
+      "level": 2
+    }
+  ]
+}

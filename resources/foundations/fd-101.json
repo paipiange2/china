@@ -1,0 +1,2010 @@
+{
+  "skill": "AI Basics & Free Certificates",
+  "resources": [
+    {
+      "title": "Harvard CS50’s Artificial Intelligence with Python – Full University Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5NgNicANyqM",
+      "level": 1,
+      "author": "freeCodeCamp.org and CS50"
+    },
+    {
+      "title": "GPT-6.3 Astra - how to get 101% of the best OpenAI model ( full prompting course)",
+      "type": "X",
+      "url": "https://x.com/0xCodez/status/2131667061084446925",
+      "level": 1,
+      "author": "@0xCodez"
+    },
+    {
+      "title": "FULL Claude Tutorial for Beginners in 2026! (Become a PRO!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rRrBbyv3ChM",
+      "level": 1,
+      "author": "AI Foundations"
+    },
+    {
+      "title": "FULL Claude Course for Beginners in 2026! (Become a PRO!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fys4oHlXQmQ",
+      "level": 1,
+      "author": "AI Master"
+    },
+    {
+      "title": "How To Master Google Gemini in 2026 (Free Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-_FizlRlfYs",
+      "level": 1,
+      "author": "Paul J Lipsky"
+    },
+    {
+      "title": "How To Master NotebookLM in 2026 (Free Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b2fGNHPlUGA",
+      "level": 1,
+      "author": "Paul J Lipsky"
+    },
+    {
+      "title": "FULL Claude Tutorial For Beginners in 2026! (FULL COURSE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xg55nTrbYYY",
+      "level": 1,
+      "author": "Productive Dude"
+    },
+    {
+      "title": "How to use ChatGPT in 2026 | ChatGPT Tutorial | ChatGPT Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mnULGqkVONI",
+      "level": 1,
+      "author": "Great Learning"
+    },
+    {
+      "title": "HOLY SH*T, ELON MUSK PUT SPACEXAI'S BEST ENGINEERS ON A LIVE STREAM TO SHOW EXACTLY HOW TO BUILD A COMPANY WITH GROK BOTS",
+      "type": "X",
+      "url": "https://x.com/spectnfa/status/2113646397379469654",
+      "level": 1,
+      "author": "@spectnfa"
+    },
+    {
+      "title": "Generative AI vs AI Agents vs Agentic AI Explained | Complete Beginner's Guide (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_R_d3ibfttY",
+      "level": 1,
+      "author": "ezCommit"
+    },
+    {
+      "title": "The ONLY Grok Bot Tutorial You Need 2026 - How To Use Grok Bot For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q1IwR88mhaA",
+      "level": 1,
+      "author": "Charlie Chang"
+    },
+    {
+      "title": "Microsoft Copilot Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d-CuF6dlqLg",
+      "level": 1,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Claude AI Tutorial for Beginners (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r2vYObllqJU",
+      "level": 1,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "ChatGPT for Beginners - 2026 Edition",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hOe0maWOhp8",
+      "level": 1,
+      "author": "AI Mastermind"
+    },
+    {
+      "title": "ChatGPT kompletter Grundkurs (2026): BEGINNER zu PROFI in 30 min!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fwHspu6WDDU",
+      "level": 1,
+      "author": "Jonas Keil"
+    },
+    {
+      "title": "15 Microsoft Copilot Tips & Tricks You Should Be Using (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B2s1oB36iCQ",
+      "level": 1,
+      "author": "Mike Tholfsen"
+    },
+    {
+      "title": "AI Tools EXPLAINED: How to Use Them? (2026 Guide for Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yHk7Vavmc7Q",
+      "level": 1,
+      "author": "AI Master"
+    },
+    {
+      "title": "How I'd Learn AI From Scratch in 2026 (skip the useless 80%)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=msFxQ7OYPj8",
+      "level": 1,
+      "author": "Jeff Su"
+    },
+    {
+      "title": "How to Use Grok – Complete Beginner's Tutorial (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lGSQV0lIGus",
+      "level": 1,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Create a Large Language Model from Scratch with Python – Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UU1WVnMk4E8",
+      "level": 1,
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Ultimate Claude Code Tutorial: How to Use Claude Code for Beginners in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WdZjoMi6W7Y",
+      "level": 1,
+      "author": "AI Master"
+    },
+    {
+      "title": "ChatGPT Sikho 10 Ghante Mein 🚀 Complete Tutorial 2026 | Beginner to Advanced (Hindi)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2IJaRwrRp00",
+      "level": 1,
+      "author": "SkillPay"
+    },
+    {
+      "title": "Claude kompletter Grundkurs (2026): BEGINNER zu PROFI in 30 min!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=51vysjHcJ5A",
+      "level": 1,
+      "author": "Jonas Keil"
+    },
+    {
+      "title": "AI Complete OneShot Course for Beginners | Learn AI & ML Fundamentals from Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D1eL1EnxXXQ",
+      "level": 1,
+      "author": "Apna College"
+    },
+    {
+      "title": "AI Agents, Clearly Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FwOTs4UxQS4",
+      "level": 1,
+      "author": "Jeff Su"
+    },
+    {
+      "title": "ChatGPT Tutorial - A Crash Course on Chat GPT for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JTxsNm9IdYU",
+      "level": 1,
+      "author": "Adrian Twarog"
+    },
+    {
+      "title": "How To Use ChatGPT by OpenAI For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AXn2XVLf7d0",
+      "level": 1,
+      "author": "The AI Advantage"
+    },
+    {
+      "title": "Artificial Intelligence Full Course | Artificial Intelligence Tutorial for Beginners | Edureka",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JMUxmLyrhSk",
+      "level": 1,
+      "author": "edureka!"
+    },
+    {
+      "title": "Full AI Prompting Course with Andrew Ng",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8ib4Qnh2HFE",
+      "level": 1,
+      "author": "DeepLearningAI"
+    },
+    {
+      "title": "Claude AI Full Tutorial: From Basics to Agentic AI (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XTWb5oEfqdY",
+      "level": 1,
+      "author": "The AI Productivity Coach"
+    },
+    {
+      "title": "The Ultimate Beginner’s Guide to Claude AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9oJySubZRSA",
+      "level": 1,
+      "author": "Metics Media"
+    },
+    {
+      "title": "How to Create Long-Form Videos with Free Grok AI (2026 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yTp0tkc2EVg",
+      "level": 1,
+      "author": "AI Master"
+    },
+    {
+      "title": "Claude for Beginners: Full Course (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KehcONjBUE8",
+      "level": 1,
+      "author": "Sean McCloskey | AI Tutor"
+    },
+    {
+      "title": "Agentic AI – Complete Course for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zy7EXDONlTY",
+      "level": 1,
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+      "level": 1,
+      "author": "Productive Dude"
+    },
+    {
+      "title": "Ultimate Guide to ChatGPT in 2026 (Updated for ChatGPT 6 Astra)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F1PEICLlEBk",
+      "level": 1,
+      "author": "Skill Leap AI"
+    },
+    {
+      "title": "Claude Tutorial for Beginners — How to Use Claude AI Step by Step (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-xEF5WrdIWs",
+      "level": 1,
+      "author": "Darrel Wilson"
+    },
+    {
+      "title": "Google’s AI Course for Beginners (in 10 minutes)!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yq0QkCxoTHM",
+      "level": 1,
+      "author": "Jeff Su"
+    },
+    {
+      "title": "Google GEMINI kompletter Grundkurs (2026): BEGINNER zu PROFI in 30 min!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L4Si-0ype-4",
+      "level": 1,
+      "author": "Jonas Keil"
+    },
+    {
+      "title": "Claude AI Full Course 2026 | Claude Tutorial for Beginners | Claude Code, Cowork & Artifacts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rb8i-xEqeo0",
+      "level": 1,
+      "author": "Great Learning"
+    },
+    {
+      "title": "Generative AI Explained In 5 Minutes | What Is GenAI? | Introduction To Generative AI | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NRmAXDWJVnU",
+      "level": 1,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "AI agents explained: Build your first agent in 8 minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zqno_vux6d8",
+      "level": 1,
+      "author": "Google Cloud Tech and Smitha Kolan - Machine Learning Engineer"
+    },
+    {
+      "title": "How To Use AI in 2026: AI Tools Explained for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MRDlEtoqSd0",
+      "level": 1,
+      "author": "AI Master"
+    },
+    {
+      "title": "You’re not behind (yet): How to learn AI in 18 minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Tch0N5nsRU",
+      "level": 1,
+      "author": "Dan Martell"
+    },
+    {
+      "title": "You’re Not Behind (Yet): How to Learn AI in 19 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j0YENi6U0tE",
+      "level": 1,
+      "author": "Ali Abdaal"
+    },
+    {
+      "title": "AI Complete OneShot Course | Learn AI & Deep Learning from Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bZxAKA69xqg",
+      "level": 1,
+      "author": "Apna College"
+    },
+    {
+      "title": "Complete Agentic AI Course In 10 Hours- Langchain, Langgraph, RAG,Vectorless RAG, Guardrails,Evals",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rV3HJ4LEZ7k",
+      "level": 1,
+      "author": "Krish Naik"
+    },
+    {
+      "title": "Artificial Intelligence Full Course for Beginners (FREE) | 12 Hours | Complete AI Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U5zQzSqywEY",
+      "level": 1,
+      "author": "The iScale"
+    },
+    {
+      "title": "Build AI Agents From Scratch with JavaScript – Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mIIqpQvEkH8",
+      "level": 1,
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "How I'd Learn AI From Zero in 2026 (the full free course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6AzLk2-kWyY",
+      "level": 1,
+      "author": "Jake Van Clief"
+    },
+    {
+      "title": "Don't learn AI Agents without Learning these Fundamentals",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZaPbP9DwBOE",
+      "level": 1,
+      "author": "KodeKloud"
+    },
+    {
+      "title": "Learn Agentic AI from Scratch | AI Agents Full Course 2026 | Intellipaat",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1hnIPYZ8FGs",
+      "level": 1,
+      "author": "Intellipaat"
+    },
+    {
+      "title": "ChatGPT Course 2026 - Zero to Pro in 18 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oSTC5zopr0U",
+      "level": 1,
+      "author": "Hrishikesh Roy"
+    },
+    {
+      "title": "AI Full Course 2025 | AI Tutorial for Beginners | Artificial Intelligence Course | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LGCZ-Fhm48c",
+      "level": 1,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "AI Agents FULL COURSE 2027 (2 Hours, 100% FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EsTrWCV0Ph4",
+      "level": 1,
+      "author": "Nick Saraev"
+    },
+    {
+      "title": "ChatGPT Full Course For 2026 | ChatGPT Tutorial For Beginners | ChatGPT Course | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=94LSE91kHn0",
+      "level": 1,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Generative AI Course For Free 2026 | Gen AI Full Course for Beginners | Intellipaat",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yfW_yj_Tj_w",
+      "level": 1,
+      "author": "Intellipaat"
+    },
+    {
+      "title": "02 your first simple tool",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/tool_use/02_your_first_simple_tool.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "NotebookLM Basic Course 2026 - How Google's best AI tool works - 35-minute crash course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YU9RolLRwPA",
+      "level": 1,
+      "author": "Digitale Profis"
+    },
+    {
+      "title": "FREE GitHub repos to learn AI and LLMs 1.",
+      "type": "X",
+      "url": "https://x.com/csaba_kissi/status/2136126107837432035",
+      "level": 1,
+      "author": "@csaba_kissi"
+    },
+    {
+      "title": "Hugging Face's AI Agents Course",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/agents-course/",
+      "level": 1
+    },
+    {
+      "title": "Transformers Course | Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/course/chapter1",
+      "level": 1
+    },
+    {
+      "title": "Hugging Face Computer Vision Course",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/computer-vision-course",
+      "level": 1
+    },
+    {
+      "title": "Hugging Face LLM Course",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "level": 1
+    },
+    {
+      "title": "Prompt Engineering Courses",
+      "type": "Course",
+      "url": "https://www.promptingguide.ai/courses",
+      "level": 1
+    },
+    {
+      "title": "00 Tutorial How-To",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/00_Tutorial_How-To.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "10.2 Appendix Tool Use",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/10.2_Appendix_Tool%20Use.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "06 Precognition Thinking Step by Step",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/06_Precognition_Thinking_Step_by_Step.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "01 Basic Prompt Structure",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/01_Basic_Prompt_Structure.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "10.1 Appendix Chaining Prompts",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/10.1_Appendix_Chaining%20Prompts.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "02 Being Clear and Direct",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/02_Being_Clear_and_Direct.ipynb",
+      "level": 1,
+      "author": "anthropics"
+    },
+    {
+      "title": "HOW TO LEARN & Master AI in 2027 ? (Complete Powerful 7-step ROADMAP)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3xZSU7hVHUY",
+      "level": 1,
+      "author": "Tejas AI"
+    },
+    {
+      "title": "GROK BOT FULL COURSE: All 7 Levels Explained (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bH2x8jtHyXM",
+      "level": 1,
+      "author": "Brock Mesarich | AI for Non Techies"
+    },
+    {
+      "title": "Agentic AI Full Course 2027 | Learn from Scratch, Build AI Agents & Automate Workflows in 47 Hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kk_uZWQAF3A",
+      "level": 1,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Generative AI Engineer Full Course 2027 | Generative AI Full Course | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xf-Q2E4w8So",
+      "level": 1,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "AI Agents for Marketing FULL COURSE (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ITJs0RaRNEc",
+      "level": 1,
+      "author": "Greg Isenberg"
+    },
+    {
+      "title": "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+      "level": 2,
+      "author": "3Blue1Brown"
+    },
+    {
+      "title": "Large Language Models explained briefly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+      "level": 2,
+      "author": "3Blue1Brown"
+    },
+    {
+      "title": "BrowseComp",
+      "type": "Docs",
+      "url": "https://openai.com/index/browsecomp/",
+      "level": 2
+    },
+    {
+      "title": "GAIA",
+      "type": "Docs",
+      "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard",
+      "level": 2
+    },
+    {
+      "title": "Choosing a model",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/choosing-a-model",
+      "level": 2
+    },
+    {
+      "title": "support model",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/transformers/model_doc/auto#transformers.AutoModelForVision2Seq",
+      "level": 2
+    },
+    {
+      "title": "Preference Optimization for Vision Language Models with TRL",
+      "type": "Docs",
+      "url": "https://huggingface.co/blog/dpo_vlm",
+      "level": 2
+    },
+    {
+      "title": "Robotics — Agentic vision",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/robotics-agentic",
+      "level": 2
+    },
+    {
+      "title": "Image — Image understanding",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/image-understanding",
+      "level": 2
+    },
+    {
+      "title": "Biases",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/risks/biases",
+      "level": 2
+    },
+    {
+      "title": "Jailbreaking LLMs",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/prompts/adversarial-prompting/jailbreaking-llms",
+      "level": 2
+    },
+    {
+      "title": "Prompt Injection in LLMs",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/prompts/adversarial-prompting/prompt-injection",
+      "level": 2
+    },
+    {
+      "title": "Hugging Face Transformers",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/transformers",
+      "level": 2
+    },
+    {
+      "title": "Long decode",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/long-decode",
+      "level": 2
+    },
+    {
+      "title": "Credentials",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/agent-credentials",
+      "level": 2
+    },
+    {
+      "title": "Token counting",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/tokens",
+      "level": 2
+    },
+    {
+      "title": "How to run gpt-oss with Transformers",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/articles/gpt-oss/run-transformers/readme",
+      "level": 2
+    },
+    {
+      "title": "LLM Tokenization",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/research/llm-tokenization",
+      "level": 2
+    },
+    {
+      "title": "Efficient Infinite Context Transformers",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/research/infini-attention",
+      "level": 2
+    },
+    {
+      "title": "Video — Video understanding",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/video-understanding",
+      "level": 2
+    },
+    {
+      "title": "File input — Input methods",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/file-input-methods",
+      "level": 2
+    },
+    {
+      "title": "Evaluate a floor plan with vision and Structured Outputs",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/multimodal/floorplan/readme",
+      "level": 2
+    },
+    {
+      "title": "Multimodal CoT Prompting",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/multimodalcot",
+      "level": 2
+    },
+    {
+      "title": "Reasoning with Intermediate Revision and Search for LLMs",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/research/thoughtsculpt",
+      "level": 2
+    },
+    {
+      "title": "Gemini Carbon: Developer Guide",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide",
+      "level": 2
+    },
+    {
+      "title": "Promptable Visual Perception with Nano Banana 3",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/visual-perception-with-nano-banana-3",
+      "level": 2
+    },
+    {
+      "title": "Build with Google Maps at the speed of thought",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/build-with-google-maps",
+      "level": 2
+    },
+    {
+      "title": "06 vision",
+      "type": "Course",
+      "url": "https://github.com/anthropics/courses/blob/master/anthropic_api_fundamentals/06_vision.ipynb",
+      "level": 2,
+      "author": "anthropics"
+    },
+    {
+      "title": "Gemini MultimodalBot Text Image Tutorial",
+      "type": "Course",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Gemini_MultimodalBot_Text_Image_Tutorial.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "How Large Language Models Work",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ",
+      "level": 2,
+      "author": "IBM Technology"
+    },
+    {
+      "title": "LLM Explained | What is LLM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=67_aMPDk2zw",
+      "level": 2,
+      "author": "codebasics"
+    },
+    {
+      "title": "How does AI actually work? Transformers explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U2hZFMVNSE0",
+      "level": 2,
+      "author": "AI Search"
+    },
+    {
+      "title": "Transformers Explained: The \"God\" Architecture Behind LLM's",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A_5XNd7_3to",
+      "level": 2,
+      "author": "Cloud X Berry"
+    },
+    {
+      "title": "Which AI Tool Is Right for You? Step by Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JAMdB9Z8S48",
+      "level": 2,
+      "author": "Faisal Shabbir"
+    },
+    {
+      "title": "Literally Everything About How Large Language Models Work Explained Slowly (For Sleep)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cCeik0HmLHg",
+      "level": 2,
+      "author": "Cosmo Explains"
+    },
+    {
+      "title": "How to Choose an AI Model in 2026 (Without Chasing Leaderboards)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7nWU1tddD6Q",
+      "level": 2,
+      "author": "Global Ai News"
+    },
+    {
+      "title": "Safety",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Safety.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Safety REST",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/rest/Safety_REST.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Counting Tokens",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Counting_Tokens.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Multimodal Semantic Search",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Multimodal_Semantic_Search.ipynb",
+      "level": 2,
+      "author": "google-gemini"
+    },
+    {
+      "title": "How to Use AI Safely: Privacy, Prompt Injection, and Permissions | AI Essentials 9",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=77RZiI1vWQc",
+      "level": 2,
+      "author": "Prof. Ghassemi"
+    },
+    {
+      "title": "Large Language Models Explained! How LLMs Work for Beginners!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RhPKBmeYNuI",
+      "level": 2,
+      "author": "The Data and AI Guy"
+    },
+    {
+      "title": "Large Language Models Explained Simply (In 13 Minutes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UgvrrHc5BRY",
+      "level": 2,
+      "author": "The Gradient Descent"
+    },
+    {
+      "title": "How LLMs Work: A Visual Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PaNPWuASOvM",
+      "level": 2,
+      "author": "HashLips Academy"
+    },
+    {
+      "title": "ChatGPT vs Claude vs Gemini: Which AI Is Worth $20/Month in 2026?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uT8ha6oIm2E",
+      "level": 2,
+      "author": "The Tech Girl"
+    },
+    {
+      "title": "Claude vs Grok vs ChatGPT vs Gemini: Best $20 Plan In 2026?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EgX-hNcYTfY",
+      "level": 2,
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "Claude vs Gemini: Which AI Is Actually Worth $20 in 2026?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RJWjZ6NONx4",
+      "level": 2,
+      "author": "The AI Productivity Coach"
+    },
+    {
+      "title": "ChatGPT vs. Gemini, Claude, Grok: Best AI Model 2026?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kUWNrrMqLog",
+      "level": 2,
+      "author": "Techmo"
+    },
+    {
+      "title": "How AI Learned to Reason — From Next Token Prediction to Reasoning Models",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hoPF9QbeGdc",
+      "level": 2,
+      "author": "Engineering Visualized"
+    },
+    {
+      "title": "Which AI Model Should You Use? (The Ultimate Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1ahlPOxce40",
+      "level": 2,
+      "author": "Steal These Thoughts!"
+    },
+    {
+      "title": "ChatGPT vs Claude vs Grok vs Gemini: The Best AI for 10 Use Cases (August 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nAhQs8Fd_9g",
+      "level": 2,
+      "author": "Peter Yang"
+    },
+    {
+      "title": "Which AI Models Are Worth Using",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=06BvFMW8Ng8",
+      "level": 2,
+      "author": "Theo - t3․gg"
+    },
+    {
+      "title": "How to Choose the Right AI Model | Benchmark Evaluation Guide | Azure AI Apps & Agents Developer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2dgUOyRslkI",
+      "level": 2,
+      "author": "Tech with Jaspal"
+    },
+    {
+      "title": "Zapier AI Benchmark: How to choose the right AI model for your agents and workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zg3IU1cA0vU",
+      "level": 2,
+      "author": "Zapier"
+    },
+    {
+      "title": "AgentBench",
+      "type": "Repo",
+      "url": "https://github.com/THUDM/AgentBench",
+      "level": 2,
+      "author": "THUDM"
+    },
+    {
+      "title": "WeryAI-Developer/awesome-ai-video-benchmarks",
+      "type": "Repo",
+      "url": "https://github.com/WeryAI-Developer/awesome-ai-video-benchmarks",
+      "level": 2,
+      "author": "WeryAI-Developer"
+    },
+    {
+      "title": "visionartcreator",
+      "type": "Repo",
+      "url": "https://github.com/ilkaydemiralay/vision_art_creator",
+      "level": 2,
+      "author": "ilkaydemiralay"
+    },
+    {
+      "title": "How to Pick the Right AI Model Without Wasting Tokens",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w-1oGsptCNg",
+      "level": 2,
+      "author": "Deano's Tech World (formerly Dino's Tech World)"
+    },
+    {
+      "title": "Safely Use AI Tools at Work: Privacy & Security Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HUiGogSyOYs",
+      "level": 2,
+      "author": "Tech·WHYS"
+    },
+    {
+      "title": "Which AI Subscription Is Actually Worth Your Money Right Now?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4ubSMXHiUO8",
+      "level": 2,
+      "author": "lustoykov"
+    },
+    {
+      "title": "Most devs don't understand how LLM tokens work",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nKSk_TiR8YA",
+      "level": 2,
+      "author": "Matt Pocock"
+    },
+    {
+      "title": "Which $20 AI Subscription Is Worth It Now? (Claude, ChatGPT, Gemini)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mdCM45qNFmU",
+      "level": 2,
+      "author": "Eric Michaud"
+    },
+    {
+      "title": "How to Use AI Safely: Privacy, Scams and Mistakes to Avoid",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jLKk4KHiisE",
+      "level": 2,
+      "author": "Josh Wright | AI Field Notes"
+    },
+    {
+      "title": "How to Use AI Safely (Privacy + Spot Fakes) | AI Pros Lesson 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ktZ5AiNI6Ts",
+      "level": 2,
+      "author": "Zawaya"
+    },
+    {
+      "title": "Claude Code Safety Net",
+      "type": "Repo",
+      "url": "https://github.com/kenryu42/claude-code-safety-net",
+      "level": 2,
+      "author": "kenryu42"
+    },
+    {
+      "title": "ToolBench",
+      "type": "Repo",
+      "url": "https://github.com/sambanova/toolbench",
+      "level": 2,
+      "author": "sambanova"
+    },
+    {
+      "title": "OpenSquilla",
+      "type": "Repo",
+      "url": "https://github.com/opensquilla/opensquilla",
+      "level": 2,
+      "author": "opensquilla"
+    },
+    {
+      "title": "tokenreceipt",
+      "type": "Repo",
+      "url": "https://github.com/henrikdukefoss/tokenreceipt",
+      "level": 2,
+      "author": "henrikdukefoss"
+    },
+    {
+      "title": "Sidekick for Max",
+      "type": "Repo",
+      "url": "https://github.com/cesarandreslopez/sidekick-for-claude-max",
+      "level": 2,
+      "author": "cesarandreslopez"
+    },
+    {
+      "title": "llm.log",
+      "type": "Repo",
+      "url": "https://github.com/lanesket/llm.log",
+      "level": 2,
+      "author": "lanesket"
+    },
+    {
+      "title": "OmAgent",
+      "type": "Repo",
+      "url": "https://github.com/om-ai-lab/OmAgent",
+      "level": 2,
+      "author": "om-ai-lab"
+    },
+    {
+      "title": "ChatGPT vs Claude vs Gemini: Which $20 AI Plan Is Worth It?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ftNYhk3RQ-M",
+      "level": 2,
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "ChatGPT vs Claude vs Gemini vs Copilot: 10-Round Showdown (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OYQF-ID7jE8",
+      "level": 2,
+      "author": "Lifey Guy"
+    },
+    {
+      "title": "Gemini vs. ChatGPT vs. Claude vs. Grok vs. Perplexity! (The Best Way To Use Each One)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qan82QT8Ql4",
+      "level": 2,
+      "author": "Paul J Lipsky"
+    },
+    {
+      "title": "I Tested Gemini vs Claude vs ChatGPT So You Don't Have To",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=18mkropUvl0",
+      "level": 2,
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "ChatGPT vs Claude vs Gemini: Which AI Is Actually Worth It in 2026?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CjBl4DgGy-s",
+      "level": 2,
+      "author": "Worth It AI"
+    },
+    {
+      "title": "Claude vs ChatGPT vs Gemini: How Much Can You Really Do for $20?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fR_quoBQk1A",
+      "level": 2,
+      "author": "Pocketful of AI"
+    },
+    {
+      "title": "Claude vs ChatGPT: If I Could Only Keep One (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6vNOQIAJr2w",
+      "level": 2,
+      "author": "The AI Productivity Coach"
+    },
+    {
+      "title": "ChatGPT vs. Claude vs. Gemini: Which AI subscription is worth it?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pl2FPM9Mpes",
+      "level": 2,
+      "author": "Doppelter Espresso mit Torben Platzer and Torben Platzer"
+    },
+    {
+      "title": "NotebookLM vs Gemini (When To Use Each)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uR021Veq9s4",
+      "level": 2,
+      "author": "Paul J Lipsky"
+    },
+    {
+      "title": "The Ultimate AI Showdown: ChatGPT vs Claude vs Gemini",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MDN_XVcdCLo",
+      "level": 2,
+      "author": "Andy Stapleton"
+    },
+    {
+      "title": "ChatGPT vs. Claude: Which Subscription Is Really Worth It?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G_2Dtx7ewwU",
+      "level": 2,
+      "author": "Jonas Keil"
+    },
+    {
+      "title": "AI Motion Graphics Showdown: Claude vs Gemini vs ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5ZipC9Qd5Ns",
+      "level": 2,
+      "author": "Futurepedia"
+    },
+    {
+      "title": "ChatGPT vs Claude vs Gemini: What's worth paying for?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7N2dEaFQSmU",
+      "level": 2,
+      "author": "Hobby Explorer"
+    },
+    {
+      "title": "Understanding Large Language Models | How LLMs Work | To The Point | Drishti IAS English",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fMuFYdYi7Ak",
+      "level": 2,
+      "author": "Drishti IAS : English"
+    },
+    {
+      "title": "I Tested Gemini vs ChatGPT vs Claude for Construction - Estimating, Take-offs & More",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lqtVKGI0P5U",
+      "level": 2,
+      "author": "Tim Fairley"
+    },
+    {
+      "title": "ChatGPT vs Claude vs Gemini vs Grok — I Tested All 4 So You Don't Have To (Clear Winner)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z9nHVS5vcJg",
+      "level": 2,
+      "author": "AI Academy"
+    },
+    {
+      "title": "ChatGPT vs Claude vs Gemini: The Difference Nobody Mentions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_ytu6uEV9mM",
+      "level": 2,
+      "author": "Dylan Davis"
+    },
+    {
+      "title": "Enabling Long-Term Agent Memory with Oracle AI Agent Memory",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/vector_databases/oracle_db/deep_research_openai_agents/readme",
+      "level": 3
+    },
+    {
+      "title": "Overview",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs",
+      "level": 3
+    },
+    {
+      "title": "Documents",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/document-processing",
+      "level": 3
+    },
+    {
+      "title": "Documentation policy",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/documentation-policy",
+      "level": 3
+    },
+    {
+      "title": "Run a CSV analysis skill with hosted shell",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/csv_insights_skill/readme",
+      "level": 3
+    },
+    {
+      "title": "OpenAI Developers",
+      "type": "Docs",
+      "url": "https://developers.openai.com/",
+      "level": 3
+    },
+    {
+      "title": "Build with Gemini 4 Argon",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/build-with-gemini-4-argon",
+      "level": 3
+    },
+    {
+      "title": "Build a custom web app to analyze PDFs in Google AI Studio",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/build-a-custom-app-with-pdf",
+      "level": 3
+    },
+    {
+      "title": "Chat with any PDF document using Gemini in Google AI Studio",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/unlock-pdf-insights-gemini",
+      "level": 3
+    },
+    {
+      "title": "How to Personalize ChatGPT with Custom Instructions (2026 Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gd9wWXIIM0k",
+      "level": 3,
+      "author": "Tutorials With Alex"
+    },
+    {
+      "title": "How to Use Custom Instructions in ChatGPT (Step By Step) (2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KtbgSXUdpes",
+      "level": 3,
+      "author": "Just Ask Leo"
+    },
+    {
+      "title": "How To Organize Projects In ChatGPT [2026 Full Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VNuDDNXm2-s",
+      "level": 3,
+      "author": "Tutorials With Charles"
+    },
+    {
+      "title": "How to Personalize ChatGPT: Custom Instructions and Memory Setup (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5vX2LddvQMY",
+      "level": 3,
+      "author": "GreatLearning AI"
+    },
+    {
+      "title": "The Ultimate Guide To ChatGPT Custom Instructions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o4N1v0DnZdE",
+      "level": 3,
+      "author": "The AI Advantage"
+    },
+    {
+      "title": "Talk to documents with embeddings",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Talk_to_documents_with_embeddings.ipynb",
+      "level": 3,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Upload files to Colab",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Upload_files_to_Colab.ipynb",
+      "level": 3,
+      "author": "google-gemini"
+    },
+    {
+      "title": "document search",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/document_search.ipynb",
+      "level": 3,
+      "author": "google-gemini"
+    },
+    {
+      "title": "Indic Multimodal Document Intelligence",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/Indic_Multimodal_Document_Intelligence.ipynb",
+      "level": 3,
+      "author": "google-gemini"
+    },
+    {
+      "title": "PDF Files",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/PDF_Files.ipynb",
+      "level": 3,
+      "author": "google-gemini"
+    },
+    {
+      "title": "KIMI K1.5",
+      "type": "Repo",
+      "url": "https://github.com/WangRongsheng/awesome-LLM-resourses/blob/main/docs/Kimi_k1.5.pdf",
+      "level": 3,
+      "author": "WangRongsheng"
+    },
+    {
+      "title": "ChatGPT Update: Custom Instructions in ChatGPT! (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TbbA44Jaric",
+      "level": 3,
+      "author": "AI Foundations"
+    },
+    {
+      "title": "How to Craft EFFECTIVE Custom Instructions in ChatGPT!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ezPMzQ1b5vs",
+      "level": 3,
+      "author": "AI Foundations"
+    },
+    {
+      "title": "How to Create a Custom GPT in ChatGPT (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8Ct0rtFA2Hw",
+      "level": 3,
+      "author": "The AI Productivity Coach"
+    },
+    {
+      "title": "How to Write Better System Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MO3U1X8-NNQ",
+      "level": 3,
+      "author": "ZazenCodes"
+    },
+    {
+      "title": "ChatGPT Projects | How to Create and Use Projects in ChatGPT – Complete Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yg9zXRgRZY0",
+      "level": 3,
+      "author": "Ramesh Fadatare - AI & Tech"
+    },
+    {
+      "title": "ChatGPT Custom Instructions: What They Are & How to Add Them",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RKhGLYbntuw",
+      "level": 3,
+      "author": "Dylans Guides"
+    },
+    {
+      "title": "ChatGPT Projects Explained, How to Set Up Your Personal ChatGPT Projects #productivity #learning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H3wSxk4nAdI",
+      "level": 3,
+      "author": "Nova Juliet"
+    },
+    {
+      "title": "How to Customize ChatGPT with Custom Instructions | Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Kp7B4omGQ-I",
+      "level": 3,
+      "author": "Ramesh Fadatare - AI & Tech"
+    },
+    {
+      "title": "Google's New AI Turns ANY PDF Into a Cinematic Experience!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2w3YGyVJz6E",
+      "level": 3,
+      "author": "AI Growth Lab"
+    },
+    {
+      "title": "Most Capable Agent System Prompt",
+      "type": "Repo",
+      "url": "https://github.com/fainir/most-capable-agent-system-prompt",
+      "level": 3,
+      "author": "fainir"
+    },
+    {
+      "title": "Fixing Opus 5",
+      "type": "Repo",
+      "url": "https://github.com/disler/fixing-smartass-opus-5",
+      "level": 3,
+      "author": "disler"
+    },
+    {
+      "title": "CSV Data Summarizer",
+      "type": "Repo",
+      "url": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
+      "level": 3,
+      "author": "coffeefuelbump"
+    },
+    {
+      "title": "NotebookLM Integration",
+      "type": "Repo",
+      "url": "https://github.com/PleasePrompto/notebooklm-skill",
+      "level": 3,
+      "author": "PleasePrompto"
+    },
+    {
+      "title": "STOP Using ChatGPT Normally. Use Projects Like This Instead",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=We5RZBECvPs",
+      "level": 3,
+      "author": "Enovair"
+    },
+    {
+      "title": "The Correct Way To Use ChatGPT Projects (Free Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2I-EnBBf7ws",
+      "level": 3,
+      "author": "Aariz Sajan"
+    },
+    {
+      "title": "ChatGPT \"Projects\" Deep Dive: The Hidden Power of ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qX7JtjzJvZU",
+      "level": 3,
+      "author": "Skill Leap AI"
+    },
+    {
+      "title": "How to Use Custom Instructions for ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dywv4vA9gBo",
+      "level": 3,
+      "author": "NS Flow Lab"
+    },
+    {
+      "title": "AgentField",
+      "type": "Repo",
+      "url": "https://github.com/Agent-Field/agentfield",
+      "level": 3,
+      "author": "Agent-Field"
+    },
+    {
+      "title": "Agno",
+      "type": "Repo",
+      "url": "https://github.com/agno-agi/agno",
+      "level": 3,
+      "author": "agno-agi"
+    },
+    {
+      "title": "OpenSearch GPT",
+      "type": "Repo",
+      "url": "https://github.com/supermemoryai/opensearch-ai",
+      "level": 3,
+      "author": "supermemoryai"
+    },
+    {
+      "title": "MiMo: Unlocking the Reasoning Potential of Language Model – From Pretraining to Posttraining",
+      "type": "Repo",
+      "url": "https://github.com/XiaomiMiMo/MiMo/blob/main/MiMo-7B-Technical-Report.pdf",
+      "level": 3,
+      "author": "XiaomiMiMo"
+    },
+    {
+      "title": "ChatGPT Tip - Custom instructions for better responses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=arOQg4y4gbw",
+      "level": 3,
+      "author": "LinkedIn Learning"
+    },
+    {
+      "title": "MEGA UPGRADE FÜR CHATGPT - Bessere Antworten dank Custom Instructions (auch für kostenlose Accounts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wkcrRwDU8Gw",
+      "level": 3,
+      "author": "Digitale Profis"
+    },
+    {
+      "title": "How I Organise ChatGPT Projects to Get Better Results",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4kUNx1Yq_x0",
+      "level": 3,
+      "author": "MinorCo"
+    },
+    {
+      "title": "ChatGPT Projects: What This Feature Is Actually For",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qyzcf8rhEpU",
+      "level": 3,
+      "author": "Tim Peakman"
+    },
+    {
+      "title": "7 AI Prompts That Write Your Excel Formulas for You!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fhx4wdvCHjA",
+      "level": 3,
+      "author": "Excel Master"
+    },
+    {
+      "title": "Prompt AI Automatically with Excel Formulas - Claude or Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ctgqy3_718A",
+      "level": 3,
+      "author": "Officeinstructor"
+    },
+    {
+      "title": "Security model",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-security",
+      "level": 2
+    },
+    {
+      "title": "Use async tools safely",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/async-tools-safety",
+      "level": 2
+    },
+    {
+      "title": "Models overview",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/models/overview",
+      "level": 2
+    },
+    {
+      "title": "Choosing a model",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model",
+      "level": 2
+    },
+    {
+      "title": "Token counting",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+      "level": 2
+    },
+    {
+      "title": "Coordinates and bounding boxes",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/vision-coordinates",
+      "level": 2
+    },
+    {
+      "title": "Overview",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+      "level": 2
+    },
+    {
+      "title": "Promptfoo",
+      "type": "Repo",
+      "url": "https://www.promptfoo.dev/docs/",
+      "level": 2
+    },
+    {
+      "title": "Artificial Analysis video arena",
+      "type": "Article",
+      "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+      "level": 2
+    },
+    {
+      "title": "Artificial Analysis image arena",
+      "type": "Article",
+      "url": "https://artificialanalysis.ai/text-to-image/arena",
+      "level": 2
+    },
+    {
+      "title": "Illustrated Transformer (Jay Alammar)",
+      "type": "Article",
+      "url": "https://jalammar.github.io/illustrated-transformer/",
+      "level": 2
+    },
+    {
+      "title": "sentence-transformers",
+      "type": "Article",
+      "url": "https://www.sbert.net/",
+      "level": 2
+    },
+    {
+      "title": "Memory tool",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+      "level": 3
+    },
+    {
+      "title": "Memory stores",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-memory",
+      "level": 3
+    },
+    {
+      "title": "A Practical Guide to Building Agents (OpenAI)",
+      "type": "Docs",
+      "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+      "level": 3
+    },
+    {
+      "title": "LlamaIndex Documentation",
+      "type": "Docs",
+      "url": "https://developers.llamaindex.ai/python/framework/",
+      "level": 3
+    },
+    {
+      "title": "PDF support",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support",
+      "level": 3
+    },
+    {
+      "title": "CodeGuide",
+      "type": "Article",
+      "url": "https://www.codeguide.dev/",
+      "level": 3
+    },
+    {
+      "title": "Harvard University Free AI Full Course | The Skills That Will Make You Millions in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YgH35ZMcgOg",
+      "author": "REMOTE CAREER COACH"
+    },
+    {
+      "title": "Best FREE AI Courses With Certificates in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VqFx18ts_Mc",
+      "author": "James Blue"
+    },
+    {
+      "title": "Accenture Free AI Course with Certificate for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yqUTui57ExM",
+      "author": "answersQ"
+    },
+    {
+      "title": "100% Free AI Course by Google | Government AI Certificate by Ministry of Information & Broadcasting.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jSr9LPtFpn0",
+      "author": "Hrishikesh Roy"
+    },
+    {
+      "title": "6 Best FREE AI Courses With Google Certification",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s6MD_PD0MO4",
+      "author": "AI Madesy"
+    },
+    {
+      "title": "Anthropic Built You a FREE AI Degree. Start 2027 With These 5 Courses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZgGC8bkkBbE",
+      "author": "Hyperautomation Labs"
+    },
+    {
+      "title": "Top 5 AI Certification Courses Worth More Than a Degree",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o1sTdoZZkiA",
+      "author": "WsCube Tech"
+    },
+    {
+      "title": "10 FREE AI Courses for Beginners with Certificate ✅ 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JF1S00_2wfM",
+      "author": "Last moment tuitions"
+    },
+    {
+      "title": "AI for Java Developers: Full Course / Workshop on Getting Started with Spring AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FzLABAppJfM",
+      "author": "Dan Vega"
+    },
+    {
+      "title": "(Official) Microsoft Free Artificial Intelligence Certification Course | AI Engineer Courses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WxmogvXKjtQ",
+      "author": "Tricky Man"
+    },
+    {
+      "title": "Government of India Free AI Courses 2026 | Generative AI + ML | Free Certificate For Freshers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=35OIn5w5kX8",
+      "author": "BTech Wallah"
+    },
+    {
+      "title": "Is the Google AI Professional Certificate Worth It? (Free Beginner's Guide) | @BostonBakedPepper",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YjYYjAPmIA4",
+      "author": "Boston Baked Pepper 🌶️"
+    },
+    {
+      "title": "The Only AI Certification Guide You Need in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WoaQvOSBtVs",
+      "author": "Aishwarya Srinivasan"
+    },
+    {
+      "title": "Google’s 8 Hour AI Certification Course for Beginners in 8 mins",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T9cSKGc5LV4",
+      "author": "Tricky Man"
+    },
+    {
+      "title": "(Official) NVIDIA Free Artificial Intelligence Certification Course | AI Engineer Courses 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-SpnitlvFYo",
+      "author": "Tricky Man"
+    },
+    {
+      "title": "Free Job Ready AI Courses with Certificate + Projects 2026 | For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xWArCybG8sE",
+      "author": "Nancy Solanki"
+    },
+    {
+      "title": "Claude's 13 Free AI Courses in 12 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pG5Zd3sGOrY",
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "10 Free AI Courses to Build Real Skills in 2027: Honest Beginner Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N2LiHY0pfDw",
+      "author": "Aria Teaches AI"
+    },
+    {
+      "title": "15 Free AI Courses That Are Actually Worth It",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0s2PbBT5SA0",
+      "author": "Reliablesoft Academy"
+    },
+    {
+      "title": "You’re Not Behind (Yet): How to Learn AI in 29 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9c7zh2MkslY",
+      "author": "Futurepedia"
+    },
+    {
+      "title": "Google Agentic AI Full Course for Beginners [Free Certificate]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mp6PaOvOjBs",
+      "author": "ProSkill AI"
+    },
+    {
+      "title": "ISRO Free AI/ML Python Certification Course | No Fees, No Exam | Government Free Online Courses 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=50hX7ZdMZeg",
+      "author": "Tricky Man"
+    },
+    {
+      "title": "How to Learn AI for Free in 2027: Take These Courses in This Order",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7BbJD3OmEBA",
+      "author": "Cyber Intelligence Hout (C.I.H.)"
+    },
+    {
+      "title": "Top 5 Free AI Courses with Certificates | Learn AI from Google, Microsoft & IBM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wVveNU80h5A",
+      "author": "Career Tadka"
+    },
+    {
+      "title": "Free Job-Ready AI Course 2026: Beginner to Advanced Skills + Certificate + Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0z89XUuXNME",
+      "author": "Saumya Singh"
+    },
+    {
+      "title": "10 Best FREE AI Courses for Beginners🔥With Certificates",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_6h4yfkDbgM",
+      "author": "Ashish Kumar"
+    },
+    {
+      "title": "FREE AI Courses With Certificates | AI Courses For Beginners in 2027 | Learn AI 2027 | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zz9H_QwB6NU",
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Learn AI for FREE! 30 Days AI Micro Course with Certificate",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A9gJGDvWLR0",
+      "author": "Satish Dhawale"
+    },
+    {
+      "title": "Lesson 1: Introduction to AI Fluency | AI Fluency: Framework & Foundations Course |",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JpGtOfSgR-c",
+      "author": "Anthropic"
+    },
+    {
+      "title": "AI‑900 Explained: The Best Beginner AI Certification",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z12nKKv4shQ",
+      "author": "AI Learning Hub"
+    },
+    {
+      "title": "10 Best FREE AI Courses for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eZ-8bikpH5g",
+      "author": "Ishan Sharma"
+    },
+    {
+      "title": "The Complete Cybersecurity Career Guide in 2 hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z1uDzB8gfYg",
+      "author": "UnixGuy | Cyber Security"
+    },
+    {
+      "title": "Free AI Courses for Beginners with Certificate 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C9ndazg8JT4",
+      "author": "answersQ"
+    },
+    {
+      "title": "Top 10 FREE AI courses for beginners with certificate",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kt8IhIJu2Jk",
+      "author": "AI Syntax"
+    },
+    {
+      "title": "Microsoft Azure AI Fundamentals (AI-901) Certification Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rCx4SCd4N-s",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Master Claude AI for Free (Best Free Online Courses with Certificates)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RLP6vuESAS0",
+      "author": "Aurelius Tjin"
+    },
+    {
+      "title": "FREE AI Course by Google – Certificate + Pro Ai tools teaching | Seats Filling Fast",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2MEkMPMAoCU",
+      "author": "Gemba Gyan"
+    },
+    {
+      "title": "🔥Best Free AI Course for Beginners By Google | Free Google Certificate | Free Online AI Course | Job",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ujZR2HeZ8j4",
+      "author": "THIS IS VIDHEY"
+    },
+    {
+      "title": "Free AI Course by Government of India 2026 | Free Certificate for B.Tech Students | Full Details",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GVjBEtc87YE",
+      "author": "BTech Wallah"
+    },
+    {
+      "title": "Agentic AI Explained: The Complete 2026 Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vbKKQATMZ-0",
+      "author": "Aishwarya Srinivasan"
+    },
+    {
+      "title": "Free AI Course With Certificate: What Is Really Free and What to Check",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UUZI684VaWQ",
+      "author": "Aria Teaches AI"
+    },
+    {
+      "title": "Free Google Generative AI Certificates For Beginners (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jd7HU_AD7r0",
+      "author": "Mr. Money"
+    },
+    {
+      "title": "AI Complete RoadMap for 2027 | basics to AI/ML Advanced",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KuWj7_HO6i4",
+      "author": "Apna College"
+    },
+    {
+      "title": "5 FREE Google AI Courses Worth Taking in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zcJbR_pXPnc",
+      "author": "James Blue"
+    },
+    {
+      "title": "FREE Google AI Course | Get Google’s Official AI Certificate for FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i89ogxp0STw",
+      "author": "Career Tadka"
+    },
+    {
+      "title": "Google Flow Unlimited Credits FREE in 2027 | How to Get Google Flow FREE | Create AI Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YoDd3pQFQoE",
+      "author": "Tricky Man"
+    },
+    {
+      "title": "5 FREE AI Courses with Free Certificates | AI Courses for FREE in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X7uds9LsSzI",
+      "author": "CodeHype"
+    },
+    {
+      "title": "11 Free AI Courses with Certificates",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sl4mLTT5_xs",
+      "author": "Sabrina Ramonov 🍄"
+    },
+    {
+      "title": "NVIDIA Free Certificate Courses | How to Access for Free",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LEV74s70P8U",
+      "author": "Heena Kouser"
+    },
+    {
+      "title": "Top 6 Free AI Courses Every Student Must Learn in 2026 | AI Career Roadmap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8HsCT5oQQMI",
+      "author": "Gate Smashers"
+    },
+    {
+      "title": "AI Course with Certificate: Beginners to Advanced Skills + Projects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sEiVwXzqjOs",
+      "author": "WsCube Tech"
+    },
+    {
+      "title": "Free Generative AI Course With Certificate | Generative AI Tutorial For Beginners | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PKFBwzcOjvk",
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Lecture 0 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/0/",
+      "author": "Harvard CS50",
+      "level": 1
+    },
+    {
+      "title": "Lecture 4 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/4/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Lecture 4: Search: Depth-First, Hill Climbing, Beam",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-4-search-depth-first-hill-climbing-beam/",
+      "author": "MIT OpenCourseWare",
+      "level": 2
+    },
+    {
+      "title": "Lecture 5: Search: Optimal, Branch and Bound, A*",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-5-search-optimal-branch-and-bound-a/",
+      "author": "MIT OpenCourseWare",
+      "level": 2
+    },
+    {
+      "title": "Practical Deep Learning for Coders - 1: Getting started",
+      "type": "Course",
+      "url": "https://course.fast.ai/Lessons/lesson1",
+      "author": "fast.ai",
+      "level": 2
+    },
+    {
+      "title": "AI fluency: Explore responsible AI",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai/",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Introduction to Large Language Models",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/llm/index",
+      "author": "Google for Developers",
+      "level": 3
+    },
+    {
+      "title": "Lecture 6: Search: Games, Minimax, and Alpha-Beta",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-6-search-games-minimax-and-alpha-beta/",
+      "author": "MIT OpenCourseWare",
+      "level": 2
+    },
+    {
+      "title": "Lecture 8: Constraints: Search, Domain Reduction",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-8-constraints-search-domain-reduction/",
+      "author": "MIT OpenCourseWare",
+      "level": 2
+    },
+    {
+      "title": "Lecture 1 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/1/",
+      "author": "Harvard University",
+      "level": 2
+    },
+    {
+      "title": "1.4 Informed Search | Introduction to Artificial Intelligence",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Lecture 2 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/2/",
+      "author": "Harvard University",
+      "level": 2
+    },
+    {
+      "title": "What is Machine Learning?",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "A First Neural Network",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/DPE/tp-il-neural-net-intro-first",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Lecture 5 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/5/",
+      "author": "Harvard University",
+      "level": 2
+    },
+    {
+      "title": "Lecture 6 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/6/",
+      "author": "Harvard University",
+      "level": 2
+    },
+    {
+      "title": "4.2 Solving Markov Decision Processes | Introduction to Artificial Intelligence",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/solve.html",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Embeddings: Interactive exercises  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/embeddings/interactive-exercises",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "5.1 Reinforcement Learning | Introduction to Artificial Intelligence",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/rl/rl.html",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Datasets, generalization, and overfitting  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/overfitting",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Classification  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification",
+      "author": "Google",
+      "level": 2
+    }
+  ]
+}

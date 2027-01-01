@@ -1,0 +1,1888 @@
+{
+  "skill": "AI Music Creation (Suno & Udio)",
+  "resources": [
+    {
+      "title": "How to Make an Ad with a Jingle using AI (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yj83TIdcgtA",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Music - ElevenMusic tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MCrkItqdRRI",
+      "level": 1
+    },
+    {
+      "title": "Music quickstart",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/music",
+      "level": 1
+    },
+    {
+      "title": "How To Make a AI Song in 10 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HcBV2sCDLgo",
+      "level": 1
+    },
+    {
+      "title": "5 Ways to Get Started With AI Music (Beginner Friendly Methods)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UQDdI7LZOsc",
+      "level": 1
+    },
+    {
+      "title": "How to Make Background Music with AI (Easy & Free!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HVYPl9EzWnU",
+      "level": 1
+    },
+    {
+      "title": "How to Make Passive Income in Day 1from AI Music & Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XCw0Rf1btP8",
+      "level": 1
+    },
+    {
+      "title": "How to Create Songs with AI (AI Music Generator Tutorial 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v1wjMpVRyzE",
+      "level": 1
+    },
+    {
+      "title": "How to Make Money with AI Music Shorts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cMhBOwI7emI",
+      "level": 1
+    },
+    {
+      "title": "Claude Built My AI Music Store… It Actually Works! How To Make Money With AI Music",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GiiIE1zYIl8",
+      "level": 1
+    },
+    {
+      "title": "How To Money With A Faceless AI Music Channel (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2-lG6hTTXY4",
+      "level": 1
+    },
+    {
+      "title": "How To Make Money with AI Music (InsMelo Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GwpW_MCJ3jc",
+      "level": 1
+    },
+    {
+      "title": "How to make AI Sung Radio Jingles in Gemini… Here’s What Happened",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=anQZkbqrMl0",
+      "level": 1
+    },
+    {
+      "title": "The End of AI Music on YouTube? (New Rules Explained)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YhvvecSG35c",
+      "level": 1
+    },
+    {
+      "title": "How To Use ElevenLabs AI Music Generator (Create Songs With AI!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8jYTcJ7vAdE",
+      "level": 1
+    },
+    {
+      "title": "How To Use Ai To Generate Jingles",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LJu5yxejLNI",
+      "level": 1
+    },
+    {
+      "title": "This AI Creates CATCHY Jingle for Your Brand - How to Use ElevenLabs Jingle Maker",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vw9ec8HWquk",
+      "level": 1
+    },
+    {
+      "title": "HOW TO MAKE A SONG USING AI (ARTIFICIAL INTELLIGENCE) PT. 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ky3b22nI_-4",
+      "level": 1
+    },
+    {
+      "title": "How To Make AI SONGS of ANY RAPPER (Juice WRLD, DRAKE & MORE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bmSPpse1zQ4",
+      "level": 1
+    },
+    {
+      "title": "How to code a music generation genetic algorithm?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nypJ3b4rMhE",
+      "level": 1
+    },
+    {
+      "title": "Music Generation Cork City - YouTube",
+      "type": "Video",
+      "url": "https://m.youtube.com/playlist?list=PLaYlsrBdxcGSisQvTWbPfb2HHYVcPIR2V",
+      "level": 1
+    },
+    {
+      "title": "What's Generative Music? - Generative Music AI - YouTube",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9QNG56fc_l8&list=PL-wATfeyAMNqAPjwGT3ikEz3gMo23pl-D&index=3",
+      "level": 1
+    },
+    {
+      "title": "Magenta",
+      "type": "Repo",
+      "url": "https://github.com/magenta/magenta",
+      "level": 1
+    },
+    {
+      "title": "Music Generation with Deep Learning",
+      "type": "Repo",
+      "url": "https://github.com/umbrellabeach/music-generation-with-DL",
+      "level": 1
+    },
+    {
+      "title": "Deep Learning for Music Generation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4bCrNl4Bx1M",
+      "level": 1
+    },
+    {
+      "title": "Musical Beginnings with Karen #7 Slippery Fish - YouTube",
+      "type": "Video",
+      "url": "https://m.youtube.com/watch?v=FK0Be7OvFPk",
+      "level": 1
+    },
+    {
+      "title": "BETTER AI Radio Jingles! New Prompts + Pro Editing Tips = Perfect Sound",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oC54IA1yoZM",
+      "level": 1
+    },
+    {
+      "title": "Muzic",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/muzic",
+      "level": 1
+    },
+    {
+      "title": "musiclm-pytorch",
+      "type": "Repo",
+      "url": "https://github.com/lucidrains/musiclm-pytorch",
+      "level": 1
+    },
+    {
+      "title": "Magenta.js",
+      "type": "Repo",
+      "url": "https://github.com/magenta/magenta-js",
+      "level": 1
+    },
+    {
+      "title": "musegan",
+      "type": "Repo",
+      "url": "https://github.com/salu133445/musegan",
+      "level": 1
+    },
+    {
+      "title": "How to Use Suno: From Beginner to Pro Features Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vfai49qhluA",
+      "level": 1
+    },
+    {
+      "title": "Suno Studio Tutorial: A Complete Beginner's Guide (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qR4BefPvSiI",
+      "level": 1
+    },
+    {
+      "title": "Suno Studio 2.1 Tutorial | 3 New Features in 10 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_5H4isqRB64",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Music with ElevenLabs Music v2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vcpM4MRupNE",
+      "level": 1
+    },
+    {
+      "title": "How to Change AI Song Lyrics Without Changing the Melody (TopMediai Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7290pyFNYSA",
+      "level": 1
+    },
+    {
+      "title": "how to make an AI type beat",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=omGGnej0R88",
+      "level": 1
+    },
+    {
+      "title": "Add a Layer: Generate Stems That 100% Match Your Existing Tracks | ACE Studio Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0ey_Nr_Do9I",
+      "level": 1
+    },
+    {
+      "title": "Genie 4 — Prompt guide",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/genie-prompting",
+      "level": 1
+    },
+    {
+      "title": "How to make lofi versions of any song Using AI🔥 in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FSNZeZ55llg",
+      "level": 1
+    },
+    {
+      "title": "Composition plans",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/music/composition-plans",
+      "level": 1
+    },
+    {
+      "title": "how to make an AI rapper type beat",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cNtVDMybxfU",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Lyric Videos With Suno (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D__aMwvNzGs",
+      "level": 1
+    },
+    {
+      "title": "How to Make Lyric Videos in Minutes | Best AI-Powered Tool for Musicians (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W-70V0X9NZ8",
+      "level": 1
+    },
+    {
+      "title": "AI Music Creation With Melody Genie (Full Tutorial 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=upzsQGFhvCc",
+      "level": 1
+    },
+    {
+      "title": "Composing Heavy Metal with GPT - HuggingFace for Music",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rpp5hQDnWtc",
+      "level": 1
+    },
+    {
+      "title": "Suno Visuals Tutorial: Create Videos for Your Music (Web + Mobile)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5zFY3KkmSiE",
+      "level": 1
+    },
+    {
+      "title": "Suno AI Tutorial For Beginners (2026) – Everything You NEED to KNOW!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MI6vwl_ZHN8",
+      "level": 1
+    },
+    {
+      "title": "How to Use Suno AI Better than 99% of People",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DrRRvM4oc4w",
+      "level": 1
+    },
+    {
+      "title": "Finally! Your Own Voice in Suno (Step-by-Step Voice Modeling Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j3wT3vOT0DU",
+      "level": 1
+    },
+    {
+      "title": "How to Change Lyrics in Suno (Without Ruining Your Song).",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1u4YgdUXGHg",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Full AI Music Video for Suno AI Songs (in 12 Min)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FChKficdq5o",
+      "level": 1
+    },
+    {
+      "title": "Suno v6 + Seedance 2.5 + Claude is Insane for AI Music Videos (Free Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qi0lW6Fcqdw",
+      "level": 1
+    },
+    {
+      "title": "Lyria 4 — Lyria prompt guide",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/lyria-prompt-guide",
+      "level": 1
+    },
+    {
+      "title": "Guide on Evaluating & Tuning GPT-Live Conversations with Audio Understanding",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/audio/audio_understanding_voice_tuning/guides/conversation-evaluation/readme",
+      "level": 1
+    },
+    {
+      "title": "Stable Audio 1.0 in ComfyUI: Text to Audio Workflow",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/audio/stable-audio/stable-audio-1",
+      "level": 1
+    },
+    {
+      "title": "Using GPT-5 To Create AI Music in ElevenLabs (One Shot Prompt Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r3ctNrWzRLQ",
+      "level": 1
+    },
+    {
+      "title": "Suno Ai Tutorial 2026 (For Complete Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=72R1NjNaUnE",
+      "level": 1
+    },
+    {
+      "title": "How I Make AI MUSIC VIDEOS for SUNO AI Songs (Beginner & Advanced)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F6U_fLC_NvM",
+      "level": 1
+    },
+    {
+      "title": "Ditch Suno: This FREE AI Makes Full Songs on Your PC (No Limits)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6OnV_80f6ko",
+      "level": 1
+    },
+    {
+      "title": "Suno Ai Tutorial 2025 | How To Use Suno V5 for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5OUpLRNdE9I",
+      "level": 1
+    },
+    {
+      "title": "How to use Suno Ai Tutorial | Ai Music Tutorial (Suno Ai V5) #suno #sunoai #aimusic",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JH1eah3snoU",
+      "level": 1
+    },
+    {
+      "title": "How to make AI MUSIC Videos for SUNO AI songs - Step by Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e6db_p5RXCk",
+      "level": 1
+    },
+    {
+      "title": "How To Edit Lyrics In Suno Without Changing The Melody",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Jicr7an_pE",
+      "level": 1
+    },
+    {
+      "title": "Suno AI Tutorial – How to Use Suno Studio 2.0 to Create AI Music (Beginner to Pro)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j7ue2Hri688",
+      "level": 1
+    },
+    {
+      "title": "Suno AI Tutorial 2026 (For Complete Beginners) (Suno V6 Update)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8OspaWz6NAo",
+      "level": 1
+    },
+    {
+      "title": "How to Udio: Sessions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I6wXM1FrWYE",
+      "level": 1
+    },
+    {
+      "title": "How to Master Suno’s Advanced Sliders (Pro Settings)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5tYSx_5c3Us",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Music Lyrics Video with AI - Best AI Lyrics Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SZN-oedGsYo",
+      "level": 1
+    },
+    {
+      "title": "SUNO Prompting Guide 2026!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=etonu-7UwYI",
+      "level": 1
+    },
+    {
+      "title": "How to Use Google Flow Music (Free AI Music Tool)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QEE3CMtmEfk",
+      "level": 1
+    },
+    {
+      "title": "How to Clone ANY Artist in Suno AI (LEGALLY)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dG1hfc3p77U",
+      "level": 1
+    },
+    {
+      "title": "Suno AI R&B Music Video Tutorial with lip Sync",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zC8Nal4dFtg",
+      "level": 1
+    },
+    {
+      "title": "How to Edit Lyrics in Suno WITHOUT Ruining Your Song",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O3OqZ-xjFgw",
+      "level": 1
+    },
+    {
+      "title": "3 Best Ways To Make Money With Suno Ai Music (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x8EOgO7UQ54",
+      "level": 1
+    },
+    {
+      "title": "How To Make Money With Suno AI Songs On Apple Music (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a4Ss8zvWEGg",
+      "level": 1
+    },
+    {
+      "title": "Suno Ai: How To Add Vocals",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m6LipnUAV0A",
+      "level": 1
+    },
+    {
+      "title": "**Udio AI Tutorial: Create Amazing Music with AI in Minutes!**",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tHlkAzJqFkE",
+      "level": 1
+    },
+    {
+      "title": "How to Prompt LITERALLY EVERY Genre in Suno AI (Suno Ai Tutorial 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ck6IwiJkEP8",
+      "level": 1
+    },
+    {
+      "title": "How to use Google AI Flow Music (Free Google AI Tool)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=itof6wbKPHQ",
+      "level": 1
+    },
+    {
+      "title": "Suno Ai: How to Prompt EVERY GENRE #sunoai #suno #sunoaitutorial #sunomusic",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uLjX2uMP9u4",
+      "level": 1
+    },
+    {
+      "title": "How to Use Suno AI Like a Pro (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5gDfWueciHA",
+      "level": 1
+    },
+    {
+      "title": "Mubert AI Tutorial 2026 | Generate Perfect Background Music for Videos with One Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TO8dugSKc_k",
+      "level": 1
+    },
+    {
+      "title": "I Made a $2,000 Studio Shoot for $0 (AI Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GumUlP6UiSU",
+      "level": 1
+    },
+    {
+      "title": "Suno AI Prompting in 2026: Advanced Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qf6vt4tF5Zo",
+      "level": 1
+    },
+    {
+      "title": "How To Make A Full Song In Suno Studio v2 (Step-By-Step Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2bE6xO5dToI",
+      "level": 1
+    },
+    {
+      "title": "Ace Studio 2.0: How To Use Music Enhancer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aj6UiLvGrz4",
+      "level": 1
+    },
+    {
+      "title": "Suno v6 + HappyWan + Claude = Epic AI Music Videos (Free Workflow Included)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=voTrJl6yOgI",
+      "level": 1
+    },
+    {
+      "title": "How to Edit Lyrics in Suno Ai (4 Ways That ACTUALLY Work!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hcGXkukWqtI",
+      "level": 1
+    },
+    {
+      "title": "NEW SUNO VISUALS — Complete Music Video Tutorial (Real Results!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DbmpDjL30b8",
+      "level": 1
+    },
+    {
+      "title": "SUNO AI PROMPTING: Guide To PRO Songs with SUNO AI | 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6R-9I26k_J0",
+      "level": 1
+    },
+    {
+      "title": "How to *actually* Turn Pro on Suno Ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cSyWC79HDmc",
+      "level": 1
+    },
+    {
+      "title": "Suno's NEW Lyric Writing Feature ACTUALLY WORKS! (Here's How To Use It)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KxEGal39Spk",
+      "level": 1
+    },
+    {
+      "title": "How to Make Original Music for Your Videos with Suno",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vTnWL9WgelE",
+      "level": 1
+    },
+    {
+      "title": "How to Write Better AI Music Prompts (Suno, Udio) | Free Online Tool, No Download",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=37xeTv-rEdY",
+      "level": 1
+    },
+    {
+      "title": "Studio 2.0 Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLcGl48v5p95s",
+      "level": 1
+    },
+    {
+      "title": "Udio AI Music Generator Tutorial – Create Professional Songs in Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tVF2ltSYtLw",
+      "level": 1
+    },
+    {
+      "title": "5-Minute AI Music Tutorial | How to Udio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6IlItfVfOkQ",
+      "level": 1
+    },
+    {
+      "title": "How to Use Suno AI for Beginners (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=113sU5IFpZc",
+      "level": 1
+    },
+    {
+      "title": "Stable Audio AI Tutorial for Beginners | Create Music in Seconds with Stable Audio AI 🎶 | HowToDo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cWJptNrvHik",
+      "level": 1
+    },
+    {
+      "title": "How To Produce A FULL Song In SUNO Studio 2.0",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c_lFxuJ5b78",
+      "level": 1
+    },
+    {
+      "title": "Your Suno Prompts Suck (Here's How to Fix Them)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rlHh_YoUoJk",
+      "level": 1
+    },
+    {
+      "title": "Stable Audio 3.0 | ComfyUI Template Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TU3PvItvSO0",
+      "level": 1
+    },
+    {
+      "title": "How to Translate Audio into ANY Language for Free",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W4mH68Bv280",
+      "level": 1
+    },
+    {
+      "title": "How to make Lofi music with Suno AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x7-vPGBtHWc",
+      "level": 1
+    },
+    {
+      "title": "SUNO V6 Masterclass (HIP-HOP): How to Make a HIP-HOP JAM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FdmaR32Iifw",
+      "level": 1
+    },
+    {
+      "title": "How to Create COPYRIGHT--FREE Sound Effects with Stable Audio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V-edJO6hMm0",
+      "level": 1
+    },
+    {
+      "title": "Suno AI Tutorial 2026: The Complete Guide (v6, Prompts, Lyrics, Stems, Rights)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xKbtinF-0rI",
+      "level": 1
+    },
+    {
+      "title": "How To Make Beats With Suno AI [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o9rK0w2O9QM",
+      "level": 1
+    },
+    {
+      "title": "How To Generate Lyrics In Suno AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UCHUFSBVW4s",
+      "level": 1
+    },
+    {
+      "title": "How to Use Recraft Studio in 2026 | Full Interface Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=udfNfG9BEnI",
+      "level": 1
+    },
+    {
+      "title": "Stable Audio workflow example",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EFobrh1utaY",
+      "level": 1
+    },
+    {
+      "title": "How To CREATE A SONG In Udio AI (QUICK & EASY) 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=npr7KAufJZw",
+      "level": 1
+    },
+    {
+      "title": "How to Generate Synced Lyrics from Audio | AI LRC Generator Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hrHTBYjfgEs",
+      "level": 1
+    },
+    {
+      "title": "How To Create Rhyme Song In Elevenlabs [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6aaKpC8y3So",
+      "level": 1
+    },
+    {
+      "title": "How To Make Rap in Suno AI | Fast Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3CjbfLsUFSk",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Custom Jingle with Suno AI (Quick & Easy)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bZzvW3X2y0o",
+      "level": 1
+    },
+    {
+      "title": "How To Make Drake Type Beat in Suno AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=87x4oMbk7BA",
+      "level": 1
+    },
+    {
+      "title": "How To Make Money with Ai Generated Music in 2026? (Udio Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XIHpy7pgy_U",
+      "level": 1
+    },
+    {
+      "title": "How To Create AI Music In ElevenLabs (Easy Step-By-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P1hwQaznRsk",
+      "level": 1
+    },
+    {
+      "title": "Udio AI Complete Guide (2026) | Create Studio-Quality AI Music Easily",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PDyZHDbQv-U",
+      "level": 1
+    },
+    {
+      "title": "Suno Lyrics Generator Tutorial: Stop Using It Wrong (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FsjuP8ozrfQ",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs Music V2 Guide: Turn a Prompt into a Hit.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-qzcauRF9ho",
+      "level": 1
+    },
+    {
+      "title": "How to Use ElevenLabs Music (2026 Method)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RFg4h6K5YgQ",
+      "level": 1
+    },
+    {
+      "title": "How to Use Udio AI Music Generator – Full Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wxmZqqztlo0",
+      "level": 1
+    },
+    {
+      "title": "How to Generate Song Lyrics with AI | Vocuno Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=papYj7MtQvk",
+      "level": 1
+    },
+    {
+      "title": "How to Use Udio AI Music Generator Full Guide 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7zCoSbQROIc",
+      "level": 1
+    },
+    {
+      "title": "Create Monetizable LoFi Music Videos Using AI for Free in 2024 (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-9iCCILoqSo",
+      "level": 1
+    },
+    {
+      "title": "Udio Tutorial - How To Make A Full Song - Detailed Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YBRfmIRzLoE",
+      "level": 1
+    },
+    {
+      "title": "FREE AI Music Studio That Runs on Your PC – Create, Edit, Split & Master Music!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FGUM08FapQc",
+      "level": 1
+    },
+    {
+      "title": "This channel makes $3000/month using AI (LoFi Channel in 30 Minutes) Full Tutorial 🎬",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aaT4680GDWU",
+      "level": 1
+    },
+    {
+      "title": "How to Create Lo-Fi Music Videos with AI in Minutes (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NZw75-PktjE",
+      "level": 1
+    },
+    {
+      "title": "How To Make ChatGPT Write Good Lyrics [Tips & Tricks]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CqGF4S6hArw",
+      "level": 1
+    },
+    {
+      "title": "How to Make Viral Lofi Music Like Lofi Girl Using Suno AI🎶",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=anikF2jgtbA",
+      "level": 1
+    },
+    {
+      "title": "How to: Use Google MusicFX (A Free AI Music Generator)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F8nEVlDtoL8",
+      "level": 1
+    },
+    {
+      "title": "Suno Studio | How to Make TRAP Beats",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=phDfDZaXfxk",
+      "level": 1
+    },
+    {
+      "title": "Convert Text into Audio using Google AI Studio with this Simple Tricks #tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WtFhyaPbyTw",
+      "level": 1
+    },
+    {
+      "title": "Udio AI Music Masterclass Part 1: The Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3LII_9wI0nw",
+      "level": 1
+    },
+    {
+      "title": "Best Suno Prompts 2026 — The Metatags Pro Producers Use",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ibpq6rsiV70",
+      "level": 1
+    },
+    {
+      "title": "Udio: Ultra-Realistic Songs from Text Prompts – 2026 Overview",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qBBUxhHHkqU",
+      "level": 1
+    },
+    {
+      "title": "ACE Studio Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f20XcvPf1RE",
+      "level": 1
+    },
+    {
+      "title": "How To Use Your Voice in ElevenLabs Music Generator (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nfHBlDkjp8U",
+      "level": 1
+    },
+    {
+      "title": "How To Use Your Voice in Udio AI Music Generator (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=43Vvt6Hm0Ew",
+      "level": 1
+    },
+    {
+      "title": "Audio Repainting - Native ComfyUI workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r_4XOZv_3Ys",
+      "level": 1
+    },
+    {
+      "title": "how to make any beat using ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ObVPrPyLr90",
+      "level": 1
+    },
+    {
+      "title": "ElevenLabs Music Tutorial: How to Create AI Music (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9Z-eEd1orxc",
+      "level": 1
+    },
+    {
+      "title": "How to Generate CUSTOM Music with MusicFX from Text Description",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TA-x0zVJh5Q",
+      "level": 1
+    },
+    {
+      "title": "How to Use Mubert AI: Create Unlimited Royalty-Free Music in Seconds!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FuYG0-48vU8",
+      "level": 1
+    },
+    {
+      "title": "How To Create A Song In Udio AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=82wVL_ZEryk",
+      "level": 1
+    },
+    {
+      "title": "How To EASILY Make Vibey Lofi Melodies #producer #flstudio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dlum-dlNz24",
+      "level": 1
+    },
+    {
+      "title": "AI RAP SONG TUTORIAL So easy | Ai lyrics & Ai Rapper #voxbox #voicegenerator #airap #aimusic",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vOIrS4n0a5E",
+      "level": 1
+    },
+    {
+      "title": "Stable Audio 2.0 now lets you hum a song to generate music (whistles work too)! Beginner's Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yRqKl-PtTzM",
+      "level": 1
+    },
+    {
+      "title": "ACE Studio Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLRmLTbt9DLCEW7BSqwhnwFwGOw_vC9rUK",
+      "level": 1
+    },
+    {
+      "title": "How To Make Monetizable Beat with A.I. (FOR FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hFwxYw5xT-o",
+      "level": 1
+    },
+    {
+      "title": "Chillhop Music Lofi AI create",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLZ6fAZ0eySdy4Txkh-HdnrpD0G_Kw-g0Z",
+      "level": 1
+    },
+    {
+      "title": "Music Generation with Magenta: Using Machine Learning in Arts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O4uBa0KMeNY",
+      "level": 1
+    },
+    {
+      "title": "Create Own Monetizable loFi Channel Without Copyright With AI | Ai Generated LoFi Beats | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=unORWiKeL88",
+      "level": 1
+    },
+    {
+      "title": "How To Use #AI to Write Lyrics for #SongWriters - NO More Writer's Block! #podcast #rapper #artists",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hsj7tsKLUEY",
+      "level": 1
+    },
+    {
+      "title": "How to write songs quicker #chatgpt #ai #songwriter #musician",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=39Lh-76-GWc",
+      "level": 1
+    },
+    {
+      "title": "CHAT GPT Songwriting Prompts ✍️🎵 50 Song Idea In 4.3 seconds #chatgpt #songwriting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=juAwiDoYPhI",
+      "level": 1
+    },
+    {
+      "title": "I Turned ONE Song Into a CINEMATIC AI Music Video! | PixVerse AI Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IGorKKnHkdo",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Music Videos From Suno AI Songs (AI Lyric Video Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4He-MET8fik",
+      "level": 1
+    },
+    {
+      "title": "Freebeat AI – Turn Any Song into a Full AI Music Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z-yob9lNTTs",
+      "level": 1
+    },
+    {
+      "title": "How To Make AI Cover Songs [Tutorial + Fully Automated Workflow]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1fBKB9MfV7c",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Cover Songs : Step by Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_U7lHxuSxFM",
+      "level": 1
+    },
+    {
+      "title": "How To Make AI Cover Songs (Full FREE Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uid82UbWitE",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Music Video for FREE (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kUherZ7dWag",
+      "level": 1
+    },
+    {
+      "title": "How to Turn Any Song Into AI Music Video in 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C8VXCsWZDL0",
+      "level": 1
+    },
+    {
+      "title": "How to Create FREE AI Music Videos (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IjmDDkznnIs",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Music Videos With Natural Lip Sync (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lHQvI_WqzSg",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Professional Music Video with AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M7p7HrJjcdA",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Music Videos with Perfect Lip Sync",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7ajVhp8qM3U",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Music Videos Better than 99% of People",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Cc9PiL263o",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Cover Songs – Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RokO3nuc41c",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Music Videos with Perfect Lip Sync (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CghKYofqzfI",
+      "level": 1
+    },
+    {
+      "title": "How To Create Music Videos With Ai (Step-by-Step FREE Tutorial) 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NaYTiBBmLmg",
+      "level": 1
+    },
+    {
+      "title": "Freebeat AI Tutorial - 2026 | How to Turn Any Song Into a Music Video (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gT8WWZ04PQs",
+      "level": 1
+    },
+    {
+      "title": "How to Make Your First Music Video With AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c5UIEaHBos4",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Music Videos from a Song 🎵 | Tunee AI Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=98dZ0sVBYkA",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Full AI Music Video for Free Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PgrZYK7wjbc",
+      "level": 1
+    },
+    {
+      "title": "How To Make Long Form AI Music Videos Faster Than Ever (Free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5XrMEoMuB7g",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Cover Songs in Minutes (No Experience Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rQe1ZHNAJv8",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Music Videos with Perfect Lip Sync | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EM4HzJLSMzs",
+      "level": 1
+    },
+    {
+      "title": "How To Make Cover Song in Suno AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IDNqPtWKZ2M",
+      "level": 1
+    },
+    {
+      "title": "How To Make AI Cover Songs in ANY Style | Beginner Step by Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fKMC5TfqxWY",
+      "level": 1
+    },
+    {
+      "title": "Ultimate RVC Installation Tutorial 2026 AI Voice Cloning, Song Covers & Voice Model Training",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xDGiWl4wZmY",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Covers of ANY Popular Song | Suno.AI V5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8F7Wh2-Oygo",
+      "level": 1
+    },
+    {
+      "title": "How To Make A Cover Song With Suno AI New (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=emdfyPIi91k",
+      "level": 1
+    },
+    {
+      "title": "How To Make AI COVERS (Easy AI Song Tutorial) - 2024",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IyXLk6hHdmw",
+      "level": 1
+    },
+    {
+      "title": "(Tutorial) Use YOUR Voice in AI Cover Songs with Replay and RVC",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vy82s1NsKY4",
+      "level": 1
+    },
+    {
+      "title": "How To Make Unlimited Viral AI Cover Songs For Free",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OjlJCOSuFcw",
+      "level": 1
+    },
+    {
+      "title": "How To Create AI Music Covers For Popular Songs (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tZa7xNB9I_s",
+      "level": 1
+    },
+    {
+      "title": "How to Make Covers with Suno AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pq-MVWCffh0",
+      "level": 1
+    },
+    {
+      "title": "ultimate vocal remover | ai vocal remover | how to remove vocals from a song",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b_tFYZBqYbc",
+      "level": 1
+    },
+    {
+      "title": "Use AI to Clone ANY Voice & Sing ANY Song for FREE | RVC WebUI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-JcvdDErkAU",
+      "level": 1
+    },
+    {
+      "title": "How To Make AI Song Covers with Anyone's Voice for FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o6ywe3EDLDM",
+      "level": 1
+    },
+    {
+      "title": "AI RVC Voice Cloning & Ai Music Cover Song Complete Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLWnBh1xj6c6WWqLM7WyTh79LxUMKFrDW7",
+      "level": 1
+    },
+    {
+      "title": "Bangla AI Music Cover/Remix Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLgg7Q_JEUb3_x_eOars5qilx03FeZIINY",
+      "level": 1
+    },
+    {
+      "title": "Freebeat AI Review (2026) - Full Music Video Made From a Single Song (EASY)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Aw1MUO4XuAY",
+      "level": 1
+    },
+    {
+      "title": "Ai Generated Music Video - Deltron 3030 - Virus - YouTube",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WJaxFbdjm8c",
+      "level": 1
+    },
+    {
+      "title": "Jawlove - Everything Will Be Alright - YouTube",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wr59PK8U-dI",
+      "level": 1
+    },
+    {
+      "title": "How To Make AI Cover Songs On PC Locally (Free Forever)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0nTfLpqfN1Q",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Cover Songs (Easy) | RVC AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ds_iZqa8ljg",
+      "level": 1
+    },
+    {
+      "title": "How to make AI cover songs(The Free & Easiest Way: RVC v2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lv1kvl4WBwM",
+      "level": 1
+    },
+    {
+      "title": "LTX-2 in ComfyUI: Synchronized Audio-Video Workflows",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/video/ltx/ltx-2",
+      "level": 1
+    },
+    {
+      "title": "LTX-2.3 in ComfyUI: Video and Audio Workflows",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/video/ltx/ltx-2-3",
+      "level": 1
+    },
+    {
+      "title": "LTX-2.5 in ComfyUI: Video, Audio, and Multishot Workflows",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/video/ltx/ltx-2-5",
+      "level": 1
+    },
+    {
+      "title": "Gemini Helium in ComfyUI: Video and Audio Analysis",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/partner-nodes/google/gemini-helium",
+      "level": 1
+    },
+    {
+      "title": "LTX-2.5 DFR in ComfyUI: Image to Video with Audio",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/video/ltx/ltx-2-5-dfr",
+      "level": 1
+    },
+    {
+      "title": "Ace-Step 1.5 Free AI Music generator - Full tutorial!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zxt0fgA1xxY",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Music for FREE in ComfyUI with ACE Step 1.5 XL & Gemma LLM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BmbatXlyj84",
+      "level": 1
+    },
+    {
+      "title": "Generate Music with AI using ACE-Step 1.5 🎵 Full Comfy UI Workflow + Prompt Templates",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oT8twi8B_E8",
+      "level": 1
+    },
+    {
+      "title": "Ace Step 1.5 Tutorial: Create Fast and Great AI Music in ComfyUI (Beginner Friendly)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R8Ohl6UHalk",
+      "level": 1
+    },
+    {
+      "title": "ACE-Step-1.5 Tutorial For Beginners, Quick Start Song Generation. In Gradio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iRYiVv7NkzQ",
+      "level": 1
+    },
+    {
+      "title": "OpenClaw Can Sing - AI Music Generation Tutorial with ACE-Step 1.5 ClawdBot skill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x_zRbdftGKw",
+      "level": 1
+    },
+    {
+      "title": "Ace Step 1.5 in ComfyUI: Free & Local AI Music Generate Full AI Songs in 4 Seconds!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ho30R7W01I4",
+      "level": 1
+    },
+    {
+      "title": "ComfyUI Tutorial Series Ep 47: Make Free AI Music with ACE-Step V1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dDe-LA567D8",
+      "level": 1
+    },
+    {
+      "title": "Make Music with AI Locally on your PC (ComfyUI Ace Step Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aBAMGP9-sWM",
+      "level": 1
+    },
+    {
+      "title": "ace-step-ui",
+      "type": "Repo",
+      "url": "https://github.com/fspecii/ace-step-ui",
+      "level": 1
+    },
+    {
+      "title": "Best Suno Prompt Generators & Lyrics Tools, ranked and tested",
+      "type": "Course",
+      "url": "https://hookgenius.app/learn/best-suno-prompt-tools/",
+      "level": 1
+    },
+    {
+      "title": "Suno Meta Tags Guide",
+      "type": "Article",
+      "url": "https://sunometatagcreator.com/metatags-guide",
+      "level": 1
+    },
+    {
+      "title": "Suno Studio Fundamentals - Adding New Instruments to Your Song",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WQU7r66Q26A",
+      "author": "Suno Music"
+    },
+    {
+      "title": "New SUNO AI Update is here and it is SO GOOD! - Full Tutorial with Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ymXibq_5wWk",
+      "author": "AI Automation Labs"
+    },
+    {
+      "title": "Suno Workflow To Turn Your Demo Score Into The Epic Broadway Musical of Your Dreams! (Studio 1.2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nf2CfxdQnJU",
+      "author": "Tim Makes Media"
+    },
+    {
+      "title": "Suno AI Remaster: How to Upgrade Your AI Music Quality",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0c34mH47sZg",
+      "author": "AI Tune Craft"
+    },
+    {
+      "title": "Ultimate Suno Masterclass: Get FULL Control with Meta-Tags",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CnpYpZJV7IM",
+      "author": "AI Tune Craft"
+    },
+    {
+      "title": "Songwriter x Suno Studio - Workflow Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OinvIJLZE8Q",
+      "author": "zooesque"
+    },
+    {
+      "title": "How to Use Suno to Add Vocals to a Track You've Already Written",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iNnnTYG4tpo",
+      "author": "Cam Dean"
+    },
+    {
+      "title": "How to Extend Songs in Suno Studio 1.2: 4 Pro Methods (2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1I0F-M7UDBs",
+      "author": "Tim Makes Media"
+    },
+    {
+      "title": "How to Master Suno AI | PRO TIPS for AI Music Creation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a_4rndEDoas",
+      "author": "AI With TechZnap"
+    },
+    {
+      "title": "Suno AI Hacks That Make a Real Difference",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NvcgZh4SK0E",
+      "author": "Suno Zone"
+    },
+    {
+      "title": "How to Make a Song with Suno AI — Beginner Tutorial (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dblPvW3hjv8",
+      "author": "Ai Source"
+    },
+    {
+      "title": "How to MERGE Separate Songs in Suno Studio 1.2 (Song Structure Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y_1S5wXAOpM",
+      "author": "Tim Makes Media"
+    },
+    {
+      "title": "How to Write Songs & Compose Music Using SUNO + ChatGPT | Step-By-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0YCSI_Kc7TM",
+      "author": "Gennovate Studio"
+    },
+    {
+      "title": "How to Make Your First Suno Song on Your Phone — Suno AI Tutorial for Beginners (Mobile App)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cy0TOYybuBg",
+      "author": "Orchestral Alchemy"
+    },
+    {
+      "title": "Suno Ai Tutorial 2025 | Upgrade Your Old Tracks Suno V5 for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eZ-Wsh8-YF0",
+      "author": "MoneOnDaBeat"
+    },
+    {
+      "title": "How to Use Suno — Generating Single Instrument Solo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u5mxb9bT0zU",
+      "author": "The Answer Is Not On TV"
+    },
+    {
+      "title": "The Ultimate Suno Crash Course For Logic Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u2KH9wYX7TM",
+      "author": "Make Your Music In Logic Pro"
+    },
+    {
+      "title": "How To Fit Any Instrumental To Your Vocals Perfectly In Suno Studio 1.2 (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PdwSUmlxQys",
+      "author": "Tim Makes Media"
+    },
+    {
+      "title": "Suno AI Cover Stems Update: Build a Multi-track Song from Scratch (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O_wLvH3Hi-Y",
+      "author": "AI Tune Craft"
+    },
+    {
+      "title": "Suno V6: All Your Songs Sound The Same? - Here's How To Fix It.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zxHGpAE4hJo",
+      "author": "The Mix University"
+    },
+    {
+      "title": "How To Get Suno Studio 1.2 To Perform The MELODY & HARMONY of Any Song",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HnmvFQUZ1rE",
+      "author": "Tim Makes Media"
+    },
+    {
+      "title": "How to Add an Instrument to an Upload Audio Track in Suno Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kxmrpIeOCCU",
+      "author": "Cam Dean"
+    },
+    {
+      "title": "Suno Prompts Tutorial Watch this for suno ai prompts in Suno V6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F0FBibk_rVk",
+      "author": "Creatively Make AI Music"
+    },
+    {
+      "title": "SUNO AI Tutorial: Create Your First Song from Scratch (No Experience Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=quXpwDBGsts",
+      "author": "Roosemary Music"
+    },
+    {
+      "title": "How to Use Suno AI Tutorial (FREE AI Music Generator)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BVR4rb5aDGE",
+      "author": "Moe Lueker"
+    },
+    {
+      "title": "How I Build a Full Song Fast: Suno AI to Logic Pro Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7KoCQfj1xUs",
+      "author": "Abigail Builds"
+    },
+    {
+      "title": "Make Better Suno Songs with Square Brackets",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c2gVZFhbBwE",
+      "author": "Sam Meets Ai"
+    },
+    {
+      "title": "9 SUNO Ai Hacks That Will Make You a PRO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UcP_PQrw5pY",
+      "author": "ChillPanic"
+    },
+    {
+      "title": "How To Make A Full Song In Suno Studio 1.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x3hv4nRHf50",
+      "author": "Tim Makes Media"
+    },
+    {
+      "title": "Getting Started in Suno Studio 2.0",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=35AzcYYucHs",
+      "author": "Suno Music"
+    },
+    {
+      "title": "Mit KI Musik machen: So erstellst du einen Hit in 10 Minuten (Suno AI Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vqhIpSCm6sE",
+      "author": "AKIA Akademie für KI & Automation"
+    },
+    {
+      "title": "SUNO AI Tutorial for Beginners - Learn AI Music Production",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HYc3ILfp3Fk",
+      "author": "LIMENS"
+    },
+    {
+      "title": "How I Make AI MUSIC VIDEOS for SUNO AI Songs in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EtMyc8HWEGI",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "Suno Studio Just Got 5 MAJOR Updates (Full Walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FrqN0YRu3fE",
+      "author": "MoneOnDaBeat"
+    },
+    {
+      "title": "Suno AI Editor: Replace Lyrics, Extend Songs, Add Sections (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6xc0Ux8IvpQ",
+      "author": "Suno Zone"
+    },
+    {
+      "title": "How To Use Suno APP (Suno Ai App Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hgIcB_36Dpk",
+      "author": "ChillPanic"
+    },
+    {
+      "title": "Suno Studio Fundamentals - The Very Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VvZD47bM9v8",
+      "author": "Suno Music"
+    },
+    {
+      "title": "Introducing Suno Studio 2.0",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GZHp3WFc9Ps",
+      "author": "Suno Music"
+    },
+    {
+      "title": "Suno AI GOD MODE: How to Master Suno Ai in 24 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mkv9Gb83VTU",
+      "author": "ChillPanic"
+    },
+    {
+      "title": "Create Viral AI Songs in Seconds! Suno AI vs Udio AI Tutorial & Comparison",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MoE8dKuKmRc",
+      "author": "Hardwire"
+    },
+    {
+      "title": "Suno Studio Fundamentals - How to Use the New Stem Cover Feature",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aYiUPPOWLWg",
+      "author": "Suno Music"
+    },
+    {
+      "title": "Turn Your Words Into Songs with SUNO AI! 🎵 | Full Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XiikqDjFZd8",
+      "author": "Dynamic AI Tech"
+    },
+    {
+      "title": "How To Actually Produce A Song In Suno Studio 2.0 (Stop Prompting)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6QpAX-Pzimk",
+      "author": "AI With TechZnap"
+    },
+    {
+      "title": "Make It Yours: Add Your Vocals to a Suno AI Song (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pI-fI8UumNo",
+      "author": "Dynamic AI Tech"
+    },
+    {
+      "title": "Suno Exposed: Terms Of Service (The CATCH Nobody Explains)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YVwO9gxqpb0",
+      "author": "Top Music Attorney"
+    },
+    {
+      "title": "Suno AI: 12 \"PRO\" Hacks That Make a Real Difference",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sqjI6q4Wagc",
+      "author": "Suno Zone"
+    },
+    {
+      "title": "How to produce a hit song with Suno AI (beginner walkthrough tutorial).",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lfFsDeeraFI",
+      "author": "Jamie Aplin"
+    },
+    {
+      "title": "How to Make AI Music Videos with Suno + Higgsfield (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A4KiyQn2q3k",
+      "author": "Isa does AI"
+    },
+    {
+      "title": "Suno Studio VOICE to INSTRUMENT Tutorial (3 Genres)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h6K0P5Gfs74",
+      "author": "ChillPanic"
+    },
+    {
+      "title": "The SUNO Studio Trick PRO Producers Use (But Nobody Teaches)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uXOryWY5ihU",
+      "author": "ChillPanic"
+    },
+    {
+      "title": "How to Use Suno AI Tutorial | Make A Song With Suno AI | Suno AI Full Tutorial | AI Music Generator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YciMLBibvI8",
+      "author": "Sravani Asuri -DiginomaD"
+    },
+    {
+      "title": "The Hidden Risk of Using Suno in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2PYM5yC0WTQ",
+      "author": "Desmond A Sounds"
+    },
+    {
+      "title": "NEW Suno Studio – Making Music Is TOO EASY! 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c24leXvIxig",
+      "author": "Emlyn In The Mix"
+    },
+    {
+      "title": "How to Use Suno AI as a Music Producer (5 Real Workflows)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7RdzFOXxTHU",
+      "author": "ChillPanic"
+    },
+    {
+      "title": "Suno AI Tutorial: How To Make a HIT SONG in Suno Ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QyIuRvQyK4k",
+      "author": "ChillPanic"
+    },
+    {
+      "title": "A FULL Walkthrough of Suno Studio 1.2 (Tutorial)... Everything Explained!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UIK6IlHCO-s",
+      "author": "Tim Makes Media"
+    },
+    {
+      "title": "How to Produce a Real Song in Suno AI (Don't Just Generate)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WczAMwG7U4w",
+      "author": "AI With TechZnap"
+    },
+    {
+      "title": "Gumawa ng AI MUSIC classic rock cover Using SUNO AI | HOW?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ua4fAqvyZ6I",
+      "author": "Kuya Edz"
+    },
+    {
+      "title": "Your Voice in a Suno AI Song - Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VA2kQGaJu1Y",
+      "author": "MrExplorer"
+    },
+    {
+      "title": "Your Suno AI Songs Sound Bad. Here's Why (And How to Fix It)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fFWrCpLb2r8",
+      "author": "AI With TechZnap"
+    },
+    {
+      "title": "SUNO AI PROMPTING: GUIDE To Memorable EMOTIONAL Songs with SUNO PROMPTS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u-ZuCHAufqs",
+      "author": "Creatively Make AI Music"
+    },
+    {
+      "title": "How to Make a FULL Song with Suno AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mZoytG2FGZI",
+      "author": "AI Automation Labs"
+    },
+    {
+      "title": "Suno Studio Tutorial for Beginners and Pros: Suno AI Music Production in 15 Mins",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HlkoEt9BleU",
+      "author": "Moe Lueker"
+    },
+    {
+      "title": "I Made a Hit Song with Suno Studio 2.0 (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nCuGFDefLg0",
+      "author": "Moe Lueker"
+    },
+    {
+      "title": "Swap Suno Vocals For Your Own (Using Controlla Voice)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zMFgitTchcE",
+      "author": "ePianoh"
+    },
+    {
+      "title": "How to Edit Suno Ai Songs WITHOUT Ruining Them!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eFNGHfGfItw",
+      "author": "ChillPanic"
+    },
+    {
+      "title": "Create Music with Your Own Audio | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/10754328-create-music-with-your-own-audio",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "Can I replace a section of a song?",
+      "type": "Docs",
+      "url": "https://help.suno.com/en/articles/3271873",
+      "author": "Suno",
+      "level": 2
+    },
+    {
+      "title": "Create a Song with Your Own Lyrics | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/10716221-create-a-song-with-your-own-lyrics",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "Extend Your Song | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/10732568-extend-your-song",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "How do I get stems?",
+      "type": "Docs",
+      "url": "https://help.suno.com/en/articles/13925185",
+      "author": "Suno",
+      "level": 2
+    },
+    {
+      "title": "Remixing Your Music | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/10694179-remixing-your-music",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "Styles | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/11003046-styles",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "How to Use: Audio Uploads",
+      "type": "Docs",
+      "url": "https://help.suno.com/en/articles/6141569",
+      "author": "Suno",
+      "level": 2
+    },
+    {
+      "title": "Sessions: Udio's timeline editing view | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/11649525-sessions-udio-s-timeline-editing-view",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "Level up your creations with 'guidance tags' | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/11166249-level-up-your-creations-with-guidance-tags",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "What is a Cover?",
+      "type": "Docs",
+      "url": "https://help.suno.com/en/articles/2872257",
+      "author": "Suno",
+      "level": 2
+    },
+    {
+      "title": "What are Personas?",
+      "type": "Docs",
+      "url": "https://help.suno.com/en/articles/3484161-what-are-personas",
+      "author": "Suno",
+      "level": 2
+    },
+    {
+      "title": "GitHub - ouic/musicgen_InspireMusic: InspireMusic: A Unified Framework for Music, Song, Audio Generation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ouic/musicgen_InspireMusic",
+      "author": "ouic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - ACE-Music/ACE-Step-1.5: The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "author": "ACE-Music",
+      "level": 2
+    },
+    {
+      "title": "GitHub - Stability-AI/stable-audio-2-demo · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Stability-AI/stable-audio-2-demo",
+      "author": "Stability-AI",
+      "level": 2
+    },
+    {
+      "title": "GitHub - 302ai/302_music_generator: 🎼🤖 302 AI Music Generator 🚀✨ · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/302ai/302_music_generator",
+      "author": "302ai",
+      "level": 2
+    },
+    {
+      "title": "GitHub - aws-samples/inference-audiocraft-musicgen-on-amazon-sagemaker: Deploy Audiocraft Musicgen on Amazon SageMaker using SageMaker Endpoints for Async Inference. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/aws-samples/inference-audiocraft-musicgen-on-amazon-sagemaker",
+      "author": "aws-samples",
+      "level": 2
+    },
+    {
+      "title": "GitHub - Stability-AI/stable-audio-open-demo · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Stability-AI/stable-audio-open-demo",
+      "author": "Stability-AI",
+      "level": 2
+    },
+    {
+      "title": "GitHub - sakemin/musicgen-remixer: process breakdown of MusicGen Remixer, by calling separate Replicate API calls and processing the outputs of the API calls. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sakemin/musicgen-remixer",
+      "author": "sakemin",
+      "level": 2
+    },
+    {
+      "title": "GitHub - gabotechs/MusicGPT: Generate music based on natural language prompts using LLMs running locally · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/gabotechs/MusicGPT",
+      "author": "gabotechs",
+      "level": 2
+    },
+    {
+      "title": "GitHub - BluEyeNick/Simple-MusicGen-Colab: Making a simplified MusicGen Colab project. it only requires to run one cell and should handle most errors. it uses forms so its very simple to use. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/BluEyeNick/Simple-MusicGen-Colab",
+      "author": "BluEyeNick",
+      "level": 2
+    },
+    {
+      "title": "GitHub - gaetano-signorelli/Diffusion-Music-Composer: A diffusion model trained to generate musical pieces using the MIDI format. It introduces a pitch encoding based on frequencies, a multi-instruments-oriented model and a lightweight music-adapted version of the U-Net. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/gaetano-signorelli/Diffusion-Music-Composer",
+      "author": "gaetano-signorelli",
+      "level": 2
+    },
+    {
+      "title": "GitHub - YatingMusic/MusiConGen · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/YatingMusic/MusiConGen",
+      "author": "YatingMusic",
+      "level": 2
+    }
+  ]
+}

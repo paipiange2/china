@@ -1,0 +1,1343 @@
+{
+  "skill": "Mixing, Mastering & Releasing",
+  "resources": [
+    {
+      "title": "ElevenLabs SFX v3 Tutorial: How to Sound Design with AI - Turn Text Into Cinematic Sound Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zP7UReyzIOE",
+      "level": 1
+    },
+    {
+      "title": "Sound Effects quickstart",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/sound-effects",
+      "level": 1
+    },
+    {
+      "title": "Sound effects",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/sound-effects",
+      "level": 1
+    },
+    {
+      "title": "How to Add Realistic Sound Effects to Any Video with AI (ElevenLabs SFX)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r67rqIVD_RA",
+      "level": 1
+    },
+    {
+      "title": "Create Background Music for Videos With AI for FREE (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HnP3qc45G-o",
+      "level": 1
+    },
+    {
+      "title": "How To Prompt To Audio Notebooklm [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HqGrWElLMgQ",
+      "level": 1
+    },
+    {
+      "title": "How To Create Sound Effects In Suno AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mC7l38P7_a4",
+      "level": 1
+    },
+    {
+      "title": "How To Use Sound Effects in ElevenLabs - Easy Guide (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nn-DL0sXeFE",
+      "level": 1
+    },
+    {
+      "title": "How To Generate Sound Effects In ElevenLabs (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2xFSnwRXc0E",
+      "level": 1
+    },
+    {
+      "title": "How To Use ElevenLabs Sound Effects Generator 2026 | Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pe3Midaf_f8",
+      "level": 1
+    },
+    {
+      "title": "How To Add AI Sound Effects To Your AI Generated Videos - NEW ElevenLabs Update",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qyeEb_4jI5s",
+      "level": 1
+    },
+    {
+      "title": "How to Create Sound Effects with AI - Adobe Firefly SFX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SAafWXAqNeQ",
+      "level": 1
+    },
+    {
+      "title": "How to Use ElevenLabs Sound Effects: Create Free Audio Effects for Videos (2025 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TuBUDKCE4Dw",
+      "level": 1
+    },
+    {
+      "title": "How to create sound effects with Elevenlabs for FREE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K37ycYELm2A",
+      "level": 1
+    },
+    {
+      "title": "Prompt Suggestions For Audio & Video Overviews in NotebookLM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uf5tFqgRCvg",
+      "level": 1
+    },
+    {
+      "title": "How to customise your NotebookLM Audio overviews",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fDzsth9WL8Y",
+      "level": 1
+    },
+    {
+      "title": "NEW NotebookLM Audio Overview 🎙️ Practical & Productive AI Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W_xR0rHpyhc",
+      "level": 1
+    },
+    {
+      "title": "How to Use NotebookLM's NEW Audio Overview Formats: Deep Dive, Brief, Critique & Debate",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gsOYyV_ubXM",
+      "level": 1
+    },
+    {
+      "title": "Make Radio Jingle w/ FREE AI Voices & Sound Effects! Full Guide!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T6fzUlqN_as",
+      "level": 1
+    },
+    {
+      "title": "How to Use Advanced Stem Separation on Suno",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DqYuA_Wpkac",
+      "level": 1
+    },
+    {
+      "title": "How to extract perfectly isolated stems on Suno #suno #stemseparation #musicproducer #creator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NkdcRFwqgK4",
+      "level": 1
+    },
+    {
+      "title": "Samples on demand in your DAW: a live, step-by-step look at working with the Stable Audio plugin",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zzKUjjhVZbs",
+      "level": 1
+    },
+    {
+      "title": "Voice isolator",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/voice-isolator",
+      "level": 1
+    },
+    {
+      "title": "Mixing live piano with Eleven Music AI stems in Ableton - AI Production Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N71QRDGTVGg",
+      "level": 1
+    },
+    {
+      "title": "LALAL.AI VST in Ableton Live Tutorial | VST Plugin Installation | Stem Separator VST",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FaZs1DTwmG8",
+      "level": 1
+    },
+    {
+      "title": "LALAL.AI Desktop App Tutorial | Local Processing / Stem Separation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v4VsilGVkQY",
+      "level": 1
+    },
+    {
+      "title": "This AI Method Generated $3,214 on Spotify (Full System)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_-U-KXaha5I",
+      "level": 1
+    },
+    {
+      "title": "Suno Studio 2.0 Changes EVERYTHING! Full AI Music Production Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t-pNyoNt-R0",
+      "level": 1
+    },
+    {
+      "title": "UVR5 Tutorial with Audio Examples | Audio Source Separation using Neural Networks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9kzlr6otFqU",
+      "level": 1
+    },
+    {
+      "title": "How To Use Suno AI Stem Extraction - Full stem splitter tutorial 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GLx0hQmPje8",
+      "level": 1
+    },
+    {
+      "title": "deezer/spleeter",
+      "type": "Repo",
+      "url": "https://github.com/deezer/spleeter",
+      "level": 1
+    },
+    {
+      "title": "Separate vocals and instruments from a song with AI | Demucs, DMX, Audio Separator | Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jrVvJPE8qF4",
+      "level": 1
+    },
+    {
+      "title": "How to extract vocals from ANY song with Ultimate Vocal Remover (UVR 5)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ykOKwz3eRUQ",
+      "level": 1
+    },
+    {
+      "title": "Ai MAGIC! 🤯 How to Get STEMS and MIDI from ANY Song?!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oF6gEiXa29U",
+      "level": 1
+    },
+    {
+      "title": "LALAL.AI Tutorial: AI Stem Separation & Music Creation",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLp8fpFAVau4EcRgsKSa5512rd2aq8PxXT",
+      "level": 1
+    },
+    {
+      "title": "This is How to Remove Vocals and Make Stems or Instrumentals From Any Song! UVR Vocal Remover!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fu5EI6_maK4",
+      "level": 1
+    },
+    {
+      "title": "How to Split Stems From ANY Song! (2024 Tutorial) | LALAL.AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FONOyrCjjFE",
+      "level": 1
+    },
+    {
+      "title": "Using LALAL.AI To Separate Vocals & Instrumentals #Tutorial #MusicProducers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZbsOWhbIU5c",
+      "level": 1
+    },
+    {
+      "title": "(UVR5)How to Separate Vocals and Instrumentals from Songs? Top 4 AI Vocal Remover",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EKyQAoWwLPk",
+      "level": 1
+    },
+    {
+      "title": "Separate stems from any music track absolutely free (Quick Demucs setup guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j13Tm_IyVNg",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: How to get the secret 5th Demucs stem (working 2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KNovgtqxfok",
+      "level": 1
+    },
+    {
+      "title": "OBSIDIAN Neural",
+      "type": "Repo",
+      "url": "https://github.com/innermost47/ai-dj",
+      "level": 1
+    },
+    {
+      "title": "How To Start an AI Music YouTube Channel (WITH Monetization)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1D4FAvqy8aQ",
+      "level": 1
+    },
+    {
+      "title": "Best practices",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/music/best-practices",
+      "level": 1
+    },
+    {
+      "title": "How to Get Your Suno Ai Songs on Spotify (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sLnIRkvRlz4",
+      "level": 1
+    },
+    {
+      "title": "How To Get Suno AI Songs on Spotify | How To Distribute AI Music 2026 (Suno to Spotify 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LdVN7iT3rNI",
+      "level": 1
+    },
+    {
+      "title": "Free AI Mastering Tutorial – Master Songs & Albums, No Plugin Needed | AI Music Studio (100% Local)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-RmKFy6dFB4",
+      "level": 1
+    },
+    {
+      "title": "How to Mix & Master Your Song with AI (Moozix Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IGajVcl0lWk",
+      "level": 1
+    },
+    {
+      "title": "How to Skip Copyright in Suno Remixes Without Getting Blocked",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KcsbnEQfMCQ",
+      "level": 1
+    },
+    {
+      "title": "How To Instantly Monetize AI Music & Faceless Youtube | Suno & Distrokid Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AK3Q6qTHLso",
+      "level": 1
+    },
+    {
+      "title": "How to Distribute AI Music: My Full DistroKid Process (Suno to Spotify) 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JtLsc-iIV2U",
+      "level": 1
+    },
+    {
+      "title": "How to Upload Music on DistroKid Tutorial (2026 UPDATE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bvd6Od5sTVc",
+      "level": 1
+    },
+    {
+      "title": "How to solve “Your lyrics contain copyrighted material. Please change it and try again.” On Suno AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tTlcwVqxA20",
+      "level": 1
+    },
+    {
+      "title": "How to Get Your AI Tracks on Spotify & Apple Music Instantly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RX6LattKL_w",
+      "level": 1
+    },
+    {
+      "title": "I Paid 3 People to Master My Song — and Compared Them to AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lFZ-pSZ8PCk",
+      "level": 1
+    },
+    {
+      "title": "How to Mix and Master Your Suno Songs (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DgSl9PxGh48",
+      "level": 1
+    },
+    {
+      "title": "DistroKid How To Distribute AI Music To Spotify, Apple Music & YouTube Music",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xdaUXI8hKYQ",
+      "level": 1
+    },
+    {
+      "title": "How to Release AI Music on DistroKid",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U6mzzuGaRj4",
+      "level": 1
+    },
+    {
+      "title": "How To Upload AI Music On Distrokid [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZkAZMGlwE1U",
+      "level": 1
+    },
+    {
+      "title": "How to upload and release a song with Distrokid in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5-cj6D1Jikg",
+      "level": 1
+    },
+    {
+      "title": "LANDR Mastering Workflow & Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P-6yB8XjvZ8",
+      "level": 1
+    },
+    {
+      "title": "How To Make Money Uploading Ai Songs To Spotify (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OXxhx5AlZ4w",
+      "level": 1
+    },
+    {
+      "title": "How to Make Copyright Free Music with SUNO AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=92j3UaGJH8c",
+      "level": 1
+    },
+    {
+      "title": "How To Register You Music On Distrokid [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kRo9OEPRJ50",
+      "level": 1
+    },
+    {
+      "title": "How To Upload In Distrokid With AI Songs [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oj1fmLr2E-A",
+      "level": 1
+    },
+    {
+      "title": "How To Get Your Suno AI Songs On Spotify [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PaEP4vO38Nc",
+      "level": 1
+    },
+    {
+      "title": "How to Upload Suno Songs to DistroKid (And Actually Get Paid)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Nh1DmsyMJA",
+      "level": 1
+    },
+    {
+      "title": "How to Upload Music on DistroKid Tutorial (2027 UPDATE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MOi_ExgCeLY",
+      "level": 1
+    },
+    {
+      "title": "How to Distribute AI Music in 2026 🎵 | Complete Step-by-Step Tutorial (From Generation to Release)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xeUdHQcaEWk",
+      "level": 1
+    },
+    {
+      "title": "How to Monetize and Distribute AI-Generated Music on Streaming Platforms #seo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4cG6bMsjT1s",
+      "level": 1
+    },
+    {
+      "title": "Upload AI Music to Spotify, Apple Music & More | Full Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4MdI-NWMAHA",
+      "level": 1
+    },
+    {
+      "title": "How to Distribute Suno & Udio AI Music to Spotify (Keep 100% Royalties!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TvcsKZOj9us",
+      "level": 1
+    },
+    {
+      "title": "I tried LANDR's Mastering Plugin - I'm Surprised it was Released",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DftL_AHYFcA",
+      "level": 1
+    },
+    {
+      "title": "The Best Mastering Plugin for Beginners? | Landr Mastering Plugin Pro 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=77k92u_ZjjM",
+      "level": 1
+    },
+    {
+      "title": "So I tried an AI Mixing and Mastering Service....",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=600eYLQpd_g",
+      "level": 1
+    },
+    {
+      "title": "Can AI Really Master Your Track? | LANDR Mastering Plugin PRO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4uBFFokLqz4",
+      "level": 1
+    },
+    {
+      "title": "Mozart AI Tutorial: Cinematic Copyright-Free Background Music for YouTube Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3FDtH-l7HoU",
+      "level": 1
+    },
+    {
+      "title": "How to make AI COVER SONGS with Copyrighted Lyrics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wYWZjVtsWSA",
+      "level": 1
+    },
+    {
+      "title": "How to Make Suno AI Music sound REALISTIC (Mixing Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cDCSWPW1Vic",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Music & Distribute It (Top 5 Platforms)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3G8WPEnhqIs",
+      "level": 1
+    },
+    {
+      "title": "How To Release a Song in 2025 (In Less Than 10 Minutes) - DistroKid Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hBIgFBpB3fg",
+      "level": 1
+    },
+    {
+      "title": "TonalBrain Mix Walkthrough: Mixing a Full Song with AI, Start to Finish",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oE337xuRJOU",
+      "level": 1
+    },
+    {
+      "title": "This FREE AI Tool Completely Mastered My Suno Song (Soundboost AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MKM7cWhgWGw",
+      "level": 1
+    },
+    {
+      "title": "I Tried Every AI Mastering Tool for Suno... Here's the Best One",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D6HNL1bqv6E",
+      "level": 1
+    },
+    {
+      "title": "Can AI Mastering Beat a Pro Mastering Engineer?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jcAx9ScU0XI",
+      "level": 1
+    },
+    {
+      "title": "Fixing AI Music: Free AI Mastering, Analysis & 3D Visualization",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OiFHSKs06bw",
+      "level": 1
+    },
+    {
+      "title": "Master My AI Song — Mix & Master Your AI Song Online",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PcHmyXx8HjA",
+      "level": 1
+    },
+    {
+      "title": "We Proved It: AI Mastering Is A Waste Of Money",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wZRV2H4PK0Q",
+      "level": 1
+    },
+    {
+      "title": "How to Upload your Music Online (Distrokid Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NydM-uypnd4",
+      "level": 1
+    },
+    {
+      "title": "How To Use Landr Mastering Plugin (in DAW and Online)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IGdPL7mTYRs",
+      "level": 1
+    },
+    {
+      "title": "How To Distribute Suno AI Music to Apple Music 🍏 Quick Guide to Publish AI Songs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_c9EW3rcdDY",
+      "level": 1
+    },
+    {
+      "title": "How To Upload Your Music On Spotify, Apple Music, YouTube (DistroKid Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OIZnBWSWG_Q",
+      "level": 1
+    },
+    {
+      "title": "Ai Mastering in FL Studio #flstudio #mastering #aimastering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-VlbY73auGE",
+      "level": 1
+    },
+    {
+      "title": "MUSIC DISTRIBUTORS THAT ACCEPT AI-GENERATED MUSIC | MUSIC INDUSTRY TIPS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ze06w91vAvI",
+      "level": 1
+    },
+    {
+      "title": "FULL DISTROKID TUTORIAL (2024) Music Distribution For Beginners | How to Get Your Music on Spotify",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QK5W1VTaTP0",
+      "level": 1
+    },
+    {
+      "title": "How to Upload SUNO AI Music to Spotify and Streaming Platforms",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KS27U3t5BT8",
+      "level": 1
+    },
+    {
+      "title": "How To Use Landr Mastering Plugin",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=igZlm4jZExk",
+      "level": 1
+    },
+    {
+      "title": "My AI mixing and mastering is the best way to mix this music artist’s song (bigbadddwolfe) #music",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GuBOB6SGQ20",
+      "level": 1
+    },
+    {
+      "title": "Mastering a Song with LANDR Mastering Plugin",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IslBZmbz47Q",
+      "level": 1
+    },
+    {
+      "title": "AI Essentials: Mastering AI Tools & Techniques",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLAAetX470-Wgoc0v9m6cvZ1hyL-bsVbli",
+      "level": 1
+    },
+    {
+      "title": "6 Online AI Mastering Services Compared",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VPTVl-hBchQ",
+      "level": 1
+    },
+    {
+      "title": "awesome-ai-music-generation",
+      "type": "Repo",
+      "url": "https://github.com/Curated-Awesome-Lists/awesome-ai-music-generation",
+      "level": 1
+    },
+    {
+      "title": "Releasing Music With DistroKid Tutorial For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9Hc_o_o2vwk",
+      "level": 1
+    },
+    {
+      "title": "LANDR MASTERING PRO PLUGIN REVIEW & TEST",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H6e05vpDL0Y",
+      "level": 1
+    },
+    {
+      "title": "FL Studio Automatic (A.I.) Mastering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mjsdJO3BPNo",
+      "level": 1
+    },
+    {
+      "title": "Master 3 Genres with 1 Plugin | LANDR Mastering Plugin",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UHwf4DD0BI8",
+      "level": 1
+    },
+    {
+      "title": "Logic's AI Mastering Assistant EXPLAINED | 5-Minute Logic Expert (Pt 30)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DvfcdX89OSY",
+      "level": 1
+    },
+    {
+      "title": "Stop Ruining Your MASTERS TRY THIS | LANDR Mastering Plugin",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z2ru3JryDeY",
+      "level": 1
+    },
+    {
+      "title": "How to Use AI Sound Effects – ElevenLabs SFX v2 Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iyHypKlscV0",
+      "level": 2,
+      "author": "ElevenLabs"
+    },
+    {
+      "title": "Spitfire Audio LABS Free Instruments",
+      "type": "Docs",
+      "url": "https://labs.spitfireaudio.com/",
+      "level": 1
+    },
+    {
+      "title": "The ULTIMATE iZotope Ozone 12 Tutorial!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8Zepk6YSV-c",
+      "author": "White Sea Studio"
+    },
+    {
+      "title": "Izotope Ozone 7 Tutorial 10 - Post Equalizer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=92E8b0W7yt4",
+      "author": "SadowickProduction"
+    },
+    {
+      "title": "How to master if you're not a mastering engineer – updated! | iZotope",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qIXa73pARxg",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "How to Mix and Master with Reference Tracks in Ozone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZJCCSLV6ylU",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "iZotope Ozone Elements | A Start To Finish Mastering Walkthrough 🎧",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iURAL-qeEqs",
+      "author": "Venus Theory"
+    },
+    {
+      "title": "Ozone Mastering Tips You Should Know | Best-of Are You Listening?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LK9UiONOsc8",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "WATCH ME MASTER WITH OZONE 12 (Start to Finish) | How To Master Music With Ozone 12",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_UPMNQfWlT4",
+      "author": "Streaky"
+    },
+    {
+      "title": "How to Master a Song in Logic Pro X with iZotope Ozone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=App-Jg708Lw",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "How to use Ozone 12's new mastering tools | iZotope",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7L37rHoYF24",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "How To Master Hiphop Songs With Izotope Ozone 5 - J T",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m0VKOA__jfo",
+      "author": "Justin Sunshine"
+    },
+    {
+      "title": "How To Master A Beat or Song (iZotope Ozone Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d9JOc2t2if8",
+      "author": "Courtney Hawkins"
+    },
+    {
+      "title": "Izotope Ozone 8 Tutorial 08 - Dynamic EQ",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UzX1Dx_lvfc",
+      "author": "SadowickProduction"
+    },
+    {
+      "title": "How to Master if You Are Not a Mastering Engineer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H5imUCJbQmc",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "Basic Mastering with Izotope Ozone 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S9FO7_Poio0",
+      "author": "Reiche"
+    },
+    {
+      "title": "How to Use Everything in iZotope Ozone 10 for Audio Mastering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TMn3hKl_l6w",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "How to Master a Song in Ableton Live with iZotope Ozone and RX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GS7xBD7gHMg",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "iZotope Ozone Imager 2 Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6sswOcOOc18",
+      "author": "Production Expert"
+    },
+    {
+      "title": "Izotope Ozone Matching EQ - Mastering Tutorial - Steven Slate FG-X",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4OSs34JzR3s",
+      "author": "HomeRecordingLessons_com"
+    },
+    {
+      "title": "Une CHAINE MASTERING avec IZOTOPE OZONE [Tips] (Mix & Master)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pbf6oYFHShs",
+      "author": "WS Studio"
+    },
+    {
+      "title": "How to Master a Song from Start to Finish with Ozone 9 | iZotope",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8ApHgAbQ_Ro",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "iZotope Ozone 7 Elements Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8yOWv_GcDNc",
+      "author": "Time+Space"
+    },
+    {
+      "title": "Mastering Audio - The Basics - featuring Ozone 9",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q5RehRaqOSk",
+      "author": "Adam Steel"
+    },
+    {
+      "title": "How to master a song using only izotope ozone 11/Beginners guide to mastering in fl studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bigIc_NDfjY",
+      "author": "Abix Beats BTS"
+    },
+    {
+      "title": "iZotope Ozone 11 Mastering: How to Supercharge Your Track",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v20_8QF4aGo",
+      "author": "Sweetwater"
+    },
+    {
+      "title": "How to get the MAXIMUM out of OZONE 11?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yydNMCRtkCs",
+      "author": "White Sea Studio"
+    },
+    {
+      "title": "Ozone 12 Mastering Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ORVT_IXSh84",
+      "author": "Busy Works Beats"
+    },
+    {
+      "title": "iZotope Ozone 9 Master Assistant Tutorial How to Guide iZotope",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2IcoGnwjm9M",
+      "author": "RealHomeRecording.com"
+    },
+    {
+      "title": "How to use Ozone 11 | AI-powered mastering software",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zxlyt1c2sAE",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "How to Master a Song in Pro Tools with iZotope Ozone and RX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hOEMEGyTHYY",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "iZotope Ozone 7 Tutorial: Mastering Dance Music Part 2 (EQ and Compression)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EWogiUlpTrY",
+      "author": "pointblank music school"
+    },
+    {
+      "title": "iZotope Ozone 9 Advanced - Master Rebalance & Low End Focus Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Tm_TxtU-_Yo",
+      "author": "Plugin Boutique"
+    },
+    {
+      "title": "Izotope Ozone 8 Tutorial 07 - Dynamics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lo7Kj_XCs9c",
+      "author": "SadowickProduction"
+    },
+    {
+      "title": "Izotope Ozone 5 - Overview & Basic Mastering Rundown",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=57YyNYi10vE",
+      "author": "SadowickProduction"
+    },
+    {
+      "title": "How to master a song from start to finish in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AKUQKMxBuDo",
+      "author": "iZotope, Inc."
+    },
+    {
+      "title": "Mastering with Izotope Ozone 5: Multiband Compression Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a3quYJx5KhU",
+      "author": "MusicTutorialKing"
+    },
+    {
+      "title": "Izotope Ozone 8 Tutorial 05 - Exciter",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jc7S3iThePg",
+      "author": "SadowickProduction"
+    },
+    {
+      "title": "How to Master with iZotope Ozone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mwx_azD74Xw",
+      "author": "Sage Audio"
+    },
+    {
+      "title": "Izotope Ozone 12 Review & Tutorial: What’s New and How to Use It",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hXpfFKBI2C0",
+      "author": "Matty Harris Mixing & Mastering"
+    },
+    {
+      "title": "Mix & Mastering Suite 2 | Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3vqUjRolS-Y",
+      "author": "Acon Digital"
+    },
+    {
+      "title": "Mixing And Mastering Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UL73IwwBy5M",
+      "author": "FireWalk"
+    },
+    {
+      "title": "Mixing and Mastering with T-RackS CS White Channel and British Channel Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pw4DmLAjhqw",
+      "author": "ikmultimedia"
+    },
+    {
+      "title": "How to Mix and Master an AI Song (Part 4)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1V3He8zgzSY",
+      "author": "The AI Toolbox"
+    },
+    {
+      "title": "FL Studio Vocals: Mix and Master in 5 Steps (Beginner)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lyzmlkPD7oA",
+      "author": "Summit Mixing"
+    },
+    {
+      "title": "How to HEAR Compression | Ear Training for Mixing and Mastering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cHpAQnqSemI",
+      "author": "Saher Galt"
+    },
+    {
+      "title": "How to Mix & Master Professional Rap Vocals in Pro Tools (FULL TUTORIAL) (Must Watch)!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2LNl7zObnow",
+      "author": "Jay Fly Mastering"
+    },
+    {
+      "title": "How To Master Your DJ Mix Recording",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1dsyOEHc-Mw",
+      "author": "Jonas Fasching"
+    },
+    {
+      "title": "HOW I MIX Series: Mastering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QEjy81_yh2E",
+      "author": "The Business of Audio"
+    },
+    {
+      "title": "How to Mix & Master Professional Rap Vocals in FL STUDIO (FULL TUTORIAL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fq3M3lkSMmU",
+      "author": "Quinton"
+    },
+    {
+      "title": "How to Mix and Master Your Song with Cryo Mix (Complete Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iHYkoRztBTg",
+      "author": "Cryo Mix"
+    },
+    {
+      "title": "From Beat to Release: Understanding Producing, Mixing & Mastering (in under 6 Minutes!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hC3Lk1Xe4hM",
+      "author": "Vatsalismusic"
+    },
+    {
+      "title": "How to Master & Mix 45 Like Dhem Scott in FL Studio | Complete Mixing & Mastering Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3eW3W_LzMkQ",
+      "author": "Thabzaa The Djy"
+    },
+    {
+      "title": "How to Mix & Master Your Tracks in Under 3 Minutes with Cryo Mix (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qonahgDeMWw",
+      "author": "Cryo Mix"
+    },
+    {
+      "title": "The Ultimate Guide to Mix and Mastering in 2026 (Release Ready)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tSxkAIpWZ4U",
+      "author": "Ocean"
+    },
+    {
+      "title": "Luca Pretolesi Final Mixing / Mastering Tutorial (J Balvin & Willy William)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pAMop1kSmoo",
+      "author": "Reid Stefan"
+    },
+    {
+      "title": "The Most Valuable Mixing Mastering Tutorial You'll Ever Watch(FL Studio)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hfp4S2_DGd4",
+      "author": "SKULL TV"
+    },
+    {
+      "title": "Music Production 101 – Master Sound Design, Mixing, and Mastering in FL Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r36xQmTJe1c",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "How to get a loud mix (mastering)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=47-OEg7miQQ",
+      "author": "Help Me Devvon"
+    },
+    {
+      "title": "Rendering - Creating a Master Mix in REAPER",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OM_z6KdX1_8",
+      "author": "REAPER Mania"
+    },
+    {
+      "title": "Wanfy Tutorial Series - Part 5 - Mixing, Mastering and Releasing Your Hit !",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SsxBCD2ZL1U",
+      "author": "WANFY"
+    },
+    {
+      "title": "HypnoMix v1.3 Full Walkthrough — Free Open-Source Mixing, Mastering & Studio DAW",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IghTV-Kc95E",
+      "author": "Dr. Trance"
+    },
+    {
+      "title": "Mixing vs Mastering Explained by Wild1studios",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=El-tv7oB8qI",
+      "author": "wild1studios"
+    },
+    {
+      "title": "Ableton Live Beginners Course: Lesson 7 - Mixing, Mastering and Marketing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mQ8JN4Iebxw",
+      "author": "Scionaugh"
+    },
+    {
+      "title": "THE Master Fader Mixing and Mastering tips with Tarnim EP. 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WQ2Rwc1nlFM",
+      "author": "Martin"
+    },
+    {
+      "title": "How I Professionally Mix & Master Songs on Bandlab (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9f5AAQFC3D4",
+      "author": "Qwantooraw"
+    },
+    {
+      "title": "Expose by Mastering the Mix | Finding Issues in Your Master Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l-xeUJYAH8E",
+      "author": "Plugin Boutique"
+    },
+    {
+      "title": "🎚️ Compressor Tutorial | FL Studio Mobile Pro Tips for Mixing & Mastering 🎧",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4KD-vm0_5uI",
+      "author": "Winning with Blends"
+    },
+    {
+      "title": "Best mixing and mastering guide for beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EAzesOjZ8M8",
+      "author": "AGROW SURIAN"
+    },
+    {
+      "title": "Making an Album from Scratch - Composing, Mixing, Mastering, Artwork, Uploading.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W9Pk821YcJo",
+      "author": "The Unperson"
+    },
+    {
+      "title": "Mixed & Master Like a PRO in (Pro Tools) (Advanced Mixing Tutorial) (NEW)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eqXcSiEnX9s",
+      "author": "Jay Fly Mastering"
+    },
+    {
+      "title": "Mixing and Mastering in Logic Pro (Full Tutorial!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=id6YGTBlBLA",
+      "author": "Morsy Music"
+    },
+    {
+      "title": "How To Mix And Master Your Beats For Beginners (Tutorial Part 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hWwCJlVaEG8",
+      "author": "MusiciangoodsTV"
+    },
+    {
+      "title": "How To Mix & Master EDM Like A Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JPp3i_0xlCk",
+      "author": "Severman"
+    },
+    {
+      "title": "8 Mixing Tips for Better Audio Masters",
+      "type": "Article",
+      "url": "https://izotope.com/community/blog/8-mixing-tips-for-better-audio-masters",
+      "author": "iZotope",
+      "level": 2
+    },
+    {
+      "title": "David Yungin Kim: How to Mix a Song from Start to Finish",
+      "type": "Video",
+      "url": "https://www.izotope.com/community/blog/david-yungin-kim-how-to-mix-a-song",
+      "author": "David Yungin Kim / iZotope",
+      "level": 3
+    },
+    {
+      "title": "How to mix a song from start to finish",
+      "type": "Docs",
+      "url": "https://izotope.com/community/blog/how-to-mix-a-track-from-start-to-finish",
+      "author": "iZotope",
+      "level": 2
+    },
+    {
+      "title": "How to mix and master a song from start-to-finish",
+      "type": "Docs",
+      "url": "https://izotope.com/community/blog/mix-and-master",
+      "author": "iZotope",
+      "level": 3
+    },
+    {
+      "title": "Mix and automate your track in Ableton Live | Beginner Series Ep. 7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xPHX-zDsjuo",
+      "author": "Ableton",
+      "level": 2
+    },
+    {
+      "title": "Tutorial - Mixing a Narration With Background Music",
+      "type": "Docs",
+      "url": "https://manual.audacityteam.org/man/tutorial_mixing_a_narration_with_background_music.html",
+      "author": "Audacity Development Manual",
+      "level": 1
+    },
+    {
+      "title": "What Is Mixing? • Mixing Course For Beginners [Lesson 1] • Ableton Live",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oV0tbYHi5Tg",
+      "author": "LNA Does Audio Stuff",
+      "level": 1
+    },
+    {
+      "title": "Using Compression: Advanced Techniques - Produce Like A Pro",
+      "type": "Docs",
+      "url": "https://producelikeapro.com/blog/using-compression-advanced-techniques/",
+      "author": "Produce Like A Pro",
+      "level": 3
+    },
+    {
+      "title": "Understanding Compression and How to Use It - Produce Like A Pro",
+      "type": "Docs",
+      "url": "https://producelikeapro.com/blog/understanding-compression-and-how-to-use-it/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "How to Master a Song at Home with These Simple Steps - Produce Like A Pro",
+      "type": "Docs",
+      "url": "https://producelikeapro.com/blog/how-to-master-simple-steps/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "The Basics of Starting a Mix - Produce Like A Pro",
+      "type": "Docs",
+      "url": "https://producelikeapro.com/blog/the-basics-of-starting-a-mix/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Mastering Vocal Mixing: My Techniques and Tools for Success - Produce Like A Pro",
+      "type": "Docs",
+      "url": "https://producelikeapro.com/blog/mastering-vocal-mixing-my-techniques-and-tools-for-success/",
+      "author": "Produce Like A Pro",
+      "level": 3
+    },
+    {
+      "title": "Mixing Modern Pop Vocals - Produce Like A Pro",
+      "type": "Docs",
+      "url": "https://producelikeapro.com/blog/mixing-modern-pop-vocals/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Mixing Basics: Vocal Compression - Produce Like A Pro",
+      "type": "Docs",
+      "url": "https://producelikeapro.com/blog/mixing-basics-vocal-compression/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Mixing Kursk by Majora",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/mixing-kursk-by-majora-building-tension-depth-and-cinematic-impact-in-a-post-rock-mix/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Mixing the Lickerish Quartet Background Vocals",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/mixing-the-lickerish-quartet-background-vocals-with-ken-sluiter/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "How to Use a Multiband Compressor",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/multiband-compressor/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "How to Use a Compressor",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/how-to-use-a-compressor/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Mix Rescue: On The Line",
+      "type": "Article",
+      "url": "https://www.soundonsound.com/techniques/mix-rescue",
+      "author": "Sound On Sound",
+      "level": 2
+    },
+    {
+      "title": "Mix Rescue: Arrangement advice",
+      "type": "Article",
+      "url": "https://www.soundonsound.com/techniques/mix-rescue-1",
+      "author": "Sound On Sound",
+      "level": 2
+    },
+    {
+      "title": "Mix Rescue: Spektakulatius",
+      "type": "Article",
+      "url": "https://www.soundonsound.com/techniques/mix-rescue-spektakulatius",
+      "author": "Sound On Sound",
+      "level": 2
+    },
+    {
+      "title": "Mix Rescue: Flags",
+      "type": "Article",
+      "url": "https://www.soundonsound.com/techniques/mix-rescue-flags",
+      "author": "Sound On Sound",
+      "level": 2
+    },
+    {
+      "title": "Mix Rescue: Improving a decent mix",
+      "type": "Article",
+      "url": "https://www.soundonsound.com/techniques/mix-rescue-improving-decent-mix-media",
+      "author": "Sound On Sound",
+      "level": 2
+    },
+    {
+      "title": "Mixing Bass Tutorial",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/mixing-bass-tutorial",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Kick Drum and Bass Mixing Tricks",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/kick-and-bass-low-end-mixing-tricks/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Mixing the Bass: Five Approaches",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/mixing-the-bass-five-approaches/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "How Darrell Thorp Mixed Forest Fire",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/how-darrell-thorp-mixed-forest-fire-by-the-lost-hours/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Mixing Mike Mangini's Drums",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/mixing-mike-manginis-drums-with-dan-malsch/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Recording and Mixing Bite Me Bambi",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/recording-and-mixing-bite-me-bambi-with-cameron-webb/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Mixing Pop, Rock and Country Vocals",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/mixing-pop-rock-and-country-vocals-with-the-same-template-approach-billy-decker-shows-you-how/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Inside the Mix of CoExist",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/inside-the-mix-of-coexist-with-dan-kalisher-and-victor-indrizzo/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Mixing Under an Empty Sky",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/mixing-under-an-empty-sky/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "4 Different Ways to Mix Vocals",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/4-different-ways-to-mix-vocals-from-aggressive-compression-to-natural-space/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "5 Different Ways to Mix Bass",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/5-different-ways-to-mix-bass-from-sub-weight-to-surgical-precision/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    },
+    {
+      "title": "Hybrid Vocal Mixing",
+      "type": "Article",
+      "url": "https://producelikeapro.com/blog/hybrid-vocal-mixing-the-modern-analogue-digital-approach-with-cameron-webb/",
+      "author": "Produce Like A Pro",
+      "level": 2
+    }
+  ]
+}

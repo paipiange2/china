@@ -1,0 +1,1608 @@
+{
+  "skill": "Backtesting, Risk & Quant Pipelines",
+  "resources": [
+    {
+      "title": "Predict late payments for sales documents in Dynamics 365 Business Central - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/predict-late-payments-sales-documents/",
+      "level": 1
+    },
+    {
+      "title": "Manage Opportunities and Process Sales Orders in Dynamics 365 Sales - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-opportunities-dynamics-365-sales/",
+      "level": 1
+    },
+    {
+      "title": "noxctl",
+      "type": "Repo",
+      "url": "https://github.com/Magnus-Gille/noxctl",
+      "level": 1
+    },
+    {
+      "title": "Swedbank",
+      "type": "Repo",
+      "url": "https://github.com/SwedbankAB/Swedbank",
+      "level": 1
+    },
+    {
+      "title": "Use AI Builder to process invoice forms in Power Automate - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/use-ai-builder-process-invoice/",
+      "level": 1
+    },
+    {
+      "title": "Add an AI model to process invoice forms - Online workshop - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/add-ai-model-process-invoice-online-workshop/",
+      "level": 1
+    },
+    {
+      "title": "Extract invoice data with AI Builderâs prebuilt model - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/ai-builder-invoice-processing/",
+      "level": 1
+    },
+    {
+      "title": "ClearLedger-AP",
+      "type": "Repo",
+      "url": "https://github.com/cdsaidev/ClearLedger-AP",
+      "level": 1
+    },
+    {
+      "title": "Guided Project - Create document process model and email approval with AI Builder and Power Automate - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guided-project-document-process-model-email-approval-ai-builder/",
+      "level": 1
+    },
+    {
+      "title": "jngb-labs/InvoiceBenchmark",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/jngb-labs/InvoiceBenchmark",
+      "level": 1
+    },
+    {
+      "title": "Add intelligence to a real estate solution with AI Builder's GPT prompts - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/add-intelligence-ai-copilot/",
+      "level": 1
+    },
+    {
+      "title": "Create a copilot for a real estate solution using natural language in Copilot Studio - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-copilot-real-estate-natural-language/",
+      "level": 1
+    },
+    {
+      "title": "Build flows for a real estate solution using Copilot in Power Automate - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-real-estate-power-automate-copilot/",
+      "level": 1
+    },
+    {
+      "title": "Build a Power Apps canvas app for a real estate solution with Copilot in Power Apps - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-canvas-app-real-estate-power-apps-copilot/",
+      "level": 1
+    },
+    {
+      "title": "Build a Power Pages website for a real estate solution with Copilot in Power Pages - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-website-real-estate-power-pages-copilot/",
+      "level": 1
+    },
+    {
+      "title": "AI-enabled Urban land valuation and smart real estate planning for sustainable cities",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s44327-026-00400-2.pdf",
+      "level": 1
+    },
+    {
+      "title": "Boosting the accuracy of property valuation with ensemble learning and explainable artificial intelligence: The case of Hong Kong",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00168-025-01365-7.pdf",
+      "level": 1
+    },
+    {
+      "title": "factlot",
+      "type": "Repo",
+      "url": "https://github.com/factlot/factlot",
+      "level": 1
+    },
+    {
+      "title": "european-real-estate-ai-benchmark",
+      "type": "Repo",
+      "url": "https://github.com/veltastech/european-real-estate-ai-benchmark",
+      "level": 1
+    },
+    {
+      "title": "Foundational AI in Insurance and Real Estate: A Survey of Applications, Challenges, and Future Directions",
+      "type": "Paper",
+      "url": "https://ieeexplore.ieee.org/ielx8/6287639/10380310/10772203.pdf?arnumber=10772203",
+      "level": 1
+    },
+    {
+      "title": "Geocoding API overview | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/maps/documentation/geocoding/guides-v3/overview",
+      "level": 1
+    },
+    {
+      "title": "Improving Real Estate Investment Trusts (REITs) time-series prediction accuracy using machine learning and technical analysis indicators",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10462-024-11037-1.pdf",
+      "level": 1
+    },
+    {
+      "title": "Project-Real-Estate-Price-Prediction",
+      "type": "Repo",
+      "url": "https://github.com/shanuhalli/Project-Real-Estate-Price-Prediction",
+      "level": 1
+    },
+    {
+      "title": "Hierarchical fuzzy regression functions for mixed predictors and an application to real estate price prediction",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00521-024-09673-3.pdf",
+      "level": 1
+    },
+    {
+      "title": "Predictive analytics using Big Data for the real estate market during the COVID-19 pandemic",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1186/s40537-021-00476-0.pdf",
+      "level": 1
+    },
+    {
+      "title": "How long should I keep records? | Internal Revenue Service",
+      "type": "Docs",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records",
+      "level": 1
+    },
+    {
+      "title": "What kind of records should I keep | Internal Revenue Service",
+      "type": "Docs",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep",
+      "level": 1
+    },
+    {
+      "title": "OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/details/books/principles-financial-accounting",
+      "level": 1
+    },
+    {
+      "title": "Accounting and Invoicing — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting.html",
+      "level": 1
+    },
+    {
+      "title": "Get started — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/get_started.html",
+      "level": 1
+    },
+    {
+      "title": "Accounting cheat sheet — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/get_started/cheat_sheet.html",
+      "level": 1
+    },
+    {
+      "title": "Chart of accounts — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/get_started/chart_of_accounts.html",
+      "level": 1
+    },
+    {
+      "title": "Consolidation — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/get_started/consolidation.html",
+      "level": 1
+    },
+    {
+      "title": "Multi-currency system — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/get_started/multi_currency.html",
+      "level": 1
+    },
+    {
+      "title": "Evaluating the Performance of Large Language Models on Doctoral Accounting Exams: A Comparative Study of Six Generative AI Chatbots",
+      "type": "Paper",
+      "url": "https://www.iitasa.org.ir/article_240947_fd7c140b56af05f71644a608bb4f05f8.pdf",
+      "level": 1
+    },
+    {
+      "title": "Improving the quality of the output | tessdoc",
+      "type": "Docs",
+      "url": "https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html",
+      "level": 1
+    },
+    {
+      "title": "Tutorial - PyMuPDF documentation",
+      "type": "Docs",
+      "url": "https://pymupdf.readthedocs.io/en/latest/tutorial.html",
+      "level": 1
+    },
+    {
+      "title": "Tesseract User Manual | tessdoc",
+      "type": "Docs",
+      "url": "https://tesseract-ocr.github.io/tessdoc/",
+      "level": 1
+    },
+    {
+      "title": "Command Line Usage | tessdoc",
+      "type": "Docs",
+      "url": "https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html",
+      "level": 1
+    },
+    {
+      "title": "PyMuPDF documentation",
+      "type": "Docs",
+      "url": "https://pymupdf.readthedocs.io/en/latest/",
+      "level": 1
+    },
+    {
+      "title": "Text - PyMuPDF documentation",
+      "type": "Docs",
+      "url": "https://pymupdf.readthedocs.io/en/latest/recipes-text.html",
+      "level": 1
+    },
+    {
+      "title": "Download language data | tessdoc",
+      "type": "Docs",
+      "url": "https://tesseract-ocr.github.io/tessdoc/Data-Files.html",
+      "level": 1
+    },
+    {
+      "title": "Languages/Scripts supported in different versions of Tesseract | tessdoc",
+      "type": "Docs",
+      "url": "https://tesseract-ocr.github.io/tessdoc/Data-Files-in-different-versions.html",
+      "level": 1
+    },
+    {
+      "title": "tessdoc | Tesseract documentation",
+      "type": "Docs",
+      "url": "https://tesseract-ocr.github.io/tessdoc/FAQ.html",
+      "level": 1
+    },
+    {
+      "title": "User Guide — pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/user_guide/index.html",
+      "level": 1
+    },
+    {
+      "title": "10 minutes to pandas — pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+      "level": 1
+    },
+    {
+      "title": "Bank and cash accounts — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank.html",
+      "level": 1
+    },
+    {
+      "title": "Bank reconciliation — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/reconciliation.html",
+      "level": 1
+    },
+    {
+      "title": "Bank synchronization — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/bank_synchronization.html",
+      "level": 1
+    },
+    {
+      "title": "Intro to data structures — pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/user_guide/dsintro.html",
+      "level": 1
+    },
+    {
+      "title": "Essential basic functionality — pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/user_guide/basics.html",
+      "level": 1
+    },
+    {
+      "title": "IO tools (text, CSV, HDF5, …) — pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/user_guide/io.html",
+      "level": 1
+    },
+    {
+      "title": "PyArrow Functionality — pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/user_guide/pyarrow.html",
+      "level": 1
+    },
+    {
+      "title": "Indexing and selecting data — pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/user_guide/indexing.html",
+      "level": 1
+    },
+    {
+      "title": "MultiIndex / advanced indexing — pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/user_guide/advanced.html",
+      "level": 1
+    },
+    {
+      "title": "Transactions — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/transactions.html",
+      "level": 1
+    },
+    {
+      "title": "Reconciliation models — Odoo 19.0 documentation",
+      "type": "Docs",
+      "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/reconciliation_models.html",
+      "level": 1
+    },
+    {
+      "title": "Chain Parse and Extract - Unstructured",
+      "type": "Docs",
+      "url": "https://docs.unstructured.io/transform/chaining",
+      "level": 1
+    },
+    {
+      "title": "Extract response format - Unstructured",
+      "type": "Docs",
+      "url": "https://docs.unstructured.io/transform/extract-response",
+      "level": 1
+    },
+    {
+      "title": "Define your extraction schema - Unstructured",
+      "type": "Docs",
+      "url": "https://docs.unstructured.io/transform/extract-schema",
+      "level": 1
+    },
+    {
+      "title": "IFRS - IAS 1 Presentation of Financial Statements",
+      "type": "Docs",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/",
+      "level": 1
+    },
+    {
+      "title": "IFRS - IAS 2 Inventories",
+      "type": "Docs",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/",
+      "level": 1
+    },
+    {
+      "title": "IFRS - IAS 16 Property, Plant and Equipment",
+      "type": "Docs",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/",
+      "level": 1
+    },
+    {
+      "title": "Parse your first document - Unstructured",
+      "type": "Docs",
+      "url": "https://docs.unstructured.io/transform/first-request",
+      "level": 1
+    },
+    {
+      "title": "Upload and reuse a document - Unstructured",
+      "type": "Docs",
+      "url": "https://docs.unstructured.io/transform/upload",
+      "level": 1
+    },
+    {
+      "title": "Parse response format - Unstructured",
+      "type": "Docs",
+      "url": "https://docs.unstructured.io/transform/parse-response",
+      "level": 1
+    },
+    {
+      "title": "IFRS - IAS 7 Statement of Cash Flows",
+      "type": "Docs",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/",
+      "level": 1
+    },
+    {
+      "title": "IFRS - IFRS 15 Revenue from Contracts with Customers",
+      "type": "Docs",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/",
+      "level": 1
+    },
+    {
+      "title": "IFRS - IFRS 9 Financial Instruments",
+      "type": "Docs",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/",
+      "level": 1
+    },
+    {
+      "title": "IFRS - IFRS Accounting Standards Navigator",
+      "type": "Docs",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "level": 1
+    },
+    {
+      "title": "Overview - Unstructured",
+      "type": "Docs",
+      "url": "https://docs.unstructured.io/open-source/introduction/overview",
+      "level": 1
+    },
+    {
+      "title": "Agents & LLMs overview - Unstructured",
+      "type": "Docs",
+      "url": "https://docs.unstructured.io/transform/agents-llms",
+      "level": 1
+    },
+    {
+      "title": "Getting Started — GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/getting_started.html",
+      "level": 1
+    },
+    {
+      "title": "User guide — GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide.html",
+      "level": 1
+    },
+    {
+      "title": "Developers",
+      "type": "Docs",
+      "url": "https://www.census.gov/data/developers.html",
+      "level": 1
+    },
+    {
+      "title": "Census Bureau Data and Maps",
+      "type": "Docs",
+      "url": "https://www.census.gov/data.html",
+      "level": 1
+    },
+    {
+      "title": "Census Data API: /data",
+      "type": "Docs",
+      "url": "https://api.census.gov/data.html",
+      "level": 1
+    },
+    {
+      "title": "American Community Survey Data",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/acs/data.html",
+      "level": 1
+    },
+    {
+      "title": "Guidance for Data Users",
+      "type": "Docs",
+      "url": "https://www.census.gov/programs-surveys/acs/guidance.html",
+      "level": 1
+    },
+    {
+      "title": "Documentation — GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs.html",
+      "level": 1
+    },
+    {
+      "title": "Data structures — GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/data_structures.html",
+      "level": 1
+    },
+    {
+      "title": "Reading and writing files — GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/io.html",
+      "level": 1
+    },
+    {
+      "title": "Mapping and plotting tools — GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/mapping.html",
+      "level": 1
+    },
+    {
+      "title": "CONSISTENCY OF MANUAL AND GENERATIVE AI-ASSISTED PROPERTY VALUATIONS IN GAS STATION AND SHOPHOUSE COHORTS",
+      "type": "Paper",
+      "url": "https://www.planningmalaysia.org/index.php/pmj/article/download/2419/1893",
+      "level": 1
+    },
+    {
+      "title": "How artificial intelligence can improve real estate valuation through better data and communication",
+      "type": "Paper",
+      "url": "https://londonic.uk/js/index.php/ljbeh/article/download/414/415",
+      "level": 1
+    },
+    {
+      "title": "Performance Evaluation of Machine Learning Algorithms and the Hedonic Model in Property Valuation: Emphasizing Structural and Spatial Attributes",
+      "type": "Paper",
+      "url": "https://jgst.issgeac.ir/files/site1/user_files_0986d0/majid-A-10-1141-1-c41b48e.pdf",
+      "level": 1
+    },
+    {
+      "title": "E-State: A Multilingual and Explainable AI Framework for Real Estate Decision Support",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/estate-a-multilingual-and-explainable-ai-framework-for-intelligent-real-estate-decision-support",
+      "level": 1
+    },
+    {
+      "title": "The future of property valuation: AVMs and CAMAs in the era of AI",
+      "type": "Paper",
+      "url": "https://ekonomiaisrodowisko.pl/journal/en/article/download/974/1015",
+      "level": 1
+    },
+    {
+      "title": "AI-Driven Valuation of Circular Economy Investments: Implications for Sustainable Real Estate and Resource Management",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sustainability/sustainability-18-03046/article_deploy/sustainability-18-03046.pdf?version=1773989275",
+      "level": 1
+    },
+    {
+      "title": "Applying Machine Learning Models to Identify key Determinants of Bankruptcy Risk: Evidence from Vietnamese Real Estate Firms",
+      "type": "Paper",
+      "url": "https://rajournals.in/index.php/ijmei/article/download/1970/1544",
+      "level": 1
+    },
+    {
+      "title": "CRE-CNN-LSTM-XAI: An Explainable Deep Learning Framework for Risk Assessment of Real Estate Collateralized Financial Products",
+      "type": "Paper",
+      "url": "https://pdf.erytis.com/jcsft/JCSFT.9065.pdf",
+      "level": 1
+    },
+    {
+      "title": "Predicting Real Estate Prices Using Deep Learning and Regression Techniques",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/predicting-real-estate-prices-using-deep-learning-and-regression-techniques?wpdmdl=44133&refresh=67b75991b95251740069265",
+      "level": 1
+    },
+    {
+      "title": "The Interpretative Effects of Normalization Techniques on Complex Regression Modeling: An Application to Real Estate Values Using Machine Learning",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/information/information-16-00486/article_deploy/information-16-00486-v2.pdf?version=1749709176",
+      "level": 1
+    },
+    {
+      "title": "Exploring the integration of artificial intelligence in the Nigerian real estate practice",
+      "type": "Paper",
+      "url": "https://repository.londonmet.ac.uk/10773/1/AI%20AAM.PDF",
+      "level": 1
+    },
+    {
+      "title": "Technological Transformation in Infrastructure & Real Estate: Artificial Intelligence (AI), Blockchain (DLT), Project Management & Policy Implications across Leading Markets in Africa (Egypt, South-Africa & Nigeria)",
+      "type": "Paper",
+      "url": "https://content.scirp.org/pdf/ajibm2025151_92123586.pdf",
+      "level": 1
+    },
+    {
+      "title": "\"The Effect of Dimensionality Reduction on the Real Estate Appraisal Performance Using Tree-Based Machine Learning Models \"",
+      "type": "Paper",
+      "url": "https://geografie.ubbcluj.ro/ccau/jssp/arhiva_1_2025/02JSSP012025.pdf",
+      "level": 1
+    },
+    {
+      "title": "UNVEILING THE EVOLUTION: EXPLORING THE TRANSFORMATIVE IMPACT OF AI ON THE REAL ESTATE INDUSTRY",
+      "type": "Paper",
+      "url": "https://ijmrr.online/uploads/article_224_6a9ff7d113464.pdf",
+      "level": 1
+    },
+    {
+      "title": "Empirical Study on Real Estate Mass Appraisal Based on Dynamic Neural Networks",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/buildings/buildings-14-02199/article_deploy/buildings-14-02199-v2.pdf?version=1721289016",
+      "level": 1
+    },
+    {
+      "title": "Building a Predictive Model for Predicting Real Estate Prices Based on the Generated Database",
+      "type": "Paper",
+      "url": "https://journals.rudn.ru/engineering-researches/article/download/40360/23752",
+      "level": 1
+    },
+    {
+      "title": "WEB SERVICE MANAGEMENT SYSTEM FOR PREDICTING REAL ESTATE PRICES USING MACHINE LEARNING TECHNIQUES",
+      "type": "Paper",
+      "url": "https://csitjournal.khmnu.edu.ua/index.php/csit/article/download/338/231",
+      "level": 1
+    },
+    {
+      "title": "A System for Forecasting the Volume of Sales of Residential Real Estate Based on Machine Learning",
+      "type": "Paper",
+      "url": "https://jcem.susu.ru/jcem/article/download/360/275",
+      "level": 1
+    },
+    {
+      "title": "Real Estate Industry Sustainable Solution (Environmental, Social, and Governance) Significance Assessment—AI-Powered Algorithm Implementation",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/sustainability/sustainability-16-01079/article_deploy/sustainability-16-01079.pdf?version=1706263670",
+      "level": 1
+    },
+    {
+      "title": "A Literature Review on Application of Artificial Intelligence on the Example of Real Estate Business",
+      "type": "Paper",
+      "url": "https://ijaemr.com/uploads/pdf/archivepdf/2024/IJAEMR_621.pdf",
+      "level": 1
+    },
+    {
+      "title": "Chatbots Selling Condos: Generative Artificial Intelligence in Real Estate",
+      "type": "Paper",
+      "url": "https://articlegateway.com/journals/index.php/JMDC/article/download/7418/7009",
+      "level": 1
+    },
+    {
+      "title": "Predicting Real Estate Prices Using Machine Learning in Abu Dhabi",
+      "type": "Paper",
+      "url": "https://ijs.uobaghdad.edu.iq/index.php/eijs/article/download/8413/5253",
+      "level": 1
+    },
+    {
+      "title": "Real Estate Transactions System Enhanced with Machine Learning Algorithms",
+      "type": "Paper",
+      "url": "https://rochi.utcluj.ro/ijusi/articles/IJUSI-17-3-Popa.pdf",
+      "level": 1
+    },
+    {
+      "title": "Variation in Property Valuations Conducted by Artificial Intelligence in Japan: A Viewpoint of User’s Perspective",
+      "type": "Paper",
+      "url": "https://www.mdpi.com/2813-8090/1/3/13",
+      "level": 1
+    },
+    {
+      "title": "Rental Listings API for US Apps and AI | HousingFeed",
+      "type": "Article",
+      "url": "https://housingfeed.com/rental-listings-api",
+      "level": 1
+    },
+    {
+      "title": "Institutional Real Estate AI Research | Prestyj",
+      "type": "Article",
+      "url": "https://prestyj.com/research",
+      "level": 1
+    },
+    {
+      "title": "AI Real Estate Photo Editing and Video 2026: Complete Guide for Agents and Sellers",
+      "type": "Article",
+      "url": "https://www.cliprise.app/learn/guides/getting-started/ai-real-estate-photos-video-complete-guide-2026",
+      "level": 1
+    },
+    {
+      "title": "Real Estate CRM Software for Agents & Brokers - Zoho CRM",
+      "type": "Article",
+      "url": "https://www.zoho.com/crm/industries/real-estate/",
+      "level": 1
+    },
+    {
+      "title": "Real Estate App Development Based on AI/VR Technologies",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-12-00707/article_deploy/electronics-12-00707-v2.pdf?version=1675345770",
+      "level": 1
+    },
+    {
+      "title": "STACKING-BASED UNCERTAINTY MODELLING OF STATISTICAL AND MACHINE LEARNING METHODS FOR RESIDENTIAL PROPERTY VALUATION",
+      "type": "Paper",
+      "url": "https://isprs-annals.copernicus.org/articles/V-4-2022/49/2022/isprs-annals-V-4-2022-49-2022.pdf",
+      "level": 1
+    },
+    {
+      "title": "Artificial Intelligence technologies for enhancing real estate apps",
+      "type": "Paper",
+      "url": "https://rochi.utcluj.ro/ijusi/articles/IJUSI-14-4-Manisor.pdf",
+      "level": 1
+    },
+    {
+      "title": "Comparison of real estate appraisal methodologies based on artificial intelligence",
+      "type": "Paper",
+      "url": "https://journalfmv.com/resources/revista/2021/2/FMV_2021_2_6Viviendas.pdf",
+      "level": 1
+    },
+    {
+      "title": "Predictability of Belgian residential real estate rents using tree-based ML models and IML techniques",
+      "type": "Paper",
+      "url": "https://backoffice.biblio.ugent.be/download/01HHQGWGR372B5AP17MNYSHQ4T/01HHQH5547HMY0M017VDZ0QBVV",
+      "level": 1
+    },
+    {
+      "title": "DEEP LEARNING APPROACH APPLIED TO DRONE IMAGERY FOR REAL ESTATE TAX ASSESSMENT: CASE OF THE TAX ON UNBUILT LAND KENITRA-MOROCCO",
+      "type": "Paper",
+      "url": "https://isprs-archives.copernicus.org/articles/XLVIII-4-W5-2022/121/2022/isprs-archives-XLVIII-4-W5-2022-121-2022.pdf",
+      "level": 1
+    },
+    {
+      "title": "Reverse - Nominatim 5.3.3 Manual",
+      "type": "Docs",
+      "url": "https://nominatim.org/release-docs/latest/api/Reverse/",
+      "level": 1
+    },
+    {
+      "title": "Welcome to GeoPy’s documentation! — GeoPy 2.5.0 documentation",
+      "type": "Docs",
+      "url": "https://geopy.readthedocs.io/en/stable/",
+      "level": 1
+    },
+    {
+      "title": "Rasterio: access to geospatial raster data — rasterio 1.4.4 documentation",
+      "type": "Docs",
+      "url": "https://rasterio.readthedocs.io/en/stable/",
+      "level": 1
+    },
+    {
+      "title": "Frequently Asked Questions — rasterio 1.4.4 documentation",
+      "type": "Docs",
+      "url": "https://rasterio.readthedocs.io/en/stable/faq.html",
+      "level": 1
+    },
+    {
+      "title": "Advanced Datasets — rasterio 1.4.4 documentation",
+      "type": "Docs",
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/datasets.html",
+      "level": 1
+    },
+    {
+      "title": "Search — GeoPy 2.5.0 documentation",
+      "type": "Docs",
+      "url": "https://geopy.readthedocs.io/en/stable/search.html",
+      "level": 1
+    },
+    {
+      "title": "Advanced Topics — rasterio 1.4.4 documentation",
+      "type": "Docs",
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/index.html",
+      "level": 1
+    },
+    {
+      "title": "Masking a raster using a shapefile — rasterio 1.4.4 documentation",
+      "type": "Docs",
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/masking-by-shapefile.html",
+      "level": 1
+    },
+    {
+      "title": "Overview - Nominatim 5.3.3 Manual",
+      "type": "Docs",
+      "url": "https://nominatim.org/release-docs/latest/api/Overview/",
+      "level": 1
+    },
+    {
+      "title": "Getting Started - OSMnx 2.2.0 documentation",
+      "type": "Docs",
+      "url": "https://osmnx.readthedocs.io/en/stable/getting-started.html",
+      "level": 1
+    },
+    {
+      "title": "User Guide — scikit-learn 1.10.0 documentation",
+      "type": "Docs",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "level": 1
+    },
+    {
+      "title": "Getting Started — scikit-learn 1.10.0 documentation",
+      "type": "Docs",
+      "url": "https://scikit-learn.org/stable/getting_started.html",
+      "level": 1
+    },
+    {
+      "title": "OSMnx 2.2.0 documentation",
+      "type": "Docs",
+      "url": "https://osmnx.readthedocs.io/en/stable/",
+      "level": 1
+    },
+    {
+      "title": "Column Transformer with Heterogeneous Data Sources — scikit-learn 1.10.0 documentation",
+      "type": "Docs",
+      "url": "https://scikit-learn.org/stable/auto_examples/compose/plot_column_transformer.html",
+      "level": 1
+    },
+    {
+      "title": "Shortest Paths — NetworkX 3.7 documentation",
+      "type": "Docs",
+      "url": "https://networkx.org/documentation/stable/reference/algorithms/shortest_paths.html",
+      "level": 1
+    },
+    {
+      "title": "Further Reading - OSMnx 2.2.0 documentation",
+      "type": "Docs",
+      "url": "https://osmnx.readthedocs.io/en/stable/further-reading.html",
+      "level": 1
+    },
+    {
+      "title": "fetch_california_housing — scikit-learn 1.10.0 documentation",
+      "type": "Docs",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html",
+      "level": 1
+    },
+    {
+      "title": "1.1. Linear Models — scikit-learn 1.10.0 documentation",
+      "type": "Docs",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "level": 1
+    },
+    {
+      "title": "3.4. Metrics and scoring: quantifying the quality of predictions — scikit-learn 1.10.0 documentation",
+      "type": "Docs",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "level": 1
+    },
+    {
+      "title": "Effect of Artificial Intelligence on Real Estate and Housing Markets in Africa: Affordability Crisis, Valuation Bias, and Urban Housing Policy Solutions",
+      "type": "Paper",
+      "url": "https://publications.airinternational.org/index.php/iiar_journal_of_Artificial_Intel/article/download/60/4",
+      "level": 1
+    },
+    {
+      "title": "An Intelligent Real Estate Price Prediction Framework Using Geospatial and Socioeconomic Features",
+      "type": "Paper",
+      "url": "https://ijsci.com/ijscipaperm/uploads/113667939097.pdf",
+      "level": 1
+    },
+    {
+      "title": "Econometrics and Machine Learning for Identifying Housing Value Determinants: Evidence from Los Angeles",
+      "type": "Paper",
+      "url": "https://tge.uobasrah.edu.iq/index.php/tge/article/download/270/242",
+      "level": 1
+    },
+    {
+      "title": "The Impact of Crime and Spatial Features on Housing Prices: An Explainable AI Approach in New York City",
+      "type": "Paper",
+      "url": "https://dergipark.org.tr/en/download/article-file/5668135",
+      "level": 1
+    },
+    {
+      "title": "Assessing The Contribution of Open Geospatial Data to Machine Learning Prediction of Apartment Prices in Astana",
+      "type": "Paper",
+      "url": "https://science-vector.com/wp-content/uploads/2026/12/DOI_002_Amangeldi_Serikbayeva.pdf",
+      "level": 1
+    },
+    {
+      "title": "PropVal.ai: An AI-Based Property Price Prediction and Real Estate Valuation Web Application",
+      "type": "Paper",
+      "url": "https://ijsrem.com/download/propval-ai-an-ai-based-property-price-prediction-and-real-estate-valuation-web-application/fulltext.pdf",
+      "level": 1
+    },
+    {
+      "title": "An XAI-Based CNN-LSTM Framework for Real Estate Collateral Valuation and Default Risk Prediction",
+      "type": "Paper",
+      "url": "https://westminstersp.com/index.php/JTCS/article/download/57/27",
+      "level": 1
+    },
+    {
+      "title": "Real Estate Ultimate Price Prediction and Recommendation System",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/real-estate-ultimate-price-prediction-and-recommendation-system",
+      "level": 1
+    },
+    {
+      "title": "Improving Housing Price Prediction with Machine Learning: Insights from Yogyakarta",
+      "type": "Paper",
+      "url": "https://journals.researchsynergypress.com/index.php/ijmesh/article/download/3567/1882",
+      "level": 1
+    },
+    {
+      "title": "Application of Multiple Linear Regression Algorithm for House Price Estimation Based on Building Location and Area to Improve Predictive Accuracy in Real Estate Valuation",
+      "type": "Paper",
+      "url": "https://journal.upp.ac.id/index.php/rjti/article/download/3993/2129",
+      "level": 1
+    },
+    {
+      "title": "Predicting Real Estate Price Using Deep Learning and Regression Techniques",
+      "type": "Paper",
+      "url": "https://journals.mriindia.com/index.php/ijacect/article/download/542/578",
+      "level": 1
+    },
+    {
+      "title": "Predictive Analytics for Housing Market Trends and Valuation",
+      "type": "Paper",
+      "url": "https://managment.ageditor.uy/index.php/managment/article/download/115/193",
+      "level": 1
+    },
+    {
+      "title": "Driving Equity in Affordable Housing with Strategic Communication and AI-Based Real Estate Investment Intelligence",
+      "type": "Paper",
+      "url": "https://ijcat.com/archieve/volume8/issue12/ijcatr08121012.pdf",
+      "level": 1
+    },
+    {
+      "title": "Mapping the role of Artificial Intelligence in real estate: A bibliometric and case study analysis",
+      "type": "Paper",
+      "url": "https://jemi.edu.pl/uploadedFiles/file/all-issues/vol21/issue3/JEMI_Vol21_Issue3_2025_Article1.pdf",
+      "level": 1
+    },
+    {
+      "title": "Enhancing Real Estate Price Forecasting Using Advanced Machine Learning Algorithms: An Empirical Evaluation with Real Market Data",
+      "type": "Paper",
+      "url": "https://induspublishers.com/IJSS/article/download/1527/1367",
+      "level": 1
+    },
+    {
+      "title": "Aquaculture Real Estate Price Prediction System: Machine Learning Approach for PropTech",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/electronics/electronics-14-04966/article_deploy/electronics-14-04966.pdf?version=1766052924",
+      "level": 1
+    },
+    {
+      "title": "Evaluating Machine Learning and Deep Learning Models for Housing Price Prediction: A Review",
+      "type": "Paper",
+      "url": "https://ijarsct.co.in/Paper25857.pdf",
+      "level": 1
+    },
+    {
+      "title": "Ensemble Machine Learning-Based Real Estate Price Prediction with Explainable Artificial Intelligence Methods for Determinant Analysis",
+      "type": "Paper",
+      "url": "https://www.ijettjournal.org/Volume-73/Issue-10/IJETT-V73I10P106.pdf",
+      "level": 1
+    },
+    {
+      "title": "Equal Protections in the Age of AI: Navigating Civil Rights in Housing with Machine Learning",
+      "type": "Paper",
+      "url": "https://escholarship.org/content/qt15b8x25k/qt15b8x25k.pdf",
+      "level": 1
+    },
+    {
+      "title": "The Mass Appraisal Study of Taxable Price of Commodity Housing Based on Automated Valuation Models",
+      "type": "Paper",
+      "url": "https://drpress.org/ojs/index.php/jid/article/download/30259/29665",
+      "level": 1
+    },
+    {
+      "title": "Real Estate Price Prediction Using Machine Learning Models",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/real-estate-price-prediction-using-machine-learning-models",
+      "level": 1
+    },
+    {
+      "title": "The Impacts of Open Data and eXplainable AI on Real Estate Price Predictions in Smart Cities",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-14-02209/article_deploy/applsci-14-02209.pdf?version=1709731075",
+      "level": 1
+    },
+    {
+      "title": "On the uncertainty of real estate price predictions",
+      "type": "Paper",
+      "url": "https://repositorio.ulisboa.pt/bitstreams/649995ec-b0df-4d4d-ae9b-2c65b7e2f9c5/download",
+      "level": 1
+    },
+    {
+      "title": "Real Estate Price Prediction Using Spatial Artificial Neural Networks: An Alternative to Market Value for Taxation of Urban Real Estate",
+      "type": "Paper",
+      "url": "https://cdn.atenaeditora.com.br/atenaeditora/artigos_anexos/202408/SbtX2mKYtxOpSbakfhlOtnY9rnBLJGwnKScxqkpg.pdf",
+      "level": 1
+    },
+    {
+      "title": "Evaluation of green space influence on housing prices using machine learning and urban visual intelligence",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0264275124008758",
+      "level": 1
+    },
+    {
+      "title": "Real Estate Price Prediction: A Comprehensive Review",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/best-journal/real-estate-price-prediction-A-Comprehensive-Review",
+      "level": 1
+    },
+    {
+      "title": "Real Estate Tax Prediction Using Hybrid Deep Learning Models",
+      "type": "Paper",
+      "url": "https://inass.org/publications/contents/?ijies_article=ijies2024.1031.19",
+      "level": 1
+    },
+    {
+      "title": "Enhancing House Price Predictability: A Comprehensive Analysis of Machine Learning Techniques for Real Estate and Policy Decision-Making",
+      "type": "Paper",
+      "url": "https://restpublisher.com/wp-content/uploads/2024/07/Enhancing-House-Price-Predictability-A-Comprehensive-Analysis-of-Machine-Learning-Techniques-for-Real-Estate-and-Policy-Decision-Making.pdf",
+      "level": 1
+    },
+    {
+      "title": "Aggregated Housing Price Predictions with No Information About Structural Attributes—Hedonic Models: Linear Regression and a Machine Learning Approach",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/land/land-13-01881/article_deploy/land-13-01881-v2.pdf?version=1731401537",
+      "level": 1
+    },
+    {
+      "title": "Price Prediction and Determination of the Affecting Variables of the Real Estate by Using X-Means Clustering and CART Decision Trees",
+      "type": "Paper",
+      "url": "https://lib.jucs.org/article/98733/",
+      "level": 1
+    },
+    {
+      "title": "Housing Price Prediction using Machine Learning Technique",
+      "type": "Paper",
+      "url": "https://ijarsct.co.in/Paper15953.pdf",
+      "level": 1
+    },
+    {
+      "title": "A C4.5 – CART DECISION TREE MODEL FOR REAL ESTATE PRICE PREDICTION AND THE ANALYSIS OF THE UNDERLYING FEATURES",
+      "type": "Paper",
+      "url": "https://dergipark.org.tr/en/download/article-file/2042774",
+      "level": 1
+    },
+    {
+      "title": "Housing Price Prediction Using Machine Learning Algorithms in COVID-19 Times",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/land/land-11-02100/article_deploy/land-11-02100.pdf?version=1669037631",
+      "level": 1
+    },
+    {
+      "title": "ANALYSIS OF DIFFERENT REGRESSION MODELS FOR REAL ESTATE PRICE PREDICTION",
+      "type": "Paper",
+      "url": "https://ijeast.com/papers/247-254,Tesma511,IJEAST.pdf",
+      "level": 1
+    },
+    {
+      "title": "An Algorithm to Predict Real Estate Price using Machine Learning",
+      "type": "Paper",
+      "url": "https://ajcst.co/index.php/ajcst/article/download/3592/7607",
+      "level": 1
+    },
+    {
+      "title": "Price Bubbles in the Real Estate Markets - Analysis and Prediction",
+      "type": "Paper",
+      "url": "https://wseas.com/journals/bae/2022/a525107-1555.pdf",
+      "level": 1
+    },
+    {
+      "title": "A prototype machine learning residential land-use classifier using housing market dynamics",
+      "type": "Paper",
+      "url": "https://www.jtlu.org/index.php/jtlu/article/download/1905/1644",
+      "level": 1
+    },
+    {
+      "title": "Forecasting housing prices in Turkey by machine learning methods",
+      "type": "Paper",
+      "url": "https://oaj.fupress.net/index.php/ceset/article/download/12320/11233",
+      "level": 1
+    },
+    {
+      "title": "Housing Price Prediction with Machine Learning",
+      "type": "Paper",
+      "url": "https://www.ijitee.org/portfolio-item/c97410111322/",
+      "level": 1
+    },
+    {
+      "title": "Real Estate Tax Prediction using Deep Neural Network and Bayesian Optimization",
+      "type": "Paper",
+      "url": "https://inass.org/publications/contents/?ijies_article=ijies2023.1231.48",
+      "level": 1
+    },
+    {
+      "title": "A Machine Learning Framework for Optimal Housing Value Assessment: Multi-Parameter Analysis of Price-to-Value",
+      "type": "Paper",
+      "url": "https://urfjournals.org/open-access/a-machine-learning-framework-for-optimal-housing-value-assessment-multi-parameter-analysis-of-price-to-value-metrics.pdf",
+      "level": 1
+    },
+    {
+      "title": "Housing Price Prediction Using Machine Learning Algorithm",
+      "type": "Paper",
+      "url": "https://www.pioneerpublisher.com/jwe/article/download/392/347",
+      "level": 1
+    },
+    {
+      "title": "Understanding Real Estate Price Prediction using Machine Learning",
+      "type": "Paper",
+      "url": "https://www.ijraset.com/fileserve.php?FID=33720",
+      "level": 1
+    },
+    {
+      "title": "AN INTEGRATED APPROACH BASED ON ARTIFICIAL INTELLIGENCE USING ANFIS AND ANN FOR MULTIPLE CRITERIA REAL ESTATE PRICE PREDICTION",
+      "type": "Paper",
+      "url": "https://www.planningmalaysia.org/index.php/pmj/article/download/1005/701",
+      "level": 1
+    },
+    {
+      "title": "Application of Artificial Intelligence (AI) Approach to African Real Estate Market Analysis Opportunities and Challenges",
+      "type": "Paper",
+      "url": "https://www.isteams.net/_files/ugd/185b0a_f3c838061b3d409c948ff2ff3a956ffa.pdf",
+      "level": 1
+    },
+    {
+      "title": "Forecasting the Real Estate Housing Prices Using a Novel Deep Learning Machine Model",
+      "type": "Paper",
+      "url": "https://civilejournal.org/index.php/cej/article/download/3947/pdf",
+      "level": 1
+    },
+    {
+      "title": "The Importance of Digitization in Estimating Housing Fair Value with the Artificial Neural Networks Method: The Case of Yenimahalle/Ankara/Turkey",
+      "type": "Paper",
+      "url": "https://www.acapublishing.com/dosyalar/baski/BEN_2022_768.pdf",
+      "level": 1
+    },
+    {
+      "title": "QGIS Training Manual — QGIS Documentation documentation",
+      "type": "Docs",
+      "url": "https://docs.qgis.org/3.44/en/docs/training_manual/",
+      "level": 1
+    },
+    {
+      "title": "New Residential Sales",
+      "type": "Docs",
+      "url": "https://www.census.gov/construction/nrs/index.html",
+      "level": 1
+    },
+    {
+      "title": "FHFA House Price Index® | FHFA",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/data/hpi",
+      "level": 1
+    },
+    {
+      "title": "2. Module: Creating and Exploring a Basic Map — QGIS Documentation documentation",
+      "type": "Docs",
+      "url": "https://docs.qgis.org/3.44/en/docs/training_manual/basic_map/index.html",
+      "level": 1
+    },
+    {
+      "title": "5. Module: Creating Vector Data — QGIS Documentation documentation",
+      "type": "Docs",
+      "url": "https://docs.qgis.org/3.44/en/docs/training_manual/create_vector_data/index.html",
+      "level": 1
+    },
+    {
+      "title": "FHFA House Price Index® Datasets | FHFA",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/data/hpi/datasets",
+      "level": 1
+    },
+    {
+      "title": "3. Module: Classifying Vector Data — QGIS Documentation documentation",
+      "type": "Docs",
+      "url": "https://docs.qgis.org/3.44/en/docs/training_manual/vector_classification/index.html",
+      "level": 1
+    },
+    {
+      "title": "4. Module: Laying out the Maps — QGIS Documentation documentation",
+      "type": "Docs",
+      "url": "https://docs.qgis.org/3.44/en/docs/training_manual/map_composer/index.html",
+      "level": 1
+    },
+    {
+      "title": "6. Module: Vector Analysis — QGIS Documentation documentation",
+      "type": "Docs",
+      "url": "https://docs.qgis.org/3.44/en/docs/training_manual/vector_analysis/index.html",
+      "level": 1
+    },
+    {
+      "title": "7. Module: Rasters — QGIS Documentation documentation",
+      "type": "Docs",
+      "url": "https://docs.qgis.org/3.44/en/docs/training_manual/rasters/index.html",
+      "level": 1
+    },
+    {
+      "title": "FHFA House Price Index® | U.S. FEDERAL HOUSING",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/reports/house-price-index",
+      "level": 1
+    },
+    {
+      "title": "FHFA House Price Index® Frequently Asked Questions | FHFA",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/faqs/hpi",
+      "level": 1
+    },
+    {
+      "title": "House Price Indexes: HPI Technical Description | FHFA",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/research/papers/house-price-indexes-hpi-technical-description",
+      "level": 1
+    },
+    {
+      "title": "FHFA House Price Index® Focus Pieces | FHFA",
+      "type": "Docs",
+      "url": "https://www.fhfa.gov/data/hpi/focus-pieces",
+      "level": 1
+    },
+    {
+      "title": "Decision support system with a Telegram bot and machine learning methods for the real estate market",
+      "type": "Paper",
+      "url": "https://economics.psu.ru/index.php/econ/article/view/333",
+      "level": 1
+    },
+    {
+      "title": "Investigating the impact of property characteristics, cost of living, and environmental factors on rental prices in Baidoa’s climate-affected real estate market: a hybrid approach using hedonic regression and neural networks",
+      "type": "Paper",
+      "url": "https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2025.1511761/pdf",
+      "level": 1
+    },
+    {
+      "title": "Real Estate Market Forecasting for Enterprises in First-Tier Cities: Based on Explainable Machine Learning Models",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/systems/systems-13-00513/article_deploy/systems-13-00513-v2.pdf?version=1751007357",
+      "level": 1
+    },
+    {
+      "title": "Machine learning framework for evaluating energy performance certificate (EPC) effectiveness in real estate: A case study of Turin’s private residential market",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0301421524004270",
+      "level": 1
+    },
+    {
+      "title": "Machine Learning Insights: Exploring Key Factors Influencing Sale-to-List Ratio—Insights from SVM Classification and Recursive Feature Selection in the US Real Estate Market",
+      "type": "Paper",
+      "url": "https://mdpi-res.com/d_attachment/buildings/buildings-14-01471/article_deploy/buildings-14-01471.pdf?version=1716022830",
+      "level": 1
+    },
+    {
+      "title": "The role of neural network for estimating real estate prices value in post COVID-19: a case of the middle east market",
+      "type": "Paper",
+      "url": "https://ijece.iaescore.com/index.php/IJECE/article/download/30809/16730",
+      "level": 1
+    },
+    {
+      "title": "How To Backtest Properly With Claude Code (MUST WATCH)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lIMu8ysJW68",
+      "author": "AI Pathways"
+    },
+    {
+      "title": "Quantopian Pipeline Introduction",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BLJHuFGjBDg",
+      "author": "Quantopian"
+    },
+    {
+      "title": "Quantitative Investing Explained (How Quants Beat Wall Street)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QiD1cJTF6w0",
+      "author": "One Minute Finance"
+    },
+    {
+      "title": "Building an Options Intelligence Pipeline for Trading Edge",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2PTbdHmAxRE",
+      "author": "AthenticOne"
+    },
+    {
+      "title": "Raw vs Adjusted Prices: How Splits and Dividends Change a Backtest",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2vXEQmeVXoQ",
+      "author": "The Fintech Builder"
+    },
+    {
+      "title": "How to Build a Quant Trading System From End to End",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nl5NTZzKQaE",
+      "author": "One Minute Finance"
+    },
+    {
+      "title": "How to Trade Stocks Like a Quant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u4l5lny8r0g",
+      "author": "Quant Bro"
+    },
+    {
+      "title": "Building a Systematic Quantitative Pipeline: From Applied Math to Live Deployment (NSE 500)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z2G7dOs6Ydw",
+      "author": "Manoj Bhardwaj"
+    },
+    {
+      "title": "Zipline GitHub Explained: The Quantopian Backtesting Engine Still Used Today",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tbax2VcQUj4",
+      "author": "Alex Hitt"
+    },
+    {
+      "title": "Visualizing Strategy Metrics - Zipline Tutorial local backtesting and finance with Python p.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GJJzsfJUiB8",
+      "author": "sentdex"
+    },
+    {
+      "title": "How to Backtest a Trading Strategy in Python (Step-by-Step Quant Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=csbUw3boCyQ",
+      "author": "Code & Kapital"
+    },
+    {
+      "title": "Alex Zhong – How to Build Quant Trading Strategies From Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AkAgsOZfMlQ",
+      "author": "The Sophron Network"
+    },
+    {
+      "title": "Backtesting 101 | How to Validate a Trading Strategy Before Risking Money | Kotak Stockshaala",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QbviNU_73oM",
+      "author": "Kotak Stockshaala"
+    },
+    {
+      "title": "Inside Our Volatility Quant Lab: How a Pre-Open VIX Briefing Is Built",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1qvHTjmp3Bc",
+      "author": "Volatility Insights"
+    },
+    {
+      "title": "I Let AI Run My Backtests — Here's the Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_fu5Ie5Zai0",
+      "author": "The Systematic Trader"
+    },
+    {
+      "title": "The ONLY Correct Way to Build and Backtest Trading Strategies",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QVVeGFa-V0U",
+      "author": "Quant Trading Pro"
+    },
+    {
+      "title": "Quant research, in plain English | QuantLab Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XxpukqCwOJ0",
+      "author": "LimeX"
+    },
+    {
+      "title": "Financial Data Pipelines at Quantopian with James Meickle",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=81F8A6tHM30",
+      "author": "Quantopian"
+    },
+    {
+      "title": "Quant Finance with Python and Pandas | 50 Concepts you NEED to Know in 9 Minutes | [Getting Started]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b9RgHa1CnH4",
+      "author": "Daniel Boctor"
+    },
+    {
+      "title": "The 4 backtesting techniques behind WINNING strategies.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W722Ca8tS7g",
+      "author": "Unbiased Trading"
+    },
+    {
+      "title": "Training & Testing Models Over AAPL Data – Backtesting (Part - 6)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4_-_aKIdcb4",
+      "author": "Dhruv Parmar"
+    },
+    {
+      "title": "Lecture 36: From Backtest to Live Trading (The Quant Valley of Death)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xdr6dji_E_M",
+      "author": "One Minute Finance"
+    },
+    {
+      "title": "Inside Our Backtesting Pipeline | MT5 + Quant Analyzer + Myfxbook Verified",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CD8f8EW0Wqg",
+      "author": "Auvoria Prime, Inc."
+    },
+    {
+      "title": "Meta Muse for Quants: Build a Daily Research Brief and Options Prep Pipeline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZLHd1zi-tQE",
+      "author": "DeepQuant"
+    },
+    {
+      "title": "Quantitative Finance Explained: From Math Formula to Production System",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bl2rZyGLr6M",
+      "author": "The Fintech Builder"
+    },
+    {
+      "title": "How I Develop Trading Strategies | Permutation Tests and Trading Strategy Development with Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NLBXgSmRBgU",
+      "author": "neurotrader"
+    },
+    {
+      "title": "Graph Engineering + LangGraph + MCP: Building a Disciplined AI Quant System",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_ITRJtK8MNM",
+      "author": "Mason Cooper"
+    },
+    {
+      "title": "How to Get an Allocation: Writing an Algorithm for the Quantopian Investment Management Team",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bvUdDFpsZ3o",
+      "author": "Quantopian"
+    },
+    {
+      "title": "Quant Finance Project:Time-Varying Risk Estimation with GARCH| Time Series Modeling | Part 2(Python)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dgxc4dmC69I",
+      "author": "‘Quant’ify Your Career"
+    },
+    {
+      "title": "The Industrialization of Volatility Quant Strategies",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B4tJwZriwdY",
+      "author": "SOPHIE Daddy Quant Blog"
+    },
+    {
+      "title": "Invest Like a Quant | Monte Carlo Portfolio Simulation | Step-by-step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zA6GceGVohg",
+      "author": "Yoho"
+    },
+    {
+      "title": "Data Engineering for Quants: Building Clean Market Data",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2AcywNxyakw",
+      "author": "One Minute Finance"
+    },
+    {
+      "title": "AI-Native Quantitative Trading Architecture Explained: Bridging the Simulation-to-Reality Gap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-22ju7nfpyU",
+      "author": "Alex Hitt"
+    },
+    {
+      "title": "The Losing Trader to Profitable Quant Pipeline Nobody Talks About",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zL5ZDxm7h1c",
+      "author": "Moon Dev"
+    },
+    {
+      "title": "Credit Risk Backtesting Explained | Model Validation with Real Example | EP 8",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HsFqboIfYI4",
+      "author": "Analytics With Rajat"
+    },
+    {
+      "title": "142. Asset Pricing: Finite State Models - Intermediate Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/markov_asset.html",
+      "author": "QuantEcon",
+      "level": 3
+    },
+    {
+      "title": "5 The forecaster’s toolbox - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/tscv.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 3
+    },
+    {
+      "title": "9 ARIMA models - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/arima.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 3
+    },
+    {
+      "title": "Two Modifications of Mean-Variance Portfolio Theory",
+      "type": "Course",
+      "url": "https://python-advanced.quantecon.org/black_litterman.html",
+      "author": "Thomas J. Sargent and John Stachurski, QuantEcon",
+      "level": 4
+    },
+    {
+      "title": "Usage - VectorBT",
+      "type": "Docs",
+      "url": "https://vectorbt.dev/getting-started/usage/",
+      "author": "VectorBT",
+      "level": 2
+    },
+    {
+      "title": "Walk Forward Optimization - QuantConnect.com",
+      "type": "Docs",
+      "url": "https://www.quantconnect.com/docs/v2/writing-algorithms/optimization/walk-forward-optimization",
+      "author": "QuantConnect",
+      "level": 3
+    },
+    {
+      "title": "Getting Started - QuantConnect.com",
+      "type": "Docs",
+      "url": "https://www.quantconnect.com/docs/v2/writing-algorithms/key-concepts/getting-started",
+      "author": "QuantConnect",
+      "level": 2
+    },
+    {
+      "title": "12 Advanced forecasting methods - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/advanced.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 3
+    },
+    {
+      "title": "Quickstart Guide - Backtrader",
+      "type": "Docs",
+      "url": "https://backtrader.com/docu/quickstart/quickstart/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "Features - VectorBT",
+      "type": "Docs",
+      "url": "https://vectorbt.dev/getting-started/features/",
+      "author": "VectorBT",
+      "level": 2
+    },
+    {
+      "title": "Key Concepts - QuantConnect.com",
+      "type": "Docs",
+      "url": "https://www.quantconnect.com/docs/v2/writing-algorithms/reality-modeling/key-concepts",
+      "author": "QuantConnect",
+      "level": 3
+    },
+    {
+      "title": "7 Time series regression models - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/regression-intro.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 3
+    },
+    {
+      "title": "8  Exponential smoothing – Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/expsmooth.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 3
+    },
+    {
+      "title": "Bracket Orders",
+      "type": "Course",
+      "url": "https://www.backtrader.com/docu/order-creation-execution/bracket/bracket/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "69. Job Search V: Risk-Sensitive Preferences #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/mccall_risk.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "Orders - Creation/Execution - Backtrader",
+      "type": "Docs",
+      "url": "https://backtrader.com/docu/order-creation-execution/order-creation-execution/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "Key Concepts - QuantConnect.com",
+      "type": "Docs",
+      "url": "https://www.quantconnect.com/docs/v2/writing-algorithms/reality-modeling/slippage/key-concepts",
+      "author": "QuantConnect",
+      "level": 3
+    },
+    {
+      "title": "Optimization improvements",
+      "type": "Course",
+      "url": "https://www.backtrader.com/docu/optimization-improvements/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "OCO orders",
+      "type": "Course",
+      "url": "https://www.backtrader.com/docu/order-creation-execution/oco/oco/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "Futures and Spot Compensation",
+      "type": "Course",
+      "url": "https://www.backtrader.com/docu/order-creation-execution/futurespot/future-vs-spot/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "StopTrail(Limit)",
+      "type": "Course",
+      "url": "https://www.backtrader.com/docu/order-creation-execution/trail/stoptrail/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "75. Risk-Sensitive Inventory Management via Q-Learning #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/rs_inventory_q.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "143. Stochastic Consumption, Risk Aversion, and the Temporal Behavior of Asset Returns #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/hansen_singleton_1983.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "151. Affine Models of Asset Prices #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/affine_risk_prices.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "153. Long-term Risk: An Operator Approach #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/long_run_risk_operator.html",
+      "author": "QuantEcon",
+      "level": 2
+    }
+  ]
+}

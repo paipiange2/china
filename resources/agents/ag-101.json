@@ -1,0 +1,2362 @@
+{
+  "skill": "Agent Fundamentals & Tool Calling",
+  "resources": [
+    {
+      "title": "Anthropic Prompt Engineering Guide",
+      "type": "Docs",
+      "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "level": 1
+    },
+    {
+      "title": "Welcome to the Training Agents course · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/training-agents-course",
+      "level": 1
+    },
+    {
+      "title": "Agent Harness Engineering: Build an agent by wrapping an LLM with a harness",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/agent-harness-engineering",
+      "level": 1
+    },
+    {
+      "title": "Building Adaptive AI Agents",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/building-adaptive-ai-agents",
+      "level": 1
+    },
+    {
+      "title": "Evaluating and Improving Agentic Applications",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/evaluating-and-improving-agentic-applications",
+      "level": 1
+    },
+    {
+      "title": "How to Trace and Monitor AI Agents with LangSmith",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-trace-and-monitor-ai-agents-with-langsmith/",
+      "level": 1
+    },
+    {
+      "title": "How to Evaluate AI Agents with an LLM-as-a-Judge Harness in Python",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-evaluate-ai-agents-with-an-llm-as-a-judge-harness-in-python/",
+      "level": 1
+    },
+    {
+      "title": "How to Build & Sell AI Agents: Ultimate Beginner’s Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w0H1-b044KY",
+      "level": 1
+    },
+    {
+      "title": "Build an AI Agent From Scratch in Python - Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bTMPwUgLZf0",
+      "level": 1
+    },
+    {
+      "title": "Build Interactive Agents with Generative UI",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/build-interactive-agents-with-generative-ui",
+      "level": 1
+    },
+    {
+      "title": "Agent Memory: Building Memory-Aware Agents",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/agent-memory-building-memory-aware-agents",
+      "level": 1
+    },
+    {
+      "title": "AI Agents for Image and Video Generation",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/ai-agents-for-image-and-video-generation",
+      "level": 1
+    },
+    {
+      "title": "Adapting Web Applications for AI Agents",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/adapting-web-applications-for-ai-agents",
+      "level": 1
+    },
+    {
+      "title": "AI Prompting for Everyone",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/ai-prompting-for-everyone",
+      "level": 1
+    },
+    {
+      "title": "Spec-Driven Development with Coding Agents",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/spec-driven-development-with-coding-agents",
+      "level": 1
+    },
+    {
+      "title": "Agent Skills with Anthropic",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/agent-skills-with-anthropic",
+      "level": 1
+    },
+    {
+      "title": "Gemini CLI: Code & Create with an Open-Source Agent",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/gemini-cli-code-and-create-with-an-open-source-agent",
+      "level": 1
+    },
+    {
+      "title": "Deep Learning Specialization",
+      "type": "Course",
+      "url": "https://www.coursera.org/specializations/deep-learning",
+      "level": 1
+    },
+    {
+      "title": "AI Agents Fundamentals In 21 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qU3fmidNbJE",
+      "level": 1
+    },
+    {
+      "title": "Building Coding Agents with Tool Execution",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/building-coding-agents-with-tool-execution",
+      "level": 1
+    },
+    {
+      "title": "Building Code Agents with Hugging Face smolagents",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/building-code-agents-with-hugging-face-smolagents",
+      "level": 1
+    },
+    {
+      "title": "Build Apps with Windsurf’s AI Coding Agents",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/build-apps-with-windsurfs-ai-coding-agents",
+      "level": 1
+    },
+    {
+      "title": "LLM Evaluation: How To Encourage Reliable Outputs",
+      "type": "Article",
+      "url": "https://blog.n8n.io/llm-evaluation/",
+      "level": 1
+    },
+    {
+      "title": "Build reliable workflows with API idempotency",
+      "type": "Article",
+      "url": "https://blog.n8n.io/idempotency-api/",
+      "level": 1
+    },
+    {
+      "title": "A guide to API rate limiting for more reliable workflows",
+      "type": "Article",
+      "url": "https://blog.n8n.io/api-rate-limiting/",
+      "level": 1
+    },
+    {
+      "title": "LLM observability: What to instrument and how to act on it",
+      "type": "Article",
+      "url": "https://blog.n8n.io/llm-observability/",
+      "level": 1
+    },
+    {
+      "title": "How to monitor usage and performance of AI steps",
+      "type": "Article",
+      "url": "https://blog.n8n.io/how-to-monitor-usage-and-performance-of-ai-steps/",
+      "level": 1
+    },
+    {
+      "title": "How to evaluate the performance of AI agents?",
+      "type": "Article",
+      "url": "https://blog.n8n.io/how-to-evaluate-the-performance-of-ai-agents/",
+      "level": 1
+    },
+    {
+      "title": "Prompt Engineering Specialization (Vanderbilt)",
+      "type": "Course",
+      "url": "https://www.coursera.org/specializations/prompt-engineering",
+      "level": 1
+    },
+    {
+      "title": "Nvidia’s NeMo Agent Toolkit: Making Agents Reliable",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/nvidia-nat-making-agents-reliable",
+      "level": 1
+    },
+    {
+      "title": "Evaluating AI Agents",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/evaluating-ai-agents",
+      "level": 1
+    },
+    {
+      "title": "How can I make AI agents more reliable?",
+      "type": "Article",
+      "url": "https://blog.n8n.io/make-ai-agents-more-reliable-and-restrict-the-actions-they-can-take/",
+      "level": 1
+    },
+    {
+      "title": "Integration Testing: Types, Strategies, and Examples",
+      "type": "Article",
+      "url": "https://blog.n8n.io/integration-testing/",
+      "level": 1
+    },
+    {
+      "title": "Fault Tolerance: Promote Reliable AI Workflows",
+      "type": "Article",
+      "url": "https://blog.n8n.io/fault-tolerance/",
+      "level": 1
+    },
+    {
+      "title": "Deterministic AI: Patterns for Reliable Pipelines",
+      "type": "Article",
+      "url": "https://blog.n8n.io/deterministic-ai/",
+      "level": 1
+    },
+    {
+      "title": "Agent identity, reliable execution, and intent are only half-way solved",
+      "type": "Article",
+      "url": "https://blog.n8n.io/agent-identity-reliable-execution-and-intent-are-only-half-way-solved/",
+      "level": 1
+    },
+    {
+      "title": "ETL pipeline patterns for reliable workflow automation",
+      "type": "Article",
+      "url": "https://blog.n8n.io/etl-pipeline/",
+      "level": 1
+    },
+    {
+      "title": "Workflow versioning for reliable automation and maintenance",
+      "type": "Article",
+      "url": "https://blog.n8n.io/workflow-versioning/",
+      "level": 1
+    },
+    {
+      "title": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+      "level": 1
+    },
+    {
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+      "level": 1
+    },
+    {
+      "title": "Voice for AI Agents and Applications",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/voice-for-ai-agents-and-applications",
+      "level": 1
+    },
+    {
+      "title": "Loop Engineering with LangChain Deep Agents",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/loop-engineering-with-langchain-deep-agents",
+      "level": 1
+    },
+    {
+      "title": "What is Retrieval-Augmented Generation (RAG)?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+      "level": 1
+    },
+    {
+      "title": "Building Agentic RAG with LlamaIndex",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/short-courses/building-agentic-rag-with-llamaindex/",
+      "level": 1
+    },
+    {
+      "title": "Building Live Voice Agents with Google’s ADK",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/building-live-voice-agents-with-googles-adk",
+      "level": 1
+    },
+    {
+      "title": "Building AI Voice Agents for Production",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/building-ai-voice-agents-for-production",
+      "level": 1
+    },
+    {
+      "title": "LangChain Explained in 13 Minutes | QuickStart Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aywZrzNaKjs",
+      "level": 1
+    },
+    {
+      "title": "Is RAG Still Needed? Choosing the Best Approach for LLMs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UabBYexBD4k",
+      "level": 1
+    },
+    {
+      "title": "What is RAG ? | Completely Explained in 15 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ty8gcCKuwNI",
+      "level": 1
+    },
+    {
+      "title": "RAG Explained For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_HQ2H_0Ayy0",
+      "level": 1
+    },
+    {
+      "title": "LangChain Crash Course for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lG7Uxts9SXs",
+      "level": 1
+    },
+    {
+      "title": "LangChain Explained In 15 Minutes - A MUST Learn For Python Programmers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mrjq3lFz23s",
+      "level": 1
+    },
+    {
+      "title": "RAG Explained | All about RAG - Retrieval Augmented Generation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dDkynerzV-Q",
+      "level": 1
+    },
+    {
+      "title": "Build a multi-source knowledge base with routing - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/oss/python/langchain/multi-agent/router-knowledge-base",
+      "level": 1
+    },
+    {
+      "title": "Build a custom RAG agent with LangGraph - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/oss/python/langgraph/agentic-rag",
+      "level": 1
+    },
+    {
+      "title": "How to Build a RAG Q&A AI Agent for Your Documents Using LangChain v1",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/build-a-private-rag-qa-ai-agent-for-your-documents-using-langchain/",
+      "level": 1
+    },
+    {
+      "title": "Learn RAG & MCP Fundamentals",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/learn-rag-and-mcp-fundamentals/",
+      "level": 1
+    },
+    {
+      "title": "LLM knowledge graph vs. vector RAG: A practical guide",
+      "type": "Article",
+      "url": "https://blog.n8n.io/llm-knowledge-graph/",
+      "level": 1
+    },
+    {
+      "title": "Build multi-domain RAG systems with specialized knowledge bases",
+      "type": "Article",
+      "url": "https://blog.n8n.io/build-multi-domain-rag-systems-with-specialized-knowledge-bases/",
+      "level": 1
+    },
+    {
+      "title": "RAG system architecture: A production implementation guide",
+      "type": "Article",
+      "url": "https://blog.n8n.io/rag-system-architecture/",
+      "level": 1
+    },
+    {
+      "title": "AI agent memory: Types, storage, and retrieval guide",
+      "type": "Article",
+      "url": "https://blog.n8n.io/ai-agent-memory/",
+      "level": 1
+    },
+    {
+      "title": "Build a voice agent with LangChain - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/oss/python/langchain/voice-agent",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Production-Ready Voice Agent Architecture with WebRTC",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-production-ready-voice-agents/",
+      "level": 1
+    },
+    {
+      "title": "Build a verify page for connect links - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/agent-auth-verify-page",
+      "level": 1
+    },
+    {
+      "title": "How to collect user feedback for Agent Server runs - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/agent-server-feedback",
+      "level": 1
+    },
+    {
+      "title": "Build custom views for annotation queues - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/annotation-queue-custom-views",
+      "level": 1
+    },
+    {
+      "title": "How to audit evaluator scores - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/audit-evaluator-scores",
+      "level": 1
+    },
+    {
+      "title": "How to kick off background runs - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/background-run",
+      "level": 1
+    },
+    {
+      "title": "How to cancel a run - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/cancel-run",
+      "level": 1
+    },
+    {
+      "title": "How to define a code evaluator - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/code-evaluator-sdk",
+      "level": 1
+    },
+    {
+      "title": "How to compare experiment results - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/compare-experiment-results",
+      "level": 1
+    },
+    {
+      "title": "How to create a composite evaluator - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/composite-evaluators-sdk",
+      "level": 1
+    },
+    {
+      "title": "How to add TTLs to your application - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/configure-ttl",
+      "level": 1
+    },
+    {
+      "title": "How to improve your evaluator with few-shot examples - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/create-few-shot-evaluators",
+      "level": 1
+    },
+    {
+      "title": "How to use a custom checkpointer - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/custom-checkpointer",
+      "level": 1
+    },
+    {
+      "title": "How to customize the Dockerfile - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/custom-docker",
+      "level": 1
+    },
+    {
+      "title": "How to add custom lifespan events - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/custom-lifespan",
+      "level": 1
+    },
+    {
+      "title": "How to add custom server middleware - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/custom-middleware",
+      "level": 1
+    },
+    {
+      "title": "How to Build RAG From Scratch in 50 Lines of Python - Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f9uAG3AQGWM",
+      "level": 1
+    },
+    {
+      "title": "Multi-vector Image Retrieval",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/multi-vector-image-retrieval",
+      "level": 1
+    },
+    {
+      "title": "Retrieval Augmented Generation (RAG)",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/retrieval-augmented-generation",
+      "level": 1
+    },
+    {
+      "title": "Building RAG chatbot for movie recommendations with Qdrant and Open AI",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2440-building-rag-chatbot-for-movie-recommendations-with-qdrant-and-open-ai/",
+      "level": 1
+    },
+    {
+      "title": "Siri AI agent: Apple Shortcuts powered voice template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2436-siri-ai-agent-apple-shortcuts-powered-voice-template/",
+      "level": 1
+    },
+    {
+      "title": "Long-Term Agentic Memory With LangGraph",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/long-term-agentic-memory-with-langgraph",
+      "level": 1
+    },
+    {
+      "title": "Building Multimodal Search and RAG",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/building-multimodal-search-and-rag",
+      "level": 1
+    },
+    {
+      "title": "Voice tracing fundamentals - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/trace-voice-fundamentals",
+      "level": 1
+    },
+    {
+      "title": "How AI Receptionists Work: The Architecture Behind AI Phone Agents",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-ai-receptionists-work-the-architecture-behind-ai-phone-agents/",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Voice AI Agent Using Open-Source Tools",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-voice-ai-agent-using-open-source-tools/",
+      "level": 1
+    },
+    {
+      "title": "Grok Bot is in beta! here are 100 use cases ive seen so far: 1) book meetings by writing personalized outbound in your own gmail voice, then sending the notes for you 2) take a sales play that used to",
+      "type": "X",
+      "url": "https://x.com/ericzakariasson/status/2087258914060664902",
+      "level": 1
+    },
+    {
+      "title": "AI voice chat using webhook, Memory Manager, OpenAI, Google Gemini & ElevenLabs",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2405-ai-voice-chat-using-webhook-memory-manager-openai-google-gemini-and-elevenlabs/",
+      "level": 1
+    },
+    {
+      "title": "Angie, personal AI assistant with Telegram voice and text",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2462-angie-personal-ai-assistant-with-telegram-voice-and-text/",
+      "level": 1
+    },
+    {
+      "title": "Automate blog creation in brand voice with AI",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2648-automate-blog-creation-in-brand-voice-with-ai/",
+      "level": 1
+    },
+    {
+      "title": "AI voice chatbot with ElevenLabs & OpenAI for customer service and restaurants",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2846-ai-voice-chatbot-with-elevenlabs-and-openai-for-customer-service-and-restaurants/",
+      "level": 1
+    },
+    {
+      "title": "All-in-one Telegram/Baserow AI assistant 🤖🧠 Voice/Photo/Save notes/Long term mem",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2986-all-in-one-telegrambaserow-ai-assistant-voicephotosave-noteslong-term-mem/",
+      "level": 1
+    },
+    {
+      "title": "Generate AI videos from text with HeyGen and voice cloning.",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/3054-generate-ai-videos-from-text-with-heygen-and-voice-cloning/",
+      "level": 1
+    },
+    {
+      "title": "MFA multi-factor authentication (Voice call and Email) with ClickSend and SMTP",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/3142-mfa-multi-factor-authentication-voice-call-and-email-with-clicksend-and-smtp/",
+      "level": 1
+    },
+    {
+      "title": "Automated voice appointment reminders with Google Calendar GPT ElevenLabs Gmail",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/3194-automated-voice-appointment-reminders-with-google-calendar-gpt-elevenlabs-gmail/",
+      "level": 1
+    },
+    {
+      "title": "Vapi AI - Create AI Voice Agents in Minutes - Tutorial (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZmebRZOXV28",
+      "level": 1
+    },
+    {
+      "title": "I Built an AI Voice Agent That Never Misses a Call (No Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HGBMr1RQliY",
+      "level": 1
+    },
+    {
+      "title": "Retell AI Basics: Everything You Need to Start Building Voice Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D904X4VXXDA",
+      "level": 1
+    },
+    {
+      "title": "Retell AI Basics 2026: Everything You Need to Start Building Voice Agents (New & Improved)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GkkzXdKC950",
+      "level": 1
+    },
+    {
+      "title": "Master Retell AI in 2 Hours: Complete Voice AI Beginner's Guide for 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2lgS9jaR3m8",
+      "level": 1
+    },
+    {
+      "title": "Retell AI Tutorial - 2027 | How to Build a Voice AI Agent & Automate Calls | How to Use Retell AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kleB0BI2FY0",
+      "level": 1
+    },
+    {
+      "title": "AI Coding Workflows: From Cloud to Local",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/ai-coding-workflows-from-cloud-to-local",
+      "level": 1
+    },
+    {
+      "title": "Building AI Browser Agents",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/building-ai-browser-agents",
+      "level": 1
+    },
+    {
+      "title": "crewAI Crash Course For Beginners-How To Create Multi AI Agent For Complex Usecases",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UV81LAb3x2g",
+      "level": 1
+    },
+    {
+      "title": "How to Build and Deploy a Multi-Agent AI System with Python and Docker",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/build-and-deploy-multi-agent-ai-with-python-and-docker/",
+      "level": 1
+    },
+    {
+      "title": "Learn System Design for AI Agents: Build a Production-Ready Multi-Agent PR Reviewer",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/learn-system-design-for-ai-agents-build-a-production-ready-multi-agent-pr-reviewer/",
+      "level": 1
+    },
+    {
+      "title": "How to Build an Autonomous OSINT Agent in Python Using Claude's Tool Use API",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/build-autonomous-agent-in-python-using-claude/",
+      "level": 1
+    },
+    {
+      "title": "How to Build an AI Agent with Function Calling in Node.js Using Google Gemini",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-ai-agent-function-calling-nodejs-gemini/",
+      "level": 1
+    },
+    {
+      "title": "How to Make Your Coding Agent Check Its Work in the Browser",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-make-your-coding-agent-check-its-work-in-the-browser/",
+      "level": 1
+    },
+    {
+      "title": "How to Connect Your AI Coding Agent to a Browser on macOS",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-connect-your-ai-coding-agent-to-a-browser-on-macos/",
+      "level": 1
+    },
+    {
+      "title": "How to Build Production-Grade Agents with Pydantic AI",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/building-agents-with-pydantic-ai/",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Production-Ready AI Agent for $0/Month Using PHP, cPanel, and Gemini Flash",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-ai-agent-for-0-month-using-php-cpanel-and-gemini-flash/",
+      "level": 1
+    },
+    {
+      "title": "How to Trace Multi-Agent AI Swarms with Jaeger v2",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/multi-agent-ai-swarms-tracing/",
+      "level": 1
+    },
+    {
+      "title": "How to Apply GAN Architecture to Multi-Agent Code Generation",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-apply-gan-architecture-to-multi-agent-code-generation/",
+      "level": 1
+    },
+    {
+      "title": "Build multi-agent teams that remember every customer with Amazon Bedrock AgentCore",
+      "type": "Article",
+      "url": "https://blog.n8n.io/node-spotlight-amazon-bedrock-agentcore/",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Local SEO Audit Agent with Browser Use and Claude API",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-local-seo-audit-agent-with-browser-use-and-claude-api/",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Production-Safe Agent Loop: From Exit Conditions to Audit Trails",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-production-safe-agent-loop-from-exit-conditions-to-audit-trails/",
+      "level": 1
+    },
+    {
+      "title": "How to Use Bash & Python for Real DevOps Automation – Full Handbook with 5 Production Use Cases",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-use-bash-python-for-real-devops-automation-handbook-with-production-use-cases/",
+      "level": 1
+    },
+    {
+      "title": "How to Deploy Your Own 24x7 AI Agent using OpenClaw",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-deploy-your-own-24x7-ai-agent-using-openclaw/",
+      "level": 1
+    },
+    {
+      "title": "A guide to securing production AI",
+      "type": "Article",
+      "url": "https://blog.n8n.io/llm-guardrails/",
+      "level": 1
+    },
+    {
+      "title": "Self-hosted LLM vs. cloud APIs: How to route between them",
+      "type": "Article",
+      "url": "https://blog.n8n.io/self-hosted-llm/",
+      "level": 1
+    },
+    {
+      "title": "Browser Use: This New AI Agent Can Do Anything (Full AI Scraping Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zGkVKix_CRU",
+      "level": 1
+    },
+    {
+      "title": "Build with AI - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/guides/coding-tools/build-with-ai",
+      "level": 1
+    },
+    {
+      "title": "Build Your First Crew - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/guides/crews/first-crew",
+      "level": 1
+    },
+    {
+      "title": "Build Your First Flow - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/guides/flows/first-flow",
+      "level": 1
+    },
+    {
+      "title": "Strategic LLM Selection Guide - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/learn/llm-selection-guide",
+      "level": 1
+    },
+    {
+      "title": "Grok Bot and Cloud Agents: A Practical Guide to Building Your First App",
+      "type": "X",
+      "url": "https://x.com/silentguyy66/status/2119866692532674605",
+      "level": 1
+    },
+    {
+      "title": "Design, Develop, and Deploy Multi-Agent Systems with CrewAI",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/design-develop-and-deploy-multi-agent-systems-with-crewai",
+      "level": 1
+    },
+    {
+      "title": "Orchestrating Workflows for GenAI Applications",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/orchestrating-workflows-for-genai-applications",
+      "level": 1
+    },
+    {
+      "title": "Production AI Playbook: Introduction",
+      "type": "Article",
+      "url": "https://blog.n8n.io/production-ai-playbook-introduction/",
+      "level": 1
+    },
+    {
+      "title": "Introduction - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/introduction",
+      "level": 1
+    },
+    {
+      "title": "Agent Capabilities - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/concepts/agent-capabilities",
+      "level": 1
+    },
+    {
+      "title": "Agents - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/concepts/agents",
+      "level": 1
+    },
+    {
+      "title": "Artifacts - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/concepts/artifacts",
+      "level": 1
+    },
+    {
+      "title": "Checkpointing - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/concepts/checkpointing",
+      "level": 1
+    },
+    {
+      "title": "CLI - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/concepts/cli",
+      "level": 1
+    },
+    {
+      "title": "Collaboration - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/concepts/collaboration",
+      "level": 1
+    },
+    {
+      "title": "Crews - CrewAI",
+      "type": "Docs",
+      "url": "https://docs.crewai.com/edge/en/concepts/crews",
+      "level": 1
+    },
+    {
+      "title": "Scrape and summarize webpages with AI",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/1951-scrape-and-summarize-webpages-with-ai/",
+      "level": 1
+    },
+    {
+      "title": "AI agent that can scrape webpages",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2006-ai-agent-that-can-scrape-webpages/",
+      "level": 1
+    },
+    {
+      "title": "Monitor G2 competitors reviews [Google Sheets, ScrapingBee, Slack]",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2023-monitor-g2-competitors-reviews-google-sheets-scrapingbee-slack/",
+      "level": 1
+    },
+    {
+      "title": "Automated web scraping: email a CSV, save to Google Sheets & Microsoft Excel",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2275-automated-web-scraping-email-a-csv-save-to-google-sheets-and-microsoft-excel/",
+      "level": 1
+    },
+    {
+      "title": "Scrape every URL on the web without getting blocked by Anti-Bot technologies with Scrappey",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2299-scrape-every-url-on-the-web-without-getting-blocked-by-anti-bot-technologies-with-scrappey/",
+      "level": 1
+    },
+    {
+      "title": "Enrich company data from Google Sheet with OpenAI Agent and ScrapingBee",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2463-enrich-company-data-from-google-sheet-with-openai-agent-and-scrapingbee/",
+      "level": 1
+    },
+    {
+      "title": "AI powered web scraping with Jina, Google Sheets and OpenAI : the EASY way",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2552-ai-powered-web-scraping-with-jina-google-sheets-and-openai-the-easy-way/",
+      "level": 1
+    },
+    {
+      "title": "✨ Vision-based AI agent scraper - with Google Sheets, ScrapingBee, and Gemini",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2563-vision-based-ai-agent-scraper-with-google-sheets-scrapingbee-and-gemini/",
+      "level": 1
+    },
+    {
+      "title": "Scrape business emails from Google Maps without the use of any third party APIs",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2567-scrape-business-emails-from-google-maps-without-the-use-of-any-third-party-apis/",
+      "level": 1
+    },
+    {
+      "title": "Deduplicate scraping AI grants for eligibility using AI",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2619-deduplicate-scraping-ai-grants-for-eligibility-using-ai/",
+      "level": 1
+    },
+    {
+      "title": "Scrape ProductHunt using Google Gemini",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2698-scrape-producthunt-using-google-gemini/",
+      "level": 1
+    },
+    {
+      "title": "Scrape Trustpilot reviews with DeepSeek, analyze sentiment with OpenAI",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2792-scrape-trustpilot-reviews-with-deepseek-analyze-sentiment-with-openai/",
+      "level": 1
+    },
+    {
+      "title": "Scrape any web page into structured JSON data with ScrapeNinja and AI",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2812-scrape-any-web-page-into-structured-json-data-with-scrapeninja-and-ai/",
+      "level": 1
+    },
+    {
+      "title": "Scrape latest 20 TechCrunch articles",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2832-scrape-latest-20-techcrunch-articles/",
+      "level": 1
+    },
+    {
+      "title": "Scrape latest Github trending repositories",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2866-scrape-latest-github-trending-repositories/",
+      "level": 1
+    },
+    {
+      "title": "💡🌐 Essential multipage website scraper with Jina.ai",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/2957-essential-multipage-website-scraper-with-jinaai/",
+      "level": 1
+    },
+    {
+      "title": "Scrape Trustpilot reviews to Google Sheets + HelpfulCrowd compatible csv",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/3168-scrape-trustpilot-reviews-to-google-sheets-helpfulcrowd-compatible-csv/",
+      "level": 1
+    },
+    {
+      "title": "How to create your own Browser AI Agent using any LLM Model + Playwright + Browser-Use + Web-UI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AK9mRsXdr4w",
+      "level": 1
+    },
+    {
+      "title": "Practical Multi AI Agents and Advanced Use Cases with crewAI",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/practical-multi-ai-agents-and-advanced-use-cases-with-crewai",
+      "level": 1
+    },
+    {
+      "title": "AI Agentic Design Patterns with AutoGen",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/ai-agentic-design-patterns-with-autogen",
+      "level": 1
+    },
+    {
+      "title": "Multi AI Agent Systems with crewAI",
+      "type": "Course",
+      "url": "https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT for Everyone",
+      "type": "Course",
+      "url": "https://learnprompting.org/courses/chatgpt-for-everyone",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Prompt Engineering",
+      "type": "Course",
+      "url": "https://learnprompting.org/courses/introduction_to_prompt_engineering",
+      "level": 1
+    },
+    {
+      "title": "Advanced Prompt Engineering",
+      "type": "Course",
+      "url": "https://learnprompting.org/courses/advanced-prompt-engineering",
+      "level": 1
+    },
+    {
+      "title": "Introduction to Prompt Hacking",
+      "type": "Course",
+      "url": "https://learnprompting.org/courses/intro-to-prompt-hacking",
+      "level": 1
+    },
+    {
+      "title": "Advanced Prompt Hacking",
+      "type": "Course",
+      "url": "https://learnprompting.org/courses/advanced-prompt-hacking",
+      "level": 1
+    },
+    {
+      "title": "Define success criteria and build evaluations",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+      "level": 1
+    },
+    {
+      "title": "Streaming refusals",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals",
+      "level": 1
+    },
+    {
+      "title": "Inspect sessions and track usage",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/session-observability",
+      "level": 1
+    },
+    {
+      "title": "Reducing latency",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency",
+      "level": 1
+    },
+    {
+      "title": "Reduce hallucinations",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+      "level": 1
+    },
+    {
+      "title": "Increase output consistency",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/increase-consistency",
+      "level": 1
+    },
+    {
+      "title": "How tool use works",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: Build a tool-using agent",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent",
+      "level": 1
+    },
+    {
+      "title": "Build an async tool loop",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tool-loop",
+      "level": 1
+    },
+    {
+      "title": "Cloud environment setup",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/environments",
+      "level": 1
+    },
+    {
+      "title": "Multiagent orchestration",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration",
+      "level": 1
+    },
+    {
+      "title": "Thinking with tool use",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use",
+      "level": 1
+    },
+    {
+      "title": "Tool use with Claude",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "level": 1
+    },
+    {
+      "title": "Define tools",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools",
+      "level": 1
+    },
+    {
+      "title": "Handle tool calls",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+      "level": 1
+    },
+    {
+      "title": "Parallel tool use",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+      "level": 1
+    },
+    {
+      "title": "Tool runner (SDK)",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner",
+      "level": 1
+    },
+    {
+      "title": "Strict tool use",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
+      "level": 1
+    },
+    {
+      "title": "Server tools",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools",
+      "level": 1
+    },
+    {
+      "title": "Web search tool",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+      "level": 1
+    },
+    {
+      "title": "Web fetch tool",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool",
+      "level": 1
+    },
+    {
+      "title": "Code execution tool",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+      "level": 1
+    },
+    {
+      "title": "Advisor tool",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool",
+      "level": 1
+    },
+    {
+      "title": "Tool search tool",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool",
+      "level": 1
+    },
+    {
+      "title": "Bash tool",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool",
+      "level": 1
+    },
+    {
+      "title": "Text editor tool",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool",
+      "level": 1
+    },
+    {
+      "title": "Browser and computer use with the SDK toolsets",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk",
+      "level": 1
+    },
+    {
+      "title": "Computer use tool",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+      "level": 1
+    },
+    {
+      "title": "Troubleshooting tool use",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use",
+      "level": 1
+    },
+    {
+      "title": "Async tools",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools",
+      "level": 1
+    },
+    {
+      "title": "Browser use tool",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool",
+      "level": 1
+    },
+    {
+      "title": "Cloud sandbox reference",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/cloud-sandboxes-reference",
+      "level": 1
+    },
+    {
+      "title": "Self-hosted sandboxes",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes",
+      "level": 1
+    },
+    {
+      "title": "Monitor and troubleshoot self-hosted workers",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-operations",
+      "level": 1
+    },
+    {
+      "title": "Self-hosted worker reference",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-reference",
+      "level": 1
+    },
+    {
+      "title": "Self-hosted Claude Managed Agents",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted",
+      "level": 1
+    },
+    {
+      "title": "Get started with self-hosted Claude Managed Agents",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/quickstart",
+      "level": 1
+    },
+    {
+      "title": "Call the API on a self-hosted server",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/call-the-api",
+      "level": 1
+    },
+    {
+      "title": "Deploy on Kubernetes",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes",
+      "level": 1
+    },
+    {
+      "title": "Sandbox files and time limit in self-hosted Claude Managed Agents",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files",
+      "level": 1
+    },
+    {
+      "title": "Data and access in self-hosted Claude Managed Agents",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted-data-and-access",
+      "level": 1
+    },
+    {
+      "title": "Upgrade self-hosted Claude Managed Agents",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade",
+      "level": 1
+    },
+    {
+      "title": "Special cases for self-hosted upgrades",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases",
+      "level": 1
+    },
+    {
+      "title": "Web tools for self-hosted Claude Managed Agents",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools",
+      "level": 1
+    },
+    {
+      "title": "Building Effective Agents with LangGraph",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aHCDrAbH_go",
+      "author": "LangChain"
+    },
+    {
+      "title": "Building Multi-Agent AI: LangGraph vs. CrewAI vs. AutoGen (2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=prfkJdhBzJI",
+      "author": "PromptForges"
+    },
+    {
+      "title": "🔴 Build an Autonomous AI Agent with Javascript and LangGraph (tutorial for beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nNfi9H4mFFE",
+      "author": "notJust․dev"
+    },
+    {
+      "title": "LangGraph Complete Tutorial for Beginners: Build Stateful AI Agents in Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HlZwJJYufF0",
+      "author": "Yashpal Academy"
+    },
+    {
+      "title": "LangGraph Tutorial: Build Stateful AI Agents from Scratch | ReAct, Checkpointing & LangSmith",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oUFcrjXIFqI",
+      "author": "Learn AI with Saurav"
+    },
+    {
+      "title": "LangGraph Tutorial for Beginners: Your First Agent Graph",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ecqg4zH2iNk",
+      "author": "The AI Toolbox"
+    },
+    {
+      "title": "How to build MCP Client using LangGraph | Agentic AI using LangGraph | CampusX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yZGjVA4uDc4",
+      "author": "CampusX"
+    },
+    {
+      "title": "THE BEST Tool for AI Agent Workflows - LangGraph FULL Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w_HeP0A2MF8",
+      "author": "Cole Medin"
+    },
+    {
+      "title": "Build an Autonomous Data Analyst Agent with LangGraph (Python Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fTQvEbWKJ6g",
+      "author": "EasyML_Guide"
+    },
+    {
+      "title": "Building An AI Agent in NodeJS using LangChain & LangGraph",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qa02h-SVL5M",
+      "author": "Manoj Singh Negi"
+    },
+    {
+      "title": "How to Build AI Agent Tools & Routing | LangGraph Tutorial #2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ReLIsU-tUfM",
+      "author": "Stingularity Tech"
+    },
+    {
+      "title": "LangGraph Tutorial: Agents, Human Approval & Memory | Ep 14",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5pkzxNq26Kc",
+      "author": "Snehal K"
+    },
+    {
+      "title": "LangChain vs LangGraph Explained | AI Agents, Workflows & Python Tutorial (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ib3lsDLrG7Q",
+      "author": "AI Scientors"
+    },
+    {
+      "title": "LangGraph Tutorial for Beginners 🔥 Build AI Agents with Tools & Router (Part 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6FGV7ZndBwY",
+      "author": "learnwithperumal"
+    },
+    {
+      "title": "LangGraph Tutorial: Mastering State and Memory Management for AI Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jc8gSY3yYq0",
+      "author": "Analytics Vidhya"
+    },
+    {
+      "title": "LangGraph Tutorial in Python for Beginners: AI Agent with a Local Model (No API Key)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LR1wyf3dWWw",
+      "author": "UpSkilliT Studio"
+    },
+    {
+      "title": "Build a Multi-Agent AI System in Python — CrewAI + LangGraph Tutorial (Full Project)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pfqxBAaCOu4",
+      "author": "Simplified Dev Code Camp"
+    },
+    {
+      "title": "LangGraph Agents Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mEr-E-zqjvk",
+      "author": "AI by Kiran Nagargoje"
+    },
+    {
+      "title": "Python Advanced AI Agent Tutorial - LangGraph, LangChain, Firecrawl & More!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xekw62yQu14",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "LangGraph Crash Course - Agent Workflows in Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uWLJAtMOVT0",
+      "author": "NeuralNine"
+    },
+    {
+      "title": "AI Agent Tutorial From Scratch in 15 Minutes— LangChain + LangGraph + Ollama | No API Key Needed",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RPI8-ZyVhzU",
+      "author": "AI With Soumya"
+    },
+    {
+      "title": "LangGraph Tutorial for Beginners | Build a Weather AI Agent in Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dBKv3n99EcI",
+      "author": "Cloudsoft Solutions"
+    },
+    {
+      "title": "Tools in LangGraph | Agentic AI using LangGraph | CampusX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_UuUigoM9MA",
+      "author": "CampusX"
+    },
+    {
+      "title": "Building Intelligent Agents with Strands: A Hands-On Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TD2ihEBkdkY",
+      "author": "AWS Developers"
+    },
+    {
+      "title": "LangChain vs. LangGraph vs. Deep Agents: When to Use Each One",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ty8i2zl9q2c",
+      "author": "LangChain"
+    },
+    {
+      "title": "How to Build an Advanced AI Agent with Search (LangGraph, Python, Bright Data & More)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cUC-hyjpNxk",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "LangGraph Tutorial | LangGraph Tutorials For Beginners | LangGraph agents | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b6lpdm2xhFM",
+      "author": "Simplilearn"
+    },
+    {
+      "title": "How Uber Built AI Agents That Save 21,000 Developer Hours with LangGraph | LangChain Interrupt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bugs0dVcNI8",
+      "author": "LangChain"
+    },
+    {
+      "title": "LangGraph Tutorial: Build a Job Search AI Agent in Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DO6NaQHnhQQ",
+      "author": "GenAI with Sumeet Kharbanda"
+    },
+    {
+      "title": "How to Add Memory in LangGraph AI Agents | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=59GB3tW2Kns",
+      "author": "Code With Aarohi"
+    },
+    {
+      "title": "Build a Human-in-the-Loop AI Agent with LangGraph | Full LLM Coding Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kpY6hcqBvDc",
+      "author": "AmanAI Lab"
+    },
+    {
+      "title": "LangGraph Tutorial: Building Your First AI Agent Workflow with OpenAI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MXtqHa1UAlY",
+      "author": "Analytics Vidhya"
+    },
+    {
+      "title": "I Built an AI Research Agent with LangGraph | Python AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a881mdyiHnI",
+      "author": "AI with Naveed"
+    },
+    {
+      "title": "Building Agents And Multi Agents With LangGraph- Part 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E0fQWFNqGgg",
+      "author": "Krish Naik"
+    },
+    {
+      "title": "Agentic AI Tutorial for Beginners | Langgraph Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CnXdddeZ4tQ",
+      "author": "codebasics"
+    },
+    {
+      "title": "LangGraph Tutorial: Integrating External Tools and APIs into AI Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=io9oIBbmfIE",
+      "author": "Analytics Vidhya"
+    },
+    {
+      "title": "Build Your Own Personal AI Agent: Beginner's Guide (ChatGPT, n8n, LangGraph)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S_Pp6HepT_U",
+      "author": "Inference"
+    },
+    {
+      "title": "LangGraph StateGraph Tutorial | How AI Agents ACTUALLY Work (Theory) | 01/04 |",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PDNTYS6U5Ts",
+      "author": "honest pm iimbangalore"
+    },
+    {
+      "title": "Build Multi-Agent System with MCP on LangGraph | Advanced AI Agents Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OnG5E9WHbbs",
+      "author": "Pavithra’s Podcast"
+    },
+    {
+      "title": "Using MCP with LangGraph agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OX89LkTvNKQ",
+      "author": "LangChain"
+    },
+    {
+      "title": "Multi Agent Systems - a complete guide with hands-on using LangGraph | Agent Design Pattern",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RXOvZIn-oSA",
+      "author": "AI Bites"
+    },
+    {
+      "title": "LangGraph Tutorial: Build AI Agents & Real-World Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VF00kpIlAog",
+      "author": "Tech With Mala"
+    },
+    {
+      "title": "Parallel Workflows in LangGraph | Agentic AI using LangGraph | Video 6 | CampusX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O6ryuSpqdOw",
+      "author": "CampusX"
+    },
+    {
+      "title": "LangGraph Tutorial #3 | Build AI Agents with Tools | ToolNode, ReAct & LLM Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=29dF4CjBeIE",
+      "author": "santosh dataclass"
+    },
+    {
+      "title": "Agentic Framework LangGraph explained in 8 minutes | Beginners Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1Q_MDOWaljk",
+      "author": "W.W. AI Adventures"
+    },
+    {
+      "title": "Building a LangGraph ReAct Mini Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pEMhPBQMNjg",
+      "author": "Sam Witteveen"
+    },
+    {
+      "title": "LangChain Full Course for Beginners: Build AI Agents and a RAG Chatbot in Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ijaDepGBLJA",
+      "author": "Laxmi Kant | KGP Talkie"
+    },
+    {
+      "title": "Multi-Agent Systems Tutorial: LangGraph and CrewAI Workflow Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=plVTrkhqm_0",
+      "author": "BK'sTechStack"
+    },
+    {
+      "title": "Tutorials 2-Building Multi AI Agents Chatbots With External Tools With LangGraph",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b2iM9bPdAEs",
+      "author": "Krish Naik"
+    },
+    {
+      "title": "LangGraph Tutorial for Beginners: Build Your First AI Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UklCxmEvz2w",
+      "author": "DataCamp"
+    },
+    {
+      "title": "Agentic AI Frameworks Explained: Workflows, Multi-Agent, & Production",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZVPlLaehjLk",
+      "author": "IBM Technology"
+    },
+    {
+      "title": "Build ReAct AI Agents & Agentic Loops 🤖| LangGraph Tutorial #4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YD_zgHfwQhg",
+      "author": "Stingularity Tech"
+    },
+    {
+      "title": "Build Your First AI Agent 🤖 | Basics | LangGraph Tutorial #1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NV7m2lBKBFg",
+      "author": "Stingularity Tech"
+    },
+    {
+      "title": "LangChain Tutorial - Build an AI Agent with Tools | Chapter 10",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ux10qeAnP9A",
+      "author": "Ease With Data"
+    },
+    {
+      "title": "Agent development basics #1 | Tool calling | Agentflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IxfI2BLbs8Y",
+      "author": "Agentflow Academy"
+    },
+    {
+      "title": "Bland AI Basics: Everything You Need to Start Building Voice Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S5UwzzP_Qec",
+      "author": "Anthony Shoosh"
+    },
+    {
+      "title": "Building AI Agents in Pure Python - Beginner Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c9AnqCeyxbI",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "Pydantic AI Agent Fundamentals and Advanced Features - Part 6/17",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0ni5uLqkT4g",
+      "author": "TyrannoFlow"
+    },
+    {
+      "title": "Building AI Agent from Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vUYnRGotTbo",
+      "author": "Piyush Garg"
+    },
+    {
+      "title": "Orchestrating Complex AI Workflows with AI Agents & LLMs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OFq_CvRCpA0",
+      "author": "IBM Technology"
+    },
+    {
+      "title": "Python Essentials for AI Agents – Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UsfpzxZNsPo",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Data driven AI Engineering Fundamentals Course - 1# Agent Evals",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OP4i9aOwmR8",
+      "author": "Serj Smor"
+    },
+    {
+      "title": "05 – Agent Tool Basics | Empower Your Agents with Useful Tools",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q2OUCCy572w",
+      "author": "PolySynergy"
+    },
+    {
+      "title": "Agentic Fundamentals | TryHackMe Walkthrough: AI Agents Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dRFkRWWx3AA",
+      "author": "ad4m Academy"
+    },
+    {
+      "title": "Fundamentals of AI Agents: Deep Dive and Full Course on LLM Function Calling, Learn build Production",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DUE9FM9gqjk",
+      "author": "Full Stack AI LAB"
+    },
+    {
+      "title": "AI Agents Explained: Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x1ZDxlgBGfo",
+      "author": "Jordan McKinney"
+    },
+    {
+      "title": "Amazon Bedrock for Beginners – From First Prompt to AI Agent (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FAgmR9VV0GQ",
+      "author": "AWS Developers"
+    },
+    {
+      "title": "AI Fundamentals: Machine Learning to LLMs & AI Agents | AI Engineer Roadmap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CeVDVUQx4kY",
+      "author": "Tech With Mala"
+    },
+    {
+      "title": "LangChain Full Crash Course - AI Agents in Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J7j5tCB_y4w",
+      "author": "NeuralNine"
+    },
+    {
+      "title": "AI Agent Fundamentals: Models, Tools, Memory, Orchestration & ReAct (ADK) | Agentic Architect 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WSW6-BivPb4",
+      "author": "Gen AI Guru"
+    },
+    {
+      "title": "Complete Agentic AI Course - AI Agents, RAG, Embeddings, Architectures, Framework, VectorDB & Memory",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pn95eOlw5qk",
+      "author": "Tejas AI"
+    },
+    {
+      "title": "AI Agent Fundamentals",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GScUjc-A4yE",
+      "author": "codebasics"
+    },
+    {
+      "title": "Build a proactive agent workflow with Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eSP7PLTXNy8",
+      "author": "Claude"
+    },
+    {
+      "title": "Hermes Agent Fundamentals In 29 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5_N84t1rUU0",
+      "author": "Tina Huang"
+    },
+    {
+      "title": "Manus Agents Tutorial (2026): The Basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WGgAFne2dW4",
+      "author": "Tool Finder"
+    },
+    {
+      "title": "CLAUDE.md, AGENTS.md and SKILL.md Explained for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hCL0sWxWJKw",
+      "author": "AI School 101"
+    },
+    {
+      "title": "Before Learning LangGraph, Build This AI Agent First | AI Engineering Fundamentals",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YHrZGdzB-sU",
+      "author": "4Bsouth"
+    },
+    {
+      "title": "Agentic AI With Langgraph And MCP Crash Course-Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dIb-DujRNEo",
+      "author": "Krish Naik"
+    },
+    {
+      "title": "Agentic AI Crash Course using LangChain | LangChain Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D74el9mvNak",
+      "author": "codebasics"
+    },
+    {
+      "title": "OpenAI Agents SDK Tutorial: Build Multi-Agent Workflows with Handoffs & Guardrails (Python) | EP39",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FXfcjXpV6uw",
+      "author": "CodeToAGI"
+    },
+    {
+      "title": "Agent Harness explained in 8min..",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1a1VXDdIyrk",
+      "author": "Caleb Writes Code"
+    },
+    {
+      "title": "AI Tool Calling Fundamentals in Python | MCP & AI Agents Foundation | Day 11 of 100 Days of AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z81-ZS-BmhU",
+      "author": "SquareBrackets"
+    },
+    {
+      "title": "AI Agents For Beginners – OpenClaw Case Study",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AZDSpS5v57w",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Tool Calling Basics: How Agents Use JSON Functions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kjuXkhHB4Rk",
+      "author": "Zero to Builder: Cloud, AI & Blockchain"
+    },
+    {
+      "title": "From Zero to Your First AI Agent in 25 Minutes (No Coding)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EH5jx5qPabU",
+      "author": "Futurepedia"
+    },
+    {
+      "title": "LLM Fundamentals & Prompt Engineering for QA – EP39 Testing AI agents and tool calling",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lOqyk9jR30Q",
+      "author": "Test Factory"
+    },
+    {
+      "title": "OpenAI Function Calling - Full Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aqdWSYWC_LI",
+      "author": "Dave Ebbelaar"
+    },
+    {
+      "title": "MAGELLAN · MAGELLAN: Metacognitive predictions of learning progress guide autotelic LLM agents in large goal spaces",
+      "type": "Repo",
+      "url": "https://github.com/flowersteam/MAGELLAN",
+      "author": "flowersteam"
+    },
+    {
+      "title": "A Meal Planner & Grocery Shopping Agent in Typescript with HazelJS",
+      "type": "Article",
+      "url": "https://dev.to/nisa_fatima_bcd75fa085b76/a-meal-planner-grocery-shopping-agent-in-typescript-with-hazeljs-43b1",
+      "author": "Nisa Fatima"
+    },
+    {
+      "title": "Google ADK vs LangGraph — The Definitive Comparison for Agent Builders",
+      "type": "Article",
+      "url": "https://dev.to/daathwi/google-adk-vs-langgraph-the-definitive-comparison-for-agent-builders-jjm",
+      "author": "Daathwi Naagh"
+    },
+    {
+      "title": "I Let an AI Agent Run a SaaS Like a Solo Founder. It Made the Same Mistakes Humans Make.",
+      "type": "Article",
+      "url": "https://dev.to/ai_made_tools/i-let-an-ai-agent-run-a-saas-like-a-solo-founder-it-made-the-same-mistakes-humans-make-3b6l",
+      "author": "Joske Vermeulen"
+    },
+    {
+      "title": "Who Is the Agent Acting As? Why AI Agents Become Confused Deputies",
+      "type": "Article",
+      "url": "https://dev.to/dvaddi/who-is-the-agent-acting-as-why-ai-agents-become-confused-deputies-3ln5",
+      "author": "Dushyanth V"
+    },
+    {
+      "title": "Congrats to the Hermes Agent Challenge Winners!",
+      "type": "Article",
+      "url": "https://dev.to/saad_eqbal/congrats-to-the-hermes-agent-challenge-winners-48jn",
+      "author": "Saad Eqbal"
+    },
+    {
+      "title": "Six Cross-Cloud A2A Paths, One Benchmark: How AWS, Azure, and GCP Agents Actually Work Together",
+      "type": "Article",
+      "url": "https://dev.to/gde/six-cross-cloud-a2a-paths-one-benchmark-what-aws-azure-and-gcp-agents-actually-cost-each-other-13g0",
+      "author": "xbill"
+    },
+    {
+      "title": "AgentKit vs LangChain vs Direct HTTP — picking the right integration for paid agent APIs",
+      "type": "Article",
+      "url": "https://dev.to/quantoracle/agentkit-vs-langchain-vs-direct-http-picking-the-right-integration-for-paid-agent-apis-2582",
+      "author": "quantoracledev"
+    },
+    {
+      "title": "Is Your Claude Code Safe From Base64? Inside 2026 AI Agent Attacks",
+      "type": "Article",
+      "url": "https://dev.to/akari_iku/is-your-claude-code-safe-from-base64-inside-2026-ai-agent-attacks-13ab",
+      "author": "灯里/iku"
+    },
+    {
+      "title": "Stop Confusing LangChain, LangGraph, and Deep Agents: A Practical Playbook for Building Real AI Systems",
+      "type": "Article",
+      "url": "https://dev.to/optyxstack/stop-confusing-langchain-langgraph-and-deep-agents-a-practical-playbook-for-building-real-ai-4f52",
+      "author": "Daniel R. Foster"
+    },
+    {
+      "title": "Mix and Match: One Agent, Three Clouds, One Protocol",
+      "type": "Article",
+      "url": "https://dev.to/gde/mix-and-match-one-agent-three-clouds-one-protocol-4e5l",
+      "author": "xbill"
+    },
+    {
+      "title": "Context Engineering over Prompt Engineering: Architecting Codebases for AI Agents",
+      "type": "Article",
+      "url": "https://dev.to/debashish_ghosal/context-engineering-over-prompt-engineering-architecting-codebases-for-ai-agents-5a56",
+      "author": "Debashish Ghosal"
+    },
+    {
+      "title": "If an agent shops for you, who needs a marketplace?",
+      "type": "Article",
+      "url": "https://dev.to/richicodes/if-an-agent-shops-for-you-who-needs-a-marketplace-4ko3",
+      "author": "richi.codes"
+    },
+    {
+      "title": "One Contract, Multiple Enforcement Points for Safe AI Agent Execution",
+      "type": "Article",
+      "url": "https://dev.to/otaready/one-contract-multiple-enforcement-points-for-safe-ai-agent-execution-15o8",
+      "author": "Bobai Kaeto"
+    },
+    {
+      "title": "Why agents break where developers cope: API governance as agent readiness",
+      "type": "Article",
+      "url": "https://dev.to/ndreno/why-agents-break-where-developers-cope-api-governance-as-agent-readiness-1pop",
+      "author": "Nico"
+    },
+    {
+      "title": "Build a RAG agent with LangChain and Ollama",
+      "type": "Article",
+      "url": "https://dev.to/fortune-ndlovu/build-a-rag-agent-with-langchain-and-ollama-469n",
+      "author": "Fortune Ndlovu"
+    },
+    {
+      "title": "How to build a pitch deck triage agent with LangGraph and Nango",
+      "type": "Article",
+      "url": "https://dev.to/emmakodes_/how-to-build-a-pitch-deck-triage-agent-with-langgraph-and-nango-1c9d",
+      "author": "Emmanuel Onwuegbusi"
+    },
+    {
+      "title": "How to Add a Stateful Trust Boundary to a LangChain Agent with Omega Walls",
+      "type": "Article",
+      "url": "https://dev.to/anviren/how-to-add-a-stateful-trust-boundary-to-a-langchain-agent-with-omega-walls-29pa",
+      "author": "Anton Fedotov"
+    },
+    {
+      "title": "Why I Built OpenAgentFlow: Decoupling Multi-Agent Workflows from Framework Boilerplate",
+      "type": "Article",
+      "url": "https://dev.to/egyjs/why-i-built-openagentflow-decoupling-multi-agent-workflows-from-framework-boilerplate-450p",
+      "author": "AbdulRahman El-zahaby"
+    },
+    {
+      "title": "93% of my agent's tokens were context it had already seen",
+      "type": "Article",
+      "url": "https://dev.to/theagentloop/93-of-my-agents-tokens-were-context-it-had-already-seen-863",
+      "author": "The Agent Loop"
+    },
+    {
+      "title": "From Naive to Agentic: The Complete RAG Evolution in 21 Patterns",
+      "type": "Article",
+      "url": "https://dev.to/eagleeyethinker/from-naive-to-agentic-the-complete-rag-evolution-in-21-patterns-1b8c",
+      "author": "The Pragamatic Architect"
+    },
+    {
+      "title": "Build a Scalable Multi-Agent RAG System with A2A Protocol, Oracle AI Database and LangChain",
+      "type": "Article",
+      "url": "https://dev.to/oracledevs/build-a-scalable-multi-agent-rag-system-with-a2a-protocol-oracle-ai-database-and-langchain-19c6",
+      "author": "Wojtek Pluta"
+    },
+    {
+      "title": "How to use Fix MCP issue in LangSmith Agent Builder to Build Specialized Agents",
+      "type": "Article",
+      "url": "https://dev.to/composiodev/how-to-use-fix-mcp-issue-in-langsmith-agent-builder-to-build-specialised-agents-2ggj",
+      "author": "Developer Harsh"
+    },
+    {
+      "title": "Agentic Search vs RAG: A Tool Call or an Index You Own",
+      "type": "Article",
+      "url": "https://dev.to/smartgate/agentic-search-vs-rag-a-tool-call-or-an-index-you-own-ih4",
+      "author": "lizer yang"
+    },
+    {
+      "title": "We Gave an AI Agent a read_only Neon Role. Here Is What It Blocked",
+      "type": "Article",
+      "url": "https://dev.to/devopsdaily/we-gave-an-ai-agent-a-readonly-neon-role-here-is-what-it-blocked-o07",
+      "author": "DevOps Daily"
+    },
+    {
+      "title": "Why my agents talk over a signed message bus, not a chat log",
+      "type": "Article",
+      "url": "https://dev.to/andrew_demczuk_dbf104decc/why-my-agents-talk-over-a-signed-message-bus-not-a-chat-log-h1i",
+      "author": "Andrew Demczuk"
+    },
+    {
+      "title": "Why I Split One LangGraph Agent into Four Running in Parallel",
+      "type": "Article",
+      "url": "https://dev.to/rosen_hristov/why-i-split-one-langgraph-agent-into-four-running-in-parallel-2c65",
+      "author": "Rosen Hristov"
+    },
+    {
+      "title": "Your AI agent thinks its tasks were deleted: how to write tool errors for LLM agents",
+      "type": "Article",
+      "url": "https://dev.to/quantumbreakz/your-ai-agent-thinks-its-tasks-were-deleted-how-to-write-tool-errors-for-llm-agents-3e8j",
+      "author": "Ali Ahmed"
+    },
+    {
+      "title": "Neon Branch per AI Agent Task: 20 Parallel Agents, Measured",
+      "type": "Article",
+      "url": "https://dev.to/devopsdaily/neon-branch-per-ai-agent-task-20-parallel-agents-measured-2h8i",
+      "author": "DevOps Daily"
+    },
+    {
+      "title": "How to Build AI Agents That Actually Remember: Memory Architecture for Production LLM Apps",
+      "type": "Article",
+      "url": "https://dev.to/pockit_tools/how-to-build-ai-agents-that-actually-remember-memory-architecture-for-production-llm-apps-11fk",
+      "author": "HK Lee"
+    },
+    {
+      "title": "Set Up LangChain Deep Agents and Read Conversation History",
+      "type": "Article",
+      "url": "https://dev.to/networkandcode/set-up-langchain-deep-agents-and-read-conversation-history-282m",
+      "author": "Shakir"
+    },
+    {
+      "title": "Who's On Call for the AI Agent? A Production Runbook",
+      "type": "Article",
+      "url": "https://dev.to/devopsdaily/whos-on-call-for-the-ai-agent-a-production-runbook-715",
+      "author": "DevOps Daily"
+    },
+    {
+      "title": "LLM Security on Kubernetes: Why Standard K8s Security Controls Are Not Enough for AI Agents",
+      "type": "Article",
+      "url": "https://dev.to/thecybersidekick/llm-security-on-kubernetes-why-standard-k8s-security-controls-are-not-enough-for-ai-agents-3oeh",
+      "author": "The Cyber Sidekick"
+    },
+    {
+      "title": "Meta Muse vs ChatGPT Agent: Two Companies Built Two Very Different Cages for AI That Acts Like You",
+      "type": "Article",
+      "url": "https://dev.to/jamilxt/meta-muse-vs-chatgpt-agent-two-companies-built-two-very-different-cages-for-ai-that-acts-like-you-1gg8",
+      "author": "jamilxt"
+    },
+    {
+      "title": "Browsers shipped a security model for humans. Agents are asking us to keep using it.",
+      "type": "Article",
+      "url": "https://dev.to/arthurpro/browsers-shipped-a-security-model-for-humans-agents-are-asking-us-to-keep-using-it-2jl3",
+      "author": "Arthur"
+    },
+    {
+      "title": "Human-in-the-loop with LangSmith Managed Agents: review and approve actions before they run",
+      "type": "Article",
+      "url": "https://dev.to/abhirockzz/human-in-the-loop-with-langsmith-managed-agents-review-and-approve-actions-before-they-run-1j9l",
+      "author": "Abhishek Gupta"
+    },
+    {
+      "title": "Build a Clinical Trial AI Agent With MCP and Valyu",
+      "type": "Article",
+      "url": "https://dev.to/unicodeveloper/build-a-clinical-trial-ai-agent-with-mcp-and-valyu-9m8",
+      "author": "Prosper Otemuyiwa"
+    },
+    {
+      "title": "The Agent That Knows When Not to Act — Building NeuroScale Autopilot on Qwen Cloud",
+      "type": "Article",
+      "url": "https://dev.to/sodiqjimoh/the-agent-that-knows-when-not-to-act-building-neuroscale-autopilot-on-qwen-cloud-1lld",
+      "author": "Sodiq Jimoh"
+    },
+    {
+      "title": "Giving Deep Agents Postgres(Aurora) MCP Access",
+      "type": "Article",
+      "url": "https://dev.to/aws-builders/giving-deep-agents-postgresaurora-mcp-access-1em9",
+      "author": "Shakir"
+    },
+    {
+      "title": "Don't Hire a Smarter Intern. Build a Better Office. Why LLM agents need LangChain, LangGraph and LangSmith",
+      "type": "Article",
+      "url": "https://dev.to/christinewanjau/dont-hire-a-smarter-intern-build-a-better-office-why-llm-agents-need-langchain-langgraph-and-3om7",
+      "author": "ChristineWanjau"
+    },
+    {
+      "title": "Attractive Metadata Attack: Inducing LLM Agents to Invoke Malicious Tools",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/ee46288ab2aaf5c6e53aebebe719712c-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "DRIFT: Dynamic Rule-Based Defense with Injection Isolation for Securing LLM Agents",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/77f3b26c7907aa27b207df9b9d43f29a-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/patil25a.html",
+      "author": "Shishir G Patil"
+    },
+    {
+      "title": "Self-Generated In-Context Examples Improve LLM Agents for Sequential Decision-Making Tasks",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/5d1f02132ef51602adf07000ca5b6138-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "ContextAgent: Context-Aware Proactive LLM Agents with Open-world Sensory Perceptions",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/f4e5cd2079f5a6cf5176818add841531-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "GraphMaster: Automated Graph Synthesis via LLM Agents in Data-Limited Environments",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/95afdae06ae8d4ef6f82406ca5b4972d-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Code-Generated Graph Representations Using Multiple LLM Agents for Material Properties Prediction",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/huang25an.html",
+      "author": "Jiao Huang"
+    },
+    {
+      "title": "SEC-bench: Automated Benchmarking of LLM Agents on Real-World Software Security Tasks",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/a9168f1c54e5147027f1e8cf83e1a775-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Agentic Plan Caching: Test-Time Memory for Fast and Cost-Efficient LLM Agents",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/9549f7d06700f0966d5f938f1d11022a-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Nemotron-CORTEXA: Enhancing LLM Agents for Software Engineering Tasks via Improved Localization and Solution Diversity",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/sohrabizadeh25a.html",
+      "author": "Atefeh Sohrabizadeh"
+    },
+    {
+      "title": "WALL-E: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/5e772a13ccba5255331240dcd99aa38b-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Executable Code Actions Elicit Better LLM Agents",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/wang24h.html",
+      "author": "Xingyao Wang"
+    },
+    {
+      "title": "Language Agents with Reinforcement Learning for Strategic Play in the Werewolf Game",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/xu24ad.html",
+      "author": "Zelai Xu"
+    },
+    {
+      "title": "diff History for Neural Language Agents",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/piterbarg24a.html",
+      "author": "Ulyana Piterbarg"
+    },
+    {
+      "title": "AvaTaR: Optimizing LLM Agents for Tool Usage via Contrastive Reasoning",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/2db8ce969b000fe0b3fb172490c33ce8-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "GPTSwarm: Language Agents as Optimizable Graphs",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/zhuge24a.html",
+      "author": "Mingchen Zhuge"
+    },
+    {
+      "title": "AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/877b40688e330a0e2a3fc24084208dfa-Abstract-Datasets_and_Benchmarks_Track.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "AGILE: A Novel Reinforcement Learning Framework of LLM Agents",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/097c514162ea7126d40671d23e12f51b-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Reinforcing LLM Agents via Policy Optimization with Action Decomposition",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/bc09efb501c801ed92e181e26a885c2d-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "TravelPlanner: A Benchmark for Real-World Planning with Language Agents",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/xie24j.html",
+      "author": "Jian Xie"
+    },
+    {
+      "title": "Aligning LLM Agents by Learning Latent Preference from User Edits",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/f75744612447126da06767daecce1a84-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Agents - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/oss/python/langchain/agents",
+      "author": "LangChain",
+      "level": 2
+    },
+    {
+      "title": "ai-cookbook/agents/tool_call_openai_python/README.md at main · temporalio/ai-cookbook",
+      "type": "Article",
+      "url": "https://github.com/temporalio/ai-cookbook/blob/main/agents/tool_call_openai_python/README.md",
+      "author": "Temporal",
+      "level": 3
+    },
+    {
+      "title": "Build an agent with tool-calling superpowers 🦸 using smolagents · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/agents",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "How to quickly start with Semantic Kernel | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/semantic-kernel/get-started/quick-start-guide/",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "kajogo777/tutorial-agent-harness",
+      "type": "Repo",
+      "url": "https://github.com/kajogo777/tutorial-agent-harness",
+      "author": "George Fahmy",
+      "level": 2
+    },
+    {
+      "title": "python-openai-demos/function_calling_errors.py at main · Azure-Samples/python-openai-demos",
+      "type": "Repo",
+      "url": "https://github.com/Azure-Samples/python-openai-demos/blob/main/function_calling_errors.py",
+      "author": "Microsoft Azure Samples",
+      "level": 2
+    },
+    {
+      "title": "Writing effective tools for AI agents",
+      "type": "Article",
+      "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+      "author": "Anthropic Engineering",
+      "level": 3
+    },
+    {
+      "title": "Quickstart - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/quickstart",
+      "author": "LangChain",
+      "level": 2
+    },
+    {
+      "title": "Weather Agent | Pydantic AI Docs",
+      "type": "Repo",
+      "url": "https://ai.pydantic.dev/examples/weather-agent/",
+      "author": "Pydantic",
+      "level": 2
+    },
+    {
+      "title": "openai-agents-python/docs/testing.md at main · openai/openai-agents-python",
+      "type": "Course",
+      "url": "https://github.com/openai/openai-agents-python/blob/main/docs/testing.md",
+      "author": "OpenAI",
+      "level": 3
+    },
+    {
+      "title": "Thinking in the Graph API - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langgraph/thinking-in-langgraph",
+      "author": "LangChain",
+      "level": 3
+    },
+    {
+      "title": "Let’s Create Our First Agent Using smolagents · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/agents-course/unit1/tutorial",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Manual workflow · agents-cli",
+      "type": "Course",
+      "url": "https://google.github.io/agents-cli/guide/hands-on-tutorial/",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Unit testing | Pydantic AI Docs",
+      "type": "Course",
+      "url": "https://ai.pydantic.dev/testing/",
+      "author": "Pydantic",
+      "level": 2
+    },
+    {
+      "title": "Memory & context management with Claude | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/tool-use-memory-cookbook",
+      "author": "Anthropic",
+      "level": 3
+    },
+    {
+      "title": "Build a SQL assistant with on-demand skills - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/multi-agent/skills-sql-assistant",
+      "author": "LangChain",
+      "level": 3
+    },
+    {
+      "title": "Context Engineering - Short-Term Memory Management with Sessions",
+      "type": "Course",
+      "url": "https://developers.openai.com/cookbook/examples/agents_sdk/session_memory/readme/",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "openai-agents-python/docs/quickstart.md at main · openai/openai-agents-python · GitHub",
+      "type": "Course",
+      "url": "https://github.com/openai/openai-agents-python/blob/main/docs/quickstart.md",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "Programmatic tool calling (PTC) | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/tool-use-programmatic-tool-calling-ptc",
+      "author": "Anthropic",
+      "level": 3
+    },
+    {
+      "title": "Tool search with embeddings | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/tool-use-tool-search-with-embeddings",
+      "author": "Anthropic",
+      "level": 3
+    },
+    {
+      "title": "Encouraging parallel tool calls with a batch tool | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/tool-use-parallel-tools",
+      "author": "Anthropic",
+      "level": 2
+    },
+    {
+      "title": "Tool choice | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/tool-use-tool-choice",
+      "author": "Anthropic",
+      "level": 2
+    },
+    {
+      "title": "Note-saving tool with Pydantic and Anthropic tool use | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/tool-use-tool-use-with-pydantic",
+      "author": "Anthropic",
+      "level": 2
+    },
+    {
+      "title": "Creating a customer service agent with client-side tools | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/tool-use-customer-service-agent",
+      "author": "Anthropic",
+      "level": 2
+    },
+    {
+      "title": "Build a data analyst with the Agents API",
+      "type": "Course",
+      "url": "https://developers.openai.com/cookbook/examples/agents_api/apps/data_analyst/readme/",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "The one-liner research agent | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/claude-agent-sdk-00-the-one-liner-research-agent",
+      "author": "Anthropic",
+      "level": 2
+    },
+    {
+      "title": "The chief of staff agent | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/claude-agent-sdk-01-the-chief-of-staff-agent",
+      "author": "Anthropic",
+      "level": 2
+    },
+    {
+      "title": "Recover from timeouts and empty searches in an Agents SDK tool",
+      "type": "Course",
+      "url": "https://developers.openai.com/cookbook/examples/agents_sdk/tool_recovery/readme/",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "Orchestrate subagents at scale with dynamic workflows | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/claude-agent-sdk-08-dynamic-workflows",
+      "author": "Anthropic",
+      "level": 3
+    }
+  ]
+}

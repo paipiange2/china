@@ -1,0 +1,5270 @@
+{
+  "skill": "Phone & On-Device Mobile AI",
+  "resources": [
+    {
+      "title": "Core AI | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/coreai",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "Core ML | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/coreml",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "BNNS | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/accelerate/bnns-library",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "Vision | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/vision",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "Classifiers",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/classifiers.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Comparing ML Programs and Neural Networks",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/comparing-ml-programs-and-neural-networks.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "browserytools",
+      "type": "Repo",
+      "url": "https://github.com/aghyad97/browserytools",
+      "level": 1,
+      "author": "aghyad97"
+    },
+    {
+      "title": "[paper",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1712.01670",
+      "level": 1
+    },
+    {
+      "title": "Create ML | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/createml",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "Sound Analysis | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/soundanalysis",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "MLModel | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/coreml/mlmodel",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "MLState | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/coreml/mlstate",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "Natural Language | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/naturallanguage",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "MLModelAsset | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/coreml/mlmodelasset",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "MLFeatureValue | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/coreml/mlfeaturevalue",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "MLTensorScalar | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/coreml/mltensorscalar",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "MLBatchProvider | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/coreml/mlbatchprovider",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "MLComputePolicy | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/coreml/mlcomputepolicy",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "Extract insights from visual data on Azure - Training",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/training/paths/insight-visual-data/",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Develop .NET apps with AI features - .NET",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dotnet/ai/overview",
+      "level": 1,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Create and configure sensitivity labels with Microsoft Purview - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/m365-compliance-information-protect-information/",
+      "level": 1
+    },
+    {
+      "title": "Implement endpoint data loss prevention (DLP) with Microsoft Purview - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/purview-implement-endpoint-dlp/",
+      "level": 1
+    },
+    {
+      "title": "Cadence Xtensa Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends-cadence.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Backends",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Cadence Xtensa Backend (Legacy / Outdated)",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/archive/backends-cadence-legacy.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Advanced",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/advanced-topics-section.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "MediaTek Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends-mediatek.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Qualcomm AI Engine Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends-qualcomm.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "CMSIS-Pack Integration",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-cortex-m/arm-cortex-m-cmsis-pack.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Arm Cortex-M Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-cortex-m/arm-cortex-m-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "PyTorch operator support for the Ethos-U55 backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-ethos-u/U55_op_support.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "PyTorch operator support for the Ethos-U85 backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-ethos-u/U85_op_support.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Arm Ethos-U Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-ethos-u/arm-ethos-u-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Arm Ethos-U Troubleshooting",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-ethos-u/arm-ethos-u-troubleshooting.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Quantization",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-ethos-u/arm-ethos-u-quantization.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "PyTorch operator support for the VGF backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-vgf/VGF_op_support.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Partitioner API",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-vgf/arm-vgf-partitioner.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Arm VGF Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-vgf/arm-vgf-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Getting Started Tutorial",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-ethos-u/tutorials/ethos-u-getting-started.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Arm VGF Troubleshooting",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-vgf/arm-vgf-troubleshooting.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Dynamic W8A8 Quantization with the Arm VGF Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-vgf/tutorials/vgf-dynamic-w8a8-quantization.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Choose and verify operator placement with VGF and Vulkan",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-vgf/tutorials/vgf-vulkan-operator-placement.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "VGF neural accelerator statistics in ETDump",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-vgf/vgf-neural-statistics.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Op Support",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/coreai/coreai-op-support.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Core AI Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/coreai/coreai-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Runtime Options and Cache",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/coreai/coreai-runtime.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Troubleshooting",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/coreai/coreai-troubleshooting.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Core ML Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/coreml/coreml-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Espressif ESP-NN Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/espressif/espressif-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Espressif Architecture and Internals",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/espressif/espressif-arch-internals.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Espressif Quantization",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/espressif/espressif-quantization.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Espressif Troubleshooting",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/espressif/espressif-troubleshooting.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Lower and Run a Model on the ESP32-S3",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/espressif/tutorials/espressif-basic-tutorial.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "MLX Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/mlx/mlx-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "NXP eIQ Dim Order Support",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/nxp/nxp-dim-order.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "CUDA Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/cuda/cuda-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "NXP eIQ Neutron Kernel Selective Kernel Registration",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/nxp/nxp-kernel-selection.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Using the MCUXpresso Example",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/nxp/nxp-mcuxpresso-example.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "NXP eIQ Profiling Support",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/nxp/nxp-profiling.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "NXP eIQ Neutron Quantization",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/nxp/nxp-quantization.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "NXP eIQ Neutron Sequencer Mode",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/nxp/nxp-sequencer.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Getting started with eIQ Neutron NPU ExecuTorch backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/nxp/tutorials/nxp-basic-tutorial.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Backend Template",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/template/backend-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Samsung Exynos Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/samsung/samsung-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "NXP eIQ Neutron Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/nxp/nxp-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "{BACKEND_NAME} Quantization",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/template/backend-quantization.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Preparing a Model for {BACKEND_NAME}",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/template/tutorials/backend-basic-tutorial.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "TensorRT Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/tensorrt/tensorrt-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Vulkan Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/vulkan/vulkan-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Architecture and Internals",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/xnnpack/xnnpack-arch-internals.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "WebGPU Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/webgpu/webgpu-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Operator Support",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/webgpu/webgpu-op-support.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "XNNPACK Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/xnnpack/xnnpack-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "OpenVINO Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/build-run-openvino.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "ExecuTorch deployment on Arm Cortex-M with Keil Studio",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/cortex-m-deployment.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Bundled Program -- a Tool for ExecuTorch Model Validation",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/bundled-io.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Delegate Debugging",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/delegate-debugging.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Embedded Systems",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/embedded-section.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Prerequisite | ETDump - ExecuTorch Dump",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/etdump.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Introduction to the ExecuTorch Developer Tools",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/devtools-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Developer Tools Usage Tutorials",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/devtools-tutorial.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Managing Tensor Memory in C++",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/extension-tensor.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Getting Started with ExecuTorch",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/getting-started.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Welcome to the ExecuTorch Documentation",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/index.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "ExecuTorch Native",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/native-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Memory Planning Inspection in ExecuTorch",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/memory-planning-inspection.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Debugging Models in ExecuTorch",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/model-debugging.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Quick Start",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/quick-start-section.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Beginner Pathway",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/pathway-beginner.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Advanced Pathway",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/pathway-advanced.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "New Contributor Guide",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/new-contributor-guide.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Profiling Models in ExecuTorch",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/runtime-profiling.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "`.ptd` file format",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/ptd-file-format.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "ExecuTorch on Raspberry Pi",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/raspberry_pi_llama_tutorial.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "RFC: Model naming consistency in `LlmConfig`",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/rfc_llm_config_modeltype.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Pico2: A simple MNIST Tutorial",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/pico2_tutorial.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Quick Start Pathway",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/pathway-quickstart.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Success Stories",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/success-stories.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Find Your Path",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/user-pathways.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Using Complex QAT Flows with Recipe-Based Lowering",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/using-complex-qat-flows-with-recipe-based-lowering.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Working with Computer Vision Models",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/working-with-cv-models.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Visualize a Model using ModelExplorer",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/visualize.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Zephyr: MobileNetV2 with Ethos-U NPU (Corstone FVP & Alif E8)",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/zephyr_alif_tutorial.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "New Conversion Options",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/new-conversion-options.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Converting a TensorFlow 1 DeepSpeech Model",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/convert-a-tensorflow-1-deepspeech-model.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Converting a torchvision Model from PyTorch",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/convert-a-torchvision-model-from-pytorch.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Converting a TensorFlow 1 Image Classifier",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/convert-a-tensorflow-1-image-classifier.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Examples",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/coremltools-examples.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Flexible Input Shapes",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/flexible-inputs.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Custom Operators",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/custom-operators.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Composite Operators",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/composite-operators.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Graph Passes",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/graph-passes-intro.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Installing Core ML Tools",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/installing-coremltools.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Getting Started",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/introductory-quickstart.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Image Input and Output",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/image-inputs.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Converting TensorFlow 2 BERT Transformer Models",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/convert-tensorflow-2-bert-transformer-models.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Convert Models to ML Programs",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/convert-to-ml-program.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Convert Models to Neural Networks",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/convert-to-neural-network.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Model Prediction",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/model-prediction.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Core ML Tools FAQs",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/faqs.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Converting a PyTorch Segmentation Model",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/convert-a-pytorch-segmentation-model.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Combining compression types on an mlpackage",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-joint-compression.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "PyTorch Conversion Workflow",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/convert-pytorch-workflow.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Debugging And Performance Utilities",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/mlmodel-debugging-perf-utilities.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "MLModel Overview",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/mlmodel.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Model Input and Output Types",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/model-input-and-output-types.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Model Exporting",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/model-exporting.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Model Scripting",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/model-scripting.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Post-Training Pruning",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-pruning-algos.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Model Tracing",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/model-tracing.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Multifunction Models",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/multifunction-models.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "New Features",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/new-features.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Working with Core ML Models",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-quantization-api.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Load and Convert Model Workflow",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/load-and-convert-model.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "How to Compress",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-overview.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Software Availability of Optimizations",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-whats-new.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Post-training data-free compression",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-workflow.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Palettizing CoreML Model",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-stable-diffusion.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "What Is Core ML Tools?",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/overview-coremltools.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "API Overview",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-pruning-api.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Performance Benchmarks",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-pruning-perf.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "TensorFlow 2 Workflow",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/tensorflow-2.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Quantization Algorithms",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-quantization-algos.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Specify pass pipeline",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-conversion.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Nearest Neighbor Classifier",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/updatable-nearest-neighbor-classifier.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Neural Network Classifier",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/updatable-neural-network-classifier-on-mnist-dataset.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Xcode Model Preview Types",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/xcode-model-preview-types.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "MLModel Utilities",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/mlmodel-utilities.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Compressing Neural Network Weights",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/quantization-neural-network.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Scikit-learn",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/sci-kit-learn-conversion.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Stateful Models",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/stateful-models.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Source and Conversion Formats",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/target-conversion-formats.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "TensorFlow 1 Workflow",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/tensorflow-1-workflow.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Typed Execution",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/typed-execution.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Quantization Overview",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-quantization-overview.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Typed Execution Workflow Example",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/typed-execution-example.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Scenario 1 : Minimizing model size",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-resnet.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Person Detection Training",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/examples/person_detection/training_a_model.md",
+      "level": 1,
+      "author": "tensorflow"
+    },
+    {
+      "title": "Palettizing a Core ML model",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-palettization-api.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Palettization Overview",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/opt-palettization-overview.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "TFLite for Microcontrollers Benchmarks",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/benchmarks/README.md",
+      "level": 1,
+      "author": "tensorflow"
+    },
+    {
+      "title": "Generic Cortex-Mx customizations",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/cortex_m_generic/README.md",
+      "level": 1,
+      "author": "tensorflow"
+    },
+    {
+      "title": "Running a fixed virtual platform based on Arm(R) Corstone(TM)-300 software",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/cortex_m_corstone_300/README.md",
+      "level": 1,
+      "author": "tensorflow"
+    },
+    {
+      "title": "DTLN example",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/examples/dtln/README.md",
+      "level": 1,
+      "author": "tensorflow"
+    },
+    {
+      "title": "Hello World Example",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/examples/hello_world/README.md",
+      "level": 1,
+      "author": "tensorflow"
+    },
+    {
+      "title": "TFLM Code Size FAQ",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/examples/memory_footprint/README.md",
+      "level": 1,
+      "author": "tensorflow"
+    },
+    {
+      "title": "Person detection example",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/examples/person_detection/README.md",
+      "level": 1,
+      "author": "tensorflow"
+    },
+    {
+      "title": "Pipeline Classifier",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/updatable-tiny-drawing-classifier-pipeline-model.md",
+      "level": 1,
+      "author": "apple"
+    },
+    {
+      "title": "Third-Party Dependency Management for Backend Delegates",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backend-delegates-dependencies.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Integrating a Backend Delegate into ExecuTorch",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backend-delegates-integration.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Building and Running ExecuTorch on Xtensa HiFi4 DSP",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/build-run-xtensa.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Building and Running ExecuTorch with Qualcomm AI Engine Direct Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/build-run-qualcomm-ai-engine-direct-backend.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Backend Dialect",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/compiler-backend-dialect.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Custom Compiler Passes and Partitioners",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/compiler-custom-compiler-passes.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Backend and Delegate",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/compiler-delegate-and-partitioner.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Memory Planning",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/compiler-memory-planning.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Integrating and Running ExecuTorch on Apple Platforms",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/apple-runtime.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Building and Running ExecuTorch with Core ML Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/build-run-coreml.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Building and Running ExecuTorch with ARM Ethos-U Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/executorch-arm-delegate-tutorial.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Setting Up ExecuTorch",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/getting-started-setup.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "How ExecuTorch Works",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/intro-how-it-works.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "High-level Architecture and Components of ExecuTorch",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/getting-started-architecture.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "ExecuTorch Overview",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/intro-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "ExecuTorch Concepts",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/concepts.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Kernel Registration",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/kernel-library-custom-aten-kernel.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Overview of ExecuTorch’s Kernel Libraries",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/kernel-library-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Lowering a Model as a Delegate",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/examples-end-to-end-to-lower-model-to-delegate.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "ExecuTorch XNNPACK delegate",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/native-delegates-executorch-xnnpack-delegate.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Portable C++ Programming",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/portable-cpp-programming.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "`.pte` file format",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/pte-file-format.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Definition of the Core ATen Operator Set",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/ir-ops-set-definition.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Building with CMake",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/runtime-build-and-cross-compilation.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Debug Backend Delegate",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/debug-backend-delegate.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Kernel Library Selective Build",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/kernel-library-selective-build.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "SDK Delegate Integration",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/sdk-delegate-integration.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Markdown in Sphinx Tips and Tricks",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/markdown-sphinx-tips-tricks.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Running an ExecuTorch Model Using the Module Extension in C++",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/extension-module.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Running an ExecuTorch Model in C++ Tutorial",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/running-a-model-cpp-tutorial.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "ExecuTorch Runtime Overview",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/runtime-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Runtime Platform Abstraction Layer (PAL)",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/runtime-platform-abstraction-layer.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Introduction to the ExecuTorch SDK",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/sdk-overview.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Building and Running ExecuTorch with XNNPACK Backend",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/tutorial-xnnpack-delegate-lowering.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Export IR Specification",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/ir-exir.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Sample PyTorch Model",
+      "type": "Docs",
+      "url": "https://github.com/google-ai-edge/ai-edge-torch/blob/HEAD/docs/pytorch_converter/getting_started.ipynb",
+      "level": 1,
+      "author": "google-ai-edge"
+    },
+    {
+      "title": "Using ExecuTorch with C++",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/using-executorch-cpp.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "ExecuTorch Tribal Knowledge Base",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/.claude/skills/executorch-kb/SKILL.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Model Export and Lowering",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/using-executorch-export.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Building from Source",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/using-executorch-building-from-source.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/using-executorch-faqs.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Profiling and Debugging",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/using-executorch-troubleshooting.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "hello_executorch",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/examples/espressif/idf_component_template/examples/hello_executorch/README.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Runtime Integration",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/using-executorch-runtime-integration.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "ExecuTorch Zephyr Samples",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/zephyr/samples/hello-executorch/README.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Using ExecuTorch on iOS",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/using-executorch-ios.md",
+      "level": 1,
+      "author": "pytorch"
+    },
+    {
+      "title": "Using Stable Diffusion with Core ML on Apple Silicon",
+      "type": "Article",
+      "url": "https://huggingface.co/blog/diffusers-coreml",
+      "level": 1,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac",
+      "type": "Article",
+      "url": "https://huggingface.co/blog/fast-diffusers-coreml",
+      "level": 1,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Foundation Models | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Generable | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/generable",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "DynamicInstructions | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/dynamicinstructions",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Google for Developers | Build with Gemini",
+      "type": "Docs",
+      "url": "https://developers.google.com",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Google Developer Experts - Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/community/experts",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Explore Accelerator Programs - Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/community/accelerators",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Speech | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "AnalyzerInput | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/analyzerinput",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "AnalysisContext | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/analysiscontext",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Tool | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/tool",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Prompt | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/prompt",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Foundation Models updates | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/updates/foundationmodels",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Transcripts | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/transcripts",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Instructions | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/instructions",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "LanguageModel | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/languagemodel",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "ImageReference | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/imagereference",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "GeneratedContent | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/generatedcontent",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "GenerationSchema | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/generationschema",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "GenerationOptions | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/generationoptions",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "LanguageModelError | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/foundationmodels/languagemodelerror",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "ML Kit | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "ML Kit Android Reference | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/reference/android",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Speech updates | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/updates/speech",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "SpeechModels | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/speechmodels",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "SpeechModule | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/speechmodule",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "SpeechAnalyzer | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/speechanalyzer",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "SpeechDetector | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/speechdetector",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "SpeechTranscriber | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/speechtranscriber",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "SpeechModuleResult | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/speechmoduleresult",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "DictationTranscriber | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/dictationtranscriber",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "SFSpeechLanguageModel | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/sfspeechlanguagemodel",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "AnalyzerInputConverter | Apple Developer Documentation",
+      "type": "Docs",
+      "url": "https://developer.apple.com/documentation/speech/analyzerinputconverter",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Manage your education devices with Microsoft 365",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/paths/m365-manage-education-devices/",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Understand the Business Impact of Copilot+ PCs - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/business-impact-copilot-pc/",
+      "level": 2
+    },
+    {
+      "title": "Secure On-Device AI with Copilot+ PCs - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/powerful-security-designed-for-ai/",
+      "level": 2
+    },
+    {
+      "title": "Explore on-device AI and NPU capabilities in Copilot+ PCs - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/copilot-pc-overview/",
+      "level": 2
+    },
+    {
+      "title": "Deploy and enroll your education devices - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/education-deploy-devices/",
+      "level": 2
+    },
+    {
+      "title": "How Copilot+ PCs Support Modern Business Users - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/copilot-pc-business-users/",
+      "level": 2
+    },
+    {
+      "title": "Get Started Using Foundry On Windows: AI Dev Gallery (preview) - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/ai-dev-gallery/",
+      "level": 2
+    },
+    {
+      "title": "Exporting Llama 3.2 1B/3B Instruct to ExecuTorch Vulkan and running on device",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/vulkan/tutorials/etvk-llama-tutorial.md",
+      "level": 2,
+      "author": "pytorch"
+    },
+    {
+      "title": "Executing and profiling an ExecuTorch Vulkan model on device",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/vulkan/tutorials/etvk-profiling-tutorial.md",
+      "level": 2,
+      "author": "pytorch"
+    },
+    {
+      "title": "Run Llama 3 3B Instruct on Android (with Qualcomm AI Engine Direct Backend)",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/llm/build-run-llama3-qualcomm-ai-engine-direct-backend.md",
+      "level": 2,
+      "author": "pytorch"
+    },
+    {
+      "title": "Converting a Natural Language Processing Model",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/convert-nlp-model.md",
+      "level": 2,
+      "author": "apple"
+    },
+    {
+      "title": "Converting an Open Efficient Language Model",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/convert-openelm.md",
+      "level": 2,
+      "author": "apple"
+    },
+    {
+      "title": "Model Intermediate Language",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/model-intermediate-language.md",
+      "level": 2,
+      "author": "apple"
+    },
+    {
+      "title": "Micro Speech Example",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/examples/micro_speech/README.md",
+      "level": 2,
+      "author": "tensorflow"
+    },
+    {
+      "title": "Train a Simple Audio Recognition Model",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/examples/micro_speech/train/train_micro_speech_model.ipynb",
+      "level": 2,
+      "author": "tensorflow"
+    },
+    {
+      "title": "Micro Speech Training",
+      "type": "Docs",
+      "url": "https://github.com/tensorflow/tflite-micro/blob/HEAD/tensorflow/lite/micro/examples/micro_speech/train/README.md",
+      "level": 2,
+      "author": "tensorflow"
+    },
+    {
+      "title": "Using Android prebuilt libraries (AAR)",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/android-prebuilt-library.md",
+      "level": 2,
+      "author": "pytorch"
+    },
+    {
+      "title": "Using ExecuTorch on Android",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/using-executorch-android.md",
+      "level": 2,
+      "author": "pytorch"
+    },
+    {
+      "title": "apfel",
+      "type": "Repo",
+      "url": "https://github.com/Arthur-Ficial/apfel",
+      "level": 2,
+      "author": "Arthur-Ficial"
+    },
+    {
+      "title": "agent-device",
+      "type": "Repo",
+      "url": "https://github.com/callstack/agent-device",
+      "level": 2,
+      "author": "callstack"
+    },
+    {
+      "title": "Hybrid inference | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/hybrid",
+      "level": 2
+    },
+    {
+      "title": "Use LiteRT on Android | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/custom",
+      "level": 2
+    },
+    {
+      "title": "Gemini Developer API | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/gemini/developer-api",
+      "level": 2
+    },
+    {
+      "title": "Gemini Nano | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/gemini-nano",
+      "level": 2
+    },
+    {
+      "title": "Connect your app to the Android intelligence system | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/intelligence-system",
+      "level": 2
+    },
+    {
+      "title": "AppFunctions quality guidelines | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/appfunctions/quality-guidelines",
+      "level": 2
+    },
+    {
+      "title": "Gemini AI models | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/gemini",
+      "level": 2
+    },
+    {
+      "title": "Build agentic workflows with Gemini Nano | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/gemini-nano/mlkit-agent-api",
+      "level": 2
+    },
+    {
+      "title": "Build ADK agents for Android | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/adk",
+      "level": 2
+    },
+    {
+      "title": "Agent Platform Gemini API | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/gemini/agent-platform-api",
+      "level": 2
+    },
+    {
+      "title": "Create and manage Connected Apps with AppFunctions in Google Connected Console | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/appfunctions/create-manage-connected-apps",
+      "level": 2
+    },
+    {
+      "title": "AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/reference",
+      "level": 2
+    },
+    {
+      "title": "Build Android apps with AI coding agents (Claude Code, Codex, Cursor, Antigravity) | Build with AI agents | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai-tools",
+      "level": 2
+    },
+    {
+      "title": "AI in Android Studio - Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai-in-android",
+      "level": 2
+    },
+    {
+      "title": "Gemini Live API | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/gemini/live",
+      "level": 2
+    },
+    {
+      "title": "Find the right AI/ML solution for your feature | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/overview",
+      "level": 2
+    },
+    {
+      "title": "Overview of AppFunctions | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/appfunctions",
+      "level": 2
+    },
+    {
+      "title": "Android Computer Control | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/computer-control",
+      "level": 2
+    },
+    {
+      "title": "Add the AppFunctions API to your app | AI | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai/appfunctions/add-appfunctions",
+      "level": 2
+    },
+    {
+      "title": "meetily",
+      "type": "Repo",
+      "url": "https://github.com/Zackriya-Solutions/meetily",
+      "level": 2,
+      "author": "Zackriya-Solutions"
+    },
+    {
+      "title": "argent",
+      "type": "Repo",
+      "url": "https://github.com/software-mansion/argent",
+      "level": 2,
+      "author": "software-mansion"
+    },
+    {
+      "title": "cross-platform-llm-client",
+      "type": "Repo",
+      "url": "https://github.com/orailnoor/cross-platform-llm-client",
+      "level": 2,
+      "author": "orailnoor"
+    },
+    {
+      "title": "EnvoyMesh",
+      "type": "Repo",
+      "url": "https://github.com/allenpeng0705/EnvoyMesh",
+      "level": 2,
+      "author": "allenpeng0705"
+    },
+    {
+      "title": "cosmo-edge",
+      "type": "Repo",
+      "url": "https://github.com/cosmo-wander-ai/cosmo-edge",
+      "level": 2,
+      "author": "cosmo-wander-ai"
+    },
+    {
+      "title": "GardenPulse",
+      "type": "Repo",
+      "url": "https://github.com/AhmadHassan-BTed/GardenPulse",
+      "level": 2,
+      "author": "AhmadHassan-BTed"
+    },
+    {
+      "title": "coreai-models",
+      "type": "Repo",
+      "url": "https://github.com/apple/coreai-models",
+      "level": 2,
+      "author": "apple"
+    },
+    {
+      "title": "parlor",
+      "type": "Repo",
+      "url": "https://github.com/fikrikarim/parlor",
+      "level": 2,
+      "author": "fikrikarim"
+    },
+    {
+      "title": "typewhisper-mac",
+      "type": "Repo",
+      "url": "https://github.com/TypeWhisper/typewhisper-mac",
+      "level": 2,
+      "author": "TypeWhisper"
+    },
+    {
+      "title": "minutes",
+      "type": "Repo",
+      "url": "https://github.com/silverstein/minutes",
+      "level": 2,
+      "author": "silverstein"
+    },
+    {
+      "title": "sim-use",
+      "type": "Repo",
+      "url": "https://github.com/lycorp-jp/sim-use",
+      "level": 2,
+      "author": "lycorp-jp"
+    },
+    {
+      "title": "numbat",
+      "type": "Repo",
+      "url": "https://github.com/perplexityai/numbat",
+      "level": 2,
+      "author": "perplexityai"
+    },
+    {
+      "title": "nomily-app",
+      "type": "Repo",
+      "url": "https://github.com/nomily-ai/nomily-app",
+      "level": 2,
+      "author": "nomily-ai"
+    },
+    {
+      "title": "gemma-gem",
+      "type": "Repo",
+      "url": "https://github.com/kessler/gemma-gem",
+      "level": 2,
+      "author": "kessler"
+    },
+    {
+      "title": "Spark-X2.6",
+      "type": "Repo",
+      "url": "https://github.com/XHToken/Spark-X2.6",
+      "level": 2,
+      "author": "XHToken"
+    },
+    {
+      "title": "MasterAgent",
+      "type": "Repo",
+      "url": "https://github.com/OpenSparX/MasterAgent",
+      "level": 2,
+      "author": "OpenSparX"
+    },
+    {
+      "title": "AstrLink",
+      "type": "Repo",
+      "url": "https://github.com/Calcium-Ion/AstrLink",
+      "level": 2,
+      "author": "Calcium-Ion"
+    },
+    {
+      "title": "agent-security",
+      "type": "Repo",
+      "url": "https://github.com/solongate/agent-security",
+      "level": 2,
+      "author": "solongate"
+    },
+    {
+      "title": "Agent",
+      "type": "Repo",
+      "url": "https://github.com/AgentiLoop/Agent",
+      "level": 2,
+      "author": "AgentiLoop"
+    },
+    {
+      "title": "three-live",
+      "type": "Repo",
+      "url": "https://github.com/google/three-live",
+      "level": 2,
+      "author": "google"
+    },
+    {
+      "title": "mobilewright",
+      "type": "Repo",
+      "url": "https://github.com/mobile-next/mobilewright",
+      "level": 2,
+      "author": "mobile-next"
+    },
+    {
+      "title": "pieces-for-developers",
+      "type": "Repo",
+      "url": "https://github.com/nowakandres/pieces-for-developers",
+      "level": 2,
+      "author": "nowakandres"
+    },
+    {
+      "title": "openlive",
+      "type": "Repo",
+      "url": "https://github.com/katipally/openlive",
+      "level": 2,
+      "author": "katipally"
+    },
+    {
+      "title": "MiniCPM-Robot",
+      "type": "Repo",
+      "url": "https://github.com/OpenBMB/MiniCPM-Robot",
+      "level": 2,
+      "author": "OpenBMB"
+    },
+    {
+      "title": "humla",
+      "type": "Repo",
+      "url": "https://github.com/michaelwilhelmsen/humla",
+      "level": 2,
+      "author": "michaelwilhelmsen"
+    },
+    {
+      "title": "argmax-oss-swift",
+      "type": "Repo",
+      "url": "https://github.com/argmaxinc/argmax-oss-swift",
+      "level": 2,
+      "author": "argmaxinc"
+    },
+    {
+      "title": "sokuji",
+      "type": "Repo",
+      "url": "https://github.com/kizuna-ai-lab/sokuji",
+      "level": 2,
+      "author": "kizuna-ai-lab"
+    },
+    {
+      "title": "gemma4-browser-extension",
+      "type": "Repo",
+      "url": "https://github.com/nico-martin/gemma4-browser-extension",
+      "level": 2,
+      "author": "nico-martin"
+    },
+    {
+      "title": "NativeMindExtension",
+      "type": "Repo",
+      "url": "https://github.com/NativeMindBrowser/NativeMindExtension",
+      "level": 2,
+      "author": "NativeMindBrowser"
+    },
+    {
+      "title": "meetingly-ai",
+      "type": "Repo",
+      "url": "https://github.com/iskandaryv/meetingly-ai",
+      "level": 2,
+      "author": "iskandaryv"
+    },
+    {
+      "title": "pennywiseai-tracker",
+      "type": "Repo",
+      "url": "https://github.com/sarim2000/pennywiseai-tracker",
+      "level": 2,
+      "author": "sarim2000"
+    },
+    {
+      "title": "Swarm",
+      "type": "Repo",
+      "url": "https://github.com/christopherkarani/Swarm",
+      "level": 2,
+      "author": "christopherkarani"
+    },
+    {
+      "title": "xybrid",
+      "type": "Repo",
+      "url": "https://github.com/xybrid-ai/xybrid",
+      "level": 2,
+      "author": "xybrid-ai"
+    },
+    {
+      "title": "deliteAI",
+      "type": "Repo",
+      "url": "https://github.com/NimbleEdge/deliteAI",
+      "level": 2,
+      "author": "NimbleEdge"
+    },
+    {
+      "title": "A survey: Towards privacy and security in mobile large language models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.02411",
+      "level": 2,
+      "author": "Honghui Xu"
+    },
+    {
+      "title": "Hi-Agent: Hierarchical vision-language agents for mobile device control",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.14388",
+      "level": 2,
+      "author": "Zhe Wu"
+    },
+    {
+      "title": "Towards On-device Personalization: Cloud-device Collaborative Data Augmentation for Efficient On-device Language Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.21313",
+      "level": 2,
+      "author": "Zhaofeng Zhong"
+    },
+    {
+      "title": "LLMApp: Unleashing the Power of Large Language Model for Mobile App Usage Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.38772",
+      "level": 2,
+      "author": "Bo Liu"
+    },
+    {
+      "title": "Less Is More: Engineering Challenges of On-Device Small Language Model Integration in a Mobile Application",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.24636",
+      "level": 2,
+      "author": "William Oliveira"
+    },
+    {
+      "title": "Scaling on-device spoken language understanding to new languages with large language models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.02588",
+      "level": 2,
+      "author": "Jakub Hościłowicz"
+    },
+    {
+      "title": "An agentic AI framework with large language models and chain-of-thought for UAV-assisted logistics scheduling with mobile edge computing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.13221",
+      "level": 2,
+      "author": "Hanwen Zhang"
+    },
+    {
+      "title": "Understanding Large Language Models in Your Pockets: Performance Study on COTS Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.03613",
+      "level": 2,
+      "author": "Jie Xiao"
+    },
+    {
+      "title": "executorch",
+      "type": "Repo",
+      "url": "https://github.com/pytorch/executorch",
+      "level": 2,
+      "author": "pytorch"
+    },
+    {
+      "title": "react-native-executorch",
+      "type": "Repo",
+      "url": "https://github.com/software-mansion/react-native-executorch",
+      "level": 2,
+      "author": "software-mansion"
+    },
+    {
+      "title": "reins",
+      "type": "Repo",
+      "url": "https://github.com/ibrahimcetin/reins",
+      "level": 2,
+      "author": "ibrahimcetin"
+    },
+    {
+      "title": "subtitler",
+      "type": "Repo",
+      "url": "https://github.com/dmtrKovalenko/subtitler",
+      "level": 2,
+      "author": "dmtrKovalenko"
+    },
+    {
+      "title": "EdgeMoE: Empowering Sparse Large Language Models on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.14352",
+      "level": 2,
+      "author": "Rongjie Yi"
+    },
+    {
+      "title": "Adaptive Contextual Caching for Mobile-Edge Large Language Model Service: A Proposed Framework",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.09383",
+      "level": 2,
+      "author": "Guangyuan Liu"
+    },
+    {
+      "title": "Lightweight and Post-Training Structured Pruning for On-Device Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.15255",
+      "level": 2,
+      "author": "Zihuai Xu"
+    },
+    {
+      "title": "pangu.js",
+      "type": "Repo",
+      "url": "https://github.com/vinta/pangu.js",
+      "level": 2,
+      "author": "vinta"
+    },
+    {
+      "title": "CoreML-Models",
+      "type": "Repo",
+      "url": "https://github.com/john-rocky/CoreML-Models",
+      "level": 2,
+      "author": "john-rocky"
+    },
+    {
+      "title": "rowel",
+      "type": "Repo",
+      "url": "https://github.com/fwdai/rowel",
+      "level": 2,
+      "author": "fwdai"
+    },
+    {
+      "title": "Memory-Cache",
+      "type": "Repo",
+      "url": "https://github.com/Mozilla-Ocho/Memory-Cache",
+      "level": 2,
+      "author": "Mozilla-Ocho"
+    },
+    {
+      "title": "AGI-Papers",
+      "type": "Repo",
+      "url": "https://github.com/gyunggyung/AGI-Papers",
+      "level": 2,
+      "author": "gyunggyung"
+    },
+    {
+      "title": "FractalWorkspace",
+      "type": "Repo",
+      "url": "https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace",
+      "level": 2
+    },
+    {
+      "title": "airgap",
+      "type": "Repo",
+      "url": "https://github.com/xmpuspus/airgap",
+      "level": 2
+    },
+    {
+      "title": "MAPLE: Mobile App Prediction Leveraging Large Language Model Embeddings",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.08648",
+      "level": 2,
+      "author": "Yonchanok Khaokaew"
+    },
+    {
+      "title": "From Classification to Clinical Insights: Towards Analyzing and Reasoning About Mobile and Behavioral Health Data With Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.13063",
+      "level": 2,
+      "author": "Zachary Englhardt"
+    },
+    {
+      "title": "UniqueData/on-device-face-liveness-detection",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/UniqueData/on-device-face-liveness-detection",
+      "level": 2,
+      "author": "UniqueData"
+    },
+    {
+      "title": "NAWQ-SR: A Hybrid-Precision NPU Engine for Efficient On-Device Super-Resolution | IEEE Journals & Magazine | IEEE Xplore",
+      "type": "Article",
+      "url": "https://ieeexplore.ieee.org/document/10066526/",
+      "level": 2
+    },
+    {
+      "title": "Mitigating Resource Contention for Responsive On-device Machine Learning Inferences | IEEE Conference Publication | IEEE Xplore",
+      "type": "Article",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11240707",
+      "level": 2
+    },
+    {
+      "title": "Fast On-device LLM Inference with NPUs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.05858",
+      "level": 2
+    },
+    {
+      "title": "MELTing point: Mobile Evaluation of Language Transformers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.12844",
+      "level": 2
+    },
+    {
+      "title": "ShadowNPU: System and Algorithm Co-design for NPU-Centric On-Device LLM Inference",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.16703",
+      "level": 2
+    },
+    {
+      "title": "Recognize text in images with ML Kit on iOS | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/text-recognition/v2/ios",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Recognize text in images with ML Kit on Android | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Text recognition v2: supported languages | ML Kit | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/text-recognition/v2/languages",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Google AI Edge API reference | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/api",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Apps from Google AI Edge | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/apps",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Google AI Edge Eloquent | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/eloquent",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "LiteRT: High-Performance On-Device Machine Learning Framework | Google AI Edge | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/litert",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Google AI Edge Gallery | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/gallery",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Google AI Edge Foresight | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/foresight",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Google AI Edge | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/litert-lm",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "LiteRT CLI Overview (Preview) | Google AI Edge | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/litert/cli",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "LiteRT for Web with LiteRT.js | Google AI Edge | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/litert/web",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Google Tensor: On-device AI with LiteRT | Google AI Edge | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/tensor-sdk",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "LiteRT for Android | Google AI Edge | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/litert/android",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Model Explorer | Google AI Edge | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/model-explorer",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "LiteRT Accelerator Test Suite (ATS) | Google AI Edge | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/litert/next/ats",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "LiteRT CompiledModel C++ API | Google AI Edge | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/edge/litert/next/cpp",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Batching-Backed Text Serving",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/examples/llm_server/spec/batching.md",
+      "level": 3,
+      "author": "pytorch"
+    },
+    {
+      "title": "qvac",
+      "type": "Repo",
+      "url": "https://github.com/tetherto/qvac",
+      "level": 3,
+      "author": "tetherto"
+    },
+    {
+      "title": "memex",
+      "type": "Repo",
+      "url": "https://github.com/memex-lab/memex",
+      "level": 3,
+      "author": "memex-lab"
+    },
+    {
+      "title": "FaceAISDK_Android",
+      "type": "Repo",
+      "url": "https://github.com/FaceAISDK/FaceAISDK_Android",
+      "level": 3,
+      "author": "FaceAISDK"
+    },
+    {
+      "title": "Android Mobile App Developer Tools - Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "AI on Android | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/ai",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "Android Bench | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/bench",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "Core ML Tools — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "Index — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/genindex.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "Classifiers — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/source/classifiers.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "Pruning — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/source/opt-pruning.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "PhoneClaw",
+      "type": "Repo",
+      "url": "https://github.com/kellyvv/PhoneClaw",
+      "level": 4,
+      "author": "kellyvv"
+    },
+    {
+      "title": "mainplane",
+      "type": "Repo",
+      "url": "https://github.com/mainplane-ai/mainplane",
+      "level": 4,
+      "author": "mainplane-ai"
+    },
+    {
+      "title": "Llama-Mobile: Efficient 2.7-Bit Quantization of VLMs",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2608.21134",
+      "level": 4,
+      "author": "Luka Ribar"
+    },
+    {
+      "title": "MMEdge: Accelerating On-device Multimodal Inference via Pipelined Sensing and Encoding",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.25327",
+      "level": 4,
+      "author": "Runxi Huang"
+    },
+    {
+      "title": "MobileQuant: Mobile-friendly Quantization for On-device Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.13933",
+      "level": 4,
+      "author": "Fuwen Tan"
+    },
+    {
+      "title": "Android CLI: give your AI coding agent Android build, test, and device tools | Build with AI agents | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/cli",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "Home | Android Developers' Blog",
+      "type": "Docs",
+      "url": "https://developer.android.com/blog",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "Android for Cars | Multidevice | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/cars",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "News | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/news",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "Wear OS | Multidevice | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/wear",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "Develop Android games | Android game development | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/games",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "Build your first app | Get started | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/get-started/overview",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "Camera & Media Developer Center | Android media | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/media",
+      "level": 4,
+      "author": "Google"
+    },
+    {
+      "title": "coremltools API — coremltools API Reference 8.1 documentation",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/index.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "Core ML Model Format Specification — Core ML Format Reference documentation",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/mlmodel/index.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "Core ML Tools FAQs — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/source/faqs.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "MLModel Overview — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/source/mlmodel.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "Optimizing OPT Model — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/source/opt-opt1_3.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "Optimizing ResNet50 Model — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/source/opt-resnet.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "Image Input and Output — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/source/image-inputs.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "New Features — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/source/new-features.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "Overview — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/source/opt-overview.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "TensorFlow 2 Workflow — Guide to Core ML Tools",
+      "type": "Docs",
+      "url": "https://apple.github.io/coremltools/docs-guides/source/tensorflow-2.html",
+      "level": 4,
+      "author": "Apple"
+    },
+    {
+      "title": "Share a Vulkan device between VGF and Vulkan on Android",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/backends/arm-vgf/tutorials/vgf-vulkan-shared-android.md",
+      "level": 4,
+      "author": "pytorch"
+    },
+    {
+      "title": "Exporting LLMs",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/llm/export-llm.md",
+      "level": 4,
+      "author": "pytorch"
+    },
+    {
+      "title": "Exporting custom LLMs",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/llm/export-custom-llm.md",
+      "level": 4,
+      "author": "pytorch"
+    },
+    {
+      "title": "Running LLMs on Android",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/llm/run-on-android.md",
+      "level": 4,
+      "author": "pytorch"
+    },
+    {
+      "title": "Running LLMs on iOS",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/llm/run-on-ios.md",
+      "level": 4,
+      "author": "pytorch"
+    },
+    {
+      "title": "Running LLMs with C++",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/llm/run-with-c-plus-plus.md",
+      "level": 4,
+      "author": "pytorch"
+    },
+    {
+      "title": "Exporting LLMs with Hugging Face's Optimum ExecuTorch",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/llm/export-llm-optimum.md",
+      "level": 4,
+      "author": "pytorch"
+    },
+    {
+      "title": "Core ML Tools API Overview",
+      "type": "Docs",
+      "url": "https://github.com/apple/coremltools/blob/HEAD/docs-guides/source/unified-conversion-api.md",
+      "level": 4,
+      "author": "apple"
+    },
+    {
+      "title": "Getting Started with LLMs via ExecuTorch",
+      "type": "Docs",
+      "url": "https://github.com/pytorch/executorch/blob/HEAD/docs/source/llm/getting-started.md",
+      "level": 4,
+      "author": "pytorch"
+    },
+    {
+      "title": "Mika",
+      "type": "Repo",
+      "url": "https://github.com/wangzan101/Mika",
+      "level": 4,
+      "author": "wangzan101"
+    },
+    {
+      "title": "FluidVoice",
+      "type": "Repo",
+      "url": "https://github.com/altic-dev/FluidVoice",
+      "level": 4,
+      "author": "altic-dev"
+    },
+    {
+      "title": "Mobiinfer-Android",
+      "type": "Repo",
+      "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
+      "level": 4,
+      "author": "IPADS-SAI"
+    },
+    {
+      "title": "OneBox",
+      "type": "Repo",
+      "url": "https://github.com/wangzhishou/OneBox",
+      "level": 4,
+      "author": "wangzhishou"
+    },
+    {
+      "title": "PokeClaw",
+      "type": "Repo",
+      "url": "https://github.com/agents-io/PokeClaw",
+      "level": 4,
+      "author": "agents-io"
+    },
+    {
+      "title": "MicMask",
+      "type": "Repo",
+      "url": "https://github.com/Taocrypt/MicMask",
+      "level": 4,
+      "author": "Taocrypt"
+    },
+    {
+      "title": "and-code",
+      "type": "Repo",
+      "url": "https://github.com/yuga-hashimoto/and-code",
+      "level": 4,
+      "author": "yuga-hashimoto"
+    },
+    {
+      "title": "floe-agent",
+      "type": "Repo",
+      "url": "https://github.com/JiangNanGenius/floe-agent",
+      "level": 4,
+      "author": "JiangNanGenius"
+    },
+    {
+      "title": "ProactiveMobile: A Comprehensive Benchmark for Boosting Proactive Intelligence on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.21858",
+      "level": 4,
+      "author": "Dezhi Kong"
+    },
+    {
+      "title": "MobilePA-Bench: Benchmarking Mobile Planner Agents on Complex Real-World Tasks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.23035",
+      "level": 4,
+      "author": "Yi Zhu"
+    },
+    {
+      "title": "Benchmarking General Mobile Assistants in Challenging Real-World Scenarios",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.27477",
+      "level": 4,
+      "author": "Yiqi Zhu"
+    },
+    {
+      "title": "iPrefBench: A User-Centric Benchmark for Personalized Mobile Use Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.34735",
+      "level": 4,
+      "author": "Yuting Ning"
+    },
+    {
+      "title": "APPSim-Bench: Bridging Real-world Apps and Reproducible Evaluation for Mobile GUI Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.07712",
+      "level": 4,
+      "author": "Jintian Feng"
+    },
+    {
+      "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.37599",
+      "level": 4,
+      "author": "Kailai Feng"
+    },
+    {
+      "title": "Adaptive Alarm Threshold Prediction in 4G Mobile Networks: A Percentile-Guided Deep Learning Framework with Interpretable Outputs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.00838",
+      "level": 4,
+      "author": "Ayon Roy"
+    },
+    {
+      "title": "Fine-Tuning a 3B-Parameter LLM on a Smartphone: Characterizing Sustained Training",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.06325",
+      "level": 4,
+      "author": "Andrew Geyko"
+    },
+    {
+      "title": "MobileDev-Bench: A Comprehensive Benchmark for Evaluating Language Models on Mobile Application Development",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.24946",
+      "level": 4,
+      "author": "Moshood A. Fakorede"
+    },
+    {
+      "title": "MobileCity: An Efficient Framework for Large-Scale Urban Behavior Simulation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.16946",
+      "level": 4,
+      "author": "Xiaotong Ye"
+    },
+    {
+      "title": "RooflineBench: A Benchmarking Framework for On-Device LLMs via Roofline Analysis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2602.11506",
+      "level": 4,
+      "author": "Zhen Bi"
+    },
+    {
+      "title": "An Empirical Study of On-Device Translation for Real-Time Live-Stream Chat on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.02641",
+      "level": 4,
+      "author": "Jeiyoon Park"
+    },
+    {
+      "title": "Mobile AI Factory: Building Specialized Language Models for Your Mobile Device",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.13509",
+      "level": 4,
+      "author": "Evan Li"
+    },
+    {
+      "title": "SmartRAG: Native Graph-Based RAG for Mobile Device",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.14661",
+      "level": 4,
+      "author": "Zhihan Jiang"
+    },
+    {
+      "title": "EdgeFlow: Fast Cold Starts for LLMs on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.09083",
+      "level": 4,
+      "author": "Yongsheng Yan"
+    },
+    {
+      "title": "mzCache: On-Device LLM Memory Management under Multitasking",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.01338",
+      "level": 4,
+      "author": "Hongseung Yu"
+    },
+    {
+      "title": "MobileMoE: Scaling On-Device Mixture of Experts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.27358",
+      "level": 4,
+      "author": "Yanbei Chen"
+    },
+    {
+      "title": "Mobile-Aptus: Confidence-Driven Proactive and Robust Interaction in MLLM-based Mobile-Using Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.28629",
+      "level": 4,
+      "author": "Zheng Wu"
+    },
+    {
+      "title": "RecGPT-Mobile-V2 Technical Report",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.24295",
+      "level": 4,
+      "author": "Lingqing Zhang"
+    },
+    {
+      "title": "EnerInfer: Energy-Aware On-Device LLM Inference",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.23001",
+      "level": 4,
+      "author": "Bohua Zou"
+    },
+    {
+      "title": "GhostEI-Bench: Do Mobile Agents Resilience to Environmental Injection in Dynamic On-Device Environments?",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.20333",
+      "level": 4,
+      "author": "Chiyu Chen"
+    },
+    {
+      "title": "BlueLM-GUI Technical Report: A Real-Device-Centric Flywheel for Self-Improving Mobile GUI Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.12394",
+      "level": 4,
+      "author": "Tong Ye"
+    },
+    {
+      "title": "CovAgent: Overcoming the 30% Curse of Mobile Application Coverage with Agentic AI and Dynamic Instrumentation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.21253",
+      "level": 4,
+      "author": "Wei Minn"
+    },
+    {
+      "title": "MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.26114",
+      "level": 4,
+      "author": "Dingbang Wu"
+    },
+    {
+      "title": "OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.14157",
+      "level": 4,
+      "author": "Chenyang Yan"
+    },
+    {
+      "title": "Tandem: Serving Hybrid Linear-Attention GUI Agents on Mobile NPUs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.26660",
+      "level": 4,
+      "author": "Zhuomin Chen"
+    },
+    {
+      "title": "GhostUI: Unveiling Hidden Interactions in Mobile UI",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.19258",
+      "level": 4,
+      "author": "Minkyu Kweon"
+    },
+    {
+      "title": "EgoGazeLite: On-Device Egocentric Gaze Prediction for Token-Efficient Multimodal LLM Video Input",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.15614",
+      "level": 4,
+      "author": "Matteo Stoiber"
+    },
+    {
+      "title": "Mobile-O: Unified Multimodal Understanding and Generation on Mobile Device",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.20161",
+      "level": 4,
+      "author": "Abdelrahman Shaker"
+    },
+    {
+      "title": "SocialPulse: On-Device Detection of Social Interactions in Naturalistic Settings Using Smartwatch Multimodal Sensing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.22085",
+      "level": 4,
+      "author": "Md Sabbir Ahmed"
+    },
+    {
+      "title": "MobileGrail: Learning Compact Guardrails for On-Device deployable Mobile GUI Agent Safety",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.29847",
+      "level": 4,
+      "author": "Zhiyu Zhang"
+    },
+    {
+      "title": "UltraViT: Latency-Optimized On-device Vision Encoder for Large Vision-Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.23373",
+      "level": 4,
+      "author": "Ioannis Maniadis Metaxas"
+    },
+    {
+      "title": "HyMobileAgent: Data-Environment Co-Scaling for Efficient GUI Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.14548",
+      "level": 4,
+      "author": "Hy Vision Team"
+    },
+    {
+      "title": "OpenMobile: Building Open Mobile Agents with Task and Trajectory Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.15093",
+      "level": 4,
+      "author": "Kanzhi Cheng"
+    },
+    {
+      "title": "MobileForge: Annotation-Free Adaptation for Mobile GUI Agents with Hierarchical Feedback-Guided Policy Optimization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.19930",
+      "level": 4,
+      "author": "Guangyi Liu"
+    },
+    {
+      "title": "High-Fidelity Mobile Avatars with Pruned Local Blendshapes",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.01854",
+      "level": 4,
+      "author": "Youyi Zhan"
+    },
+    {
+      "title": "MobileMem: Learning from a Year of Mobile Experiences",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2608.13606",
+      "level": 4,
+      "author": "Xinle Deng"
+    },
+    {
+      "title": "Mobile-4DGS: Unified Static-Dynamic Real-time Mobile Gaussian Splatting",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2610.05289",
+      "level": 4,
+      "author": "Xiaobiao Du"
+    },
+    {
+      "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2612.00985",
+      "level": 4,
+      "author": "Henry Yuan"
+    },
+    {
+      "title": "Where to Split? A Pareto-Front Analysis of DNN Partitioning for Edge Inference",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2601.08025",
+      "level": 4,
+      "author": "Adiba Masud"
+    },
+    {
+      "title": "Hardware Co-Design Scaling Laws via Roofline Modelling for On-Device LLMs",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2602.10377",
+      "level": 4,
+      "author": "Luoyang Sun"
+    },
+    {
+      "title": "VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2612.14803",
+      "level": 4,
+      "author": "Mingjie Chen"
+    },
+    {
+      "title": "Swanada: Split-Encoder Capability-Routed Conformer CTC and Sub-30 MB On-Device Speech Recognition Across Twelve Scripts",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2611.13814",
+      "level": 4,
+      "author": "Hemanth HM"
+    },
+    {
+      "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2612.01891",
+      "level": 4,
+      "author": "Tianchi Liu"
+    },
+    {
+      "title": "Selective Attention System (SAS): Device-Addressed Speech Detection for Real-Time On-Device Voice AI",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2604.08412",
+      "level": 4,
+      "author": "David Joohun Kim"
+    },
+    {
+      "title": "Hiding Tool Latency in On-Device Cascaded Voice Agent through Speculative Execution",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2610.07641",
+      "level": 4,
+      "author": "Kyudan Jung"
+    },
+    {
+      "title": "ToolNeuron",
+      "type": "Repo",
+      "url": "https://github.com/Siddhesh2377/ToolNeuron",
+      "level": 4,
+      "author": "Siddhesh2377"
+    },
+    {
+      "title": "Mobile-MMLU: A Mobile Intelligence Language Understanding Benchmark",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.20786",
+      "level": 4,
+      "author": "Sondos Mahmoud Bsharat"
+    },
+    {
+      "title": "DigiData: Training and Evaluating General-Purpose Mobile Control Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.07413",
+      "level": 4,
+      "author": "Yuxuan Sun"
+    },
+    {
+      "title": "Advancing Mobile GUI Agents: A Verifier-Driven Approach to Practical Deployment",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.15937",
+      "level": 4,
+      "author": "Gaole Dai"
+    },
+    {
+      "title": "MobiAgent: A Systematic Framework for Customizable Mobile Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.00531",
+      "level": 4,
+      "author": "Cheng Zhang"
+    },
+    {
+      "title": "Multi-Turn Reasoning LLMs for Task Offloading in Mobile Edge Computing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.07148",
+      "level": 4,
+      "author": "Ning Yang"
+    },
+    {
+      "title": "Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.05475",
+      "level": 4,
+      "author": "Guanyu Cai"
+    },
+    {
+      "title": "Diffusion-Based Dynamic Contract for Federated AI Agent Construction in Mobile Metaverses",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.14326",
+      "level": 4,
+      "author": "Jinbo Wen"
+    },
+    {
+      "title": "PerCache: Predictive Hierarchical Cache for RAG Applications on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.11553",
+      "level": 4,
+      "author": "Kaiwei Liu"
+    },
+    {
+      "title": "Empowering Edge Intelligence: A Comprehensive Survey on On-Device AI Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.06027",
+      "level": 4,
+      "author": "Xubin Wang"
+    },
+    {
+      "title": "Mobile-Agent-V: Learning Mobile Device Operation Through Video-Guided Multi-Agent Collaboration",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.17110",
+      "level": 4,
+      "author": "Junyang Wang"
+    },
+    {
+      "title": "Scaling LLM Test-Time Compute with Mobile NPU on Smartphones",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.23324",
+      "level": 4,
+      "author": "Zixu Hao"
+    },
+    {
+      "title": "MobileLLM-Pro Technical Report",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.06719",
+      "level": 4,
+      "author": "Patrick Huber"
+    },
+    {
+      "title": "Does Chain-of-Thought Reasoning Help Mobile GUI Agent? An Empirical Study",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.16788",
+      "level": 4,
+      "author": "Li Zhang"
+    },
+    {
+      "title": "LightAgent: Mobile Agentic Foundation Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.22009",
+      "level": 4,
+      "author": "Yangqin Jiang"
+    },
+    {
+      "title": "THEMIS: Towards Practical Intellectual Property Protection for Post-Deployment On-Device Deep Learning Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.23748",
+      "level": 4,
+      "author": "Yujin Huang"
+    },
+    {
+      "title": "Medicine on the Edge: Comparative Performance Analysis of On-Device LLMs for Clinical Reasoning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.08954",
+      "level": 4,
+      "author": "Leon Nissen"
+    },
+    {
+      "title": "MobileUse: A GUI Agent with Hierarchical Reflection for Autonomous Mobile Operation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.16853",
+      "level": 4,
+      "author": "Ning Li"
+    },
+    {
+      "title": "MAPLE: A Mobile Agent with Persistent Finite State Machines for Structured Task Reasoning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.23596",
+      "level": 4,
+      "author": "Linqiang Guo"
+    },
+    {
+      "title": "Are We There Yet? A Measurement Study of Efficiency for LLM Applications on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.00002",
+      "level": 4,
+      "author": "Xiao Yan"
+    },
+    {
+      "title": "ReachAgent: Enhancing Mobile Agent via Page Reaching and Operation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.02955",
+      "level": 4,
+      "author": "Qinzhuo Wu"
+    },
+    {
+      "title": "CURA: Size Isnt All You Need -- A Compact Universal Architecture for On-Device Intelligence",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.24601",
+      "level": 4,
+      "author": "Jae-Bum Seo"
+    },
+    {
+      "title": "Mobile-Agent-E: Self-Evolving Mobile Assistant for Complex Tasks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.11733",
+      "level": 4,
+      "author": "Zhenhailong Wang"
+    },
+    {
+      "title": "A3: Android Agent Arena for Mobile GUI Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.01149",
+      "level": 4,
+      "author": "Yuxiang Chai"
+    },
+    {
+      "title": "GRATING: Low-Latency and Memory-Efficient Semantic Selection on Device",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.15620",
+      "level": 4,
+      "author": "Jiahao Zhou"
+    },
+    {
+      "title": "InquireMobile: Teaching VLM-based Mobile Agent to Request Human Assistance via Reinforcement Fine-Tuning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.19679",
+      "level": 4,
+      "author": "Qihang Ai"
+    },
+    {
+      "title": "SmartBench: Is Your LLM Truly a Good Chinese Smartphone Assistant?",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.06029",
+      "level": 4,
+      "author": "Xudong Lu"
+    },
+    {
+      "title": "K-Merge: Online Continual Merging of Adapters for On-device Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.13537",
+      "level": 4,
+      "author": "Donald Shenaj"
+    },
+    {
+      "title": "DaMo: Data Mixing Optimizer in Fine-tuning Multimodal LLMs for Mobile Phone Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.19336",
+      "level": 4,
+      "author": "Kai Shi"
+    },
+    {
+      "title": "Semantic Edge-Cloud Communication for Real-Time Urban Traffic Surveillance with ViT and LLMs over Mobile Networks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.21259",
+      "level": 4,
+      "author": "Murat Arda Onsu"
+    },
+    {
+      "title": "Multi-modal On-Device Learning for Monocular Depth Estimation on Ultra-low-power MCUs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.00086",
+      "level": 4,
+      "author": "Davide Nadalini"
+    },
+    {
+      "title": "MemLoRA: Distilling Expert Adapters for On-Device Memory Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.04763",
+      "level": 4,
+      "author": "Massimo Bini"
+    },
+    {
+      "title": "Mobile-R1: Towards Interactive Reinforcement Learning for VLM-Based Mobile Agent via Task-Level Rewards",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.20332",
+      "level": 4,
+      "author": "Jihao Gu"
+    },
+    {
+      "title": "MobileRL: Online Agentic Reinforcement Learning for Mobile GUI Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.18119",
+      "level": 4,
+      "author": "Yifan Xu"
+    },
+    {
+      "title": "iFormer: Integrating ConvNet and Transformer for Mobile Application",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.15369",
+      "level": 4,
+      "author": "Chuanyang Zheng"
+    },
+    {
+      "title": "Mobile Coverage Analysis using Crowdsourced Data",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2510.13459",
+      "level": 4,
+      "author": "Timothy Wong"
+    },
+    {
+      "title": "Mobile-VideoGPT: Fast and Accurate Video Understanding Language Model",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2503.21782",
+      "level": 4,
+      "author": "Abdelrahman Shaker"
+    },
+    {
+      "title": "MOBIUS: Big-to-Mobile Universal Instance Segmentation via Multi-modal Bottleneck Fusion and Calibrated Decoder Pruning",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2510.15026",
+      "level": 4,
+      "author": "Mattia Segu"
+    },
+    {
+      "title": "DWaste: Greener AI for Waste Sorting using Mobile and Edge Devices",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2510.18513",
+      "level": 4,
+      "author": "Suman Kunwar"
+    },
+    {
+      "title": "D^{2}MoE: Dual Routing and Dynamic Scheduling for Efficient On-Device MoE-based LLM Serving",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2504.15299",
+      "level": 4,
+      "author": "Haodong Wang"
+    },
+    {
+      "title": "EdgeJury: Cross-Reviewed Small-Model Ensembles for Truthful Question Answering on Serverless Edge Inference",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2601.00850",
+      "level": 4,
+      "author": "Aayush Kumar"
+    },
+    {
+      "title": "MobileI2V: Fast and High-Resolution Image-to-Video on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.21475",
+      "level": 4,
+      "author": "Shuai Zhang"
+    },
+    {
+      "title": "flutter_edge_ai",
+      "type": "Repo",
+      "url": "https://github.com/DenisovAV/flutter_edge_ai",
+      "level": 4,
+      "author": "DenisovAV"
+    },
+    {
+      "title": "MobileAIBench: Benchmarking LLMs and LMMs for On-Device Use Cases",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.10290",
+      "level": 4,
+      "author": "Rithesh Murthy"
+    },
+    {
+      "title": "AMEX: Android Multi-annotation Expo Dataset for Mobile GUI Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.17490",
+      "level": 4,
+      "author": "Yuxiang Chai"
+    },
+    {
+      "title": "MobileViews: A Large-Scale Mobile GUI Dataset",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.14337",
+      "level": 4,
+      "author": "Longxi Gao"
+    },
+    {
+      "title": "Benchmarking Mobile Device Control Agents across Diverse Configurations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.16660",
+      "level": 4,
+      "author": "Juyong Lee"
+    },
+    {
+      "title": "GUI Odyssey: A Comprehensive Dataset for Cross-App GUI Navigation on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.08451",
+      "level": 4,
+      "author": "Quanfeng Lu"
+    },
+    {
+      "title": "MobileAgentBench: An Efficient and User-Friendly Benchmark for Mobile LLM Agents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.08184",
+      "level": 4,
+      "author": "Luyuan Wang"
+    },
+    {
+      "title": "Mobile-Bench: An Evaluation Benchmark for LLM-based Mobile Agents",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2407.00993",
+      "level": 4,
+      "author": "Shihan Deng"
+    },
+    {
+      "title": "MobileSpeech: A Fast and High-Fidelity Framework for Mobile Zero-Shot Text-to-Speech",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2402.09378",
+      "level": 4,
+      "author": "Shengpeng Ji"
+    },
+    {
+      "title": "Mixture of Cache-Conditional Experts for Efficient Mobile Device Inference",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.00099",
+      "level": 4,
+      "author": "Andrii Skliar"
+    },
+    {
+      "title": "Toward Democratized Generative AI in Next-Generation Mobile Edge Networks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.09148",
+      "level": 4,
+      "author": "Ruichen Zhang"
+    },
+    {
+      "title": "Imp: Highly Capable Large Multimodal Models for Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2405.12107",
+      "level": 4,
+      "author": "Zhenwei Shao"
+    },
+    {
+      "title": "Transformer-Lite: High-efficiency Deployment of Large Language Models on Mobile Phone GPUs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.20041",
+      "level": 4,
+      "author": "Luchang Li"
+    },
+    {
+      "title": "MobileAgent: enhancing mobile control via human-machine interaction and SOP integration",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.04124",
+      "level": 4,
+      "author": "Tinghe Ding"
+    },
+    {
+      "title": "Mobile-Agent: Autonomous Multi-Modal Mobile Device Agent with Visual Perception",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.16158",
+      "level": 4,
+      "author": "Junyang Wang"
+    },
+    {
+      "title": "Mobile-Agent-v2: Mobile Device Operation Assistant with Effective Navigation via Multi-Agent Collaboration",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.01014",
+      "level": 4,
+      "author": "Junyang Wang"
+    },
+    {
+      "title": "CAMPHOR: Collaborative Agents for Multi-input Planning and High-Order Reasoning On Device",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.09407",
+      "level": 4,
+      "author": "Yicheng Fu"
+    },
+    {
+      "title": "MobileVLM: A Vision-Language Model for Better Intra- and Inter-UI Understanding",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.14818",
+      "level": 4,
+      "author": "Qinzhuo Wu"
+    },
+    {
+      "title": "SlimLM: An Efficient Small Language Model for On-Device Document Assistance",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.09944",
+      "level": 4,
+      "author": "Thang M. Pham"
+    },
+    {
+      "title": "On-Device Language Models: A Comprehensive Review",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.00088",
+      "level": 4,
+      "author": "Jiajun Xu"
+    },
+    {
+      "title": "Security Matrix for Multimodal Agents on Mobile Devices: A Systematic and Proof of Concept Study",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.09295",
+      "level": 4,
+      "author": "Yulong Yang"
+    },
+    {
+      "title": "BlueLM-V-3B: Algorithm and System Co-Design for Multimodal Large Language Models on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.10640",
+      "level": 4,
+      "author": "Xudong Lu"
+    },
+    {
+      "title": "MobileNetV4 -- Universal Models for the Mobile Ecosystem",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.10518",
+      "level": 4,
+      "author": "Danfeng Qin"
+    },
+    {
+      "title": "Octopus v3: Technical Report for On-device Sub-billion Multimodal AI Agent",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.11459",
+      "level": 4,
+      "author": "Wei Chen"
+    },
+    {
+      "title": "SnapGen-V: Generating a Five-Second Video within Five Seconds on a Mobile Device",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.10494",
+      "level": 4,
+      "author": "Yushu Wu"
+    },
+    {
+      "title": "MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.14905",
+      "level": 4,
+      "author": "Zechun Liu"
+    },
+    {
+      "title": "MobilePortrait: Real-Time One-Shot Neural Head Avatars on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.05712",
+      "level": 4,
+      "author": "Jianwen Jiang"
+    },
+    {
+      "title": "Foundations and Recent Trends in Multimodal Mobile Agents: A Survey",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.02006",
+      "level": 4,
+      "author": "Biao Wu"
+    },
+    {
+      "title": "MobileVLM V2: Faster and Stronger Baseline for Vision Language Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.03766",
+      "level": 4,
+      "author": "Xiangxiang Chu"
+    },
+    {
+      "title": "CompactFlowNet: Efficient Real-time Optical Flow Estimation on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.13273",
+      "level": 4,
+      "author": "Andrei Znobishchev"
+    },
+    {
+      "title": "MedMobile: A mobile-sized language model with expert-level clinical capabilities",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2410.09019",
+      "level": 4,
+      "author": "Krithik Vishwanath"
+    },
+    {
+      "title": "Ferret-UI: Grounded Mobile UI Understanding with Multimodal LLMs",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2404.05719",
+      "level": 4,
+      "author": "Keen You"
+    },
+    {
+      "title": "RapidNet: Multi-Level Dilated Convolution Based Mobile Backbone",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2412.10995",
+      "level": 4,
+      "author": "Mustafa Munir"
+    },
+    {
+      "title": "Scaling Graph Convolutions for Mobile Vision",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2406.05850",
+      "level": 4,
+      "author": "William Avery"
+    },
+    {
+      "title": "Mobile Video Diffusion",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2412.07583",
+      "level": 4,
+      "author": "Haitam Ben Yahia"
+    },
+    {
+      "title": "Mondrian: On-Device High-Performance Video Analytics with Compressive Packed Inference",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2403.07598",
+      "level": 4,
+      "author": "Changmin Jeon"
+    },
+    {
+      "title": "Navigating Efficiency in MobileViT through Gaussian Process on Global Architecture Factors",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2406.04820",
+      "level": 4,
+      "author": "Ke Meng"
+    },
+    {
+      "title": "A light-weight and efficient punctuation and word casing prediction model for on-device streaming ASR",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2407.13142",
+      "level": 4,
+      "author": "Jian You"
+    },
+    {
+      "title": "MobileMamba: Lightweight Multi-Receptive Visual Mamba Network",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.15941",
+      "level": 4,
+      "author": "Haoyang He"
+    },
+    {
+      "title": "mllm",
+      "type": "Repo",
+      "url": "https://github.com/UbiquitousLearning/mllm",
+      "level": 4,
+      "author": "UbiquitousLearning"
+    },
+    {
+      "title": "mobile-ai-bench",
+      "type": "Repo",
+      "url": "https://github.com/XiaoMi/mobile-ai-bench",
+      "level": 4,
+      "author": "XiaoMi"
+    },
+    {
+      "title": "mace",
+      "type": "Repo",
+      "url": "https://github.com/XiaoMi/mace",
+      "level": 4
+    },
+    {
+      "title": "ncnn",
+      "type": "Repo",
+      "url": "https://github.com/Tencent/ncnn",
+      "level": 4
+    },
+    {
+      "title": "OGAM",
+      "type": "Repo",
+      "url": "https://github.com/off-grid-ai/OGAM",
+      "level": 4
+    },
+    {
+      "title": "runanywhere-sdks",
+      "type": "Repo",
+      "url": "https://github.com/RunanywhereAI/runanywhere-sdks",
+      "level": 4
+    },
+    {
+      "title": "SparseByteNN: A Novel Mobile Inference Acceleration Framework Based on Fine-Grained Group Sparsity",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.19509",
+      "level": 4,
+      "author": "Haitao Xu"
+    },
+    {
+      "title": "TapNet: The Design, Training, Implementation, and Applications of a Multi-Task Learning CNN for Off-Screen Mobile Input",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2102.09087",
+      "level": 4,
+      "author": "Michael Xuelin Huang"
+    },
+    {
+      "title": "Efficient On-device Training via Gradient Filtering",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2301.00330",
+      "level": 4,
+      "author": "Yuedong Yang"
+    },
+    {
+      "title": "DeepSpace: An Online Deep Learning Framework for Mobile Big Data to Understand Human Mobility Patterns",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/1610.07009",
+      "level": 4,
+      "author": "Xi Ouyang"
+    },
+    {
+      "title": "MoDNN: Local distributed mobile computing system for Deep Neural Network | IEEE Conference Publication | IEEE Xplore",
+      "type": "Article",
+      "url": "https://ieeexplore.ieee.org/abstract/document/7927211/",
+      "level": 4
+    },
+    {
+      "title": "COUPLE: Orchestrating Video Analytics on Heterogeneous Mobile Processors | IEEE Conference Publication | IEEE Xplore",
+      "type": "Article",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10597847",
+      "level": 4
+    },
+    {
+      "title": "GCD2: A Globally Optimizing Compiler for Mapping DNNs to Mobile DSPs | IEEE Conference Publication | IEEE Xplore",
+      "type": "Article",
+      "url": "https://ieeexplore.ieee.org/document/9923837/;jsessionid=4D57E3D00E98AF938BFACFF93ED628D5",
+      "level": 4
+    },
+    {
+      "title": "Speed Is All You Need: On-Device Acceleration of Large Diffusion Models via GPU-Aware Optimizations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2304.11267",
+      "level": 4,
+      "author": "Yu-Hui Chen"
+    },
+    {
+      "title": "Real-Time Quantized Image Super-Resolution on Mobile NPUs, Mobile AI 2021 Challenge: Report",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2105.07825",
+      "level": 4,
+      "author": "Andrey Ignatov"
+    },
+    {
+      "title": "Fast and Accurate Quantized Camera Scene Detection on Smartphones, Mobile AI 2021 Challenge: Report",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2105.08819",
+      "level": 4,
+      "author": "Andrey Ignatov"
+    },
+    {
+      "title": "MobileOne: An Improved One millisecond Mobile Backbone",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2206.04040",
+      "level": 4,
+      "author": "Pavan Kumar Anasosalu Vasu"
+    },
+    {
+      "title": "Learned Smartphone ISP on Mobile GPUs with Deep Learning, Mobile AI & AIM 2022 Challenge: Report",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2211.03885",
+      "level": 4,
+      "author": "Andrey Ignatov"
+    },
+    {
+      "title": "Towards an On-device Agent for Text Rewriting",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.11807",
+      "level": 4,
+      "author": "Yun Zhu"
+    },
+    {
+      "title": "Explore, Select, Derive, and Recall: Augmenting LLM with Human-like Memory for Mobile Task Automation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.03003",
+      "level": 4,
+      "author": "Sunjae Lee"
+    },
+    {
+      "title": "MnasNet: Platform-Aware Neural Architecture Search for Mobile",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1807.11626",
+      "level": 4,
+      "author": "Mingxing Tan"
+    },
+    {
+      "title": "MobileVLM : A Fast, Reproducible and Strong Vision Language Assistant for Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.16886",
+      "level": 4,
+      "author": "Xiangxiang Chu"
+    },
+    {
+      "title": "Empowering LLM to use Smartphone for Intelligent Task Automation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.15272",
+      "level": 4,
+      "author": "Hao Wen"
+    },
+    {
+      "title": "Searching for MobileNetV3",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1905.02244",
+      "level": 4,
+      "author": "Andrew Howard"
+    },
+    {
+      "title": "Profiling Neural Blocks and Design Spaces for Mobile Neural Architecture Search",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2109.12426",
+      "level": 4,
+      "author": "Keith G. Mills"
+    },
+    {
+      "title": "MobileNMT: Enabling Translation in 15MB and 30ms",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2306.04235",
+      "level": 4,
+      "author": "Ye Lin"
+    },
+    {
+      "title": "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1704.04861",
+      "level": 4,
+      "author": "Andrew G. Howard"
+    },
+    {
+      "title": "Ternary MobileNets via Per-Layer Hybrid Filter Banks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1911.01028",
+      "level": 4,
+      "author": "Dibakar Gope"
+    },
+    {
+      "title": "SYENet: A Simple Yet Effective Network for Multiple Low-Level Vision Tasks with Real-time Performance on Mobile Device",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.08137",
+      "level": 4,
+      "author": "Weiran Gou"
+    },
+    {
+      "title": "AMC: AutoML for Model Compression and Acceleration on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1802.03494",
+      "level": 4,
+      "author": "Yihui He"
+    },
+    {
+      "title": "Client Selection for Federated Learning with Heterogeneous Resources in Mobile Edge",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1804.08333",
+      "level": 4,
+      "author": "Takayuki Nishio"
+    },
+    {
+      "title": "Mobile Machine Learning Hardware at ARM: A Systems-on-Chip (SoC) Perspective",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1801.06274",
+      "level": 4,
+      "author": "Yuhao Zhu"
+    },
+    {
+      "title": "Incremental Semi-supervised Federated Learning for Health Inference via Mobile Sensing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.12666",
+      "level": 4,
+      "author": "Guimin Dong"
+    },
+    {
+      "title": "Real-Time Neural Light Field on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2212.08057",
+      "level": 4,
+      "author": "Junli Cao"
+    },
+    {
+      "title": "Streaming keyword spotting on mobile devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2005.06720",
+      "level": 4,
+      "author": "Oleg Rybakov"
+    },
+    {
+      "title": "Replacing Human Audio with Synthetic Audio for On-device Unspoken Punctuation Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2010.10203",
+      "level": 4,
+      "author": "Daria Soboleva"
+    },
+    {
+      "title": "PP-MobileSeg: Explore the Fast and Accurate Semantic Segmentation Model on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2304.05152",
+      "level": 4,
+      "author": "Shiyu Tang"
+    },
+    {
+      "title": "Deep Fisher Discriminant Learning for Mobile Hand Gesture Recognition",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1707.03692",
+      "level": 4,
+      "author": "Chunyu Xie"
+    },
+    {
+      "title": "MobileDiffusion: Subsecond Text-to-Image Generation on Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.16567",
+      "level": 4,
+      "author": "Yang Zhao"
+    },
+    {
+      "title": "Spotlight: Mobile UI Understanding using Vision-Language Models with a Focus",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2209.14927",
+      "level": 4,
+      "author": "Gang Li"
+    },
+    {
+      "title": "Real-time Facial Surface Geometry from Monocular Video on Mobile GPUs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1907.06724",
+      "level": 4,
+      "author": "Yury Kartynnik"
+    },
+    {
+      "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1801.04381",
+      "level": 4,
+      "author": "Mark Sandler"
+    },
+    {
+      "title": "Real-Time Optimized N-gram For Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2101.03967",
+      "level": 4,
+      "author": "Sharmila Mani"
+    },
+    {
+      "title": "Faster Segment Anything: Towards Lightweight SAM for Mobile Applications",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2306.14289",
+      "level": 4,
+      "author": "Chaoning Zhang"
+    },
+    {
+      "title": "GPT-4V in Wonderland: Large Multimodal Models for Zero-Shot Smartphone GUI Navigation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.07562",
+      "level": 4,
+      "author": "An Yan"
+    },
+    {
+      "title": "Rethinking Vision Transformers for MobileNet Size and Speed",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2212.08059",
+      "level": 4,
+      "author": "Yanyu Li"
+    },
+    {
+      "title": "MobileDets: Searching for Object Detection Architectures for Mobile Accelerators",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2004.14525",
+      "level": 4,
+      "author": "Yunyang Xiong"
+    },
+    {
+      "title": "RepViT: Revisiting Mobile CNN From ViT Perspective",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2307.09283",
+      "level": 4,
+      "author": "Ao Wang"
+    },
+    {
+      "title": "FD-MobileNet: Improved MobileNet with a Fast Downsampling Strategy",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/1802.03750",
+      "level": 4,
+      "author": "Zheng Qin"
+    },
+    {
+      "title": "Improved lightweight identification of agricultural diseases based on MobileNetV3",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2207.11238",
+      "level": 4,
+      "author": "Yuhang Jiang"
+    },
+    {
+      "title": "MobileFaceNets: Efficient CNNs for Accurate Real-Time Face Verification on Mobile Devices",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/1804.07573",
+      "level": 4,
+      "author": "Sheng Chen"
+    },
+    {
+      "title": "MOAT: Alternating Mobile Convolution and Attention Brings Strong Vision Models",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2210.01820",
+      "level": 4,
+      "author": "Chenglin Yang"
+    },
+    {
+      "title": "Com-DDPG: A Multiagent Reinforcement Learning-based Offloading Strategy for Mobile Edge Computing",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2012.05105",
+      "level": 4,
+      "author": "Honghao Gao"
+    },
+    {
+      "title": "Mobile V-MoEs: Scaling Down Vision Transformers via Sparse Mixture-of-Experts",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2309.04354",
+      "level": 4,
+      "author": "Erik Daxberger"
+    },
+    {
+      "title": "Separable Self-attention for Mobile Vision Transformers",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2206.02680",
+      "level": 4,
+      "author": "Sachin Mehta"
+    },
+    {
+      "title": "TopFormer: Token Pyramid Transformer for Mobile Semantic Segmentation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2204.05525",
+      "level": 4,
+      "author": "Wenqiang Zhang"
+    },
+    {
+      "title": "MobileViG: Graph-Based Sparse Attention for Mobile Vision Applications",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2307.00395",
+      "level": 4,
+      "author": "Mustafa Munir"
+    },
+    {
+      "title": "EfficientFormer: Vision Transformers at MobileNet Speed",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2206.01191",
+      "level": 4,
+      "author": "Yanyu Li"
+    },
+    {
+      "title": "LightSpeed: Light and Fast Neural Light Fields on Mobile Devices",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2310.16832",
+      "level": 4,
+      "author": "Aarush Gupta"
+    },
+    {
+      "title": "SwiftFormer: Efficient Additive Attention for Transformer-based Real-time Mobile Vision Applications",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2303.15446",
+      "level": 4,
+      "author": "Abdelrahman Shaker"
+    },
+    {
+      "title": "A Precision-Scalable RISC-V DNN Processor with On-Device Learning Capability at the Extreme Edge",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2309.08186",
+      "level": 4,
+      "author": "Longwei Huang"
+    },
+    {
+      "title": "EdgeSAM: Prompt-In-the-Loop Distillation for On-Device Deployment of SAM",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2312.06660",
+      "level": 4,
+      "author": "Chong Zhou"
+    },
+    {
+      "title": "An Investigation Into On-device Personalization of End-to-end Automatic Speech Recognition Models",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/1909.06678",
+      "level": 4,
+      "author": "Khe Chai Sim"
+    },
+    {
+      "title": "Personal VAD 2.0: Optimizing Personal Voice Activity Detection for On-Device Speech Recognition",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2204.03793",
+      "level": 4,
+      "author": "Shaojin Ding"
+    },
+    {
+      "title": "Mobile big data analysis with machine learning",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/1808.00803",
+      "level": 4,
+      "author": "Jiyang Xie"
+    },
+    {
+      "title": "Application-Agnostic Language Modeling for On-Device ASR",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2305.09764",
+      "level": 4,
+      "author": "Markus Nußbaum-Thom"
+    },
+    {
+      "title": "LiteMuL: A Lightweight On-Device Sequence Tagger using Multi-task Learning",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2101.03024",
+      "level": 4,
+      "author": "Sonal Kumari"
+    },
+    {
+      "title": "Squeezing Large-Scale Diffusion Models for Mobile",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.01193",
+      "level": 4,
+      "author": "Jiwoong Choi"
+    },
+    {
+      "title": "Enable Deep Learning on Mobile Devices: Methods, Systems, and Applications",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2204.11786",
+      "level": 4,
+      "author": "Han Cai"
+    },
+    {
+      "title": "Characterizing Mobile SoC for Accelerating Heterogeneous LLM Inference",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.14794",
+      "level": 4
+    },
+    {
+      "title": "FlashMem: Supporting Modern DNN Workloads on Mobile with GPU Memory Hierarchy Optimizations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.15379",
+      "level": 4
+    },
+    {
+      "title": "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration · MLSys 2024",
+      "type": "Article",
+      "url": "https://mlsys.org/2024/papers/31244b7a-8ac4-5b98-ac6c-4dc5665bc7e3",
+      "level": 2
+    },
+    {
+      "title": "Efficient Compositional Multi-tasking for On-device Large Language Models",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2025.emnlp-main.1429/",
+      "level": 4,
+      "author": "Ondrej Bohdal"
+    },
+    {
+      "title": "On-device System of Compositional Multi-tasking in Large Language Models",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2025.emnlp-industry.27/",
+      "level": 4,
+      "author": "Ondrej Bohdal"
+    },
+    {
+      "title": "Token Level Routing Inference System for Edge Devices",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2025.acl-demo.16/",
+      "level": 4,
+      "author": "Jianshu She"
+    },
+    {
+      "title": "Efficient Financial Fraud Detection on Mobile Devices Using Lightweight Large Language Models",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2025.ranlp-1.126/",
+      "level": 4,
+      "author": "Lakpriya Senevirathna"
+    },
+    {
+      "title": "Decentralized Application-Level Adaptive Scheduling for Multi-Instance DNNs on Open Mobile Devices | USENIX",
+      "type": "Article",
+      "url": "https://www.usenix.org/conference/atc23/presentation/sung",
+      "level": 4
+    },
+    {
+      "title": "CVPR 2023 Efficient Neural Networks: From Algorithm Design to Practical Mobile Deployments",
+      "type": "Article",
+      "url": "https://snap-research.github.io/efficient-nn-tutorial/",
+      "level": 4
+    },
+    {
+      "title": "Android Studio + Local LLM means FREE Unlimited Coding AI | Navoki",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6nKohWlvWU4",
+      "author": "Navoki"
+    },
+    {
+      "title": "inertGo: Cloud + On-Device LLM Tutoring App for Students | Complete Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FpPKmIKi26Q",
+      "author": "ConceptGrid.Online"
+    },
+    {
+      "title": "Gemma 4 Complete Guide: Run LLM on Your Phone, Laptop & Claude Code for Free!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZRZUT1S9_34",
+      "author": "Analytics Vidhya"
+    },
+    {
+      "title": "How I Ran an LLM on a 5-Year-Old Android Phone with LLaMA.cpp",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v7lBubmyj3Y",
+      "author": "Tech Ace"
+    },
+    {
+      "title": "Local LLM on Your Phone for Cybersecurity — Full Setup, Models & Agents (No Cloud!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=20vHdAJzqsE",
+      "author": "The Cyber Bite"
+    },
+    {
+      "title": "Run ChatGPT Offline on Android: Step-by-Step Guide to Local LLM Models 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TDdw2mmjYSo",
+      "author": "Freedom 369™"
+    },
+    {
+      "title": "Run Free LLM on Your Phone (100% Private) using Google LiteRT-LM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OUe_OiXAdhw",
+      "author": "Code With Shukla Ji"
+    },
+    {
+      "title": "Run DeepSeek-R1:1.5b LLM Locally on Android Using Termux! 🚀 Easy Guide for Developers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a4FyZ1nzbzg",
+      "author": "Akshay Chame"
+    },
+    {
+      "title": "Run LLM Ai Model in Android Termux using Ollama -100% Work!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yXqdlDE8yjw",
+      "author": "IT By Win Htike"
+    },
+    {
+      "title": "Can Your Phone Run a Real LLM Offline? Gemma 4 On iPhone & Android — Here's How (FOR FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fsFANWfTn3M",
+      "author": "Tech-Practice"
+    },
+    {
+      "title": "Use llm on phone | Application to use LLM on Phone | SmolChat | OffGrid #localai #llmOnPhone #ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QDAJ6I12Pts",
+      "author": "RedTren"
+    },
+    {
+      "title": "How to Run a Local LLM on Android with Termux (Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=liEsuUsklA4",
+      "author": "ShivaTechYT"
+    },
+    {
+      "title": "How AI Runs on Your Phone Without Internet | Part 10",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=57dBloO8wa0",
+      "author": "Innovisora Group"
+    },
+    {
+      "title": "How to Run Local AI on iPhone — Free, Private & Offline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6soMkvqhmuk",
+      "author": "The Tech Girl"
+    },
+    {
+      "title": "Muse Ai App Download & Account Setup in India | Muse Ai Download in Android | Muse Ai Kaise Use Kare",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QRz693RrmG8",
+      "author": "Ka Production"
+    },
+    {
+      "title": "How to Run AI Models Locally on Your iPhone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P9mM1sqRo8g",
+      "author": "Christian Olivieri"
+    },
+    {
+      "title": "A walkthrough for Android’s on-device GenAI solutions | Spotlight Week",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EpKghZYqVW4",
+      "author": "Android Developers"
+    },
+    {
+      "title": "On-device machine learning in mobile and web apps | Q&A",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S5aUoCfjgXk",
+      "author": "TensorFlow"
+    },
+    {
+      "title": "Muse AI Android Phone Me Download Kaise Kare | How to Download Meta Muse AI in India | Meta Muse AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8F3l9ZGx7CU",
+      "author": "Techy Bindass"
+    },
+    {
+      "title": "NODES AI 2026 - Building Smarter Mobile Apps with On-device AI Agents & GraphRAG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P7jboLT0w2w",
+      "author": "Neo4j"
+    },
+    {
+      "title": "Gemini Nano on Android: Building with on-device gen AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mP9QESmEDls",
+      "author": "Android Developers"
+    },
+    {
+      "title": "How to build on-device AI in Flutter with LiteRT-LM and Gemma",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zUpNT8HWoq4",
+      "author": "Flutter"
+    },
+    {
+      "title": "How To Run Open-Source AI Models on Your Phone (For Free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4dZ0VYjB8N8",
+      "author": "Matt Wolfe"
+    },
+    {
+      "title": "Run AI Agent on Android Phone | Open-AutoGLM Step-by-Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pQmzfaz0GIc",
+      "author": "Tech Jarves"
+    },
+    {
+      "title": "Build Your First AI like ChatGPT | On-device Mobile | Google ADK + LiteRT-LM + Hugging Face",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6RMXTVp_gxg",
+      "author": "Beyond with Mukesh"
+    },
+    {
+      "title": "How a Phone Can Run AI With No Internet",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TL0OlMlA22E",
+      "author": "The Circuit Lens"
+    },
+    {
+      "title": "Gemma 4 on Android 🔥 Run AI Offline on Your Phone (No Internet Needed) | Google AI Edge Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=InbeAMkbOOk",
+      "author": "syncbricks"
+    },
+    {
+      "title": "Google AI Edge Gallery Tutorial - How To Run LLMS Locally On Your Phone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AV4XYBzlSyg",
+      "author": "TheAIGRID"
+    },
+    {
+      "title": "WWDC26: Integrate on-device AI models into your app using Core AI | Apple",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gl5lD2gEhb0",
+      "author": "Apple Developer"
+    },
+    {
+      "title": "How mobile AI coding changed in 2026: 5 big shifts (iOS & Android)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5wCuS-UCZ18",
+      "author": "Google Cloud Tech"
+    },
+    {
+      "title": "How to Run Real Device Mobile Tests with Claude AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fgn8TKOUfYI",
+      "author": "Automation Testing with Joe Colantonio"
+    },
+    {
+      "title": "Create agent skills for on-device generative AI (I/O Connect ‘26)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KIp8PAU3oAI",
+      "author": "Google for Developers"
+    },
+    {
+      "title": "How to Use AI Without Internet on Your Phone FREE 🔥 | Google AI Edge Gallery 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8CM-g3K__N0",
+      "author": "Hemnthshah | Tech | AI TIPS"
+    },
+    {
+      "title": "Google's Free AI Agent That Drives Your Android Phone (Artemis: What It Is + How to Run It)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fUGV1e5KGvM",
+      "author": "What Broke This Week"
+    },
+    {
+      "title": "Beginner's Guide to Integrating On-Device AI Agents In Your Mobile App (Android + iOS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fW1wKSBDBHA",
+      "author": "Philipp Lackner"
+    },
+    {
+      "title": "How to Install Meta Muse AI on Android in India – It Actually Works! 😱",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gaiZZJGu1I4",
+      "author": "Omove Tech"
+    },
+    {
+      "title": "WWDC25: Code-along: Bring on-device AI to your app using the Foundation Models framework | Apple",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XuX66Oljro0",
+      "author": "Apple Developer"
+    },
+    {
+      "title": "Minions · Cost-efficient Collaboration between On-device and Cloud Language Models",
+      "type": "Repo",
+      "url": "https://github.com/HazyResearch/Minions",
+      "author": "HazyResearch"
+    },
+    {
+      "title": "SecEmb · SecEmb: Sparsity-Aware Secure Federated Learning of On-Device Recommender System with Large Embedding",
+      "type": "Repo",
+      "url": "https://github.com/NusIoraPrivacy/SecEmb",
+      "author": "NusIoraPrivacy"
+    },
+    {
+      "title": "SecEmb: Sparsity-Aware Secure Federated Learning of On-Device Recommender System with Large Embedding",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/mai25a.html",
+      "author": "Peihua Mai"
+    },
+    {
+      "title": "On-Device Collaborative Language Modeling via a Mixture of Generalists and Specialists",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/fan25h.html",
+      "author": "Dongyang Fan"
+    },
+    {
+      "title": "MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/liu24ce.html",
+      "author": "Zechun Liu"
+    },
+    {
+      "title": "GroupCover: A Secure, Efficient and Scalable Inference Framework for On-device Model Protection based on TEEs",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/zhang24bn.html",
+      "author": "Zheng Zhang"
+    },
+    {
+      "title": "Building an iOS Application | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/on-device-training/ios-app.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Improve image resolution on mobile | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/mobile/superres.html",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Mobile objection detection on iOS | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/mobile/deploy-ios.html",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Object detection and pose estimation with YOLOv8 | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/mobile/pose-detection.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "On-device Large Language Models with Keras and TensorFlow Lite",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/kerasnlp-tflite",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "On-Device Training: Building an Android Application",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/on-device-training/android-app.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "technobird22/llama-Android-example",
+      "type": "Repo",
+      "url": "https://github.com/technobird22/llama-Android-example",
+      "author": "Tsinghua University",
+      "level": 2
+    },
+    {
+      "title": "abdulmominsakib/localmind",
+      "type": "Repo",
+      "url": "https://github.com/abdulmominsakib/localmind",
+      "author": "abdulmominsakib",
+      "level": 2
+    },
+    {
+      "title": "Create a custom model for your image classifier",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/tflite-computer-vision-train-model?hl=en",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "Edge Impulse Inferencing on Android",
+      "type": "Repo",
+      "url": "https://github.com/edgeimpulse/example-android-inferencing/blob/main/README.md",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "examples/lite/examples/audio_classification/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/audio_classification/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/gesture_classification/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/gesture_classification/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/image_segmentation/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/image_segmentation/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/model_personalization/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/model_personalization/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/object_detection/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/object_detection/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/pose_estimation/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/pose_estimation/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/text_classification/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/text_classification/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "ExperimentalMachines/openweights",
+      "type": "Repo",
+      "url": "https://github.com/ExperimentalMachines/openweights",
+      "author": "ExperimentalMachines",
+      "level": 2
+    },
+    {
+      "title": "jakansha2001/gemma-on-device-demo",
+      "type": "Repo",
+      "url": "https://github.com/jakansha2001/gemma-on-device-demo",
+      "author": "Jakansha Jain",
+      "level": 2
+    },
+    {
+      "title": "lamaboshi/ai-vision-scanner",
+      "type": "Repo",
+      "url": "https://github.com/lamaboshi/ai-vision-scanner",
+      "author": "lamaboshi",
+      "level": 2
+    },
+    {
+      "title": "rdiazjr/droid-llama: Llama cpp wrapper for android, Run LLM in you own android device",
+      "type": "Repo",
+      "url": "https://github.com/rdiazjr/droid-llama",
+      "author": "rdiazjr",
+      "level": 2
+    },
+    {
+      "title": "Recognize Flowers with TensorFlow Lite on Android",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/recognize-flowers-with-tensorflow-on-android?hl=en",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "rockname/PhotoSelectionClassifier",
+      "type": "Repo",
+      "url": "https://github.com/rockname/PhotoSelectionClassifier",
+      "author": "rockname",
+      "level": 3
+    },
+    {
+      "title": "RunanywhereAI/react-native-starter-app: React Native Starter App using RunAnywhere SDK",
+      "type": "Repo",
+      "url": "https://github.com/RunanywhereAI/react-native-starter-app",
+      "author": "RunAnywhere",
+      "level": 2
+    },
+    {
+      "title": "RunanywhereAI/runanywhere-android",
+      "type": "Repo",
+      "url": "https://github.com/RunanywhereAI/runanywhere-android",
+      "author": "RunAnywhere",
+      "level": 2
+    },
+    {
+      "title": "uakbr/WhisperKit-iOS-Demo: An iOS application that provides real-time speech transcription using WhisperKit",
+      "type": "Repo",
+      "url": "https://github.com/uakbr/WhisperKit-iOS-Demo",
+      "author": "uakbr",
+      "level": 2
+    },
+    {
+      "title": "umerahmedd/Object-Recognition-Swift",
+      "type": "Repo",
+      "url": "https://github.com/umerahmedd/Object-Recognition-Swift",
+      "author": "umerahmedd",
+      "level": 2
+    },
+    {
+      "title": "Update your app to use a spam filtering Machine Learning model",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/tflite-nlp-update-app?hl=en",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "Write a mobile image classification Android application",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/mobile/deploy-android.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "QNN Execution Provider",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/execution-providers/QNN-ExecutionProvider.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Detect objects in images with ML Kit: Android",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/mlkit-android-odt",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "preeti-chauhan/cv-proto-03-live-object-detector",
+      "type": "Repo",
+      "url": "https://github.com/preeti-chauhan/cv-proto-03-live-object-detector",
+      "author": "Preeti Chauhan",
+      "level": 2
+    },
+    {
+      "title": "callstackincubator/ai: On-device LLM execution in React Native with Vercel AI SDK compatibility",
+      "type": "Repo",
+      "url": "https://github.com/callstackincubator/ai",
+      "author": "Callstack",
+      "level": 2
+    },
+    {
+      "title": "google-ai-edge/gallery",
+      "type": "Repo",
+      "url": "https://github.com/google-ai-edge/gallery",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "mobiledevpro/ai-mobile-chat-app-android: On-device AI Assistant built with Gemma 4 LLM & LiteRT",
+      "type": "Repo",
+      "url": "https://github.com/mobiledevpro/ai-mobile-chat-app-android",
+      "author": "mobiledevpro",
+      "level": 2
+    },
+    {
+      "title": "Train and deploy on-device image classification model with AutoML Vision in ML Kit",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/automl-vision-edge-in-mlkit/index.html",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "john-rocky/executorch-samples",
+      "type": "Repo",
+      "url": "https://github.com/john-rocky/executorch-samples",
+      "author": "John Rocky",
+      "level": 2
+    },
+    {
+      "title": "tucan9389/SemanticSegmentation-CoreML: The example project of inferencing Semantic Segementation using Core ML",
+      "type": "Repo",
+      "url": "https://github.com/tucan9389/SemanticSegmentation-CoreML",
+      "author": "tucan9389",
+      "level": 2
+    },
+    {
+      "title": "chartmann1590/pixeldream: PixelDream - on-device AI image generation Android app",
+      "type": "Repo",
+      "url": "https://github.com/chartmann1590/pixeldream",
+      "author": "chartmann1590",
+      "level": 2
+    },
+    {
+      "title": "joreilly/OnDeviceAI",
+      "type": "Repo",
+      "url": "https://github.com/joreilly/OnDeviceAI",
+      "author": "John O’Reilly",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/video_classification/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/video_classification/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "On-Device Image Generation on Android with MediaPipe",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/mp-image-generation-basic-android?hl=en",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "john-rocky/CoreML-Face-Parsing",
+      "type": "Repo",
+      "url": "https://github.com/john-rocky/CoreML-Face-Parsing",
+      "author": "Daisuke Majima",
+      "level": 2
+    },
+    {
+      "title": "coreml-examples/depth-anything-example/README.md at main · huggingface/coreml-examples",
+      "type": "Repo",
+      "url": "https://github.com/huggingface/coreml-examples/blob/main/depth-anything-example/README.md",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Build ONNX Runtime for Android",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/build/android.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "tucan9389/InstanceSegmentation-CoreML",
+      "type": "Repo",
+      "url": "https://github.com/tucan9389/InstanceSegmentation-CoreML",
+      "author": "tucan9389",
+      "level": 2
+    },
+    {
+      "title": "john-rocky/CoreML-YOLOv5: A sample project how to use YOLOv5 in iOS",
+      "type": "Repo",
+      "url": "https://github.com/john-rocky/CoreML-YOLOv5",
+      "author": "John Rocky",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/digit_classifier/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/digit_classifier/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "mlkit/android/translate-showcase/README.md at master · googlesamples/mlkit",
+      "type": "Repo",
+      "url": "https://github.com/googlesamples/mlkit/blob/master/android/translate-showcase/README.md",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Run SLMs on Snapdragon devices",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/genai/tutorials/snapdragon.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "CoreML-Models/sample_apps/SinSRDemo/README.md at master · john-rocky/CoreML-Models",
+      "type": "Repo",
+      "url": "https://github.com/john-rocky/CoreML-Models/blob/master/sample_apps/SinSRDemo/README.md",
+      "author": "John Rocky",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/recommendation/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/recommendation/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "Vulkan Backend",
+      "type": "Docs",
+      "url": "https://docs.pytorch.org/executorch/stable/android-vulkan.html",
+      "author": "PyTorch",
+      "level": 3
+    },
+    {
+      "title": "Gesture Recognizer",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Face Landmarker",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Hand Landmarker",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Audio Classifier",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/audio/audio_classifier/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Build intelligent Android apps: On-device inference",
+      "type": "Article",
+      "url": "https://developer.android.com/blog/posts/build-intelligent-android-apps-on-device-inference",
+      "author": "Android Developers",
+      "level": 2
+    },
+    {
+      "title": "Semantic search using the Embeddings API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/embedding/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "PhiCookBook/md/02.Application/01.TextAndChat/Phi3/UsingPhi35TFLiteCreateAndroidApp.md at main · microsoft/PhiCookBook · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/PhiCookBook/blob/main/md/02.Application/01.TextAndChat/Phi3/UsingPhi35TFLiteCreateAndroidApp.md",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Selfie segmentation with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/selfie-segmentation/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GitHub - stevan-milovanovic/LiteRT-for-Android: Image Classification, Image Captioning and LLM inference with LiteRT · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/stevan-milovanovic/LiteRT-for-Android",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Build agentic workflows with Gemini Nano",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/agent/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "ML Kit’s Prompt API",
+      "type": "Article",
+      "url": "https://developer.android.com/blog/posts/ml-kit-s-prompt-api-unlock-custom-on-device-gemini-nano-experiences",
+      "author": "Android Developers",
+      "level": 2
+    },
+    {
+      "title": "Image Classifier",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/image_classifier/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "ORT Mobile Model Export Helpers | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/mobile/helpers/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Object Detector",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/object_detector/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "NNAPI Execution Provider",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/execution-providers/NNAPI-ExecutionProvider",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Image Segmenter",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Pose Landmarker",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Holistic Landmarker",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/holistic_landmarker/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Face Detector",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/face_detector/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Image Embedder",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/image_embedder/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Text Classifier",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/text/text_classifier/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Interactive Segmenter",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/interactive_segmenter/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Language Detector",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/text/language_detector/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Scan barcodes with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/barcode-scanning/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Detect faces with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/face-detection/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Detect face mesh info with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/face-mesh-detection/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Label images with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/image-labeling/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Label images with a custom model on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/image-labeling/custom-models/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Detect and track objects with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/object-detection/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Detect, track and classify objects with a custom classification model on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/object-detection/custom-models/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Recognizing digital ink with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/digital-ink-recognition/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Detect poses with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/pose-detection/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Subject segmentation with ML Kit for Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/subject-segmentation/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Identify the language of text with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/language/identification/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Translate text with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/language/translation/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Generate smart replies with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/language/smart-reply/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Extract entities with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/language/entity-extraction/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Decisions API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/decision/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Speech Recognition API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/speech-recognition/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Speech Translation API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/speech-translation/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Text to Speech API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/text-to-speech/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Image Description API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/image-description/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Summarization API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/summarization/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Proofreading API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/proofreading/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Rewriting API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/rewriting/android",
+      "author": "Google",
+      "level": 2
+    }
+  ]
+}

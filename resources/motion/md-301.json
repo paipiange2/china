@@ -1,0 +1,726 @@
+{
+  "skill": "Remotion & Video-as-Code",
+  "resources": [
+    {
+      "title": "Basics",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/basics",
+      "level": 1
+    },
+    {
+      "title": "Compositions",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/compositions",
+      "level": 1
+    },
+    {
+      "title": "Your first video",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/your-first-video",
+      "level": 1
+    },
+    {
+      "title": "Animating properties",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/animating-properties",
+      "level": 1
+    },
+    {
+      "title": "Using fonts",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/fonts",
+      "level": 1
+    },
+    {
+      "title": "Using effects",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/effects",
+      "level": 1
+    },
+    {
+      "title": "Effects library",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/effects",
+      "level": 1
+    },
+    {
+      "title": "Remotion Studio",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/studio",
+      "level": 1
+    },
+    {
+      "title": "Starting the Studio",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/studio/start",
+      "level": 1
+    },
+    {
+      "title": "Configuration file",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/config",
+      "level": 1
+    },
+    {
+      "title": "Passing props",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/passing-props",
+      "level": 1
+    },
+    {
+      "title": "Parameterized videos",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/parameterized-rendering",
+      "level": 1
+    },
+    {
+      "title": "Defining a schema",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/schemas",
+      "level": 1
+    },
+    {
+      "title": "More Elements",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/elements/libraries",
+      "level": 1
+    },
+    {
+      "title": "How to Use Remotion with ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9PwpJpJJ3IY",
+      "level": 1
+    },
+    {
+      "title": "Claude + Remotion Just RETIRED video editors... (ULTIMATE REMOTION TUTORIAL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oWkUwno6b0E",
+      "level": 1
+    },
+    {
+      "title": "Remotion Tutorial 2026 - How to Use Remotion (full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GMyYsj3SSYs",
+      "level": 1
+    },
+    {
+      "title": "This video was made with code. But how?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=deg8bOoziaE",
+      "level": 1
+    },
+    {
+      "title": "Claude Code + Remotion = FREE Motion Graphics Tutorial (No Subscription)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kXmY6yQa5q4",
+      "level": 1
+    },
+    {
+      "title": "Complete Remotion Tutorial for Beginners: Install, Setup & Master Motion Graphics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0-Uw6O52wI4",
+      "level": 1
+    },
+    {
+      "title": "I Made Video Animations in Seconds with Remotion (Beginner-Friendly)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PrGYLd7yu1s",
+      "level": 1
+    },
+    {
+      "title": "Remotion - Full Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pVPU1PnhXGs",
+      "level": 1
+    },
+    {
+      "title": "Full Remotion Tutorial to Create Insane Motion Graphics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f393grXJn9E",
+      "level": 1
+    },
+    {
+      "title": "Everything Claude Code + Remotion Can Do in 2026 (Full Animation Breakdown)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OX80FZjHJ7o",
+      "level": 1
+    },
+    {
+      "title": "How To Use Remotion Better Than 99% Of People (AI Video Editing)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6bZrTSUR0RM",
+      "level": 1
+    },
+    {
+      "title": "Remotion Tutorial for Beginners: Install, Run, and See What It Can Do",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9ewPA1Xnvuc",
+      "level": 1
+    },
+    {
+      "title": "100+ Ways To NEVER EDIT AGAIN With Claude Code (Ultimate Remotion Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=56lCqhE1uAo",
+      "level": 1
+    },
+    {
+      "title": "Claude + Remotion Just RETIRED video editors... (Full Remotion Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-Ut8Jm0O_oA",
+      "level": 1
+    },
+    {
+      "title": "How to Use Remotion With Claude Code to Edit Videos Automatically (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qcV1W3uGHXE",
+      "level": 1
+    },
+    {
+      "title": "Remotion: How To Get Started Making Videos With Code (Beginner's Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PP9kekHoXRk",
+      "level": 1
+    },
+    {
+      "title": "Claude Code + Remotion Tutorial: Create Motion Graphics with AI (Too EASY!!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cn_pKdlr1kE",
+      "level": 1
+    },
+    {
+      "title": "Remotion: How To Open & Use Templates (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SDkgpoB6YzA",
+      "level": 1
+    },
+    {
+      "title": "How To Add Remotion Skill To Claude (𝟮𝟬𝟮𝟲) | 100% WORKS | NO Yapping, To The Point! | FAST & EASY",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lByFPTC25Lo",
+      "level": 1
+    },
+    {
+      "title": "Remotion - Creating Video through Web Tech (SICK!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UBvrPGMtK5g",
+      "level": 1
+    },
+    {
+      "title": "I Made Vox-Style Motion Graphics Using Only Claude Code & Remotion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7wuYBfE131U",
+      "level": 1
+    },
+    {
+      "title": "Claude Code Tutorial: Edit Videos with Remotion (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9uijvrx8yYI",
+      "level": 1
+    },
+    {
+      "title": "Remotion Tutorial: Turn React Code Into MP4 Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FVDQ292G2pc",
+      "level": 1
+    },
+    {
+      "title": "How to Make Videos & Ads with Claude & Remotion (Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W3H82Gam0TA",
+      "level": 1
+    },
+    {
+      "title": "I Made This Viral Reel Using ONLY Remotion & Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xOhh274Ayac",
+      "level": 1
+    },
+    {
+      "title": "Claude Code Can Now Automate Your Videos (Remotion + Opus 5.5)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6_rCyryA6hg",
+      "level": 1
+    },
+    {
+      "title": "Create Motion Graphics with Claude Code + Remotion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MAhkbZHcbLA",
+      "level": 1
+    },
+    {
+      "title": "How to Add REMOTION Video Skill to Claude AI (Install Remotion in Claude Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FHHJuJHoBeU",
+      "level": 1
+    },
+    {
+      "title": "Project: Interactive micro-interaction kit",
+      "type": "Docs",
+      "url": "https://motion.dev/examples",
+      "level": 1
+    },
+    {
+      "title": "How I Edit Videos with Claude Code (Remotion + Claude Code Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BNPlUj-CxB0",
+      "author": "Aidan Stanik"
+    },
+    {
+      "title": "Stop Using After Effects: Build an Automated Video Factory with Claude Code & React",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TP3_XRnBHYs",
+      "author": "Brand Tech Authority"
+    },
+    {
+      "title": "How to Make Vox-Style Motion Graphics with AI + Remotion (Code-Made Animations)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=InqhMhAu7l0",
+      "author": "themini_minimumguy"
+    },
+    {
+      "title": "Remotion: Building Editable Video with React",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YBixUDlotc8",
+      "author": "updownx"
+    },
+    {
+      "title": "remotion generate video automatically using nodejs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RF9FVkBEuTs",
+      "author": "The Logical Indian"
+    },
+    {
+      "title": "React Wednesdays: Remotion, a React Framework for Making Videos w/ Jonny Burger",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OMFTeoE6Wk8",
+      "author": "Kendo UI"
+    },
+    {
+      "title": "Making Videos with CODE+AI? My First Experience Using Remotion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nl-dvtY38vY",
+      "author": "CyberBlueCollarBrandon"
+    },
+    {
+      "title": "I Replaced CapCut With Code: Automated 2D Explainer Videos Using Remotion + AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sjk1Q8LW7oM",
+      "author": "Learn AI"
+    },
+    {
+      "title": "Building videos programmatically with React & Remotion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qlYhdO11EfQ",
+      "author": "Maximilian Schwarzmüller Extended"
+    },
+    {
+      "title": "How to Recreate This Motion Graphic in React with Remotion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OSXXLmu8HgQ",
+      "author": "Mavenshots"
+    },
+    {
+      "title": "Remotion + React Tutorial | First Aid CPR Promo Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uK83S8DPoAM",
+      "author": "Make Task Easy"
+    },
+    {
+      "title": "How to write videos in React with Remotion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n2EEV7iLnfs",
+      "author": "Chris Chinchilla"
+    },
+    {
+      "title": "How to Use Remotion With ChatGPT to Create AI Animations (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SBTrNlV7F5I",
+      "author": "Enkay Studio"
+    },
+    {
+      "title": "How To Create Professional Videos with Remotion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W32CbuAil8I",
+      "author": "Variable X"
+    },
+    {
+      "title": "Making Remotion Videos with Claude Code Skills",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z87bczUZ0uo",
+      "author": "chantastic"
+    },
+    {
+      "title": "Claude Code + Remotion creates Insane Content (NEW Skill)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sthv8xcy2y4",
+      "author": "Giovanni Beggiato"
+    },
+    {
+      "title": "video-shotcraft GitHub Overview: 2.5D React Video Production Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1CnCelLSheg",
+      "author": "Alex Hitt"
+    },
+    {
+      "title": "Full 3D Animation using Remotion with Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NTfXwQ85suw",
+      "author": "Lukas Margerie"
+    },
+    {
+      "title": "Remotion: Create Videos Programmatically!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DCeh1USebns",
+      "author": "Dispatch"
+    },
+    {
+      "title": "[ENG] Remotion - Making videos with React",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ua2q88wNVSM",
+      "author": "Feregrino"
+    },
+    {
+      "title": "How to Automate Motion Graphics with React & Remotion (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=52-frtHkPgE",
+      "author": "Enkay Studio"
+    },
+    {
+      "title": "Create motion graphics with AI – Simple tutorial for beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5NRAOnKc3c8",
+      "author": "Remotion"
+    },
+    {
+      "title": "Remotion GitHub Tutorial: Build React Videos with Data-Driven Templates",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IObdSQh8XdI",
+      "author": "Alex Hitt"
+    },
+    {
+      "title": "Claude Code + Remotion: Generate Pro Videos in Minutes (Full Tutorial 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VVqNw2bkDdo",
+      "author": "Ali Tala"
+    },
+    {
+      "title": "Generate Animated Videos with Claude Code (Remotion Agent Skill Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EwKCAgt4aKI",
+      "author": "Snapper AI"
+    },
+    {
+      "title": "How to Make Animated Videos with Claude Code and Remotion (beginner guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NmqnMWpBv1Q",
+      "author": "Sambit Automation Labs"
+    },
+    {
+      "title": "You can now VibeCreate Videos (Remotion Skill + Copilot CLI tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QkFD34e7Daw",
+      "author": "Kedasha Kerr | Engineering, AI & Tech"
+    },
+    {
+      "title": "AI Video & Video Editing For Free (Claude Code + Remotion + Antigravity Tutorial), No More CapCut!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CcsJTnmX1CM",
+      "author": "To Learn AI AutoMation"
+    },
+    {
+      "title": "AntiGravity's New VIDEO Editing (Remotion) Skills Are Insane",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l5L3iZzk408",
+      "author": "AI with Surya"
+    },
+    {
+      "title": "How I Vibe Code Technical Videos With Claude Code and Remotion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z7Bkf3Vc63U",
+      "author": "John Hartquist"
+    },
+    {
+      "title": "Claude Code Can Make Videos Now (Remotion Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vu_XOKKgJtA",
+      "author": "Alex McFarland"
+    },
+    {
+      "title": "Codex Just Replaced 1,000 Hours of Video Editing Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xdy1vkhSz-M",
+      "author": "Riley Brown"
+    },
+    {
+      "title": "Editor Starter – A template for building your own video editor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KwMMm1n3giU",
+      "author": "Remotion"
+    },
+    {
+      "title": "Remotion tutorial: make your first video with React code (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P0lASpzHQko",
+      "author": "FasterFold"
+    },
+    {
+      "title": "Product Demo Videos with Claude Code + Remotion (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wT6cIlOkNts",
+      "author": "AiMarketingGuy"
+    },
+    {
+      "title": "Claude Code Edited This Video (Full Remotion Setup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yexvbAhkofw",
+      "author": "Max Tokens"
+    },
+    {
+      "title": "How I Make Product Promo Videos with AI and Code - Remotion Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8rQfYOpmSWU",
+      "author": "Emanuele Di Pietro"
+    },
+    {
+      "title": "Claude Code + Remotion Tutorial: Create AI Videos From Scratch (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CyP0LPoQr4A",
+      "author": "Beyond Prompts"
+    },
+    {
+      "title": "Remotion Explained: Make Videos with React and AI Agents (Skills, Lambda, License)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c25Kp9xTDms",
+      "author": "StackWhiz"
+    },
+    {
+      "title": "I Forced Claude to Clone Any Video Editing Style in Remotion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QzvMFvKdvc4",
+      "author": "Ryan Musselman"
+    },
+    {
+      "title": "Build Product Explainer Videos with AI & Remotion MCP (Tutorial) [ENG]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z1Q0CAy6OEo",
+      "author": "Kashan Creates"
+    },
+    {
+      "title": "How I Created a Professional Motion Graphics Video With Claude Code + Remotion Skills (No Editing)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xAUifztpib8",
+      "author": "Andy Lo"
+    },
+    {
+      "title": "Claude Code can now make videos (with Remotion)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dmj2HBFfSro",
+      "author": "AI World Builders"
+    },
+    {
+      "title": "How to Make Animated Videos With Claude Code + Remotion (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_yTlPRg9Y3k",
+      "author": "Prab | AI Automation"
+    },
+    {
+      "title": "Build REMOTION videos in 60s | Step by Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CZXZyMyo_lo",
+      "author": "AiTLDR"
+    },
+    {
+      "title": "Editing video was HARD until I found Remotion (Beginner friendly tutorial) w/ OpenCode",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K4DxhkFUFyM",
+      "author": "CodingMenace"
+    },
+    {
+      "title": "Vibecreating Videos JUST became a Reality (Claude Code x Remotion tutorial for non-coders)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7J0ru0g3RUw",
+      "author": "Jay E | RoboNuggets"
+    },
+    {
+      "title": "Claude Can Make Videos Now (Remotion) Tutorial -For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vjt_xN0cczk",
+      "author": "Beedigitally"
+    },
+    {
+      "title": "Create Motion Graphics with AI Using Claude + Devin + Remotion | Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6trsFceFYSE",
+      "author": "Aryan Thakor"
+    },
+    {
+      "title": "Remotion Claude Code — Full Tutorial for Beginners (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pBda0YjfD9s",
+      "author": "BOT BYTES"
+    },
+    {
+      "title": "Remotion Masterclass: The VERY ADVANCED System Behind AI Motion Graphics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PFHVxq1S6F0",
+      "author": "FRMWRKD-EXPLAINED"
+    },
+    {
+      "title": "Integrate Remotion Lambda into your app",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dQyPUasZY7I",
+      "author": "Remotion"
+    },
+    {
+      "title": "Remotion Step-by-Step Tutorial: Your First Animated Video, No Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9ITRqKL0nsg",
+      "author": "Kora说AI"
+    },
+    {
+      "title": "Claude Now Does Video (FOR FREE) Thanks To JavaScript",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rscb1DgJtNg",
+      "author": "Chase AI"
+    },
+    {
+      "title": "Claude Code Can Make Videos Now (Remotion Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YNV-a4rsUiE",
+      "author": "Mike"
+    },
+    {
+      "title": "Remotion + Claude Tutorial: Create Unlimited AI Videos (Full Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t0VqcV9Zp84",
+      "author": "Ninjas Ai"
+    },
+    {
+      "title": "How to Make Motion Graphics With Claude Code + Remotion (Complete Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0LpttENXWuw",
+      "author": "SmartBloom AI"
+    },
+    {
+      "title": "Set Up Claude + Remotion in 3 Minutes | Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k46McCC9fKo",
+      "author": "LAB275 - BUILD WHAT'S NEXT"
+    },
+    {
+      "title": "Claude Code Can Make Explainer Videos Now! (Remotion Setup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BWZ33UnQYfw",
+      "author": "SkillCurb"
+    },
+    {
+      "title": "Remotion Video Tutorial for Beginners | Create Stunning Videos with React",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V6kEWlUrsfs",
+      "author": "Rimon Kumar"
+    },
+    {
+      "title": "Remotion: The Part Most Tutorials Miss",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=afOhGY5Y3xw",
+      "author": "Michael Jamieson"
+    },
+    {
+      "title": "Build AI Marketing Videos With Code: Remotion + Claude (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dijFhq5_0Ys",
+      "author": "Graydon Webster"
+    },
+    {
+      "title": "motion-canvas/examples: A set of examples for Motion Canvas",
+      "type": "Repo",
+      "url": "https://github.com/motion-canvas/examples",
+      "author": "Motion Canvas",
+      "level": 3
+    },
+    {
+      "title": "Playing videos in sequence",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/videos/sequence",
+      "author": "Remotion",
+      "level": 3
+    },
+    {
+      "title": "Signals | Motion Canvas",
+      "type": "Course",
+      "url": "https://motioncanvas.io/docs/signals/",
+      "author": "Motion Canvas",
+      "level": 2
+    },
+    {
+      "title": "Tweening | Motion Canvas",
+      "type": "Course",
+      "url": "https://motioncanvas.io/docs/tweening/",
+      "author": "Motion Canvas",
+      "level": 2
+    },
+    {
+      "title": "Recreating the Apple fireworks animation",
+      "type": "Course",
+      "url": "https://www.remotion.dev/learn/apple-wow",
+      "author": "Remotion",
+      "level": 2
+    },
+    {
+      "title": "Prepend an image to a video with Remotion and animate it",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IY93o8eoqO0",
+      "author": "Baptiste Devessier",
+      "level": 2
+    },
+    {
+      "title": "Using Remotion for AI Generated Motion Graphics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ctNCOCFa3AE",
+      "author": "Ripple Training",
+      "level": 2
+    },
+    {
+      "title": "Rendering | Motion Canvas",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/rendering/",
+      "author": "Motion Canvas",
+      "level": 2
+    },
+    {
+      "title": "Remotion + React Three Fiber Starter Template",
+      "type": "Repo",
+      "url": "https://github.com/remotion-dev/remotion-three-gltf-example",
+      "author": "Remotion",
+      "level": 3
+    },
+    {
+      "title": "Remotion Mapbox example",
+      "type": "Repo",
+      "url": "https://github.com/remotion-dev/mapbox-example",
+      "author": "Remotion",
+      "level": 3
+    },
+    {
+      "title": "Transitions",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transitioning",
+      "author": "Remotion",
+      "level": 2
+    },
+    {
+      "title": "Animation flow",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/flow",
+      "author": "Motion Canvas",
+      "level": 2
+    },
+    {
+      "title": "Scene hierarchy",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/hierarchy",
+      "author": "Motion Canvas",
+      "level": 2
+    }
+  ]
+}

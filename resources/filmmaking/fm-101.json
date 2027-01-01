@@ -1,0 +1,1552 @@
+{
+  "skill": "Story, Script & Visual Look Dev",
+  "resources": [
+    {
+      "title": "The next Higgsfield Selected is ORIGINS EP.",
+      "type": "X",
+      "url": "https://x.com/higgsfield_ai/status/2124926392924012996",
+      "level": 1
+    },
+    {
+      "title": "AI storytelling is crazy now chatgpt image 2 can turn any story idea into storyboard with cast design..",
+      "type": "X",
+      "url": "https://x.com/EHuanglu/status/2052397863808938154",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT Image 2.5 is crazy for storytelling..",
+      "type": "X",
+      "url": "https://x.com/EHuanglu/status/2097519538632024103",
+      "level": 1
+    },
+    {
+      "title": "How To Become A Master Storyteller",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t5Z-Q1bg1tU",
+      "level": 1
+    },
+    {
+      "title": "Arena Zero 2 is our first short film made on Seedance 2.6.",
+      "type": "X",
+      "url": "https://x.com/higgsfield_ai/status/2134032667264131125",
+      "level": 1
+    },
+    {
+      "title": "how to FILM like a PRO in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vHfVI_4unYY",
+      "level": 1
+    },
+    {
+      "title": "Plans and access — Google AI plans",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/google-ai-plans",
+      "level": 1
+    },
+    {
+      "title": "Transcription",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/speech-to-text",
+      "level": 1
+    },
+    {
+      "title": "AI is ready to make full films Seedance 2.0 now can read your entire shot list to generate a full story..",
+      "type": "X",
+      "url": "https://x.com/EHuanglu/status/2054932133349883962",
+      "level": 1
+    },
+    {
+      "title": "this guy generated a 108-minute anime from the Iliad in one Claude chat i broke down how he did it, here's the whole workflow to repeat it:",
+      "type": "X",
+      "url": "https://x.com/DeRonin_/status/2136988382114762775",
+      "level": 1
+    },
+    {
+      "title": "UCLA Film Professor Shows You How to Become an Excellent Storyteller",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OmfP9WcGjBE",
+      "level": 1
+    },
+    {
+      "title": "it will instantly direct your first studio level AI anime film with every prompt, shot list and workflow ready for you",
+      "type": "X",
+      "url": "https://x.com/alannnfx/status/2136351997091856850",
+      "level": 1
+    },
+    {
+      "title": "the call of cthulhu just got a 13-minute anime adaptation how to do it in a single chat with claude opus 5.6 and higgsfield mcp > connect hi",
+      "type": "X",
+      "url": "https://x.com/bozurik/status/2136970144974844003",
+      "level": 1
+    },
+    {
+      "title": "Visual Storytelling 101",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iWQQgZh9EyE",
+      "level": 1
+    },
+    {
+      "title": "Master Google VEO 3.1- AI Video Generation, Storytelling & Ad Creation Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O8-vsMM8hSI",
+      "level": 1
+    },
+    {
+      "title": "Composition In Storytelling",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CvLQJReDhic",
+      "level": 1
+    },
+    {
+      "title": "50 Filmmaking Tips That Actually Make a Difference.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xi53hKFyLDw",
+      "level": 1
+    },
+    {
+      "title": "Filmmaking Advice for 30 Minutes Straight…",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7TeEIBxSed0",
+      "level": 1
+    },
+    {
+      "title": "The Complete AI Filmmaking Course — Script to Finished Movie (Free Masterclass)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8VewHLh74k4",
+      "level": 1
+    },
+    {
+      "title": "The Art Direction Playbook for Filmmakers (+ Best Tools To Use)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BPyXCb_4nI4",
+      "level": 1
+    },
+    {
+      "title": "youtube-transcript",
+      "type": "Repo",
+      "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript",
+      "level": 1
+    },
+    {
+      "title": "screenplay-generator-skill",
+      "type": "Repo",
+      "url": "https://github.com/mariozhaofan-pixel/screenplay-generator-skill",
+      "level": 1
+    },
+    {
+      "title": "write-screenplay-skill",
+      "type": "Repo",
+      "url": "https://github.com/egguy886/write-screenplay-skill",
+      "level": 1
+    },
+    {
+      "title": "visual-storytelling-skills",
+      "type": "Repo",
+      "url": "https://github.com/leynos/visual-storytelling-skills",
+      "level": 1
+    },
+    {
+      "title": "reelscript",
+      "type": "Repo",
+      "url": "https://github.com/reelbenchai/reelscript",
+      "level": 1
+    },
+    {
+      "title": "write-chinese-long-screenplay",
+      "type": "Repo",
+      "url": "https://github.com/mudden2380078550-creator/write-chinese-long-screenplay",
+      "level": 1
+    },
+    {
+      "title": "LLM101n",
+      "type": "Repo",
+      "url": "https://github.com/karpathy/LLM101n",
+      "level": 1
+    },
+    {
+      "title": "BETTER Visual Storytelling With This Simple Technique",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OrG3kHkLJyo",
+      "level": 1
+    },
+    {
+      "title": "Directing Without Words: Visual Storytelling in Film",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WMcWLFtGnAs",
+      "level": 1
+    },
+    {
+      "title": "Storytelling with Cinematic Sound Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VJ8HEfA5tLg",
+      "level": 1
+    },
+    {
+      "title": "Why Simple Storytelling Makes Better Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UPtkVL0CrLU",
+      "level": 1
+    },
+    {
+      "title": "screenplay-review-checklist",
+      "type": "Repo",
+      "url": "https://github.com/zhlmi/screenplay-review-checklist",
+      "level": 1
+    },
+    {
+      "title": "33 JS concepts every JavaScript developer should know",
+      "type": "Repo",
+      "url": "https://github.com/leonardomso/33-js-concepts",
+      "level": 1
+    },
+    {
+      "title": "500 JavaScript Practice Labs",
+      "type": "Repo",
+      "url": "https://github.com/labex-labs/javascript-practice-labs",
+      "level": 1
+    },
+    {
+      "title": "Shep",
+      "type": "Repo",
+      "url": "https://github.com/shep-ai/shep",
+      "level": 1
+    },
+    {
+      "title": "Documentary Storytelling: Master 3 Act Structure",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7Y3DvzFSc4o",
+      "level": 1
+    },
+    {
+      "title": "Intro to Better Storytelling (4 steps in 5min)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J6P8bWrjeIg",
+      "level": 1
+    },
+    {
+      "title": "Filmmaking & Storytelling with Casey Neistat on Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ws6aqHNTu98",
+      "level": 1
+    },
+    {
+      "title": "Storytelling For Filmmakers (Things Your Story MUST Have)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eqRBAvEdd68",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate 7-Step Story Structure for Documentary Filmmakers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gK1ari0p1WQ",
+      "level": 1
+    },
+    {
+      "title": "How to Make Long AI Videos with Consistent Characters (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dOmKYJoRboE",
+      "level": 1
+    },
+    {
+      "title": "Create HYPERREALISTIC Consistent AI Characters - FREE & LOCAL! [Full ComfyUI Masterclass 2025]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PhiPASFYBmk",
+      "level": 1
+    },
+    {
+      "title": "Google Veo 3 Tutorial: Make Cinematic AI Videos with Just a Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IjF5Uun2jrM",
+      "level": 1
+    },
+    {
+      "title": "how to get character consistency in AI UGC with multiple ad variations… the problem with AI UGC is that it regenerates the face drifts diffe",
+      "type": "X",
+      "url": "https://x.com/sulfursz/status/2134744662351261741",
+      "level": 1
+    },
+    {
+      "title": "The Complete Guide to Making Cinematic AI Videos (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HMVSCEh72n4",
+      "level": 1
+    },
+    {
+      "title": "Cinematic SOUND DESIGN Tutorial for FILMMAKING",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JoNT_kob3-8",
+      "level": 1
+    },
+    {
+      "title": "How to Turn a Storyboard into a Full AI Video in Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Is4wgEpPMJQ",
+      "level": 1
+    },
+    {
+      "title": "How to Storyboard Realistic AI Videos with Google Flow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xZx5940qoKE",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Storyboards with Higgsfield Popcorn in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DGr6LP6EeNc",
+      "level": 1
+    },
+    {
+      "title": "I cancelled every creative subscription I had, these 20 GitHub repos are my secret free f*cking gold for Fable 5.2 and Opus 5.5 users Films.",
+      "type": "X",
+      "url": "https://x.com/0xPromptz/status/2130301418032468020",
+      "level": 1
+    },
+    {
+      "title": "Prompt example: Create a 30-second fast-paced cinematic Japanese anime cooking video showing the preparation of authentic katsudon, enti",
+      "type": "X",
+      "url": "https://x.com/Goodmanprotocol/status/2098845134326808734",
+      "level": 1
+    },
+    {
+      "title": "Prompt: Create a 30-second ultra-photorealistic live-action university vlog of a European brunette in her mid-20s waking to a rainy morning,",
+      "type": "X",
+      "url": "https://x.com/nawalsehar/status/2103337966416621703",
+      "level": 1
+    },
+    {
+      "title": "Kling AI 4.0 Tutorial | How to Make Cinematic AI Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PzOH1v5GaW0",
+      "level": 1
+    },
+    {
+      "title": "Invideo Vision Tutorial 2026 | Create Cinematic Storyboards with AI for FREE (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FOqZOyeEejw",
+      "level": 1
+    },
+    {
+      "title": "Prompt: Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinary summer evening in the life of a young Korean woman",
+      "type": "X",
+      "url": "https://x.com/AIwithkhan/status/2092971211169100048",
+      "level": 1
+    },
+    {
+      "title": "How to Create Cinematic AI MOVIES STEP BY STEP | AI Movie Tutorial & AI Filmmaking With Topview AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1Th6VsAAUXg",
+      "level": 1
+    },
+    {
+      "title": "Google Flow Free Tutorial: How To Make Cinematic AI Videos With No Editing Skills",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wj8sGbKhNtU",
+      "level": 1
+    },
+    {
+      "title": "How To Create Cinematic AI Videos - AI Filmmaking Beginner Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RL7FQcw2C6k",
+      "level": 1
+    },
+    {
+      "title": "Generate endless CONSISTENT CHARACTERS from one input image! (ComfyUI Tutorial + Installation Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=grtmiWbmvv0",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.5 frozen time + rewind effect prompt is below Photorealistic cinematic 1950s American diner, chrome stools, red vinyl, neon glo",
+      "type": "X",
+      "url": "https://x.com/techhalla/status/2083389002552664385",
+      "level": 1
+    },
+    {
+      "title": "I came like a STORM Seedance 2.5 Prompt : Create a ultra-realistic cinematic fashion video using the uploaded images as exact visual refere",
+      "type": "X",
+      "url": "https://x.com/AIwithkhan/status/2099707375943066094",
+      "level": 1
+    },
+    {
+      "title": "Prompt Engineering Course for Cinematic Ai Videos Part 2| A Must Learn Skill of 2026🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nAPOFIfjPJc",
+      "level": 1
+    },
+    {
+      "title": "GPT image 2.6 On ChatGPT.",
+      "type": "X",
+      "url": "https://x.com/Maercihh/status/2127394792141476137",
+      "level": 1
+    },
+    {
+      "title": "Made with seedance 2.5 Prompt Create a high-quality vertical 9:16 3D animated educational kids video in a bright, colorful, cute nursery-r",
+      "type": "X",
+      "url": "https://x.com/Zarnab_with_Ai/status/2104764823091490851",
+      "level": 1
+    },
+    {
+      "title": "A containment breach in the lab sent things wrong fast.",
+      "type": "X",
+      "url": "https://x.com/auqibhabib/status/2099725768310009982",
+      "level": 1
+    },
+    {
+      "title": "How To Create Cinematic Ai Videos - AI Filmmaking Advanced Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qa1j09jHMs8",
+      "level": 1
+    },
+    {
+      "title": "How to Use Google Flow to Create Cinematic AI Videos (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YW9c8gV5Otc",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.5 Tutorial: Cinematic AI Video From Start To Finish",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H0Ahmz2xuvs",
+      "level": 1
+    },
+    {
+      "title": "Dune Sound Design Explained — The Cinematic Sounds of Villeneuve's Sci-Fi Epic",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-KHcbp8szrY",
+      "level": 1
+    },
+    {
+      "title": "How To Create Consistent Characters In Midjourney 2026 ( Step By Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rDL7GrzLuGE",
+      "level": 1
+    },
+    {
+      "title": "How To Create Long AI Animation Videos With Consistent Characters - Kling 3.0",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0CjArtUh_Wg",
+      "level": 1
+    },
+    {
+      "title": "Create Cinematic AI Ads with Seedance 2.5 - Full guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kGku3TTiYO8",
+      "level": 1
+    },
+    {
+      "title": "Expert's Only Guide to Cinematic AI Video Making (free resources for better generation outputs)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8g3Z1geC8BU",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.5 on @dreamina_ai Prompt - CAMERA / LOOK: Handheld mini DV camcorder footage filmed by the subject herself.",
+      "type": "X",
+      "url": "https://x.com/Strength04_X/status/2083094742682787939",
+      "level": 1
+    },
+    {
+      "title": "Made with seedance 2.5 Prompt Create a heartwarming cinematic 3D animated short film about a loving mother and her adorable little daughte",
+      "type": "X",
+      "url": "https://x.com/Zarnab_with_Ai/status/2129175607296843964",
+      "level": 1
+    },
+    {
+      "title": "HUGE Update: Create Consistent Characters in Midjourney (Easy Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7BO_TocisAc",
+      "level": 1
+    },
+    {
+      "title": "Wake up autumn: one step - and the monochrome world blooms with amber Created in @gmi_cloud model: GPT Image 2.5 Sunburst model: Seedance",
+      "type": "X",
+      "url": "https://x.com/churvikv/status/2118324800305111137",
+      "level": 1
+    },
+    {
+      "title": "How I Sound Design My Cinematic Films (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MrDjaN-Fos0",
+      "level": 1
+    },
+    {
+      "title": "Every AI Animation Style Explained - Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XHLtiYL_324",
+      "level": 1
+    },
+    {
+      "title": "I Made a Full Cinematic AI Movie Using This SECRET AI TOOL 🤯 | Seedance 2 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PR-PFcgAxUw",
+      "level": 1
+    },
+    {
+      "title": "GPT Image 2 and Seedance 2.0 on @insmind_com Image Prompt: Create a 2x5 storyboard grid (10 frames) for a 15-second stylized 3D animated sho",
+      "type": "X",
+      "url": "https://x.com/rovvmut_/status/2049900959028109567",
+      "level": 1
+    },
+    {
+      "title": "The Director of Photography Prompt Mastering AI Lighting for Cinematic AI Videos 2026 Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eAdfVXMS91s",
+      "level": 1
+    },
+    {
+      "title": "Ultimate Guide to Cinematic & Photorealistic Ai Image Prompts (for Midjourney)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HWOLsh-7ZHQ",
+      "level": 1
+    },
+    {
+      "title": "How to Turn ANY Storyboard Into an AI Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=12vJv4Yw5L8",
+      "level": 1
+    },
+    {
+      "title": "How to Make Storyboard with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9oy7U-zzTjQ",
+      "level": 1
+    },
+    {
+      "title": "I Made a Hollywood-Style AI Movie with Seedance 2.5 (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_2dEG54O_Qk",
+      "level": 1
+    },
+    {
+      "title": "How to Make Consistent AI Characters in Higgsfield AI (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZsrhdgG0I1E",
+      "level": 1
+    },
+    {
+      "title": "How to Use Storyboard Studio in Google Flow (Step-by-Step)- AI movie from start to finish!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mSw8xFPpn2o",
+      "level": 1
+    },
+    {
+      "title": "How to Create Long AI Videos With Consistent Characters in Higgsfield",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tXQMMMF7Z1g",
+      "level": 1
+    },
+    {
+      "title": "How To Turn a Storyboard into a Video using GPT & Seedance 2.0.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4ZF6rkjJ-W0",
+      "level": 1
+    },
+    {
+      "title": "How to Create Full AI Movie Project From Scratch with Perfect Character Consistency | 100 Storyboard",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bhh8FUOjk9M",
+      "level": 1
+    },
+    {
+      "title": "Dreamina AI is an official platform for Dreamina Seedance 2.5.",
+      "type": "X",
+      "url": "https://x.com/Just_sharon7/status/2083422886686031982",
+      "level": 1
+    },
+    {
+      "title": "Made with seedance 2.5 Prompt Create a beautiful, heartwarming Christmas-themed 3D animated short film in a high-quality Pixar-inspired ci",
+      "type": "X",
+      "url": "https://x.com/Zarnab_with_Ai/status/2123607505645519104",
+      "level": 1
+    },
+    {
+      "title": "SOLO FILMMAKING: How to Turn Any Story Into a Cinematic Film",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y_uQHoVhhcw",
+      "level": 1
+    },
+    {
+      "title": "Funds are burning Hollywood is calling it Amazing!",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2020794007291404726",
+      "level": 1
+    },
+    {
+      "title": "Sound Design for Cinematic Filmmaking | My Process",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I66_LmOTlSk",
+      "level": 1
+    },
+    {
+      "title": "How to Turn Storyboards into Videos with 100% FREE AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X86SMJIEeQQ",
+      "level": 1
+    },
+    {
+      "title": "How to Create MULTIPLE Consistent Characters in Midjourney | 3 Methods | Midjourney CREF Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UQ8o0qiNz5k",
+      "level": 1
+    },
+    {
+      "title": "Let's go! Points are burning, tests are ongoing.",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2020515830874636716",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Videos From a Storyboard (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U30xZxf_9aw",
+      "level": 1
+    },
+    {
+      "title": "How to Create Consistent Characters in MidJourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kigAYkjFXsQ",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate AI Influencer Tutorial: 100% Character Consistency",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i-m5imAgAQo",
+      "level": 1
+    },
+    {
+      "title": "3-Step Workflow To Make Ultra-Realistic AI Ads",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3rDs6FhFoUQ",
+      "level": 1
+    },
+    {
+      "title": "现代田园美学 治愈系短片 Seedance 2.0没有完不成的任务，什么风格都完美驾驭！",
+      "type": "X",
+      "url": "https://x.com/johnAGI168/status/2021818021354848258",
+      "level": 1
+    },
+    {
+      "title": "Basics of Character Mapping In Midjourney! - How to Get Consistent Characters Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o02Uphw0HeI",
+      "level": 1
+    },
+    {
+      "title": "The Secret to Perfect AI Character Consistency (2026 Method)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L5h4tWp6i_k",
+      "level": 1
+    },
+    {
+      "title": "How To Get Started With Storyboarder.ai In 90 Seconds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JbgpeX8rMXQ",
+      "level": 1
+    },
+    {
+      "title": "Create AI Storyboards in Minutes with Google Flow Storyboard Studio | Complete Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DP01Pmbi1qE",
+      "level": 1
+    },
+    {
+      "title": "How To Make Consistent Characters In Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ye8oity4H4U",
+      "level": 1
+    },
+    {
+      "title": "How to Make Viral AI Storyboard Videos with Google Flow for FREE (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DIA9zivwCfo",
+      "level": 1
+    },
+    {
+      "title": "Make a Full 3D Cartoon Animation with FREE AI (Consistent Characters + Lip Sync)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=stysNDEAqVA",
+      "level": 1
+    },
+    {
+      "title": "How To Turn Storyboards Into Long AI Cartoon Animations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=olXpy9Hu7R8",
+      "level": 1
+    },
+    {
+      "title": "How To Make AI Commercials Using Midjourney AI & Kling 2.1 Start & End Frame",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XwyUUkQ1Njs",
+      "level": 1
+    },
+    {
+      "title": "How I Made a Whole Movie in Google Flow | Consistent Characters & Voice, Free",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CmHj--QJ8U4",
+      "level": 1
+    },
+    {
+      "title": "How to Use Google Flow Storyboard Studio (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sWJZ5u4Jl9c",
+      "level": 1
+    },
+    {
+      "title": "How to Сreate AI Movies with Seedance 2.5 — Consistent Characters Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lf8kWoHJcak",
+      "level": 1
+    },
+    {
+      "title": "How to Create Consistent Characters in MidJourney - Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ev4fnwtFCkc",
+      "level": 1
+    },
+    {
+      "title": "Stop Getting Random Characters! Midjourney V7 Consistency Masterclass",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dF37Xvv9ifQ",
+      "level": 1
+    },
+    {
+      "title": "How to Make an AI Short Film in CapCut Web: Kling 4.5 Preview + Nano Banana 3 (Storyboard to Film)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ktceYkh6Gig",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI videos That Have Consistent Characters and Voice",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B0m7ShluzH4",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate AI Storyboard Tutorial | Higgsfield Supercomputer + Seedance 2.0",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mqY6vgrVp0c",
+      "level": 1
+    },
+    {
+      "title": "The NEW Way to Storyboard AI Videos (Dreamina 2.0 Canvas)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xe0HtOj0Ohg",
+      "level": 1
+    },
+    {
+      "title": "HOW TO Use Midjourney for Consistent Character Creation - Complete Guide with Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-5x02QQxcEU",
+      "level": 1
+    },
+    {
+      "title": "How to Turn Storyboard into FULL AI Video (in 3 Clicks)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S12yl3AuQOU",
+      "level": 1
+    },
+    {
+      "title": "This One Prompt Fixes AI Character Consistency (Use This)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G01kghX152g",
+      "level": 1
+    },
+    {
+      "title": "CONSISTENT Characters Made EASY:Video Express AI Tutorial:",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z8_Q85o9YSw",
+      "level": 1
+    },
+    {
+      "title": "Higgsfield AI Consistent Character Tutorial (Character Sheet & Elements)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pMVPcfcR8rI",
+      "level": 1
+    },
+    {
+      "title": "I Tried Making Consistent Characters in Midjourney as a Beginner",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HVwZuLUFk5w",
+      "level": 1
+    },
+    {
+      "title": "Seedance2-Storyboard-Generator",
+      "type": "Repo",
+      "url": "https://github.com/liangdabiao/Seedance2-Storyboard-Generator",
+      "level": 1
+    },
+    {
+      "title": "h3-storyboard-skill",
+      "type": "Repo",
+      "url": "https://github.com/phileiny/h3-storyboard-skill",
+      "level": 1
+    },
+    {
+      "title": "storyboard-director",
+      "type": "Repo",
+      "url": "https://github.com/kevinchin12/storyboard-director",
+      "level": 1
+    },
+    {
+      "title": "Consistent Characters in Midjourney, Finally Solved!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5ISpGjtDijk",
+      "level": 1
+    },
+    {
+      "title": "Perfect Character Consistency in MidJourney v7 (Web Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ovi1Y9XWG5E",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.0 Turned My Claude AI Storyboard Into a Full AI Video in Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=96q3KHK9KEE",
+      "level": 1
+    },
+    {
+      "title": "The NEW Way To Get Perfect AI Character Consistency",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v-r-SWMiRo4",
+      "level": 1
+    },
+    {
+      "title": "Prompt example: Create a 30-second breathtaking Japanese 2D anime fantasy adventure short film in 16:9 widescreen, using the uploaded re",
+      "type": "X",
+      "url": "https://x.com/hey_am_cherry/status/2123272032599277598",
+      "level": 1
+    },
+    {
+      "title": "Character Consistency in AI Videos Solved - How I make hour-long videos with MiniMax H3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rldgyaegwIY",
+      "level": 1
+    },
+    {
+      "title": "storyboard-scavenger",
+      "type": "Repo",
+      "url": "https://github.com/ouxxyy/storyboard-scavenger",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.0 + GPT 2 IMAGE Storyboard = Controlled Composition",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xcx3N7H9ctU",
+      "level": 1
+    },
+    {
+      "title": "If You Want Consistent AI Characters, Watch This",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=40_amJqDR6U",
+      "level": 1
+    },
+    {
+      "title": "Making AI Animation with a Traditional Animator’s Mindset",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zakFNEOPq0M",
+      "level": 1
+    },
+    {
+      "title": "The ONLY Workflow You Need to Turn a Storyboard into an AI Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LSBI3kfY9ao",
+      "level": 1
+    },
+    {
+      "title": "FAST AI Storyboarding: Generate 9-Frame Cohesive Grids in Gemini",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g1PqsY6x-UQ",
+      "level": 1
+    },
+    {
+      "title": "How I Build Storyboards with ChatGPT and Illustrator (Fast + Free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n30AKUSK2DE",
+      "level": 1
+    },
+    {
+      "title": "Why 99% of AI Storyboarding Tools Are Complete Garbage",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=chVVHH9rK2c",
+      "level": 1
+    },
+    {
+      "title": "A Zillow listing turned into a 3D walk-through with audio",
+      "type": "X",
+      "url": "https://x.com/venturetwins/status/2131605814012154240",
+      "level": 1
+    },
+    {
+      "title": "Promotional film · Apple concept",
+      "type": "X",
+      "url": "https://x.com/EHuanglu/status/2132165087683371222",
+      "level": 1
+    },
+    {
+      "title": "A stock feature launch film",
+      "type": "X",
+      "url": "https://x.com/owisixseven/status/2133903412328542355",
+      "level": 1
+    },
+    {
+      "title": "Vibe Directing: a scene blocked out in Blender and animated with Higgsfield HappyWan",
+      "type": "X",
+      "url": "https://x.com/mattshumer_/status/2130384945474335173",
+      "level": 1
+    },
+    {
+      "title": "A 40-second drive through a sparse forest, rendered",
+      "type": "X",
+      "url": "https://x.com/dkundel/status/2131537806073684464",
+      "level": 1
+    },
+    {
+      "title": "A Vertical Stick-Figure Survival Thriller",
+      "type": "X",
+      "url": "https://x.com/finnardley/status/2115786060231770351",
+      "level": 1
+    },
+    {
+      "title": "A black hole with a coded score",
+      "type": "X",
+      "url": "https://x.com/itsmarinasid/status/2133200153469214932",
+      "level": 1
+    },
+    {
+      "title": "Short film · Racing",
+      "type": "X",
+      "url": "https://x.com/EpiphanyFall/status/2131694236802416728",
+      "level": 1
+    },
+    {
+      "title": "An Evangelion-Inspired Three.js Theatre",
+      "type": "X",
+      "url": "https://x.com/LuisBizarro/status/2104780688113455342",
+      "level": 1
+    },
+    {
+      "title": "Animated Story of an Unreadable Book",
+      "type": "X",
+      "url": "https://x.com/emollick/status/2103272686570918334",
+      "level": 1
+    },
+    {
+      "title": "The First Spark: An Ink Drop's Journey",
+      "type": "X",
+      "url": "https://x.com/morpheusdv/status/2102910531560731063",
+      "level": 1
+    },
+    {
+      "title": "Revising motion between animation frames",
+      "type": "X",
+      "url": "https://x.com/suji_pop/status/2132848965733544116",
+      "level": 1
+    },
+    {
+      "title": "ShotDeck Cinematography Reference",
+      "type": "Docs",
+      "url": "https://shotdeck.com/",
+      "level": 1
+    },
+    {
+      "title": "Realtime transcription guide",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/guides/realtime-transcription",
+      "level": 1
+    },
+    {
+      "title": "Realtime agent demo",
+      "type": "Article",
+      "url": "https://vimeo.com/1105243382",
+      "level": 1
+    },
+    {
+      "title": "How I Made This AI Film Using Nano Banana (Beginners Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tBS2MaHcR0M",
+      "author": "Terence Bristol | AI"
+    },
+    {
+      "title": "TUTORIAL GOOGLE FLOW STORYBOARD STUDIO - BIKIN FILM CUMA MODAL KATA-KATA",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c_1tMbfNVpw",
+      "author": "Pujianto"
+    },
+    {
+      "title": "Seedance 2.6 + Seedance 2.6 Flash: Create a Cinematic AI Short Film on CapCut Web",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WGDL5nsK5Tw",
+      "author": "Crypto Dreams"
+    },
+    {
+      "title": "Script to Screen AI Filmmaking Tutorial | AI Cinema Suite Pro V2 Full Workflow (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fw-8pH-BZXY",
+      "author": "AI CINEMA SUITE"
+    },
+    {
+      "title": "Why I'm ADDICTED To Filmmaking In Unreal Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AWkbyPDFUPo",
+      "author": "Joshua M Kerr"
+    },
+    {
+      "title": "How To Make Storyboard Advance Film Making Tutorial Class 7 || By Krishna Singh",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wlocp-U3gTA",
+      "author": "D I MOVIES"
+    },
+    {
+      "title": "I Created a Cinematic AI Film With RunningHub AI (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7hdV7_PZJrc",
+      "author": "Money4Life AI"
+    },
+    {
+      "title": "Create a Storyboard from One Image in Flick Art - EP02",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DFZ8p4uy4ZE",
+      "author": "Sergio Valdez"
+    },
+    {
+      "title": "Advanced AI Filmmaking Course | Beginners Guide + Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uJtTE9BulGM",
+      "author": "Aftab Khan"
+    },
+    {
+      "title": "3. STORYBOARD (Filmmaking Basic Tutorials by Sandeep kumar)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ErA86zLLXM8",
+      "author": "Sandeep1024"
+    },
+    {
+      "title": "The Pre-Production Process in Film Explained [Stages of Filmmaking, Ep 2]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U6I1tMgjW-I",
+      "author": "StudioBinder"
+    },
+    {
+      "title": "How to make a storyboard | Storyboard tutorial | Film Basics | Pre Production series | EP 6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lMb-aXBkwr8",
+      "author": "Film Basics"
+    },
+    {
+      "title": "How to Make an AI Short Film (Consistent Characters) | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xX3b3iP9b8I",
+      "author": "Lyra Ai"
+    },
+    {
+      "title": "How to Storyboard Your Film - Shot Planning Filmmaking Guide [2026]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JZ6myfU_Sx4",
+      "author": "Stencil One"
+    },
+    {
+      "title": "How to Create 3D Storyboards for Film: FrameForge Tutorial (Part 3)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1I3OK2qZKwM",
+      "author": "MediaTech Institute"
+    },
+    {
+      "title": "Storyboarding & Visual Planning | Free Filmmaking Tutorial | 5 Shorts Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MHmOVOtgK_Y",
+      "author": "The 5 Shorts Project"
+    },
+    {
+      "title": "Saga AI Filmmaking 101: A Complete Walkthrough for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pLBJnC3jw18",
+      "author": "SoftwareScribe"
+    },
+    {
+      "title": "How to Make an AI Short Film with Popcorn (AI Workflow Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4fhlhZlpaHQ",
+      "author": "AI Video School"
+    },
+    {
+      "title": "Filmaking Tutorials Storyboarding, How to create a short film / movie using low budget storyboard",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lX1g6HhODFY",
+      "author": "HOW TO"
+    },
+    {
+      "title": "The 180 Degree Rule in Film (and How to Break The Line) #180degreerule",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iW0bKUfvH2c",
+      "author": "StudioBinder"
+    },
+    {
+      "title": "How I use AI to make a REAL Film (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vSmgfRfqK_s",
+      "author": "Alex Zarfati"
+    },
+    {
+      "title": "Realistic AI Filmmaking Tutorial: Google Flow & Gemini Complete Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D7fjhsaUh88",
+      "author": "Delight's Blueprint"
+    },
+    {
+      "title": "GOAT | The Art of Storyboarding with Story Artist Chase Conley | Sony Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OFVoa6ZAuZA",
+      "author": "Sony Pictures Animation"
+    },
+    {
+      "title": "PANDORA Cinema — Full tutorial: from script to film with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ECrGhoPYn8E",
+      "author": "22eme Arkane"
+    },
+    {
+      "title": "Film Blocking Tutorial — Filmmaking Techniques for Directors: Ep3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9AGaECt9j4g",
+      "author": "StudioBinder"
+    },
+    {
+      "title": "Cinematic AI Filmmaking Course | Step by Step Guide with Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xdM_kN8vIio",
+      "author": "Aftab Khan"
+    },
+    {
+      "title": "How to start an AI film project with BishBashBosh | Walkthrough 02",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hHk3L0cjhIE",
+      "author": "Bish Bash Bosh"
+    },
+    {
+      "title": "THE STORYBOARD GUIDE FOR ASPIRING FILMMAKING | SARKARISM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B-RKveZd8Yo",
+      "author": "SARKARISM"
+    },
+    {
+      "title": "The ULTIMATE Guide to Frame Set | Filmmaking Tools Filmmakers Should Remember #1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nWhGp4Z0ZdI",
+      "author": "Kind of a Filmmaker"
+    },
+    {
+      "title": "Cinematography Tutorial 7: Shooting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6rNfHbcLzSY",
+      "author": "Inept77"
+    },
+    {
+      "title": "Ultimate Guide to Film Composition & Framing — Key Elements Explained [Shot List Ep. 11]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hUmZldt0DTg",
+      "author": "StudioBinder"
+    },
+    {
+      "title": "AI Horror Short Film Tutorial | Last Exit with ReelMate AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VucH02mKd8A",
+      "author": "Wondershare ReelMate AI"
+    },
+    {
+      "title": "How to Make AI Films Using Venice (AI Filmmaking Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vfb2FaXFGwQ",
+      "author": "Venice"
+    },
+    {
+      "title": "How To Animate a Short Film with Blender + Higgsfield (Breakdown)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=reFzEtCG_m8",
+      "author": "Higgsfield AI"
+    },
+    {
+      "title": "Magnific Style Transfer Tutorial: Turn Any Storyboard Into A Film Still With Just ONE Reference!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0PIMWxvfJrM",
+      "author": "Mermaid Toast"
+    },
+    {
+      "title": "12 SHOTS That Make EVERYTHING CINEMATIC",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NJks7JfGKxM",
+      "author": "Alex Zarfati"
+    },
+    {
+      "title": "Vivago Tutorial 2026: I Made a Short Film and Episode 2 From One Premise",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8thACsb5YB0",
+      "author": "Product Scaler"
+    },
+    {
+      "title": "Anatomy of a Screenplay — Movie Script Format Explained (And Why It Matters)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6PLSJBTzaGw",
+      "author": "StudioBinder"
+    },
+    {
+      "title": "How to ACTUALLY LEARN to Script in Roblox Studio (5 Steps to learn)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GE6Z1n57yDU",
+      "author": "MikoLikesHat"
+    },
+    {
+      "title": "How I Make 99 Styles of Short Films & Animations with DeepSeek (90% Cheaper)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iEJ3GUyqd9M",
+      "author": "Practical AI with Azou"
+    },
+    {
+      "title": "How To Write Script To Addict Viewers.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x2i7Rr_kQ40",
+      "author": "Creative Mind new journey"
+    },
+    {
+      "title": "How to Write a Documentary Script in 3 Steps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6nLRZ5codHU",
+      "author": "Luc Forsyth"
+    },
+    {
+      "title": "How I Actually Write Viral Scripts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cX8c3R2LFd4",
+      "author": "Isaac"
+    },
+    {
+      "title": "This is How You Practice Cinematography (All By Yourself)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UFz_qyMOwsA",
+      "author": "Dylan Batista"
+    },
+    {
+      "title": "The EASIEST Beginner Guide to Scripting (Roblox)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P2ECl-mLmvY",
+      "author": "SmartyRBX"
+    },
+    {
+      "title": "How To Make AI Animated Film From Scratch Using Kling 4.5 + Claude Opus 5.6",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gAdMoQnENs4",
+      "author": "Higgsfield Animation"
+    },
+    {
+      "title": "How to write descriptively - Nalo Hopkinson",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RSoRzTtwgP4",
+      "author": "TED-Ed"
+    },
+    {
+      "title": "How To Use AI to Write Viral Reel Scripts - Claude Projects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uc1lUchiaJ0",
+      "author": "100x Engineers"
+    },
+    {
+      "title": "How to Write a Short Film",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wMqIQcTMlA0",
+      "author": "Tyler Mowery"
+    },
+    {
+      "title": "Basic Elements of a Film Script for BEGINNERS! (How To Format, Read and Write a Screenplay!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-3uO0Qqfklo",
+      "author": "Makayla Lysiak"
+    },
+    {
+      "title": "Beginner's Guide To Storyboarding for Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gD2gEZWCNmo",
+      "author": "Alanhuynhworks"
+    },
+    {
+      "title": "This AI Turns Your Script Into a Full Movie in MINUTES!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g_8LzoXmHmw",
+      "author": "Ryan Brooks"
+    },
+    {
+      "title": "How to Write Viral Scripts Using AI (Works in Every Niche)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lyiwex_cj1k",
+      "author": "Aftab Khan"
+    },
+    {
+      "title": "Story Machine: Turn a Topic, Script, Subtitles, Storyboard into a Finished AI Video (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EZgy1XUfsmM",
+      "author": "Duc K Martians"
+    },
+    {
+      "title": "How to to Script Research Any Topic And Storytelling: Masterclass |",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K75wXRTpM_Y",
+      "author": "Kanhaiya Growth"
+    },
+    {
+      "title": "How to Generate Realistic Dialogue Based AI Scripts for African Folktales — 3 Methods",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4uZuQxSChY8",
+      "author": "Learn with Emnet"
+    },
+    {
+      "title": "How Professional Screenwriters Outline",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jAY5Y9XWu4I",
+      "author": "Behind the Curtain"
+    },
+    {
+      "title": "Storyboard | Blender Studio",
+      "type": "Article",
+      "url": "https://studio.blender.org/tools/artist-guide/pre-production/storyboard",
+      "author": "Blender Studio",
+      "level": 3
+    },
+    {
+      "title": "Breaking Down a Script - Film Prize Junior",
+      "type": "Course",
+      "url": "https://filmprizejr.com/lesson/breaking-down-a-script/",
+      "author": "Film Prize Junior",
+      "level": 2
+    },
+    {
+      "title": "Camera Angles and Movement - Film Prize Junior",
+      "type": "Course",
+      "url": "https://filmprizejr.com/lesson/pre-production-lesson-6-camera-angles-and-movement/",
+      "author": "Film Prize Junior",
+      "level": 2
+    },
+    {
+      "title": "Filming Schedule - Film Prize Junior",
+      "type": "Course",
+      "url": "https://filmprizejr.com/lesson/filming-schedule/",
+      "author": "Film Prize Junior",
+      "level": 2
+    },
+    {
+      "title": "Filmmaking: Pre-Production | CEEE",
+      "type": "Course",
+      "url": "https://ceee.colorado.edu/lesson/filmmaking-pre-production",
+      "author": "University of Colorado Boulder",
+      "level": 2
+    },
+    {
+      "title": "How to Create a Shot List Like 'Creed' [Shot List Example]",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/shot-list-examples-creed/",
+      "author": "StudioBinder",
+      "level": 3
+    },
+    {
+      "title": "How to Make a Factual Video - Learn About Film",
+      "type": "Course",
+      "url": "https://learnaboutfilm.com/make-a-factual-video/",
+      "author": "Learn About Film",
+      "level": 2
+    },
+    {
+      "title": "How to Make a Shot List in 8 Steps - Process Explained",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/how-to-make-a-shot-list/",
+      "author": "Rex Provost",
+      "level": 1
+    },
+    {
+      "title": "Pre-Production - ACTF Education",
+      "type": "Course",
+      "url": "https://education.actf.com.au/trop-jr/pre-production",
+      "author": "Australian Children’s Television Foundation",
+      "level": 2
+    },
+    {
+      "title": "Shot List and Storyboards - Film Prize Junior",
+      "type": "Course",
+      "url": "https://filmprizejr.com/lesson/shot-list-and-storyboards/",
+      "author": "Film Prize Junior",
+      "level": 2
+    },
+    {
+      "title": "Storyboard Composition: Layout, Format, and Framing",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/storyboard-composition-techniques/",
+      "author": "Kyle DeGuzman",
+      "level": 1
+    },
+    {
+      "title": "Short Film Planning - Complete Guide to Pre-Production",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/making-short-film-pre-production/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "Create a Sound Plan - Film Prize Junior",
+      "type": "Course",
+      "url": "https://filmprizejr.com/lesson/create-a-sound-plan/",
+      "author": "Film Prize Junior",
+      "level": 2
+    },
+    {
+      "title": "Props and Wardrobe - Film Prize Junior",
+      "type": "Course",
+      "url": "https://filmprizejr.com/lesson/props-and-wardrobe/",
+      "author": "Film Prize Junior",
+      "level": 2
+    },
+    {
+      "title": "How to Make a Film - Adelaide Film Festival",
+      "type": "Course",
+      "url": "https://www.adelaidefilmfestival.org/initiatives/aff-youth/how-to-make-a-film",
+      "author": "Adelaide Film Festival",
+      "level": 2
+    },
+    {
+      "title": "What’s in Your Shot List: How to Design and Communicate Your Vision",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/whats-in-your-shot-list/",
+      "author": "StudioBinder",
+      "level": 3
+    },
+    {
+      "title": "How to Write a Movie Script Like Professional Screenwriters",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/how-to-write-a-screenplay/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "50+ Types of Camera Shots, Angles, and Techniques",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "Breaking Down a Script (FREE Breakdown Template)",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/free-script-breakdown-sheet/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "Lighting | Blender Studio",
+      "type": "Article",
+      "url": "https://studio.blender.org/tools/artist-guide/shot-production/lighting",
+      "author": "Blender Studio",
+      "level": 3
+    },
+    {
+      "title": "Editorial | Blender Studio",
+      "type": "Article",
+      "url": "https://studio.blender.org/tools/artist-guide/pre-production/editorial",
+      "author": "Blender Studio",
+      "level": 3
+    },
+    {
+      "title": "Animation | Blender Studio",
+      "type": "Article",
+      "url": "https://studio.blender.org/tools/artist-guide/shot-production/animation",
+      "author": "Blender Studio",
+      "level": 3
+    },
+    {
+      "title": "7 Narrative Elements: Definition, Types and Examples",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/narrative-elements/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "7 Essential Screenwriting Techniques for Stronger Scripts",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/screenwriting-techniques/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "What is Visual Storytelling — Elements & Techniques 101",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/what-is-visual-storytelling-definition/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "What is a Shot List? Examples and a Brief Definition",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/what-is-a-shot-list-example/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "Screenplay Format Mastery | Ultimate Writers Guide",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/brilliant-script-screenplay-format/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "Essential Screenwriting Tips for Writing Better Movie Dialogue",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/6-essential-screenwriting-tips-for-writing-better-movie-dialogue/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "How to Locate “Hidden” Shooting Locations from Your Screenplay",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/schedule-shoot-locations-script-breakdown/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "How to Format a Screenplay for Script Breakdowns",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/format-script-breakdown/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "Storyboarding App – Best Apps for Storyboarding Online",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/storyboarding-app/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "What is a Narrative — Definition, Examples in Literature and Film",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/what-is-a-narrative-definition/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "How to Make a Short Film: 3 Proven Steps to Master Pre Production",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/how-to-make-short-film-pre-production-process/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "What is a Screenplay — Ultimate Guide for Screenwriters",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/what-is-screenplay-definition/",
+      "author": "StudioBinder",
+      "level": 2
+    },
+    {
+      "title": "Script Breakdown Elements — The Complete Guide",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/the-complete-guide-to-mastering-script-breakdown-elements/",
+      "author": "StudioBinder",
+      "level": 2
+    }
+  ]
+}

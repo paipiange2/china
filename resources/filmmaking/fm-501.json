@@ -1,0 +1,3279 @@
+{
+  "skill": "Open-Source Video & Audio Models",
+  "resources": [
+    {
+      "title": "Licensed under the Apache License, Version 2.0 (the \"License\");",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/hunyuan_video.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Masked language modeling",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/masked_language_modeling.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Multiple choice",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/multiple_choice.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Prompt engineering",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/prompting.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Audio classification",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/audio_classification.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Image captioning",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/image_captioning.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Image classification",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/image_classification.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Question answering",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/question_answering.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Image-text-to-text",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/image_text_to_text.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Keypoint Detection",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/keypoint_detection.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Instance segmentation",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/instance_segmentation.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Keypoint matching",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/keypoint_matching.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Causal language modeling",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/language_modeling.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Knowledge distillation for computer vision",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/knowledge_distillation_for_image_classification.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Monocular depth estimation",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/monocular_depth_estimation.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Zero-shot image classification",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/zero_shot_image_classification.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Audio-text-to-text",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/audio_text_to_text.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Image Segmentation",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/semantic_segmentation.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Document question answering",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/document_question_answering.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Text classification",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/sequence_classification.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Summarization",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/summarization.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Token classification",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/token_classification.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Training Vision Models using Backbone API",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/training_vision_backbone.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Video-text-to-text",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/video_text_to_text.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Visual document retrieval",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/visual_document_retrieval.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Visual question answering",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/visual_question_answering.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Automatic speech recognition",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/asr.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Object detection",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/object_detection.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Text to speech",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/text-to-speech.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Video classification",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/video_classification.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Zero-shot object detection",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/zero_shot_object_detection.md",
+      "level": 1,
+      "author": "huggingface"
+    },
+    {
+      "title": "Multimodal Generation",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/any_to_any.md",
+      "level": 2,
+      "author": "huggingface"
+    },
+    {
+      "title": "Mask generation",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/mask_generation.md",
+      "level": 2,
+      "author": "huggingface"
+    },
+    {
+      "title": "ComfyUI_JoyAI_Echo",
+      "type": "Repo",
+      "url": "https://github.com/zhuang2002/ComfyUI_JoyAI_Echo",
+      "level": 2,
+      "author": "zhuang2002"
+    },
+    {
+      "title": "whisper",
+      "type": "Repo",
+      "url": "https://github.com/openai/whisper/blob/main/README.md",
+      "level": 3,
+      "author": "openai"
+    },
+    {
+      "title": "bark",
+      "type": "Repo",
+      "url": "https://github.com/suno-ai/bark/blob/master/README.md",
+      "level": 3,
+      "author": "suno-ai"
+    },
+    {
+      "title": "Echo-Forcing: A Scene Memory Framework for Interactive Long Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.16003",
+      "level": 4,
+      "author": "Mingqiang Wu"
+    },
+    {
+      "title": "A Systematic Post-Train Framework for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.25427",
+      "level": 4,
+      "author": "Zeyue Xue"
+    },
+    {
+      "title": "MTAVG-Bench: A Comprehensive Benchmark for Evaluating Multi-Talker Dialogue-Centric Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.00607",
+      "level": 4,
+      "author": "Yang-Hao Zhou"
+    },
+    {
+      "title": "MSAVBench: Towards Comprehensive and Reliable Evaluation of Multi-Shot Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.20183",
+      "level": 4,
+      "author": "Yujie Wei"
+    },
+    {
+      "title": "DreamID-Omni: Unified Framework for Controllable Human-Centric Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.12160",
+      "level": 4,
+      "author": "Xu Guo"
+    },
+    {
+      "title": "Motion Forcing: A Decoupled Framework for Robust Video Generation in Motion Dynamics",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.10408",
+      "level": 4,
+      "author": "Tianshuo Xu"
+    },
+    {
+      "title": "Image feature extraction",
+      "type": "Docs",
+      "url": "https://github.com/huggingface/transformers/blob/HEAD/docs/source/en/tasks/image_feature_extraction.md",
+      "level": 4,
+      "author": "huggingface"
+    },
+    {
+      "title": "Beyond Coherence: Benchmarking Professional Editing-Technique Execution in Multi-Shot Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.08275",
+      "level": 4,
+      "author": "Tianyi Zeng"
+    },
+    {
+      "title": "AudioX-Turbo: A Unified Framework for Efficient Anything-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.12555",
+      "level": 4,
+      "author": "Zeyue Tian"
+    },
+    {
+      "title": "ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2612.01190",
+      "level": 4,
+      "author": "Gezhi Zhu"
+    },
+    {
+      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2612.13637",
+      "level": 4,
+      "author": "Donggang Li"
+    },
+    {
+      "title": "Blazingly fast whisper transcriptions with Inference Endpoints",
+      "type": "Article",
+      "url": "https://huggingface.co/blog/fast-whisper-endpoints",
+      "level": 4,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "DLLM-TTS: Block Discrete Diffusion Language Model for Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.00011",
+      "level": 4,
+      "author": "Wasim Madha"
+    },
+    {
+      "title": "EraseSAE: Surgical Concept Erasure in Text-to-Video Diffusion Models via Sparse Autoencoders",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.03629",
+      "level": 4,
+      "author": "Xinghao Wang"
+    },
+    {
+      "title": "Your Data Manifold is Secretly a Reward Model: Shell-LCC for Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.30248",
+      "level": 4,
+      "author": "Shihao Zhang"
+    },
+    {
+      "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.40949",
+      "level": 4,
+      "author": "Ben Fishman"
+    },
+    {
+      "title": "When Numbers Speak: Aligning Textual Numerals and Visual Instances in Text-to-Video Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.08546",
+      "level": 4,
+      "author": "Zhengyang Sun"
+    },
+    {
+      "title": "Omni-Video 2: Scaling MLLM-Conditioned Diffusion for Unified Video Generation and Editing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.08820",
+      "level": 4,
+      "author": "Hao Yang"
+    },
+    {
+      "title": "Compositional Video Generation via Inference-Time Guidance",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.14988",
+      "level": 4,
+      "author": "Ariel Shaulov"
+    },
+    {
+      "title": "VDOT++: Unified Few-Step Video Generation via Unbalanced Optimal Transport Distillation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.03221",
+      "level": 4,
+      "author": "Yutong Wang"
+    },
+    {
+      "title": "ACID: Adaptive Caching for vIDeo generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.12358",
+      "level": 4,
+      "author": "Om Agrawal"
+    },
+    {
+      "title": "A Comprehensive Ecosystem for Open-Domain Customized Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.11783",
+      "level": 4,
+      "author": "Jingxu Zhang"
+    },
+    {
+      "title": "Causal-rCM: A Unified Teacher-Forcing and Self-Forcing Open Recipe for Autoregressive Diffusion Distillation in Streaming Video Generation and Interactive World Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.25473",
+      "level": 4,
+      "author": "Kaiwen Zheng"
+    },
+    {
+      "title": "Paris 2.0: A Decentralized Diffusion Model for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.26064",
+      "level": 4,
+      "author": "Ali Rouzbayani"
+    },
+    {
+      "title": "Diffusion Models for Joint Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.16093",
+      "level": 4,
+      "author": "Alejandro Paredes La Torre"
+    },
+    {
+      "title": "Action Agent: Agentic Video Generation Meets Flow-Constrained Diffusion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.01477",
+      "level": 4,
+      "author": "Jeffrin Sam"
+    },
+    {
+      "title": "Ultra Flash: Scaling Real-Time Streaming Video Generation to High Resolutions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.09150",
+      "level": 4,
+      "author": "Luxury"
+    },
+    {
+      "title": "Baton: Explicit Semantic Blueprints for Joint Video-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.25195",
+      "level": 4,
+      "author": "Shuyuan Tu"
+    },
+    {
+      "title": "Efficient Camera-Controlled Video Generation of Static Scenes via Sparse Diffusion and 3D Rendering",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.09697",
+      "level": 4,
+      "author": "Jieying Chen"
+    },
+    {
+      "title": "LynnReal-Omni: Native multi-modal Video Generation for Agentic Visual Workflows",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.15863",
+      "level": 4,
+      "author": "Xiaofeng Mao"
+    },
+    {
+      "title": "CogOmniControl: Reasoning-Driven Controllable Video Generation via Creative Intent Cognition",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.19995",
+      "level": 4,
+      "author": "Hongji Yang"
+    },
+    {
+      "title": "Do Joint Audio-Video Generation Models Understand Physics?",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.07061",
+      "level": 4,
+      "author": "Zijun Cui"
+    },
+    {
+      "title": "CineDance: Towards Next-Generation Multi-Shot Long-Form Cinematic Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.09639",
+      "level": 4,
+      "author": "Yuheng Chen"
+    },
+    {
+      "title": "ALIVE: Animate Your World with Lifelike Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.08682",
+      "level": 4,
+      "author": "Ying Guo"
+    },
+    {
+      "title": "Kandinsky 6.0 Video: Foundation Models for Synchronized Video and Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.05608",
+      "level": 4,
+      "author": "Team Kandinsky"
+    },
+    {
+      "title": "Kandinsky S2V 1.0: Audio-Driven Avatar Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.19290",
+      "level": 4,
+      "author": "Nikolay Semenov"
+    },
+    {
+      "title": "JavisDiT++: Unified Modeling and Optimization for Joint Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.19163",
+      "level": 4,
+      "author": "Kai Liu"
+    },
+    {
+      "title": "VA-Judger: Reward Modeling from Human Preference Feedback for Joint Video-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.18607",
+      "level": 4,
+      "author": "Yinming Huang"
+    },
+    {
+      "title": "MOVA: Towards Scalable and Synchronized Video-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.08794",
+      "level": 4,
+      "author": "SII-OpenMOSS Team"
+    },
+    {
+      "title": "UnityShots: Memory-Driven Multi-Shot Audio-Video Generation with Boundary-Aware Gating",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.21661",
+      "level": 4,
+      "author": "Jiehui Huang"
+    },
+    {
+      "title": "Audio-Omni: Extending Multi-modal Understanding to Versatile Audio Generation and Editing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.10708",
+      "level": 4,
+      "author": "Zeyue Tian"
+    },
+    {
+      "title": "Towards Streaming Synchronized Spatial Audio Generation via Autoregressive Diffusion Transformer",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.30940",
+      "level": 4,
+      "author": "Ke Lei"
+    },
+    {
+      "title": "UAT: Unified Audio-Text Diffusion for Audio Generation, Editing, and Captioning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.04939",
+      "level": 4,
+      "author": "Hui Wang"
+    },
+    {
+      "title": "PhysWave: Physics-Guided Latent Diffusion Models for Controllable Spatial Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.29549",
+      "level": 4,
+      "author": "Lingfeng Yao"
+    },
+    {
+      "title": "LiveAudio: From Bidirectional to Autoregressive Diffusion for Real-Time Streaming Video-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.30714",
+      "level": 4,
+      "author": "Yuxuan Jiang"
+    },
+    {
+      "title": "Talker-T2AV: Joint Talking Audio-Video Generation with Autoregressive Diffusion Modeling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.23586",
+      "level": 4,
+      "author": "Zhen Ye"
+    },
+    {
+      "title": "Omni2Sound: Towards Unified Video-Text-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.02731",
+      "level": 4,
+      "author": "Yusheng Dai"
+    },
+    {
+      "title": "Flow2GAN: Hybrid Flow Matching and GAN with Multi-Resolution Network for Few-step High-Fidelity Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.23278",
+      "level": 4,
+      "author": "Zengwei Yao"
+    },
+    {
+      "title": "SkyReels-V4: Multi-modal Video-Audio Generation, Inpainting and Editing model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.21818",
+      "level": 4,
+      "author": "Guibin Chen"
+    },
+    {
+      "title": "LiveFoley: Dynamic Real-Time Video-to-Audio Generation for Immersive Interactive Worlds",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.05988",
+      "level": 4,
+      "author": "Yusheng Dai"
+    },
+    {
+      "title": "V2A-DPO: Omni-Preference Optimization for Video-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.11089",
+      "level": 4,
+      "author": "Nolan Chan"
+    },
+    {
+      "title": "AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2612.11383",
+      "level": 4,
+      "author": "Jiahao Tian"
+    },
+    {
+      "title": "OmniNFT: Modality-wise Omni Diffusion Reinforcement for Joint Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.12480",
+      "level": 4,
+      "author": "Guohui Zhang"
+    },
+    {
+      "title": "AV-GRPO: Modality-Anchored Decoupling Diffusion Reinforcement Learning for Joint Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.29816",
+      "level": 4,
+      "author": "Zhiyu Xu"
+    },
+    {
+      "title": "Improving Joint Audio-Video Generation with Cross-Modal Context Learning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.18600",
+      "level": 4,
+      "author": "Bingqi Ma"
+    },
+    {
+      "title": "MMControl: Unified Multi-Modal Control for Joint Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.19679",
+      "level": 4,
+      "author": "Liyang Li"
+    },
+    {
+      "title": "Hierarchical Decoding for Discrete Speech Synthesis with Multi-Resolution Spoof Detection",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.05373",
+      "level": 4,
+      "author": "Junchuan Zhao"
+    },
+    {
+      "title": "FC-VFI: Faithful and Consistent Video Frame Interpolation for High-FPS Slow Motion Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.04899",
+      "level": 4,
+      "author": "Ganggui Ding"
+    },
+    {
+      "title": "MechVerse: Evaluating Physical Motion Consistency in Video Generation Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.14843",
+      "level": 4,
+      "author": "Rahul Jain"
+    },
+    {
+      "title": "CausalAlign: Causal Alignment of Video Generation Models for Consistent Ego-Motion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.29915",
+      "level": 4,
+      "author": "Kai Zhu"
+    },
+    {
+      "title": "3D-Aware Implicit Motion Control for View-Adaptive Human Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.03796",
+      "level": 4,
+      "author": "Zhixue Fang"
+    },
+    {
+      "title": "TriMotion: Modality-Agnostic Camera Control for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.20774",
+      "level": 4,
+      "author": "Seunghyun Shin"
+    },
+    {
+      "title": "MVTrack4Gen: Multi-View Point Tracking as Geometric Supervision for 4D Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.26087",
+      "level": 4,
+      "author": "JoungBin Lee"
+    },
+    {
+      "title": "GeCo: Evaluating Geometric Consistency for Video Generation via Motion and Structure",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.22274",
+      "level": 4,
+      "author": "Leslie Gu"
+    },
+    {
+      "title": "PhyMotion: Structured 3D Motion Reward for Physics-Grounded Human Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.14269",
+      "level": 4,
+      "author": "Yidong Huang"
+    },
+    {
+      "title": "Controllable Complex Human Motion Video Generation via Text-to-Skeleton Cascades",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.08028",
+      "level": 4,
+      "author": "Ashkan Taghipour"
+    },
+    {
+      "title": "The Price of Consistency: Exploiting Visual Anchors for Multimodal Jailbreaking in Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.07216",
+      "level": 4,
+      "author": "Peng Li"
+    },
+    {
+      "title": "SemCam: Semantic Camera Motion Control for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.05141",
+      "level": 4,
+      "author": "Janna Bruner"
+    },
+    {
+      "title": "Motion Attribution for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.08828",
+      "level": 4,
+      "author": "Xindi Wu"
+    },
+    {
+      "title": "Seeing the Unseen: Unified Visible--Invisible Motion for Physically Consistent Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.00293",
+      "level": 4,
+      "author": "Mingyang Bao"
+    },
+    {
+      "title": "PhysStream: Streaming Physics-Grounded Video Generation with Structured Scene Memory and Fine-Grained Motion Control",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.17521",
+      "level": 4,
+      "author": "Chuhao Chen"
+    },
+    {
+      "title": "LayerRecall: A State-Conditioned Memory Router for Long-Horizon Consistency in Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.28460",
+      "level": 4,
+      "author": "Yixuan Ding"
+    },
+    {
+      "title": "Phantom: Physics-Infused Video Generation via Joint Modeling of Visual and Latent Physical Dynamics",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.08503",
+      "level": 4,
+      "author": "Ying Shen"
+    },
+    {
+      "title": "OmniHumanoid: Streaming Cross-Embodiment Video Generation with Paired-Free Adaptation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.12038",
+      "level": 4,
+      "author": "Yiren Song"
+    },
+    {
+      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2612.04169",
+      "level": 4,
+      "author": "Min-Seop Kwak"
+    },
+    {
+      "title": "Kepler4D: Controllable Future Video Generation via 4D Scene State Evolution",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.04152",
+      "level": 4,
+      "author": "Feiran Wang"
+    },
+    {
+      "title": "E^3C: Video Generation with 3D Environmental Memory and Ego-Exo Human Pose Control",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.26316",
+      "level": 4,
+      "author": "Qiao Gu"
+    },
+    {
+      "title": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.26595",
+      "level": 4,
+      "author": "Yiyan Ji"
+    },
+    {
+      "title": "Vera: Identity-Faithful Human Subject-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.20247",
+      "level": 4,
+      "author": "Yulong Xu"
+    },
+    {
+      "title": "Pixel-to-4D: Camera-Controlled Image-to-Video Generation with Dynamic 3D Gaussians",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.00678",
+      "level": 4,
+      "author": "Melonie de Almeida"
+    },
+    {
+      "title": "AdaState: Self-Evolving Anchors for Streaming Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.30349",
+      "level": 4,
+      "author": "Yusuf Dalva"
+    },
+    {
+      "title": "VGGRPO: Towards World-Consistent Video Generation with 4D Latent Reward",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.26599",
+      "level": 4,
+      "author": "Zhaochong An"
+    },
+    {
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2612.07890",
+      "level": 4,
+      "author": "Longbin Ji"
+    },
+    {
+      "title": "Stream-T1: Test-Time Scaling for Streaming Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.04461",
+      "level": 4,
+      "author": "Yijing Tu"
+    },
+    {
+      "title": "Mode Seeking meets Mean Seeking for Fast Long Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.24289",
+      "level": 4,
+      "author": "Shengqu Cai"
+    },
+    {
+      "title": "Pyramid Forcing: Head-Aware Pyramid KV Cache Policy for High-Quality Long Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.13111",
+      "level": 4,
+      "author": "Jiayu Chen"
+    },
+    {
+      "title": "MeRoPE: Metric Rotary Position Embedding for Camera-Controlled Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.01252",
+      "level": 4,
+      "author": "Zhijian Qiao"
+    },
+    {
+      "title": "AudioCALM: Continuous Autoregressive Language Modeling for Universal Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.23080",
+      "level": 4,
+      "author": "Huadai Liu"
+    },
+    {
+      "title": "Stereo World Model: Camera-Guided Stereo Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.17375",
+      "level": 4,
+      "author": "Yang-Tian Sun"
+    },
+    {
+      "title": "More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2612.05906",
+      "level": 4,
+      "author": "Prajwal Gatti"
+    },
+    {
+      "title": "InteractiveAvatar: Real-Time Streaming Video Generation for Consistent and Intent-Aware Avatars",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.22905",
+      "level": 4,
+      "author": "Quanyue Song"
+    },
+    {
+      "title": "AnyTalk: Speech Animation for Arbitrary Characters Leveraging a Video Generation Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.16143",
+      "level": 4,
+      "author": "Kwan Yun"
+    },
+    {
+      "title": "BatonVoice: An Operationalist Framework for Enhancing Controllable Speech Synthesis with Linguistic Intelligence from LLMs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.26514",
+      "level": 4,
+      "author": "Yue Wang"
+    },
+    {
+      "title": "Low-Resource Text-to-Speech Synthesis Using Noise-Augmented Training of ForwardTacotron",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.05976",
+      "level": 4,
+      "author": "Kishor Kayyar Lakshminarayana"
+    },
+    {
+      "title": "Corruption-Aware Training of Latent Video Diffusion Models for Robust Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.21545",
+      "level": 4,
+      "author": "Chika Maduabuchi"
+    },
+    {
+      "title": "Generating Human Motion Videos using a Cascaded Text-to-Video Framework",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.03909",
+      "level": 4,
+      "author": "Hyelin Nam"
+    },
+    {
+      "title": "DiffuseSlide: Training-Free High Frame Rate Video Generation Diffusion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.01454",
+      "level": 4,
+      "author": "Geunmin Hwang"
+    },
+    {
+      "title": "LongDiff: Training-Free Long Video Generation in One Go",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.18150",
+      "level": 4,
+      "author": "Zhuoling Li"
+    },
+    {
+      "title": "Zero4D: Training-Free 4D Video Generation From Single Video Using Off-the-Shelf Video Diffusion Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.22622",
+      "level": 4,
+      "author": "Jangho Park"
+    },
+    {
+      "title": "UniTok-Audio: A Unified Audio Generation Framework via Generative Modeling on Discrete Codec Tokens",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.26372",
+      "level": 4,
+      "author": "Chengwei Liu"
+    },
+    {
+      "title": "Fast Text-to-Audio Generation with Adversarial Post-Training",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.08175",
+      "level": 4,
+      "author": "Zachary Novack"
+    },
+    {
+      "title": "AudioGAN: A Compact and Efficient Framework for Real-Time High-Fidelity Text-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.22166",
+      "level": 4,
+      "author": "HaeChun Chung"
+    },
+    {
+      "title": "Training-Free Motion-Guided Video Generation with Enhanced Temporal Consistency Using Motion Consistency Loss",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.07563",
+      "level": 4,
+      "author": "Xinyu Zhang"
+    },
+    {
+      "title": "Zero-shot 3D-Aware Trajectory-Guided image-to-video generation via Test-Time Training",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.06723",
+      "level": 4,
+      "author": "Ruicheng Zhang"
+    },
+    {
+      "title": "Training-free Guidance in Text-to-Video Generation via Multimodal Planning and Structured Noise Initialization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.08641",
+      "level": 4,
+      "author": "Jialu Li"
+    },
+    {
+      "title": "MotionMatcher: Motion Customization of Text-to-Video Diffusion Models via Motion Feature Matching",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.13234",
+      "level": 4,
+      "author": "Yen-Siang Wu"
+    },
+    {
+      "title": "VideoMage: Multi-Subject and Motion Customization of Text-to-Video Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.21781",
+      "level": 4,
+      "author": "Chi-Pin Huang"
+    },
+    {
+      "title": "ShotAdapter: Text-to-Multi-Shot Video Generation with Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.07652",
+      "level": 4,
+      "author": "Ozgur Kara"
+    },
+    {
+      "title": "Inference-Time Text-to-Video Alignment with Diffusion Latent Beam Search",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.19252",
+      "level": 4,
+      "author": "Yuta Oshima"
+    },
+    {
+      "title": "Factorized Video Generation: Decoupling Scene Construction and Temporal Synthesis in Text-to-Video Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.16371",
+      "level": 4,
+      "author": "Mariam Hassan"
+    },
+    {
+      "title": "On-device Sora: Enabling Diffusion-Based Text-to-Video Generation for Mobile Devices",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.04363",
+      "level": 4,
+      "author": "Bosung Kim"
+    },
+    {
+      "title": "Vivid-VR: Distilling Concepts from Text-to-Video Diffusion Transformer for Photorealistic Video Restoration",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.14483",
+      "level": 4,
+      "author": "Haoran Bai"
+    },
+    {
+      "title": "EfficientMT: Efficient Temporal Adaptation for Motion Transfer in Text-to-Video Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.19369",
+      "level": 4,
+      "author": "Yufei Cai"
+    },
+    {
+      "title": "CamMimic: Zero-Shot Image To Camera Motion Personalized Video Generation Using Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.09472",
+      "level": 4,
+      "author": "Pooja Guhan"
+    },
+    {
+      "title": "BlobGEN-Vid: Compositional Text-to-Video Generation with Blob Video Representations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.07647",
+      "level": 4,
+      "author": "Weixi Feng"
+    },
+    {
+      "title": "PhysCorr: Dual-Reward DPO for Physics-Constrained Text-to-Video Generation with Automated Preference Selection",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.03997",
+      "level": 4,
+      "author": "Peiyao Wang"
+    },
+    {
+      "title": "Magic Mirror: ID-Preserved Video Generation in Video Diffusion Transformers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.03931",
+      "level": 4,
+      "author": "Yuechen Zhang"
+    },
+    {
+      "title": "Tuning-Free Multi-Event Long Video Generation via Synchronized Coupled Sampling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.08605",
+      "level": 4,
+      "author": "Subin Kim"
+    },
+    {
+      "title": "LayerFlow: A Unified Model for Layer-aware Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.04228",
+      "level": 4,
+      "author": "Sihui Ji"
+    },
+    {
+      "title": "RAGME: Retrieval Augmented Video Generation for Enhanced Motion Realism",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.06672",
+      "level": 4,
+      "author": "Elia Peruzzo"
+    },
+    {
+      "title": "RealisMotion: Decomposed Human Motion Control and Video Generation in the World Space",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.08588",
+      "level": 4,
+      "author": "Jingyun Liang"
+    },
+    {
+      "title": "FantasyID: Face Knowledge Enhanced ID-Preserving Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.13995",
+      "level": 4,
+      "author": "Yunpeng Zhang"
+    },
+    {
+      "title": "LumosFlow: Motion-Guided Long Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.02497",
+      "level": 4,
+      "author": "Jiahao Chen"
+    },
+    {
+      "title": "DiTaiListener: Controllable High Fidelity Listener Video Generation with Diffusion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.04010",
+      "level": 4,
+      "author": "Maksim Siniukov"
+    },
+    {
+      "title": "Multi-subject Open-set Personalization in Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.06187",
+      "level": 4,
+      "author": "Tsai-Shien Chen"
+    },
+    {
+      "title": "Tora2: Motion and Appearance Customized Diffusion Transformer for Multi-Entity Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.05963",
+      "level": 4,
+      "author": "Zhenghao Zhang"
+    },
+    {
+      "title": "LeMiCa: Lexicographic Minimax Path Caching for Efficient Diffusion-Based Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.00090",
+      "level": 4,
+      "author": "Huanlin Gao"
+    },
+    {
+      "title": "The Best of Both Worlds: Integrating Language Models and Diffusion Models for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.04606",
+      "level": 4,
+      "author": "Aoxiong Yin"
+    },
+    {
+      "title": "Lynx: Towards High-Fidelity Personalized Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.15496",
+      "level": 4,
+      "author": "Shen Sang"
+    },
+    {
+      "title": "Yan: Foundational Interactive Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.08601",
+      "level": 4,
+      "author": "Deheng Ye"
+    },
+    {
+      "title": "T2V-OptJail: Discrete Prompt Optimization for Text-to-Video Jailbreak Attacks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.06679",
+      "level": 4,
+      "author": "Jiayang Liu"
+    },
+    {
+      "title": "Kling-Foley: Multimodal Diffusion Transformer for High-Quality Video-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.19774",
+      "level": 4,
+      "author": "Jun Wang"
+    },
+    {
+      "title": "Self-Forcing++: Towards Minute-Scale High-Quality Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.02283",
+      "level": 4,
+      "author": "Justin Cui"
+    },
+    {
+      "title": "Controllable Video Generation: A Survey",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.16869",
+      "level": 4,
+      "author": "Yue Ma"
+    },
+    {
+      "title": "VideoFrom3D: 3D Scene Video Generation via Complementary Image and Video Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.17985",
+      "level": 4,
+      "author": "Geonung Kim"
+    },
+    {
+      "title": "Resource-Efficient Motion Control for Video Generation via Dynamic Mask Guidance",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.18386",
+      "level": 4,
+      "author": "Sicong Feng"
+    },
+    {
+      "title": "PicoAudio2: Temporal Controllable Text-to-Audio Generation with Natural Language Description",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.00683",
+      "level": 4,
+      "author": "Zihao Zheng"
+    },
+    {
+      "title": "Bridging Your Imagination with Audio-Video Generation via a Unified Director",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.23222",
+      "level": 4,
+      "author": "Jiaxu Zhang"
+    },
+    {
+      "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.03334",
+      "level": 4,
+      "author": "Guozhen Zhang"
+    },
+    {
+      "title": "Harmony: Harmonizing Audio and Video Generation through Cross-Task Synergy",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.21579",
+      "level": 4,
+      "author": "Teng Hu"
+    },
+    {
+      "title": "Model-Guided Dual-Role Alignment for High-Fidelity Open-Domain Video-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.24103",
+      "level": 4,
+      "author": "Kang Zhang"
+    },
+    {
+      "title": "Sound-VECaps: Improving Audio Generation with Visual Enhanced Captions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.04416",
+      "level": 4,
+      "author": "Yi Yuan"
+    },
+    {
+      "title": "TalkVerse: Democratizing Minute-Long Audio-Driven Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.14938",
+      "level": 4,
+      "author": "Zhenzhi Wang"
+    },
+    {
+      "title": "AudioX: Diffusion Transformer for Anything-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.10522",
+      "level": 4,
+      "author": "Zeyue Tian"
+    },
+    {
+      "title": "HunyuanVideo-Foley: Multimodal Diffusion with Representation Alignment for High-Fidelity Foley Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.16930",
+      "level": 4,
+      "author": "Sizhe Shan"
+    },
+    {
+      "title": "Syncphony: Synchronized Audio-to-Video Generation with Diffusion Transformers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.21893",
+      "level": 4,
+      "author": "Jibin Song"
+    },
+    {
+      "title": "SoundReactor: Frame-level Online Video-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.02110",
+      "level": 4,
+      "author": "Koichi Saito"
+    },
+    {
+      "title": "MeanAudio: Fast and Faithful Text-to-Audio Generation with Mean Flows",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.06098",
+      "level": 4,
+      "author": "Xiquan Li"
+    },
+    {
+      "title": "Synchronized Video-to-Audio Generation via Mel Quantization-Continuum Decomposition",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.06984",
+      "level": 4,
+      "author": "Juncheng Wang"
+    },
+    {
+      "title": "StereoSync: Spatially-Aware Stereo Audio Generation from Video",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.05828",
+      "level": 4,
+      "author": "Christian Marinoni"
+    },
+    {
+      "title": "Sounding that Object: Interactive Object-Aware Image to Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.04214",
+      "level": 4,
+      "author": "Tingle Li"
+    },
+    {
+      "title": "DreamFoley: Scalable VLMs for High-Fidelity Video-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.06022",
+      "level": 4,
+      "author": "Fu Li"
+    },
+    {
+      "title": "3MDiT: Unified Tri-Modal Diffusion Transformer for Text-Driven Synchronized Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.21780",
+      "level": 4,
+      "author": "Yaoru Li"
+    },
+    {
+      "title": "AudCast: Audio-Driven Human Video Generation by Cascaded Diffusion Transformers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.19824",
+      "level": 4,
+      "author": "Jiazhi Guan"
+    },
+    {
+      "title": "ProAV-DiT: A Projected Latent Diffusion Transformer for Efficient Synchronized Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.12072",
+      "level": 4,
+      "author": "Jiahui Sun"
+    },
+    {
+      "title": "LLIA -- Enabling Low-Latency Interactive Avatars: Real-Time Audio-Driven Portrait Video Generation with Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.05806",
+      "level": 4,
+      "author": "Haojie Yu"
+    },
+    {
+      "title": "UniForm: A Unified Diffusion Transformer for Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.03897",
+      "level": 4,
+      "author": "Lei Zhao"
+    },
+    {
+      "title": "FLAP: Fully-controllable Audio-driven Portrait Video Generation through 3D head conditioned diffusion model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.19455",
+      "level": 4,
+      "author": "Lingzhou Mu"
+    },
+    {
+      "title": "QAMRO: Quality-aware Adaptive Margin Ranking Optimization for Human-aligned Assessment of Audio Generation Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.08957",
+      "level": 4,
+      "author": "Chien-Chun Wang"
+    },
+    {
+      "title": "ProFashion: Prototype-guided Fashion Video Generation with Multiple Reference Images",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.06537",
+      "level": 4,
+      "author": "Xianghao Kong"
+    },
+    {
+      "title": "Tuning-Free Long Video Generation via Global-Local Collaborative Diffusion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.05484",
+      "level": 4,
+      "author": "Yongjia Ma"
+    },
+    {
+      "title": "Show Me: Unifying Instructional Image and Video Generation with Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.17839",
+      "level": 4,
+      "author": "Yujiang Pu"
+    },
+    {
+      "title": "SMRABooth: Subject and Motion Representation Alignment for Customized Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.12193",
+      "level": 4,
+      "author": "Xuancheng Xu"
+    },
+    {
+      "title": "PanFlow: Decoupled Motion Control for Panoramic Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.00832",
+      "level": 4,
+      "author": "Cheng Zhang"
+    },
+    {
+      "title": "HumanDiT: Pose-Guided Diffusion Transformer for Long-form Human Motion Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.04847",
+      "level": 4,
+      "author": "Qijun Gan"
+    },
+    {
+      "title": "VideoSSM: Autoregressive Long Video Generation with Hybrid State-Space Memory",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.04519",
+      "level": 4,
+      "author": "Yifei Yu"
+    },
+    {
+      "title": "Subject-driven Video Generation via Disentangled Identity and Motion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.17816",
+      "level": 4,
+      "author": "Daneul Kim"
+    },
+    {
+      "title": "STANCE: Motion Coherent Video Generation Via Sparse-to-Dense Anchored Encoding",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.14588",
+      "level": 4,
+      "author": "Zhifei Chen"
+    },
+    {
+      "title": "Physics-Guided Motion Loss for Video Generation Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.02244",
+      "level": 4,
+      "author": "Bowen Xue"
+    },
+    {
+      "title": "MotionFlow:Learning Implicit Motion Flow for Complex Camera Trajectory Control in Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.21119",
+      "level": 4,
+      "author": "Guojun Lei"
+    },
+    {
+      "title": "WorldReel: 4D Video Generation with Consistent Geometry and Motion Modeling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.07821",
+      "level": 4,
+      "author": "Shaoheng Fang"
+    },
+    {
+      "title": "AI Powered High Quality Text to Video Generation with Enhanced Temporal Consistency",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.00107",
+      "level": 4,
+      "author": "Piyushkumar Patel"
+    },
+    {
+      "title": "Consistent Video Editing as Flow-Driven Image-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.07713",
+      "level": 4,
+      "author": "Ge Wang"
+    },
+    {
+      "title": "MagicMotion: Controllable Video Generation with Dense-to-Sparse Trajectory Guidance",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.16421",
+      "level": 4,
+      "author": "Quanhao Li"
+    },
+    {
+      "title": "Towards Physically Plausible Video Generation via VLM Planning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.23368",
+      "level": 4,
+      "author": "Xindi Yang"
+    },
+    {
+      "title": "3D Scene Prompting for Scene-Consistent Camera-Controllable Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.14945",
+      "level": 4,
+      "author": "JoungBin Lee"
+    },
+    {
+      "title": "Waver: Wave Your Way to Lifelike Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.15761",
+      "level": 4,
+      "author": "Yifu Zhang"
+    },
+    {
+      "title": "Planning with Sketch-Guided Verification for Physics-Aware Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.17450",
+      "level": 4,
+      "author": "Yidong Huang"
+    },
+    {
+      "title": "EvAnimate: Event-conditioned Image-to-Video Generation for Human Animation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.18552",
+      "level": 4,
+      "author": "Qiang Qu"
+    },
+    {
+      "title": "Hierarchical Fine-grained Preference Optimization for Physically Plausible Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.10858",
+      "level": 4,
+      "author": "Harold Haodong Chen"
+    },
+    {
+      "title": "UniVerse-1: Unified Audio-Video Generation via Stitching of Experts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.06155",
+      "level": 4,
+      "author": "Duomin Wang"
+    },
+    {
+      "title": "Detecting and Mitigating Insertion Hallucination in Video-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.08078",
+      "level": 4,
+      "author": "Liyang Chen"
+    },
+    {
+      "title": "YingVideo-MV: Music-Driven Multi-Stage Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.02492",
+      "level": 4,
+      "author": "Jiahui Chen"
+    },
+    {
+      "title": "VideoREPA: Learning Physics for Video Generation through Relational Alignment with Foundation Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.23656",
+      "level": 4,
+      "author": "Xiangdong Zhang"
+    },
+    {
+      "title": "Diverse Video Generation with Determinantal Point Process-Guided Policy Optimization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.20647",
+      "level": 4,
+      "author": "Tahira Kazimi"
+    },
+    {
+      "title": "StableAvatar: Infinite-Length Audio-Driven Avatar Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.08248",
+      "level": 4,
+      "author": "Shuyuan Tu"
+    },
+    {
+      "title": "ChatAnyone: Stylized Real-time Portrait Video Generation with Hierarchical Motion Diffusion Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.21144",
+      "level": 4,
+      "author": "Jinwei Qi"
+    },
+    {
+      "title": "SpA2V: Harnessing Spatial Auditory Cues for Audio-driven Spatially-aware Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.00782",
+      "level": 4,
+      "author": "Kien T. Pham"
+    },
+    {
+      "title": "Democratizing High-Fidelity Co-Speech Gesture Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.06812",
+      "level": 4,
+      "author": "Xu Yang"
+    },
+    {
+      "title": "VidProM: A Million-scale Real Prompt-Gallery Dataset for Text-to-Video Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.06098",
+      "level": 4,
+      "author": "Wenhao Wang"
+    },
+    {
+      "title": "OpenVid-1M: A Large-Scale High-Quality Dataset for Text-to-video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.02371",
+      "level": 4,
+      "author": "Kepan Nan"
+    },
+    {
+      "title": "Motion-Zero: Zero-Shot Moving Object Control Framework for Diffusion-Based Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.10150",
+      "level": 4,
+      "author": "Changgu Chen"
+    },
+    {
+      "title": "FreeLong: Training-Free Long Video Generation with SpectralBlend Temporal Attention",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.19918",
+      "level": 4,
+      "author": "Yu Lu"
+    },
+    {
+      "title": "A Survey of Deep Learning Audio Generation Methods",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.00146",
+      "level": 4,
+      "author": "Matej Božić"
+    },
+    {
+      "title": "UniMLVG: Unified Framework for Multi-view Long Video Generation with Comprehensive Control Capabilities for Autonomous Driving",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.04842",
+      "level": 4,
+      "author": "Rui Chen"
+    },
+    {
+      "title": "Alignment is All You Need: A Training-free Augmentation Strategy for Pose-guided Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.16506",
+      "level": 4,
+      "author": "Xiaoyu Jin"
+    },
+    {
+      "title": "Training Data Augmentation for Dysarthric Automatic Speech Recognition by Text-to-Dysarthric-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.08568",
+      "level": 4,
+      "author": "Wing-Zin Leung"
+    },
+    {
+      "title": "CustomTTT: Motion and Appearance Customized Video Generation via Test-Time Training",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.15646",
+      "level": 4,
+      "author": "Xiuli Bi"
+    },
+    {
+      "title": "VideoRepair: Improving Text-to-Video Generation via Misalignment Evaluation and Localized Refinement",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.15115",
+      "level": 4,
+      "author": "Daeun Lee"
+    },
+    {
+      "title": "Fish-Speech: Leveraging Large Language Models for Advanced Multilingual Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.01156",
+      "level": 4,
+      "author": "Shijia Liao"
+    },
+    {
+      "title": "CodecFake: Enhancing Anti-Spoofing Models Against Deepfake Audios from Codec-Based Speech Synthesis Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.07237",
+      "level": 4,
+      "author": "Haibin Wu"
+    },
+    {
+      "title": "Lina-Speech: Gated Linear Attention is a Fast and Parameter-Efficient Learner for text-to-speech synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.23320",
+      "level": 4,
+      "author": "Théodor Lemerle"
+    },
+    {
+      "title": "CosyVoice 2: Scalable Streaming Speech Synthesis with Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.10117",
+      "level": 4,
+      "author": "Zhihao Du"
+    },
+    {
+      "title": "Spontaneous Style Text-to-Speech Synthesis with Controllable Spontaneous Behaviors Based on Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.13509",
+      "level": 4,
+      "author": "Weiqin Li"
+    },
+    {
+      "title": "Analytic Study of Text-Free Speech Synthesis for Raw Audio using a Self-Supervised Learning Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.03074",
+      "level": 4,
+      "author": "Joonyong Park"
+    },
+    {
+      "title": "Towards Expressive Zero-Shot Speech Synthesis with Hierarchical Prosody Modeling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.05681",
+      "level": 4,
+      "author": "Yuepeng Jiang"
+    },
+    {
+      "title": "VideoElevator: Elevating Video Generation Quality with Versatile Text-to-Image Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.05438",
+      "level": 4,
+      "author": "Yabo Zhang"
+    },
+    {
+      "title": "Exploring Pre-trained Text-to-Video Diffusion Models for Referring Video Object Segmentation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.12042",
+      "level": 4,
+      "author": "Zixin Zhu"
+    },
+    {
+      "title": "Searching Priors Makes Text-to-Video Synthesis Better",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.03215",
+      "level": 4,
+      "author": "Haoran Cheng"
+    },
+    {
+      "title": "CustomVideo: Customizing Text-to-Video Generation with Multiple Subjects",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.09962",
+      "level": 4,
+      "author": "Zhao Wang"
+    },
+    {
+      "title": "VideoDirector: Precise Video Editing via Text-to-Video Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.17592",
+      "level": 4,
+      "author": "Yukun Wang"
+    },
+    {
+      "title": "AniClipart: Clipart Animation with Text-to-Video Priors",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.12347",
+      "level": 4,
+      "author": "Ronghuan Wu"
+    },
+    {
+      "title": "I4VGen: Image as Stepping Stone for Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.02230",
+      "level": 4,
+      "author": "Xiefan Guo"
+    },
+    {
+      "title": "Multi-Shot Character Consistency for Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.07750",
+      "level": 4,
+      "author": "Yuval Atzmon"
+    },
+    {
+      "title": "StreamingT2V: Consistent, Dynamic, and Extendable Long Video Generation from Text",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.14773",
+      "level": 4,
+      "author": "Roberto Henschel"
+    },
+    {
+      "title": "360DVD: Controllable Panorama Video Generation with 360-Degree Video Diffusion Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.06578",
+      "level": 4,
+      "author": "Qian Wang"
+    },
+    {
+      "title": "VIMI: Grounding Video Generation through Multi-modal Instruction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.06304",
+      "level": 4,
+      "author": "Yuwei Fang"
+    },
+    {
+      "title": "Optical-Flow Guided Prompt Optimization for Coherent Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.15540",
+      "level": 4,
+      "author": "Hyelin Nam"
+    },
+    {
+      "title": "Compositional Video Generation as Flow Equalization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.06182",
+      "level": 4,
+      "author": "Xingyi Yang"
+    },
+    {
+      "title": "Adaptive Caching for Faster Video Generation with Diffusion Transformers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.02397",
+      "level": 4,
+      "author": "Kumara Kahatapitiya"
+    },
+    {
+      "title": "Seeing and Hearing: Open-domain Visual-Audio Generation with Diffusion Latent Aligners",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.17723",
+      "level": 4,
+      "author": "Yazhou Xing"
+    },
+    {
+      "title": "UniVG: Towards UNIfied-modal Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.09084",
+      "level": 4,
+      "author": "Ludan Ruan"
+    },
+    {
+      "title": "Collaborative Video Diffusion: Consistent Multi-video Generation with Camera Control",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2405.17414",
+      "level": 4,
+      "author": "Zhengfei Kuang"
+    },
+    {
+      "title": "SF-V: Single Forward Video Generation Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.04324",
+      "level": 4,
+      "author": "Zhixing Zhang"
+    },
+    {
+      "title": "Vivid-ZOO: Multi-View Video Generation with Diffusion Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.08659",
+      "level": 4,
+      "author": "Bing Li"
+    },
+    {
+      "title": "FastVideoEdit: Leveraging Consistency Models for Efficient Text-to-Video Editing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.06269",
+      "level": 4,
+      "author": "Youyuan Zhang"
+    },
+    {
+      "title": "MotionCraft: Physics-based Zero-Shot Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2405.13557",
+      "level": 4,
+      "author": "Luca Savant Aira"
+    },
+    {
+      "title": "EzAudio: Enhancing Text-to-Audio Generation with Efficient Diffusion Transformer",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.10819",
+      "level": 4,
+      "author": "Jiarui Hai"
+    },
+    {
+      "title": "Both Ears Wide Open: Towards Language-Driven Spatial Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.10676",
+      "level": 4,
+      "author": "Peiwen Sun"
+    },
+    {
+      "title": "TangoFlux: Super Fast and Faithful Text to Audio Generation with Flow Matching and Clap-Ranked Preference Optimization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.21037",
+      "level": 4,
+      "author": "Chia-Yu Hung"
+    },
+    {
+      "title": "PicoAudio: Enabling Precise Timestamp and Frequency Controllability of Audio Events in Text-to-audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.02869",
+      "level": 4,
+      "author": "Zeyu Xie"
+    },
+    {
+      "title": "Tango 2: Aligning Diffusion-based Text-to-Audio Generations through Direct Preference Optimization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.09956",
+      "level": 4,
+      "author": "Navonil Majumder"
+    },
+    {
+      "title": "Auffusion: Leveraging the Power of Diffusion and Large Language Models for Text-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.01044",
+      "level": 4,
+      "author": "Jinlong Xue"
+    },
+    {
+      "title": "LoVA: Long-form Video-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.15157",
+      "level": 4,
+      "author": "Xin Cheng"
+    },
+    {
+      "title": "STA-V2A: Video-to-Audio Generation with Semantic and Temporal Alignment",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.08601",
+      "level": 4,
+      "author": "Yong Ren"
+    },
+    {
+      "title": "Frieren: Efficient Video-to-Audio Generation Network with Rectified Flow Matching",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.00320",
+      "level": 4,
+      "author": "Yongqi Wang"
+    },
+    {
+      "title": "AV-DiT: Efficient Audio-Visual Diffusion Transformer for Joint Audio and Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.07686",
+      "level": 4,
+      "author": "Kai Wang"
+    },
+    {
+      "title": "AV-Link: Temporally-Aligned Diffusion Features for Cross-Modal Audio-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.15191",
+      "level": 4,
+      "author": "Moayed Haji-Ali"
+    },
+    {
+      "title": "SyncFlow: Toward Temporally Aligned Joint Audio-Video Generation from Text",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.15220",
+      "level": 4,
+      "author": "Haohe Liu"
+    },
+    {
+      "title": "MMDisCo: Multi-Modal Discriminator-Guided Cooperative Diffusion for Joint Audio and Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2405.17842",
+      "level": 4,
+      "author": "Akio Hayakawa"
+    },
+    {
+      "title": "Challenge on Sound Scene Synthesis: Evaluating Text-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.17589",
+      "level": 4,
+      "author": "Junwon Lee"
+    },
+    {
+      "title": "ConsistI2V: Enhancing Visual Consistency for Image-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.04324",
+      "level": 4,
+      "author": "Weiming Ren"
+    },
+    {
+      "title": "Motion-I2V: Consistent and Controllable Image-to-Video Generation with Explicit Motion Modeling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.15977",
+      "level": 4,
+      "author": "Xiaoyu Shi"
+    },
+    {
+      "title": "MEMO: Memory-Guided Diffusion for Expressive Talking Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.04448",
+      "level": 4,
+      "author": "Longtao Zheng"
+    },
+    {
+      "title": "DreamRunner: Fine-Grained Storytelling Video Generation with Retrieval-Augmented Motion Adaptation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.16657",
+      "level": 4,
+      "author": "Zun Wang"
+    },
+    {
+      "title": "InstanceCap: Improving Text-to-Video Generation via Instance-aware Structured Caption",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.09283",
+      "level": 4,
+      "author": "Tiehan Fan"
+    },
+    {
+      "title": "CPA: Camera-pose-awareness Diffusion Transformer for Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.01429",
+      "level": 4,
+      "author": "Yuelei Wang"
+    },
+    {
+      "title": "AtomoVideo: High Fidelity Image-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.01800",
+      "level": 4,
+      "author": "Litong Gong"
+    },
+    {
+      "title": "AniSora: Exploring the Frontiers of Animation Video Generation in the Sora Era",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.10255",
+      "level": 4,
+      "author": "Yudong Jiang"
+    },
+    {
+      "title": "EVA-GAN: Enhanced Various Audio Generation via Scalable Generative Adversarial Networks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.00892",
+      "level": 4,
+      "author": "Shijia Liao"
+    },
+    {
+      "title": "GVDIFF: Grounded Text-to-Video Generation with Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.01921",
+      "level": 4,
+      "author": "Huanzhang Dou"
+    },
+    {
+      "title": "Grid Diffusion Models for Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.00234",
+      "level": 4,
+      "author": "Taegyeong Lee"
+    },
+    {
+      "title": "A Simple but Strong Baseline for Sounding Video Generation: Effective Adaptation of Audio and Video Diffusion Models for Joint Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.17550",
+      "level": 4,
+      "author": "Masato Ishii"
+    },
+    {
+      "title": "MnTTS2: An Open-Source Multi-Speaker Mongolian Text-to-Speech Synthesis Dataset",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2301.00657",
+      "level": 4,
+      "author": "Kailin Liang"
+    },
+    {
+      "title": "CML-TTS A Multilingual Dataset for Speech Synthesis in Low-Resource Languages",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2306.10097",
+      "level": 4,
+      "author": "Frederico S. Oliveira"
+    },
+    {
+      "title": "AudioLDM 2: Learning Holistic Audio Generation with Self-supervised Pretraining",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.05734",
+      "level": 4,
+      "author": "Haohe Liu"
+    },
+    {
+      "title": "ControlVideo: Training-free Controllable Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.13077",
+      "level": 4,
+      "author": "Yabo Zhang"
+    },
+    {
+      "title": "AudioLM: a Language Modeling Approach to Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2209.03143",
+      "level": 4,
+      "author": "Zalán Borsos"
+    },
+    {
+      "title": "TalkNet 2: Non-Autoregressive Depth-Wise Separable Convolutional Model for Speech Synthesis with Explicit Pitch and Duration Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2104.08189",
+      "level": 4,
+      "author": "Stanislav Beliaev"
+    },
+    {
+      "title": "fairseq S^2: A Scalable and Integrable Speech Synthesis Toolkit",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2109.06912",
+      "level": 4,
+      "author": "Changhan Wang"
+    },
+    {
+      "title": "Audiobox: Unified Audio Generation with Natural Language Prompts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.15821",
+      "level": 4,
+      "author": "Apoorv Vyas"
+    },
+    {
+      "title": "HierSpeech++: Bridging the Gap between Semantic and Acoustic Representation of Speech by Hierarchical Variational Inference for Zero-shot Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.12454",
+      "level": 4,
+      "author": "Sang-Hoon Lee"
+    },
+    {
+      "title": "SoundStorm: Efficient Parallel Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.09636",
+      "level": 4,
+      "author": "Zalán Borsos"
+    },
+    {
+      "title": "Transfer Learning from Speaker Verification to Multispeaker Text-To-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1806.04558",
+      "level": 4,
+      "author": "Ye Jia"
+    },
+    {
+      "title": "Speak While You Think: Streaming Speech Synthesis During Text Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.11210",
+      "level": 4,
+      "author": "Avihu Dekel"
+    },
+    {
+      "title": "WaveGrad 2: Iterative Refinement for Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2106.09660",
+      "level": 4,
+      "author": "Nanxin Chen"
+    },
+    {
+      "title": "WavThruVec: Latent speech representation as intermediate features for neural speech synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2203.16930",
+      "level": 4,
+      "author": "Hubert Siuzdak"
+    },
+    {
+      "title": "VMC: Video Motion Customization using Temporal Attention Adaption for Text-to-Video Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.00845",
+      "level": 4,
+      "author": "Hyeonho Jeong"
+    },
+    {
+      "title": "Customizing Motion in Text-to-Video Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.04966",
+      "level": 4,
+      "author": "Joanna Materzynska"
+    },
+    {
+      "title": "Latent-Shift: Latent Diffusion with Temporal Shift for Efficient Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2304.08477",
+      "level": 4,
+      "author": "Jie An"
+    },
+    {
+      "title": "SparseCtrl: Adding Sparse Controls to Text-to-Video Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.16933",
+      "level": 4,
+      "author": "Yuwei Guo"
+    },
+    {
+      "title": "Probabilistic Adaptation of Text-to-Video Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2306.01872",
+      "level": 4,
+      "author": "Mengjiao Yang"
+    },
+    {
+      "title": "ControlVideo: Adding Conditional Control for One Shot Text-to-Video Editing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.17098",
+      "level": 4,
+      "author": "Min Zhao"
+    },
+    {
+      "title": "Latent Video Diffusion Models for High-Fidelity Long Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2211.13221",
+      "level": 4,
+      "author": "Yingqing He"
+    },
+    {
+      "title": "DragNUWA: Fine-grained Control in Video Generation by Integrating Text, Image, and Trajectory",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.08089",
+      "level": 4,
+      "author": "Shengming Yin"
+    },
+    {
+      "title": "Tune-A-Video: One-Shot Tuning of Image Diffusion Models for Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2212.11565",
+      "level": 4,
+      "author": "Jay Zhangjie Wu"
+    },
+    {
+      "title": "VideoFactory: Swap Attention in Spatiotemporal Diffusions for Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.10874",
+      "level": 4,
+      "author": "Wenjing Wang"
+    },
+    {
+      "title": "Generative Rendering: Controllable 4D-Guided Video Generation with 2D Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.01409",
+      "level": 4,
+      "author": "Shengqu Cai"
+    },
+    {
+      "title": "MoVideo: Motion-Aware Video Generation with Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.11325",
+      "level": 4,
+      "author": "Jingyun Liang"
+    },
+    {
+      "title": "NUWA-XL: Diffusion over Diffusion for eXtremely Long Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2303.12346",
+      "level": 4,
+      "author": "Shengming Yin"
+    },
+    {
+      "title": "On The Open Prompt Challenge In Conditional Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.00897",
+      "level": 4,
+      "author": "Ernie Chang"
+    },
+    {
+      "title": "FoleyGen: Visually-Guided Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.10537",
+      "level": 4,
+      "author": "Xinhao Mei"
+    },
+    {
+      "title": "AudioGen: Textually Guided Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2209.15352",
+      "level": 4,
+      "author": "Felix Kreuk"
+    },
+    {
+      "title": "SampleRNN: An Unconditional End-to-End Neural Audio Generation Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1612.07837",
+      "level": 4,
+      "author": "Soroush Mehri"
+    },
+    {
+      "title": "Make-An-Audio: Text-To-Audio Generation with Prompt-Enhanced Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2301.12661",
+      "level": 4,
+      "author": "Rongjie Huang"
+    },
+    {
+      "title": "ItôTTS and ItôWave: Linear Stochastic Differential Equation Is All You Need For Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2105.07583",
+      "level": 4,
+      "author": "Shoule Wu"
+    },
+    {
+      "title": "Retrieval-Augmented Text-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.08051",
+      "level": 4,
+      "author": "Yi Yuan"
+    },
+    {
+      "title": "AudioLDM: Text-to-Audio Generation with Latent Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2301.12503",
+      "level": 4,
+      "author": "Haohe Liu"
+    },
+    {
+      "title": "Accelerating Diffusion-Based Text-to-Audio Generation with Consistency Distillation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.10740",
+      "level": 4,
+      "author": "Yatong Bai"
+    },
+    {
+      "title": "Make-An-Audio 2: Temporal-Enhanced Text-to-Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.18474",
+      "level": 4,
+      "author": "Jiawei Huang"
+    },
+    {
+      "title": "It's Raw! Audio Generation with State-Space Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2202.09729",
+      "level": 4,
+      "author": "Karan Goel"
+    },
+    {
+      "title": "BDDM: Bilateral Denoising Diffusion Models for Fast and High-Quality Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2203.13508",
+      "level": 4,
+      "author": "Max W. Y. Lam"
+    },
+    {
+      "title": "MM-Diffusion: Learning Multi-Modal Diffusion Models for Joint Audio and Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2212.09478",
+      "level": 4,
+      "author": "Ludan Ruan"
+    },
+    {
+      "title": "The Power of Sound (TPoS): Audio Reactive Video Generation with Stable Diffusion",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.04509",
+      "level": 4,
+      "author": "Yujin Jeong"
+    },
+    {
+      "title": "SpeedySpeech: Efficient Neural Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2008.03802",
+      "level": 4,
+      "author": "Jan Vainer"
+    },
+    {
+      "title": "Modeling of Rakugo Speech and Its Limitations: Toward Speech Synthesis That Entertains Audiences",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1911.00137",
+      "level": 4,
+      "author": "Shuhei Kato"
+    },
+    {
+      "title": "Decouple Content and Motion for Conditional Image-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.14294",
+      "level": 4,
+      "author": "Cuifeng Shen"
+    },
+    {
+      "title": "StyleInV: A Temporal Style Modulated Inversion Network for Unconditional Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.16909",
+      "level": 4,
+      "author": "Yuhan Wang"
+    },
+    {
+      "title": "Dual-Stream Diffusion Net for Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2308.08316",
+      "level": 4,
+      "author": "Binhui Liu"
+    },
+    {
+      "title": "MTVG : Multi-text Video Generation with Text-to-Video Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.04086",
+      "level": 4,
+      "author": "Gyeongrok Oh"
+    },
+    {
+      "title": "GPT4Motion: Scripting Physical Motions in Text-to-Video Generation via Blender-Oriented GPT Planning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.12631",
+      "level": 4,
+      "author": "Jiaxi Lv"
+    },
+    {
+      "title": "Animate-A-Story: Storytelling with Retrieval-Augmented Video Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.06940",
+      "level": 4,
+      "author": "Yingqing He"
+    },
+    {
+      "title": "UniAudio: An Audio Foundation Model Toward Universal Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.00704",
+      "level": 4,
+      "author": "Dongchao Yang"
+    },
+    {
+      "title": "ARTcdotV: Auto-Regressive Text-to-Video Generation with Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.18834",
+      "level": 4,
+      "author": "Wenming Weng"
+    },
+    {
+      "title": "Zero-shot emotional speech synthesis based on feature decoupling and adaptive loss-threshold reweighting",
+      "type": "Paper",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0358777",
+      "level": 4,
+      "author": "Zhu Y"
+    },
+    {
+      "title": "Create Viral AI TikTok & Reels Videos | Wan 2.1 SteadyDancer Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HNLb7rGZvqg",
+      "author": "OFM AI Studio"
+    },
+    {
+      "title": "ComfyUI Tutorial Series Ep 36: WAN 2.1 Installation – Turn Text & Images into Video!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v2Eu72JVDsQ",
+      "author": "pixaroma"
+    },
+    {
+      "title": "🤯The MOST Impressive Video AI | Wan2.1 ComfyUI Complete Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gdoRVlJH218",
+      "author": "TroubleChute"
+    },
+    {
+      "title": "ComfyUI Wan 2.2 SVI Pro: Perfect Long Video Workflow (No Color Shift)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PJnTcVOqJCM",
+      "author": "ComfyUI Workflow Blog"
+    },
+    {
+      "title": "Wan 2.2 Animate in ComfyUI: Character Replacement Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dbG-Hc6dXTA",
+      "author": "ComfyUI"
+    },
+    {
+      "title": "ComfyUI WAN 2.2: Extend Video Animation Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PJlJzqjc6Bk",
+      "author": "Code Crafters Corner"
+    },
+    {
+      "title": "Wan 2.2 Image to Video using WAN Video Wrapper by Kijai Guide (Save VRam and Increase Speed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ETuICsOyrho",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "Wan 2.2 Setup tutorial with GGUF and Lightx2v in ComfyUI | 8GB VRAM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tHVcjUNY6hk",
+      "author": "Atelier Darren"
+    },
+    {
+      "title": "ComfyUI Beginner Guide: Simple WAN 2.1 Image-to-Video Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X2ww-NS59Cg",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "ComfyUI Wan 2.2 on 12GB VRAM: GGUF + SageAttention 2 Speed Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bz1tqRK6sdM",
+      "author": "DevTrace"
+    },
+    {
+      "title": "Text-to-Video with Wan 2.2 & LightX2V | ComfyUI Tutorial S04 P02",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hf5K-vM3Jm0",
+      "author": "Olares"
+    },
+    {
+      "title": "Make Wan 2.2 Faster in ComfyUI Without Losing the Motion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bOIVnDtK3v0",
+      "author": "Nico Renders"
+    },
+    {
+      "title": "EASY Text-to-Video with Wan 2.2 5B in ComfyUI (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nqWa-ASEJNU",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "Wan 2.2 LoRA Tutorial: The Easiest Way to Use LoRAs in ComfyUI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dfEZfvcQ1vU",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "How to Restore, Enhance & Upscale Video with ComfyUI & Wan model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z6_cw41lTMk",
+      "author": "FutuTek"
+    },
+    {
+      "title": "Wan 2.2 T2V 14B GGUF Workflow for ComfyUI (Beginner Friendly)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9rDbnyycxU0",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "Your First AI Video from One Sentence: ComfyUI + Wan 2.2 Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mR0znCDpfcM",
+      "author": "Kai"
+    },
+    {
+      "title": "Wan 2.2 AI Video Without Monthly Credits: ComfyUI + Claude Workflow — Full Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=grm4m_Do5lk",
+      "author": "I Tech AI"
+    },
+    {
+      "title": "Generate AI Videos Using Wan 2.1 GGUF Models - Comfy UI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mOkKRNd3Pyo",
+      "author": "AI Ninja"
+    },
+    {
+      "title": "Wan 2.2 Image-to-Video 14B GGUF | Beginner ComfyUI Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vwu0KwxVNGo",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "Wan 2.2 Animate Tutorial: High-Consistency Video-to-Video in ComfyUI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RHYn73w9CBo",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "Animate ANY Reference Image with a Video | WAN 2.2 ANIMATE ComfyUI (+workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0trUwzli5G0",
+      "author": "Max Novak"
+    },
+    {
+      "title": "FAST AI Video for BEGINNERS: Wan 2.2 5B Image-to-Video Workflow in ComfyUI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tzXiyEThbfM",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "ComfyUI Tutorial Series Ep 55: Sage Attention, Wan Fusion X, Wan 2.2 & Video Upscale Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CgLL5aoEX-s",
+      "author": "pixaroma"
+    },
+    {
+      "title": "Create Long-Form Wan 2.2 Image 2 Video Videos with One ComfyUI Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nh2Qa8ku45U",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "ComfyUI Tutorial Series Ep 49: Master txt2video, img2video & video2video with Wan 2.1 VACE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KGq96ag7FiY",
+      "author": "pixaroma"
+    },
+    {
+      "title": "Generate AI Videos for FREE — ComfyUI + Wan 2.2 Tutorial (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z8chiPJsXbU",
+      "author": "ErrorFixer"
+    },
+    {
+      "title": "How to Install WaN 2.1 (Image to Video) in ComfyUI – Step-by-Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Iv_nzo1GnlQ",
+      "author": "Shift4cube"
+    },
+    {
+      "title": "Wan 2.1 Image to Video [NATIVE] in ComfyUI Tutorial + Workflow - Low VRAM 6GB+ GPU",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pqXkNC-FsTA",
+      "author": "FoxtonAI"
+    },
+    {
+      "title": "Make Long AI Videos on a Low-VRAM GPU (ComfyUI Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iprgDi1Eq98",
+      "author": "AmberNova Studio"
+    },
+    {
+      "title": "ComfyUI Wan 2.2 T2V + I2V Workflow Tutorial | Pat3dx Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9x66lqBVIew",
+      "author": "Pat3dx ComfyUI"
+    },
+    {
+      "title": "Wan 2.2 ComfyUI Tutorial: 5x Faster Rendering on Low VRAM (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WU9rr04_D4Y",
+      "author": "SOTAI"
+    },
+    {
+      "title": "How to Use WAN 2.1 Video LoRA in ComfyUI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=idmxEONoEVs",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "Wan 2.2 ComfyUI Guide: The ULTIMATE Speed vs Quality Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i9BcQ4GwVv4",
+      "author": "Codebreakers"
+    },
+    {
+      "title": "How to Motion Control with ComfyUI Wan Animate",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I2T-EAa0nbE",
+      "author": "FutuTek"
+    },
+    {
+      "title": "Wan 2.2 AI Video Model Tutorial Guide To Get Started In ComfyUI - It Released Finally!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kDgOhDQZMy0",
+      "author": "Benji’s AI Playground"
+    },
+    {
+      "title": "Wan 2.2 ComfyUI Setup – Local Install + Image to Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TSrTxtCgHGA",
+      "author": "I Tech AI"
+    },
+    {
+      "title": "Create Amazing Videos with WAN 2.1 AI! │ComfyUI Workflow + Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dMSz2PSiemk",
+      "author": "Black Mixture Labs"
+    },
+    {
+      "title": "The WAN 2.2 Prompt Guide That Actually Works (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=in7jy27orz0",
+      "author": "VEED STUDIO"
+    },
+    {
+      "title": "Wan 2.2 Script to Video: 5 ComfyUI Workflows (Qwen3TTS, VoiceClone, GGUF & More)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PyRoipJ-Mvg",
+      "author": "Codebreakers"
+    },
+    {
+      "title": "The Simplest WAN 2.1 T2V Workflow for ComfyUI (Perfect for Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9_bEgkgE-pY",
+      "author": "CaoCao2025"
+    },
+    {
+      "title": "Wan 2.1 Text to Video [NATIVE] in ComfyUI Tutorial + Workflow - Low VRAM 6GB+ GPU",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NGc2-uPBdg8",
+      "author": "FoxtonAI"
+    },
+    {
+      "title": "How to Install WAN 2.2 in ComfyUI! (Free AlVideo Generator Tutorial) 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-FMqoWjizV8",
+      "author": "AnNajmu Digital"
+    },
+    {
+      "title": "ComfyUI Tutorial Series Ep 58: Wan 2.2 Image Generation Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=26WaK9Vl0Bg",
+      "author": "pixaroma"
+    },
+    {
+      "title": "ComfyUI Tutorial : LTX 2.3 Model The best Audio Video Generator #comfyui #comfyuitutorial #ltx2.3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vuyBWr68vy0",
+      "author": "CG Pixel"
+    },
+    {
+      "title": "This Changes AI Video LTX-2 Tutorial (4K, 20s, Audio-Video Model, Open-Source)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iAtD8NEto-g",
+      "author": "Renato Dinis | Build With AI"
+    },
+    {
+      "title": "I make all my videos using Linux. Here's how.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PEFqdqRr18E",
+      "author": "Veronica Explains"
+    },
+    {
+      "title": "LTX-2.5: One Open Model Makes Video AND Sound (Install + Samples)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8iGBI5EcJAY",
+      "author": "Prince does AI"
+    },
+    {
+      "title": "The BEST local AI video generator is here! Minimax H3 tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8HutJ9W5pTg",
+      "author": "AI Search"
+    },
+    {
+      "title": "Stable Audio Open Small from Stability AI: Fastest Text-to-Music Model - Install Locally",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=31mDz1dhnmU",
+      "author": "Fahd Mirza"
+    },
+    {
+      "title": "MAGI-2 GitHub 482B Audio-Video Setup Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EYGDpt-5bXs",
+      "author": "Alex Hitt"
+    },
+    {
+      "title": "But how do AI images and videos actually work? | Guest video by Welch Labs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iv-5mZ_9CPY",
+      "author": "3Blue1Brown"
+    },
+    {
+      "title": "Sadtalker: Image + audio to video AI model demo.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z9EVMeris68",
+      "author": "Jaward Sesay"
+    },
+    {
+      "title": "How I Make ANY Style of Videos with DeepSeek’s Newest Flash Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1GKm1B-YI8E",
+      "author": "Practical AI with Azou"
+    },
+    {
+      "title": "OpenAI Whisper Tutorial + Audio to Text Translator Website Project 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KRhvlB1mOts",
+      "author": "CodeWithHarry"
+    },
+    {
+      "title": "AuK AI Audio Model – Text to Speech + Speech Editing in ONE Tool!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D_Bor6XZcL4",
+      "author": "FutureTech AI"
+    },
+    {
+      "title": "How To Use WAN 2.2 in ComfyUI: The BEST FREE AI Video Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CfdyO2ikv88",
+      "author": "MDMZ"
+    },
+    {
+      "title": "LTX-2 IS OUT! This FREE AI Video Model Has AUDIO! (12GB VRAM ComfyUI Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BFXd6mitf1Q",
+      "author": "AI Jigyasa"
+    },
+    {
+      "title": "Audio Classification in Minutes! 🔥Build AI Models Easily with GuruLearn | Beginner-Friendly Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=77wXtbPu9Z8",
+      "author": "ATODOZ"
+    },
+    {
+      "title": "RIFLEx · RIFLEx: A Free Lunch for Length Extrapolation in Video Diffusion Transformers",
+      "type": "Repo",
+      "url": "https://github.com/thu-ml/RIFLEx",
+      "author": "thu-ml"
+    },
+    {
+      "title": "FastVideo · Fast Video Generation with Sliding Tile Attention",
+      "type": "Repo",
+      "url": "https://github.com/hao-ai-lab/FastVideo",
+      "author": "hao-ai-lab"
+    },
+    {
+      "title": "MimicMotion · MimicMotion: High-Quality Human Motion Video Generation with Confidence-aware Pose Guidance",
+      "type": "Repo",
+      "url": "https://github.com/Tencent/MimicMotion",
+      "author": "Tencent"
+    },
+    {
+      "title": "CausalCache-VDM · Ca2-VDM: Efficient Autoregressive Video Diffusion Model with Causal Generation and Cache Sharing",
+      "type": "Repo",
+      "url": "https://github.com/Dawn-LX/CausalCache-VDM",
+      "author": "Dawn-LX"
+    },
+    {
+      "title": "avobject · Sounding that Object: Interactive Object-Aware Image to Audio Generation",
+      "type": "Repo",
+      "url": "https://github.com/Tinglok/avobject",
+      "author": "Tinglok"
+    },
+    {
+      "title": "Hierarchical Fine-grained Preference Optimization for Physically Plausible Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/c25fe7eb6d6cc6931b93236f5599aa97-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Force Prompting: Video Generation Models Can Learn And Generalize Physics-based Control Signals",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/953dcf20cbd275465066ad63ea111f13-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "IMPACT: Iterative Mask-based Parallel Decoding for Text-to-Audio Generation with Diffusion Modeling",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/huang25ap.html",
+      "author": "Kuan-Po Huang"
+    },
+    {
+      "title": "Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/f76b6afa2b400989a3f3c0d50f0f9736-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "ThinkSound: Chain-of-Thought Reasoning in Multimodal LLMs for Audio Generation and Editing",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/710f3f8473b93394505a082f9a8f3ba2-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "FlowMo: Variance-Based Flow Guidance for Coherent Motion in Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/771155abaae744e08576f1f3b4b7ac0d-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "PanoWan: Lifting Diffusion Video Generation Models to 360$^\\circ$ with Latitude/Longitude-aware Mechanisms",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/d9a12369739e3d26e63e7fe66201c16f-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "PhysCtrl: Generative Physics for Controllable and Physics-Grounded Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/f53fd88a4340063ecd258c0ae9948b40-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Autoregressive Adversarial Post-Training for Real-Time Interactive Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/3a9468a918fc65dc9ce7b7bd99f4f0ef-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Emergent Temporal Correspondences from Video Diffusion Transformers",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/b2fea79b1137d917e8b7cce9434ab5fa-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Sparse VideoGen2: Accelerate Video Generation with Sparse Attention via Semantic-Aware Permutation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/8bd5148caced2d73cea7b6961a874a49-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "PISA Experiments: Exploring Physics Post-Training for Video Diffusion Models by Watching Stuff Drop",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/li25bu.html",
+      "author": "Chenyu Li"
+    },
+    {
+      "title": "MimicMotion: High-Quality Human Motion Video Generation with Confidence-aware Pose Guidance",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/zhang25v.html",
+      "author": "Yuang Zhang"
+    },
+    {
+      "title": "Stable Cinemetrics : Structured Taxonomy and Evaluation for Professional Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/a4aa9178b583977e31dcd11eb4fcbb38-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Video Diffusion Models Excel at Tracking Similar-Looking Objects Without Supervision",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/396446770f5e8496ca1feb02079d4fb7-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "IllumiCraft: Unified Geometry and Illumination Diffusion for Controllable Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/283066055b0256ca8e3e0c8c96019357-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "FPSAttention: Training-Aware FP8 and Sparsity Co-Design for Fast Video Diffusion",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/ca5cfc233a6ae15e62589650ca26718c-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Robust Distortion-Free Watermark for Autoregressive Audio Generation Models",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/9f5ca3d3c2caad705bfc74c76cf31cf9-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "History-Guided Video Diffusion",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/song25b.html",
+      "author": "Kiwhan Song"
+    },
+    {
+      "title": "Audio-Sync Video Generation with Multi-Stream Temporal Control",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/133239b0506b84c802a12b0e5a764a17-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "FrameBridge: Improving Image-to-Video Generation with Bridge Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/wang25q.html",
+      "author": "Yuji Wang"
+    },
+    {
+      "title": "WorldSimBench: Towards Video Generation Models as World Simulators",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/qin25f.html",
+      "author": "Yiran Qin"
+    },
+    {
+      "title": "VideoUFO: A Million-Scale User-Focused Dataset for Text-to-Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/1e6057620ed314b0020b3a30284b0f83-Abstract-Datasets_and_Benchmarks_Track.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Frame In-N-Out: Unbounded Controllable Image-to-Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/04d8c25cbf0d5e1b70d64e672ac92637-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Ca2-VDM: Efficient Autoregressive Video Diffusion Model with Causal Generation and Cache Sharing",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/gao25m.html",
+      "author": "Kaifeng Gao"
+    },
+    {
+      "title": "StreamFlow: Streaming Audio Generation from Discrete Tokens via Streaming Flow Matching",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/0713495297dab18fabca4795cb9ef8ef-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "GRADEO: Towards Human-Like Evaluation for Text-to-Video Generation via Multi-Step Reasoning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/mou25a.html",
+      "author": "Zhun Mou"
+    },
+    {
+      "title": "Temporal In‑Context Fine‑Tuning with Temporal Reasoning for Versatile Control of Video Diffusion Models",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/6c03ebd7344bcc0c12c4ba8aa8487c00-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Radial Attention: $\\mathcal{O}(n\\log n)$ Sparse Attention with Energy Decay for Long Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/18a367688479c1b08b001584218a4443-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "How Far Is Video Generation from World Model: A Physical Law Perspective",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/kang25g.html",
+      "author": "Bingyi Kang"
+    },
+    {
+      "title": "Towards World Simulator: Crafting Physical Commonsense-Based Benchmark for Video Generation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/meng25c.html",
+      "author": "Fanqing Meng"
+    },
+    {
+      "title": "Let Them Talk: Audio-Driven Multi-Person Conversational Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/66fdfe692a360dfbad1fba32f64694da-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Faster Video Diffusion with Trainable Sparse Attention",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/dfc310e81992d2e4cedc09ac47eff13e-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "PolyVivid: Vivid Multi-Subject Video Generation with Cross-Modal Interaction and Enhancement",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/4683beb6bab325650db13afd05d1a14a-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "OmniTalker: One-shot Real-time Text-Driven Talking Audio-Video Generation With Multimodal Style Mimicking",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/1f7034b0d7183fa95f1acc4c2bf23c28-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Imagine360: Immersive 360 Video Generation from Perspective Anchor",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/cc83e97320000f4e08cb9e293b12cf7e-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html",
+      "author": "NeurIPS 2025"
+    },
+    {
+      "title": "Cavia: Camera-controllable Multi-view Video Diffusion with View-Integrated Attention",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v267/xu25l.html",
+      "author": "Dejia Xu"
+    },
+    {
+      "title": "Evaluation of Text-to-Video Generation Models: A Dynamics Perspective",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/c6483c8a68083af3383f91ee0dc6db95-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "VideoPoet: A Large Language Model for Zero-Shot Video Generation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/kondratyuk24a.html",
+      "author": "Dan Kondratyuk"
+    },
+    {
+      "title": "Temporally Consistent Transformers for Video Generation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/yan23b.html",
+      "author": "Wilson Yan"
+    },
+    {
+      "title": "Frieren: Efficient Video-to-Audio Generation Network with Rectified Flow Matching",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/e7384de302bef52319b5067c3115bbfb-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Precipitation Downscaling with Spatiotemporal Video Diffusion",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/669b0bb64ff9eff7a81a7858a54fe7a0-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "GenRec: Unifying Video Generation and Recognition with Diffusion Models",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/c4dbadd63360f0b9a79b1c541995b6cd-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Motion Consistency Model: Accelerating Video Diffusion with Disentangled Motion-Appearance Distillation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/c859b99b5d717c9035e79d43dfd69435-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Video Diffusion Models are Training-free Motion Interpreter and Controller",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/8b2fc235787852ead92da2268cd9e90c-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "RefDrop: Controllable Consistency in Image or Video Generation via Reference Feature Guidance",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/3b057de5a2e38bd8fa10201866c20dbf-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "ChronoMagic-Bench: A Benchmark for Metamorphic Evaluation of Text-to-Time-lapse Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/25b9960c8a5bd887eb5476c951260403-Abstract-Datasets_and_Benchmarks_Track.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Animate3D: Animating Any 3D Model with Multi-view Video Diffusion",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/e3b53f89136b1bc69a5714ea465f01b6-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "UniAudio: Towards Universal Audio Generation with Large Language Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/yang24x.html",
+      "author": "Dongchao Yang"
+    },
+    {
+      "title": "Fast and Memory-Efficient Video Diffusion Using Streamlined Inference",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/18b0b4c788c8f2cf6c2943b989ad18c8-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Exocentric-to-Egocentric Video Generation",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/f5a8b5e5d007e66c929b971c2bc21d76-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Make-An-Audio: Text-To-Audio Generation with Prompt-Enhanced Diffusion Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/huang23i.html",
+      "author": "Rongjie Huang"
+    },
+    {
+      "title": "AudioLDM: Text-to-Audio Generation with Latent Diffusion Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/liu23f.html",
+      "author": "Haohe Liu"
+    },
+    {
+      "title": "Rethinking Human Evaluation Protocol for Text-to-Video Models: Enhancing Reliability, Reproducibility, and Practicality",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/94a1fa3346407b2318ae7f8891d9f550-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Identifying and Solving Conditional Image Leakage in Image-to-Video Diffusion Model",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/35cb54b887e7aafe74829677cce6c5c6-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Compositional 3D-aware Video Generation with LLM Director",
+      "type": "Paper",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/edbeca7811f9365c924c72a8a9bce83a-Abstract-Conference.html",
+      "author": "NeurIPS 2024"
+    },
+    {
+      "title": "hpcaitech/Open-Sora: Open-Sora: Democratizing Efficient Video Production for All",
+      "type": "Repo",
+      "url": "https://github.com/hpcaitech/Open-Sora",
+      "author": "github.com",
+      "level": 3
+    },
+    {
+      "title": "Stability-AI/stable-audio-tools: Generative models for conditional audio generation",
+      "type": "Repo",
+      "url": "https://github.com/Stability-AI/stable-audio-tools",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "zai-org/CogVideo: text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)",
+      "type": "Repo",
+      "url": "https://github.com/zai-org/CogVideo",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "AILab-CVC/VideoCrafter: VideoCrafter2: Overcoming Data Limitations for High-Quality Video Diffusion Models",
+      "type": "Repo",
+      "url": "https://github.com/AILab-CVC/VideoCrafter",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "huggingface/parler-tts: Inference and training library for high-quality TTS models.",
+      "type": "Repo",
+      "url": "https://github.com/huggingface/parler-tts",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "jy0205/Pyramid-Flow: [ICLR 2025] Pyramidal Flow Matching for Efficient Video Generative Modeling",
+      "type": "Repo",
+      "url": "https://github.com/jy0205/Pyramid-Flow",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "LTX-Video · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/ltx_video",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "rhymes-ai/Allegro",
+      "type": "Repo",
+      "url": "https://github.com/rhymes-ai/Allegro",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "SkyworkAI/SkyReels-V2: SkyReels-V2: Infinite-length Film Generative model",
+      "type": "Repo",
+      "url": "https://github.com/SkyworkAI/SkyReels-V2",
+      "author": "Skywork AI",
+      "level": 2
+    },
+    {
+      "title": "declare-lab/tango: A family of diffusion models for text-to-audio generation.",
+      "type": "Repo",
+      "url": "https://github.com/declare-lab/tango",
+      "author": "Declare Lab",
+      "level": 2
+    },
+    {
+      "title": "Lightricks/LTX-2: Official Python inference and LoRA trainer package for the LTX-2 audio-video generative model.",
+      "type": "Repo",
+      "url": "https://github.com/Lightricks/LTX-2",
+      "author": "Lightricks",
+      "level": 2
+    },
+    {
+      "title": "Text-to-Video Generation with AnimateDiff · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/animatediff",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Tencent-Hunyuan/HunyuanVideo-Avatar",
+      "type": "Repo",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar",
+      "author": "Tencent",
+      "level": 2
+    },
+    {
+      "title": "lllyasviel/FramePack: Lets make video diffusion practical!",
+      "type": "Repo",
+      "url": "https://github.com/lllyasviel/FramePack",
+      "author": "FramePack",
+      "level": 2
+    },
+    {
+      "title": "stepfun-ai/Step-Video-T2V",
+      "type": "Repo",
+      "url": "https://github.com/stepfun-ai/Step-Video-T2V",
+      "author": "StepFun",
+      "level": 2
+    },
+    {
+      "title": "haoheliu/AudioLDM2: Text-to-Audio/Music Generation",
+      "type": "Repo",
+      "url": "https://github.com/haoheliu/audioldm2",
+      "author": "Haohe Liu et al.",
+      "level": 2
+    },
+    {
+      "title": "GitHub - SonyResearch/MMAudio: [CVPR 2025] Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/SonyResearch/MMAudio",
+      "author": "Sony Research",
+      "level": 2
+    },
+    {
+      "title": "GitHub - open-mmlab/FoleyCrafter: [IJCV 2026] FoleyCrafter: Bring Silent Videos to Life with Lifelike and Synchronized Sounds. AI拟音大师，给你的无声视频添加生动而且同步的音效  😝 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/open-mmlab/FoleyCrafter",
+      "author": "OpenMMLab",
+      "level": 2
+    },
+    {
+      "title": "audiocraft/docs/AUDIOGEN.md at main · facebookresearch/audiocraft · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/main/docs/AUDIOGEN.md",
+      "author": "Meta",
+      "level": 2
+    },
+    {
+      "title": "HunyuanVideo-1.5",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/hunyuan_video15",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Mochi 1 Preview",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/mochi",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Sana-Video",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/sana_video",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Wan-Animate-2",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/wan_animate_2",
+      "author": "Hugging Face",
+      "level": 2
+    }
+  ]
+}

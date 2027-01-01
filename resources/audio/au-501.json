@@ -1,0 +1,3974 @@
+{
+  "skill": "AI Podcasting & Audio Content",
+  "resources": [
+    {
+      "title": "Create a copilot to help promote your podcast - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-copilot-podcast/",
+      "level": 1
+    },
+    {
+      "title": "How to make a podcast trailer: Tips, scripts, and examples",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-make-a-compelling-podcast-trailer-in-descript",
+      "level": 1
+    },
+    {
+      "title": "How to start a podcast: A step-by-step guide for beginners",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-start-a-podcast-a-step-by-step-beginners-guide",
+      "level": 1
+    },
+    {
+      "title": "Podcast planning: A simple workflow to launch your show",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/podcast-planning",
+      "level": 1
+    },
+    {
+      "title": "Start a podcast on YouTube: A step by step guide",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-start-a-podcast-on-youtube-in-5-steps-2023",
+      "level": 1
+    },
+    {
+      "title": "Podcast show notes: Templates, examples, and what to include",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-write-podcast-show-notes-that-hook-new-listeners",
+      "level": 1
+    },
+    {
+      "title": "How to make a video podcast: A beginner's guide",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/starting-a-video-podcast-a-guide-for-beginners",
+      "level": 1
+    },
+    {
+      "title": "Podcast file formats: Which one to publish in",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/understanding-podcast-file-formats-which-is-best",
+      "level": 1
+    },
+    {
+      "title": "Podcast setup: What a video podcast actually requires",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/what-you-really-need-to-start-a-video-podcast",
+      "level": 1
+    },
+    {
+      "title": "xiaoyuzhou-podcast-notes",
+      "type": "Repo",
+      "url": "https://github.com/weisi-gu/xiaoyuzhou-podcast-notes",
+      "level": 1
+    },
+    {
+      "title": "cherina-pod",
+      "type": "Repo",
+      "url": "https://github.com/realchendahuang/cherina-pod",
+      "level": 1
+    },
+    {
+      "title": "How to start a podcast on Spotify in 7 steps",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-start-podcast-on-spotify",
+      "level": 1
+    },
+    {
+      "title": "mavlab-tudelft/podcast_benchmark",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/mavlab-tudelft/podcast_benchmark",
+      "level": 1
+    },
+    {
+      "title": "podcast-transcriber",
+      "type": "Repo",
+      "url": "https://github.com/wendy7756/podcast-transcriber",
+      "level": 1
+    },
+    {
+      "title": "apple-podcast-transcripts",
+      "type": "Repo",
+      "url": "https://github.com/dado3212/apple-podcast-transcripts",
+      "level": 1
+    },
+    {
+      "title": "Podcasting for non-technical creators: One story",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/from-tech-frustration-to-podcasting-success-a-madewithdescript-q-a",
+      "level": 1
+    },
+    {
+      "title": "Podcast network production workflow: The Podglomerate",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-the-podglomerate-uses-descript-to-produce-award-winning-podcasts-a-madeindescript-q-a",
+      "level": 1
+    },
+    {
+      "title": "Podcast metadata export: Chapters that travel with the file",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/new-in-descript-embed-podcast-metadata-export-global-affiliate-program",
+      "level": 1
+    },
+    {
+      "title": "How to repurpose a podcast episode into a month",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-turn-one-podcast-episode-into-a-months-worth-of-content-with-capsho-and-descript",
+      "level": 1
+    },
+    {
+      "title": "What is a podcast script? Your episode roadmap",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/what-is-a-podcast-script-the-roadmap-for-your-episode",
+      "level": 1
+    },
+    {
+      "title": "Podcast studio production workflow at Pushkin",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-pushkin-produces-award-winning-podcasts-with-descript",
+      "level": 1
+    },
+    {
+      "title": "Podcast script: When to write one and when not to",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/the-pros-and-cons-of-using-a-podcast-script",
+      "level": 1
+    },
+    {
+      "title": "How to launch a podcast: The full pre-launch checklist",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-start-a-podcast-your-podcast-launch-checklist",
+      "level": 1
+    },
+    {
+      "title": "Topic for a podcast: How to pick one that lasts",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-nail-a-good-podcast-topic",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT podcast ideas: The prompts that worked",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/chatgpt-came-up-with-my-next-podcast-idea-heres-how",
+      "level": 1
+    },
+    {
+      "title": "malaysia-ai/malaysian-podcast-youtube",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/malaysia-ai/malaysian-podcast-youtube",
+      "level": 1
+    },
+    {
+      "title": "transcriptions",
+      "type": "Repo",
+      "url": "https://github.com/nodeup/transcriptions",
+      "level": 1
+    },
+    {
+      "title": "TheContext-Podcast",
+      "type": "Repo",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast",
+      "level": 1
+    },
+    {
+      "title": "podcast",
+      "type": "Repo",
+      "url": "https://github.com/request-for-explanation/podcast",
+      "level": 1
+    },
+    {
+      "title": "Y Combinator",
+      "type": "Article",
+      "url": "https://www.ycombinator.com/blog/tag/podcast/",
+      "level": 1
+    },
+    {
+      "title": "How To Start An AI Podcast Channel (Step-By-Step) - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2emT3GBdV48",
+      "level": 1
+    },
+    {
+      "title": "AI PODCAST TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oFMTGCVk9RQ",
+      "level": 1
+    },
+    {
+      "title": "HOW TO CREATE AI PODCAST VIDEOS | Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sfd4POnIUq4",
+      "level": 1
+    },
+    {
+      "title": "iPhone Voice Memos for podcasting: How to get good audio",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-use-voice-recording-on-iphone-for-great-podcast-audio",
+      "level": 1
+    },
+    {
+      "title": "Record a podcast on Zoom: A clean, reliable workflow",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-record-a-podcast-on-zoom",
+      "level": 1
+    },
+    {
+      "title": "Podcast interview tips to elevate your episodes",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/podcast-interview-tips",
+      "level": 1
+    },
+    {
+      "title": "How To Make a Realistic AI Video Podcast With NotebookLM (15 mins)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NyAaZm7fCpU",
+      "level": 1
+    },
+    {
+      "title": "How To Create AI Podcasts That Looks Real",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mBPMGeASeLs",
+      "level": 1
+    },
+    {
+      "title": "These AI Podcast Videos Get MILLIONS of Views! Here's How to Make Your Own ($5K/Month)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_InNWbnjpF0",
+      "level": 1
+    },
+    {
+      "title": "How I Create Realistic AI Podcasts for FREE | Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6FmxSZBW1y8",
+      "level": 1
+    },
+    {
+      "title": "How to Create Long Ai Podcast Videos ( 100% FREE ) | Realistic Ai Podcast",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gWzT2Ps09x4",
+      "level": 1
+    },
+    {
+      "title": "How To Make Viral AI Podcast With Your Real Voice For Free Lip-sync + Natural human like Gestures",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h0ltKhvMz9c",
+      "level": 1
+    },
+    {
+      "title": "Record a podcast remotely: Easy ways to get clean audio",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/record-a-podcast-remotely",
+      "level": 1
+    },
+    {
+      "title": "Create Professional AI Podcast Videos Using Only Your Smartphone | Beginner Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2KowN9GpocU",
+      "level": 1
+    },
+    {
+      "title": "How To Create a Podcast with AI (Step-by-Step Beginner Guide 🎙️)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jEIDC58SAZs",
+      "level": 1
+    },
+    {
+      "title": "How to Make AI Podcasts Better than 99% of People",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NPIkJSSiZa8",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Podcast Using NotebookLM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DoXOw83kuXA",
+      "level": 1
+    },
+    {
+      "title": "How to Create a 2-Person AI Podcast with Google Flow (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4eByW5OzT34",
+      "level": 1
+    },
+    {
+      "title": "How to Turn PDFs into a Podcast with NotebookLM | AI Podcast Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gz8p26bn2Qw",
+      "level": 1
+    },
+    {
+      "title": "How to Create Viral AI Podcast Videos for Free (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f06Legu3Ito",
+      "level": 1
+    },
+    {
+      "title": "HOW TO CREATE 1,000 AI PODCAST VIDEOS WITH CONSISTENT VOICE (FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5iEQD-His6w",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Podcast with NotebookLM (Audio Overview)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=laqw3zeuquY",
+      "level": 1
+    },
+    {
+      "title": "Gemini Notebook Audio Overview Explained | Generate AI Podcast from PDFs & Documents (2026 Guide) !!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BmleeGvfcqI",
+      "level": 1
+    },
+    {
+      "title": "How To Use Notebooklm To Create Podcast With Scripts [2026 Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WdmCLwl_00M",
+      "level": 1
+    },
+    {
+      "title": "How to create a podcast with AI using Notebook LM (2026 Edition)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qT6JfCk4Dz0",
+      "level": 1
+    },
+    {
+      "title": "HOW TO CREATE REALISTIC AI PODCAST WITH YOUR OWN VOICE FOR FREE(Step by step tutorial )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZM_QFFSJIuU",
+      "level": 1
+    },
+    {
+      "title": "How to Create an AI Podcast With Your Real Voice — 100% FREE | AI Tools",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LrrVYJk0J_w",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Realistic AI Podcast From Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9YDa5xhbOkk",
+      "level": 1
+    },
+    {
+      "title": "How to Make a Realistic 2-Host AI Podcast for FREE (Meta Muse)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6N0aP-QWd9k",
+      "level": 1
+    },
+    {
+      "title": "How To Create Podcasts With AI — Full Guide For Beginners 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FHGFb6c8W2w",
+      "level": 1
+    },
+    {
+      "title": "Create a Podcast in Minutes with AI | ElevenLabs Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ozeHhlt60nY",
+      "level": 1
+    },
+    {
+      "title": "How to Make a VERY LONG Audio Overview with NotebookLM - 100 Minutes Podcast",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3WvumukZvho",
+      "level": 1
+    },
+    {
+      "title": "Apple Podcasts transcripts: How to keep them right",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/apple-podcasts-transcripts",
+      "level": 1
+    },
+    {
+      "title": "How to Create a VIRAL Podcast with AI (Fast & Simple Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5k6cH4mVyjo",
+      "level": 1
+    },
+    {
+      "title": "Adobe Podcast - How to Record and Edit Audio for Non-Techys",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lEFIa9ugEvI",
+      "level": 1
+    },
+    {
+      "title": "How to make podcasts accessible with transcripts",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-transcription-make-podcasts-accessible-searchable-and-easier-to-edit",
+      "level": 1
+    },
+    {
+      "title": "Record high quality podcast audio: The easy way",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-record-high-quality-audio-for-podcasts",
+      "level": 1
+    },
+    {
+      "title": "Recording interviews: Why the transcript comes first",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/not-just-for-podcasts-why-anyone-doing-interviews-should-be-using-descript",
+      "level": 1
+    },
+    {
+      "title": "Podcast studio setup: How to build one that works",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-set-up-the-ultimate-podcast-studio",
+      "level": 1
+    },
+    {
+      "title": "Descript for podcasts: What changed in Podcast Studio",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/whats-new-in-descript-podcast-studio",
+      "level": 1
+    },
+    {
+      "title": "Remote video recording: Essential tips for podcasters",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/remote-video-recording-101-essential-tips-for-podcasters",
+      "level": 1
+    },
+    {
+      "title": "Record a podcast outside a studio: Setups that work",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/can-you-record-a-podcast-outside-of-a-studio",
+      "level": 1
+    },
+    {
+      "title": "How to Create AI Podcasts for Free in 5 Minutes (No Experience Needed!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pS9KVP8Pc4Y",
+      "level": 1
+    },
+    {
+      "title": "Get started with Microsoft AI models - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/microsoft-ai-models/",
+      "level": 1
+    },
+    {
+      "title": "Create an image recognition solution with Azure IoT Edge, Azure AI Custom Vision, and Azure Speech - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-image-recognition-solution-iot-edge-cognitive-services/",
+      "level": 1
+    },
+    {
+      "title": "Configure Exchange Online and Microsoft Teams Workloads - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-exchange-teams/",
+      "level": 1
+    },
+    {
+      "title": "Develop a speech-capable generative AI application - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/develop-generative-ai-audio-apps/",
+      "level": 1
+    },
+    {
+      "title": "Overdub: Fix a line by typing it, in your own voice",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/overdub-on-all-plans",
+      "level": 1
+    },
+    {
+      "title": "pod2wiki",
+      "type": "Repo",
+      "url": "https://github.com/Benboerba620/pod2wiki",
+      "level": 1
+    },
+    {
+      "title": "Overdub Stock Voices: Synthetic narration without a clone",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/overdub-stock-voices",
+      "level": 1
+    },
+    {
+      "title": "Edit and Finalize Dictated Reports in PowerScribe One - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/powerscribe-one-editor-edit-finalize-dictated-reports/",
+      "level": 1
+    },
+    {
+      "title": "Model and coach core workflows using Dragon Copilot (nurses) - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/dragon-nurses-model-and-coach-core-workflows/",
+      "level": 1
+    },
+    {
+      "title": "Develop a Speech Agent with the Azure Speech MCP Server - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/develop-speech-agent-speech-mcp/",
+      "level": 1
+    },
+    {
+      "title": "Podcast mixing: How to get consistent, clean audio",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-mix-podcast-audio-thats-studio-quality",
+      "level": 1
+    },
+    {
+      "title": "Podcast editing basics: Simple steps for better audio",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/podcast-editing-basics-how-to-boost-your-audio-experience",
+      "level": 1
+    },
+    {
+      "title": "chubbyskills",
+      "type": "Repo",
+      "url": "https://github.com/chubbyguan/chubbyskills",
+      "level": 1
+    },
+    {
+      "title": "audio-tldr-skill",
+      "type": "Repo",
+      "url": "https://github.com/AugustusW/audio-tldr-skill",
+      "level": 1
+    },
+    {
+      "title": "oral-interview-transcription-skill",
+      "type": "Repo",
+      "url": "https://github.com/LeoLin990405/oral-interview-transcription-skill",
+      "level": 1
+    },
+    {
+      "title": "cliprally",
+      "type": "Repo",
+      "url": "https://github.com/voyager67/cliprally",
+      "level": 1
+    },
+    {
+      "title": "Working with a podcast editor: What hosts can do",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/what-podcast-hosts-can-do-to-make-life-easier-for-their-editors",
+      "level": 1
+    },
+    {
+      "title": "masterofaudio2077/masri-podcast-300h-egyptian-only",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/masterofaudio2077/masri-podcast-300h-egyptian-only",
+      "level": 1
+    },
+    {
+      "title": "Podsidian",
+      "type": "Repo",
+      "url": "https://github.com/pedramamini/Podsidian",
+      "level": 1
+    },
+    {
+      "title": "whisper-diarization-advanced",
+      "type": "Repo",
+      "url": "https://github.com/rafaelgalle/whisper-diarization-advanced",
+      "level": 1
+    },
+    {
+      "title": "Kipty",
+      "type": "Repo",
+      "url": "https://github.com/Vinnih-1/Kipty",
+      "level": 1
+    },
+    {
+      "title": "parakeet-podcast-processor",
+      "type": "Repo",
+      "url": "https://github.com/haasonsaas/parakeet-podcast-processor",
+      "level": 1
+    },
+    {
+      "title": "Multitrack recording: Edit, mix and add effects",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/multitrack-recording-edit-mix-and-add-effects-to-your-podcast",
+      "level": 1
+    },
+    {
+      "title": "Add sound effects to a podcast: Do it without clutter",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-add-sound-effects-to-a-podcast",
+      "level": 1
+    },
+    {
+      "title": "Batch recording a podcast: How to save real time",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-save-time-by-batch-recording-editing-and-marketing-your-podcast",
+      "level": 1
+    },
+    {
+      "title": "Podcast fine editing: Techniques and shortcuts",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/fine-edits-techniques-shortcuts-to-make-your-podcast-sound-pro",
+      "level": 1
+    },
+    {
+      "title": "Podcast editing: How to know when you are done",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/podcast-editing-how-to-know-when-youre-done",
+      "level": 1
+    },
+    {
+      "title": "Podcast soundboard: How to use one without overdoing it",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-use-a-podcasting-soundboard-to-upgrade-your-content",
+      "level": 1
+    },
+    {
+      "title": "Sound design for nonfiction podcasts: Fiction tricks",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-sound-design-for-fiction-podcasts-can-benefit-nonfiction-shows",
+      "level": 1
+    },
+    {
+      "title": "Descript tutorials: The in-app Learning Center",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript",
+      "level": 1
+    },
+    {
+      "title": "CapSpeech: Enabling Downstream Applications in Style-Captioned Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.02863",
+      "level": 1
+    },
+    {
+      "title": "Noise-Aware Lombard Speech Synthesis via Flow-GRPO for Intelligibility Optimization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.20181",
+      "level": 1
+    },
+    {
+      "title": "A Multilingual Training Strategy for Low-Resource Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.01217",
+      "level": 1
+    },
+    {
+      "title": "AI-generated podcasts: Synthetic intimacy and cultural mistranslation in audio overviews from Google’s NotebookLM",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.08654",
+      "level": 1
+    },
+    {
+      "title": "Not your average podcaster: turn-taking timings and conversational role behavior in AI-generated dialogues",
+      "type": "Paper",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00146-026-03365-3.pdf",
+      "level": 1
+    },
+    {
+      "title": "islomov/podcasts_tashkent_dialect_youtube_uzbek_speech_dataset",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/islomov/podcasts_tashkent_dialect_youtube_uzbek_speech_dataset",
+      "level": 1
+    },
+    {
+      "title": "yt2doc",
+      "type": "Repo",
+      "url": "https://github.com/shun-liang/yt2doc",
+      "level": 1
+    },
+    {
+      "title": "bleep-that-shit",
+      "type": "Repo",
+      "url": "https://github.com/neonwatty/bleep-that-shit",
+      "level": 1
+    },
+    {
+      "title": "aionair",
+      "type": "Repo",
+      "url": "https://github.com/deepsingh132/aionair",
+      "level": 1
+    },
+    {
+      "title": "The Impact of Automatic Speech Transcription on Speaker Attribution",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.08660",
+      "level": 1
+    },
+    {
+      "title": "StutterZero and StutterFormer: End-to-End Speech Conversion for Stuttering Transcription and Correction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.18938",
+      "level": 1
+    },
+    {
+      "title": "ylacombe/podcast_fillers",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/ylacombe/podcast_fillers",
+      "level": 1
+    },
+    {
+      "title": "whisper-subtitles",
+      "type": "Repo",
+      "url": "https://github.com/JimLiu/whisper-subtitles",
+      "level": 1
+    },
+    {
+      "title": "podalize",
+      "type": "Repo",
+      "url": "https://github.com/mave5/podalize",
+      "level": 1
+    },
+    {
+      "title": "quint",
+      "type": "Repo",
+      "url": "https://github.com/poloniki/quint",
+      "level": 1
+    },
+    {
+      "title": "transcribe-podcast",
+      "type": "Repo",
+      "url": "https://github.com/devinbrady/transcribe-podcast",
+      "level": 1
+    },
+    {
+      "title": "Can Authorship Attribution Models Distinguish Speakers in Speech Transcripts?",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.07564",
+      "level": 1
+    },
+    {
+      "title": "Automatic Disfluency Detection From Untranscribed Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.00867",
+      "level": 1
+    },
+    {
+      "title": "Direct Text to Speech Translation System Using Acoustic Units",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.07478",
+      "level": 1
+    },
+    {
+      "title": "MSStyleTTS: Multi-Scale Style Modeling With Hierarchical Context Information for Expressive Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2203.12201",
+      "level": 1
+    },
+    {
+      "title": "How to start a podcast with no audience: A launch plan",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-start-a-podcast-with-no-audience",
+      "level": 1
+    },
+    {
+      "title": "Podcast SEO: How to get your show found on Google",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/podcast-seo",
+      "level": 1
+    },
+    {
+      "title": "How to publish a podcast: Hosting to distribution",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-publish-your-podcast",
+      "level": 1
+    },
+    {
+      "title": "Podcast RSS feed to YouTube: Add your show the right way",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/podcast-rss-feed-to-youtube",
+      "level": 1
+    },
+    {
+      "title": "FieldCut",
+      "type": "Repo",
+      "url": "https://github.com/shaulams/FieldCut",
+      "level": 1
+    },
+    {
+      "title": "Podcast RSS feed: How it works and how to create one",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-create-an-rss-feed-for-your-podcast",
+      "level": 1
+    },
+    {
+      "title": "Podcast promo assets guests will actually share",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-create-podcast-promotional-assets-your-guests-will-actually-share",
+      "level": 1
+    },
+    {
+      "title": "Podcast promotion partners: How to find the right ones",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/podcast-promotion-101-find-partners-to-work-with",
+      "level": 1
+    },
+    {
+      "title": "Podcast content: How to choose topics that build an audience",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/choosing-podcast-topics-to-build-and-engage-an-audience",
+      "level": 1
+    },
+    {
+      "title": "Hala Taha on growing a podcast through LinkedIn",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/growing-your-podcast-via-networking-on-linkedin-with-hala-taha",
+      "level": 1
+    },
+    {
+      "title": "Podcast tone: Finding the right voice for listeners",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/the-right-tone-of-voice-to-connect-with-your-podcast-audience",
+      "level": 1
+    },
+    {
+      "title": "Podcast analytics: 5 numbers worth tracking",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-track-podcast-analytics-5-data-points-to-measure-and-grow-your-show",
+      "level": 1
+    },
+    {
+      "title": "Build Your Own AI Podcasting Agent with LangGraph, Gemini, and Chirp 3",
+      "type": "Repo",
+      "url": "https://github.com/googlecloudplatform/generative-ai/blob/HEAD/gemini/orchestration/langgraph_gemini_podcast.ipynb",
+      "level": 1,
+      "author": "googlecloudplatform"
+    },
+    {
+      "title": "AI tools for podcasters: Script to clips",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/the-best-ai-tools-for-podcasters-from-scriptwriting-to-audio-editing-to-marketing-your-show",
+      "level": 2
+    },
+    {
+      "title": "AI Notes to Podcast | Automatically Create Podcast Summaries for Show Notes",
+      "type": "Article",
+      "url": "https://www.descript.com/ai/podcast-show-notes",
+      "level": 2
+    },
+    {
+      "title": "Merkel Podcast Corpus: A Multimodal Dataset Compiled from 16 Years of Angela Merkel's Weekly Video Podcasts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2205.12194v1",
+      "level": 2,
+      "author": "Debjoy Saha, Shravan Nayak, Timo Baumann"
+    },
+    {
+      "title": "Deploying Semantic ID-based Generative Retrieval for Large-Scale Podcast Discovery at Spotify",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.17540v1",
+      "level": 2,
+      "author": "Edoardo D'Amico, Marco De Nadai, Praveen Chandar"
+    },
+    {
+      "title": "From SERPs to Sound: How Search Engine Result Pages and AI-generated Podcasts Interact to Influence User Attitudes on Controversial Topics",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.11282v1",
+      "level": 2,
+      "author": "Junjie Wang, Gaole He, Alisa Rieger"
+    },
+    {
+      "title": "Evaluating the Impact of LLM-guided Reflection on Learning Outcomes with Interactive AI-Generated Educational Podcasts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.04787v1",
+      "level": 2,
+      "author": "Vishnu Menon, Andy Cherney, Elizabeth B. Cloude"
+    },
+    {
+      "title": "PodEval: A Multimodal Evaluation Framework for Podcast Audio Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.00485v1",
+      "level": 2,
+      "author": "Yujia Xiao, Liumeng Xue, Lei He"
+    },
+    {
+      "title": "Transforming Podcast Preview Generation: From Expert Models to LLM-Based Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.23908v2",
+      "level": 2,
+      "author": "Winstead Zhu, Ann Clifton, Azin Ghazimatin"
+    },
+    {
+      "title": "Audio AI: How AI Is Changing Podcasts, Audiobooks & More",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/audio-ai",
+      "level": 2
+    },
+    {
+      "title": "Masculine Defaults via Gendered Discourse in Podcasts and Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.11431v1",
+      "level": 2,
+      "author": "Maria Teleki, Xiangjue Dong, Haoran Liu"
+    },
+    {
+      "title": "Outsourcing an Information Operation: A Complete Dataset of Tenet Media's Podcasts on Rumble",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.19802v1",
+      "level": 2,
+      "author": "Laura Kurek, Kevin Zheng, Eric Gilbert"
+    },
+    {
+      "title": "AI Blog Post Converter | Automatically Convert Podcast or Video Scripts to Blog Posts",
+      "type": "Article",
+      "url": "https://www.descript.com/ai/turn-into-blog-post",
+      "level": 2
+    },
+    {
+      "title": "Listening Between the Lines: Decoding Podcast Narratives with Language Modeling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.05310v2",
+      "level": 2,
+      "author": "Shreya Gupta, Ojasva Saxena, Arghodeep Nandi"
+    },
+    {
+      "title": "How to Make 10 Youtube Shorts from 1 Podcast with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/bjjNrtOTSYc",
+      "level": 2,
+      "author": "VEED CREATORS"
+    },
+    {
+      "title": "GenPod: Constructive News Framing in AI-Generated Podcasts More Effectively Reduces Negative Emotions Than Non-Constructive Framing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.18300v1",
+      "level": 2,
+      "author": "Wen Ku, Yihan Liu, Wei Zhang"
+    },
+    {
+      "title": "PAIGE: Examining Learning Outcomes and Experiences with Personalized AI-Generated Educational Podcasts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.04645v2",
+      "level": 2,
+      "author": "Tiffany D. Do, Usama Bin Shafqat, Elsie Ling"
+    },
+    {
+      "title": "Narrative Analysis of True Crime Podcasts With Knowledge Graph-Augmented Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.02435v1",
+      "level": 2,
+      "author": "Xinyi Leng, Jason Liang, Jack Mauro"
+    },
+    {
+      "title": "PaperWave: Listening to Research Papers as Conversational Podcasts Scripted by LLM",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.15023v2",
+      "level": 2,
+      "author": "Yuchi Yahagi, Rintaro Chujo, Yuga Harada"
+    },
+    {
+      "title": "Create a PODCAST with NotebookLM in Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vQAmGTDsO6E",
+      "level": 2,
+      "author": "TechRepublic"
+    },
+    {
+      "title": "Adobe Podcast AI Recreates Your Words",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/D53GNbtItu4",
+      "level": 2,
+      "author": "Sound Speeds"
+    },
+    {
+      "title": "How to Create FREE AI Podcast in Hindi - NotebookLM Podcast Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PBBjCa1odtw",
+      "level": 2,
+      "author": "Rahul Pandey"
+    },
+    {
+      "title": "How I Automated My Daily Podcast with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KeOi-91DaRc",
+      "level": 2,
+      "author": "Mike Russell"
+    },
+    {
+      "title": "How to create AI Podcast for FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z8_sQVAkZU4",
+      "level": 2,
+      "author": "Learn with LEESI"
+    },
+    {
+      "title": "Create Podcast Using AI In Nepali",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/Z_CI3zN6IlM",
+      "level": 2,
+      "author": "Technology Channel"
+    },
+    {
+      "title": "Cem Mil Podcasts: A Spoken Portuguese Document Corpus For Multi-modal, Multi-lingual and Multi-Dialect Information Access Research",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2209.11871v2",
+      "level": 2,
+      "author": "Ekaterina Garmash, Edgar Tanaka, Ann Clifton"
+    },
+    {
+      "title": "PodcastMix: A dataset for separating music and speech in podcasts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2207.07403v1",
+      "level": 2,
+      "author": "Nicolás Schmidt, Jordi Pons, Marius Miron"
+    },
+    {
+      "title": "A Baseline Analysis for Podcast Abstractive Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2008.10648v2",
+      "level": 2,
+      "author": "Chujie Zheng, Harry Jiannan Wang, Kunpeng Zhang"
+    },
+    {
+      "title": "A Two-Phase Approach for Abstractive Podcast Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2011.08291v1",
+      "level": 2,
+      "author": "Chujie Zheng, Kunpeng Zhang, Harry Jiannan Wang"
+    },
+    {
+      "title": "An End-to-End Workflow using Topic Segmentation and Text Summarisation Methods for Improved Podcast Comprehension",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.13394v1",
+      "level": 2,
+      "author": "Andrew Aquilina, Sean Diacono, Panagiotis Papapetrou"
+    },
+    {
+      "title": "Automatic Summarization of Open-Domain Podcast Episodes",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2011.04132v2",
+      "level": 2,
+      "author": "Kaiqiang Song, Chen Li, Xiaoyang Wang"
+    },
+    {
+      "title": "CUED_speech at TREC 2020 Podcast Summarisation Track",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2012.02535v2",
+      "level": 2,
+      "author": "Potsawee Manakul, Mark Gales"
+    },
+    {
+      "title": "PodSumm -- Podcast Audio Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2009.10315v1",
+      "level": 2,
+      "author": "Aneesh Vartakavi, Amanmeet Garg"
+    },
+    {
+      "title": "Spotify at TREC 2020: Genre-Aware Abstractive Podcast Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2104.03343v1",
+      "level": 2,
+      "author": "Rezvaneh Rezapour, Sravana Reddy, Ann Clifton"
+    },
+    {
+      "title": "Identifying Introductions in Podcast Episodes from Automatically Generated Transcripts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2110.07096v2",
+      "level": 2,
+      "author": "Elise Jing, Kristiana Schneck, Dennis Egan"
+    },
+    {
+      "title": "This AI Turns Podcast Transcripts Into Show Notes Clients Pay For (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/wYQUy5hnB34",
+      "level": 2,
+      "author": "AI Money USA"
+    },
+    {
+      "title": "Topic Model Robustness to Automatic Speech Recognition Errors in Podcast Transcripts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2109.12306v1",
+      "level": 2,
+      "author": "Raluca Alexandra Fetic, Mikkel Jordahn, Lucas Chaves Lima"
+    },
+    {
+      "title": "Towards Abstractive Grounded Summarization of Podcast Transcripts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2203.11425v1",
+      "level": 2,
+      "author": "Kaiqiang Song, Chen Li, Xiaoyang Wang"
+    },
+    {
+      "title": "LennysNewsletter/lennys-newsletterpodcastdata",
+      "type": "Repo",
+      "url": "https://github.com/LennysNewsletter/lennys-newsletterpodcastdata",
+      "level": 3,
+      "author": "LennysNewsletter"
+    },
+    {
+      "title": "estebanstifli/LocalText2Voice",
+      "type": "Repo",
+      "url": "https://github.com/estebanstifli/LocalText2Voice",
+      "level": 3,
+      "author": "estebanstifli"
+    },
+    {
+      "title": "zarazhangrui/personalized-podcast",
+      "type": "Repo",
+      "url": "https://github.com/zarazhangrui/personalized-podcast",
+      "level": 3,
+      "author": "zarazhangrui"
+    },
+    {
+      "title": "bynikomurphy/podcast-shorts-factory",
+      "type": "Repo",
+      "url": "https://github.com/bynikomurphy/podcast-shorts-factory",
+      "level": 3,
+      "author": "bynikomurphy"
+    },
+    {
+      "title": "Cobb04/podcast-to-course",
+      "type": "Repo",
+      "url": "https://github.com/Cobb04/podcast-to-course",
+      "level": 3,
+      "author": "Cobb04"
+    },
+    {
+      "title": "aman179102/podvoice",
+      "type": "Repo",
+      "url": "https://github.com/aman179102/podvoice",
+      "level": 3,
+      "author": "aman179102"
+    },
+    {
+      "title": "rrrrrredy/xiaoyuzhou-podcast",
+      "type": "Repo",
+      "url": "https://github.com/rrrrrredy/xiaoyuzhou-podcast",
+      "level": 3,
+      "author": "rrrrrredy"
+    },
+    {
+      "title": "ETomberg391/Ecne-AI-Podcaster",
+      "type": "Repo",
+      "url": "https://github.com/ETomberg391/Ecne-AI-Podcaster",
+      "level": 3,
+      "author": "ETomberg391"
+    },
+    {
+      "title": "NVIDIA-AI-Blueprints/pdf-to-podcast",
+      "type": "Repo",
+      "url": "https://github.com/NVIDIA-AI-Blueprints/pdf-to-podcast",
+      "level": 3,
+      "author": "NVIDIA-AI-Blueprints"
+    },
+    {
+      "title": "Create Long AI Motivational Videos For Free | Same Character Podcast Style | YouTube Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/X8V4xEGRWDU",
+      "level": 3,
+      "author": "Sohail Sir"
+    },
+    {
+      "title": "SamurAIGPT/my-podcast",
+      "type": "Repo",
+      "url": "https://github.com/SamurAIGPT/my-podcast",
+      "level": 3,
+      "author": "SamurAIGPT"
+    },
+    {
+      "title": "Common Questions and Answers",
+      "type": "Docs",
+      "url": "https://github.com/myshell-ai/OpenVoice/blob/HEAD/docs/QA.md",
+      "level": 3,
+      "author": "myshell-ai"
+    },
+    {
+      "title": "Synthesizing Speech",
+      "type": "Docs",
+      "url": "https://github.com/coqui-ai/TTS/blob/HEAD/docs/source/inference.md",
+      "level": 3,
+      "author": "coqui-ai"
+    },
+    {
+      "title": "MusicGen",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/demos/musicgen_demo.ipynb",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "JASCO: Joint Audio And Symbolic Conditioning for Temporally Controlled Text-To-Music Generation",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/JASCO.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "MusicGen: Simple and Controllable Music Generation",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/MUSICGEN.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "EnCodec: High Fidelity Neural Audio Compression",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/ENCODEC.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "MusicGen-Style: Audio Conditioning for Music Generation via Discrete Bottleneck Features",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/MUSICGEN_STYLE.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "AudioCraft objective metrics",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/METRICS.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "AudioSeal: Proactive Localized Watermarking",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/WATERMARKING.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "AudioCraft conditioning modules",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/CONDITIONING.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "MusicGen-Style",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/demos/musicgen_style_demo.ipynb",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "AudioCraft datasets",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/DATASETS.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "MAGNeT: Masked Audio Generation using a Single Non-Autoregressive Transformer",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/MAGNET.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "MultiBand Diffusion",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/MBD.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "AudioCraft training pipelines",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/docs/TRAINING.md",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "AudioGen",
+      "type": "Docs",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/HEAD/demos/audiogen_demo.ipynb",
+      "level": 3,
+      "author": "facebookresearch"
+    },
+    {
+      "title": "Create a Multi-Speaker Podcast with Gemini & Text-to-Speech",
+      "type": "Repo",
+      "url": "https://github.com/googlecloudplatform/generative-ai/blob/HEAD/audio/speech/use-cases/podcast/multi-speaker-podcast.ipynb",
+      "level": 3,
+      "author": "googlecloudplatform"
+    },
+    {
+      "title": "zxkane/audio-transcriber",
+      "type": "Repo",
+      "url": "https://github.com/zxkane/audio-transcriber",
+      "level": 3,
+      "author": "zxkane"
+    },
+    {
+      "title": "Soul-AILab/SoulX-Podcast",
+      "type": "Repo",
+      "url": "https://github.com/Soul-AILab/SoulX-Podcast",
+      "level": 3,
+      "author": "Soul-AILab"
+    },
+    {
+      "title": "wendy7756/AI-Video-Transcriber",
+      "type": "Repo",
+      "url": "https://github.com/wendy7756/AI-Video-Transcriber",
+      "level": 3,
+      "author": "wendy7756"
+    },
+    {
+      "title": "israelbls/notebooklm-podcast-automator",
+      "type": "Repo",
+      "url": "https://github.com/israelbls/notebooklm-podcast-automator",
+      "level": 3,
+      "author": "israelbls"
+    },
+    {
+      "title": "paulocoutinhox/audio-studio-ai",
+      "type": "Repo",
+      "url": "https://github.com/paulocoutinhox/audio-studio-ai",
+      "level": 3,
+      "author": "paulocoutinhox"
+    },
+    {
+      "title": "paht2005/AI_Voice_Assistant",
+      "type": "Repo",
+      "url": "https://github.com/paht2005/AI_Voice_Assistant",
+      "level": 3,
+      "author": "paht2005"
+    },
+    {
+      "title": "mozilla-ai/document-to-podcast",
+      "type": "Repo",
+      "url": "https://github.com/mozilla-ai/document-to-podcast",
+      "level": 3,
+      "author": "mozilla-ai"
+    },
+    {
+      "title": "evandempsey/podcast-llm",
+      "type": "Repo",
+      "url": "https://github.com/evandempsey/podcast-llm",
+      "level": 3,
+      "author": "evandempsey"
+    },
+    {
+      "title": "iboughtbed/ai-podcast",
+      "type": "Repo",
+      "url": "https://github.com/iboughtbed/ai-podcast",
+      "level": 3,
+      "author": "iboughtbed"
+    },
+    {
+      "title": "aymenfurter/ai-podcast-generator",
+      "type": "Repo",
+      "url": "https://github.com/aymenfurter/ai-podcast-generator",
+      "level": 3,
+      "author": "aymenfurter"
+    },
+    {
+      "title": "timonvanhasselt/AI-podcast-generator",
+      "type": "Repo",
+      "url": "https://github.com/timonvanhasselt/AI-podcast-generator",
+      "level": 3,
+      "author": "timonvanhasselt"
+    },
+    {
+      "title": "Generative Video for Podcasts: The Ultimate Workflow",
+      "type": "Article",
+      "url": "https://www.descript.com/tools/generative-video-for-podcasts",
+      "level": 3
+    },
+    {
+      "title": "AutoPod AI Edited My Podcast Episode in 47 Seconds!!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mkSQ4lhZ3yU",
+      "level": 3,
+      "author": "Full Time Filmmaker"
+    },
+    {
+      "title": "BEST AI Tool for Editing Podcast!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S4XmyO_n-DA",
+      "level": 3,
+      "author": "Ishan Sharma"
+    },
+    {
+      "title": "Forget NotebookLM, This AI Creates Podcasts In Your Voice!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XoX0g5oenDI",
+      "level": 3,
+      "author": "Greg Preece"
+    },
+    {
+      "title": "Turn Podcasts into Videos Instantly with AI. (ZERO Editing Required!).",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mf9F6j_RWpI",
+      "level": 3,
+      "author": "Jonathan's Jam"
+    },
+    {
+      "title": "johan-akerman/SpotifyTranscripts",
+      "type": "Repo",
+      "url": "https://github.com/johan-akerman/SpotifyTranscripts",
+      "level": 3,
+      "author": "johan-akerman"
+    },
+    {
+      "title": "felipeAguiarCode/prompts-for-podcast-generate-by-ia",
+      "type": "Repo",
+      "url": "https://github.com/felipeAguiarCode/prompts-for-podcast-generate-by-ia",
+      "level": 3,
+      "author": "felipeAguiarCode"
+    },
+    {
+      "title": "aastroza/ai-podcast-generator",
+      "type": "Repo",
+      "url": "https://github.com/aastroza/ai-podcast-generator",
+      "level": 3,
+      "author": "aastroza"
+    },
+    {
+      "title": "chadwittman/creative-ai-podcast",
+      "type": "Repo",
+      "url": "https://github.com/chadwittman/creative-ai-podcast",
+      "level": 3,
+      "author": "chadwittman"
+    },
+    {
+      "title": "cliffbackerhope/AI-Audio-Content-Creator",
+      "type": "Repo",
+      "url": "https://github.com/cliffbackerhope/AI-Audio-Content-Creator",
+      "level": 3,
+      "author": "cliffbackerhope"
+    },
+    {
+      "title": "bigsk1/podcast-ai",
+      "type": "Repo",
+      "url": "https://github.com/bigsk1/podcast-ai",
+      "level": 3,
+      "author": "bigsk1"
+    },
+    {
+      "title": "Codexia-afk/PDFtoAudio",
+      "type": "Repo",
+      "url": "https://github.com/Codexia-afk/PDFtoAudio",
+      "level": 3,
+      "author": "Codexia-afk"
+    },
+    {
+      "title": "How To Create Long AI Podcast Videos With Gemini Omni in Google Flow (Step-By-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mrRt7umUBt4",
+      "level": 3,
+      "author": "King Charles Tv"
+    },
+    {
+      "title": "Notebook LM - Create Video Podcasts in Minutes! With Pictory AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/1jgpsGDUXW4",
+      "level": 3,
+      "author": "Pictory"
+    },
+    {
+      "title": "3 AI Podcast Generators You Won’t Believe Exist in 2025!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9XQdnvLDD7g",
+      "level": 3,
+      "author": "Greg Preece"
+    },
+    {
+      "title": "AI Podcast Editing: A Complete Davinci Resolve Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_mrlk7MS4V8",
+      "level": 3,
+      "author": "CinePro | Online Film School by Hugo Will"
+    },
+    {
+      "title": "Convert NotebookLM Podcasts into YouTube Videos | Easy & Free Method (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/HKeUW90Uy9c",
+      "level": 3,
+      "author": "KarimMayur"
+    },
+    {
+      "title": "Adobe AI Audio Editing - Adobe Podcast Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/embed/6Mu22KdCCu0",
+      "level": 3,
+      "author": "Zephan Moses"
+    },
+    {
+      "title": "ElevenLabs GenFM Generates Podcasts in Your Voice 🤯",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AXQBOiZdzbw",
+      "level": 3,
+      "author": "The AI Advantage"
+    },
+    {
+      "title": "Podcast Editing in Under 1 Hour with AI (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Hj_PXC6bnU",
+      "level": 3,
+      "author": "Riverside"
+    },
+    {
+      "title": "Create an AI-Powered Podcast & Avatars with Your Own Voice! | Control the Conversation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_-AU90-9L_U",
+      "level": 3,
+      "author": "AI in Education"
+    },
+    {
+      "title": "PodBench: A Comprehensive Benchmark for Instruction-Aware Audio-Oriented Podcast Script Generation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2601.14903",
+      "level": 4,
+      "author": "Chenning Xu"
+    },
+    {
+      "title": "DRAMA-Eval: A Benchmark for Context-Aware, Multi-Turn, Multi-Speaker Speech Generation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2610.31796",
+      "level": 4,
+      "author": "Jingbin Hu"
+    },
+    {
+      "title": "NV-Bench: Benchmark of Nonverbal Vocalization Synthesis for Expressive Text-to-Speech Generation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2603.15352",
+      "level": 4,
+      "author": "Qinke Ni"
+    },
+    {
+      "title": "Knowing What to Stress: A Discourse-Conditioned Text-to-Speech Benchmark",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.10580",
+      "level": 4,
+      "author": "Arnon Turetzky"
+    },
+    {
+      "title": "TTSonic: A Unified Framework for Composable and Controllable Speech Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.04282",
+      "level": 4,
+      "author": "Zhedong Zhang"
+    },
+    {
+      "title": "Segment-Aware Conditioning for Training-Free Intra-Utterance Emotion and Duration Control in Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.03170",
+      "level": 4,
+      "author": "Qifan Liang"
+    },
+    {
+      "title": "Training a Compact, Strong, and Realistic Text-to-Speech Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.14776",
+      "level": 4,
+      "author": "Runyuan Cai"
+    },
+    {
+      "title": "Targeted Speaker Poisoning Framework in Zero-Shot Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.07551",
+      "level": 4,
+      "author": "Thanapat Trachu"
+    },
+    {
+      "title": "Quantifying Speaker Embedding Phonological Rule Interactions in Accented Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2601.14417",
+      "level": 4,
+      "author": "Thanathai Lertpetchpun"
+    },
+    {
+      "title": "PODTILE: Facilitating Podcast Episode Browsing with Auto-generated Chapters",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2410.16148",
+      "level": 4,
+      "author": "Azin Ghazimatin"
+    },
+    {
+      "title": "Podcast Summary Assessment: A Resource for Evaluating Summary Assessment Methods",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2208.13265",
+      "level": 4,
+      "author": "Potsawee Manakul"
+    },
+    {
+      "title": "Qwen-Audio-3.0-TTS: Freely Controllable and Highly Robust Speech Synthesis with Multi-Stage Training Paradigm",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2607.23938",
+      "level": 4,
+      "author": "Bajian Xiang"
+    },
+    {
+      "title": "Comprehensive Benchmarking of Long-Form Speech Generation in Diverse Scenarios",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2605.28618",
+      "level": 4,
+      "author": "Changhao Pan"
+    },
+    {
+      "title": "Emilia2: A Large-Scale Dataset for Controllable Long-Form Speech Generation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2611.13614",
+      "level": 4,
+      "author": "Qinke Ni"
+    },
+    {
+      "title": "Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2611.37197",
+      "level": 4,
+      "author": "Hikaru Asano"
+    },
+    {
+      "title": "UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2612.00824",
+      "level": 4,
+      "author": "Joonyong Park"
+    },
+    {
+      "title": "CuteTTS: Efficient and High-Quality Speech Synthesis via Autoregressive Modeling of Continuous Latents",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2608.08638",
+      "level": 4,
+      "author": "Yuqian Zhang"
+    },
+    {
+      "title": "An Ultra-Low Latency, End-to-End Streaming Speech Synthesis Architecture via Block-Wise Generation and Depth-Wise Codec Decoding",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2604.12438",
+      "level": 4,
+      "author": "Tianhui Su"
+    },
+    {
+      "title": "Bagpiper-TTS: Natural Language Guided Universal Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2606.22811",
+      "level": 4,
+      "author": "Jinchuan Tian"
+    },
+    {
+      "title": "SemaVoice: Semantic-Aware Continuous Autoregressive Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2605.16964",
+      "level": 4,
+      "author": "Huimeng Wang"
+    },
+    {
+      "title": "Habibi: Laying the Open-Source Foundation of Unified-Dialectal Arabic Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2601.13802",
+      "level": 4,
+      "author": "Yushen Chen"
+    },
+    {
+      "title": "Sarashina2.2-TTS: Tackling Kanji Polyphony in Japanese Speech Generation via Data Scaling and Targeted Data Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2606.25369",
+      "level": 4,
+      "author": "Lianbo Liu"
+    },
+    {
+      "title": "Learnable Classifier-Free Guidance Null Embeddings for Enhanced Controllable Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.25411",
+      "level": 4,
+      "author": "Biel Tura Vecino"
+    },
+    {
+      "title": "LuxEmo: Expressive Text-to-Speech Corpus for Luxembourgish",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.31947",
+      "level": 4,
+      "author": "Nina Hosseini-Kivanani"
+    },
+    {
+      "title": "MambaVoiceCloning: Efficient and Expressive Text-to-Speech via State-Space Modeling and Diffusion Control",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.00292",
+      "level": 4,
+      "author": "Sahil Kumar"
+    },
+    {
+      "title": "Word-Level Emotional Expression Control in Zero-Shot Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.24629",
+      "level": 4,
+      "author": "Tianrui Wang"
+    },
+    {
+      "title": "COT-TTS: Audio Context-Aware Text-to-Speech with Chain-of-Thought Reasoning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.22697",
+      "level": 4,
+      "author": "Weizhen Bian"
+    },
+    {
+      "title": "Raon-OpenTTS: Open Models and Data for Robust Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.20830",
+      "level": 4,
+      "author": "Semin Kim"
+    },
+    {
+      "title": "ISCSLP 2026 CoT-TTS Challenge: Chain-of-Thought Reasoning for Context-Aware Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.21933",
+      "level": 4,
+      "author": "Wei Xue"
+    },
+    {
+      "title": "DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.00066",
+      "level": 4,
+      "author": "Xu Zhang"
+    },
+    {
+      "title": "How Do Instructions Shape Speech? Cross-Attention Attribution for Style-Captioned Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.20532",
+      "level": 4,
+      "author": "Nityanand Mathur"
+    },
+    {
+      "title": "SwanVoice: Expressive Long-Form Zero-Shot Speech Synthesis for Both Monologue and Dialogue",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.30993",
+      "level": 4,
+      "author": "Ruiqi Li"
+    },
+    {
+      "title": "HPRO: Hierarchical Progressive Reward Optimization via Preference Extraction for Emotional Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.28249",
+      "level": 4,
+      "author": "Sihang Nie"
+    },
+    {
+      "title": "Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.01479",
+      "level": 4,
+      "author": "Hongfei Du"
+    },
+    {
+      "title": "LongCat-AudioDiT: High-Fidelity Diffusion Text-to-Speech in the Waveform Latent Space",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.29339",
+      "level": 4,
+      "author": "Detai Xin"
+    },
+    {
+      "title": "CTC-TTS: LLM-based dual-streaming text-to-speech with CTC alignment",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.19574",
+      "level": 4,
+      "author": "Hanwen Liu"
+    },
+    {
+      "title": "Alania-2: Turkish text-to-speech with instant and fine-tuned voice cloning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.13845",
+      "level": 4,
+      "author": "Sezgin Saygili"
+    },
+    {
+      "title": "BanglaBox: A Phonetically-Balanced Corpus and Data-Efficient Foundation-Model Adaptation for Bangla Text-to-Speech with Zero-Shot Voice Cloning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.09211",
+      "level": 4,
+      "author": "Emtiaz Uddin Ahmed"
+    },
+    {
+      "title": "M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2611.10162",
+      "level": 4,
+      "author": "Wenhao Li"
+    },
+    {
+      "title": "Activation Steering for Accent-Neutralized Zero-Shot Text-To-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.05977",
+      "level": 4,
+      "author": "Mu Yang"
+    },
+    {
+      "title": "BareWave: Waveform-Native Flow-Matching Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.09048",
+      "level": 4,
+      "author": "Wei Fan"
+    },
+    {
+      "title": "X2Streaming-TTS: Causal Token-Level Text-to-Speech from Streaming Text with Speech-State Inheritance",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.18661",
+      "level": 4,
+      "author": "Rime Wen"
+    },
+    {
+      "title": "Forget who you Forgot: Speaker Unlearning to Prevent Re-Identification in Zero-Shot Text-to-Speech",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2609.27399",
+      "level": 4,
+      "author": "Hyoeun Kim"
+    },
+    {
+      "title": "Taming Long-form Text-to-Speech",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2609.16989",
+      "level": 4,
+      "author": "Rongxiang Wang"
+    },
+    {
+      "title": "Affectron: Emotional Speech Synthesis with Affective and Contextually Aligned Nonverbal Vocalizations",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2603.14432",
+      "level": 4,
+      "author": "Deok-Hyeon Cho"
+    },
+    {
+      "title": "TontaubeV1: Streaming Text-to-Speech with Hierarchical Codec Modeling and Bounded Context",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2609.08703",
+      "level": 4,
+      "author": "Fritz Cremer"
+    },
+    {
+      "title": "Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.24430",
+      "level": 4,
+      "author": "Yifan Hu"
+    },
+    {
+      "title": "PodAgent: A Comprehensive Framework for Podcast Generation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2503.00455",
+      "level": 4,
+      "author": "Yujia Xiao"
+    },
+    {
+      "title": "Rhapsody: A Dataset for Highlight Detection in Podcasts",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2505.19429",
+      "level": 4,
+      "author": "Younghan Park"
+    },
+    {
+      "title": "Annotation Tool and Dataset for Fact-Checking Podcasts",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2502.01402",
+      "level": 4,
+      "author": "Vinay Setty"
+    },
+    {
+      "title": "LibriQuote: A Speech Dataset of Fictional Character Utterances for Expressive Zero-Shot Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2509.04072",
+      "level": 4,
+      "author": "Gaspard Michel"
+    },
+    {
+      "title": "BinauralFlow: A Causal and Streamable Approach for High-Quality Binaural Speech Synthesis with Flow Matching Models",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2505.22865",
+      "level": 4,
+      "author": "Susan Liang"
+    },
+    {
+      "title": "Open-Source Full-Duplex Conversational Datasets for Natural and Interactive Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2509.04093",
+      "level": 4,
+      "author": "Zhitong Zhou"
+    },
+    {
+      "title": "InstructTTSEval: Benchmarking Complex Natural-Language Instruction Following in Text-to-Speech Systems",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2506.16381",
+      "level": 4,
+      "author": "Kexin Huang"
+    },
+    {
+      "title": "MahaTTS: A Unified Framework for Multilingual Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.14049",
+      "level": 4,
+      "author": "Jaskaran Singh"
+    },
+    {
+      "title": "CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.17589",
+      "level": 4,
+      "author": "Zhihao Du"
+    },
+    {
+      "title": "Towards Responsible Evaluation for Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.06927",
+      "level": 4,
+      "author": "Yifan Yang"
+    },
+    {
+      "title": "NaturalVoices: A Large-Scale, Spontaneous and Emotional Podcast Dataset for Voice Conversion",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2511.00256",
+      "level": 4,
+      "author": "Zongyang Du"
+    },
+    {
+      "title": "MoonCast: High-Quality Zero-Shot Podcast Generation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2503.14345",
+      "level": 4,
+      "author": "Zeqian Ju"
+    },
+    {
+      "title": "Evaluating Podcast Recommendations with Profile-Aware LLM-as-a-Judge",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2508.08777",
+      "level": 4,
+      "author": "Francesco Fabbri"
+    },
+    {
+      "title": "Muyan-TTS: A Trainable Text-to-Speech Model Optimized for Podcast Scenarios with a $50K Budget",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2504.19146",
+      "level": 4,
+      "author": "Xin Li"
+    },
+    {
+      "title": "FireRedTTS-2: Towards Long Conversational Speech Generation for Podcast and Chatbot",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2509.02020",
+      "level": 4,
+      "author": "Kun Xie"
+    },
+    {
+      "title": "SoulX-Podcast: Towards Realistic Long-form Podcasts with Dialectal and Paralinguistic Diversity",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2510.23541",
+      "level": 4,
+      "author": "Hanke Xie"
+    },
+    {
+      "title": "Dynamics of Toxicity in Political Podcasts",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2501.12640",
+      "level": 4,
+      "author": "Naquee Rizwan"
+    },
+    {
+      "title": "Accelerating Autoregressive Speech Synthesis Inference With Speech Speculative Decoding",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2505.15380",
+      "level": 4,
+      "author": "Zijian Lin"
+    },
+    {
+      "title": "DMOSpeech 2: Reinforcement Learning for Duration Prediction in Metric-Optimized Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2507.14988",
+      "level": 4,
+      "author": "Yinghao Aaron Li"
+    },
+    {
+      "title": "Integrating Feedback Loss from Bi-modal Sarcasm Detector for Sarcastic Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2508.13028",
+      "level": 4,
+      "author": "Zhu Li"
+    },
+    {
+      "title": "NaturalL2S: End-to-End High-quality Multispeaker Lip-to-Speech Synthesis with Differential Digital Signal Processing",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2502.12002",
+      "level": 4,
+      "author": "Yifan Liang"
+    },
+    {
+      "title": "MELA-TTS: Joint transformer-diffusion model with representation alignment for speech synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2509.14784",
+      "level": 4,
+      "author": "Keyu An"
+    },
+    {
+      "title": "Continuous Autoregressive Modeling with Stochastic Monotonic Alignment for Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2502.01084",
+      "level": 4,
+      "author": "Weiwei Lin"
+    },
+    {
+      "title": "OpenOmni: Large Language Models Pivot Zero-shot Omnimodal Alignment across Language with Real-time Self-Aware Emotional Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2501.04561",
+      "level": 4,
+      "author": "Run Luo"
+    },
+    {
+      "title": "IntMeanFlow: Few-step Speech Generation with Integral Velocity Distillation",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2510.07979",
+      "level": 4,
+      "author": "Wei Wang"
+    },
+    {
+      "title": "Do You Hear What I Mean? Quantifying the Instruction-Perception Gap in Instruction-Guided Expressive Text-To-Speech Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.13989",
+      "level": 4,
+      "author": "Yi-Cheng Lin"
+    },
+    {
+      "title": "ParaStyleTTS: Toward Efficient and Robust Paralinguistic Style Control for Expressive Text-to-Speech Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.18308",
+      "level": 4,
+      "author": "Haowei Lou"
+    },
+    {
+      "title": "FlexSpeech: Towards Stable, Controllable and Expressive Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.05159",
+      "level": 4,
+      "author": "Linhan Ma"
+    },
+    {
+      "title": "MARS6: A Small and Robust Hierarchical-Codec Text-to-Speech Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.05787",
+      "level": 4,
+      "author": "Matthew Baas"
+    },
+    {
+      "title": "IndexTTS2: A Breakthrough in Emotionally Expressive and Duration-Controlled Auto-Regressive Zero-Shot Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.21619",
+      "level": 4,
+      "author": "Siyi Zhou"
+    },
+    {
+      "title": "MiniMax-Speech: Intrinsic Zero-Shot Text-to-Speech with a Learnable Speaker Encoder",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.07916",
+      "level": 4,
+      "author": "Bowen Zhang"
+    },
+    {
+      "title": "NonverbalTTS: A Public English Corpus of Text-Aligned Nonverbal Vocalizations with Emotion Annotations for Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.13155",
+      "level": 4,
+      "author": "Maksim Borisov"
+    },
+    {
+      "title": "EmoVoice: LLM-based Emotional Text-To-Speech Model with Freestyle Text Prompting",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.12867",
+      "level": 4,
+      "author": "Guanrou Yang"
+    },
+    {
+      "title": "DrawSpeech: Expressive Speech Synthesis Using Prosodic Sketches as Control Conditions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.04256",
+      "level": 4,
+      "author": "Weidong Chen"
+    },
+    {
+      "title": "FaceSpeak: Expressive and High-Quality Speech Synthesis from Human Portraits of Different Styles",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.03181",
+      "level": 4,
+      "author": "Tian-Hao Zhang"
+    },
+    {
+      "title": "Gender Bias in Instruction-Guided Speech Synthesis Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.05649",
+      "level": 4,
+      "author": "Chun-Yi Kuan"
+    },
+    {
+      "title": "The MSP-Podcast Corpus",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.09791",
+      "level": 4,
+      "author": "Carlos Busso"
+    },
+    {
+      "title": "Voice Cloning for Dysarthric Speech Synthesis: Addressing Data Scarcity in Speech-Language Pathology",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.01266",
+      "level": 4,
+      "author": "Birger Moell"
+    },
+    {
+      "title": "Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.01710",
+      "level": 4,
+      "author": "Xinsheng Wang"
+    },
+    {
+      "title": "GOAT-TTS: LLM-based Text-To-Speech Generation Optimized via A Dual-Branch Architecture",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.12339",
+      "level": 4,
+      "author": "Yaodong Song"
+    },
+    {
+      "title": "Next Tokens Denoising for Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2507.22746",
+      "level": 4,
+      "author": "Yanqing Liu"
+    },
+    {
+      "title": "Voicing Personas: Rewriting Persona Descriptions into Style Prompts for Controllable Text-to-Speech",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2505.17093",
+      "level": 4,
+      "author": "Yejin Lee"
+    },
+    {
+      "title": "A Scalable Pipeline for Enabling Non-Verbal Speech Generation and Understanding",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2508.05385",
+      "level": 4,
+      "author": "Runchuan Ye"
+    },
+    {
+      "title": "Koel-TTS: Enhancing LLM based Speech Generation with Preference Alignment and Classifier Free Guidance",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2502.05236",
+      "level": 4,
+      "author": "Shehzeen Hussain"
+    },
+    {
+      "title": "Zero-Shot Streaming Text to Speech Synthesis with Transducer and Auto-Regressive Modeling",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2505.19669",
+      "level": 4,
+      "author": "Haiyang Sun"
+    },
+    {
+      "title": "JELLY: Joint Emotion Recognition and Context Reasoning with LLMs for Conversational Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.04904",
+      "level": 4,
+      "author": "Jun-Hyeok Cha"
+    },
+    {
+      "title": "KazEmoTTS: A Dataset for Kazakh Emotional Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2404.01033",
+      "level": 4,
+      "author": "Adal Abilbekov"
+    },
+    {
+      "title": "UMETTS: A Unified Framework for Emotional Text-to-Speech Synthesis with Multimodal Prompts",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2404.18398",
+      "level": 4,
+      "author": "Zhi-Qi Cheng"
+    },
+    {
+      "title": "StoryTTS: A Highly Expressive Text-to-Speech Dataset with Rich Textual Expressiveness Annotations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.14946",
+      "level": 4,
+      "author": "Sen Liu"
+    },
+    {
+      "title": "FireRedTTS: A Foundation Text-To-Speech Framework for Industry-Level Generative Speech Applications",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.03283",
+      "level": 4,
+      "author": "Hao-Han Guo"
+    },
+    {
+      "title": "Mapping the Podcast Ecosystem with the Structured Podcast Research Corpus",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2411.07892",
+      "level": 4,
+      "author": "Benjamin Litterer"
+    },
+    {
+      "title": "The Greek podcast corpus: Competitive speech models for low-resourced languages with weakly supervised data",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2406.15284",
+      "level": 4,
+      "author": "Georgios Paraskevopoulos"
+    },
+    {
+      "title": "Podcast Outcasts: Understanding Rumble's Podcast Dynamics",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2406.14460",
+      "level": 4,
+      "author": "Utkucan Balci"
+    },
+    {
+      "title": "Generative Expressive Conversational Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2407.21491",
+      "level": 4,
+      "author": "Rui Liu"
+    },
+    {
+      "title": "Meta Learning Text-to-Speech Synthesis in over 7000 Languages",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2406.06403",
+      "level": 4,
+      "author": "Florian Lux"
+    },
+    {
+      "title": "FLY-TTS: Fast, Lightweight and High-Quality End-to-End Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2407.00753",
+      "level": 4,
+      "author": "Yinlin Guo"
+    },
+    {
+      "title": "Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2412.06602",
+      "level": 4,
+      "author": "Tianxin Xie"
+    },
+    {
+      "title": "Autoregressive Diffusion Transformer for Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2406.05551",
+      "level": 4,
+      "author": "Zhijun Liu"
+    },
+    {
+      "title": "RALL-E: Robust Codec Language Modeling with Chain-of-Thought Prompting for Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2404.03204",
+      "level": 4,
+      "author": "Detai Xin"
+    },
+    {
+      "title": "CM-TTS: Enhancing Real Time Text-to-Speech Synthesis Efficiency through Weighted Samplers and Consistency Models",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2404.00569",
+      "level": 4,
+      "author": "Xiang Li"
+    },
+    {
+      "title": "StyleFusion TTS: Multimodal Style-control and Enhanced Feature Fusion for Zero-shot Text-to-speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2409.15741",
+      "level": 4,
+      "author": "Zhiyong Chen"
+    },
+    {
+      "title": "DMDSpeech: Distilled Diffusion Model Surpassing The Teacher in Zero-shot Speech Synthesis via Direct Metric Optimization",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2410.11097",
+      "level": 4,
+      "author": "Yingahao Aaron Li"
+    },
+    {
+      "title": "DurIAN-E 2: Duration Informed Attention Network with Adaptive Variational Autoencoder and Adversarial Learning for Expressive Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2410.13288",
+      "level": 4,
+      "author": "Yu Gu"
+    },
+    {
+      "title": "TTSDS -- Text-to-Speech Distribution Score",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2407.12707",
+      "level": 4,
+      "author": "Christoph Minixhofer"
+    },
+    {
+      "title": "FlashSpeech: Efficient Zero-Shot Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2404.14700",
+      "level": 4,
+      "author": "Zhen Ye"
+    },
+    {
+      "title": "Text-aware and Context-aware Expressive Audiobook Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.05672",
+      "level": 4,
+      "author": "Dake Guo"
+    },
+    {
+      "title": "EmoSphere++: Emotion-Controllable Zero-Shot Text-to-Speech via Emotion-Adaptive Spherical Vector",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2411.02625",
+      "level": 4,
+      "author": "Deok-Hyeon Cho"
+    },
+    {
+      "title": "DART: Disentanglement of Accent and Speaker Representation in Multispeaker Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.13342",
+      "level": 4,
+      "author": "Jan Melechovsky"
+    },
+    {
+      "title": "VoxInstruct: Expressive Human Instruction-to-Speech Generation with Unified Multilingual Codec Language Modelling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.15676",
+      "level": 4,
+      "author": "Yixuan Zhou"
+    },
+    {
+      "title": "EmoSphere-TTS: Emotional Style and Intensity Modeling via Spherical Emotion Vector for Controllable Emotional Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.07803",
+      "level": 4,
+      "author": "Deok-Hyeon Cho"
+    },
+    {
+      "title": "Rasa: Building Expressive Speech Synthesis Systems for Indian Languages in Low-resource Settings",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.14056",
+      "level": 4,
+      "author": "Praveen Srinivasa Varadhan"
+    },
+    {
+      "title": "Making Flow-Matching-Based Zero-Shot Text-to-Speech Laugh as You Like",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.07383",
+      "level": 4,
+      "author": "Naoyuki Kanda"
+    },
+    {
+      "title": "Natural language guidance of high-fidelity text-to-speech with synthetic annotations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2402.01912",
+      "level": 4,
+      "author": "Dan Lyth"
+    },
+    {
+      "title": "CosyVoice: A Scalable Multilingual Zero-shot Text-to-speech Synthesizer based on Supervised Semantic Tokens",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2407.05407",
+      "level": 4,
+      "author": "Zhihao Du"
+    },
+    {
+      "title": "Style-Talker: Finetuning Audio Language Model and Style-Based Text-to-Speech Model for Fast Spoken Dialogue Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2408.11849",
+      "level": 4,
+      "author": "Yinghao Aaron Li"
+    },
+    {
+      "title": "Pheme: Efficient and Conversational Speech Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.02839",
+      "level": 4,
+      "author": "Paweł Budzianowski"
+    },
+    {
+      "title": "VALL-E R: Robust and Efficient Zero-Shot Text-to-Speech Synthesis via Monotonic Alignment",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.07855",
+      "level": 4,
+      "author": "Bing Han"
+    },
+    {
+      "title": "Zero-Shot Text-to-Speech from Continuous Text Streams",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.00767",
+      "level": 4,
+      "author": "Trung Dang"
+    },
+    {
+      "title": "Long-Form Speech Generation with Spoken Language Models",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2412.18603",
+      "level": 4,
+      "author": "Se Jin Park"
+    },
+    {
+      "title": "Improving Robustness of LLM-based Speech Synthesis by Learning Monotonic Alignment",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2406.17957",
+      "level": 4,
+      "author": "Paarth Neekhara"
+    },
+    {
+      "title": "The Spotify Podcast Dataset",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2004.04270",
+      "level": 4,
+      "author": "Ann Clifton"
+    },
+    {
+      "title": "SOMOS: The Samsung Open MOS Dataset for the Evaluation of Neural Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2204.03040",
+      "level": 4,
+      "author": "Georgia Maniati"
+    },
+    {
+      "title": "A Text-to-Speech Pipeline, Evaluation Methodology, and Initial Fine-Tuning Results for Child Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2203.11562",
+      "level": 4,
+      "author": "Rishabh Jain"
+    },
+    {
+      "title": "KazakhTTS: An Open-Source Kazakh Text-to-Speech Synthesis Dataset",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2104.08459",
+      "level": 4,
+      "author": "Saida Mussakhojayeva"
+    },
+    {
+      "title": "Computer-assisted Pronunciation Training -- Speech synthesis is almost all you need",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2207.00774",
+      "level": 4,
+      "author": "Daniel Korzekwa"
+    },
+    {
+      "title": "FastGraphTTS: An Ultrafast Syntax-Aware Speech Synthesis Framework",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2309.08837",
+      "level": 4,
+      "author": "Jianzong Wang"
+    },
+    {
+      "title": "A Vector Quantized Approach for Text to Speech Synthesis on Real-World Spontaneous Speech",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2302.04215",
+      "level": 4,
+      "author": "Li-Wei Chen"
+    },
+    {
+      "title": "DiffProsody: Diffusion-based Latent Prosody Generation for Expressive Speech Synthesis with Prosody Conditional Adversarial Training",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.16549",
+      "level": 4,
+      "author": "Hyung-Seok Oh"
+    },
+    {
+      "title": "SEP-28k: A Dataset for Stuttering Event Detection From Podcasts With People Who Stutter",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2102.12394",
+      "level": 4,
+      "author": "Colin Lea"
+    },
+    {
+      "title": "Current Challenges and Future Directions in Podcast Information Access",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2106.09227",
+      "level": 4,
+      "author": "Rosie Jones"
+    },
+    {
+      "title": "VoiceLDM: Text-to-Speech with Environmental Context",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2309.13664",
+      "level": 4,
+      "author": "Yeonghyeon Lee"
+    },
+    {
+      "title": "Neural Speech Synthesis for Estonian",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2010.02636",
+      "level": 4,
+      "author": "Liisa Rätsep"
+    },
+    {
+      "title": "Code-Mixed Text to Speech Synthesis under Low-Resource Constraints",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2312.01103",
+      "level": 4,
+      "author": "Raviraj Joshi"
+    },
+    {
+      "title": "Non-native English lexicon creation for bilingual speech synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2106.10870",
+      "level": 4,
+      "author": "Arun Baby"
+    },
+    {
+      "title": "Improving Speech Prosody of Audiobook Text-to-Speech Synthesis with Acoustic and Textual Contexts",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2211.02336",
+      "level": 4,
+      "author": "Detai Xin"
+    },
+    {
+      "title": "Towards Natural Bilingual and Code-Switched Speech Synthesis Based on Mix of Monolingual Recordings and Cross-Lingual Voice Conversion",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2010.08136",
+      "level": 4,
+      "author": "Shengkui Zhao"
+    },
+    {
+      "title": "NaturalSpeech: End-to-End Text to Speech Synthesis with Human-Level Quality",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2205.04421",
+      "level": 4,
+      "author": "Xu Tan"
+    },
+    {
+      "title": "Accented Text-to-Speech Synthesis with a Conditional Variational Autoencoder",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2211.03316",
+      "level": 4,
+      "author": "Jan Melechovsky"
+    },
+    {
+      "title": "High Fidelity Speech Synthesis with Adversarial Networks",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/1909.11646",
+      "level": 4,
+      "author": "Mikołaj Bińkowski"
+    },
+    {
+      "title": "On the Audio-visual Synchronization for Lip-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2303.00502",
+      "level": 4,
+      "author": "Zhe Niu"
+    },
+    {
+      "title": "ZMM-TTS: Zero-shot Multilingual and Multispeaker Speech Synthesis Conditioned on Self-supervised Discrete Speech Representations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.14398",
+      "level": 4,
+      "author": "Cheng Gong"
+    },
+    {
+      "title": "HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2010.05646",
+      "level": 4,
+      "author": "Jungil Kong"
+    },
+    {
+      "title": "MM-TTS: Multi-modal Prompt based Style Transfer for Expressive Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.10687",
+      "level": 4,
+      "author": "Wenhao Guan"
+    },
+    {
+      "title": "DurIAN-E: Duration Informed Attention Network For Expressive Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.12792",
+      "level": 4,
+      "author": "Yu Gu"
+    },
+    {
+      "title": "QI-TTS: Questioning Intonation Control for Emotional Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2303.07682",
+      "level": 4,
+      "author": "Haobin Tang"
+    },
+    {
+      "title": "Visualization and Interpretation of Latent Spaces for Controlling Expressive Speech Synthesis through Audio Analysis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1903.11570",
+      "level": 4,
+      "author": "Noé Tits"
+    },
+    {
+      "title": "FastPitch: Parallel Text-to-speech with Pitch Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2006.06873",
+      "level": 4,
+      "author": "Adrian Łańcucki"
+    },
+    {
+      "title": "Improved Child Text-to-Speech Synthesis through Fastpitch-based Transfer Learning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.04313",
+      "level": 4,
+      "author": "Rishabh Jain"
+    },
+    {
+      "title": "DiffGAN-TTS: High-Fidelity and Efficient Text-to-Speech with Denoising Diffusion GANs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2201.11972",
+      "level": 4,
+      "author": "Songxiang Liu"
+    },
+    {
+      "title": "Mega-TTS 2: Zero-Shot Text-to-Speech with Arbitrary Length Speech Prompts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.07218",
+      "level": 4,
+      "author": "Ziyue Jiang"
+    },
+    {
+      "title": "Flowtron: an Autoregressive Flow-based Generative Network for Text-to-Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2005.05957",
+      "level": 4,
+      "author": "Rafael Valle"
+    },
+    {
+      "title": "Conditional Variational Autoencoder with Adversarial Learning for End-to-End Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2106.06103",
+      "level": 4,
+      "author": "Jaehyeon Kim"
+    },
+    {
+      "title": "Better speech synthesis through scaling",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.07243",
+      "level": 4,
+      "author": "James Betker"
+    },
+    {
+      "title": "Effective Use of Variational Embedding Capacity in Expressive End-to-End Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1906.03402",
+      "level": 4,
+      "author": "Eric Battenberg"
+    },
+    {
+      "title": "Towards Building Text-To-Speech Systems for the Next Billion Users",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2211.09536",
+      "level": 4,
+      "author": "Gokul Karthik Kumar"
+    },
+    {
+      "title": "Lightweight and High-Fidelity End-to-End Text-to-Speech with Multi-Band Generation and Inverse Short-Time Fourier Transform",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2210.15975",
+      "level": 4,
+      "author": "Masaya Kawamura"
+    },
+    {
+      "title": "LibriTTS: A Corpus Derived from LibriSpeech for Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1904.02882",
+      "level": 4,
+      "author": "Heiga Zen"
+    },
+    {
+      "title": "Emotional Prosody Control for Speech Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2111.04730",
+      "level": 4,
+      "author": "Sarath Sivaprasad"
+    },
+    {
+      "title": "DelightfulTTS: The Microsoft Speech Synthesis System for Blizzard Challenge 2021",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2110.12612",
+      "level": 4,
+      "author": "Yanqing Liu"
+    },
+    {
+      "title": "PromptTTS: Controllable Text-to-Speech with Text Descriptions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2211.12171",
+      "level": 4,
+      "author": "Zhifang Guo"
+    },
+    {
+      "title": "Controllable Emphasis with zero data for text-to-speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.07062",
+      "level": 4,
+      "author": "Arnaud Joly"
+    },
+    {
+      "title": "PromptTTS++: Controlling Speaker Identity in Prompt-Based Text-to-Speech Using Natural Language Descriptions",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.08140",
+      "level": 4,
+      "author": "Reo Shimizu"
+    },
+    {
+      "title": "Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2301.02111",
+      "level": 4,
+      "author": "Chengyi Wang"
+    },
+    {
+      "title": "FastSpeech: Fast, Robust and Controllable Text to Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1905.09263",
+      "level": 4,
+      "author": "Yi Ren"
+    },
+    {
+      "title": "Boosting Large Language Model for Speech Synthesis: An Empirical Study",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2401.00246",
+      "level": 4,
+      "author": "Hongkun Hao"
+    },
+    {
+      "title": "JSUT corpus: free large-scale Japanese speech corpus for end-to-end speech synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1711.00354",
+      "level": 4,
+      "author": "Ryosuke Sonobe"
+    },
+    {
+      "title": "Improving Language Model-Based Zero-Shot Text-to-Speech Synthesis with Multi-Scale Acoustic Prompts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.11977",
+      "level": 4,
+      "author": "Shun Lei"
+    },
+    {
+      "title": "ClArTTS: An Open-Source Classical Arabic Text-to-Speech Corpus",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2303.00069",
+      "level": 4,
+      "author": "Ajinkya Kulkarni"
+    },
+    {
+      "title": "High-Fidelity Speech Synthesis with Minimal Supervision: All Using Diffusion Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2309.15512",
+      "level": 4,
+      "author": "Chunyu Qiang"
+    },
+    {
+      "title": "Glow-TTS: A Generative Flow for Text-to-Speech via Monotonic Alignment Search",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2005.11129",
+      "level": 4,
+      "author": "Jaehyeon Kim"
+    },
+    {
+      "title": "Exact Prosody Cloning in Zero-Shot Multispeaker Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2206.12229",
+      "level": 4,
+      "author": "Florian Lux"
+    },
+    {
+      "title": "One Model, Many Languages: Meta-learning for Multilingual Text-to-Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2008.00768",
+      "level": 4,
+      "author": "Tomáš Nekvinda"
+    },
+    {
+      "title": "Data Processing for Optimizing Naturalness of Vietnamese Text-to-speech System",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2004.09607",
+      "level": 4,
+      "author": "Viet Lam Phung"
+    },
+    {
+      "title": "LIP: Lightweight Intelligent Preprocessor for meaningful text-to-speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2207.07118",
+      "level": 4,
+      "author": "Harshvardhan Anand"
+    },
+    {
+      "title": "Style Tokens: Unsupervised Style Modeling, Control and Transfer in End-to-End Speech Synthesis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1803.09017",
+      "level": 4,
+      "author": "Yuxuan Wang"
+    },
+    {
+      "title": "Guided-TTS: A Diffusion Model for Text-to-Speech via Classifier Guidance",
+      "type": "Paper",
+      "url": "https://huggingface.co/papers/2111.11755",
+      "level": 4,
+      "author": "Heeseung Kim"
+    },
+    {
+      "title": "EmoSpeech: Guiding FastSpeech2 Towards Emotional Text to Speech",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2307.00024",
+      "level": 4,
+      "author": "Daria Diatlova"
+    },
+    {
+      "title": "Project: Master a 60s track to -14 LUFS",
+      "type": "Docs",
+      "url": "https://learningmusic.ableton.com/",
+      "level": 1
+    },
+    {
+      "title": "FFmpeg Audio Filtering & Loudness Docs",
+      "type": "Docs",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#Audio-Filters",
+      "level": 1
+    },
+    {
+      "title": "How To Write An Engaging Podcast Description Using AI | The Jasper Blog",
+      "type": "Article",
+      "url": "https://www.jasper.ai/blog/podcast-description",
+      "level": 1
+    },
+    {
+      "title": "Podcasts with API Experts | podcasts",
+      "type": "Article",
+      "url": "https://www.moesif.com/blog/podcasts/",
+      "level": 1
+    },
+    {
+      "title": "The EmberMap Podcast | EmberMap",
+      "type": "Article",
+      "url": "https://embermap.com/podcast",
+      "level": 1
+    },
+    {
+      "title": "Modern Web | Listen to the Podcast on Spotify",
+      "type": "Article",
+      "url": "https://open.spotify.com/show/5FGA58foRFkJ6IgJbCFYgm",
+      "level": 1
+    },
+    {
+      "title": "Podcast 1984",
+      "type": "Article",
+      "url": "https://podcast.jcea.es/podcast1984/",
+      "level": 1
+    },
+    {
+      "title": "Subscribe on Android to JS Party: JavaScript, CSS, Web Development",
+      "type": "Article",
+      "url": "https://www.subscribeonandroid.com/changelog.com/reactpodcast/feed",
+      "level": 1
+    },
+    {
+      "title": "Stream Eat Sleep Code Podcast | Listen to podcast episodes online for free on SoundCloud",
+      "type": "Article",
+      "url": "https://soundcloud.com/esc-podcast",
+      "level": 1
+    },
+    {
+      "title": "Podcast - Seb in the âï¸",
+      "type": "Article",
+      "url": "https://stormacq.com/podcasts",
+      "level": 1
+    },
+    {
+      "title": "Parseh Podcast (پادکست پرسه) | Listen Free on Castbox.",
+      "type": "Article",
+      "url": "https://castbox.fm/channel/Parseh-Podcast-id3147344?country=us",
+      "level": 1
+    },
+    {
+      "title": "Tools.fun: Developer's Swiss Army Knife",
+      "type": "Article",
+      "url": "https://tools.fun/press/syscast",
+      "level": 1
+    },
+    {
+      "title": "DatabaseCast | iMasters",
+      "type": "Article",
+      "url": "https://imasters.com.br/perfil/databasecast",
+      "level": 1
+    },
+    {
+      "title": "Cybersecurity Podcasts | Cybrary",
+      "type": "Article",
+      "url": "https://www.cybrary.it/podcast",
+      "level": 1
+    },
+    {
+      "title": "Resources | IAPP",
+      "type": "Article",
+      "url": "https://iapp.org/resources",
+      "level": 1
+    },
+    {
+      "title": "Subscribe on Android to",
+      "type": "Article",
+      "url": "https://www.subscribeonandroid.com/blog.stackexchange.com/feed/podcast/",
+      "level": 1
+    },
+    {
+      "title": "Tecnocast • Tecnoblog",
+      "type": "Article",
+      "url": "https://tecnoblog.net/tecnocast/",
+      "level": 1
+    },
+    {
+      "title": "Start Your Own Podcast Now. It is Free | Podbean",
+      "type": "Article",
+      "url": "https://www.podbean.com/start-unlimited-podcast",
+      "level": 1
+    },
+    {
+      "title": "Hipsters Ponto Tech - Hipsters Network | Hipsters Network",
+      "type": "Article",
+      "url": "https://hipsters.network/podcasts/hipsterstech",
+      "level": 1
+    },
+    {
+      "title": "Cognicast Blog",
+      "type": "Article",
+      "url": "https://cognitect.com/cognicast",
+      "level": 1
+    },
+    {
+      "title": "Microsoft Copilot Blog | Latest Product Updates and Insights",
+      "type": "Article",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/",
+      "level": 1
+    },
+    {
+      "title": "Recent | Kodeco",
+      "type": "Article",
+      "url": "https://www.kodeco.com:443/podcast",
+      "level": 1
+    },
+    {
+      "title": "Subscribe on Android to 5 minutes of React",
+      "type": "Article",
+      "url": "https://www.subscribeonandroid.com/feeds.soundcloud.com/users/soundcloud:users:304879382/sounds.rss",
+      "level": 1
+    },
+    {
+      "title": "Pandora",
+      "type": "Article",
+      "url": "https://www.pandora.com/restricted",
+      "level": 1
+    },
+    {
+      "title": "The Bug Bounty Podcast | Listen to the Podcast on Spotify",
+      "type": "Article",
+      "url": "https://open.spotify.com/show/3yTTlfXH1avrI3FsXZyCpv",
+      "level": 1
+    },
+    {
+      "title": "Testing in the Pub – Testing Podcast",
+      "type": "Article",
+      "url": "https://testingpodcast.com/category/testing-in-the-pub/",
+      "level": 1
+    },
+    {
+      "title": "Houston We Have a Podcast Archives - NASA",
+      "type": "Article",
+      "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/",
+      "level": 1
+    },
+    {
+      "title": "Coding Over Cocktails Podcast | Lonti",
+      "type": "Article",
+      "url": "https://www.lonti.com/podcast",
+      "level": 1
+    },
+    {
+      "title": "Podcasts",
+      "type": "Article",
+      "url": "https://osprogramadores.com/podcast/",
+      "level": 1
+    },
+    {
+      "title": "Episodes – Embedded Success",
+      "type": "Article",
+      "url": "https://embeddedsuccess.com/podcast/",
+      "level": 1
+    },
+    {
+      "title": "Start Coding | Listen to the Podcast on Spotify",
+      "type": "Article",
+      "url": "https://open.spotify.com/show/0dTUNs8tpqAC5d71m8SGU0",
+      "level": 1
+    },
+    {
+      "title": "Flutter podcast: interviews with Flutter developers",
+      "type": "Article",
+      "url": "https://itsallwidgets.com/podcast",
+      "level": 1
+    },
+    {
+      "title": "Podcast escovando bits - by Codecon",
+      "type": "Article",
+      "url": "https://codecon.dev/podcast",
+      "level": 1
+    },
+    {
+      "title": "The Changelog podcast",
+      "type": "Article",
+      "url": "https://changelog.com/podcast",
+      "level": 1
+    },
+    {
+      "title": "The MongoDB Podcast | Listen to the Podcast on Spotify",
+      "type": "Article",
+      "url": "https://open.spotify.com/show/0ibUtrJG4JVgwfvB2MXMSb",
+      "level": 1
+    },
+    {
+      "title": "Stream Nautilus music | Listen to songs, albums, playlists for free on SoundCloud",
+      "type": "Article",
+      "url": "https://soundcloud.com/nautiluslink",
+      "level": 1
+    },
+    {
+      "title": "Podcast – Defensive Security Podcast",
+      "type": "Article",
+      "url": "https://defensivesecurity.org/category/podcast/",
+      "level": 1
+    },
+    {
+      "title": "Subscribe on Android to ShopTalk",
+      "type": "Article",
+      "url": "https://www.subscribeonandroid.com/shoptalkshow.com/feed/podcast/",
+      "level": 1
+    },
+    {
+      "title": "Naruhodo! - B9",
+      "type": "Article",
+      "url": "https://www.b9.com.br/naruhodo/",
+      "level": 1
+    },
+    {
+      "title": "IRL Podcast | Nothing Personal by Mozilla Foundation - Mozilla Foundation",
+      "type": "Article",
+      "url": "https://www.mozillafoundation.org/en/nothing-personal/irl-podcast/",
+      "level": 1
+    },
+    {
+      "title": "Podcast – 7 Minute Security",
+      "type": "Article",
+      "url": "https://7minsec.com/podcast/",
+      "level": 1
+    },
+    {
+      "title": "Cyber Security Podcasts - SANS Internet Storm Center",
+      "type": "Article",
+      "url": "https://isc.sans.edu/podcast.html",
+      "level": 1
+    },
+    {
+      "title": "LugRadio - Wikipedia",
+      "type": "Article",
+      "url": "https://en.wikipedia.org/wiki/LugRadio",
+      "level": 1
+    },
+    {
+      "title": "The Cybersecurity Podcast Network - Security Weekly | SC Media",
+      "type": "Article",
+      "url": "https://www.scworld.com/security-weekly",
+      "level": 1
+    },
+    {
+      "title": "The React Podcast",
+      "type": "Article",
+      "url": "https://www.spreaker.com/podcast/the-react-podcast--2824367",
+      "level": 1
+    },
+    {
+      "title": "Podcast - CAChemE",
+      "type": "Article",
+      "url": "https://www.cacheme.org/podcast/",
+      "level": 1
+    },
+    {
+      "title": "Podcasts",
+      "type": "Article",
+      "url": "https://www.codingblocks.net/category/podcast/",
+      "level": 1
+    },
+    {
+      "title": "Subscribe on Android to Codepunk",
+      "type": "Article",
+      "url": "https://www.subscribeonandroid.com/codepunk.io/tag/podcast/rss/",
+      "level": 1
+    },
+    {
+      "title": "Speech-to-Text Accuracy on Podcasts, News Broadcasts, and Social Media | AssemblyAI",
+      "type": "Article",
+      "url": "https://www.assemblyai.com/blog/reviewing-speech-to-text-accuracy-across-12-news-broadcasts-social-media-videos-and-podcasts",
+      "level": 1
+    },
+    {
+      "title": "Boagworld: Entertaining And Educational Web Related Podcast",
+      "type": "Article",
+      "url": "https://boagworld.com/show/",
+      "level": 1
+    },
+    {
+      "title": "CyberWire Daily - N2K CyberWire",
+      "type": "Article",
+      "url": "https://thecyberwire.com/podcasts/daily-podcast",
+      "level": 1
+    },
+    {
+      "title": "How to transcribe (stt) audio with timestamps for captions with AssemblyAI | AssemblyAI",
+      "type": "Article",
+      "url": "https://www.assemblyai.com/blog/how-to-transcribe-audio-with-timestamps",
+      "level": 1
+    },
+    {
+      "title": "Realtime Text-to-Speech Quickstart - Cartesia Docs",
+      "type": "Docs",
+      "url": "https://docs.cartesia.ai/get-started/realtime-text-to-speech-quickstart",
+      "level": 1
+    },
+    {
+      "title": "Sonic 3.6 - Cartesia Docs",
+      "type": "Docs",
+      "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest",
+      "level": 1
+    },
+    {
+      "title": "Transcripts and recordings - Cartesia Docs",
+      "type": "Docs",
+      "url": "https://docs.cartesia.ai/agents/transcripts-and-recordings",
+      "level": 1
+    },
+    {
+      "title": "Batch STT - Cartesia Docs",
+      "type": "Docs",
+      "url": "https://docs.cartesia.ai/examples/stt-transcribe",
+      "level": 1
+    },
+    {
+      "title": "Comparative exploration of podcasted code-switching and code-mixing utterances: A study case Deddy Corbuzier and Cinta Laura",
+      "type": "Paper",
+      "url": "https://e-journal.unmas.ac.id/index.php/sphota/article/download/8606/6478",
+      "level": 1
+    },
+    {
+      "title": "Bugged Out - Siemens Software Podcast Network",
+      "type": "Article",
+      "url": "https://blogs.sw.siemens.com/podcasts/bugged-out/",
+      "level": 1
+    },
+    {
+      "title": "Spotify for Creators - The easiest way to make a podcast",
+      "type": "Article",
+      "url": "https://creators.spotify.com/pod/show/seanallen/support",
+      "level": 1
+    },
+    {
+      "title": "Stream Away From The Keyboard | Listen to podcast episodes online for free on SoundCloud",
+      "type": "Article",
+      "url": "https://soundcloud.com/awayfromthekeyboardpodcast",
+      "level": 1
+    },
+    {
+      "title": "To Be Continuous | Heavybit",
+      "type": "Article",
+      "url": "https://www.heavybit.com/library/podcasts/to-be-continuous",
+      "level": 1
+    },
+    {
+      "title": "Stream AmareloCriativo music | Listen to songs, albums, playlists for free on SoundCloud",
+      "type": "Article",
+      "url": "https://soundcloud.com/amarelocriativo",
+      "level": 1
+    },
+    {
+      "title": "Podcast do Xadrez Verbal | Xadrez Verbal",
+      "type": "Article",
+      "url": "https://xadrezverbal.com/category/audio/podcast-do-xadrez-verbal/",
+      "level": 1
+    },
+    {
+      "title": "The Web Platform Podcast : Justin Ribeiro : Free Download, Borrow, and Streaming : Internet Archive",
+      "type": "Article",
+      "url": "https://archive.org/details/The-Web-Platform-Podcast",
+      "level": 1
+    },
+    {
+      "title": "Developer Tea",
+      "type": "Article",
+      "url": "https://spec.fm/podcasts/developer-tea",
+      "level": 1
+    },
+    {
+      "title": "The Cynical Developer (Podcast) | Podchaser",
+      "type": "Article",
+      "url": "https://www.podchaser.com/podcasts/the-cynical-developer-227715",
+      "level": 1
+    },
+    {
+      "title": "Jamstack Radio | Heavybit",
+      "type": "Article",
+      "url": "https://www.heavybit.com/library/podcasts/jamstack-radio",
+      "level": 1
+    },
+    {
+      "title": "Does Not Compute",
+      "type": "Article",
+      "url": "https://spec.fm/podcasts/does-not-compute",
+      "level": 1
+    },
+    {
+      "title": "MousePaw'dCast | Listen to Podcasts On Demand Free | TuneIn",
+      "type": "Article",
+      "url": "https://tunein.com/podcasts/Technology-Podcasts/MousePawdCast-p1002800/",
+      "level": 1
+    },
+    {
+      "title": "Artist Podcast",
+      "type": "Article",
+      "url": "https://bio.link/artistpodcast",
+      "level": 1
+    },
+    {
+      "title": "The Secure Developer | Heavybit",
+      "type": "Article",
+      "url": "https://www.heavybit.com/library/podcasts/the-secure-developer",
+      "level": 1
+    },
+    {
+      "title": "Subscribe on Android to To Be Continuous",
+      "type": "Article",
+      "url": "https://www.subscribeonandroid.com/www.heavybit.com/category/library/podcasts/to-be-continuous/feed/",
+      "level": 1
+    },
+    {
+      "title": "Stream 5 minutes of React | Listen to podcast episodes online for free on SoundCloud",
+      "type": "Article",
+      "url": "https://soundcloud.com/5minreact_audio",
+      "level": 1
+    },
+    {
+      "title": "Toolsday",
+      "type": "Article",
+      "url": "https://spec.fm/podcasts/toolsday",
+      "level": 1
+    },
+    {
+      "title": "Podcasts â Away From The Keyboard",
+      "type": "Article",
+      "url": "https://awayfromthekeyboard.com/category/podcasts/",
+      "level": 1
+    },
+    {
+      "title": "Though this be hesitant, yet there is method in ’t: Effects of disfluency patterns in neural speech synthesis for cultural heritage presentations",
+      "type": "Paper",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0885230823001043",
+      "level": 1
+    },
+    {
+      "title": "AI Podcast Script Generator: Write Scripts in Minutes",
+      "type": "Article",
+      "url": "https://recast.studio/blog/ai-podcast-script-generator-write-scripts-in-minutes",
+      "level": 2
+    },
+    {
+      "title": "Mitigate AI Bias in Podcast Content Creation",
+      "type": "Article",
+      "url": "https://async.com/blog/mitigate-ai-bias-in-podcast-content-creation/",
+      "level": 2
+    },
+    {
+      "title": "AI Podcast Summarizer (Free Online)",
+      "type": "Article",
+      "url": "https://recast.studio/tools/ai-podcast-summarizer",
+      "level": 2
+    },
+    {
+      "title": "How to Find Webinar & Podcast Highlights Fast with AI Tools (2025 Guide)",
+      "type": "Article",
+      "url": "https://www.opus.pro/blog/highlight-moments-using-ai",
+      "level": 2
+    },
+    {
+      "title": "AI Transcription for Podcasters",
+      "type": "Article",
+      "url": "https://async.com/blog/unlocking-time-savings-ai-transcription-for-busy-podcasters/",
+      "level": 2
+    },
+    {
+      "title": "Turn Podcast Scripts into Social Media Videos with AI",
+      "type": "Article",
+      "url": "https://recast.studio/blog/turn-podcast-scripts-into-social-media-videos-using-ai",
+      "level": 2
+    },
+    {
+      "title": "AI for Podcasters: Leveraging AI for your production process",
+      "type": "Article",
+      "url": "https://riverside.com/webinars/ai-for-podcasters-leveraging-ai-for-your-production-process",
+      "level": 2
+    },
+    {
+      "title": "Dany's podcast on technology - The Critical Role of Data Preprocessing in AI: A Beginner’s Guide",
+      "type": "Article",
+      "url": "https://shows.async.com/dany-s-podcast-on-technology-AE13/the-critical-role-of-data-preprocessing-in-ai-a-beginner-s-guide-086A",
+      "level": 2
+    },
+    {
+      "title": "How To Use AI To Create an Award-Winning Podcast",
+      "type": "Article",
+      "url": "https://www.entrepreneur.com/growing-a-business/using-chatgpt-and-ai-for-podcast-content-strategy/458084",
+      "level": 2
+    },
+    {
+      "title": "How to Create a Podcast with an AI-Powered Platform",
+      "type": "Article",
+      "url": "https://async.com/blog/how-to-create-a-podcast-with-an-ai-powered-platform/",
+      "level": 2
+    },
+    {
+      "title": "How to Cut Podcast Production Time in Half with AI",
+      "type": "Article",
+      "url": "https://castos.com/reduce-podcast-production-time-using-ai/",
+      "level": 2
+    },
+    {
+      "title": "Leadership Rewired Podcast, Season 2 - The Mindset Shift Every Leader Needs to Make About AI",
+      "type": "Article",
+      "url": "https://shows.async.com/leadership-rewired-podcast-season-2-RkN9iz1p/how-to-stop-fearing-ai-and-start-leading-with-curiosity-qzD3tSw2",
+      "level": 2
+    },
+    {
+      "title": "Stackability AI - Cahill Camden: AI Makes SMB Owners Podcast Stars",
+      "type": "Article",
+      "url": "https://shows.async.com/stackability-ai-663E/cahill-camden-ai-makes-smb-owners-podcast-stars-rNEfA1MH",
+      "level": 2
+    },
+    {
+      "title": "The Multilingual Content Podcast, Powered by Undertow - Automating Localization Workflows with Connectors and AI",
+      "type": "Article",
+      "url": "https://shows.async.com/the-multilingual-content-podcast-1813/automating-localization-workflows-with-connectors-and-ai-Xr7x01he",
+      "level": 2
+    },
+    {
+      "title": "Unleash the Cringe - How to Start a Podcast, Skinny Confidential, ChatGPT, & Equipments",
+      "type": "Article",
+      "url": "https://shows.async.com/unleash-the-cringe-7E74/how-to-start-a-podcast-equipment-skinny-confidential-chatgpt-QXVkCyGW",
+      "level": 2
+    },
+    {
+      "title": "AI Unscripted - Pilot Podcast w/ ChatGPT AI and Rostyslav Dzhohola",
+      "type": "Article",
+      "url": "https://shows.async.com/ai-unscripted-216F/pilot-podcast-w-chatgpt-ai-and-rostyslav-dzhohola-episode-000-018D",
+      "level": 2
+    },
+    {
+      "title": "Free AI Podcast Script Generation",
+      "type": "Article",
+      "url": "https://www.copy.ai/tools/free-ai-podcast-script-generator",
+      "level": 2
+    },
+    {
+      "title": "Best AI transcription tools for podcasts (review)",
+      "type": "Article",
+      "url": "https://transistor.fm/best-ai-podcast-tools/",
+      "level": 2
+    },
+    {
+      "title": "Podcastle adds filler word detection and new AI transcription features",
+      "type": "Article",
+      "url": "https://async.com/announcements/podcastle-adds-filler-word-detection-and-new-ai-transcription-features/",
+      "level": 2
+    },
+    {
+      "title": "Podcastle Launches Brand New AI Voice Model",
+      "type": "Article",
+      "url": "https://async.com/announcements/podcastle-launches-new-ai-voice-model/",
+      "level": 3
+    },
+    {
+      "title": "Top AI Tools for Podcasters: Enhance Your Workflow and Boost Quality",
+      "type": "Article",
+      "url": "https://www.opus.pro/blog/top-ai-tools-for-podcasters",
+      "level": 3
+    },
+    {
+      "title": "AI Podcast Clip Maker",
+      "type": "Article",
+      "url": "https://riverside.com/tools/ai-podcast-clip-maker",
+      "level": 3
+    },
+    {
+      "title": "AI Podcast Generators",
+      "type": "Article",
+      "url": "https://beamly.com/ai-podcast-generator/",
+      "level": 3
+    },
+    {
+      "title": "How to Create a Podcast with Generative AI",
+      "type": "Article",
+      "url": "https://async.com/blog/how-to-create-a-podcast-with-generative-ai/",
+      "level": 3
+    },
+    {
+      "title": "AI Insiders - MoonCast - High-Quality Zero-Shot Podcast Generation",
+      "type": "Article",
+      "url": "https://shows.async.com/ai-insiders-BVx6hSuH/mooncast-high-quality-zero-shot-podcast-generation-oTbzcYt4",
+      "level": 3
+    },
+    {
+      "title": "Free AI Podcast Name Generator",
+      "type": "Article",
+      "url": "https://www.copy.ai/tools/free-ai-podcast-name-generator",
+      "level": 3
+    },
+    {
+      "title": "The AI Security Accelerator Podcast, Powered by Simbian® - S01 E01 - Generative AI and Code Generation with Dr. Yann Golanski",
+      "type": "Article",
+      "url": "https://shows.async.com/the-ai-security-accelerator-podcast-powered-by-simbian-B5D5MAbV/s01-e01-generative-ai-and-code-generation-with-dr-yann-golanski-U5b3ixCP",
+      "level": 3
+    },
+    {
+      "title": "The AI Security Accelerator Podcast, Powered by Simbian® - S01 E03 - Generative AI and Frameworks with Andrew Wilder",
+      "type": "Article",
+      "url": "https://shows.async.com/the-ai-security-accelerator-podcast-powered-by-simbian-B5D5MAbV/s01-e03-generative-ai-and-frameworks-with-andrew-wilder-KEermr4P",
+      "level": 3
+    },
+    {
+      "title": "Unleashing the Benefits of AI for Podcast Content Generation",
+      "type": "Article",
+      "url": "https://async.com/blog/ai-for-podcast-content-generation/",
+      "level": 3
+    },
+    {
+      "title": "Identifying Narrative Content in Podcast Transcripts",
+      "type": "Paper",
+      "url": "https://aclanthology.org/2024.eacl-long.161/",
+      "level": 4,
+      "author": "Yosra Abdessamed"
+    },
+    {
+      "title": "Interactive Mode in Audio Overview (Join the AI Discussion) | NotebookLM Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tWtY9mPjTXs",
+      "author": "Ramesh Fadatare - AI & Tech"
+    },
+    {
+      "title": "How to Get ACCURATE Text Transcription of NotebookLM Podcast With Speaker Labels",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZcFCWG9do5I",
+      "author": "AsapGuide"
+    },
+    {
+      "title": "How to change NotebookLM Audio Overview voices with ElevenLabs and SpeakerSplit.io",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DVPhUIBKF5s",
+      "author": "Samiye Reviews"
+    },
+    {
+      "title": "How to Convert PDF into Audio Notes Using NotebookLM (1-Click Trick)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cWDLE1ppPd4",
+      "author": "NOVARQ LABS"
+    },
+    {
+      "title": "FUTURE OF PODCASTS: First Look at Google's NotebookLM Audio Overview | AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I_55y7SeuPc",
+      "author": "Nomaditsu"
+    },
+    {
+      "title": "NotebookLM Audio Overviews Now Have 4 Formats: Which to Use (Podcast)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hZ3rpFceMas",
+      "author": "How to NotebookLM"
+    },
+    {
+      "title": "Using Notebook LM to create Interactive Podcasts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tVhtxRKAfSY",
+      "author": "The AI Transition"
+    },
+    {
+      "title": "How to Turn NotebookLM Into an Automated Podcast (Zero AI Slop)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Esalm8Batcc",
+      "author": "Charles Terrence Harper"
+    },
+    {
+      "title": "How to Make NotebookLM Audio Overview Podcast LONGER",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1jzWk3pPhgI",
+      "author": "AsapGuide"
+    },
+    {
+      "title": "NotebookLM tutorial / create Ai podcast episode with \"audio overview\"",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iQKpobxZvss",
+      "author": "George Kao"
+    },
+    {
+      "title": "NotebookLM Podcast Example: Create a Faceless YouTube Channel with AI video podcast hosts!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SjnZHIH9V3s",
+      "author": "Samiye Reviews"
+    },
+    {
+      "title": "🎙️ Cómo CREAR PODCASTS Profesionales en NotebookLM en Minutos | Resumen de Audio | Tutorial Completo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q7EeTNIFJQs",
+      "author": "Juanjo Digital"
+    },
+    {
+      "title": "How I Make Listening Materials with NotebookLM Podcasts (For Free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AXG3FpIWrOw",
+      "author": "Russell Stannard (Teacher Training Videos)"
+    },
+    {
+      "title": "Generate Language Podcasts with NotebookLM: Teachers & Learners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mKjB8pxP488",
+      "author": "Russell Stannard (Teacher Training Videos)"
+    },
+    {
+      "title": "How to turn Notes into a Powerful Audio Podcast with NotebookLM |Audio Overview Notebook LM |",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dPHcGTJ3MHk",
+      "author": "Tech Guy"
+    },
+    {
+      "title": "How to Make a Podcast with NotebookLM (Gemini Notebook)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J4EA3vXx4gA",
+      "author": "Shadow Lab Digital"
+    },
+    {
+      "title": "NotebookLM Tutorial Part 4: Audio Overview | Beginner's Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SABDukknER4",
+      "author": "Ankit Parmar"
+    },
+    {
+      "title": "How to Build a NotebookLM Audio Overview With Local AI That Runs on LAPTOPS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kpWPqp_6MIg",
+      "author": "AsapGuide"
+    },
+    {
+      "title": "NotebookLM Audio: Build a 5-Episode Private Podcast",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zYrBZ5FEIQ0",
+      "author": "How to NotebookLM"
+    },
+    {
+      "title": "Turn a PDF into a Study Guide + Audio Overview with NotebookLM (Free Plan Tutorial, 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T2nbY1CRO3k",
+      "author": "Actually Useful AI"
+    },
+    {
+      "title": "Convert NotebookLM Podcasts into YouTube Videos | Easy & Free Method (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HKeUW90Uy9c",
+      "author": "KarimMayur"
+    },
+    {
+      "title": "How to Create an AI Podcast With NotebookLM for FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AFEgCcRPrcc",
+      "author": "SaheliVerse Tech"
+    },
+    {
+      "title": "How to Turn Any PDF Into a Podcast with NotebookLM (Stop Reading!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_yLQGp6gfpo",
+      "author": "DiziSight"
+    },
+    {
+      "title": "Full Walkthrough: AI Podcast From Script to Audio in One Tool 2026 In Minutes NO EQUIPMENT NEEDED",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FaZLKoYJ3mk",
+      "author": "QUICK PODCAST STUDIO"
+    },
+    {
+      "title": "How to clone your voice with AI to create podcasts and audio memos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cf647QjkJ0M",
+      "author": "iSocialWeb Marketing"
+    },
+    {
+      "title": "Audio Flow AI Podcast Generator Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FEPGujhbVxY",
+      "author": "Audioflowai"
+    },
+    {
+      "title": "How To Get Studio Quality Audio Without a Microphone (Adobe Podcast AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FIpQfMBAABw",
+      "author": "Samuel Ade"
+    },
+    {
+      "title": "Lesson 5 - Editing Podcast Audio In Adobe Audition | Edit Viral Podcast Clips (FREE Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H83X28WZYwA",
+      "author": "8482 Tutorials"
+    },
+    {
+      "title": "How to Generate Podcast Audio with AI Using NoteGPT (No Mic, No Recording)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SvDuCmUivaQ",
+      "author": "EProducts Empire AI Systems"
+    },
+    {
+      "title": "Adobe Podcast Tutorial: Edit Audio Like Text",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8w9Yjace1X8",
+      "author": "What Make Art"
+    },
+    {
+      "title": "Create MULTIPLE Pieces Of Content From Podcast Audio To Boost Online Presence (Descript, ChatGPT)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tbPQDUWDatU",
+      "author": "The Podcast Consultant"
+    },
+    {
+      "title": "Create an Audio Podcast with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=92uYDfZE6rY",
+      "author": "The Nove Nest"
+    },
+    {
+      "title": "Make Multi-Speaker AI Podcasts with this Text to Speech || Fish Audio Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UEBtNCCTXHw",
+      "author": "Fish Audio"
+    },
+    {
+      "title": "\"Adobe podcast tutorial-how to edit audio using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PhX-j3fTs5A",
+      "author": "Umer Nawaz"
+    },
+    {
+      "title": "How to Create Talking AI Avatar from Audio | AI Podcast Video (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u6AUBFR28YY",
+      "author": "Hancybox"
+    },
+    {
+      "title": "How to Customize Your NotebookLM AI Podcast - Google Audio Overview Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2mO5RwLqElc",
+      "author": "Roger Dooley"
+    },
+    {
+      "title": "Editing Audio Only Podcast - Descript Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xy9sSIHF248",
+      "author": "Bamby Media"
+    },
+    {
+      "title": "AIPodcasts Review 🛑 AI Podcast Apps Create A REAL Audio & Video Podcasts with AI in Just Minutes 🛑",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UGyXq7ioUiU",
+      "author": "JV FrontEnd Channel"
+    },
+    {
+      "title": "NEW Adobe Podcast - Adobe AI Audio Editing Tool - Best Podcast Editing Software for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y9pBvKh14G8",
+      "author": "Mike Russell"
+    },
+    {
+      "title": "This AI Turns Your Notes into a Audio Podcast for FREE | NotebookLM Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z8q8wTPGd-k",
+      "author": "Ramesh Fadatare - AI & Tech"
+    },
+    {
+      "title": "What software should I use to edit my podcast audio? I Podcasting For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qT09eEInZro",
+      "author": "Anchored Media"
+    },
+    {
+      "title": "Google Gemini Deep Research - Generate Slide Decks | Audio Podcasts | Video Explainer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tdVOJFPbls4",
+      "author": "NetworkEvolution"
+    },
+    {
+      "title": "Seed Audio 1.5: Create AI Podcasts & Translate Audio in CapCut PC",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-LNHikFUjww",
+      "author": "Eigi and AI"
+    },
+    {
+      "title": "NEXT LEVEL PODCASTING! Create Pro Audio with AI ASSIST (No Mics Needed!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9FD_7-VOqoo",
+      "author": "LEEON"
+    },
+    {
+      "title": "NEW Riverside Editor Tutorial: How to Edit Audio Podcasts in Riverside!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ep1IuG-drGY",
+      "author": "Riverside"
+    },
+    {
+      "title": "Adobe AI Audio Editing - Adobe Podcast Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Mu22KdCCu0",
+      "author": "Zephan Moses"
+    },
+    {
+      "title": "How To Use ElevenLabs For Podcasts 2026 - Create Realistic Podcast Audio Conversations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eqx1XrYveJw",
+      "author": "Emma's Productivity Lab"
+    },
+    {
+      "title": "Turn Your Newsletters into a Daily Audio Podcast (FULL TUTORIAL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sc1zF2P9KUM",
+      "author": "Yash | AI Automation"
+    },
+    {
+      "title": "AI Noise Removal: Adobe Podcast Tutorial to Clean Up Audio Fast",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2afC83bfMX4",
+      "author": "The AI Girl"
+    },
+    {
+      "title": "NotebookLM Audio Overview Explained | Turn Research Into AI Podcasts| tutorial 02 | LionAI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=co5Cu4dzz3c",
+      "author": "LionAI"
+    },
+    {
+      "title": "Podcast Generation - The Audio Step (Agentic Pipeline #42)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=chpV9bAasPI",
+      "author": "GammaVibe"
+    },
+    {
+      "title": "How to Fix Bad Audio in DaVinci Resolve Using Adobe Podcast AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RXEdKlgoDyA",
+      "author": "Colden Raisher"
+    },
+    {
+      "title": "Turn Any PDF into a Podcast (FREE) — Gemini Notebook Audio Overview Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sA8rRRYHqQU",
+      "author": "Adam Films"
+    },
+    {
+      "title": "Podcast Generation - Testing the Audio (Agentic Pipeline #43)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZLSpalf6etY",
+      "author": "GammaVibe"
+    },
+    {
+      "title": "How to Create Podcast Audio with AI | No Studio, No Mic, No Experience Needed",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oa7gm4KDtpk",
+      "author": "EProducts Empire AI Systems"
+    },
+    {
+      "title": "How to Convert Your Notes into Audio Podcasts Using AI for FREE | AI Podcast Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wH3gHYLBU-0",
+      "author": "Learn With Manoj"
+    },
+    {
+      "title": "Create a podcast using Audacity - Podcasting guide - EdtechGuides at City, University of London - Learning Enhancement and Development",
+      "type": "Course",
+      "url": "https://city-uk-ett.libguides.com/staff/multimedia/podcasts/audacity",
+      "author": "City, University of London",
+      "level": 1
+    },
+    {
+      "title": "Avoiding Cheesy Sound Design - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2017/avoiding-cheesy-sound-design/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Finding The Story When You Know Too Much - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2015/finding-the-story-when-you-know-too-much/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Interviewing for Story - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2021/interviewing-for-story/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Portraying Character - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2020/portraying-character/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Remixing The Music - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2015/remixing-the-music/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Story Dissection: Dead Animal Man - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2015/story-dissection-dead-animal-man/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Leave In The Question - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2020/leave-in-the-question/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Get Good Tape (Sync) - Transom",
+      "type": "Docs",
+      "url": "https://transom.org/2014/get-good-tape-sync/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Story Workshop Fall 2012: Insights - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2012/story-workshop-fall-2012-insights/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Edit: Send It to the Basement - Transom",
+      "type": "Docs",
+      "url": "https://transom.org/2013/edit-send-it-to-the-basement/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "How To Edit Your Podcast | Podbean Blog",
+      "type": "Docs",
+      "url": "https://blog.podbean.com/how-to-edit-your-podcast/",
+      "author": "Podbean",
+      "level": 2
+    },
+    {
+      "title": "Recording and Editing - Recording Audio - Podcasting, Interviewing, and More - LibGuides at Christopher Newport University",
+      "type": "Course",
+      "url": "https://cnu.libguides.com/c.php?g=1229501&p=11030797",
+      "author": "Christopher Newport University",
+      "level": 2
+    },
+    {
+      "title": "Podcasting Basics, Part 3: Audio Levels and Processing - Transom",
+      "type": "Docs",
+      "url": "https://transom.org/2015/podcasting-basics-part-3-audio-levels-and-processing/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Sharing Sessions, Part 1: Organization - Transom",
+      "type": "Docs",
+      "url": "https://transom.org/2017/sharing-sessions-part-1-organization/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Tips from the host of the SLC Podcast - Podcasting - LibGuides at Sarah Lawrence College",
+      "type": "Article",
+      "url": "https://sarahlawrence.libguides.com/c.php?g=1380110&p=10205407",
+      "author": "Sarah Lawrence College",
+      "level": 2
+    },
+    {
+      "title": "Writing Out Of Tape - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2015/writing-out-of-tape/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Podcast production: How to plan, record, and publish",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-plan-a-podcast-production",
+      "author": "Descript",
+      "level": 2
+    },
+    {
+      "title": "Podcasting Basics, Part 1: Voice Recording Gear - Transom",
+      "type": "Docs",
+      "url": "https://transom.org/2015/podcasting-basics-part-1-voice-recording-gear/",
+      "author": "Transom",
+      "level": 1
+    },
+    {
+      "title": "How to create a podcast in 5 steps: A guide",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-create-a-podcast-in-5-steps",
+      "author": "Descript",
+      "level": 2
+    },
+    {
+      "title": "Podcasting Basics, Part 2: Software - Transom",
+      "type": "Docs",
+      "url": "https://transom.org/2015/podcast-basics-part-2-software/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Podcasting Basics, Part 4: Hosting & Distribution - Transom",
+      "type": "Docs",
+      "url": "https://transom.org/2016/podcasting-basics-part-4-hosting-distribution/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Intimate Interviewing - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2017/intimate-interviewing/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "SHOUT OUT: A Kid's Guide to Recording Stories - Transom",
+      "type": "Docs",
+      "url": "https://transom.org/2013/kids-guide-to-recording-stories/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Love & Radio - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2008/love-radio/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Getting To Know Your Tape - Transom",
+      "type": "Article",
+      "url": "https://transom.org/2017/getting-know-tape/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "It's Magic",
+      "type": "Article",
+      "url": "https://transom.org/2025/its-magic/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "The Um, A Deep Dive",
+      "type": "Article",
+      "url": "https://transom.org/2024/the-um-a-deep-dive/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "Asking Dad Dicey Questions",
+      "type": "Article",
+      "url": "https://transom.org/2025/asking-dad-dicey-questions/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "When Funny Points to Truth",
+      "type": "Article",
+      "url": "https://transom.org/2025/when-funny-points-to-truth/",
+      "author": "Transom",
+      "level": 2
+    },
+    {
+      "title": "For the Love of Radio, Get Out of the Studio",
+      "type": "Article",
+      "url": "https://transom.org/2024/for-the-love-of-radio/",
+      "author": "Transom",
+      "level": 2
+    }
+  ]
+}

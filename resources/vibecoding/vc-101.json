@@ -1,0 +1,2895 @@
+{
+  "skill": "Vibecoding Foundations & First App",
+  "resources": [
+    {
+      "title": "MDN Web Docs — HTML & CSS Core",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn",
+      "level": 1
+    },
+    {
+      "title": "Project: Build a 1-file interactive landing page",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web",
+      "level": 1
+    },
+    {
+      "title": "React Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SqcY0GlETPk",
+      "level": 1
+    },
+    {
+      "title": "Learn HTML – Full Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kUMe1FH4CHE",
+      "level": 1
+    },
+    {
+      "title": "How to Build the PERFECT Website with AI | 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BzQJgpjeQZ4",
+      "level": 1
+    },
+    {
+      "title": "Claude Code Tutorial for Beginners: Build App with AI (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6q8joS_592k",
+      "level": 1
+    },
+    {
+      "title": "How to Sell AI Websites to Local Businesses in 2026 (No Tech Skills)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3aeAy3Qs2UA",
+      "level": 1
+    },
+    {
+      "title": "ex-Apple engineer gave Grok 4.6 two jobs inside Cursor, went to sleep, and opened the results live the next morning: no babysitting, no chec",
+      "type": "X",
+      "url": "https://x.com/0xMorlex/status/2091557187592073382",
+      "level": 1
+    },
+    {
+      "title": "Learn Git – Full Course for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zTjRZNkhiEU",
+      "level": 1
+    },
+    {
+      "title": "HTML Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FQdaUv95mR8",
+      "level": 1
+    },
+    {
+      "title": "FULL Claude Code Tutorial for Beginners in 2026! (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qYqIhX9hTQk",
+      "level": 1
+    },
+    {
+      "title": "Next js Tutorial for Beginners | Nextjs 13 (App Router) with TypeScript",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZVnjOPwW4ZA",
+      "level": 1
+    },
+    {
+      "title": "Unlock ChatGPT God‑Mode in 20 Minutes (2026 Easy Prompt Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pBdjGd-inmE",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Tutorial (2024) for Beginners to Pro (with Notes, Projects & Practice Questions)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VlPiVmYuoqw",
+      "level": 1
+    },
+    {
+      "title": "Learn React JS - Full Course for Beginners - Tutorial 2019",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DLX62G4lc44",
+      "level": 1
+    },
+    {
+      "title": "How to Vibe Code in 2026 (Full Beginners Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=syrDx15PHCs",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Course for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zi-Q0t4gMC8",
+      "level": 1
+    },
+    {
+      "title": "Cursor AI Tutorial for Beginners: Build App with AI (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oQDCAJnr1aU",
+      "level": 1
+    },
+    {
+      "title": "GitHub Full Course | for Beginners 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZbrufHI9l7o",
+      "level": 1
+    },
+    {
+      "title": "Free Lovable Course for Beginners 2026 | Build your app from scratch with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fqB8KHakEzo",
+      "level": 1
+    },
+    {
+      "title": "Cursor 2.0 Tutorial for Beginners (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2aldTxnbNt0",
+      "level": 1
+    },
+    {
+      "title": "FULL Claude Code Course for Beginners in 2026! (Become a PRO!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FaF__CALVzE",
+      "level": 1
+    },
+    {
+      "title": "Replit Tutorial for Beginners: Build App with AI (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qpIDMZZIv3s",
+      "level": 1
+    },
+    {
+      "title": "The ONLY Vibe Coding Tutorial Beginners Need in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KokwuPBmP44",
+      "level": 1
+    },
+    {
+      "title": "Claude Code for Beginners Tutorial [Full Course]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gh2_PhgZGsM",
+      "level": 1
+    },
+    {
+      "title": "How to Start Vibe Coding as a Complete Beginner in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fwHWGV5EKGg",
+      "level": 1
+    },
+    {
+      "title": "How To Use GitHub For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a9u2yZvsqHA",
+      "level": 1
+    },
+    {
+      "title": "Claude Code - Full Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ntDIxaeo3Wg",
+      "level": 1
+    },
+    {
+      "title": "Next.js for Beginners - Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1WmNXEVia8I",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Website in 14 minutes as A Beginner (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gy4INTXmtUQ",
+      "level": 1
+    },
+    {
+      "title": "Vibe Coding Tutorial for Beginners 2026: Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q_FZ800Hm4g",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate Vibe Coding Guide (2026 Full Course Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KO_vCL1ZhpI",
+      "level": 1
+    },
+    {
+      "title": "Vibe Coding for Beginners (Full Course 2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BpOsHF5Oj_I",
+      "level": 1
+    },
+    {
+      "title": "\"CSS: Styling the content\"",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Styling_the_content",
+      "level": 1
+    },
+    {
+      "title": "Learn 80% of Claude in Under 20 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z9rdrNrkvDY",
+      "level": 1
+    },
+    {
+      "title": "How to Actually Code with AI (ft. Matt Pocock)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mU8WKII1gpk",
+      "level": 1
+    },
+    {
+      "title": "Lovable Full Tutorial for Beginners 2026: How to Use Lovable",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aJ3yK4gFg_c",
+      "level": 1
+    },
+    {
+      "title": "How To Use Cursor AI (Full Tutorial For Beginners 2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cE84Q5IRR6U",
+      "level": 1
+    },
+    {
+      "title": "Annotations Extensibility",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/annotations-extensibility",
+      "level": 1
+    },
+    {
+      "title": "Browser",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/browser",
+      "level": 1
+    },
+    {
+      "title": "Sites",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/sites",
+      "level": 1
+    },
+    {
+      "title": "Create a site",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/sites/creating-a-site",
+      "level": 1
+    },
+    {
+      "title": "Site tools",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/webmcp",
+      "level": 1
+    },
+    {
+      "title": "Accept payments",
+      "type": "Docs",
+      "url": "https://developers.openai.com/commerce/guides/accept-payments",
+      "level": 1
+    },
+    {
+      "title": "Build apps — Overview",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/aistudio-build-mode",
+      "level": 1
+    },
+    {
+      "title": "How To Build A $10,000 Website In 30 Minutes (AI + No Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CGEjwCUcMHo",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Full Course for Beginners | Complete All-in-One Tutorial | 8 Hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EfAl9bwzVZk",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate Beginner’s Guide to Vibe Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-VuZmoc-Sq8",
+      "level": 1
+    },
+    {
+      "title": "Complete JavaScript Course for Beginners in 4 Hours (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aIWqy-0LT6w",
+      "level": 1
+    },
+    {
+      "title": "How to Build & Sell Web Apps With AI Without Coding (FULL COURSE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SeybVD0NMQI",
+      "level": 1
+    },
+    {
+      "title": "Lovable AI Tutorial for Beginners - Build Your First App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y4IJbZ1E1DM",
+      "level": 1
+    },
+    {
+      "title": "AI CEO: How to build a $1B Company in 2 days | Amjad Masad @replit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3FgPLbfs_oY",
+      "level": 1
+    },
+    {
+      "title": "Build custom web apps by chatting with Gemini",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/ai-app-builder",
+      "level": 1
+    },
+    {
+      "title": "How to build a custom website in 10 minutes",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/build-website-vibe-code",
+      "level": 1
+    },
+    {
+      "title": "How to Build & Launch REAL Web Apps (Google AI + Firebase)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DC4nSUX9pCc",
+      "level": 1
+    },
+    {
+      "title": "The ultimate guide to Bolt.new | Build apps with AI (step-by-step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0_Ij8FEvY4U",
+      "level": 1
+    },
+    {
+      "title": "Bolt tutorial for beginners with the Bolt CEO Eric Simons",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1SfUMQ1yTY8",
+      "level": 1
+    },
+    {
+      "title": "Lovable AI Tutorial For Beginners 2026 (Build A Web App With AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0RfpmaTC2qg",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Website Using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BMAAPAkF8SM",
+      "level": 1
+    },
+    {
+      "title": "The Easiest Way to Build & Host a Website with Claude Code (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8F953MNwqII",
+      "level": 1
+    },
+    {
+      "title": "Building 5 AI Apps In 30 Minutes (ChatGPT + Lovable Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dLxz6zDGzUQ",
+      "level": 1
+    },
+    {
+      "title": "Master Lovable in 17 minutes (Starter Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vf2K0pcTLEo",
+      "level": 1
+    },
+    {
+      "title": "Lovable FULL Tutorial - For COMPLETE Beginners (No Experience Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YLjopoEnPi8",
+      "level": 1
+    },
+    {
+      "title": "How to Build an App Making $40,000/month With Bolt.new (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kw4-o9OLiUY",
+      "level": 1
+    },
+    {
+      "title": "How to Use Bolt.new to Make Money in 2026 (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bDzFS7wtLcc",
+      "level": 1
+    },
+    {
+      "title": "Everything I wish I knew before using Lovable (tips & tricks)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wnw4s1VLtzI",
+      "level": 1
+    },
+    {
+      "title": "How to Host Your Website Online Free using GitHub and Vercel (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aeuYCpbJc74",
+      "level": 1
+    },
+    {
+      "title": "I Built a Website With Free AI Tools In 20 Minutes (+FREE Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0I5drawLh5M",
+      "level": 1
+    },
+    {
+      "title": "Learn Lovable in 16 Minutes: The Only Tutorial You'll Need",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V-piTfsxbww",
+      "level": 1
+    },
+    {
+      "title": "Vercel's VP of Product on how to use v0 to build your own ideas (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sCFS_U7d9Do",
+      "level": 1
+    },
+    {
+      "title": "Build $10,000 Websites using ChatGPT (Ultimate Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-7jk1Y7AU7w",
+      "level": 1
+    },
+    {
+      "title": "Bolt.DIY - Free Open Source AI Coder (Full Setup & Tutorial) | Access Bolt.new For Free",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6cHR9_D8xv4",
+      "level": 1
+    },
+    {
+      "title": "How to Use v0 by Vercel (Beginner Guide 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uvhuJdbn9oA",
+      "level": 1
+    },
+    {
+      "title": "Build Web Apps with AI—No Coding Required! Full Lovable Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c0zhLzcVJRI",
+      "level": 1
+    },
+    {
+      "title": "How to Build an AI Website That Actually Looks Good - Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IrUsJnTwqvw",
+      "level": 1
+    },
+    {
+      "title": "How to Host Your Website using Vercel | Host Your Website for Free",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sSVl2JReVSg",
+      "level": 1
+    },
+    {
+      "title": "The EASY way to build a beautiful website with Claude Code (full workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fDTwHIKltpc",
+      "level": 1
+    },
+    {
+      "title": "I Will Make You a Top 1% Claude User in 10 Minutes (2027 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-g_mz75HR7o",
+      "level": 1
+    },
+    {
+      "title": "OpenCode Full Course for Beginners (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hR8yktJ0prI",
+      "level": 1
+    },
+    {
+      "title": "How to Build Lovable Apps Better Than 99% of People (Pro Tips)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z6PhmhV8zj4",
+      "level": 1
+    },
+    {
+      "title": "Best AI Website Builder in 2026 (No Coding Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=baCOByjbBug",
+      "level": 1
+    },
+    {
+      "title": "How to Host a Website on Github Pages & Vercel? (FREE) | Ali Solanki",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z1A_myx3zuE",
+      "level": 1
+    },
+    {
+      "title": "How To Build A Free Ai Website (With $0)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l2We5f35ei0",
+      "level": 1
+    },
+    {
+      "title": "I Built a Paid Web App Using Only Replit AI (Full tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7p3RMvStbNQ",
+      "level": 1
+    },
+    {
+      "title": "How To Start AI App Development in 2027 (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GaOzPvtKY1c",
+      "level": 1
+    },
+    {
+      "title": "Replit Agent Tutorial - 2027 | How to Build an AI App with Replit Agent | How to Use Replit Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fo16YPmuX9M",
+      "level": 1
+    },
+    {
+      "title": "Git & GitHub Crash Course for Beginners [2026]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mAFoROnOfHs",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Course for Beginners – Your First Step to Web Development",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
+      "level": 1
+    },
+    {
+      "title": "Git and GitHub for Beginners - Crash Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+      "level": 1
+    },
+    {
+      "title": "Git Tutorial for Beginners: Learn Git in 1 Hour",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8JJ101D3knE",
+      "level": 1
+    },
+    {
+      "title": "How to Actually Build Mobile Apps with AI in 2026 | A Complete Beginner's Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q7AYc2kECDI",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Full Course for free 🌐",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lfmg-EJ8gm4",
+      "level": 1
+    },
+    {
+      "title": "Build your own Mobile App with Codex GPT-6 Astra - Full iOS and Android Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bGALxRWI10A",
+      "level": 1
+    },
+    {
+      "title": "How to build an iOS app in 2026 (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7OiJtpeiUNw",
+      "level": 1
+    },
+    {
+      "title": "Claude Approvals and your GitHub rules",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/approvals-github-rules",
+      "level": 1
+    },
+    {
+      "title": "Robotics — Spatial reasoning",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/robotics-spatial",
+      "level": 1
+    },
+    {
+      "title": "Available regions",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/available-regions",
+      "level": 1
+    },
+    {
+      "title": "Git & GitHub Crash Course For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SWYqp7iY_Tc",
+      "level": 1
+    },
+    {
+      "title": "Git and GitHub Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tRZGeaHPoaw",
+      "level": 1
+    },
+    {
+      "title": "Git for Professionals Tutorial - Tools & Concepts for Mastering Version Control with Git",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uszj_k0DGsg",
+      "level": 1
+    },
+    {
+      "title": "Git & GitHub Crash Course 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vA5TTz6BXhY",
+      "level": 1
+    },
+    {
+      "title": "Complete Git and GitHub Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ez8F0nW6S-w",
+      "level": 1
+    },
+    {
+      "title": "Complete Git and GitHub Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=apGV9Kg7ics",
+      "level": 1
+    },
+    {
+      "title": "A brief introduction to Git for beginners | GitHub",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r8jQ9hVA2qs",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Full Course | JavaScript - Learn Everything | Sheryians Coding School",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a-wVHL0lpb0",
+      "level": 1
+    },
+    {
+      "title": "Learn JavaScript in 7 Hours 🕖 | Complete JavaScript Tutorial for Beginners 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BTuCzffKh8E",
+      "level": 1
+    },
+    {
+      "title": "Git Tutorial For Dummies",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mJ-qvsxPHpY",
+      "level": 1
+    },
+    {
+      "title": "Complete Git and GitHub Tutorial for Beginners in Hindi (2027) | Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AB3J8ufDYHQ",
+      "level": 1
+    },
+    {
+      "title": "Micro Saas Tutorial for Beginners: How to Build a SaaS with AI (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aQZkra1kEcg",
+      "level": 1
+    },
+    {
+      "title": "GitHub Tutorial - Beginner's Training Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iv8rSLsi1xo",
+      "level": 1
+    },
+    {
+      "title": "The ultimate beginner's guide to GitHub in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NUELGzIHT-I",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Full Course For Beginners With JavaScript Projects Tutorial And Notes 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pyv0tMm5i_w",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Full Course | JavaScript Tutorial For Beginners | JavaScript Training | Edureka",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o1IaduQICO0",
+      "level": 1
+    },
+    {
+      "title": "Work with PR Steward on a pull request",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/pr-steward-pull-requests",
+      "level": 1
+    },
+    {
+      "title": "Introducing asynchronous JavaScript",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS/Introducing",
+      "level": 1
+    },
+    {
+      "title": "Server-side website programming first steps",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps",
+      "level": 1
+    },
+    {
+      "title": "Getting started with React",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/React_getting_started",
+      "level": 1
+    },
+    {
+      "title": "A first splash into JavaScript",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/A_first_splash",
+      "level": 1
+    },
+    {
+      "title": "JavaScript object basics",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Object_basics",
+      "level": 1
+    },
+    {
+      "title": "\"Test your skills: Object basics\"",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Test_your_skills/Object_basics",
+      "level": 1
+    },
+    {
+      "title": "\"Test your skills: HTML text basics\"",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Test_your_skills/HTML_text_basics",
+      "level": 1
+    },
+    {
+      "title": "HTML table basics",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics",
+      "level": 1
+    },
+    {
+      "title": "Your first website",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website",
+      "level": 1
+    },
+    {
+      "title": "\"HTML: Creating the content\"",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content",
+      "level": 1
+    },
+    {
+      "title": "Publishing your website",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website",
+      "level": 1
+    },
+    {
+      "title": "What will your website look like?",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/What_will_your_website_look_like",
+      "level": 1
+    },
+    {
+      "title": "\"JavaScript: Adding interactivity\"",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Adding_interactivity",
+      "level": 1
+    },
+    {
+      "title": "Build & Sell AI SaaS Products (2 HOUR COURSE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IVx8OSMbTss",
+      "level": 1
+    },
+    {
+      "title": "Git & Github Tutorial for Beginners 2026: How To Use GitHub",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e9D7nnoCbQ0",
+      "level": 1
+    },
+    {
+      "title": "10 GitHub repos with 637k+ ⭐️ combined stars that save vibe coders $20,000+/year in SaaS bills 1.",
+      "type": "X",
+      "url": "https://x.com/unicodef1wn/status/2087189650272137560",
+      "level": 1
+    },
+    {
+      "title": "What the self-hosted Agent Proxy sends to Anthropic",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-data",
+      "level": 1
+    },
+    {
+      "title": "Codex GitHub Action",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/github-action",
+      "level": 1
+    },
+    {
+      "title": "HTML forms in legacy browsers",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/HTML_forms_in_legacy_browsers",
+      "level": 1
+    },
+    {
+      "title": "Build apps — Android apps",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/aistudio-android",
+      "level": 1
+    },
+    {
+      "title": "Browser extension",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/chrome-extension",
+      "level": 1
+    },
+    {
+      "title": "AI app development: Concept to production",
+      "type": "Docs",
+      "url": "https://developers.openai.com/tracks/ai-application-development",
+      "level": 1
+    },
+    {
+      "title": "Git & GitHub Tutorial | Visualized Git Course for Beginner & Professional Developers in 2024",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S7XpTAnSDL4",
+      "level": 1
+    },
+    {
+      "title": "MeDo AI Tutorial - 2026 | How to Build a Full-Stack AI App From One Prompt (No Coding)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3I-yUYQ0hwo",
+      "level": 1
+    },
+    {
+      "title": "Web Development with JavaScript & React – Full Course for Beginners (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eYiqVslGK2A",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Mastery Complete Course | JavaScript Tutorial For Beginner to Advanced",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xc3a_CJhjCc",
+      "level": 1
+    },
+    {
+      "title": "SpaceXAI's Grok Bot team put their own bot templates in the marketplace, and this is a f*c*ing goldmine you can import a setup built for a s",
+      "type": "X",
+      "url": "https://x.com/monokern/status/2111074067461611540",
+      "level": 1
+    },
+    {
+      "title": "you need to learn Git RIGHT NOW!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c5TSRxrDEK8",
+      "level": 1
+    },
+    {
+      "title": "Git and GitHub - Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rH3zE7VlIMs",
+      "level": 1
+    },
+    {
+      "title": "The Only GitHub Guide You’ll Ever Need",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pJYOG6klqj8",
+      "level": 1
+    },
+    {
+      "title": "GitHub Basics Made Easy: A Fast Beginner's Tutorial!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Oaj3RBIoGFc",
+      "level": 1
+    },
+    {
+      "title": "Sync your AI Studio apps with GitHub",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/sync-your-ai-studio-apps-with-github",
+      "level": 1
+    },
+    {
+      "title": "How to build Android apps with Firebase in minutes",
+      "type": "Course",
+      "url": "https://aistudio.google.com/learn/build-android-apps",
+      "level": 1
+    },
+    {
+      "title": "How to Build SaaS Apps with AI (No Manual Coding Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BYLs0ee4uro",
+      "level": 1
+    },
+    {
+      "title": "Git and Github Explained in 7 Minutes | Git and Github Tutorial (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y-an0v208A0",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Speed Course - Learn JavaScript in ~75 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TjjKcgtlsY8",
+      "level": 1
+    },
+    {
+      "title": "Git & GitHub Full Course in 5 Hours | Git GitHub Tutorial for Beginners | DevOps Training | Edureka",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KMOmw19ZCGs",
+      "level": 1
+    },
+    {
+      "title": "How to Build Real Mobile Apps with Claude - FULL COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tpge9xJ0m5U",
+      "level": 1
+    },
+    {
+      "title": "1 Master Prompt = Full App! | AI PROMPT ENGINEERING Tutorial 2026 (No Coding Skills Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rH2Htl2IBCQ",
+      "level": 1
+    },
+    {
+      "title": "How to Build a SaaS With AI - Full Guide (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1wST96nDqJE",
+      "level": 1
+    },
+    {
+      "title": "How AI is breaking the SaaS business model...",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cxcb55zr2Q8",
+      "level": 1
+    },
+    {
+      "title": "How to Create Your Chrome Extension Using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W-7h6XHXecA",
+      "level": 1
+    },
+    {
+      "title": "Git Explained in 25 Mins | Git and GitHub Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8944biinHgE",
+      "level": 1
+    },
+    {
+      "title": "Git and GitHub Crash Course For Beginners | Complete Tutorial [2024]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l2yrJtwoC_E",
+      "level": 1
+    },
+    {
+      "title": "Build A SaaS Startup With Claude Code (22-Min Crash Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s47C9_qDvJs",
+      "level": 1
+    },
+    {
+      "title": "What is GitHub?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pBy1zgt0XPc",
+      "level": 1
+    },
+    {
+      "title": "Git und GitHub Tutorial für Anfänger (Deutsch)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a0_AcknhqDY",
+      "level": 1
+    },
+    {
+      "title": "multi spectral remote sensing",
+      "type": "Repo",
+      "url": "https://github.com/google-gemini/cookbook/blob/main/examples/multi_spectral_remote_sensing.ipynb",
+      "level": 1
+    },
+    {
+      "title": "JavaScript for Automation Testers 🚀 Complete Crash Course for Playwright & Cypress",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CoREdbvtGkU",
+      "level": 1
+    },
+    {
+      "title": "How to Build iOS & Android Apps with AI (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MPQ9EkOZfmA",
+      "level": 1
+    },
+    {
+      "title": "How to Build a SaaS From Scratch Using ONLY AI (No Code App in 2025) #saas #ai #howto",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2bjWvJ1SyJ8",
+      "level": 1
+    },
+    {
+      "title": "Build iOS & Android Apps Using Parallel AI Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DGDjlGCrHB0",
+      "level": 1
+    },
+    {
+      "title": "Perfect Prompt = Working App! | ChatGPT 5 Prompt Engineering Tutorial (No Coding)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5gXr8gFIeDI",
+      "level": 1
+    },
+    {
+      "title": "How I Built a $100K AI SaaS Without Knowing How to Code (5 Easy Steps)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=y6DSUCB_0uE",
+      "level": 1
+    },
+    {
+      "title": "I Built an Entire SaaS Business Using Only Claude - Full Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FSyw1qc_4JQ",
+      "level": 1
+    },
+    {
+      "title": "How to Build SaaS With AI Without Making Slop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0ajxdUNacQE",
+      "level": 1
+    },
+    {
+      "title": "How to Build a $10,000 Mobile App in 46 Minutes Using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MiUs5KSrq3c",
+      "level": 1
+    },
+    {
+      "title": "If I Wanted to Build an AI SaaS in 2026, I’d Do This",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=guzQVciWQck",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Full Course 2027 | JavaScript Tutorial For Beginners | JavaScript Training | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=22WQ6u7Cd-c",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Chrome Extension Completely With AI (FULL TUTORIAL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=muhqmvSRNrU",
+      "level": 1
+    },
+    {
+      "title": "I Built 3 SaaS Apps to $200K MRR: Here's My Exact Playbook",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=67zh8_yiPh4",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Beginner Course for free ⚡",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-ihpNX0EODc",
+      "level": 1
+    },
+    {
+      "title": "MGX AI Tutorial: Build a Full App From One Prompt (No Coding!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dIG3sxy5h3o",
+      "level": 1
+    },
+    {
+      "title": "I Made an Android App in MINUTES with This AI Tool",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FbCA_qQSvYM",
+      "level": 1
+    },
+    {
+      "title": "The 21-year-old who built a $500k/month Ai SaaS in 2 Months | Roy Lee",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U48dckKCK4g",
+      "level": 1
+    },
+    {
+      "title": "JavaScript Tutorial Full Course - Beginner to Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C3weqS-QDRY",
+      "level": 1
+    },
+    {
+      "title": "shadcn-vite-starter",
+      "type": "Repo",
+      "url": "https://github.com/7ovr/shadcn-vite-starter",
+      "level": 1
+    },
+    {
+      "title": "Vibe Coding Rules",
+      "type": "Repo",
+      "url": "https://github.com/getvibekits/vibe-coding-rules",
+      "level": 1
+    },
+    {
+      "title": "Build a Chrome extension with AI (full tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l2SUlYSvThg",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Chrome Extension with JavaScript | Build an AI Summarizer Chrome Extension",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_bWenz_gq1U",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Custom Chrome Extension",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oG0P9V6xCss",
+      "level": 1
+    },
+    {
+      "title": "How to Build AI SaaS From Scratch — And Get Paid Every Month",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0brhaf-KTz8",
+      "level": 1
+    },
+    {
+      "title": "How I Built a $10K/Month Mobile App Using AI in 15 Minutes (Copy Me)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SI8T1yvmoRs",
+      "level": 1
+    },
+    {
+      "title": "How to Build FUNCTIONAL Chrome Extension From Scratch with ONLY Gemini AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QhkJvVd5esk",
+      "level": 1
+    },
+    {
+      "title": "backnotprop/prompt-tower",
+      "type": "Repo",
+      "url": "https://github.com/backnotprop/prompt-tower",
+      "level": 1
+    },
+    {
+      "title": "OrcaPromptVault",
+      "type": "Repo",
+      "url": "https://github.com/Continuum-AI-Corp/OrcaPromptVault",
+      "level": 1
+    },
+    {
+      "title": "Ariadne Loop",
+      "type": "Repo",
+      "url": "https://github.com/zhangzeyu99-web/ariadne-loop",
+      "level": 1
+    },
+    {
+      "title": "LynxPrompt",
+      "type": "Repo",
+      "url": "https://github.com/GeiserX/LynxPrompt",
+      "level": 1
+    },
+    {
+      "title": "Internal tool blueprints",
+      "type": "Repo",
+      "url": "https://github.com/samclaassen/internal-tool-blueprints",
+      "level": 1
+    },
+    {
+      "title": "AI Coding Rules Sampler",
+      "type": "Repo",
+      "url": "https://github.com/elirankotzero/ai-coding-rules-sampler",
+      "level": 1
+    },
+    {
+      "title": "Awesome AI Coding Tools",
+      "type": "Repo",
+      "url": "https://github.com/mahmoudsajjadi/awesome-ai-coding-tools",
+      "level": 1
+    },
+    {
+      "title": "explore-claude-code",
+      "type": "Repo",
+      "url": "https://github.com/LukeRenton/explore-claude-code",
+      "level": 1
+    },
+    {
+      "title": "Consort",
+      "type": "Repo",
+      "url": "https://github.com/databricks-solutions/consort",
+      "level": 1
+    },
+    {
+      "title": "Harness",
+      "type": "Repo",
+      "url": "https://github.com/revfactory/harness",
+      "level": 1
+    },
+    {
+      "title": "SuperClaude",
+      "type": "Repo",
+      "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+      "level": 1
+    },
+    {
+      "title": "agnix",
+      "type": "Repo",
+      "url": "https://github.com/agent-sh/agnix",
+      "level": 1
+    },
+    {
+      "title": "Schliff",
+      "type": "Repo",
+      "url": "https://github.com/Zandereins/schliff",
+      "level": 1
+    },
+    {
+      "title": "iOS Simulator",
+      "type": "Repo",
+      "url": "https://github.com/conorluddy/ios-simulator-skill",
+      "level": 1
+    },
+    {
+      "title": "short-drama-production",
+      "type": "Repo",
+      "url": "https://github.com/suihe1/short-drama-production",
+      "level": 1
+    },
+    {
+      "title": "claude-code-android",
+      "type": "Repo",
+      "url": "https://github.com/ferrumclaudepilgrim/claude-code-android",
+      "level": 1
+    },
+    {
+      "title": "naming",
+      "type": "Repo",
+      "url": "https://github.com/glacierphonk/naming",
+      "level": 1
+    },
+    {
+      "title": "gstack",
+      "type": "Repo",
+      "url": "https://github.com/garrytan/gstack",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Chrome Extension With Claude AI - Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t5a8267liWY",
+      "level": 1
+    },
+    {
+      "title": "OMK",
+      "type": "Repo",
+      "url": "https://github.com/dmae97/omk",
+      "level": 1
+    },
+    {
+      "title": "Adnify",
+      "type": "Repo",
+      "url": "https://github.com/ad-naan/Adnify",
+      "level": 1
+    },
+    {
+      "title": "agenttrace",
+      "type": "Repo",
+      "url": "https://github.com/luoyuctl/agenttrace",
+      "level": 1
+    },
+    {
+      "title": "since-cutoff",
+      "type": "Repo",
+      "url": "https://github.com/MohammadHijjawi97/since-cutoff",
+      "level": 1
+    },
+    {
+      "title": "AsItIs",
+      "type": "Repo",
+      "url": "https://github.com/Katta041/asitis-agent-tools",
+      "level": 1
+    },
+    {
+      "title": "Nebutra Sailor",
+      "type": "Repo",
+      "url": "https://github.com/Nebutra/Nebutra-Sailor",
+      "level": 1
+    },
+    {
+      "title": "AB Method",
+      "type": "Repo",
+      "url": "https://github.com/ayoubben18/ab-method",
+      "level": 1
+    },
+    {
+      "title": "napkin-to-blueprint",
+      "type": "Repo",
+      "url": "https://github.com/tsmztech/napkin-to-blueprint",
+      "level": 1
+    },
+    {
+      "title": "faf-cli",
+      "type": "Repo",
+      "url": "https://github.com/Wolfe-Jam/faf-cli",
+      "level": 1
+    },
+    {
+      "title": "Codeburn",
+      "type": "Repo",
+      "url": "https://github.com/getagentseal/codeburn",
+      "level": 1
+    },
+    {
+      "title": "Rulesync",
+      "type": "Repo",
+      "url": "https://github.com/dyoshikawa/rulesync",
+      "level": 1
+    },
+    {
+      "title": "OpenSpec",
+      "type": "Repo",
+      "url": "https://github.com/Fission-AI/OpenSpec",
+      "level": 1
+    },
+    {
+      "title": "you need to learn MCP RIGHT NOW!! (Model Context Protocol)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GuTcle5edjk",
+      "level": 1
+    },
+    {
+      "title": "Platforms and integrations",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/platforms",
+      "level": 1
+    },
+    {
+      "title": "Use the VS Code extension",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/vs-code-guide",
+      "level": 1
+    },
+    {
+      "title": "Partner and library integrations",
+      "type": "Docs",
+      "url": "https://aistudio.google.com/docs/partner-integration",
+      "level": 1
+    },
+    {
+      "title": "Anthropic's marketplaces",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/plugins/anthropic-marketplaces",
+      "level": 1
+    },
+    {
+      "title": "Plugin security and trust",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/plugins/security",
+      "level": 1
+    },
+    {
+      "title": "Plugin dependencies",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/plugins/dependencies",
+      "level": 1
+    },
+    {
+      "title": "Measure plugin cost and usage",
+      "type": "Docs",
+      "url": "https://code.claude.com/docs/en/plugins/measure",
+      "level": 1
+    },
+    {
+      "title": "Build plugins",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/build-plugins",
+      "level": 1
+    },
+    {
+      "title": "Codex MCP server removal",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/mcp-server",
+      "level": 1
+    },
+    {
+      "title": "Moving your custom GPT workflows to plugins",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/migrate-custom-gpts",
+      "level": 1
+    },
+    {
+      "title": "Plugins",
+      "type": "Docs",
+      "url": "https://learn.chatgpt.com/docs/plugins",
+      "level": 1
+    },
+    {
+      "title": "Docs MCP",
+      "type": "Docs",
+      "url": "https://developers.openai.com/learn/docs-mcp",
+      "level": 1
+    },
+    {
+      "title": "Plugin submission guide",
+      "type": "Docs",
+      "url": "https://developers.openai.com/plugins/deploy/submission",
+      "level": 1
+    },
+    {
+      "title": "MCP Crash Course: Everything You Need to Know",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PjYcrCEzV6M",
+      "level": 1
+    },
+    {
+      "title": "OpenAI Developers plugin",
+      "type": "Course",
+      "url": "https://developers.openai.com/learn/developers-codex-plugin",
+      "level": 1
+    },
+    {
+      "title": "MCP Tutorial: Build Your First MCP Server",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jLM6n4mdRuA",
+      "level": 1
+    },
+    {
+      "title": "MCP Servers Explained & Built",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=He8tUwLzLnU",
+      "level": 1
+    },
+    {
+      "title": "Master Claude 2.0 & AI Agents (HyperFrames, Cowork & MCP Explained)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZCPq7e8TklY",
+      "level": 1
+    },
+    {
+      "title": "Claude MCP Tutorial: Give Claude Superpowers in 30 Seconds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lxznc91wlTk",
+      "level": 1
+    },
+    {
+      "title": "Claude Code MCP: How to Add MCP Servers (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DfWHX7kszQI",
+      "level": 1
+    },
+    {
+      "title": "Claude + MCP Explained | CampusX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q38npqiDxMI",
+      "level": 1
+    },
+    {
+      "title": "Official Plugin Directory",
+      "type": "Repo",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "level": 1
+    },
+    {
+      "title": "claude-plugin-cn",
+      "type": "Repo",
+      "url": "https://github.com/klingai-tech/claude-plugin-cn",
+      "level": 1
+    },
+    {
+      "title": "Tailwind CSS Official Playground",
+      "type": "Docs",
+      "url": "https://play.tailwindcss.com/",
+      "level": 1
+    },
+    {
+      "title": "Google Arts & Culture",
+      "type": "Docs",
+      "url": "https://artsandculture.google.com/",
+      "level": 1
+    },
+    {
+      "title": "Access GitHub",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/github",
+      "level": 1
+    },
+    {
+      "title": "Git access",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/git-repositories",
+      "level": 1
+    },
+    {
+      "title": "Production best practices",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/guides/production-best-practices",
+      "level": 1
+    },
+    {
+      "title": "Chrome Web Store extension",
+      "type": "Docs",
+      "url": "https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb",
+      "level": 1
+    },
+    {
+      "title": "Notion MCP",
+      "type": "Docs",
+      "url": "https://developers.notion.com/guides/mcp/overview",
+      "level": 1
+    },
+    {
+      "title": "MCP guide",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/guides/tools-remote-mcp",
+      "level": 1
+    },
+    {
+      "title": "MCP connector",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+      "level": 1
+    },
+    {
+      "title": "Remote MCP servers",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/remote-mcp-servers",
+      "level": 1
+    },
+    {
+      "title": "Custom tools and MCP servers",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-custom-tools",
+      "level": 1
+    },
+    {
+      "title": "MCP servers",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/mcp-servers",
+      "level": 1
+    },
+    {
+      "title": "Lovable Tutorial for Beginners (Best AI App Builder?)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6VejFu1nEYs",
+      "author": "Volo Builds"
+    },
+    {
+      "title": "Everything I Wish I Knew Before Using Lovable (Tips & Tricks)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MsN0V0PptdQ",
+      "author": "Alex Leischow"
+    },
+    {
+      "title": "How to Build Lovable Apps Inside ChatGPT (Instantly)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_q5HWwSWCds",
+      "author": "Brock Mesarich | AI for Non Techies"
+    },
+    {
+      "title": "How to build an App 10x Faster with Lovable MCP + Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z1Tg1Z-OwF0",
+      "author": "CreativeOwls | AI Vibe Coding"
+    },
+    {
+      "title": "Lovable Agent Update - Full Walkthrough (with Alex)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nRCvZC9gsro",
+      "author": "Lovable"
+    },
+    {
+      "title": "I Built a Booking App With Lovable & Automated Emails with Brevo | Vibe Coding Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ygDqUM6VR98",
+      "author": "The Metaverse Guy"
+    },
+    {
+      "title": "Lovable AI: How to Build an App & Upload to App Store (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N7NsveOiG-g",
+      "author": "Mikey No Code"
+    },
+    {
+      "title": "Lovable to App Store Tutorial: Build & Publish with Median.co",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qtIRWqaSI-M",
+      "author": "Franklin AI"
+    },
+    {
+      "title": "Build iPhone & Android Apps With Lovable — No Code (Free First App)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Nbo_TRz4hk",
+      "author": "CryptoTech AI"
+    },
+    {
+      "title": "Lovable Tutorial for Beginners 2026 – Build Your Own App (No Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kGu3ykN0Dx4",
+      "author": "Julian Weber"
+    },
+    {
+      "title": "Did Lovable just replace Developers once and for all...? (Full Beginner Tutorial with Payments & AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WRUF9hKu9QM",
+      "author": "Sonny Sangha"
+    },
+    {
+      "title": "I Built an AI App in 10 Minutes With ZERO Code (Lovable Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IHggoaaohys",
+      "author": "G. Tech"
+    },
+    {
+      "title": "Lovable can't build your back end? Hand it to Claude Code.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Skb-1NTybYM",
+      "author": "Tom Nassr | XRAY"
+    },
+    {
+      "title": "Master Prompt Engineering – Build Smarter AI Apps with Lovable!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IqWfKj4mUIo",
+      "author": "Lovable"
+    },
+    {
+      "title": "How to Build Your FIRST App With Lovable AI in 2026 (No Coding Required)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=exXBN2WJSIA",
+      "author": "Entrepreneur Nut"
+    },
+    {
+      "title": "How to Build an AI SaaS in 17min With Lovable",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j9e1JKdqVeI",
+      "author": "Lovable"
+    },
+    {
+      "title": "Lovable CRM 2027 | How to Build a CRM App With AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Rtj85bAdhd8",
+      "author": "Tutorial Stack"
+    },
+    {
+      "title": "How to Make a Mobile App With Lovable",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8Xd5u_VdN_c",
+      "author": "Easy AI Coding"
+    },
+    {
+      "title": "How to Build Your First App Using Lovable AI (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pl7vwosnKUw",
+      "author": "Mitev Guides"
+    },
+    {
+      "title": "Build a Pro Website in 7 Minutes With Lovable AI | Lovable Tutorial For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SSMhSi39Xi0",
+      "author": "Entrepreneur Nut"
+    },
+    {
+      "title": "Lovable Full Tutorial for Beginners: How to Build a Mobile App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o_7TrdXt4U4",
+      "author": "Mikey No Code"
+    },
+    {
+      "title": "Watch me build a working game on Lovable in minutes using this simple prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zmK36lkAb6I",
+      "author": "No Code MBA"
+    },
+    {
+      "title": "How to Use Lovable.dev (2026) — Build & Deploy a Full-Stack AI App in 5 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-IBwtE-pyyE",
+      "author": "VeloDesk AI"
+    },
+    {
+      "title": "Lovable Full Course for Beginners: Build & Deploy a Real App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pZpoACNOPAw",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "Build a FULL YouTube Automation App in Lovable (Scrape + Generate + Post)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S49tXR_MklQ",
+      "author": "Luuk Alleman"
+    },
+    {
+      "title": "How to Use Lovable AI 2027 | Complete Website & App Builder Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6hvohnjym2E",
+      "author": "Tutorial Stack"
+    },
+    {
+      "title": "Stop Coding: How to Build & Launch AI Apps with Lovable",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bio5Vv2ZWvU",
+      "author": "MT codex"
+    },
+    {
+      "title": "How to Turn Your Lovable App Into a Real Mobile App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Garduw0w11o",
+      "author": "John Kealy"
+    },
+    {
+      "title": "Lovable Mobile App Full Tutorial for Beginners 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GivOxBloyiA",
+      "author": "Max Max"
+    },
+    {
+      "title": "Lovable AI is INSANE – Build Apps Without Coding (Full Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FguLWumgCFE",
+      "author": "Nuno Tavares | Automated Marketer"
+    },
+    {
+      "title": "Base44 vs Lovable | The ULTIMATE AI app builder comparison",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xteWU-l0Pnc",
+      "author": "Cybernews"
+    },
+    {
+      "title": "Build a Website FAST with Lovable AI, Supabase, and Airtable",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QfPfroKsJLI",
+      "author": "MakerThrive"
+    },
+    {
+      "title": "Build a web app with an AI-powered backend with Lovable + n8n (step-by-step walkthrough, free)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9ju-ONvwaJ8",
+      "author": "Ynteractive AI"
+    },
+    {
+      "title": "12 Lovable tips you need to know to build REAL and COMPLEX apps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FJqH8ldUrM4",
+      "author": "No Code MBA"
+    },
+    {
+      "title": "Lovable AI: Here's How to Save Credits and Maximize Output Like a Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AzEPU7lM7Vk",
+      "author": "Esther"
+    },
+    {
+      "title": "Lovable AI Website Builder Tutorial 2027 | Full Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kEbtl0iA_r4",
+      "author": "Tutorial Stack"
+    },
+    {
+      "title": "STOP Wasting Credits & Master Lovable AI! (Vibe Coding Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SSJldR4S4v4",
+      "author": "Zinho Automates"
+    },
+    {
+      "title": "Lovable ADVANCED Tutorial - FULL Guide for Real Websites",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qxygwvBoBTc",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "How I'd Make a App with Lovable In 1 hour (AI + No Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=atiaQHSODO0",
+      "author": "Mikey No Code"
+    },
+    {
+      "title": "Lovable review | AI app builder that gives you the most control?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N8xP4ykOeLg",
+      "author": "Cybernews"
+    },
+    {
+      "title": "Lovable Tutorial: Build & Deploy a Full Stack App with Login + Database (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZD9pr2AWW7E",
+      "author": "AI Academy"
+    },
+    {
+      "title": "How I Built an App with Lovable in Under 1 Hour (2025 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZRmePOajOiI",
+      "author": "Alex Leischow"
+    },
+    {
+      "title": "Lovable Tutorial for Beginners: Build an App With No Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J9YgRRuE6UM",
+      "author": "AI Unboxed"
+    },
+    {
+      "title": "The ultimate Lovable tutorial in 17 minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kRglPHNJTFU",
+      "author": "No Code MBA"
+    },
+    {
+      "title": "How to Build an App From SCRATCH with Lovable + Supabase",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zA5kv1P_p7I",
+      "author": "Christian Peverelli"
+    },
+    {
+      "title": "Master Lovable in 2026: Build 5 Real Businesses From Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4w7GGZJdh8o",
+      "author": "Max Max"
+    },
+    {
+      "title": "Claude and Lovable | Build a Full Website With AI in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U2jf7o6vRww",
+      "author": "Tutorial Stack"
+    },
+    {
+      "title": "How To Built a CRM in Lovable in 23 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mLbPAKHkD-s",
+      "author": "Lovable"
+    },
+    {
+      "title": "How to Design In Lovable Better than 99% of People",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V2ePzPkjpPk",
+      "author": "Max Max"
+    },
+    {
+      "title": "Build Mobile Apps with Lovable - Full Blueprint",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hkMDdJehsvY",
+      "author": "NoCode ProCode - Despia CEO"
+    },
+    {
+      "title": "Full Lovable Course for Beginners Build & Deploy Your First AI App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KMh7ZVjpp8g",
+      "author": "Zac Frulloni"
+    },
+    {
+      "title": "How to Convert a Lovable Web App into a Native iOS & Android App Using Median.co (FULL GUIDE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o1SLidmjmEA",
+      "author": "Mikey Itua"
+    },
+    {
+      "title": "How to Use Base44 Better than 99% of People",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ONtaTGVFkSA",
+      "author": "Mikey No Code"
+    },
+    {
+      "title": "How to Build & Launch REAL Web Apps Using Claude",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aQwRw72gPKE",
+      "author": "Mikey Vibe Coding"
+    },
+    {
+      "title": "Vibe coding with TRAE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tmffN3YSBLo",
+      "author": "COTI Foundation"
+    },
+    {
+      "title": "Build Your First App with Claude Code (No Experience Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XFmYkJJxsr8",
+      "author": "Code with Beto"
+    },
+    {
+      "title": "100 hours of Vibe Coding lessons in 20 minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MyRF01zzKvE",
+      "author": "Mikey No Code"
+    },
+    {
+      "title": "CodeChatShare Review: The Ultimate Code Snippet Manager for AI Chatbots & Vibe Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sKhz4sCoRhM",
+      "author": "Geekus Maximus"
+    },
+    {
+      "title": "Module 1: Foundations, Mindset & Vibe-Coding on Stellar | Audio Overview",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xDkDC5iIaJk",
+      "author": "SM Web Systems"
+    },
+    {
+      "title": "How To Vibe Code a WhatsApp Clone (Prompts Given)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6HRPnNpomxo",
+      "author": "George Vibe Codes"
+    },
+    {
+      "title": "Stop Vibe Coding! Build Real Apps with Rork Max AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZFBpnV-1dXo",
+      "author": "Mikey No Code"
+    },
+    {
+      "title": "The Ultimate Beginner's Guide to Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zCGvb5j_M1c",
+      "author": "AI Foundations"
+    },
+    {
+      "title": "Coding for Kids Explained | What is Coding | Why is Coding Important",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g1J4181W8ss",
+      "author": "CodeMonkey - Coding Games for Kids"
+    },
+    {
+      "title": "Andrej Karpathy: From Vibe Coding to Agentic Engineering w/ Stephanie Zhan",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=96jN2OCOfLs",
+      "author": "Sequoia Capital"
+    },
+    {
+      "title": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE",
+      "author": "IBM Technology"
+    },
+    {
+      "title": "The Ultimate Vibe Coding Tutorial (5 Hours)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uianlp3QsmA",
+      "author": "Jan Marshal"
+    },
+    {
+      "title": "Stop Vibe Coding - Do THIS (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sfErVt_zg0s",
+      "author": "NoCode ProCode - Despia CEO"
+    },
+    {
+      "title": "How to Start Vibe Coding in 2026 (How I Built My Startup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9Uiggu0udhY",
+      "author": "uk1tech"
+    },
+    {
+      "title": "Vibe-Coding FULL COURSE w/ Antigravity (100% FREE, 6.5 hrs)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gcuR_-rzlDw",
+      "author": "Nick Saraev"
+    },
+    {
+      "title": "How To Build An App With AI (no experience required)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XPXKU-zAxAQ",
+      "author": "Alex Finn"
+    },
+    {
+      "title": "AI Coding — Building an LLM Benchmark, Part 1: Foundation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=33h2WiBEi14",
+      "author": "Sergey Eroshenkov"
+    },
+    {
+      "title": "Vibe Coding Full Course: From an Idea to a Live App (12 Films, 3 h 05 min) | The Build Club",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RqLx1SpK5hc",
+      "author": "AI Systems Decoded"
+    },
+    {
+      "title": "Vibe Coding for Beginners Build & Clone a Real Solana App in 12 Minutes Episode 1/2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Koovn9x-zlc",
+      "author": "ShipGuild"
+    },
+    {
+      "title": "What is Vibe Coding?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5OWurmg41tI",
+      "author": "Matt Palmer"
+    },
+    {
+      "title": "My Vibe Coding Workflow (Step by Step Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vBndrDoB_X4",
+      "author": "BridgeMind"
+    },
+    {
+      "title": "Vibe Coding a Live Collaborative Assistant for Team Meetings",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vQbhuayB2KY",
+      "author": "Will Melton"
+    },
+    {
+      "title": "Learn 99% Of Claude Code in One Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3TwbE7gv6qo",
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "Build Your First iPhone App with Claude & Xcode 27",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uUUQjJm9zRw",
+      "author": "Code with Beto"
+    },
+    {
+      "title": "The Ultimate Claude Code Tutorial for Mobile Apps - FULL COURSE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p80OV6kjIO8",
+      "author": "Codesistency"
+    },
+    {
+      "title": "Combine Vibe Coding & n8n to Build Real AI Apps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qDtVzumlb8M",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "Vibe Coding Secrets for Maximum Productivity 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k4ox3iHLH-Q",
+      "author": "CodeWithHarry"
+    },
+    {
+      "title": "Stop Vibe Coding Blind: Spec Every Screen in 5 Parts First | AI Data Desk Academy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IwFPX0EO7Bk",
+      "author": "AI Data Desk"
+    },
+    {
+      "title": "Building an App with Claude Code: The First Features | Day 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=usxDTjRkGJY",
+      "author": "Practical AI"
+    },
+    {
+      "title": "TypeSpec First, Vibe Code Second: Build APIs That Last",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mONKY7sESe0",
+      "author": "Mario Guerra"
+    },
+    {
+      "title": "Vibe Coding for Beginners: Build Real Apps with AI (No Experience) | iBolt Technologies",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jEY-0cOhJUY",
+      "author": "iBolt Solutions"
+    },
+    {
+      "title": "FULL Claude Code Tutorial For Beginners in 2026! (Become a PRO)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X_zVY3-mbM8",
+      "author": "AI Foundations"
+    },
+    {
+      "title": "How To Vibe Code a Quiz App (Prompts Given)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LpKqESFYH_Q",
+      "author": "George Vibe Codes"
+    },
+    {
+      "title": "Vibecode Your SaaS - Ep #1 - Build & Deploy Your SaaS MVP to HTTPS Custom Domain in 15 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hZJV-N6JW8A",
+      "author": "NonBioS"
+    },
+    {
+      "title": "Vibe Coding for Beginners: Build Your Dream App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TuNzE_fV17c",
+      "author": "Christian Acuna"
+    },
+    {
+      "title": "Setup Full Stack LMS Project using AI | React + Node + PostgreSQL (Vibe Coding #1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AIpME3pCFkA",
+      "author": "WeBotApp"
+    },
+    {
+      "title": "More thoughts on Vibe Coding with David J. Malan",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F_xGfNuAAXQ",
+      "author": "CS50"
+    },
+    {
+      "title": "Choose Your Vibe Coding Stack Before AI Writes Your Micro SaaS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OhE-6Gd8C0Y",
+      "author": "Eugene Green | Building Apps with Vibe Coding"
+    },
+    {
+      "title": "Vibe Coding Fundamentals In 33 minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iLCDSY2XX7E",
+      "author": "Tina Huang"
+    },
+    {
+      "title": "KI baut eine WebApp: Mein Vibe Coding Selbstversuch (mit Ergebnis)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0nQJ8Ya7t5w",
+      "author": "Vibe Venture - KI & Code"
+    },
+    {
+      "title": "Step-By-Step Tutorial for Building a Project from Scratch | Vibe Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HgqEZdjY_2s",
+      "author": "College Wallah"
+    },
+    {
+      "title": "Vibe Coding Tutorial: Build a Finance App with Claude AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zx0xxll6I7s",
+      "author": "Ohio Computer Academy"
+    },
+    {
+      "title": "Plan First: Turn an App Idea into a Brief for a Coding Agent | The Build Club · Film 33",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oeYlPfQNa9Y",
+      "author": "AI Systems Decoded"
+    },
+    {
+      "title": "Best FREE Vibe Coding Tools in 2026 That Actually Work",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mG-3fHjwzKw",
+      "author": "Mikey No Code"
+    },
+    {
+      "title": "Before You Start Vibe Coding: Essential Tips You Need to Know",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oLCZA5piy-E",
+      "author": "The Code Zone Skool"
+    },
+    {
+      "title": "Do these 7 Things Immediately When Building Apps with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RQPVR6_WYoM",
+      "author": "Mikey No Code"
+    },
+    {
+      "title": "I Built This App in 4 Steps with Claude Code (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TZCTeUjRL0g",
+      "author": "Spec First Labs"
+    },
+    {
+      "title": "Vibe Coding Super Detailed #4: Write Your First Code, No Coding Needed",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SaoTsFrSHGc",
+      "author": "Vchannel"
+    },
+    {
+      "title": "Building a Strong Foundation | Vibe Coding: Prototype to Production for Beginners #2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mdIDMg2ERjs",
+      "author": "EasyEnv"
+    },
+    {
+      "title": "How to Vibe Code & Launch a Full-Stack App With AI (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xWeOZLyQT14",
+      "author": "AI Master"
+    },
+    {
+      "title": "Vibe Coding FC26 from Scratch (Part 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0j-BfpjQeVc",
+      "author": "Tech With Renad"
+    },
+    {
+      "title": "Vibe Coding WPF Lesson 4.1 — First Window",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QZNSosNLTrI",
+      "author": "Greg the Vibe Coder"
+    },
+    {
+      "title": "Spec-Driven Development: AI Assisted Coding Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mViFYTwWvcM",
+      "author": "IBM Technology"
+    },
+    {
+      "title": "Figma To App Store In 37 Minutes With AI [Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=adVJ0DBNOAw",
+      "author": "Starter Story Build"
+    },
+    {
+      "title": "Why Your Vibe-Coded App Looks Cheap (And How to Make It Premium)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w7k7Z-6Cg44",
+      "author": "Buildercult"
+    },
+    {
+      "title": "Vibe Coding Masterclass: Build & Launch Your App in 1 Hour with AI Agents (LIVE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=udqQ14C1d3Q",
+      "author": "Matt Upham | Tech + Coding"
+    },
+    {
+      "title": "Bolt QuickStart guide - Bolt",
+      "type": "Course",
+      "url": "https://support.bolt.new/get-started/quickstart",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Create an app - Streamlit Docs",
+      "type": "Course",
+      "url": "https://docs.streamlit.io/get-started/tutorials/create-an-app",
+      "author": "Streamlit",
+      "level": 2
+    },
+    {
+      "title": "Create your first Android app | Android Developers",
+      "type": "Course",
+      "url": "https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "How to build a real product with Lovable - Lovable Documentation",
+      "type": "Course",
+      "url": "https://docs.lovable.dev/tips-tricks/from-idea-to-app",
+      "author": "Lovable",
+      "level": 1
+    },
+    {
+      "title": "Quick start - Lovable Documentation",
+      "type": "Course",
+      "url": "https://docs.lovable.dev/introduction/getting-started",
+      "author": "Lovable",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: Tic-Tac-Toe - React",
+      "type": "Course",
+      "url": "https://react.dev/learn/tutorial-tic-tac-toe",
+      "author": "React",
+      "level": 1
+    },
+    {
+      "title": "Add a database - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/build/add-database",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Add and manage a built-in database in your Bolt project - Bolt",
+      "type": "Docs",
+      "url": "https://support.bolt.new/bolt-cloud/database",
+      "author": "Bolt",
+      "level": 1
+    },
+    {
+      "title": "Build a Landing Page With AI in Under an Hour | Bolt",
+      "type": "Article",
+      "url": "https://bolt.new/blog/build-a-landing-page-with-ai-in-under-an-hour",
+      "author": "Bolt",
+      "level": 1
+    },
+    {
+      "title": "Build and publish from a template - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/build/build-and-publish-from-template",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Build your first app - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/your-first-app",
+      "author": "Replit",
+      "level": 1
+    },
+    {
+      "title": "Calculate a custom tip | Android Developers",
+      "type": "Course",
+      "url": "https://developer.android.com/codelabs/basic-android-kotlin-compose-calculate-tip",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Challenge: Image gallery - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Image_gallery",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "Challenge: Silly story generator - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Silly_story_generator",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "Challenge: Structuring a page of content - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_a_page_of_content",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "Commerce - CS50's Web Programming with Python and JavaScript",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/web/projects/2/commerce/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Getting Started with Rails - Ruby on Rails Guides",
+      "type": "Course",
+      "url": "https://guides.rubyonrails.org/getting_started.html",
+      "author": "Ruby on Rails",
+      "level": 2
+    },
+    {
+      "title": "Git Basics",
+      "type": "Docs",
+      "url": "https://www.theodinproject.com/lessons/git-basics",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "GitHub for version control - Bolt",
+      "type": "Docs",
+      "url": "https://support.bolt.new/integrations/git",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "How to build an app prototype in Bolt.new (no code)",
+      "type": "Article",
+      "url": "https://bolt.new/blog/how-to-build-app-prototype",
+      "author": "Bolt",
+      "level": 1
+    },
+    {
+      "title": "Pong - CS50's Introduction to Game Development",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/games/2018/projects/0/pong/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Project: Calculator | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/foundations-calculator",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Etch-a-Sketch | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/foundations-etch-a-sketch",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Recipes",
+      "type": "Docs",
+      "url": "https://www.theodinproject.com/lessons/foundations-recipes",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Start your first mobile app - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/mobile-first-app",
+      "author": "Replit",
+      "level": 1
+    },
+    {
+      "title": "Supabase for databases - Bolt",
+      "type": "Docs",
+      "url": "https://support.bolt.new/integrations/supabase",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Get started with Razor Pages in ASP.NET Core | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/razor-pages/razor-pages-start",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Use Replit’s AI Agent to build apps in minutes without code | Ben's Bites",
+      "type": "Course",
+      "url": "https://catalog.bensbites.com/tutorial/use-replit-s-ai-agent-to-build-apps-in-minutes-without-code/",
+      "author": "Ben's Bites",
+      "level": 1
+    },
+    {
+      "title": "Wiki - CS50's Web Programming with Python and JavaScript",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/web/projects/1/wiki/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Writing your first Django app, part 1 | Django documentation | Django",
+      "type": "Course",
+      "url": "https://docs.djangoproject.com/en/5.2/intro/tutorial01/",
+      "author": "Django Software Foundation",
+      "level": 2
+    },
+    {
+      "title": "Test and verify your app - Lovable Documentation",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/testing",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Building an app - Base44 Support Documentation",
+      "type": "Course",
+      "url": "https://docs.base44.com/Getting-Started/Quick-start-guide",
+      "author": "Base44",
+      "level": 2
+    },
+    {
+      "title": "Bolt Rebuilds: macOS-style portfolio website",
+      "type": "Article",
+      "url": "https://bolt.new/blog/how-to-create-a-macos-style-porfolio-website",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "C$50 Finance - CS50x 2025",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/x/2025/psets/9/finance/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Project: Rock Paper Scissors | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/foundations-rock-paper-scissors",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Bolt Rebuilds: How to add assets to your project",
+      "type": "Article",
+      "url": "https://bolt.new/blog/how-to-add-assets-to-your-bolt-website",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Project: Landing Page | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/foundations-landing-page",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Quickstart | v0 Docs",
+      "type": "Course",
+      "url": "https://v0.app/docs/quickstart",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Replit Auth - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/features/auth-and-identity/authentication",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Build a Blazor todo list app | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/blazor/tutorials/build-a-blazor-app",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Homepage - CS50x 2025",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/x/2025/psets/8/homepage/",
+      "author": "Harvard CS50",
+      "level": 1
+    },
+    {
+      "title": "Full-stack apps | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/full-stack-apps",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Database - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/features/data-and-storage/sql-database",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Bolt x Notion: How to use Notion as a CMS in Bolt",
+      "type": "Article",
+      "url": "https://bolt.new/blog/bolt-notion-integration",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Your first Angular app • Angular",
+      "type": "Course",
+      "url": "https://angular.dev/tutorials/first-app",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Introduction · HonKit",
+      "type": "Course",
+      "url": "https://tutorial.djangogirls.org/en/",
+      "author": "Django Girls",
+      "level": 2
+    },
+    {
+      "title": "Get started with ASP.NET Core MVC | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/start-mvc",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "PRD design | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/prd-design",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Add integrations - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/add-integrations",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Prompting best practices - Lovable Documentation",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/prompting/prompting-one",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Starting from your first prompt - Base44 Support Documentation",
+      "type": "Docs",
+      "url": "https://docs.base44.com/Getting-Started/starting-from-your-first-prompt",
+      "author": "Base44",
+      "level": 2
+    },
+    {
+      "title": "How to deploy a web app without an engineer",
+      "type": "Docs",
+      "url": "https://bolt.new/blog/how-to-deploy-a-web-app-without-an-engineer",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Development and production databases - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/features/data-and-storage/development-and-production",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "How to Use Plan Mode in Bolt.new (Guide)",
+      "type": "Article",
+      "url": "https://bolt.new/blog/bolt-new-plan-mode",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Text Prompting | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/text-prompting",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Import from GitHub | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/git-import",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Figma | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/figma",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Databases | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/databases",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Plan a change in Plan mode - Lovable Documentation",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/plan-mode",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Publish your app - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/build/publish-your-app",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Check your project's security - Bolt",
+      "type": "Docs",
+      "url": "https://support.bolt.new/building/security",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Plan before building with Plan Mode - Bolt",
+      "type": "Docs",
+      "url": "https://support.bolt.new/prompting/plan-mode",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Work with Lovable in the project chat",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/projects/chat",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Project: Micro-Reddit",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-on-rails-micro-reddit",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Build a Simple Weather App With Vanilla JavaScript | Envato Tuts+",
+      "type": "Course",
+      "url": "https://webdesign.tutsplus.com/tutorials/build-a-simple-weather-app-with-vanilla-javascript--cms-33893",
+      "author": "webdesign.tutsplus.com",
+      "level": 2
+    },
+    {
+      "title": "Full-Stack Redux Tutorial",
+      "type": "Course",
+      "url": "https://teropa.info/blog/2015/09/10/full-stack-redux-tutorial.html",
+      "author": "teropa.info",
+      "level": 2
+    },
+    {
+      "title": "Programming Projects for Advanced Beginners #1: ASCII art | Robert Heaton",
+      "type": "Course",
+      "url": "https://robertheaton.com/2018/06/12/programming-projects-for-advanced-beginners-ascii-art/",
+      "author": "robertheaton.com",
+      "level": 2
+    },
+    {
+      "title": "Laravel CRUD Demo With Resource Controller Tutorial | Code Wall",
+      "type": "Course",
+      "url": "https://www.codewall.co.uk/laravel-crud-demo-with-resource-controller-tutorial/",
+      "author": "codewall.co.uk",
+      "level": 2
+    },
+    {
+      "title": "Build a Match 3 Arcade Game With Gemini and Antigravity  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/gemini-match3-golang",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Building iOS Apps with Xamarin and Visual Studio | Kodeco",
+      "type": "Course",
+      "url": "https://www.raywenderlich.com/134049/building-ios-apps-with-xamarin-and-visual-studio",
+      "author": "kodeco.com",
+      "level": 2
+    },
+    {
+      "title": "How to build Chrome extensions with React + Parcel",
+      "type": "Course",
+      "url": "https://medium.freecodecamp.org/building-chrome-extensions-in-react-parcel-79d0240dd58f",
+      "author": "freecodecamp.org",
+      "level": 2
+    },
+    {
+      "title": "Flask by Example (Learning Path) – Real Python",
+      "type": "Course",
+      "url": "https://realpython.com/blog/python/rethink-flask-a-simple-todo-list-powered-by-flask-and-rethinkdb/",
+      "author": "realpython.com",
+      "level": 2
+    },
+    {
+      "title": "Python Web Applications with Flask | Pythonspot",
+      "type": "Course",
+      "url": "https://pythonspot.com/flask-web-app-with-python/",
+      "author": "pythonspot.com",
+      "level": 2
+    },
+    {
+      "title": "Programming Projects for Advanced Beginners #4: Photomosaics | Robert Heaton",
+      "type": "Course",
+      "url": "https://robertheaton.com/2018/11/03/programming-project-4-photomosaics/",
+      "author": "robertheaton.com",
+      "level": 2
+    },
+    {
+      "title": "Add payments to your app",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/payments",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Create a dashboard from data - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/dashboard",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Supercharge your development workflow with Gemini Code Assist  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-code-assist-sdlc",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GitHub - skills/create-applications-with-the-copilot-cli: Use GitHub Copilot CLI to manage issues and build a Node.js calculator application. · GitHub",
+      "type": "Course",
+      "url": "https://github.com/skills/create-applications-with-the-copilot-cli",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Project: Mastermind",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-mastermind",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Hangman",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-hangman",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Connect Four",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-connect-four",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Store App",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-on-rails-store-app",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Private Events",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-on-rails-private-events",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Flight Booker",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-on-rails-flight-booker",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Odin Book",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-on-rails-odin-book",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Vue.js Application Tutorial | Matthias Hager",
+      "type": "Course",
+      "url": "https://matthiashager.com/complete-vuejs-application-tutorial/",
+      "author": "matthiashager.com",
+      "level": 2
+    },
+    {
+      "title": "hecto: Build Your Own Text Editor in Rust",
+      "type": "Course",
+      "url": "https://www.flenker.blog/hecto/",
+      "author": "philippflenker.com",
+      "level": 2
+    },
+    {
+      "title": "Build secrets",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/build-secrets",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Where your Lovable app runs: compare hosting options",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/hosting-options",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Debug and improve your app",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/prompting/prompting-debugging",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Discuss your app in Chat mode",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/chat-mode",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Prototype a product idea - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/prototype-an-idea",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Launch a landing page - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/landing-page",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Build a Shopify storefront - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/ecommerce-store",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Build a mobile app - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/mobile-app",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Build a User-Authenticated AI Application with Custom Instructions on Google AI Studio & Cloud Run  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/cloud-run-ai-challenge?hl=en",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Launch your to-do web app with AI  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/launch-your-to-do-web-app-with-ai",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Launch your portfolio website with AI  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/launch-your-portfolio-website-with-ai",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Launch your web-based video game with AI  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/launch-your-web-based-video-game-with-ai",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Vibe-code a kids game with Gemini and publish with Firebase!  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/gemini-games-firebase",
+      "author": "Google",
+      "level": 2
+    }
+  ]
+}

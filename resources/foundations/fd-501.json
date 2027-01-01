@@ -1,0 +1,1927 @@
+{
+  "skill": "Health, Fitness & Wellbeing",
+  "resources": [
+    {
+      "title": "A man asked AI for health advice and it cooked every brain cell",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=yftBiNu0ZNU",
+      "level": 1,
+      "author": "Chubbyemu"
+    },
+    {
+      "title": "Asking ChatGPT Tough Medical Questions",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=lGSGTrn5INA",
+      "level": 1,
+      "author": "Doctor Mike"
+    },
+    {
+      "title": "How YouTube is making quality health info available to all | The Check Up ‘22 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=HhFBUusle0s",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Start contributing to health research | Google Health Studies | Google Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=GgeGRvJgUkY",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "DeepMind Health – how our Streams app is used at the Royal Free (with subtitles)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=2HIcloy_OYk",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Hey Google, Help Us Doctors! | Dr. Feinberg Interview",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=U8en2gwEn0U",
+      "level": 1,
+      "author": "Doctor Mike"
+    },
+    {
+      "title": "DeepMind Health - What Patients Want From Tech: Patient Engagement Events 2017",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=WCjBXEjm4Cg",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Designing Streams with clinicians (with subtitles)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4R3MAcbBYFI",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "DeepMind Health – Michael Wise – a patient's journey",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=DSkYEEUFVdQ",
+      "level": 1,
+      "author": "Google DeepMind"
+    },
+    {
+      "title": "Transformative impact of AI on Health | The Check Up ‘23 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=yOn7eXqjNkA",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "ChatGPT Tutorial: Must-Know Prompts for Doctors",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=SsBq-hmPYeU",
+      "level": 1,
+      "author": "Benjamin Tran, MD"
+    },
+    {
+      "title": "How Google is improving access to health info and care | The Check Up 2022 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ktlWuIPm42g",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Empowering healthcare workers in Kenya with technology | Open Health Stack | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=rHWFDxl27d0",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Groundbreaking research in health AI | The Check Up ‘23 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=3Ud-BMOCkDI",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "How Fitbit is supporting heart health | The Check Up 2022 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=UZTBIlzGRoA",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "You Contain Multitudes: The future of Health & AI | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=vekmDxgPey8",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Bringing AI and machine learning innovations to healthcare (Google I/O '18)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=JzB7yS9t1YE",
+      "level": 1,
+      "author": "Google for Developers"
+    },
+    {
+      "title": "I Connected ChatGPT to Apple Health—Here’s What It Found",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=elkOj_yPxd0",
+      "level": 1,
+      "author": "The Tech Girl"
+    },
+    {
+      "title": "Making healthcare more accessible for everyone, everywhere | The Check Up 2022 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=AgDTs9QvmGw",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Google & WHO: Helping devs build FHIR-based solutions | The Check Up ‘22 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=mQCMuw5rZpc",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Democratizing Healthcare With AI | Lily Peng | TEDxGateway",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=MNp26DgKxOA",
+      "level": 1,
+      "author": "TEDx Talks"
+    },
+    {
+      "title": "Teen Girls & Sexual Health: Should I Get Tested For a STI? | #BodyOfKnowledge | AAP",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=X8Pf4yUp-u0",
+      "level": 1,
+      "author": "American Academy of Pediatrics"
+    },
+    {
+      "title": "Using artificial intelligence to help detect breast cancer | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=L-Uo3c62a8Q",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Google’s commitment to improving maternal health | The Check Up 2022 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Q6z0AWSEtpE",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "ChatGPT Health: Pocket Doctor or Privacy Challenge? | Vantage with Palki Sharma | N18G",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=8OlngYDovAM",
+      "level": 1,
+      "author": "Firstpost"
+    },
+    {
+      "title": "How AI technology can help doctors | The Check Up 2021 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=bs9pREQZB-E",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Unlock the potential of cloud in personalized medicine | HLTH 2022 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=kq_4REGzuZM",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Navigating Health | with ChatGPT",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=305lqu-fmbg",
+      "level": 1,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Our latest GenAI research and partnerships | The Check Up ‘24 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=If_TOPi27SE",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Creator Stories | Dr. Simi Adedeji | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=d-TWW7sSCxA",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Google AI in your hand | The Check Up ‘24 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=LAY2yx5aecc",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "AI supporting diagnosis in India and genomics research | The Check Up ‘24 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=vNea64ZhrTo",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "The potential of AI to transform Health | The Check Up ‘24 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=bBejGuf6hy8",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "How Google is working to improve interoperability in healthcare",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=1OBpfLCxR8w",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Expanding Ultrasound Access with AI | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=WPYVEplImlU",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Organizing healthcare data for clinicians | The Check Up 2021 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=K6vzdOJ974c",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "The role of technology in scaling health equity | HLTH 2022 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=zt_Acz3AEYU",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "ATAP&UCSF: Wearables, AI research, improved knee replacements | The Check Up ‘22 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Cb2k2pVC6nE",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Della Ogunleye on her experience with breast cancer | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=rcam015YCZY",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Google Cloud & HCA Healthcare harnessing GenAI | The Check Up ‘24 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=WjNlodSXlmI",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "I used ChatGPT to diagnose my patient with a mystery diagnosis",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Gk8LQfAe6f8",
+      "level": 1,
+      "author": "Doctor Mike Hansen"
+    },
+    {
+      "title": "How MedLM is driving innovation | The Check Up ‘24 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=5P-BnlhRs7w",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Relying On ChatGPT Health For Medical Questions? | The View",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=bOMpUMs0tQo",
+      "level": 1,
+      "author": "The View"
+    },
+    {
+      "title": "Partnering to go from research to reality in health AI | The Check Up ‘23 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=eY-gOVLWMJM",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "How mobile phone technology can transform healthcare | The Check Up 2021 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=gDn801rmz4I",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Expanding access to diabetic eye screening | The Check Up 2021 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=bUI4xPKum6g",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Preparing for a doctor’s appointment with ChatGPT",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=30RRJsIHmbQ",
+      "level": 1,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Improving Tuberculosis Screening with Apollo Hospitals | The Check Up ‘24 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=CzgMUVPduZA",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Introducing Open Health Stack | The Check Up ‘23 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=9PMrhuz0ghk",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "The future of health | The Check Up ‘23 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=nLwZEZ_T8eg",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "How Android can enable inclusive and representative studies | The Check Up 2021 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=PE5lTmEJicY",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Helping you navigate the healthcare journey | The Check Up 2021 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=71NoieoLYOA",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Google's Vision for a Healthier Future | The Check Up with Google ‘25",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=dQb9yJcUbD8",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Improving health intelligence in ChatGPT",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=UxY8zJKRrHU",
+      "level": 1,
+      "author": "OpenAI"
+    },
+    {
+      "title": "AI Transforming Health: AlphaFold and Beyond | The Check Up with Google ‘25",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=rnyNfDZ7sLQ",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Expanding access using AI | The Check Up ‘24 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=kpEHt3RLQqY",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Making health information more accessible on Search & Lens | The Check Up ‘24 | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Q4Mrbxge3No",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Creator Stories | Dr. Ali Mattu | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=KIHS_xyNewg",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Ubie's Generative AI: Empowering Healthcare Professionals | The Check Up with Google '25",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=zGrOKVFTj-8",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Supporting clinician learning with YouTube | The Check Up with Google '26",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=GQ5rEsZ1zq0",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "AI in Healthcare Series: The Future of Personalized Healthcare Technology with Dr. Jessica Mega",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=pfbiHmRPmV8",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: State of Gen AI in Healthcare, Troy Tazbaz Former Head Digital Health FDA",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=v44pVYj-ciw",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "This AI Plan Killed Every Workout on Earth (300 % FASTER GAINS)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=UK8I7l9eIh8",
+      "level": 2,
+      "author": "Evolve & Build"
+    },
+    {
+      "title": "Live from Stanford Health AI Week",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=y81IfY-Cc1U",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "Some-Many-Books",
+      "type": "Repo",
+      "url": "https://github.com/Dujltqzv/Some-Many-Books",
+      "level": 2,
+      "author": "Dujltqzv"
+    },
+    {
+      "title": "How I’m Using ChatGPT for IRONMAN Training!",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=UHiNksrk7xI",
+      "level": 2,
+      "author": "Lionel Sanders"
+    },
+    {
+      "title": "How To Use ChatGPT to Build A Gym Routine | Hevy App",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=LrKKk7uKAvc",
+      "level": 2,
+      "author": "HelloChen"
+    },
+    {
+      "title": "Finding mental health resources for your loved ones | Google for Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=tcJ5zi2rZEM",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Therapist vs. Artificial Intelligence - I answer your questions #chatgpt #mentalhealth",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=gIVSJDVQRf8",
+      "level": 2,
+      "author": "Therapy in a Nutshell"
+    },
+    {
+      "title": "What are self care and mental health? | #BodyOfKnowledge | International Day of the Girl",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=80CLoQsigTY",
+      "level": 2,
+      "author": "American Academy of Pediatrics"
+    },
+    {
+      "title": "LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/LLaVA-Med",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "AI in Healthcare Series: AI, Longevity, and the Future of Healthcare, with Dr. Eric Topol",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=1TonDx9Wh3U",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: Have We Already Bent the Healthcare Cost Curve?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=pUF0o57YdL8",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: When AI Stops Being a Project",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=ZlLV9ZHauAM",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: Empowering Patients with Kimberly Powell, NVIDIA",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=BbTWPtrM-Rc",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: Accelerating the AI Revolution in Medicine, with Peter Lee, Microsoft",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=4shJQtkL3Ms",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: Navigating Medical Innovation, Dr. Amy Abernathy, Highlander Health",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=W8z2o0zV2SA",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI In Healthcare Series: Leveraging GPT-5, Cosmos, and Predictive Models for Better Outcomes",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=k3q3xtoT3pk",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: AI as Your Personal Health Partner",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=xHSqr7jAciM",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: From Decision Support to Drug Prescriptions, Dr. Graham Walker, Kaiser",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=TC64U_rzEuI",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare: Why Hospitals Are Moving Cautiously Toward Consolidation with Bob Wachter, MD",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=36jf3D85VIk",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: Tracking and Trusting AI in Medicine, Dr. Shantanu Nundy",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=cpN-Bu5L6xg",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: Inside the Rise of AI in Healthcare, Open Evidence and Cyber Risks",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=GasnZ5EecRA",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "AI in Healthcare Series: You Can’t Delegate AI with Andy Slavitt",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=KGl076xkxG4",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "300+ Million Health Questions a Week: Inside OpenAI's Plan for Healthcare",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=OT2vep4lYJs",
+      "level": 2,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "I Tried an AI Workout Plan (CRAZY RESULTS)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FB1NvYKXfs8",
+      "level": 2,
+      "author": "Mario Rios"
+    },
+    {
+      "title": "Awesome mental health",
+      "type": "Repo",
+      "url": "https://github.com/dreamingechoes/awesome-mental-health",
+      "level": 2,
+      "author": "dreamingechoes"
+    },
+    {
+      "title": "We Let ChatGPT Choose Our Workout",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=IJTHsu-RPQg",
+      "level": 2,
+      "author": "Luke Elsman"
+    },
+    {
+      "title": "lotti",
+      "type": "Repo",
+      "url": "https://github.com/matthiasn/lotti",
+      "level": 2,
+      "author": "matthiasn"
+    },
+    {
+      "title": "How to create a workout plan with Chat GPT | DIY",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=JVuOGnSh4RI",
+      "level": 2,
+      "author": "Chizzy Simmons"
+    },
+    {
+      "title": "How to Build Your Own Workout Plan WITHOUT a Coach (ChatGPT)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=DQ9egSx2Kf8",
+      "level": 2,
+      "author": "All Strong Fitness"
+    },
+    {
+      "title": "Tips For AI Designed Workout Program",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=pZdpZ8A-5_8",
+      "level": 2,
+      "author": "James Grage"
+    },
+    {
+      "title": "I Used ChatGPT to Build My Workout Plan on Zepbound (Game Changer)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=mP9-wosOf1Q",
+      "level": 2,
+      "author": "The Betty Method"
+    },
+    {
+      "title": "ChatGPT Fitness Coach Prompt (Workout + Diet Plan That Actually Fits You)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=D9k11aRYV18",
+      "level": 2,
+      "author": "Tech Tip Daily"
+    },
+    {
+      "title": "How To Use ChatGPT To Create A Workout Plan",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FeCPla8crzA",
+      "level": 2,
+      "author": "Whatever Helps"
+    },
+    {
+      "title": "Can ChatGPT Create An Effective Workout Plan?",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=FH4y4dSIriA",
+      "level": 2,
+      "author": "Jon Klipstein"
+    },
+    {
+      "title": "CascAid",
+      "type": "Repo",
+      "url": "https://github.com/stevejwhite/cascaid",
+      "level": 2,
+      "author": "stevejwhite"
+    },
+    {
+      "title": "I Let ChatGPT Design My Workout Plan",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=Cb2u0OpRfVk",
+      "level": 2,
+      "author": "Jayden Jones"
+    },
+    {
+      "title": "Advanced-Bioinformatics",
+      "type": "Repo",
+      "url": "https://github.com/talharaziq/Advanced-Bioinformatics",
+      "level": 2,
+      "author": "talharaziq"
+    },
+    {
+      "title": "ParkinSUM",
+      "type": "Repo",
+      "url": "https://github.com/albertzhzhou-droid/ParkinSUM",
+      "level": 2,
+      "author": "albertzhzhou-droid"
+    },
+    {
+      "title": "bfx-workshop",
+      "type": "Repo",
+      "url": "https://github.com/genome/bfx-workshop",
+      "level": 2,
+      "author": "genome"
+    },
+    {
+      "title": "We asked ChatGPT/AI To Create A Workout Plan! (According To ChatGPT/AI)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=r3Uu8pNo7SM",
+      "level": 2,
+      "author": "AccordingAI"
+    },
+    {
+      "title": "github",
+      "type": "Repo",
+      "url": "https://github.com/gege-circle/.github",
+      "level": 2,
+      "author": "gege-circle"
+    },
+    {
+      "title": "Why Your AI Workout Plan Isn't Working",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=zeOceSmsosI",
+      "level": 2,
+      "author": "Get Sculpted"
+    },
+    {
+      "title": "gatk",
+      "type": "Repo",
+      "url": "https://github.com/broadinstitute/gatk",
+      "level": 2,
+      "author": "broadinstitute"
+    },
+    {
+      "title": "Acara Plate",
+      "type": "Repo",
+      "url": "https://github.com/acara-app/plate",
+      "level": 2,
+      "author": "acara-app"
+    },
+    {
+      "title": "galaxy",
+      "type": "Repo",
+      "url": "https://github.com/galaxyproject/galaxy",
+      "level": 2,
+      "author": "galaxyproject"
+    },
+    {
+      "title": "Awesome Healthcare",
+      "type": "Repo",
+      "url": "https://github.com/kakoni/awesome-healthcare",
+      "level": 2,
+      "author": "kakoni"
+    },
+    {
+      "title": "HIS (ZainZhao)",
+      "type": "Repo",
+      "url": "https://github.com/ZainZhao/HIS",
+      "level": 2,
+      "author": "ZainZhao"
+    },
+    {
+      "title": "Prior-Authorization-Multi-Agent-Solution-Accelerator",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "omicverse",
+      "type": "Repo",
+      "url": "https://github.com/omicverse/omicverse",
+      "level": 2,
+      "author": "omicverse"
+    },
+    {
+      "title": "Open Wearables",
+      "type": "Repo",
+      "url": "https://github.com/the-momentum/open-wearables",
+      "level": 2,
+      "author": "the-momentum"
+    },
+    {
+      "title": "graphein",
+      "type": "Repo",
+      "url": "https://github.com/a-r-j/graphein",
+      "level": 2,
+      "author": "a-r-j"
+    },
+    {
+      "title": "mirobody",
+      "type": "Repo",
+      "url": "https://github.com/thetahealth/mirobody",
+      "level": 2,
+      "author": "thetahealth"
+    },
+    {
+      "title": "biopandas",
+      "type": "Repo",
+      "url": "https://github.com/BioPandas/biopandas",
+      "level": 2,
+      "author": "BioPandas"
+    },
+    {
+      "title": "HIS (TANGKUO)",
+      "type": "Repo",
+      "url": "https://github.com/TANGKUO/HIS",
+      "level": 2,
+      "author": "TANGKUO"
+    },
+    {
+      "title": "craftgrn",
+      "type": "Repo",
+      "url": "https://github.com/oncologylab/craftgrn",
+      "level": 2,
+      "author": "oncologylab"
+    },
+    {
+      "title": "fp-tools",
+      "type": "Repo",
+      "url": "https://github.com/oncologylab/fp-tools",
+      "level": 2,
+      "author": "oncologylab"
+    },
+    {
+      "title": "Cloud Medical System",
+      "type": "Repo",
+      "url": "https://github.com/Rain-Ricky/cloud",
+      "level": 2,
+      "author": "Rain-Ricky"
+    },
+    {
+      "title": "scikit-bio",
+      "type": "Repo",
+      "url": "https://github.com/scikit-bio/scikit-bio",
+      "level": 2,
+      "author": "scikit-bio"
+    },
+    {
+      "title": "MedTrinity",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/UCSC-VLAA/MedTrinity-25M",
+      "level": 2
+    },
+    {
+      "title": "ChiMed-VL",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/williamliu/ChiMed-VL",
+      "level": 2
+    },
+    {
+      "title": "Open-PMC-18M",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/vector-institute/open-pmc-18m",
+      "level": 2
+    },
+    {
+      "title": "GMAI-VL-5.5M",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/General-Medical-AI/GMAI-VL-5.5M",
+      "level": 2
+    },
+    {
+      "title": "OpenMedReason",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/neginb/OpenMedReason",
+      "level": 2
+    },
+    {
+      "title": "SoDiaoEditor",
+      "type": "Repo",
+      "url": "https://github.com/tlzzu/SoDiaoEditor",
+      "level": 2,
+      "author": "tlzzu"
+    },
+    {
+      "title": "PyChem-Pro",
+      "type": "Repo",
+      "url": "https://github.com/vijaymasand/PyChem-Pro",
+      "level": 2,
+      "author": "vijaymasand"
+    },
+    {
+      "title": "china-dictatroship-7",
+      "type": "Repo",
+      "url": "https://github.com/cirosantilli/china-dictatroship-7",
+      "level": 2,
+      "author": "cirosantilli"
+    },
+    {
+      "title": "Clinical Quality Language",
+      "type": "Repo",
+      "url": "https://github.com/cqframework/clinical_quality_language",
+      "level": 2,
+      "author": "cqframework"
+    },
+    {
+      "title": "mirobody-env",
+      "type": "Repo",
+      "url": "https://github.com/thetahealth/mirobody-env",
+      "level": 2,
+      "author": "thetahealth"
+    },
+    {
+      "title": "Health-Agent-Environment",
+      "type": "Repo",
+      "url": "https://github.com/thetahealth/Health-Agent-Environment",
+      "level": 2,
+      "author": "thetahealth"
+    },
+    {
+      "title": "SnapATAC2",
+      "type": "Repo",
+      "url": "https://github.com/scverse/SnapATAC2",
+      "level": 2,
+      "author": "scverse"
+    },
+    {
+      "title": "canvasXpress",
+      "type": "Repo",
+      "url": "https://github.com/neuhausi/canvasXpress",
+      "level": 2,
+      "author": "neuhausi"
+    },
+    {
+      "title": "jbrowse-components",
+      "type": "Repo",
+      "url": "https://github.com/GMOD/jbrowse-components",
+      "level": 2,
+      "author": "GMOD"
+    },
+    {
+      "title": "rosalind",
+      "type": "Repo",
+      "url": "https://github.com/logannye/rosalind",
+      "level": 2,
+      "author": "logannye"
+    },
+    {
+      "title": "MMedAgent",
+      "type": "Repo",
+      "url": "https://github.com/Wangyixinxin/MMedAgent",
+      "level": 2,
+      "author": "Wangyixinxin"
+    },
+    {
+      "title": "seismometer",
+      "type": "Repo",
+      "url": "https://github.com/epic-open-source/seismometer",
+      "level": 2,
+      "author": "epic-open-source"
+    },
+    {
+      "title": "cihna-dictattorshrip-8",
+      "type": "Repo",
+      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
+      "level": 2,
+      "author": "mRFWq7LwNPZjaVv5v6eo"
+    },
+    {
+      "title": "openoncology",
+      "type": "Repo",
+      "url": "https://github.com/immortal71/openoncology",
+      "level": 2,
+      "author": "immortal71"
+    },
+    {
+      "title": "viral-ngs",
+      "type": "Repo",
+      "url": "https://github.com/broadinstitute/viral-ngs",
+      "level": 2,
+      "author": "broadinstitute"
+    },
+    {
+      "title": "medmodellearning",
+      "type": "Repo",
+      "url": "https://github.com/Chacha-Bing/med_model_learning",
+      "level": 2,
+      "author": "Chacha-Bing"
+    },
+    {
+      "title": "Elicit AI Can Now Do Your Entire Systematic Review (In Minutes)",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=XmRideUs2ck",
+      "level": 3,
+      "author": "Andy Stapleton"
+    },
+    {
+      "title": "Medical Data for Machine Learning",
+      "type": "Repo",
+      "url": "https://github.com/beamandrew/medical-data",
+      "level": 3,
+      "author": "beamandrew"
+    },
+    {
+      "title": "ChatDoctor",
+      "type": "Repo",
+      "url": "https://github.com/Kent0n-Li/ChatDoctor",
+      "level": 3,
+      "author": "Kent0n-Li"
+    },
+    {
+      "title": "MMLU (medical subsets)",
+      "type": "Repo",
+      "url": "https://github.com/hendrycks/test",
+      "level": 3,
+      "author": "hendrycks"
+    },
+    {
+      "title": "Is This the End of Manual Systematic Reviews? AI Tested",
+      "type": "Video",
+      "url": "https://youtube.com/watch?v=CRIYKjTOJA8",
+      "level": 3,
+      "author": "Andy Stapleton"
+    },
+    {
+      "title": "BlueBERT benchmark suite",
+      "type": "Repo",
+      "url": "https://github.com/ncbi-nlp/BlueBERT",
+      "level": 3,
+      "author": "ncbi-nlp"
+    },
+    {
+      "title": "BigBio",
+      "type": "Repo",
+      "url": "https://github.com/bigscience-workshop/biomedical",
+      "level": 3,
+      "author": "bigscience-workshop"
+    },
+    {
+      "title": "Can Large Language Models Match the Conclusions of Systematic Reviews?",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.22787",
+      "level": 3,
+      "author": "Christopher Polzak, Alejandro Lozano, Min Woo Sun"
+    },
+    {
+      "title": "AMEGA-LLM",
+      "type": "Repo",
+      "url": "https://github.com/DATEXIS/AMEGA-benchmark",
+      "level": 3,
+      "author": "DATEXIS"
+    },
+    {
+      "title": "LLM for Healthcare (Ilm-healthcare) (thedatasense)",
+      "type": "Repo",
+      "url": "https://github.com/thedatasense/llm-healthcare",
+      "level": 3,
+      "author": "thedatasense"
+    },
+    {
+      "title": "BioAgent",
+      "type": "Repo",
+      "url": "https://github.com/Nigmat-future/bioagent",
+      "level": 3,
+      "author": "Nigmat-future"
+    },
+    {
+      "title": "PubMedQA",
+      "type": "Repo",
+      "url": "https://github.com/pubmedqa/pubmedqa",
+      "level": 3,
+      "author": "pubmedqa"
+    },
+    {
+      "title": "MedQA (USMLE)",
+      "type": "Repo",
+      "url": "https://github.com/jind11/MedQA",
+      "level": 3,
+      "author": "jind11"
+    },
+    {
+      "title": "Awesome-Medical-Healthcare-Dataset-For-LLM",
+      "type": "Repo",
+      "url": "https://github.com/onejune2018/Awesome-Medical-Healthcare-Dataset-For-LLM",
+      "level": 3,
+      "author": "onejune2018"
+    },
+    {
+      "title": "ChemProt",
+      "type": "Repo",
+      "url": "https://github.com/ncbi-nlp/BLUE_Benchmark",
+      "level": 3,
+      "author": "ncbi-nlp"
+    },
+    {
+      "title": "MedXpertQA",
+      "type": "Repo",
+      "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+      "level": 3,
+      "author": "TsinghuaC3I"
+    },
+    {
+      "title": "vdjdb-db",
+      "type": "Repo",
+      "url": "https://github.com/antigenomics/vdjdb-db",
+      "level": 3,
+      "author": "antigenomics"
+    },
+    {
+      "title": "GEOquery",
+      "type": "Repo",
+      "url": "https://github.com/seandavi/GEOquery",
+      "level": 3,
+      "author": "seandavi"
+    },
+    {
+      "title": "MedChatZH",
+      "type": "Repo",
+      "url": "https://github.com/tyang816/MedChatZH",
+      "level": 3,
+      "author": "tyang816"
+    },
+    {
+      "title": "AIAgents4Pharma",
+      "type": "Repo",
+      "url": "https://github.com/VirtualPatientEngine/AIAgents4Pharma",
+      "level": 3,
+      "author": "VirtualPatientEngine"
+    },
+    {
+      "title": "MedAgentBoard",
+      "type": "Repo",
+      "url": "https://github.com/yhzhu99/MedAgentBoard",
+      "level": 3,
+      "author": "yhzhu99"
+    },
+    {
+      "title": "HealthFlow",
+      "type": "Repo",
+      "url": "https://github.com/yhzhu99/HealthFlow",
+      "level": 3,
+      "author": "yhzhu99"
+    },
+    {
+      "title": "bmlibrarian",
+      "type": "Repo",
+      "url": "https://github.com/hherb/bmlibrarian",
+      "level": 3,
+      "author": "hherb"
+    },
+    {
+      "title": "clin-evidence",
+      "type": "Repo",
+      "url": "https://github.com/Hilary-Henshaw/clin-evidence",
+      "level": 3,
+      "author": "Hilary-Henshaw"
+    },
+    {
+      "title": "MedSigLIP",
+      "type": "Docs",
+      "url": "https://developers.google.com/health-ai-developer-foundations/medsiglip",
+      "level": 4
+    },
+    {
+      "title": "TxGemma",
+      "type": "Docs",
+      "url": "https://developers.google.com/health-ai-developer-foundations/txgemma/model-card",
+      "level": 4
+    },
+    {
+      "title": "MedRAX (ICML 2025)",
+      "type": "Repo",
+      "url": "https://github.com/bowang-lab/MedRAX",
+      "level": 4,
+      "author": "bowang-lab"
+    },
+    {
+      "title": "funNLP",
+      "type": "Repo",
+      "url": "https://github.com/fighting41love/funNLP",
+      "level": 4,
+      "author": "fighting41love"
+    },
+    {
+      "title": "OpenMed (2025-2026)",
+      "type": "Repo",
+      "url": "https://github.com/maziyarpanahi/openmed",
+      "level": 4,
+      "author": "maziyarpanahi"
+    },
+    {
+      "title": "LLaVA-Med: Data",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/LLaVA-Med/tree/main/data",
+      "level": 4,
+      "author": "microsoft"
+    },
+    {
+      "title": "DeepLearning.AI Drug Discovery",
+      "type": "Article",
+      "url": "https://deeplearning.ai",
+      "level": 4
+    },
+    {
+      "title": "AlphaGenome",
+      "type": "Repo",
+      "url": "https://github.com/google-deepmind/alphagenome_research",
+      "level": 4,
+      "author": "google-deepmind"
+    },
+    {
+      "title": "MedLLMsPracticalGuide",
+      "type": "Repo",
+      "url": "https://github.com/AI-in-Health/MedLLMsPracticalGuide",
+      "level": 4,
+      "author": "AI-in-Health"
+    },
+    {
+      "title": "MediPhi",
+      "type": "Repo",
+      "url": "https://huggingface.co/collections/microsoft/mediphi",
+      "level": 4
+    },
+    {
+      "title": "dicom-server",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/dicom-server",
+      "level": 4,
+      "author": "microsoft"
+    },
+    {
+      "title": "MedVLThinker",
+      "type": "Repo",
+      "url": "https://huggingface.co/collections/UCSC-VLAA/medvlthinker",
+      "level": 4
+    },
+    {
+      "title": "Viewers",
+      "type": "Repo",
+      "url": "https://github.com/OHIF/Viewers",
+      "level": 4,
+      "author": "OHIF"
+    },
+    {
+      "title": "OpenHealth",
+      "type": "Repo",
+      "url": "https://github.com/OpenHealthForAll/open-health",
+      "level": 4,
+      "author": "OpenHealthForAll"
+    },
+    {
+      "title": "Doctor Dignity",
+      "type": "Repo",
+      "url": "https://github.com/llSourcell/Doctor-Dignity",
+      "level": 4,
+      "author": "llSourcell"
+    },
+    {
+      "title": "ZJU-AI-course",
+      "type": "Course",
+      "url": "https://github.com/sakurarain1213/ZJU-AI-course",
+      "level": 4,
+      "author": "sakurarain1213"
+    },
+    {
+      "title": "china-dictatorship",
+      "type": "Repo",
+      "url": "https://github.com/cirosantilli/china-dictatorship",
+      "level": 4,
+      "author": "cirosantilli"
+    },
+    {
+      "title": "MedPsy",
+      "type": "Article",
+      "url": "https://huggingface.co/blog/qvac/medpsy",
+      "level": 4
+    },
+    {
+      "title": "backup",
+      "type": "Repo",
+      "url": "https://github.com/FreedomIntelligence/Medical_NLP/tree/master/backup",
+      "level": 4,
+      "author": "FreedomIntelligence"
+    },
+    {
+      "title": "TorchIO",
+      "type": "Repo",
+      "url": "https://github.com/TorchIO-project/torchio",
+      "level": 4,
+      "author": "TorchIO-project"
+    },
+    {
+      "title": "RoseTTAFold",
+      "type": "Repo",
+      "url": "https://github.com/RosettaCommons/RoseTTAFold",
+      "level": 4,
+      "author": "RosettaCommons"
+    },
+    {
+      "title": "MediTron",
+      "type": "Repo",
+      "url": "https://github.com/epfLLM/meditron",
+      "level": 4,
+      "author": "epfLLM"
+    },
+    {
+      "title": "MediX-R1: Open Ended Medical Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.23363",
+      "level": 4,
+      "author": "Sahal Shaji Mullappilly, Mohammed Irfan Kurpath, Jaseel Muhammad"
+    },
+    {
+      "title": "MedGemma",
+      "type": "Repo",
+      "url": "https://github.com/Google-Health/medgemma",
+      "level": 4,
+      "author": "Google-Health"
+    },
+    {
+      "title": "HealthGPT",
+      "type": "Repo",
+      "url": "https://github.com/DCDmllm/HealthGPT",
+      "level": 4,
+      "author": "DCDmllm"
+    },
+    {
+      "title": "HuatuoGPT-o1",
+      "type": "Repo",
+      "url": "https://github.com/FreedomIntelligence/HuatuoGPT-o1",
+      "level": 4,
+      "author": "FreedomIntelligence"
+    },
+    {
+      "title": "MedReason: Eliciting Factual Medical Reasoning Steps in LLMs via Knowledge Graphs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.00993",
+      "level": 4,
+      "author": "Juncheng Wu, Wenlong Deng, Xingxuan Li"
+    },
+    {
+      "title": "MING",
+      "type": "Repo",
+      "url": "https://github.com/MediaBrain-SJTU/MING",
+      "level": 4,
+      "author": "MediaBrain-SJTU"
+    },
+    {
+      "title": "PMC-LLaMA",
+      "type": "Repo",
+      "url": "https://github.com/allenai/s2orc",
+      "level": 4,
+      "author": "allenai"
+    },
+    {
+      "title": "Hulu-Med",
+      "type": "Repo",
+      "url": "https://github.com/ZJUI-AI4H/Hulu-Med",
+      "level": 4,
+      "author": "ZJUI-AI4H"
+    },
+    {
+      "title": "MONAI Label",
+      "type": "Repo",
+      "url": "https://github.com/Project-MONAI/MONAILabel",
+      "level": 4,
+      "author": "Project-MONAI"
+    },
+    {
+      "title": "MITK",
+      "type": "Repo",
+      "url": "https://github.com/MITK/MITK",
+      "level": 4,
+      "author": "MITK"
+    },
+    {
+      "title": "invesalius3",
+      "type": "Repo",
+      "url": "https://github.com/invesalius/invesalius3",
+      "level": 4,
+      "author": "invesalius"
+    },
+    {
+      "title": "PyHealth",
+      "type": "Repo",
+      "url": "https://github.com/sunlabuiuc/PyHealth",
+      "level": 4,
+      "author": "sunlabuiuc"
+    },
+    {
+      "title": "MedSpaCy",
+      "type": "Repo",
+      "url": "https://github.com/medspacy/medspacy",
+      "level": 4,
+      "author": "medspacy"
+    },
+    {
+      "title": "brainchop",
+      "type": "Repo",
+      "url": "https://github.com/neuroneural/brainchop",
+      "level": 4,
+      "author": "neuroneural"
+    },
+    {
+      "title": "ai-research-publications",
+      "type": "Repo",
+      "url": "https://github.com/aaryansamanta/ai-research-publications",
+      "level": 4,
+      "author": "aaryansamanta"
+    },
+    {
+      "title": "TIA Toolbox",
+      "type": "Repo",
+      "url": "https://github.com/TissueImageAnalytics/tiatoolbox",
+      "level": 4,
+      "author": "TissueImageAnalytics"
+    },
+    {
+      "title": "MedAlpaca",
+      "type": "Repo",
+      "url": "https://github.com/kbressem/medAlpaca",
+      "level": 4,
+      "author": "kbressem"
+    },
+    {
+      "title": "cyber-doctor",
+      "type": "Repo",
+      "url": "https://github.com/ZeroTang05/cyber-doctor",
+      "level": 4,
+      "author": "ZeroTang05"
+    },
+    {
+      "title": "cornerstone3D",
+      "type": "Repo",
+      "url": "https://github.com/cornerstonejs/cornerstone3D",
+      "level": 4,
+      "author": "cornerstonejs"
+    },
+    {
+      "title": "Multi-Agent-Medical-Assistant",
+      "type": "Repo",
+      "url": "https://github.com/souvikmajumder26/Multi-Agent-Medical-Assistant",
+      "level": 4,
+      "author": "souvikmajumder26"
+    },
+    {
+      "title": "A set of common support code for medical imaging, surgical navigation, and related purposes",
+      "type": "Repo",
+      "url": "https://github.com/commontk/CTK",
+      "level": 4,
+      "author": "commontk"
+    },
+    {
+      "title": "HuatuoGPT-II",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/FreedomIntelligence/HuatuoGPT2-SFT-GPT4-140K",
+      "level": 4
+    },
+    {
+      "title": "MedReason",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/UCSC-VLAA/MedReason",
+      "level": 4
+    },
+    {
+      "title": "ReasonMed",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/YuSun-AI/ReasonMed",
+      "level": 4
+    },
+    {
+      "title": "AI Medical Dataset",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/ruslanmv/ai-medical-dataset",
+      "level": 4
+    },
+    {
+      "title": "ChestAgentBench",
+      "type": "Paper",
+      "url": "https://huggingface.co/datasets/wanglab/chest-agent-bench",
+      "level": 4
+    },
+    {
+      "title": "BiomedGPT",
+      "type": "Repo",
+      "url": "https://github.com/taokz/BiomedGPT",
+      "level": 4,
+      "author": "taokz"
+    },
+    {
+      "title": "CMLM-ZhongJing",
+      "type": "Repo",
+      "url": "https://github.com/pariskang/CMLM-ZhongJing",
+      "level": 4,
+      "author": "pariskang"
+    },
+    {
+      "title": "HuatuoGPT",
+      "type": "Repo",
+      "url": "https://github.com/FreedomIntelligence/HuatuoGPT",
+      "level": 4,
+      "author": "FreedomIntelligence"
+    },
+    {
+      "title": "Project-Imaging-X: Project imaging x dataset survey",
+      "type": "Repo",
+      "url": "https://github.com/uni-medical/Project-Imaging-X/blob/main/project-imaging-x_dataset-survey.pdf",
+      "level": 4,
+      "author": "uni-medical"
+    },
+    {
+      "title": "Proteina-Complexa",
+      "type": "Repo",
+      "url": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa",
+      "level": 4,
+      "author": "NVIDIA-BioNeMo"
+    },
+    {
+      "title": "Med-Flamingo: a Multimodal Medical Few-shot Learner",
+      "type": "Repo",
+      "url": "https://github.com/snap-stanford/med-flamingo",
+      "level": 4,
+      "author": "snap-stanford"
+    },
+    {
+      "title": "HuatuoGPT-II",
+      "type": "Repo",
+      "url": "https://github.com/FreedomIntelligence/HuatuoGPT-II",
+      "level": 4,
+      "author": "FreedomIntelligence"
+    },
+    {
+      "title": "HuatuoGPT-Vision",
+      "type": "Repo",
+      "url": "https://github.com/FreedomIntelligence/HuatuoGPT-Vision",
+      "level": 4,
+      "author": "FreedomIntelligence"
+    },
+    {
+      "title": "Awesome-Medical-Large-Language-Models",
+      "type": "Repo",
+      "url": "https://github.com/burglarhobbit/Awesome-Medical-Large-Language-Models",
+      "level": 4,
+      "author": "burglarhobbit"
+    },
+    {
+      "title": "cirosantilli",
+      "type": "Repo",
+      "url": "https://github.com/cirosantilli/cirosantilli",
+      "level": 4,
+      "author": "cirosantilli"
+    },
+    {
+      "title": "Chemformer",
+      "type": "Repo",
+      "url": "https://github.com/MolecularAI/Chemformer",
+      "level": 4,
+      "author": "MolecularAI"
+    },
+    {
+      "title": "MedReason",
+      "type": "Repo",
+      "url": "https://github.com/UCSC-VLAA/MedReason",
+      "level": 4,
+      "author": "UCSC-VLAA"
+    },
+    {
+      "title": "MMedLM 2",
+      "type": "Repo",
+      "url": "https://github.com/MAGIC-AI4Med/MMedLM",
+      "level": 4,
+      "author": "MAGIC-AI4Med"
+    },
+    {
+      "title": "dicomviewer",
+      "type": "Repo",
+      "url": "https://github.com/ayselafsar/dicomviewer",
+      "level": 4,
+      "author": "ayselafsar"
+    },
+    {
+      "title": "Awesome-AI4DigitalPathology",
+      "type": "Repo",
+      "url": "https://github.com/lingxitong/Awesome-AI4DigitalPathology",
+      "level": 4,
+      "author": "lingxitong"
+    },
+    {
+      "title": "DicomVisionClient",
+      "type": "Repo",
+      "url": "https://github.com/l5769389/DicomVisionClient",
+      "level": 4,
+      "author": "l5769389"
+    },
+    {
+      "title": "Awesome Machine Learning in Biomedical Healthcare Imaging",
+      "type": "Repo",
+      "url": "https://github.com/XindiWu/Awesome-Machine-Learning-in-Biomedical-Healthcare-Imaging",
+      "level": 4,
+      "author": "XindiWu"
+    },
+    {
+      "title": "Stanford Medicine",
+      "type": "Article",
+      "url": "https://stanford.cloud-cme.com/default.aspx",
+      "level": 2
+    },
+    {
+      "title": "Youper",
+      "type": "Article",
+      "url": "https://youper.ai",
+      "level": 2
+    },
+    {
+      "title": "EmoBay",
+      "type": "Article",
+      "url": "https://emobay.org",
+      "level": 2
+    },
+    {
+      "title": "Wysa",
+      "type": "Article",
+      "url": "https://wysa.io",
+      "level": 2
+    },
+    {
+      "title": "HL7 FHIR",
+      "type": "Article",
+      "url": "https://hl7.org/fhir",
+      "level": 2
+    },
+    {
+      "title": "OMOP CDM",
+      "type": "Article",
+      "url": "https://ohdsi.github.io/CommonDataModel",
+      "level": 2
+    },
+    {
+      "title": "Eeg (paperswithcode.com)",
+      "type": "Article",
+      "url": "https://paperswithcode.com/area/medical/eeg",
+      "level": 2
+    },
+    {
+      "title": "Medical Image Generation",
+      "type": "Article",
+      "url": "https://paperswithcode.com/area/medical/medical-image-generation",
+      "level": 2
+    },
+    {
+      "title": "Electromyography (EMG)",
+      "type": "Article",
+      "url": "https://paperswithcode.com/task/electromyography-emg",
+      "level": 2
+    },
+    {
+      "title": "Computational Phenotyping",
+      "type": "Article",
+      "url": "https://paperswithcode.com/task/computational-phenotyping",
+      "level": 2
+    },
+    {
+      "title": "Seizure prediction",
+      "type": "Article",
+      "url": "https://paperswithcode.com/task/seizure-prediction",
+      "level": 2
+    },
+    {
+      "title": "Surgical Gesture Recognition",
+      "type": "Article",
+      "url": "https://paperswithcode.com/task/surgical-gesture-recognition",
+      "level": 2
+    },
+    {
+      "title": "Systematic Review Toolbox",
+      "type": "Article",
+      "url": "https://systematicreviewtools.com",
+      "level": 3
+    },
+    {
+      "title": "MedAgentBench",
+      "type": "Paper",
+      "url": "https://stanfordmlgroup.github.io/projects/medagentbench",
+      "level": 3
+    },
+    {
+      "title": "Stanford BMDS 215",
+      "type": "Course",
+      "url": "https://bulletin.stanford.edu/courses/2122201",
+      "level": 4
+    },
+    {
+      "title": "MedGemma-1.5",
+      "type": "Article",
+      "url": "https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr",
+      "level": 4
+    },
+    {
+      "title": "MedReason Challenge 2026",
+      "type": "Article",
+      "url": "https://medreason26.github.io",
+      "level": 4
+    },
+    {
+      "title": "Boltz-2: Passaro et al. (2025). Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+      "type": "Article",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699",
+      "level": 4
+    },
+    {
+      "title": "ClinicalTrials.gov",
+      "type": "Article",
+      "url": "https://clinicaltrials.gov",
+      "level": 4
+    },
+    {
+      "title": "Stanford MedHELM⁠",
+      "type": "Article",
+      "url": "https://crfm.stanford.edu/helm/medhelm/latest",
+      "level": 4
+    },
+    {
+      "title": "TAC ADR Extraction",
+      "type": "Article",
+      "url": "https://tac.nist.gov",
+      "level": 4
+    },
+    {
+      "title": "ICD-10/11",
+      "type": "Article",
+      "url": "https://icd.who.int",
+      "level": 4
+    },
+    {
+      "title": "RxNorm",
+      "type": "Article",
+      "url": "https://nlm.nih.gov/research/umls/rxnorm",
+      "level": 4
+    },
+    {
+      "title": "UMLS",
+      "type": "Article",
+      "url": "https://nlm.nih.gov/research/umls",
+      "level": 4
+    },
+    {
+      "title": "Text-only：",
+      "type": "Article",
+      "url": "https://medbench.opencompass.org.cn/home",
+      "level": 4
+    },
+    {
+      "title": "BioASQ Challenge",
+      "type": "Article",
+      "url": "https://bioasq.org/participate/challenges",
+      "level": 4
+    },
+    {
+      "title": "SNOMED CT",
+      "type": "Article",
+      "url": "https://snomed.org",
+      "level": 4
+    },
+    {
+      "title": "How To Build & Deploy Full Stack AI Fitness App Using React JS & Strapi (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S9bCbCRyzCo",
+      "author": "GreatStack"
+    },
+    {
+      "title": "How I Built a Fitness App in MINUTES with AI (Step-by-step tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cDrJ7t_NuuI",
+      "author": "Neeraj Mathrani"
+    },
+    {
+      "title": "DataFit - Developing Data & Physical Activity Literacy - Data Education in Schools",
+      "type": "Course",
+      "url": "https://dataschools.education/resource/datafit-developing-data-physical-activity-literacy/",
+      "author": "Data Education in Schools",
+      "level": 2
+    },
+    {
+      "title": "Fitness Trackers Assignment - Dr. Mike Murphy",
+      "type": "Course",
+      "url": "https://ww2.coastal.edu/mmurphy2/courses/sp24/csci435/fitness/index.html",
+      "author": "Coastal Carolina University",
+      "level": 2
+    },
+    {
+      "title": "Google Data Analytics Capstone: Bellabeat Fitness Tracker Analysis | Ossian Hempel",
+      "type": "Article",
+      "url": "https://www.ossianhempel.com/posts/google-analytics-capstone",
+      "author": "Ossian Hempel",
+      "level": 2
+    },
+    {
+      "title": "Steps",
+      "type": "Course",
+      "url": "https://oxwearables.github.io/RMLHDS/steps",
+      "author": "OxWearables, University of Oxford",
+      "level": 3
+    },
+    {
+      "title": "Digital Habits Checkup | Project Zero",
+      "type": "Course",
+      "url": "https://pz.harvard.edu/resources/digital-habits-checkup",
+      "author": "Harvard Project Zero",
+      "level": 2
+    },
+    {
+      "title": "nazihkalo/Apple-Health-Data-Analysis: Analyzing data from Apple Health App in python",
+      "type": "Repo",
+      "url": "https://github.com/nazihkalo/Apple-Health-Data-Analysis",
+      "author": "Nazih Kalo",
+      "level": 2
+    },
+    {
+      "title": "tuchandra/sleep-analysis: A Python project to analyze my Fitbit sleep data.",
+      "type": "Repo",
+      "url": "https://github.com/tuchandra/sleep-analysis",
+      "author": "T. Chandra",
+      "level": 2
+    },
+    {
+      "title": "evans-njau/fitness-tracker",
+      "type": "Repo",
+      "url": "https://github.com/evans-njau/fitness-tracker",
+      "author": "Evans Njau",
+      "level": 2
+    },
+    {
+      "title": "Prac3 Data Analytics",
+      "type": "Course",
+      "url": "https://oxwearables.github.io/wearable-teaching/prac3-data-analytics",
+      "author": "OxWearables, University of Oxford",
+      "level": 2
+    },
+    {
+      "title": "ivailop7/Health-Data-Analysis: Personal Health Data Analysis in Jupyter Notebook",
+      "type": "Repo",
+      "url": "https://github.com/ivailop7/Health-Data-Analysis",
+      "author": "Ivaylo Pavlov",
+      "level": 2
+    },
+    {
+      "title": "Enhancing the Readability of Online Patient Education Materials Using Large Language Models: Cross-Sectional Study - PMC",
+      "type": "Paper",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177420/",
+      "author": "Will et al.",
+      "level": 3
+    },
+    {
+      "title": "Sleep: Its Health Benefits, How Much You Need, and Strategies to Get More - Extension Store",
+      "type": "Article",
+      "url": "https://extension-store.montana.edu/montguides/sleep-its-health-benefits-how-much-you-need-and-strategies-to-get-more",
+      "author": "Montana State University Extension",
+      "level": 1
+    },
+    {
+      "title": "Digital Health | GDSH Teens",
+      "type": "Course",
+      "url": "https://www.gdsh.org/education/teens/topics/digital-health",
+      "author": "GDSH",
+      "level": 1
+    },
+    {
+      "title": "Mobile Health App Developers: FTC Best Practices | Federal Trade Commission",
+      "type": "Docs",
+      "url": "https://www.ftc.gov/business-guidance/resources/mobile-health-app-developers-ftc-best-practices",
+      "author": "Federal Trade Commission",
+      "level": 2
+    },
+    {
+      "title": "Artificial intelligence (AI) and your care :: Hampshire and Isle of Wight Healthcare NHS Foundation Trust",
+      "type": "Article",
+      "url": "https://hiowhealthcare.nhs.uk/your-care-and-information/artificial-intelligence-ai-and-your-care",
+      "author": "Hampshire and Isle of Wight Healthcare NHS Foundation Trust",
+      "level": 1
+    },
+    {
+      "title": "Wearable devices and your privacy - Office of the Privacy Commissioner of Canada",
+      "type": "Docs",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/technology/mobile-and-digital-devices/digital-devices/02_05_d_73_wd/",
+      "author": "Office of the Privacy Commissioner of Canada",
+      "level": 1
+    },
+    {
+      "title": "Section 2 Involve Your Audience in the Design Process - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/involve-your-audience-design-process",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    },
+    {
+      "title": "Section 4.3 Write in plain language - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/create-actionable-content/write-plain-language",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    },
+    {
+      "title": "Section 2.1 Recruit people with a range of perspectives, experiences, skills, and abilities — including people with limited health literacy skills - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/involve-your-audience-design-process/recruit-people-range-perspectives-experiences-skills-and-abilities-including-people-limited-health-literacy-skills",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    },
+    {
+      "title": "Section 3.6 Make sure your site is accessible to people with disabilities. - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/ensure-accessibility/make-sure-your-site-accessible-people-disabilities",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    },
+    {
+      "title": "Section 4.8 Ensure forms are user-friendly - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/create-actionable-content/ensure-forms-are-user-friendly",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    },
+    {
+      "title": "Section 2.8 Test on mobile - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/involve-your-audience-design-process/test-mobile",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    }
+  ]
+}

@@ -1,0 +1,2520 @@
+{
+  "skill": "AI Marketing, SEO & Content Growth",
+  "resources": [
+    {
+      "title": "How to Build Your First Shopify App: A Beginner’s Guide",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-your-first-shopify-app-a-beginners-guide/",
+      "level": 1
+    },
+    {
+      "title": "Easy Steps To Building Your Dream Online Store Using Woocommerce | Beginner-friendly Ecommerce Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zE9BiBebFMI",
+      "level": 1
+    },
+    {
+      "title": "Shopify Tutorial For Beginners 2026 - Set up Your Store in 10 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fQZntbd5QGI",
+      "level": 1
+    },
+    {
+      "title": "The OFFICIAL Shopify Tutorial For Beginners (Part 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RWI59fC7Z48",
+      "level": 1
+    },
+    {
+      "title": "Build an E-Commerce Web App with Paystack, NextJS, Supabase",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/build-an-e-commerce-web-app-with-paystack-nextjs-supabase/",
+      "level": 1
+    },
+    {
+      "title": "eCommerce Website Tutorial - Online Store with WooComerce and WordPress",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kF0UBL1eHeQ",
+      "level": 1
+    },
+    {
+      "title": "Shopify Tutorial For Beginners 2025 - COMPLETE GUIDE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T2tagxLhlv4",
+      "level": 1
+    },
+    {
+      "title": "The Complete Shopify Dropshipping Course 2026 (FOR BEGINNERS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JXzzzYOrkEY",
+      "level": 1
+    },
+    {
+      "title": "How to Actually Start Shopify Dropshipping (FOR BEGINNERS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YImqGsOPqU8",
+      "level": 1
+    },
+    {
+      "title": "The OFFICIAL Shopify Tutorial For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=roM3wlSqk1c",
+      "level": 1
+    },
+    {
+      "title": "Shopify Tutorial for Beginners (2026) | Build Your Online Store Step-by-Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UKs338dQzbY",
+      "level": 1
+    },
+    {
+      "title": "How to Build an AJAX Cart Drawer in Shopify (the 2026 Way)",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/shopify-ajax-cart-drawer/",
+      "level": 1
+    },
+    {
+      "title": "How to Use Claude to Build and Run a Shopify Store",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ih5RapM8XKw",
+      "level": 1
+    },
+    {
+      "title": "The COMPLETE Shopify Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_1caEZ7t3UY",
+      "level": 1
+    },
+    {
+      "title": "What's new in Grok Bot 0:00 Bot's very own email 1:14 Better X! 1:48 Connect Shopify 2:20 More color 2:45 Email drafts 3:22 Bot's computer 4:30 Template search 4:48 PR previews and routine right-click",
+      "type": "X",
+      "url": "https://x.com/mattyp/status/2110009541760839701",
+      "level": 1
+    },
+    {
+      "title": "Getting started with Shopify Point of Sale",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+      "level": 1
+    },
+    {
+      "title": "Getting started with Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/getting-started",
+      "level": 1
+    },
+    {
+      "title": "Shopify Payments",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/payments/shopify-payments",
+      "level": 1
+    },
+    {
+      "title": "Setting up marketing in Shopify",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing",
+      "level": 1
+    },
+    {
+      "title": "Shopify Knowledge Base",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/knowledge-base",
+      "level": 1
+    },
+    {
+      "title": "Shopify Analytics discrepancies",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/reports-and-analytics/discrepancies",
+      "level": 1
+    },
+    {
+      "title": "Hardware for Shopify POS",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/sell-in-person/hardware",
+      "level": 1
+    },
+    {
+      "title": "Retail markets in Shopify POS",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/sell-in-person/markets",
+      "level": 1
+    },
+    {
+      "title": "Using QuickBooks Desktop with Shopify POS",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/sell-in-person/quickbooks",
+      "level": 1
+    },
+    {
+      "title": "Selling in person with Shopify POS",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos",
+      "level": 1
+    },
+    {
+      "title": "Shopify admin",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-admin",
+      "level": 1
+    },
+    {
+      "title": "Activity logs in the Shopify admin",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-admin/activity-logs",
+      "level": 1
+    },
+    {
+      "title": "Productivity tools for your Shopify admin",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-admin/productivity-tools",
+      "level": 1
+    },
+    {
+      "title": "Scanning barcodes in the Shopify admin",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-admin/scanning-barcodes",
+      "level": 1
+    },
+    {
+      "title": "Navigating the Shopify admin",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-admin/shopify-admin-overview",
+      "level": 1
+    },
+    {
+      "title": "Shopify app",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-admin/shopify-app",
+      "level": 1
+    },
+    {
+      "title": "Shopify Home page",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-admin/shopify-home",
+      "level": 1
+    },
+    {
+      "title": "Supported browsers for accessing Shopify",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-admin/supported-browsers",
+      "level": 1
+    },
+    {
+      "title": "Accessing detailed data in your Shopify admin using JSON",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-admin/using-json",
+      "level": 1
+    },
+    {
+      "title": "Shopify Catalog",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-catalog",
+      "level": 1
+    },
+    {
+      "title": "Developing extensions for Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/develop",
+      "level": 1
+    },
+    {
+      "title": "Managing workflows in Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/manage",
+      "level": 1
+    },
+    {
+      "title": "Contacting Shopify Support",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/your-account/contact-shopify-support",
+      "level": 1
+    },
+    {
+      "title": "Logging in to a Shopify account",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/your-account/logging-in",
+      "level": 1
+    },
+    {
+      "title": "Managing Shopify account details",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/your-account/manage-account",
+      "level": 1
+    },
+    {
+      "title": "Managing Shopify billing",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/your-account/manage-billing",
+      "level": 1
+    },
+    {
+      "title": "Resolving unauthorized use of an email address on Shopify",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/your-account/resolving-unauth-use-of-email",
+      "level": 1
+    },
+    {
+      "title": "Working with Shopify Partners",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/your-account/working_with_Shopify_Partners",
+      "level": 1
+    },
+    {
+      "title": "How to Change Shopify Store Name: A Step-by-Step Guide",
+      "type": "Article",
+      "url": "https://www.coursera.org/articles/how-to-change-shopify-store-name",
+      "level": 1
+    },
+    {
+      "title": "Privacy and security",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/privacy-and-security",
+      "level": 1
+    },
+    {
+      "title": "Account security",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/privacy-and-security/account-security",
+      "level": 1
+    },
+    {
+      "title": "Privacy",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/privacy-and-security/privacy",
+      "level": 1
+    },
+    {
+      "title": "Products",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products",
+      "level": 1
+    },
+    {
+      "title": "Adding and updating products",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/add-update-products",
+      "level": 1
+    },
+    {
+      "title": "Product bundles",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/bundles",
+      "level": 1
+    },
+    {
+      "title": "Collections",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/collections",
+      "level": 1
+    },
+    {
+      "title": "Product details",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/details",
+      "level": 1
+    },
+    {
+      "title": "Creating and selling gift cards",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/gift-card-products",
+      "level": 1
+    },
+    {
+      "title": "Managing vendor information",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/managing-vendor-info",
+      "level": 1
+    },
+    {
+      "title": "Adding product disclosures",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/product-disclosures",
+      "level": 1
+    },
+    {
+      "title": "Variants",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/variants",
+      "level": 1
+    },
+    {
+      "title": "Developing a marketing plan",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/developing-a-marketing-plan",
+      "level": 1
+    },
+    {
+      "title": "Managing brand assets",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/managing-brand-assets",
+      "level": 1
+    },
+    {
+      "title": "Pixels and customer events",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/pixels",
+      "level": 1
+    },
+    {
+      "title": "Sales events and promotions",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/sales",
+      "level": 1
+    },
+    {
+      "title": "Store backups and duplication",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-admin/duplicate-store",
+      "level": 1
+    },
+    {
+      "title": "Your account",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/your-account",
+      "level": 1
+    },
+    {
+      "title": "Managing stores and organizations",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores",
+      "level": 1
+    },
+    {
+      "title": "Managing users and permissions",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/your-account/users",
+      "level": 1
+    },
+    {
+      "title": "Shopify Tutorial for Beginners 2026 - Full Store Setup Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uorQJ_ucDhg",
+      "level": 1
+    },
+    {
+      "title": "Shopify Tutorial for Beginners in 2026 - Complete Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YtbaxJFb9zE",
+      "level": 1
+    },
+    {
+      "title": "Complete WooCommerce Tutorial For Beginners | eCommerce Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KWuc4vITAVY",
+      "level": 1
+    },
+    {
+      "title": "Shopify Tutorial for Beginners 2026 - Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nJMqRgKkkBg",
+      "level": 1
+    },
+    {
+      "title": "Shopify Tutorial For Beginners 2026: The EASY Way To Set Up Your Store FAST",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6XiiBbIjG04",
+      "level": 1
+    },
+    {
+      "title": "Shopify Tutorial for Beginners 2026 (Setup Your Store In Minutes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fO7bb5Dfukk",
+      "level": 1
+    },
+    {
+      "title": "WooCommerce Tutorial for Beginners 2025 | WordPress eCommerce Website using WooCommerce",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UpPt6zFs71o",
+      "level": 1
+    },
+    {
+      "title": "How To Make A Pink Luxury Shopify Website | Step By Step Shopify Tutorial For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZOL-WQ8ctyY",
+      "level": 1
+    },
+    {
+      "title": "The Ultimate Beginner's Guide to Shopify",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wQGabloRalM",
+      "level": 1
+    },
+    {
+      "title": "Shopify Tutorial for Beginners | Full Website Setup & Design (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YmVBbW3e9Q8",
+      "level": 1
+    },
+    {
+      "title": "How To Use WooCommerce | WordPress eCommerce Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UL1k8jG_f28",
+      "level": 1
+    },
+    {
+      "title": "🛒NEW WooCommerce Tutorial For Beginners 2026 🛒",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dmlTRU-eyJs",
+      "level": 1
+    },
+    {
+      "title": "Complete WooCommerce Settings Tutorial For Beginners - WordPress Series",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BehfMfNjiz8",
+      "level": 1
+    },
+    {
+      "title": "The OFFICIAL Shopify Tutorial For Beginners (Part 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ohn-47s9GsA",
+      "level": 1
+    },
+    {
+      "title": "I Tried AI Dropshipping For 7 Days, Here's How You Can Copy Me",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xfOT2elC2Ok",
+      "level": 1
+    },
+    {
+      "title": "Dropshipping 101: A Comprehensive Beginners Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MaTs6NNNP88",
+      "level": 1
+    },
+    {
+      "title": "Beginners Complete Dropshipping Tutorial for 2025 (11+ Hour Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vo6aDcnPzCU",
+      "level": 1
+    },
+    {
+      "title": "Amazon FBA For Beginners 2025 (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=thyEWVHbTdc",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide To Dropshipping In 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fp1nFLBdXs8",
+      "level": 1
+    },
+    {
+      "title": "The Only Print On Demand Guide You Need in 2027 (With AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9tKeNT-k4kk",
+      "level": 1
+    },
+    {
+      "title": "How to Make Money Selling Digital Downloads on Etsy- Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k-PFjSYmfOw",
+      "level": 1
+    },
+    {
+      "title": "How to Sell On Amazon FBA in 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KCOieD4cFpE",
+      "level": 1
+    },
+    {
+      "title": "Digital products",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/digital-service-product",
+      "level": 1
+    },
+    {
+      "title": "How to sell on Amazon for beginners (step-by-step tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uY1zkQ2y4yE",
+      "level": 1
+    },
+    {
+      "title": "How to Create Viral Product Videos Using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jIh-fFX6J7k",
+      "level": 1
+    },
+    {
+      "title": "How To Sell On TikTok Shop (Account Setup & Video Strategy) | How To Make Your First $10k",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gzP82i4-c2c",
+      "level": 1
+    },
+    {
+      "title": "Product Photo + Midjourney AI Art (part 1/3)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fQG5wVTE-DE",
+      "level": 1
+    },
+    {
+      "title": "Amazon Product Listing Optimization Secrets (2026 Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=23GkGmURzlU",
+      "level": 1
+    },
+    {
+      "title": "How to Optimize Your Etsy Listings for More Sales",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DMy2-bjMRHY",
+      "level": 1
+    },
+    {
+      "title": "Indian Dropshipping Masterclass for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v9KwNO8naWU",
+      "level": 1
+    },
+    {
+      "title": "Digital product taxes",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/tax-on-digital-products",
+      "level": 1
+    },
+    {
+      "title": "Dropshipping",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/dropshipping",
+      "level": 1
+    },
+    {
+      "title": "I Tried Selling Digital Products for 90 Days",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6NE2Shwr9gk",
+      "level": 1
+    },
+    {
+      "title": "The UGLY Truth About Dropshipping That No Guru Will Tell You",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UZaxRAyV1fI",
+      "level": 1
+    },
+    {
+      "title": "Dropshipping Kurs 30+ Stunden | Schritt für Schritt Anleitung",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iEq6RwzDf_4",
+      "level": 1
+    },
+    {
+      "title": "How to Start an Etsy Shop Selling Digital Products in 2027 💻 ULTIMATE BEGINNER'S STEP-BY-STEP GUIDE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YuPOYBXC44c",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide To Dropshipping In 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_KmXbRiJVyg",
+      "level": 1
+    },
+    {
+      "title": "How to Sell Digital Products Online (The Beginner’s Blueprint)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0plVE1LRxYo",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide To AI Dropshipping (5+ Hour FREE Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DNdBJ5tgyjI",
+      "level": 1
+    },
+    {
+      "title": "How to Start Dropshipping in 2026 (Full Beginner Guide – USA & Worldwide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ifhJOleYru8",
+      "level": 1
+    },
+    {
+      "title": "FREE Amazon FBA Course | 12 Hour FULL Step by Step Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LegZUuOVZ9Y",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide To Amazon FBA In 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bbr7lGNXr_w",
+      "level": 1
+    },
+    {
+      "title": "How to Start Amazon FBA in 2027 (Step-by-Step for Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6iif5Y1Rlg0",
+      "level": 1
+    },
+    {
+      "title": "How to Create and Sell Canva Templates on Etsy (Full Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mmqZdKKEm4s",
+      "level": 1
+    },
+    {
+      "title": "HOW TO CREATE AND SELL ETSY DIGITAL PRODUCTS (How to sell digital products on Etsy for beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TEjAUMCr1rI",
+      "level": 1
+    },
+    {
+      "title": "Amazon FBA For Beginners 2026 (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0NSUxOGujLg",
+      "level": 1
+    },
+    {
+      "title": "Dropshipping in India for Beginners: Full Free Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GNFAgPD23pU",
+      "level": 1
+    },
+    {
+      "title": "How To Start Dropshipping With $0 (For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bpxNL18GVEg",
+      "level": 1
+    },
+    {
+      "title": "Easiest Way To Start AI Dropshipping In 2027 (FOR BEGINNERS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fImRoihJLNc",
+      "level": 1
+    },
+    {
+      "title": "Complete Dropshipping Tutorial For Beginners 2025 (Step By Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zEm83UMx2yY",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide To AI Organic Dropshipping (FREE Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=16zDtO9WmrE",
+      "level": 1
+    },
+    {
+      "title": "The ONLY Way to Start Dropshipping in 2027 (For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OlDS58i5_ps",
+      "level": 1
+    },
+    {
+      "title": "How To Start Amazon FBA In 2026 (Step-By-Step For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aDBvZIM8nkM",
+      "level": 1
+    },
+    {
+      "title": "Etsy Digital Products Masterclass 2026 | Create & Sell Templates, Ebooks & More on Etsy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MWOF05TAk2k",
+      "level": 1
+    },
+    {
+      "title": "How to Set Up an Amazon Seller Account in 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LF_GVl20ljg",
+      "level": 1
+    },
+    {
+      "title": "how to sell digital products on etsy (full masterclass)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RAn7R954Xhc",
+      "level": 1
+    },
+    {
+      "title": "Dropshipping മലയാളം FULL COURSE FREE (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sNbYMcJJa60",
+      "level": 1
+    },
+    {
+      "title": "How to Start Your Dropshipping Business with Dropify?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qIn9HFq89GI",
+      "level": 1
+    },
+    {
+      "title": "How To Start Ai Dropshipping In 2027 (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ORwbhQn9mS4",
+      "level": 1
+    },
+    {
+      "title": "How to Start Selling on Etsy in 2026 & ACTUALLY Make SALES",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hkXGCxaoSyk",
+      "level": 1
+    },
+    {
+      "title": "How to Start Amazon Selling with JUST $100",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FVbEctL1Xdc",
+      "level": 1
+    },
+    {
+      "title": "How to Start an Etsy Shop Selling Digital Products (FULL TUTORIAL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KXLYOWlqb78",
+      "level": 1
+    },
+    {
+      "title": "How To Optimize An Amazon PPC Campaign",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SKWsJiYkb_k",
+      "level": 1
+    },
+    {
+      "title": "Amazon FBA for Beginners: Your First Month (Complete 2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7mwPFYlHnjI",
+      "level": 1
+    },
+    {
+      "title": "I Tried Amazon FBA for 6 Months - The Honest Results",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vM2lRASP0YI",
+      "level": 1
+    },
+    {
+      "title": "how i turn product images into (animated) video ads using AI.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wrkw9HjOP4w",
+      "level": 1
+    },
+    {
+      "title": "My First Month Selling Digital Downloads on Etsy | How I Got a Sale on Day One! My Exact Strategy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-y_7fnTLnow",
+      "level": 1
+    },
+    {
+      "title": "I Studied 100+ Etsy Shops to CRACK the Algorithm",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wwfcJDM1bj0",
+      "level": 1
+    },
+    {
+      "title": "What is Amazon FBA? How Amazon FBA Works in 6 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7T3Szw1zqgE",
+      "level": 1
+    },
+    {
+      "title": "7 ai digital products that make $7K to $890K",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sdIxBrfyt1I",
+      "level": 1
+    },
+    {
+      "title": "how i make product images come to life using AI.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ersGnXTr8f0",
+      "level": 1
+    },
+    {
+      "title": "how to make your first digital product with canva that sells 💸 (step-by-step tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UMZGC3TkUtE",
+      "level": 1
+    },
+    {
+      "title": "How to Set Up an Etsy Store for Your Digital Products: Step By Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fBP1wREzPGc",
+      "level": 1
+    },
+    {
+      "title": "How to sell Digital Products on Etsy (Beginner's Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sjb-7JR0X5Q",
+      "level": 1
+    },
+    {
+      "title": "Amazon Selling 101: How to Use Seller Central Like a Pro!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ERoZKTAh0DI",
+      "level": 1
+    },
+    {
+      "title": "Amazon FBA for Beginners: Your First 30 Days Step by Step (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3Lh3Zl3qJ50",
+      "level": 1
+    },
+    {
+      "title": "What is Amazon FBA and How Does It Work ❓ Amazon FBA for Beginners 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RRoXAb4gO2k",
+      "level": 1
+    },
+    {
+      "title": "Amazon FBA 2026 Beginner’s Guide... (Step-By-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1M9escXYpsE",
+      "level": 1
+    },
+    {
+      "title": "Beginner's Guide to Dropshipping in 2027 (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IUY_OG-X_Rw",
+      "level": 1
+    },
+    {
+      "title": "Amazon FBA Wholesale for Beginners: The Easiest Way to Start in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2XgxGima2Xs",
+      "level": 1
+    },
+    {
+      "title": "How to Create Digital Files Using AI for Etsy | Step By Step | Etsy Course Class no 7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PoOSi4G6w0c",
+      "level": 1
+    },
+    {
+      "title": "How to automate Advanced AI Product Photography for Free (N8N Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_S4DTZfH5_o",
+      "level": 1
+    },
+    {
+      "title": "How to List Your First Product on Amazon Seller Central 2027 (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2ax7c2pCaRA",
+      "level": 1
+    },
+    {
+      "title": "How To List A Product On Amazon Seller Central In 2026 (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r7k-_gFqMOg",
+      "level": 1
+    },
+    {
+      "title": "How to Make Product Videos With AI (No Camera Needed)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SWSW7mw-mFM",
+      "level": 1
+    },
+    {
+      "title": "How To Make Realistic AI Images That Look Real!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sBdPt5H3cSs",
+      "level": 1
+    },
+    {
+      "title": "How to Use AI Product Photography for Online Stores (2027) - Photoroom Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zf2doK4ZGb4",
+      "level": 1
+    },
+    {
+      "title": "How to Optimize Your Amazon Product Listing and Rank #1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7PGFLHYWzHY",
+      "level": 1
+    },
+    {
+      "title": "How to create product Video Ads with AI (Full Guide 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dGrRmIn_zzM",
+      "level": 1
+    },
+    {
+      "title": "How to Create Stunning Product Images for Your Ecommerce Store Using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qDwgNnPLboM",
+      "level": 1
+    },
+    {
+      "title": "Etsy SEO Tutorial 2026: Build a Listing That Ranks, Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uictal5eX-o",
+      "level": 1
+    },
+    {
+      "title": "Master Amazon SEO: Boost Sales with Expert Listing Optimization (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M8oR3bR5dns",
+      "level": 1
+    },
+    {
+      "title": "Make Money by Writing Product Descriptions Using ChatGPT | AI Guide for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SZAeW12gl2Y",
+      "level": 1
+    },
+    {
+      "title": "How to Optimize Your Etsy Listings for More Views & Sales (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w0xLLJAaB6Y",
+      "level": 1
+    },
+    {
+      "title": "Amazon Listing Optimization 2026: Rank Higher & Sell More (Complete Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bwb5oWCcfUY",
+      "level": 1
+    },
+    {
+      "title": "How I Used Chat GPT to Write Good Product Descriptions That SELL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AMfglJYE5AY",
+      "level": 1
+    },
+    {
+      "title": "1 Minute Etsy Product Description Generator - INSANE ChatGPT AI Tool!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=esvaxsr2Sh0",
+      "level": 1
+    },
+    {
+      "title": "Use AI to Write BETTER FASTER Product Descriptions, Titles, Social Posts and MORE w/ ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AfAiE77xOoU",
+      "level": 1
+    },
+    {
+      "title": "Generate Stunning Product Photos with Runway AI (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l-rkDKWItsc",
+      "level": 1
+    },
+    {
+      "title": "HOW TO WRITE PRODUCT DESCRIPTIONS USING AI | Chat GPT For Small Businesses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=38cvG-aImOw",
+      "level": 1
+    },
+    {
+      "title": "Turn Customer Reviews into Product Descriptions with Chat GPT AI | Screencast Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eDPkZvb-GCc",
+      "level": 1
+    },
+    {
+      "title": "Can AI Write Product Descriptions? | How to Use AI in Ecommerce",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O8-XWiz8tpA",
+      "level": 1
+    },
+    {
+      "title": "How to Automate AI-Based Product Description Writing in WooCommerce",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GYNA6ZaR_L4",
+      "level": 1
+    },
+    {
+      "title": "Amazon Rufus Optimization: How to Build a Listing That AI Recommends",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=evHbhu9dPm0",
+      "level": 1
+    },
+    {
+      "title": "How to Write WooCommerce Product Descriptions in Bulk with AI (Claude + WPVibe)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lc0SO3kKFGI",
+      "level": 1
+    },
+    {
+      "title": "How to use Listing Optimization AI Software I Tutorial Video | Software For Amazon Sellers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L46x4un48co",
+      "level": 1
+    },
+    {
+      "title": "How to Write Product Descriptions With AI That Actually Sell",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sMCxOWa27oE",
+      "level": 1
+    },
+    {
+      "title": "Searching and filtering the product list",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/searching-filtering",
+      "level": 1
+    },
+    {
+      "title": "Improving search engine optimization (SEO)",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/seo",
+      "level": 1
+    },
+    {
+      "title": "Google Products",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/data-types/products",
+      "level": 1
+    },
+    {
+      "title": "Additional payment methods",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/payments/additional-payment-methods",
+      "level": 1
+    },
+    {
+      "title": "Shop Cash",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/payments/shop-cash",
+      "level": 1
+    },
+    {
+      "title": "Taxes",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes",
+      "level": 1
+    },
+    {
+      "title": "How To Get Started On TikTok Shop (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ph-8CozzZl0",
+      "level": 1
+    },
+    {
+      "title": "How to Setup a TikTok Shop: The ULTIMATE Tutorial (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bSROs7LeOWg",
+      "level": 1
+    },
+    {
+      "title": "How To Sell On TikTok Shop In 10 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O39Eec76XZ8",
+      "level": 1
+    },
+    {
+      "title": "WooCommerce Tutorial: Building a Realistic WooCommerce Site with Domain, Email Marketing & Launch 🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tqQ6vIHPfZs",
+      "level": 1
+    },
+    {
+      "title": "Make Agency-Quality Product Ads With AI | Kling 3.0",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aN8hD4c_mdI",
+      "level": 1
+    },
+    {
+      "title": "I Made $5,000 in 3 Days Using AI Ads (Here’s Exactly How)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=25M4FpOBvHg",
+      "level": 1
+    },
+    {
+      "title": "Creating Premium Product Ads with AI (Step-by-step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=esAfAQV7p9I",
+      "level": 1
+    },
+    {
+      "title": "Beginner's Guide to Email Deliverability in 2026 (Ecommerce Email Marketing)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xKfScRoMtz8",
+      "level": 1
+    },
+    {
+      "title": "Email Marketing Guide for Ecommerce Brands | FULL COURSE (2027)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l-LSvW9SSys",
+      "level": 1
+    },
+    {
+      "title": "EU taxes",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/eu",
+      "level": 1
+    },
+    {
+      "title": "General tax set-up steps",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/general-steps",
+      "level": 1
+    },
+    {
+      "title": "Including taxes in product prices",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/include-exclude-taxes",
+      "level": 1
+    },
+    {
+      "title": "Taxes in Japan",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/japan",
+      "level": 1
+    },
+    {
+      "title": "Manual tax settings",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/manual-tax-settings",
+      "level": 1
+    },
+    {
+      "title": "Basic Tax",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/registration",
+      "level": 1
+    },
+    {
+      "title": "Shipping tax",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/shipping-tax",
+      "level": 1
+    },
+    {
+      "title": "Tax apps",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/tax-apps",
+      "level": 1
+    },
+    {
+      "title": "How tax collection affects displayed prices",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/tax-collection-impact-on-pricing",
+      "level": 1
+    },
+    {
+      "title": "TSE compliance in Germany with the TSE (KassenSichV) app",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/tse-app",
+      "level": 1
+    },
+    {
+      "title": "UK taxes",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/uk",
+      "level": 1
+    },
+    {
+      "title": "US taxes",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/us",
+      "level": 1
+    },
+    {
+      "title": "RANK HIGHER on Etsy - No Tools Needed - How To Do Etsy SEO - SEO Simplified",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QDoqZaYQ17E",
+      "level": 1
+    },
+    {
+      "title": "How to Make Money on TikTok Shop (EASIER THAN EVER!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iMgD5LDiK9A",
+      "level": 1
+    },
+    {
+      "title": "How To Become a SELLER on TikTok (TIKTOK SHOP New Requirements with DTI Permit and COR BIR Tax 2024)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zHWXzPxEAP4",
+      "level": 1
+    },
+    {
+      "title": "Full Tiktok Shop Course 2025 | Tiktok Shop Management UK and USA Complete Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UVBsI1f_Ong",
+      "level": 1
+    },
+    {
+      "title": "SEO Cheat Sheet for Facebook, Yelp, Pinterest, Etsy, and Google [Infographics]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/seo-cheat-sheet-ecommerce",
+      "level": 1
+    },
+    {
+      "title": "Diving Deep Into Technical SEO for Ecommerce (My Takeaways)",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/technical-seo-ecommerce",
+      "level": 1
+    },
+    {
+      "title": "2025's FULL Beginner's Guide to TikTok Shop Affiliate [New Algorithm Changes]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oXDFPigXAqQ",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide to TikTok Shop Seller in 2026 (Free Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5_3MeGpz_4Y",
+      "level": 1
+    },
+    {
+      "title": "Full TikTok Shop Affiliate Course for Beginners (100% FREE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HdT2FU1hZbY",
+      "level": 1
+    },
+    {
+      "title": "Beginner Guide To Etsy SEO In 2025 ($16,419 Per Month)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZWlA1LFOxDQ",
+      "level": 1
+    },
+    {
+      "title": "Beginners Guide to TikTok Shop Affiliate in 2027 (FULL GUIDE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FIsikH83-c8",
+      "level": 1
+    },
+    {
+      "title": "Beginner’s Guide to TikTok Shop Affiliate in 2026 (Full Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S4Hm1ZtTDfI",
+      "level": 1
+    },
+    {
+      "title": "How to start a TikTok Shop Brand (Full Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7ulSwVJQ1PQ",
+      "level": 1
+    },
+    {
+      "title": "How To Sell On TikTok Shop For Beginners (2026 Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wLuuesGRhuM",
+      "level": 1
+    },
+    {
+      "title": "How to Sell on TikTok Shop in 2026 (Complete Beginner Setup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K4VhuEUN-mE",
+      "level": 1
+    },
+    {
+      "title": "TikTok Shop Affiliate Course (Easiest way to make 10k a month)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fx75-rqsNmc",
+      "level": 1
+    },
+    {
+      "title": "How To ACTUALLY Make Money With TikTok Shop Affiliate In 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jr9vEp1veh8",
+      "level": 1
+    },
+    {
+      "title": "ETSY SEO 2025 🚀 en 15 minutos | Estrategias de SEO que funciona | Etsy SEO Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3OyImdyGe0c",
+      "level": 1
+    },
+    {
+      "title": "Complete Guide to Start Selling on TikTok Shop in 2024?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xn2nQ6mwUss",
+      "level": 1
+    },
+    {
+      "title": "How to Make TikTok Ads With AI (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vpZRulyZe0s",
+      "level": 1
+    },
+    {
+      "title": "How To Do Etsy SEO In 10 Minutes: The 2026 Edition",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UTz9ItIorBc",
+      "level": 1
+    },
+    {
+      "title": "Exactly How To Make Money On Tiktok Shop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AoDXCBwmMYA",
+      "level": 1
+    },
+    {
+      "title": "How I Became a Top Seller WITHOUT using ads |Etsy SEO Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vnw0pHX-jvw",
+      "level": 1
+    },
+    {
+      "title": "Complete Etsy SEO Tutorial for 2027 using eRank 🎯",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aemn9Abfijs",
+      "level": 1
+    },
+    {
+      "title": "2027's FULL Guide to TikTok Shop Affiliate [MUST WATCH]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tbYc86NE31M",
+      "level": 1
+    },
+    {
+      "title": "2026 Etsy SEO Guide - Full Strategy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7YjW-kmnZhU",
+      "level": 1
+    },
+    {
+      "title": "A Complete Guide To Etsy SEO (Rank HIGHER)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UsXeHcB5KNs",
+      "level": 1
+    },
+    {
+      "title": "How to Rank Higher on Etsy and Show Up in Search Results (Etsy SEO Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZBAg-Tez1Dk",
+      "level": 1
+    },
+    {
+      "title": "How Flow Digital scaled a brand's orders with Zapier and AI",
+      "type": "Article",
+      "url": "https://zapier.com/blog/flow-digital-scaled-ecommerce-brand-orders-with-ai-automation/",
+      "level": 1
+    },
+    {
+      "title": "The Only Etsy SEO Strategy You Need to Get Found in 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PvWZqtNX_mk",
+      "level": 1
+    },
+    {
+      "title": "Seedance 2.0 + CLAUDE = Product Ads Made in Seconds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nP2cWRmc51U",
+      "level": 1
+    },
+    {
+      "title": "Is KLING 3.0 Actually Good for Product Ads?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=57p18lLpNEg",
+      "level": 1
+    },
+    {
+      "title": "Etsy SEO Secrets for 2027: 5 Algorithm Tricks Most Sellers Miss",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SO2aF2NQV9w",
+      "level": 1
+    },
+    {
+      "title": "Etsy SEO in 10 Minutes (No Paid Tools Needed!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RZ4LY5wKIXM",
+      "level": 1
+    },
+    {
+      "title": "How I Rank on Page 1 of Etsy Search Results FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fMaQPrMNRow",
+      "level": 1
+    },
+    {
+      "title": "Why Your Etsy SEO is Wrong (And How To Fix It)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vs3Ylz23MR4",
+      "level": 1
+    },
+    {
+      "title": "Etsy SEO in 2026: How to Rank on Page 1 (No Gatekeeping)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EBEZQu2jHJY",
+      "level": 1
+    },
+    {
+      "title": "Create a Low-Code Ecommerce App with Stripe, Postgres, & REST API Backend",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/create-a-low-code-ecommerce-app-with-stripe-postgres-rest-api-backend/",
+      "level": 1
+    },
+    {
+      "title": "Claude Fable 5 Built This $10,000 Email In Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vAvDkpvpCS0",
+      "level": 1
+    },
+    {
+      "title": "Omnisend vs Klaviyo: Which is the Best Email Marketing Platform for your online store in 2025?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6smo7SGOqjY",
+      "level": 1
+    },
+    {
+      "title": "Klaviyo vs Omnisend : Which is Right Choice for Email -marketing platform for E-commerce?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tkbgbQjZczI",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT Ads for eCommerce: August 2026 Update",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DrGlCtbCYOg",
+      "level": 1
+    },
+    {
+      "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+      "level": 1
+    },
+    {
+      "title": "The Best AI Tools for Ecommerce & How They",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/ai-tools-for-ecommerce",
+      "level": 1
+    },
+    {
+      "title": "PayPal Express Checkout",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/payments/paypal",
+      "level": 1
+    },
+    {
+      "title": "Collecting additional fees at checkout",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/taxes/additional-fees",
+      "level": 1
+    },
+    {
+      "title": "Automating marketing with Autopilot",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/autopilot",
+      "level": 1
+    },
+    {
+      "title": "Optimizing products for AI platforms",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-catalog/optimizing-products",
+      "level": 1
+    },
+    {
+      "title": "How to Build a Testing Framework for E-Commerce Checkout and Payments",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-testing-framework-for-e-commerce-checkout-and-payments/",
+      "level": 1
+    },
+    {
+      "title": "How to Choose the Right Marketing Automation Platform for Your Ecommerce Business [Checklist]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/marketing-automation-ecommerce",
+      "level": 1
+    },
+    {
+      "title": "Building an AI-Powered E-commerce Chat Assistant with MongoDB",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/building-an-ai-powered-e-commerce-chat-assistant-with-mongodb/",
+      "level": 1
+    },
+    {
+      "title": "SpaceXAI’s Haggle Bot is a “gamechanger” for saving money on procurement. SpaceXAI has made its in-house AI procurement specialist available as an importable template in the Grok Bot Marketplace. What",
+      "type": "X",
+      "url": "https://x.com/cb_doge/status/2096001083349016787",
+      "level": 1
+    },
+    {
+      "title": "7 Game-Changing ChatGPT Agents That 99% of People Don't Know About",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=USRfRv34HmQ",
+      "level": 1
+    },
+    {
+      "title": "8 Insane ChatGPT Work Use Cases! (automate anything)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fuYbUWjxig4",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT Work: 10 AI Agents to Automate Your Work Right Now",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JWdvTUZoN0s",
+      "level": 1
+    },
+    {
+      "title": "Claude Code Website Conversion Rate Optimization (20% Conversions, $1.2M Case Study)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ru7fWKD4cyw",
+      "level": 1
+    },
+    {
+      "title": "ChatGPT Just Added Shopping - How to Make AI Recommend YOUR Products",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QSbZk04fRig",
+      "level": 1
+    },
+    {
+      "title": "How eCommerce automation benefits your business | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/automate-ecommerce-business/",
+      "level": 1
+    },
+    {
+      "title": "'Easy automation': How Zapier helped this Spanish eCommerce company scale | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/materialesdefabrica-ecommerce-automation/",
+      "level": 1
+    },
+    {
+      "title": "AI in eCommerce: 6 ways businesses are using it | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/ai-ecommerce/",
+      "level": 1
+    },
+    {
+      "title": "How eCommerce businesses can automate the last mile | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/how-to-use-automation-in-the-last-mile-for-ecommerce/",
+      "level": 1
+    },
+    {
+      "title": "How to Automate Your Business Strategy with Python and APIs",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/how-to-automate-e-commerce-operations-with-python/",
+      "level": 1
+    },
+    {
+      "title": "Put Your Product EXACTLY Where You Want with AI | Weavy & Nano Banana",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z3XDAX-ZTTo",
+      "level": 1
+    },
+    {
+      "title": "eCommerce CRO Masterclass 2026: The Full System",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HEsIfihl1E0",
+      "level": 1
+    },
+    {
+      "title": "Opencart",
+      "type": "Repo",
+      "url": "https://github.com/opencart/opencart",
+      "level": 1
+    },
+    {
+      "title": "Phoenix Cart",
+      "type": "Repo",
+      "url": "https://github.com/CE-PhoenixCart/PhoenixCart",
+      "level": 1
+    },
+    {
+      "title": "Meta Ad Library Creative Teardown",
+      "type": "Docs",
+      "url": "https://www.facebook.com/ads/library/",
+      "level": 1
+    },
+    {
+      "title": "Project: 10-hook creative test batch",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/business/creativecenter/",
+      "level": 1
+    },
+    {
+      "title": "Hiver",
+      "type": "Tool",
+      "url": "https://hiverhq.com/",
+      "level": 1
+    },
+    {
+      "title": "Mailjet",
+      "type": "Tool",
+      "url": "https://www.mailjet.com/",
+      "level": 1
+    },
+    {
+      "title": "Google AdWords",
+      "type": "Tool",
+      "url": "https://adwords.google.com/",
+      "level": 1
+    },
+    {
+      "title": "Adroll",
+      "type": "Tool",
+      "url": "https://www.adroll.com/",
+      "level": 1
+    },
+    {
+      "title": "Shippo",
+      "type": "Tool",
+      "url": "https://goshippo.com/",
+      "level": 1
+    },
+    {
+      "title": "ShipWorks",
+      "type": "Tool",
+      "url": "https://www.shipworks.com/",
+      "level": 1
+    },
+    {
+      "title": "Google URL Builder",
+      "type": "Article",
+      "url": "https://ga-dev-tools.appspot.com/campaign-url-builder/ref=ncikparsons.io",
+      "level": 1
+    },
+    {
+      "title": "Google Analytics",
+      "type": "Article",
+      "url": "https://www.google.com/analytics/",
+      "level": 1
+    },
+    {
+      "title": "Segment",
+      "type": "Tool",
+      "url": "https://segment.com/",
+      "level": 1
+    },
+    {
+      "title": "ConversionXL",
+      "type": "Article",
+      "url": "https://conversionxl.com/blog/",
+      "level": 1
+    },
+    {
+      "title": "Crowdfire",
+      "type": "Tool",
+      "url": "https://crowdfireapp.com/",
+      "level": 1
+    },
+    {
+      "title": "Big Cartel",
+      "type": "Tool",
+      "url": "https://bigcartel.com/",
+      "level": 1
+    },
+    {
+      "title": "3dcart",
+      "type": "Tool",
+      "url": "https://www.3dcart.com/",
+      "level": 1
+    },
+    {
+      "title": "Snipcart",
+      "type": "Tool",
+      "url": "https://snipcart.com/",
+      "level": 1
+    },
+    {
+      "title": "MobiCart",
+      "type": "Tool",
+      "url": "https://www.mobi-cart.com/",
+      "level": 1
+    },
+    {
+      "title": "Square Up",
+      "type": "Tool",
+      "url": "https://www.squareup.com/",
+      "level": 1
+    },
+    {
+      "title": "SumoMe",
+      "type": "Tool",
+      "url": "https://sumome.com/",
+      "level": 1
+    },
+    {
+      "title": "Heap Analytics",
+      "type": "Tool",
+      "url": "https://heapanalytics.com/",
+      "level": 1
+    },
+    {
+      "title": "Full Story",
+      "type": "Tool",
+      "url": "https://www.fullstory.com/",
+      "level": 1
+    },
+    {
+      "title": "LiveSession",
+      "type": "Tool",
+      "url": "https://livesession.io/",
+      "level": 1
+    },
+    {
+      "title": "Mixpanel",
+      "type": "Tool",
+      "url": "https://mixpanel.com/",
+      "level": 1
+    },
+    {
+      "title": "Bento",
+      "type": "Tool",
+      "url": "https://bentonow.com/",
+      "level": 1
+    },
+    {
+      "title": "OptimalUX",
+      "type": "Tool",
+      "url": "https://optimalux.com",
+      "level": 1
+    },
+    {
+      "title": "Helpscout",
+      "type": "Tool",
+      "url": "https://helpscout.net/",
+      "level": 1
+    },
+    {
+      "title": "Intercom",
+      "type": "Tool",
+      "url": "https://intercom.io/",
+      "level": 1
+    },
+    {
+      "title": "Live2Support",
+      "type": "Tool",
+      "url": "https://www.live2support.com/",
+      "level": 1
+    },
+    {
+      "title": "How to Find UNTAPPED Amazon KDP Keywords in Seconds Using AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fPnFZ3eoJGI",
+      "author": "Sean Dollwet"
+    },
+    {
+      "title": "The Complete SEO Keyword Research Masterclass for 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9CajZ7SJQ_w",
+      "author": "Nathan Gotch"
+    },
+    {
+      "title": "How I Automate SEO Keyword Research | Step-by-Step Guide | FREE CREDITS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fqu88mx_PSU",
+      "author": "Nico | AI Ranking"
+    },
+    {
+      "title": "Keyword Research for SEO in 2027 (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GuFZOxuH8yM",
+      "author": "Metics Media"
+    },
+    {
+      "title": "How To Do Pinterest Keyword Research - EASY Pinterest SEO for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o9zSRzP0vQQ",
+      "author": "Pin Generator"
+    },
+    {
+      "title": "How SEOs Actually Find Keywords in 2026 (What Reddit Gets Right and Wrong)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yIsli0iMQQs",
+      "author": "Edward Sturm"
+    },
+    {
+      "title": "How to Write SEO Content That Ranks #1 in Google",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2_ppjYbtJDs",
+      "author": "Ghulam Ali SEO"
+    },
+    {
+      "title": "How to Do SEO Keyword Research (2026 Update)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UFNjSrEc5Ko",
+      "author": "Nathan Gotch"
+    },
+    {
+      "title": "How to Do Keyword Research With Semrush in 2026 [Step By Step Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kKkgtmiGDdY",
+      "author": "DemandSage"
+    },
+    {
+      "title": "Keyword Research for SEO in 2026: Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VPDe8XL7Mh8",
+      "author": "Metics Media"
+    },
+    {
+      "title": "Keyword Research Tutorial For SEO - Rank New Website",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bFGPOM_FJig",
+      "author": "Rankknar"
+    },
+    {
+      "title": "How to do Keyword Research in Claude Code (Goodbye Semrush)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_DxP2qVulDM",
+      "author": "Ryan Doser"
+    },
+    {
+      "title": "Build Your Own SEO Keyword Research Tool with AI 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iDiUK29p15I",
+      "author": "Website Learners"
+    },
+    {
+      "title": "The Only SEO Keyword Research Tutorial You’ll Ever Need (For Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iTWwCuy_RGU",
+      "author": "Matt Kenyon"
+    },
+    {
+      "title": "Keyword Research for 2026: 3-Step Tutorial To Research Like A Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XfO6lmlxh0M",
+      "author": "Ahrefs Tutorials"
+    },
+    {
+      "title": "How To Do Amazon Keyword Research Using Helium 10 | FULL Tutorial!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LKZ1vHZEpiE",
+      "author": "Luca Davenport"
+    },
+    {
+      "title": "Google Ads Keyword Research With ChatGPT (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iWnOIafuF0g",
+      "author": "WsCube Tech"
+    },
+    {
+      "title": "Unfair Amazon Keyword Research with AI (2026 Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4OXoAPrwZ0Y",
+      "author": "Chris Rawlings"
+    },
+    {
+      "title": "How To Do SEO Keyword Research With Claude AI (Claude SEO in 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l9rfUShO2O8",
+      "author": "Its Annie"
+    },
+    {
+      "title": "Keyword Research Tutorial: Best Strategies to Rank #1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NadiT0HYt4Y",
+      "author": "Website Learners"
+    },
+    {
+      "title": "Complete AI SEO Course 2026 (Rank #1 on Google Using Claude & ChatGPT)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P-vPlQ7GmTw",
+      "author": "Nico | AI Ranking"
+    },
+    {
+      "title": "The Most Valuable SEO & AI SEO Tutorial You'll Ever Watch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z2aCQ5YKaTU",
+      "author": "Rob Hoffman"
+    },
+    {
+      "title": "How to Do SEO with AI in Minutes (Keyword Research, Blog Writing & SEO Audit) to Rank #1 on Google",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E7Oz3AFbV3E",
+      "author": "WsCube Tech"
+    },
+    {
+      "title": "Ubersuggest Tutorial for SEO Keyword Research | Beginner-Friendly Search Engine Optimization",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Urr5IRyd9Ss",
+      "author": "Mariah Magazine"
+    },
+    {
+      "title": "Keyword Research for Beginners: Find Keywords You Can Actually Rank For",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PcdRuAY7bSg",
+      "author": "WPSEOAI"
+    },
+    {
+      "title": "The Definitive Guide to Ubersuggest for SEO and Content Marketing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_ve9cmRaem0",
+      "author": "Neil Patel"
+    },
+    {
+      "title": "How to Do Google Ads Keyword Research (2025): A Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n-odKEkXEgM",
+      "author": "Ivan Mana"
+    },
+    {
+      "title": "Amazon Keyword Research Using Helium 10 | Advanced Ranking Method",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hKu7XfCct1k",
+      "author": "Crescent Kao"
+    },
+    {
+      "title": "Keyword Research Tutorial for Google and AI SEO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KjK5-L-wDVg",
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Keyword Research Tutorial 2020 - SPPC SEO Tutorial #4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7L3wgk99j3w",
+      "author": "Surfside PPC"
+    },
+    {
+      "title": "How to Do Keyword Research With Claude | Faster SEO Workflow | Easily 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ozRre1hawdY",
+      "author": "PMN Online"
+    },
+    {
+      "title": "Keyword Research Tutorial | Keyword Research For SEO 2026 | SEO Tutorial For Beginners | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RRPuWPtT7YY",
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Amazon PPC KEYWORD RESEARCH - Ultimate 2027 Step by Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YbYfHMxKBNQ",
+      "author": "Chris Rawlings"
+    },
+    {
+      "title": "How to Find SEO Keywords With AI in 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b20D6lJquG4",
+      "author": "Next IT | Business IT, AI & Cybersecurity Services"
+    },
+    {
+      "title": "Keyword Research Pt 1: How to Analyze Searcher Intent - 1.2. SEO Course by Ahrefs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zXPZ0L2cOw4",
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Keyword & Prompt Research for AI SEO (AEO) | 2.2. AEO Course by Ahrefs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b8PyeJOE--Y",
+      "author": "Ahrefs"
+    },
+    {
+      "title": "BEST Onpage SEO Tutorial - SEO Keyword Research for an AI World",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s87yMRQCRs0",
+      "author": "josh bachynski"
+    },
+    {
+      "title": "Keyword Research For SEO | What Is Keyword Research? | Keyword Research Tutorial 2020 | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i4ILEyG5nEU",
+      "author": "Simplilearn"
+    },
+    {
+      "title": "How to Use Keywords Everywhere Tutorial 2024 | Cheap Keyword Research for SEO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8dXlq5tzA9Y",
+      "author": "Moe Lueker"
+    },
+    {
+      "title": "SEO Keyword Research (2026) | How to do Keyword Research for SEO with Practical - Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xo7ZDcdXTbY",
+      "author": "WsCube Tech"
+    },
+    {
+      "title": "The Complete SEO Keyword Research Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nt7i_0pWu80",
+      "author": "Nathan Gotch"
+    },
+    {
+      "title": "SEO for Authors: How to Get Found on Amazon, Google & AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uVIPKEFZyEY",
+      "author": "Krista Brea - KDP Self Publishing"
+    },
+    {
+      "title": "How to Use Google Keyword Planner for SEO (It's FREE!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iTMZ3ldUOiA",
+      "author": "BKA Content"
+    },
+    {
+      "title": "A Complete Guide to AI SEO in 2026 (AEO, GEO, LLMO)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PmKPtCUZlCE",
+      "author": "Leveling Up with Eric Siu"
+    },
+    {
+      "title": "SEO in 2025: How I'd Learn it if I Were Starting Over",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_s2h7X-c2jE",
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Complete AI SEO Course for Beginners: Learn AEO in 86 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uza9GX0E2mw",
+      "author": "Ahrefs"
+    },
+    {
+      "title": "SEO vs AIO vs GEO vs AEO - What’s the Real Difference? (Terms Explained)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_gjfuJY4f8E",
+      "author": "Matt Diamante"
+    },
+    {
+      "title": "Build an AI Marketing Team with Antigravity | Ep. 1: Market Researcher",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2iN-wgJq_fE",
+      "author": "Viet Nguyen Hoang"
+    },
+    {
+      "title": "How to Finish Your SEO Lead Magnet Landing Page: FAQs, Testimonials & Publish",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xHugIZGKSxg",
+      "author": "Brand Veda"
+    },
+    {
+      "title": "Claude Skills: Build Your First AI Marketing Team in 16 Minutes (Claude Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X8afcX2s2Mo",
+      "author": "Grace Leung"
+    },
+    {
+      "title": "How Claude Code Ranked Me FIRST on Google (It's OVER for SEO Agencies)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gWNFna6fgS8",
+      "author": "Greg Isenberg"
+    },
+    {
+      "title": "How to Build Your AI SEO Agent and Rank #1 (in 16 Minutes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XiyPC1ud2Qg",
+      "author": "Distribb"
+    },
+    {
+      "title": "How I Do SEO With AI (SEO, AEO & GEO for 2027 for AI-Built Sites)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8C3bggde2xY",
+      "author": "Convology"
+    },
+    {
+      "title": "How I Use Claude Code for SEO to Rank #1 (in 10 minutes)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S3XcqumU2wQ",
+      "author": "Lloyd AEO Tips"
+    },
+    {
+      "title": "Digital Marketing with AI Full Course for Beginners in 4 HOURS - 2025 Updated [No Experience Needed]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kunkYTKFNtI",
+      "author": "WsCube Tech"
+    },
+    {
+      "title": "AI SEO Full Course | Master SEO, GEO & Learn to Rank #1 in AI Search",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UqGpC1bwGhc",
+      "author": "WsCube Tech"
+    },
+    {
+      "title": "Top SEO Experts Build Me an AI Search Strategy (GEO)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RwKKLnyXCig",
+      "author": "Ahrefs"
+    },
+    {
+      "title": "The ultimate guide to AEO: How to get ChatGPT to recommend your product | Ethan Smith (Graphite)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iT7kq-R3Gjc",
+      "author": "Lenny's Podcast"
+    },
+    {
+      "title": "AI-Assisted SEO Content Workflows: Scaling Quality Without AI Slop | SEO & AI Search #12 | GoAIRm",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mHvbyeMNhws",
+      "author": "GoAIRm"
+    },
+    {
+      "title": "How I Built a Claude Skill That Writes Perfect SEO Content (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ICnZ8DhfetE",
+      "author": "Nico | AI Ranking"
+    },
+    {
+      "title": "AI UGC Ads With Muse Video 2 (Full Masterclass) - Umar Tazkeer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cISV7YuiPq0",
+      "author": "Umar Tazkeer"
+    },
+    {
+      "title": "The Future of SEO: How to Dominate AI Search Results in 2027 | SEO in 2027 | #Podcast",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oSUJimaUsFU",
+      "author": "Neha Garg"
+    },
+    {
+      "title": "How to Build a Remarkable Brand in the Age of AI | Seth Godin",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zFHzTy7XLbM",
+      "author": "The Entrepreneur's Studio"
+    },
+    {
+      "title": "AI Marketing: How to Become a Top 1% Marketing Engineer with Open Source (Greg Isenberg)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IxM5LbhNCkg",
+      "author": "The AI Toolbox"
+    },
+    {
+      "title": "Learn 80% of SEO in 14 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EJj4CpzawPI",
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How To Use AI to Start, Build & Grow Your Small Business (20 AI Marketing Tools!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nkuPUJVzB_E",
+      "author": "HubSpot Marketing"
+    },
+    {
+      "title": "How to Dominate AI Search Results in 2026 (ChatGPT, AI Overviews & More)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bhTo8fDmr5I",
+      "author": "Surfer Academy"
+    },
+    {
+      "title": "Digital Marketing 101 (A Beginner’s Guide To Marketing)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h95cQkEWBx0",
+      "author": "Adam Erhart"
+    },
+    {
+      "title": "5 Proven Social Media Marketing Strategies to Grow ANY Business",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x60gG9zi0bI",
+      "author": "Adam Erhart"
+    },
+    {
+      "title": "How I Would Learn Digital Marketing (If I Could Start Over)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e8wJBq6vOAI",
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Keyword Research for Beginners: Find What People Search (Free SEO Tool + AI) | Organic Growth Ep 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZT1VPVJswDo",
+      "author": "Stoic Soft"
+    },
+    {
+      "title": "How to Write SEO Friendly Content using AI (Full Practical) | Rank #1 on Google",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j4kc8y60qgg",
+      "author": "WsCube Tech"
+    },
+    {
+      "title": "The Complete Guide to AI Search Optimization (SEO, AEO & GEO Explained)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nOk-kX8FndI",
+      "author": "Nico | AI Ranking"
+    },
+    {
+      "title": "How to Rank #1 in Google in 2026: The 3-Step SEO Playbook",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RyM81wyJS7c",
+      "author": "Surfer Academy"
+    },
+    {
+      "title": "Digital Marketing 101 (A Beginner’s Guide To Marketing In 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CBUF5V4iNgU",
+      "author": "Adam Erhart"
+    },
+    {
+      "title": "Claude Code: Build Your Full AI Marketing Team (Agents + Claude Skills)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yLXLHnD4fco",
+      "author": "Grace Leung"
+    },
+    {
+      "title": "Digital Marketing In 5 Minutes | What Is Digital Marketing? | Learn Digital Marketing | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bixR-KIJKYM",
+      "author": "Simplilearn"
+    },
+    {
+      "title": "How to Use ChatGPT for SEO | 16 Powerful AI Prompts to Rank on Google",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3aFj7LYTpvU",
+      "author": "Brand Veda"
+    },
+    {
+      "title": "7 Claude AI Hacks That Will Actually Save You Hours as a Content Creator (Beginner Friendly!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xEyQub_fDjg",
+      "author": "Modern Millie"
+    },
+    {
+      "title": "How to Sell SEO Services to Local Businesses (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XUJA20VhWvE",
+      "author": "Payton Clark Smith"
+    },
+    {
+      "title": "Arabic & English Website Development: RTL Design, hreflang & SEO | Dubai Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DoiVvtT6TOk",
+      "author": "Prism Digital Marketing Agency"
+    },
+    {
+      "title": "How to Use Grok AI Better than 99% of People",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TAirq97G7ow",
+      "author": "Parker Prompts"
+    },
+    {
+      "title": "Master Claude for Marketing in 72 Minutes (FULL COURSE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_8TUhqsgyXk",
+      "author": "Brock Mesarich | AI for Non Techies"
+    },
+    {
+      "title": "How to Win at AEO and SEO Using AI Agents in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1jQJlxZNsFY",
+      "author": "Leveling Up with Eric Siu"
+    },
+    {
+      "title": "AI SEO Complete Course 2027 | Rank #1 on Google & AI Search",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dbcdLLIOmeA",
+      "author": "WsCube Tech"
+    },
+    {
+      "title": "SEO for Beginners: How to Rank #1 on Google in 2027",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WYYFZ5D4rxU",
+      "author": "Semrush Insights"
+    },
+    {
+      "title": "How To Earn ₹1 CRORE Using AI - Step By Step COPY THIS ft. 150 CR Founder | Nitin Bajaj",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gtG79IlUGJ4",
+      "author": "Nitin Bajaj"
+    },
+    {
+      "title": "The Complete SEO & AI SEO Course for 2027 (Beginner To Advanced)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dyElyM_FYOk",
+      "author": "Sabri Suby"
+    },
+    {
+      "title": "How I Use Claude Skills For SEO To Rank #1 On Google (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ysME1hVcN58",
+      "author": "Nico | AI Ranking"
+    },
+    {
+      "title": "10 Gemini Prompts Every SEO Professional Must Try in 2026 | AI + SEO Tutorial | Shashank Sir",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lRbHhcjHNCc",
+      "author": "askshashanksir"
+    },
+    {
+      "title": "What is SEO and How Does it Work? | Types of SEO | Search Engine Optimization Full Information",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bLUkIgY8MTE",
+      "author": "WsCube Tech"
+    },
+    {
+      "title": "Debug Google Search Traffic Drops | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Ecommerce URL Structure Best Practices",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites",
+      "author": "Google Search Central",
+      "level": 2
+    },
+    {
+      "title": "How To Add Product Snippet Structured Data | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How to Specify a Canonical with rel=\"canonical\" and Other Methods | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Troubleshoot Google Search Crawling Errors | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Build and Submit a Sitemap | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How to Write Meta Descriptions | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/snippet",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Product Variant Structured Data (ProductGroup, Product) | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Understand JavaScript SEO Basics | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How To Use Search Console | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/monitor-debug/search-console-start/",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Blog SEO: How to search engine optimize your blog content",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/blog-search-engine-optimization",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Learn About Article Schema Markup | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/article",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Ecommerce Website Navigation Structure | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "SEO Guide for Web Developers | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/fundamentals/get-started-developers",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "SEO Starter Guide: The Basics | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Redirects and Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Influencing Title Links in Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/title-link",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Using Search Console and Google Analytics Data for SEO | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Technical SEO Techniques and Strategies | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/fundamentals/get-started",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Manage Your Sitemaps With Sitemap Index Files | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Image Sitemaps | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How to Complete a Technical SEO Audit in 8 Steps",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/technical-seo-audit/",
+      "author": "Ahrefs",
+      "level": 2
+    },
+    {
+      "title": "How to Do an SEO Audit in 13 Easy Steps (With Checklist)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-audit/",
+      "author": "Ahrefs",
+      "level": 2
+    },
+    {
+      "title": "How to Do a Website Audit to Improve SEO and UX (in 10 Steps)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/website-audit/",
+      "author": "Ahrefs",
+      "level": 2
+    },
+    {
+      "title": "How to Measure SEO Performance & Results (The Right Way)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-performance-results/",
+      "author": "Ahrefs",
+      "level": 2
+    },
+    {
+      "title": "Advanced Keyword Research: 5 Tips for Finding Untapped Keywords",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/advanced-keyword-research/",
+      "author": "Ahrefs",
+      "level": 2
+    },
+    {
+      "title": "Generate Structured Data with JavaScript | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/generate-structured-data-with-javascript",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How To Add Breadcrumb (BreadcrumbList) Markup | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Web developer tools for debugging JavaScript issues in Google Search  |  Articles  |  web.dev",
+      "type": "Docs",
+      "url": "https://web.dev/articles/google-search-tools",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "SEO tips to help your content catch leads [expert advice]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/seo-tips",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "The Ins-and-Outs of Content Optimization, Straight From a Marketer",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/content-optimization",
+      "author": "HubSpot",
+      "level": 2
+    }
+  ]
+}

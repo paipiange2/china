@@ -1,0 +1,868 @@
+{
+  "skill": "Unity & Unreal Engine with AI",
+  "resources": [
+    {
+      "title": "How to Make Games in Unreal Engine 5 with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R_HFCPd5eAw",
+      "level": 1
+    },
+    {
+      "title": "Unity Game Development Full Course with AI (No Coding)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cbZgOF_tPnQ",
+      "level": 1
+    },
+    {
+      "title": "How to Make 3D Environments with AI for Unreal and Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SIwSZn8RBgs",
+      "level": 1
+    },
+    {
+      "title": "The Unity Tutorial For Complete Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XtQMytORBmM",
+      "level": 1
+    },
+    {
+      "title": "HOW TO MAKE A GAME IN UNITY 6 - FULL COURSE TUTORIAL - HOW TO MAKE A GAME FOR BEGINNERS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L-81sc7Alx4",
+      "level": 1
+    },
+    {
+      "title": "Unity 6 - Complete Beginners Tutorial (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vQY4jsho1nQ",
+      "level": 1
+    },
+    {
+      "title": "How to Use Claude Code in Unity - Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SMyczlbbtZA",
+      "level": 1
+    },
+    {
+      "title": "Make Your First 3D Game Character with AI! (Unity Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=40vP0HBejs0",
+      "level": 1
+    },
+    {
+      "title": "Unity 6 2D Game Development Tutorial for Beginners – Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H6z4H92nEsQ",
+      "level": 1
+    },
+    {
+      "title": "How to Set Up Claude with Unity MCP in 3 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oCqyOvcWf5M",
+      "level": 1
+    },
+    {
+      "title": "How to Make Your First Game with AI in Unreal Engine 5.9",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pS4NLPAieLI",
+      "level": 1
+    },
+    {
+      "title": "How to Enable Unity AI Assistant in 1 Minute (Unity 6 4+)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Va8DRI0djI",
+      "level": 1
+    },
+    {
+      "title": "Learn Unity Beginner/Intermediate 2026 (FREE COMPLETE Course - Unity Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AmGSEH7QcDg",
+      "level": 1
+    },
+    {
+      "title": "Improving your in-Editor workflows with Unity Muse | Unite 2024",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1somUEsi0t8",
+      "level": 1
+    },
+    {
+      "title": "Getting Started With Unity AI Assistant - Setup Guide!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8lPGX07hJSk",
+      "level": 1
+    },
+    {
+      "title": "UNITY 6 TUTORIAL PART 1 - LEARN THE BASICS - HOW TO MAKE A GAME FOR BEGINNERS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HwI90YLqMaY",
+      "level": 1
+    },
+    {
+      "title": "Setup Unity CLI + AI Agent From Scratch (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t4-ZUi6D8oE",
+      "level": 1
+    },
+    {
+      "title": "AI-Assisted Environment Art Workflow in Unreal Engine 5.8 — Sci-Fi Mecha Hangar Build (Live)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NSAyOzLDY2M",
+      "level": 1
+    },
+    {
+      "title": "Make AI NPCs That Talk, Listen & Remember You (Free Tools) | Unity 3D Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=clnnbWxiprY",
+      "level": 1
+    },
+    {
+      "title": "How To Visually Build NPC AI (Behavior Tools For Unity Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8UPAsH0iiC8",
+      "level": 1
+    },
+    {
+      "title": "How to Install Unity 6: 2025 Beginners Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=trZd-ID4pM0",
+      "level": 1
+    },
+    {
+      "title": "How To Make 3D Game In Unity 6 - 2026 (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=agCi68QHvOo",
+      "level": 1
+    },
+    {
+      "title": "The Best Way To Learn Unreal Engine in 2027!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=42Bn66YjU9c",
+      "level": 1
+    },
+    {
+      "title": "How to install the Unity AI Navigation Package (Nav Mesh) in the Package Manager #unity #ai #unity3d",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TOsgfDKlOAo",
+      "level": 1
+    },
+    {
+      "title": "Build a Talking AI NPC in Unity (Local LLM + TTS) Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XDFwaDRyMnw",
+      "level": 1
+    },
+    {
+      "title": "Blender MCP",
+      "type": "Repo",
+      "url": "https://github.com/ahujasid/blender-mcp",
+      "level": 1
+    },
+    {
+      "title": "Awesome Gamedev Agent Skills",
+      "type": "Repo",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "level": 1
+    },
+    {
+      "title": "Unity3d Enemy AI Tutorial — Roam, Chase, Attack",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0WnzqppEpmA",
+      "level": 1
+    },
+    {
+      "title": "3D Unity Game Development with AI (Step-by-Step for Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLRwcZI5DW36sUxyxqFIJUS49h8VYzEd_y",
+      "level": 1
+    },
+    {
+      "title": "FREE Complete Unity Game Development Courses (Unity Tutorial Beginner Intermediate Advanced)",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLzDRvYVwl53uAyV0SjL_3d_IoRDiybAdN",
+      "level": 1
+    },
+    {
+      "title": "Unity Beginner Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6",
+      "level": 1
+    },
+    {
+      "title": "FULL 3D ENEMY AI in 6 MINUTES! || Unity Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UjkSFoLxesw",
+      "level": 1
+    },
+    {
+      "title": "AI Random Roam | Basic Roaming - Unreal Engine 5 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mi7r0LqUmOE",
+      "level": 1
+    },
+    {
+      "title": "The BEST Way to Learn Unity (No One Talks About)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1x6n4ZqOFB4",
+      "level": 1
+    },
+    {
+      "title": "2D Platformer Tutorial Series (Unity 6)",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLXG1jSmcT-NXIHOPL8cZGXvDEGZ3gzurt",
+      "level": 1
+    },
+    {
+      "title": "AI Tutorial Series in Unity - NavMeshes, NavMeshAgents, and Configuring Enemies",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLllNmP7eq6TSkwDN8OO0E8S6CWybSE_xC",
+      "level": 1
+    },
+    {
+      "title": "HOW TO MAKE A 3D PLATFORM GAME IN UNITY 6",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLZ1b66Z1KFKiGjLalNPxhWlOkTL5tGjEb",
+      "level": 1
+    },
+    {
+      "title": "HOW TO MAKE AN FPS IN UNITY 6",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLZ1b66Z1KFKinfPc4Ny9CDjIwcHEz0zc4",
+      "level": 1
+    },
+    {
+      "title": "HOW TO MAKE AN OPEN WORLD GAME IN UNITY 6 TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLZ1b66Z1KFKgVg_iUFcn00QtpqvxZfybJ",
+      "level": 1
+    },
+    {
+      "title": "How to Make a VR Game in Unity 6",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLpEoiloH-4eM15HYUXK_2a6rldDDx8FcF",
+      "level": 1
+    },
+    {
+      "title": "Make Your First Multiplayer Game in Unity 6 - Complete Tutorial Series",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLcRSafycjWFdUQ9RBcD5ODdpNFzwg9Akl",
+      "level": 1
+    },
+    {
+      "title": "Smart Enemy AI Tutorial Series - Unreal Engine 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLNwKK6OwH7eW1n49TW6-FmiZhqRn97cRy",
+      "level": 1
+    },
+    {
+      "title": "UNITY 6 TUTORIALS - JIMMY VEGAS",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLZ1b66Z1KFKhO7R6Q588cdWxdnVxpPmA8",
+      "level": 1
+    },
+    {
+      "title": "AI Series: Basic AI Shooting Game in Unreal Engine 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PL7PH1WCMqwcrcmflGwOP2m1HLZ3awOfAJ",
+      "level": 1
+    },
+    {
+      "title": "Colony Manager and NPC Behaviors Using Behavior Designer Pro In Unity 6 - Tiny Village Chapter 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLMNkk-YfpOgM9fFZ9gml1tV5YClwqB7fG",
+      "level": 1
+    },
+    {
+      "title": "Learn Unity 6 & C# | Build a Game with New Input System & UI Toolkit",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLs2v_BefkuHx2TGi5-zuTTMa0d8Kmp2tr",
+      "level": 1
+    },
+    {
+      "title": "Learn all About AI in Unreal Engine 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PL4G2bSPE_8uklDwraUCMKHRk2ZiW29R6e",
+      "level": 1
+    },
+    {
+      "title": "Machine Learning AI in Unity (ML-Agents)",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLzDRvYVwl53vehwiN_odYJkPBzcqFw110",
+      "level": 1
+    },
+    {
+      "title": "Unity - AI Series",
+      "type": "Video",
+      "url": "https://www.youtube.com/playlist?list=PLyBYG1JGBcd009lc1ZfX9ZN5oVUW7AFVy",
+      "level": 1
+    },
+    {
+      "title": "GDQuest Free Godot Learning Path",
+      "type": "Docs",
+      "url": "https://www.gdquest.com/learn-to-code-from-zero/",
+      "level": 1
+    },
+    {
+      "title": "Unreal Engine Blueprints for Beginners: Learn With an AI | Ultimate Engine CoPilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EVLLyJ9a_qI",
+      "author": "Blueprints Lab UE5"
+    },
+    {
+      "title": "Tutorial Completo de BLUEPRINTS en UNREAL ENGINE 5 – De Principiante a Crear un Juego🎮",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=guTgup_EJ68",
+      "author": "LuisCanary"
+    },
+    {
+      "title": "How to Create a Game in Unreal Engine 5 - UE5 Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1XjgLKrb4_M",
+      "author": "Unreal Sensei"
+    },
+    {
+      "title": "Unreal Engine 5 | Blueprint For Beginners (2023)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xw9QEMFInYU",
+      "author": "Smart Poly"
+    },
+    {
+      "title": "Should you learn C++ or Blueprint first in Unreal Engine 5?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4rMO4sv9E_k",
+      "author": "Drawcall"
+    },
+    {
+      "title": "Unreal Engine 5 Tutorial - Animation Blueprint Part 1: State Machines",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=etRZu5UG_S0",
+      "author": "Ryan Laley"
+    },
+    {
+      "title": "Unreal Engine 5 Blueprints Explained Like You're 5 (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1zZCeYBxDtk",
+      "author": "Captain Pacific"
+    },
+    {
+      "title": "Casting Explained | Unreal Engine 5 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DBIlsxj5quA",
+      "author": "Tyler Serino"
+    },
+    {
+      "title": "Introduction To Blueprint Actors | Unreal Engine Blueprint Basics For Beginners [TUTORIAL]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=upiZTBXuPI8",
+      "author": "AstrumDev"
+    },
+    {
+      "title": "Blueprints Vs C++ Which One Should You Use In Unreal Engine 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vDjkObXUkTg",
+      "author": "Unreal University"
+    },
+    {
+      "title": "How to Build a Combat Damage System | Unreal Engine 5 Tutorial | Reusable and Flexible Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o3uFXnNxwKE",
+      "author": "Ali Elzoheiry"
+    },
+    {
+      "title": "Unreal Engine 5 Complete Tutorial - Blueprints",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l0rOy3_Zq-M",
+      "author": "Fortuna Interactive Studios"
+    },
+    {
+      "title": "Blueprint For Beginners in Unreal Engine 5 | 2023 - Learn in 30 Mins!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tCJ3174CssY",
+      "author": "Gorka Games"
+    },
+    {
+      "title": "What is Blueprint in Unreal Engine 5? Getting Started Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zzOhjmU7LJE",
+      "author": "Digital Alchemy"
+    },
+    {
+      "title": "Unreal Engine 5 Blueprints Best Practices: Inheritance, Composition using Components, and Interfaces",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i_7p8-DE15g",
+      "author": "Tomi"
+    },
+    {
+      "title": "Unreal Engine 5 | Blueprint For Beginners (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c6qW2NP8TP4",
+      "author": "Smart Poly"
+    },
+    {
+      "title": "Learn Blueprints for Unreal Engine 5 in ONE VIDEO - Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dB-pS8PHALY",
+      "author": "Cobra Code"
+    },
+    {
+      "title": "Introduction to Player Blueprints in Unreal Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VVpZW4pKafQ",
+      "author": "Unreal Engine"
+    },
+    {
+      "title": "Unreal Engine Blueprints vs Verse: Which One Should You Learn in 2026?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kE61tcb6xHM",
+      "author": "Unreal University"
+    },
+    {
+      "title": "Unreal Engine Casting Explained in 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9Uw_F8Ycva4",
+      "author": "Unreal in 5 Minutes!"
+    },
+    {
+      "title": "Unreal Engine - Blueprint Interfaces Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=96vJiKrAa9k",
+      "author": "Beardgames"
+    },
+    {
+      "title": "Set up ANIMATIONS for Beginners in Unreal Engine 5!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I3uiXmGTJMw",
+      "author": "Unreal in 5 Minutes!"
+    },
+    {
+      "title": "Unreal Engine 5.8 Beginner Tutorial | Getting Started (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=57yLCKqC9m8",
+      "author": "Smart Poly"
+    },
+    {
+      "title": "Unreal Engine 5 - Beginner's Tutorial (with Blueprint)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xl5fqr-CpTY",
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "MINI-COURSE - Unreal Engine 4 Tutorial - Learning BLUEPRINTS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QqK0X9sNLe8",
+      "author": "Zenva"
+    },
+    {
+      "title": "Make An Elevator In Unreal Engine 5 Using Blueprints",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S7p7huvIUtc",
+      "author": "Unreal ART With Alireza"
+    },
+    {
+      "title": "Unreal Engine 4 BLUEPRINTS TUTORIAL FOR BEGINNERS AND NEWBIES",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1dknCBAH3XE",
+      "author": "AstrumDev"
+    },
+    {
+      "title": "Unreal Engine 4 Beginner's Tutorial - #4: Build A Door (Blueprints)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3NpM8v-ukEY",
+      "author": "Make Games With Katie"
+    },
+    {
+      "title": "How To Create A Door (Blueprint) - Unreal Engine 5 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bb8W3M5WBhs",
+      "author": "Buvesa Game Development"
+    },
+    {
+      "title": "How to Make Your First Game in Unreal Engine 5 in 2026 - Full Beginner Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e_SPuvO_l1w",
+      "author": "Gorka Games"
+    },
+    {
+      "title": "Unreal Engine 5.7 - Understanding Blueprints (Beginner · Part 1) - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KTxGPpZ7adE",
+      "author": "Unreal - X - Tutorials"
+    },
+    {
+      "title": "Unreal Engine 5.7 - Understanding Blueprints (Beginner · Part 2) - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1Nhe5yQM_2c",
+      "author": "Unreal - X - Tutorials"
+    },
+    {
+      "title": "Build a 3-Lane Mobile Runner in Unreal Engine 5.8 | Blueprints Tutorial, Ep 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Aju8wdOvjI8",
+      "author": "Unreal Engine Dev"
+    },
+    {
+      "title": "Blueprint Interfaces | Unreal Engine 5 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wGmlKbllPcw",
+      "author": "Tyler Serino"
+    },
+    {
+      "title": "Unreal Engine 4 Animation Blueprints Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6ow796lR8vo",
+      "author": "Jayanam"
+    },
+    {
+      "title": "Unreal Engine Blueprint Fundamentals | Class #5 | For Loops & Arrays",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YvG5XPw_3tw",
+      "author": "Ask A Dev"
+    },
+    {
+      "title": "How to Use C++ in Unreal Engine 5 - Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HNfpKFER2hI",
+      "author": "Gorka Games"
+    },
+    {
+      "title": "Getting Started with Blueprints Coding - Unreal Engine 4 Tutorial for Complete Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LtY1pFShROc",
+      "author": "AstrumDev"
+    },
+    {
+      "title": "Getting Started With Blueprints - Unreal Engine 5 Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0yZVkF9rLgg",
+      "author": "Tinkr Academy"
+    },
+    {
+      "title": "Make An Open World Map in 20 Minutes | Unreal Engine 5 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6_5_GiYgCis",
+      "author": "Smart Poly"
+    },
+    {
+      "title": "Event Graphs | Blueprint Fundamentals (Part 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wh9d0hCHx8A",
+      "author": "Slightly Esoteric Game Development"
+    },
+    {
+      "title": "You've Learned Blueprint Interfaces Wrong in Unreal Engine 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P197-qlgvHA",
+      "author": "Taken Grace"
+    },
+    {
+      "title": "Keep your blueprints CLEAN & ORGANISED with this quick tip [Unreal Engine Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9W2IC7StjEI",
+      "author": "Poly Playground"
+    },
+    {
+      "title": "Can You Make A Game Alone in Unreal Engine 5?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UlGSlnQsC7E",
+      "author": "Smart Poly"
+    },
+    {
+      "title": "How to... Understand Blueprints",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aw-GMag53h0",
+      "author": "Ryan Laley"
+    },
+    {
+      "title": "Learn Blueprints in Unreal Engine 5 - Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=opyV7rhKSFc",
+      "author": "Cobra Code"
+    },
+    {
+      "title": "Intro to Blueprints: Blueprint Introduction | 01 | v4.8 Tutorial Series | Unreal Engine",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EFXMW_UEDco",
+      "author": "Unreal Engine"
+    },
+    {
+      "title": "From Blueprints to C++ in Unreal Engine (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4AdGIPV1Yw4",
+      "author": "Ali Elzoheiry"
+    },
+    {
+      "title": "Your First Blueprint: A Light That Reacts | Unreal Engine 5.8 Tutorial 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xbvr9Xkr2eQ",
+      "author": "JAKL Studios"
+    },
+    {
+      "title": "Unreal Engine 5 Beginner Blueprints Tutorial - Complete Introduction to Blueprints from ZERO to HERO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W0brCeJNMqk",
+      "author": "UNF Games"
+    },
+    {
+      "title": "UE Blueprint Fundamentals | Class #3 | Events & Functions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wc9pdjJysi4",
+      "author": "Ask A Dev"
+    },
+    {
+      "title": "Blueprints for Beginners in Unreal Engine 5.6 - Learn Blueprints in 30 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2Txaey3BuhQ",
+      "author": "Nafay 3D"
+    },
+    {
+      "title": "Build a Simple Fetch Quest in Unreal Engine | Beginner Blueprint Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hZ1RmQ1ccOQ",
+      "author": "Shaun Foster"
+    },
+    {
+      "title": "Unreal Engine Blueprint Fundamentals | Class #1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IipvT6aGinM",
+      "author": "Ask A Dev"
+    },
+    {
+      "title": "Creating Your First Character Blueprint | Unreal Engine 5 Basics For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hyo1teDmmnA",
+      "author": "AstrumDev"
+    },
+    {
+      "title": "How to Create a Racing Game in Unreal Engine 5 - Full Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eYM0x9OwVlg",
+      "author": "Gorka Games"
+    },
+    {
+      "title": "This Solo Developer Built a AAA Extraction Shooter in Unreal Engine 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LyGHQaVsidI",
+      "author": "Gorka Games"
+    },
+    {
+      "title": "Claude Makes GTA 6 In Unreal Engine vs From Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kHcXpGXzN6c",
+      "author": "Minimunch"
+    },
+    {
+      "title": "How I Built an Open World Survival Island with Procedural Tools in Unreal Engine 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HXJehWw4bYc",
+      "author": "Aziel Arts"
+    },
+    {
+      "title": "I Built a Racing Game in 5 hours using Unreal Engine with Astra 6.3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ljZ6d3Hjk4w",
+      "author": "Adrian | 3daistudio"
+    },
+    {
+      "title": "Watch This Before You Start Making Your First Game With AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DdIe9pIyoy0",
+      "author": "Stefan 3D AI"
+    },
+    {
+      "title": "Install OpenCode AI Inside Unreal Engine 5.8 | Official OpenCode Integration & MCP Server Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xOAYzEHcoUs",
+      "author": "Unreal Fusion"
+    },
+    {
+      "title": "AI Can Now Make Game VFX. Here's My Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=peHi4w1SKEA",
+      "author": "Can It Code?"
+    },
+    {
+      "title": "Unreal Canvas - How to Generate a Game Environment in Unreal Engine 5.9",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cpHLlBXzISg",
+      "author": "fal"
+    },
+    {
+      "title": "Getting Started with MCP in Unreal Engine 5.8 I Epic Games Education Webinar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k0tgmrBuIJc",
+      "author": "Unreal Engine"
+    },
+    {
+      "title": "Easy Way to Use LM Studio with Unreal Engine 5.8 | MCP Server Integration & Run Local AI Models",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BtXPDsNqxQU",
+      "author": "Unreal Fusion"
+    },
+    {
+      "title": "How to Use Unreal Engine’s New Landscape System - Mesh Terrain Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lhj2LutYNjA",
+      "author": "Unreal Sensei"
+    },
+    {
+      "title": "I Spent 14 Billion Claude Opus 5.6 Tokens To Make This Crazy Game",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6X8fgDmwF68",
+      "author": "Stefan 3D AI"
+    },
+    {
+      "title": "How to Setup Aura AI in Unreal Engine for FREE (Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dWu3wWfEfC0",
+      "author": "Samar Dev"
+    },
+    {
+      "title": "Can GPT 6.3 Astra Build and Animate AAA Game Characters?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1am17rLoeIk",
+      "author": "fal"
+    },
+    {
+      "title": "I Spent 2 Weeks Making A Game With Claude... It's Playable",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rAht11qJka0",
+      "author": "Clydiie"
+    },
+    {
+      "title": "NEW Unreal Engine 5.8 MCP Tutorial (QuickStart Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PqrKqhkj3gQ",
+      "author": "Smart Poly"
+    },
+    {
+      "title": "I Made Opus 5.6 and GPT 6.3 Astra Build the Most Realistic Racing Game in Unreal Engine 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gEatwtIB5ts",
+      "author": "Nafay 3D"
+    },
+    {
+      "title": "Can AI Recreate Real Cities for Unreal Engine and Blender?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nPr1zaww7RE",
+      "author": "Unreal Sensei"
+    },
+    {
+      "title": "How to Build Beautiful Unreal Engine 5 Scenes Entirely With AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zul5FZAAh-o",
+      "author": "Can It Code?"
+    },
+    {
+      "title": "FASTER and EASIER creation using Unity AI - Unity 6.2 Beta How-To",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=doj_TLKGMx8",
+      "author": "Unity"
+    },
+    {
+      "title": "How to Make Hyperrealistic 3D Using Claude Opus 5.6 (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-NKUNYqDOvA",
+      "author": "Mr omi"
+    },
+    {
+      "title": "You Can Now Generate Animations for FREE in Unreal Engine 5.9!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-GrOEHiu4iI",
+      "author": "Smart Poly"
+    },
+    {
+      "title": "This Virtual Production Workflow Changes Everything (UE5 + AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UNtK3rg9P-I",
+      "author": "Kevin Vandermarliere"
+    },
+    {
+      "title": "How to Make Games in Unreal Engine 5 with AI for FREE (Claude, ChatGPT, OpenCode)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jck5l9MnuIU",
+      "author": "Nafay 3D"
+    },
+    {
+      "title": "Build An INSANE Video Game With Opus 5.5 (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mfSM2BSHb2I",
+      "author": "Brendan Jowett"
+    },
+    {
+      "title": "I Spent 12 Days Making a Game With Claude... I Almost Quit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gxeMisB4J9E",
+      "author": "Clydiie"
+    },
+    {
+      "title": "Is There Any Point Learning Unreal Engine In The AI Era?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a1VweanMeH0",
+      "author": "Unreal University"
+    },
+    {
+      "title": "Can AI Help You Make a Game Alone in UE5?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lcHzPPogo9c",
+      "author": "Smart Poly"
+    },
+    {
+      "title": "Tim Sweeney Is Making Unreal Engine Full AI And There Is No Going Back",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UQTy16C48D0",
+      "author": "Stefan 3D AI"
+    },
+    {
+      "title": "I Gave AI 24 Hours to Make ARK in Unreal Engine 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aU79ar0l2LQ",
+      "author": "Smart Poly"
+    },
+    {
+      "title": "Unreal Engine 5.9 – Generate Character Animations Using AI for FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vLkBTmB8X38",
+      "author": "Reality Fakers – Game Dev"
+    },
+    {
+      "title": "Unreal Engine 5 Beginner Tutorial 2026 - UE5 Starter Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e83pKSlfGR0",
+      "author": "Unreal Sensei"
+    },
+    {
+      "title": "Behavior Tree in Unreal Engine - Quick Start Guide | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/behavior-tree-in-unreal-engine-quick-start-guide?lang=en-US",
+      "author": "Epic Games",
+      "level": 2
+    },
+    {
+      "title": "StateTree Quick Start Guide | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/statetree-quick-start-guide",
+      "author": "Epic Games",
+      "level": 2
+    },
+    {
+      "title": "Smart Objects in Unreal Engine - Quick Start | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/smart-objects-in-unreal-engine-quick-start?lang=en-US",
+      "author": "Epic Games",
+      "level": 2
+    },
+    {
+      "title": "Environment Query System Quick Start in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/environment-query-system-quick-start-in-unreal-engine",
+      "author": "Epic Games",
+      "level": 3
+    },
+    {
+      "title": "Custom Navigation Areas and Query Filters Quick Start in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/custom-navigation-areas-and-query-filters-quick-start-in-unreal-engine?lang=en-US",
+      "author": "Epic Games",
+      "level": 2
+    }
+  ]
+}
